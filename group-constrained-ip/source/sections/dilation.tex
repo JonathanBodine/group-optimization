@@ -1,0 +1,115 @@
+\section{Dilations at bound three (proof of Theorem~\ref*{thm:dilation})}\label{sec:dilation}
+
+This section proves \cref{thm:dilation}, without the structural
+hypotheses of \cref{sec:regular,sec:near}. Write $P=\{x:Ax\le b\}$, so that $tP=\{x:Ax\le tb\}$.
+As in \cref{thm:dilation}, the integer $t\ge2$ is part of the input
+and every rank-order minor of $A$ has magnitude at most three.
+First suppose $A$ has full column rank, and let $v$ be a vertex of $P$ optimal for the
+working objective, which we again write $c^\top x$.
+At $tv$ retain only the inequalities tight there, obtaining a
+translated cone containing $tP$. Veselov and Chirkov~\cite{VC} and Artmann, Weismantel, and Zenklusen~\cite{AWZ} use the cone at an optimal LP vertex in the bimodular case. To bring an integer optimum of
+this relaxation back to $tP$, we must limit its displacement $d$
+from $tv$ so that for each omitted row $i$,
+\[
+                    A_i d\le t(b_i-A_i v).
+\]
+The determinant bound limits the change in $A_i x$ in a single
+circuit step. We will need at most two circuit steps and use the possible
+denominators of $A_i v$ to compare their combined effect with the
+right-hand side.
+
+\subsection{An optimum of the cone problem with at most two circuit steps}
+
+Suppose $tv$ is fractional. Let $R$ index the rows tight at
+$v$. Let $h$ be the least positive integer with $hv\in\Z^n$. Cramer's rule on the tight equations of a basis shows that $h$ divides every nonzero maximal minor of $A_R$. Since $tv$ is
+fractional, $h\nmid t$ and $h>1$. Thus $h\in\{2,3\}$, and every
+nonzero maximal minor of $A_R$ has magnitude $h$. For a tight
+row basis $B=A_I$, strict modularity gives a TU matrix
+$D=A_R B^{-1}$ containing $I_n$.
+
+Write $z=tb_I-Bx$. Dropping all nontight inequalities gives
+\begin{equation}\label{eq:dilation}
+   \min\{-c^\top B^{-1}z:
+             Dz\ge0,\ z\in\Z^n,\ [z]=[tb_I]\text{ in }\Z^n/B\Z^n\}.
+\end{equation}
+Here we subtract the constant $c^\top tv$ and use a group of
+order $h$ by \cref{lem:lattice}. On the real cone $-c^\top B^{-1}z$ is
+nonnegative, since a sufficiently short step along $-B^{-1}z$ is
+feasible at $tv$. Thus zero is an integral optimum when we drop the label constraint.
+
+\begin{stepclaim}[Number of circuits]\label{clm:shortcone}
+In strongly polynomial time we can certify infeasibility of
+\eqref{eq:dilation} or find an optimum $z$ such that $Dz$ is a
+conformal sum of at most $h-1$ circuits of $\operatorname{col}D$.
+Every summand has the form $Df$ with $[f]\ne0$.
+\end{stepclaim}
+\begin{proof}
+Since $Dz=tb_R-A_Rx$, its entries are the slacks of the rows
+tight at $tv$. Represent $Dz$ by TU equations as in the proof of
+\cref{cor:readings}, with the label on the identity rows.
+By \cref{lem:local} we may restrict $Dz$ to $[0,h-1]^R$.
+Among optima of \eqref{eq:dilation} in this box we minimize the
+sum of these slacks. For this, scale the primary cost to integers
+and multiply by $1+|R|(h-1)$ before adding the sum. We solve by
+\cref{thm:tu}, reporting infeasibility if \eqref{eq:dilation} is infeasible.
+
+In a conformal decomposition of the returned $Dz$ into integral
+circuits, any nonempty zero-sum sublist of classes could be removed
+without increasing primary cost, while strictly decreasing the sum of
+the slacks. Thus there are at most $h-1$ circuits, all of nonzero
+class. Each has the form $Df$ for a circuit direction $f$ of $D$.
+\end{proof}
+
+\subsection{Restoring the omitted inequalities}
+
+The secondary objective matters here. Consider minimizing $-x_1$
+subject to $3x_1\le1$, $x_2\le0$, and $-x_1-x_2\le0$. Take
+$v=(1/3,0)$ and $t=2$, with the first two rows as $B$.
+Every $(2,j)$ with $j\in\Z_{\ge0}$ minimizes \eqref{eq:dilation}
+and decodes to $(0,-j)$. Minimizing the sum of the slacks selects
+$j=0$, precisely the choice satisfying the omitted inequality.
+
+\begin{stepclaim}[Feasibility after decoding]\label{clm:decodecone}
+For any optimum as in \cref{clm:shortcone}, the point
+$x=tv-B^{-1}z$ is an integer point of $tP$.
+\end{stepclaim}
+\begin{proof}
+The label constraint gives integrality, and $Dz\ge0$ enforces the
+rows in $R$. For a circuit direction $f$ of $D$ and any row $i\notin R$,
+\begin{equation}\label{eq:dilation-gain}
+                              |A_iB^{-1}f|\le 3/h .
+\end{equation}
+Indeed take $n-1$ independent rows of $D$ vanishing on $f$. Their cofactor vector is $\pm f$,
+since $D$ is TU, so appending the row $A_iB^{-1}$ gives a
+determinant of magnitude $|A_iB^{-1}f|$. The corresponding original rows give a maximal minor of
+$A$ of magnitude $h|A_iB^{-1}f|$, a rank-order minor since $A$ has full column rank, so
+$h|A_iB^{-1}f|\le3$.
+
+For $i\notin R$ the slack at $tv$ is $t(b_i-A_i v)\ge t/h$.
+If $h=2$, then $t$ is odd, hence at least three. The single
+circuit changes $A_i x$ by at most $3/2$, which suffices.
+
+Suppose $h=3$. If $A_i v$ is integral, the slack is at least
+$t\ge2$, enough for both possible circuits by
+\eqref{eq:dilation-gain}. Otherwise the map
+$[u]\mapsto A_iB^{-1}u\bmod\Z$ on the group of order three
+is nontrivial, by evaluation on $b_I$, and hence injective.
+Since each circuit has nonzero class, $A_iB^{-1}f$ is
+nonintegral with denominator dividing three and magnitude at most
+one, hence at most $2/3$. Even after two changes we have
+$A_i x-tb_i\le 4/3-t/3<1$, so integrality gives feasibility.
+\end{proof}
+
+\begin{proof}[Proof of \cref{thm:dilation}]
+Use \cref{lem:rank} with trivial group to reduce to full column
+rank. Apply \cref{lem:readbox} to the undilated problem, stopping if
+$P$ is empty, since then so is $tP$. This gives the vertex $v$ and the
+working objective, which is zero if the relaxation over $P$ is
+unbounded. If $tv$ is integral, it already suffices.
+Otherwise use \cref{clm:shortcone}. Since the cone problem is a
+relaxation, its infeasibility implies infeasibility of the integer
+problem, and \cref{clm:decodecone} turns the returned optimum into
+an optimum of the integer problem.
+
+The polyhedra $P$ and $tP$ have the same recession cone, so with an integer point we return any saved improving direction of $P$. Here $t$ enters only through $tv$, $tb$, and the remainder tests of \cref{lem:lattice}, which stay strongly polynomial.
+\end{proof}

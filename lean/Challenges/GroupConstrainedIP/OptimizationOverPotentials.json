@@ -1,0 +1,12 @@
+{
+  "challenge_module": "Challenges.GroupConstrainedIP.OptimizationOverPotentials",
+  "solution_module": "GroupOptimization.GroupConstrainedIP.OptimizationOverPotentials",
+  "theorem_names": [
+    "GroupOptimization.GroupConstrainedIP.optimizationOverPotentials"
+  ],
+  "permitted_axioms": [
+    "propext",
+    "Quot.sound",
+    "Classical.choice"
+  ]
+}

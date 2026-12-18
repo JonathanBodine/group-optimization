@@ -1,0 +1,12 @@
+{
+  "challenge_module": "Challenges.GroupConstrainedIP.Lemmas.RegularRowMatroids",
+  "solution_module": "GroupOptimization.GroupConstrainedIP.Lemmas.RegularRowMatroids",
+  "theorem_names": [
+    "GroupOptimization.GroupConstrainedIP.blockStructure"
+  ],
+  "permitted_axioms": [
+    "propext",
+    "Quot.sound",
+    "Classical.choice"
+  ]
+}

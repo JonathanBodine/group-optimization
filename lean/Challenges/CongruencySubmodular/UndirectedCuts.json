@@ -1,0 +1,12 @@
+{
+  "challenge_module": "Challenges.CongruencySubmodular.UndirectedCuts",
+  "solution_module": "GroupOptimization.CongruencySubmodular.UndirectedCuts",
+  "theorem_names": [
+    "GroupOptimization.CongruencySubmodular.undirectedCuts"
+  ],
+  "permitted_axioms": [
+    "propext",
+    "Quot.sound",
+    "Classical.choice"
+  ]
+}

@@ -1,0 +1,12 @@
+{
+  "challenge_module": "Challenges.GroupConstrainedIP.InequalitiesAndCoordinateBounds",
+  "solution_module": "GroupOptimization.GroupConstrainedIP.InequalitiesAndCoordinateBounds",
+  "theorem_names": [
+    "GroupOptimization.GroupConstrainedIP.inequalitiesAndCoordinateBounds"
+  ],
+  "permitted_axioms": [
+    "propext",
+    "Quot.sound",
+    "Classical.choice"
+  ]
+}

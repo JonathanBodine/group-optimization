@@ -1,0 +1,12 @@
+{
+  "challenge_module": "Challenges.GroupConstrainedIP.Lemmas.SignedDecomposition",
+  "solution_module": "GroupOptimization.GroupConstrainedIP.Lemmas.SignedDecomposition",
+  "theorem_names": [
+    "GroupOptimization.GroupConstrainedIP.markedBonds"
+  ],
+  "permitted_axioms": [
+    "propext",
+    "Quot.sound",
+    "Classical.choice"
+  ]
+}

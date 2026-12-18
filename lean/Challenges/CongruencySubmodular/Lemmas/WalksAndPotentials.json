@@ -1,0 +1,12 @@
+{
+  "challenge_module": "Challenges.CongruencySubmodular.Lemmas.WalksAndPotentials",
+  "solution_module": "GroupOptimization.CongruencySubmodular.Lemmas.WalksAndPotentials",
+  "theorem_names": [
+    "GroupOptimization.CongruencySubmodular.walksAndPotentials"
+  ],
+  "permitted_axioms": [
+    "propext",
+    "Quot.sound",
+    "Classical.choice"
+  ]
+}

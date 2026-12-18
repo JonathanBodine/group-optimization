@@ -1,0 +1,12 @@
+{
+  "challenge_module": "Challenges.GroupConstrainedIP.Lemmas.FlowAlgorithm",
+  "solution_module": "GroupOptimization.GroupConstrainedIP.Lemmas.FlowAlgorithm",
+  "theorem_names": [
+    "GroupOptimization.GroupConstrainedIP.disjointPathsForBatch"
+  ],
+  "permitted_axioms": [
+    "propext",
+    "Quot.sound",
+    "Classical.choice"
+  ]
+}

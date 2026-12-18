@@ -1,0 +1,12 @@
+{
+  "challenge_module": "Challenges.GroupConstrainedIP.Lemmas.BoundedTUProblem",
+  "solution_module": "GroupOptimization.GroupConstrainedIP.Lemmas.BoundedTUProblem",
+  "theorem_names": [
+    "GroupOptimization.GroupConstrainedIP.proximityInTUSystem"
+  ],
+  "permitted_axioms": [
+    "propext",
+    "Quot.sound",
+    "Classical.choice"
+  ]
+}

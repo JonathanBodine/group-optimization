@@ -1,0 +1,12 @@
+{
+  "challenge_module": "Challenges.GroupConstrainedIP.Deletions",
+  "solution_module": "GroupOptimization.GroupConstrainedIP.Deletions",
+  "theorem_names": [
+    "GroupOptimization.GroupConstrainedIP.deletions"
+  ],
+  "permitted_axioms": [
+    "propext",
+    "Quot.sound",
+    "Classical.choice"
+  ]
+}

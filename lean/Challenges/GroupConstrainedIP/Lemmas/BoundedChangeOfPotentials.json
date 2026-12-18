@@ -1,0 +1,12 @@
+{
+  "challenge_module": "Challenges.GroupConstrainedIP.Lemmas.VertexPotentials",
+  "solution_module": "GroupOptimization.GroupConstrainedIP.Lemmas.VertexPotentials",
+  "theorem_names": [
+    "GroupOptimization.GroupConstrainedIP.boundedChangeOfPotentials"
+  ],
+  "permitted_axioms": [
+    "propext",
+    "Quot.sound",
+    "Classical.choice"
+  ]
+}

@@ -1,0 +1,12 @@
+{
+  "challenge_module": "Challenges.CongruencySubmodular.IntegerPotentials",
+  "solution_module": "GroupOptimization.CongruencySubmodular.IntegerPotentials",
+  "theorem_names": [
+    "GroupOptimization.CongruencySubmodular.integerPotentials"
+  ],
+  "permitted_axioms": [
+    "propext",
+    "Quot.sound",
+    "Classical.choice"
+  ]
+}

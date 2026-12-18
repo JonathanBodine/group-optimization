@@ -1,0 +1,12 @@
+{
+  "challenge_module": "Challenges.GroupConstrainedIP.Lemmas.SplittingAndOptimization",
+  "solution_module": "GroupOptimization.GroupConstrainedIP.Lemmas.SplittingAndOptimization",
+  "theorem_names": [
+    "GroupOptimization.GroupConstrainedIP.splittingAndInterpolation"
+  ],
+  "permitted_axioms": [
+    "propext",
+    "Quot.sound",
+    "Classical.choice"
+  ]
+}

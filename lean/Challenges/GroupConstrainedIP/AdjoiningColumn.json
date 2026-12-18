@@ -1,0 +1,12 @@
+{
+  "challenge_module": "Challenges.GroupConstrainedIP.AdjoiningColumn",
+  "solution_module": "GroupOptimization.GroupConstrainedIP.AdjoiningColumn",
+  "theorem_names": [
+    "GroupOptimization.GroupConstrainedIP.adjoiningColumn"
+  ],
+  "permitted_axioms": [
+    "propext",
+    "Quot.sound",
+    "Classical.choice"
+  ]
+}

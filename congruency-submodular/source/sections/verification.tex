@@ -1,0 +1,43 @@
+\section{Formal verification}\label{sec:verification}
+
+\Cref{tab:lean} lists, for each theorem, proposition, and corollary, the Lean~4 declaration that
+states it and the file containing the statement. The declarations are in the namespace
+\[
+  \texttt{GroupOptimization.CongruencySubmodular},
+\]
+and the files are in the folder
+\texttt{lean/Challenges/CongruencySubmodular/} of \url{https://github.com/JonathanBodine/group-optimization}. The file \texttt{STATEMENTS.md} in this folder gives the Lean declaration of every numbered statement of this paper, and the lemmas and claims are stated in its subfolder \texttt{Lemmas/}. All of these statements are verified in Lean.
+
+\begin{table}[!htb]
+\caption{Results and their Lean statements.}\label{tab:lean}
+\medskip
+
+\centering\small
+\begin{tabular}{@{}l@{\hspace{1.5em}}l@{\hspace{1em}}l@{}}
+\toprule
+Result & Declaration & Statement file\\
+\midrule
+\multicolumn{3}{@{}l}{\emph{Theorems}}\\
+\ref{thm:main} & \texttt{minimization} & \texttt{Minimization.lean}\\
+\ref{thm:positive} & \texttt{positiveTransversal} & \texttt{PositiveTransversal.lean}\\
+\ref{thm:local} & \texttt{transversalWithTables} & \texttt{TransversalWithTables.lean}\\
+\ref{thm:localopt} & \texttt{minimizationWithTables} & \texttt{MinimizationWithTables.lean}\\
+\addlinespace
+\multicolumn{3}{@{}l}{\emph{Propositions}}\\
+\ref{prop:pgroups} & \texttt{primePower} & \texttt{PrimePower.lean}\\
+\ref{prop:heights} & \texttt{integerPotentials} & \texttt{IntegerPotentials.lean}\\
+\ref{prop:six} & \texttt{wittDesign} & \texttt{WittDesign.lean}\\
+\ref{prop:sixcut} & \texttt{undirectedCuts} & \texttt{UndirectedCuts.lean}\\
+\ref{cor:localp} & \texttt{primeTableDepth} & \texttt{PrimeTableDepth.lean}\\
+\ref{prop:chains} & \texttt{latticeHomomorphisms} & \texttt{LatticeHomomorphisms.lean}\\
+\ref{prop:localflow} & \texttt{nonadditiveTable} & \texttt{NonadditiveTable.lean}\\
+\ref{prop:lifts} & \texttt{monomialFamilies} & \texttt{MonomialFamilies.lean}\\
+\addlinespace
+\multicolumn{3}{@{}l}{\emph{Corollaries}}\\
+\ref{cor:cuts} & \texttt{cuts} & \texttt{Cuts.lean}\\
+\ref{cor:weighted} & \texttt{congruencesWithIntegerCoefficients} & \texttt{CongruencesWithIntegerCoefficients.lean}\\
+\ref{cor:matching} & \texttt{threePairs} & \texttt{ThreePairs.lean}\\
+\bottomrule
+\end{tabular}
+\end{table}
+\FloatBarrier

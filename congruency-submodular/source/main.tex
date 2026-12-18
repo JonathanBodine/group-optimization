@@ -1,0 +1,72 @@
+\documentclass[11pt]{article}
+\usepackage[backend=biber,bibencoding=utf8,texencoding=ascii,style=alphabetic,sorting=nyt,maxbibnames=99,
+  maxalphanames=4,minalphanames=3,doi=false,url=false,eprint=false,isbn=false]{biblatex}
+\DeclareLabelalphaTemplate{%
+  \labelelement{%
+    \field[final]{shorthand}
+    \field[strwidth=3,strside=left,ifnames=1]{labelname}
+    \field[strwidth=1,strside=left]{labelname}}
+  \labelelement{\field{year}}}
+\renewcommand*{\bibfont}{\small\raggedright}
+\addbibresource{references.bib}
+\input{preamble}
+\usepackage{flafter}
+\renewcommand{\shorttitle}{Submodular minimization under congruence constraints}
+\hypersetup{pdftitle={Submodular Minimization under Congruence Constraints for Every Fixed Modulus}}
+\newcommand{\cL}{\mathcal L}
+\newcommand{\cD}{\mathcal D}
+\newcommand{\cP}{\mathcal P}
+\newcommand{\cR}{\mathcal R}
+\newcommand{\ind}{\mathbf 1}
+\newcommand{\pin}[2]{\cL[#1,#2]}
+\DeclareMathOperator{\stab}{Stab}
+\newcommand{\En}{\operatorname{Enum}}
+\title{Submodular Minimization under\\Congruence Constraints for Every Fixed Modulus}
+\author{%
+\begin{tabular}[t]{c}Jonathan Bodine\\ \normalsize\texttt{jonathan.m.bodine@berkeley.edu}\end{tabular}
+  \qquad
+  \begin{tabular}[t]{c}Phillip Kerger\\ \normalsize\texttt{kerger@berkeley.edu}\end{tabular}
+  \\[0.8em]
+  \normalsize Department of Industrial Engineering and Operations Research\\
+  \normalsize University of California, Berkeley}
+\hypersetup{pdfauthor={Jonathan Bodine, Phillip Kerger}}
+\begin{document}
+\maketitle
+\vspace{-.75em}
+\begin{abstract}
+Submodular function minimization is solvable in strongly polynomial time, but imposing an additional cardinality constraint already makes the problem NP-hard. A natural question is whether the problem remains polynomial-time solvable when the cardinality of the minimizing set is prescribed modulo a fixed integer \(m\). Nägele, Sudakov, and Zenklusen gave a strongly polynomial algorithm for this problem when \(m\) is a prime power and left open the case of moduli with several distinct prime factors.
+
+In this paper, we resolve this question by giving a deterministic strongly polynomial algorithm for submodular minimization under a cardinality congruence for every fixed modulus. More generally, our algorithm handles any fixed number of simultaneous linear congruences with arbitrary integer coefficients and arbitrary fixed moduli. The submodular function is given by a value oracle on an explicitly represented ring family, that is, a family of sets closed under union and intersection.
+
+We establish a stronger result that allows the congruence constraints to be specified after the submodular minimization problems have been solved. Given a submodular function on a ground set of \(n\) elements and a fixed finite abelian group \(G\) of order \(m\), we construct a list of \(n^{O(m)}\) sets with the following property: For every assignment of group elements to the ground set and every attainable prescribed sum, the list contains a minimum-value set whose elements have that sum.
+
+As applications, we obtain deterministic strongly polynomial algorithms for minimum cuts and maximum-weight closures in directed graphs subject to congruence constraints on the total weight of the vertices on the selected side of the cut or in the closure.
+\titlekeywords{submodular minimization, congruence constraints,
+finite abelian groups, strongly polynomial algorithms, transversals,
+ring families}{90C27 (primary); 68Q25, 05D15, 11B75 (secondary)}
+\end{abstract}
+
+\input{sections/introduction}
+\input{sections/algorithm}
+\input{sections/transversal}
+\input{sections/obstructions}
+\input{sections/applications}
+\input{sections/tables}
+\appendix
+\input{sections/depth}
+\input{sections/heights}
+\input{sections/localproof}
+\input{sections/implementation}
+\input{sections/lifts}
+\input{sections/verification}
+
+\section*{Use of AI}
+The results and proofs in this paper were derived with the help of AI agents, which also assisted in drafting the manuscript.
+The authors directed the work and take full responsibility for its content and all statements therein. All numbered results are formally verified
+in Lean 4; see \url{https://github.com/JonathanBodine/group-optimization}.
+
+\begingroup
+\small\raggedright
+\printbibliography
+\endgroup
+\end{document}

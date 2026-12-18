@@ -1,0 +1,175 @@
+\section{Regular row matroids after deletions of bounded rank}\label{sec:regular}
+
+This section proves \cref{thm:regform,thm:regular}; \cref{sec:near} reuses \cref{thm:regform} and the lemmas of this section.
+As in the strictly modular case we work in coordinates $z=Bx$
+of a row basis. On a regular row submatrix we keep the unit entries of $AB^{-1}$
+as a TU matrix $T_0$, with zero rows elsewhere. The rows of a row basis of
+$E=AB^{-1}-T_0$ are bounded on circuits, and their enumerated values determine $Ez$.
+
+\subsection{Testing regularity by diagonal scaling}
+
+For a matrix $M$, its \emph{support graph} has one vertex for each
+row and each column, with an edge $ij$ whenever $M_{ij}\ne0$.
+
+\statementspace[4]
+\begin{lemma}[Scaling test]\label{lem:scales}
+Let $C$ be a rational matrix of full column rank. Choose
+any row basis $B$ and put $M=CB^{-1}$. The row matroid of $C$
+is regular if and only if the sign pattern $T_{ij}=\operatorname{sign}M_{ij}$ is TU and,
+for some positive $u_i,t_j$,
+\begin{equation}\label{eq:scales}
+       M_{ij}=(u_i/t_j)T_{ij}.
+\end{equation}
+One can test these conditions and find the scales in strongly
+polynomial time.
+\end{lemma}
+
+The existence of the scales reflects the theorem of Brylawski and Lucas~\cite{BL} that any two representations of a binary matroid over the same field are projectively equivalent (see also \cite[Proposition~6.6.5]{Oxley}). We give a direct proof that also computes the scales.
+
+To see where the scales come from, normalize a TU representation
+on the same basis. Each induced cycle of the support graph
+gives a square submatrix with just two nonzero determinant terms.
+These cancel by total unimodularity, and the row matroid forces
+the same cancellation in $M$. Thus the magnitudes on alternate
+edges have equal products, allowing us to propagate the scales
+consistently. We prove this and give the test in
+\cref{app:recognition}.
+
+\subsection{The rank bound (proof of Theorem~\ref*{thm:regform})}
+
+Apply \cref{lem:scales} with $C=A$. Group rows of $M$ by equal
+scale $u_i$ and columns by equal scale $t_j$. A nonzero entry
+has magnitude one exactly when these scales agree.
+
+\begin{stepclaim}[Block structure]\label{clm:blocks}
+After permuting rows and columns, $T_0$ consists of disjoint
+rectangular blocks of $T$ and zero rows, and each basis row of $M$ lies
+in the block of the column where it has its unit entry. In particular
+$T_0$ is TU.
+\end{stepclaim}
+\begin{proof}
+The blocks are the pairs of a row class and a column class of equal
+scale. The basis row $i$ for column $j$ has $M_{ij}=1$, so $u_i=t_j$.
+\end{proof}
+
+Let $\theta_0$ be the sum over row scale classes of the ranks of
+$M-T_0$ restricted to each class. This bounds
+$\operatorname{rank}(M-T_0)$ from above. Let $K$ be the set consisting of the $n$
+basis rows of $M$ and, for each scale class, rows forming a row basis
+of that class's part of $M-T_0$. Since $M-T_0$ is zero on the basis rows,
+none of the chosen error rows is a basis row, so $|K|=n+\theta_0$. For a class with scale $u$, $M$ agrees with $T_0$ on the rows of the class and the columns of scale $u$. Deleting these columns therefore kills
+the basis rows of the class, which have their only nonzero entry
+there, and leaves the chosen error rows, which are independent. So a
+dependence among the rows of $K$ in the class has zero coefficient on
+the error rows and then on the basis rows. Hence the rows of $K$ in
+each class are independent, and this persists when rows are
+deleted.
+
+Keep the rows of $K$. By \eqref{eq:scales} the determinant magnitude of a basis of kept rows is
+proportional to the product of its scales, since every nonzero maximal minor of the TU matrix $T$ is $\pm1$.
+While more than $n$ kept rows remain, choose a kept row $e_*$ of
+least scale among those we can delete without lowering rank. Every basis of the kept rows of
+minimum determinant magnitude contains $e_*$. Suppose a basis of minimum determinant magnitude omits $e_*$, and expand $e_*$
+in it. Each row used with nonzero coefficient can be
+exchanged for $e_*$, giving another basis of the kept rows, so that row lies
+in the span of the other kept rows. It is therefore deletable and has
+scale at least $u_{e_*}$.
+At least one of these rows has larger scale, since the kept rows of a class are independent.
+Exchanging that row for $e_*$ decreases the determinant magnitude, a contradiction.
+
+Delete $e_*$. The kept rows still span, so deletion stops at a basis
+after $\theta_0$ steps, and the minimum strictly increases at each of them. Including the final basis, these $\theta_0+1$ minima are distinct
+magnitudes of nonzero maximal minors of $M$. Each maximal minor of $A$ is the corresponding
+minor of $M=AB^{-1}$ times $\det B$, so these minima times $|\det B|$ are
+distinct magnitudes of nonzero maximal minors of $A$, and $\theta_0+1\le \theta$.\qed
+
+\subsection{Optimization after row deletions (proof of Theorem~\ref*{thm:regular})}
+
+For \cref{thm:regular}, assume full column rank by
+\cref{lem:rank}. This preserves all dependencies among the
+row indices, even after deletions.
+
+\statementspace[5]
+\begin{stepclaim}[Finding a regular submatrix]\label{clm:regcore}
+Let $A\in\Q^{p\times n}$ have full column rank, and suppose that
+deleting a set of rows of rank at most $k$ leaves a regular row
+matroid. In at most $(p+1)^k$ trials we can find a full-column-rank
+row submatrix $C$ of $A$ with regular row matroid such that the
+omitted rows have rank at most $k$.
+\end{stepclaim}
+
+It suffices to guess a basis of the deleted rows, remove every
+row in its span, and restore enough independent rows to recover
+full rank. We justify this procedure in \cref{app:recognition}.
+
+\begin{lemma}[Circuits on each block]\label{lem:native}
+Let $M$ be a rational matrix with $n$ columns whose rows include
+the $n$ identity rows. Let $T_0$ be a TU matrix obtained from $M$
+by keeping rectangular blocks with pairwise disjoint row sets and
+pairwise disjoint column sets, each identity row kept with its
+column, and setting all other entries to zero. Put $E=M-T_0$.
+Then for every circuit direction $v$ of $T_0$ the vector $Mv$
+spans a circuit line of $\operatorname{col}M$. In particular
+$\norm{Ev}_\infty\le\mu(\operatorname{col}M)+1$.
+\end{lemma}
+\begin{proof}
+For each block with column set $J$ let $v_J$ agree with $v$ on $J$
+and vanish elsewhere. Since the blocks of $T_0$ have disjoint row and column sets, $T_0v$
+is the sum of the vectors $T_0v_J$ over the blocks, with disjoint
+supports, and each is nonzero when $v_J\ne0$ by the identity rows. As
+$T_0v$ spans a circuit line of $\operatorname{col}T_0$, $v$ is
+supported on one block $J$. The rows of this block vanishing on $v$ have
+rank $|J|-1$, since the rows of $T_0$ vanishing on $v$ have rank
+$n-1$ and the other blocks contribute at most $n-|J|$. Their full rows in $M$ agree on $J$ with
+these rows, so still vanish on $v$. Together with the identity
+rows outside $J$ they give $n-1$ independent vanishing rows of
+$M$, proving the first assertion.
+
+By total unimodularity $T_0v$ has entries in $\{0,\pm1\}$.
+Some identity coordinate of $Mv$ is therefore $\pm1$.
+The primitive integral generator of its line must be an
+integer multiple of $Mv$, so \cref{lem:minor} bounds
+$\norm{Mv}_\infty$ by $\mu(\operatorname{col}M)$.
+\end{proof}
+
+\begin{proof}[Proof of \cref{thm:regular}]
+Find $C$ by \cref{clm:regcore}. Choose any row basis $B$ of $C$ and put $M=AB^{-1}$.
+Form $T_0$ on $C$ as in \cref{thm:regform} and give it zero
+rows elsewhere; by \cref{clm:blocks} it consists of
+disjoint rectangular blocks, each identity row kept with its column.
+The maximal minors of $C$ are maximal minors of $A$, so their nonzero
+magnitudes take at most $\Delta$ values. By \cref{thm:regform} for $C$,
+and since the rows left out of $C$ have rank at most $k$, we have
+\[
+          M=T_0+E,\qquad \operatorname{rank}E\le\Delta-1+k .
+\]
+
+With $z=Bx$, use \cref{lem:lattice} to impose the label
+$\psi(z)=\hat r$ and \cref{lem:readbox} to restrict $z$ to a box
+of polynomial width, stopping if either reports infeasibility. Put $d=|\det B|$, a maximal minor of $A$, so $d\le\Delta$. Row replacement shows
+that $dM$ is integral with entries of magnitude at most $\Delta$.
+Every entry of $E$ is an entry of $M$ or zero, so $dE$ is integral
+with entries of magnitude at most $\Delta$ as well.
+
+Let $E'$ be a row basis of $dE$ chosen among its rows. It has at most $\Delta-1+k$ rows, and $E'z$ determines $Ez$ linearly.
+Enumerate integral values $\tau$ of $E'z$ using the row ranges
+on the box. These have polynomial width. For each tuple compute the implied $e=Ez$
+and minimize the working objective at $B^{-1}z$ over the box subject to
+\[
+     T_0z\le\lfloor b-e\rfloor,\qquad E'z=\tau,\qquad
+     z\in\Z^n,\qquad \psi(z)=\hat r .
+\]
+
+Since $\mu(\operatorname{col}M)=\mu(\operatorname{col}A)\le\Delta$,
+each row of $E'$ takes values of magnitude at most $d(\Delta+1)\le\Delta(\Delta+1)$ on
+circuit directions of $T_0$ by \cref{lem:native}.
+Use \cref{cor:readings}, intersecting the upper bounds on the identity rows of $T_0$ with the box.
+
+The equations enforce the guessed correction exactly, so applying
+$B^{-1}$ recovers a feasible solution of the original system.
+Since every feasible point in the box occurs in a trial, we
+return a best successful trial together with any saved improving
+direction, or report infeasibility if all fail.
+The remaining linear solves, interval calculations, and rounding
+of rational bounds have polynomial bit length by \cref{sec:foundation}.
+\end{proof}

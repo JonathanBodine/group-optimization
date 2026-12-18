@@ -1,0 +1,236 @@
+\section{Signed decomposition (proof of Theorem~\ref*{thm:tree})}\label{app:stars}
+
+We turn the tree of \cref{lem:binarytree} into the signed
+decomposition required in \cref{sec:assembly}. We first realize
+the individual pieces, keeping the binary kernel unchanged.
+This allows us to choose the signs of the original columns
+in a single step at the end.
+
+\subsection{Realizing each piece}\label{sec:paths}
+
+Consider a final piece of the binary tree. A one-element piece already has the required small rank. Every larger piece is
+connected and has neither loops nor coloops. Simplify it by
+retaining one column per parallel class, that is, per class
+of equal binary columns. A partition of this
+\emph{simplification} expands to the full piece with both
+ranks and the connectivity unchanged. In particular the
+simplification is connected.
+
+If there are fewer than four representatives, the simple
+matroid is graphic. Otherwise it is $3$-connected: the representatives are distinct
+nonzero columns, so a side with at least two of them has rank at
+least two, and by the stages $k=0,1$ of separation no partition
+with both ranks at least two has connectivity at most one.
+Also, no partition with both ranks at least three has
+connectivity two. Otherwise the move in the proof of \cref{lem:cutsearch}, which keeps both ranks and the connectivity, would give such a partition keeping every marked triangle intact, and the last stage would have separated along it.
+
+\paragraph{Applying Seymour's theorem.}
+Our matrices are TU, hence represent regular matroids by a theorem of Tutte
+(see \cite[p.~306]{Seymour}). By Seymour's results \cite[(14.2), (7.4), (9.2), and (2.10), as combined in the proof of (14.3)]{Seymour},
+a $3$-connected regular matroid is graphic, cographic, $R_{10}$,
+or has a partition of connectivity two with at least four
+elements per side. Four distinct nonzero binary columns have
+rank at least three, so the last case is excluded.
+The matroid $R_{10}$ has rank five and no triangle, since
+its columns can be taken as all weight-three vectors of
+$\F_2^5$ \cite[p.~328]{Seymour}. Restoring parallel
+copies cannot create a triangle there, so the TU representation
+from \cref{app:tree} suffices for this case.
+
+\subsubsection{Finding the local graphs}
+
+\begin{lemma}[Graph realization]\label{lem:paths}
+Given an edge set and a list of subsets, one can construct
+in polynomial time a tree on this edge set in which every
+listed subset is a path, or certify nonexistence.
+\end{lemma}
+\begin{proof}
+Apply the graph-realization algorithm of Bixby and Wagner
+\cite[Section~6, algorithm GRAPH]{BW} to the matrix whose columns are
+the incidence vectors of the specified paths. See also Tutte
+\cite[Section~11]{Tutte}. Empty paths may be discarded and
+unused edges attached as leaves. Apply GRAPH separately in each
+component of the bipartite support graph. A realizing tree for all subsets gives one for each component, by contracting the edges outside that component. By traversing the
+component, order the subsets so each after the first meets the
+preceding union, as GRAPH requires. GRAPH also requires a singleton
+first, so we start the list with a one-edge subset of the first subset; this adds no condition, since a single edge is a path in every tree. Join the resulting trees at
+one common vertex.
+\end{proof}
+
+Normalize a column basis of the simplification to get
+$[I\ D]$. In a graphic representation the basis is a spanning
+tree of a connected realizing graph, and the support of each
+column of $D$ gives the path between the ends of a chord.
+Conversely use \cref{lem:paths} and insert one chord per
+column to obtain such a graph. For the cographic test apply
+the same procedure to a binary dual $[D^\top\ I]$.
+Thus the original binary dependences are tensions in the graph,
+since they form the orthogonal complement of the circulations.
+Test for a graphic representation first, restoring parallel
+copies by parallel edges on success. If both tests
+fail, use the bounded-rank case above.
+
+\subsubsection{Realizing all marker triples as stars}
+
+Suppose the graphic test failed and the cographic test produced
+a graph $K$ for the simplification. Each marked triangle uses
+three different parallel classes, so it gives a minimal three-edge
+cut of $K$, called a \emph{bond}.
+
+\begin{stepclaim}[Marked bonds]\label{claim:markedbond}
+Every marked bond in $K$ consists of the three edges incident
+with a single vertex.
+\end{stepclaim}
+\begin{proof}
+Since the graphic test failed, the simplification has at least four
+elements and is $3$-connected. Its matroid is dual to the graphic
+matroid of $K$, which is therefore also $3$-connected.
+Hence $K$ is simple with minimum degree at least three, as a loop, a
+parallel pair, or a vertex of degree at most two would give a circuit
+or cocircuit with at most two elements.
+
+Suppose both shores contain at least two vertices.
+Let $A$ be either shore, with $t$ distinct cut endpoints and
+internal edge set $E_A$. Since $K$ is simple, $|A|=2$ would give $|E_A|\le1$, so
+$2|E_A|\ge3|A|-3$ forces $|A|\ge3$ and hence $|E_A|\ge|A|\ge3$.
+Both shores are connected by minimality of the cut. Hence
+$E_A$ has graphic rank $|A|-1$ and its complement has graphic
+rank $|V(K)\setminus A|+t-1$. Thus $\operatorname{conn}(E_A)=t-1$, and since
+both sides have at least three edges, $t=3$ by $3$-connectivity.
+The cographic rank of $E_A$ is therefore $|E_A|-|A|+3\ge3$. The
+internal edges of the other shore lie in $E(K)\setminus E_A$ and
+satisfy the same bound, so the complement also has cographic rank at
+least three.
+This contradicts the absence of a separation of connectivity $2$ and both ranks at least three.
+\end{proof}
+
+The stars from \cref{claim:markedbond} need not yet be distinct.
+We need disjoint triples when we restore the parallel copies.
+
+\begin{stepclaim}[Restoring parallel copies]\label{claim:restorecopies}
+We can realize all marker triples in the prescribed graph forms
+while preserving the binary projection and surjectivity of
+\cref{lem:binarytree}. We add at most one graphic node per
+center of a marked star in $K$.
+\end{stepclaim}
+\begin{proof}
+A marker triple is \emph{centered} at a vertex $z$ of $K$ if its
+three parallel classes form the star at $z$.
+For each vertex $z$ at which a marker triple is centered, introduce a graphic node on three vertices, and fix a bijection
+between its three vertex pairs and the three edges of the star at $z$.
+Give each vertex pair one edge per triple centered at $z$ and one
+fresh edge. Each triple centered at $z$ takes from each pair the edge standing for its copy of the corresponding edge of the star, forming a triangle, and the three
+fresh edges form a fresh triple that joins this node to the
+cographic piece.
+In $K$ subdivide each edge into its still unplaced copies and
+one fresh segment at each end that is a center. The three fresh segments at a center $z$ are the second copy of the fresh
+triple of $z$. Different triples use disjoint copies. A path that lost a copy has a fresh segment at the center of the triple that took it, so every path is nonempty.
+Each fresh star has distinct neighbors since $K$ is simple.
+The star at its center was a bond of $K$, so its opposite shore
+was connected, and subdividing edges keeps it connected. Hence a
+tension supported on the fresh star is equal on its three arcs
+oriented inward, that is, a multiple of the all-ones vector. The star admits all
+assignments by choosing the neighboring potentials. Over $\F_2$, in a
+triangle node each triple extends by repeating its values on a second
+triple, setting all others to zero.
+
+Parallel columns are equal over $\F_2$, so originally the sum of the copies of each edge must be its binary
+potential difference. Write $\sigma_p$ for the sum of the old values of the copies
+placed on pair $p$ of the node at $z$, and give the fresh edge on
+pair $p$ the value $\sigma_p$. Every path in the subdivided $K$ then
+carries the old class sum, so every old assignment extends.
+Conversely, the vertex equations of the node at $z$ force
+$\sigma_p+f_p$, the sum of all values on pair $p$ including the
+fresh edge value $f_p$, to take one value $c_z\in\F_2$ for
+$p=1,2,3$. Replacing $\phi(z)$ by $\phi(z)+c_z$ at every center $z$,
+also when both ends of an edge are centers, restores every
+old class sum. Hence the projection is unchanged and all
+earlier marker sets retain surjectivity. We add six element
+occurrences per center $z$.
+\end{proof}
+
+\subsection{Recovering the signs on the original columns}
+
+The remaining step relies on uniqueness of a TU signing up to
+row and column signs. We record the form needed here.
+
+\begin{stepclaim}[Signing two representations]\label{claim:sign}
+If two TU matrices on the same columns have the same kernel
+modulo two, one can sign the columns of the first in polynomial
+time so that their real and integer kernels agree.
+\end{stepclaim}
+\begin{proof}
+Call the matrices $\tilde T,T$. Normalize $\tilde T,T$ on the same column
+basis after deleting redundant rows. This is possible because
+independence is unchanged modulo two for a TU matrix. Their
+nonbasis blocks are TU and have identical supports since the
+binary kernel determines every nonbasis column in these coordinates.
+On each chordless cycle of the common bipartite support graph,
+the corresponding determinant has just two terms. These must
+cancel in both matrices, so the product of entrywise sign ratios
+around the cycle is one. Splitting at chords extends this to all
+cycles. Propagating signs on a spanning forest therefore gives
+row and column sign changes taking one normalized matrix to the
+other, signing basis columns to restore the identity. The row
+operations leave the kernel unchanged.
+\end{proof}
+
+\begin{proof}[Proof of \cref{thm:tree}]
+Apply \cref{lem:binarytree} and the construction of \cref{sec:paths}.
+The number of marker triples is linear in $N$, so
+\cref{claim:restorecopies} preserves the linear size bound.
+Choose a common order on the two copies of each triple. Orient
+each marked triangle cyclically in that order, each marked
+star inward, and all other edges arbitrarily. Disjointness
+makes these choices compatible. Use the local TU systems before
+replacing marker sets by traces. The orientations give the dependence
+$(1,1,1)$ on each triple.
+
+Match traces and apply \cref{lem:joint} to the projection onto the
+original coordinates, obtaining a TU
+matrix $\tilde T$ with this projected kernel.
+
+After shifting one copy of each triple by an integral multiple of $(1,1,1)$ to equal the other,
+reducing modulo two sends matched integral solutions to matched
+binary solutions. Conversely, given a matched binary solution, go
+from the root down. At each node, extending unit assignments on the parent's marker set to
+binary kernel vectors by surjectivity shows that the remaining columns span
+modulo two, so after deleting redundant rows they contain a unimodular basis.
+Give the parent's marker set the parent's integer values and the
+other nonbasis bits arbitrary integer lifts of their bits. The
+basis values are then integral with the right parities. So
+$\ker_{\Z} \tilde T$ reduces onto $\ker_{\F_2} T$ by \cref{lem:binarytree}.
+Since $\tilde T$ is TU, $\ker_{\Z} \tilde T$ also reduces onto $\ker_{\F_2} \tilde T$,
+hence $\ker_{\F_2} \tilde T=\ker_{\F_2} T$.
+
+Apply \cref{claim:sign} to $\tilde T,T$.
+Implement the column sign changes at their nodes by reversing
+original edges or negating original columns. This leaves every
+marker set unchanged. It makes the projected kernel exactly
+$\ker T$ over the integers and reals. All graph constructions,
+basis changes, and sign computations use polynomially many bit
+operations.
+\end{proof}
+
+\subsection{Testing total unimodularity}
+
+\begin{corollary}[Testing total unimodularity]\label{cor:tutest}
+Total unimodularity of an explicit integral matrix can be
+tested in deterministic strongly polynomial time.
+\end{corollary}
+\begin{proof}
+For a matrix $A$ with $p$ rows, accept an empty rectangle
+and reject entries outside $\{0,\pm1\}$. Run the construction
+on $[I_p\ A]$. Reject if it fails, exceeds the polynomial
+bounds for TU inputs, or forms a TU representation or normalized matrix with an
+entry outside $\{0,\pm1\}$. Check the local graph
+descriptions and marker set conditions. For a bounded-rank node check that the rank is at
+most five and test all square minors up to that order. Check by elimination that the
+matched real kernel projects onto exactly the input kernel.
+Every TU input passes these tests.
+
+Conversely the checked real projection is
+$\{(-Ax,x):x\in\R^N\}$, where $N$ is the number of columns of $A$.
+Apply \cref{lem:joint} to this projection with the last $N$ coordinates as $J$.
+Then $P=-A$, proving that $A$ is TU.
+\end{proof}

@@ -1,0 +1,520 @@
+\section{Introduction}\label{sec:intro}
+
+Integer programs
+\[
+                   \min\{c^\top x:Ax\le b,\ x\in\Z^n\}
+\]
+whose constraint matrix $A$ is \emph{totally unimodular} (TU), meaning that
+every square submatrix has determinant $0$ or $\pm1$, have integral feasible regions for every integral $b$ by the Hoffman--Kruskal theorem~\cite{HK}. Thus they can be solved efficiently
+by linear programming (LP) for any rational objective $c$. This applies,
+for instance, to minimum-cost flows and bipartite matching.
+A long-standing question asks how far we can relax the restriction
+on the determinants while retaining polynomial-time solvability.
+
+More precisely, let $A$ be an integral matrix with $n$ columns and full column
+rank, and call the determinant of any $n\times n$ submatrix of $A$ a \emph{maximal minor}. Write $\Delta(A)$ for the largest absolute value of a maximal minor of $A$. Shevchenko~\cite[pp.~91, 96]{Shevchenko} conjectured that for every fixed bound on $\Delta(A)$, one can decide in polynomial time whether $Ax\le b$ has an integer solution, and similarly the conjecture for linear optimization asserts that under the same hypothesis one can also minimize $c^\top x$ over the integer solutions in polynomial time~\cite[Conjecture~1]{NNSZ}.
+For $\Delta(A)\le 2$, Veselov and Chirkov~\cite{VC} gave a polynomial-time algorithm for feasibility, and Artmann,
+Weismantel, and Zenklusen \cite{AWZ} gave a strongly polynomial
+optimization algorithm for this bimodular case (see also Artmann
+\cite[Definition~1.3 and Theorem~2.1]{Artmann}).
+For arbitrary fixed $\Delta$, Artmann et al.~\cite{AEGOVW} gave a polynomial-time algorithm for the nondegenerate case, in which every maximal minor has absolute value between $1$ and $\Delta$.
+
+Consider the following closely related problem that relaxes the TU assumption. Suppose we wish to find a
+minimum-cost perfect matching in a bipartite graph in which
+some edges are marked as red, and we constrain the number of red edges
+modulo a fixed positive integer $m$. This amounts to adding
+a single congruence to the TU system induced by the matching problem. More generally, given a TU matrix $T$, we would
+like to solve
+\[
+   \min\{c^\top x:Tx\le b,\ a^\top x\equiv r\pmod m,\ x\in\Z^n\}
+\]
+for integral $a,b$, rational $c$, and a residue $r$. This is the
+congruency-constrained TU problem studied by N\"agele, Santiago,
+and Zenklusen \cite{NSZ}.
+
+To see the connection with determinants, suppose that $A$ has
+full column rank and all its nonzero $n$ by $n$ minors have the
+same magnitude $\Delta$. Such a matrix is called
+\emph{strictly $\Delta$-modular}. Choose $n$ independent rows
+of $A$ to form $B$.
+The substitution $z=Bx$ transforms the inequalities into
+$AB^{-1}z\le b$. Adjoining unit rows of $BB^{-1}=I_n$ shows that every nonzero square minor of $AB^{-1}$ is, up to sign, an $n$ by $n$ minor of $A$ divided by $\det B$, hence $\pm1$, so $AB^{-1}$ is TU. To recover
+an integral $x$, it remains to impose
+\[
+                        z\in B\Z^n .
+\]
+For integral $z$ this means that its image in the finite abelian
+group $\Z^n/B\Z^n$ of order $|\det B|=\Delta$ is zero. Encoding integrality by a finite group in this way goes back to Gomory's work on group relaxations~\cite{Gomory}. For instance,
+$B=\operatorname{diag}(1,4)$ imposes one congruence modulo four,
+whereas $B=\operatorname{diag}(2,2)$ imposes two parity
+conditions. Strictly $\Delta$-modular integer programming
+becomes TU optimization with a constraint in a group of order
+$\Delta$ \cite[Lemmas~3 and~8]{NNSZ}: each variable receives a label in the group, and the
+sum of the labels weighted by the variables is prescribed.
+
+Seymour's decomposition theorem \cite{Seymour} builds every
+regular matroid from graphic and cographic matroids and one
+exceptional matroid of rank five by $1$-, $2$-, and $3$-sums. The bimodular algorithm~\cite{AWZ} and the subsequent algorithms for congruency-constrained TU systems~\cite{NSZ,NNSZ} all use this decomposition. Network matrices, which represent graphic matroids, result in
+flow problems, whereas their transposes, which represent cographic matroids, give
+potential problems, in which each vertex receives an integer potential and each arc pays a cost depending on the difference of the potentials at its ends.
+
+The \emph{Exact Matching} problem of Papadimitriou and Yannakakis~\cite{PY} asks whether a perfect matching with exactly $k$ red edges exists. Trying each $k$ in the prescribed residue class with the randomized algorithm of Mulmuley, Vazirani, and Vazirani~\cite[Theorem~4]{MVV} gives a randomized feasibility test for our matching problem.
+
+Jia, Svensson, and Yuan \cite[Theorem~1.2]{JSY} show that the convex hull of bipartite
+perfect matchings with an odd number of red edges can have exponential extension
+complexity. N\"agele, N\"obel, and Zenklusen \cite[Theorem~1]{NNZ} show that, in the
+original variables, exponentially many facets can require coefficients growing with the
+graph size in an integral description.
+In general graphs on $n$ vertices,
+Goel \cite[Theorem~A]{Goel26}, building on recent lower bounds for the
+permanent, gives a deterministic $2^{n^{o(1)}}$-time algorithm that finds a perfect matching with a
+prescribed label sum in any finite abelian group of order at most
+$n^{C}$, for a fixed $C$.
+
+For fixed $\Delta$, Paat, Walsh, and Xu~\cite[Theorem~1]{PWX} give compact extended formulations for integer hulls of translated cones defined by strictly $\Delta$-modular matrices with cographic row matroids. Bhardwaj~\cite[Theorems~1 and~2]{Bhardwaj} improves their size bound using a formulation for group-constrained circulations without arc capacities. Our flow algorithm also handles capacitated networks.
+
+Several results for matrices with bounded minors of all orders
+use additional assumptions on the rows or columns. Aprile et al.~\cite[Theorem~1]{Aprile} assume that the deletion of boundedly many rows and columns
+leaves the transpose of a network matrix. Fiorini, Joret, Weltge, and
+Yuditsky \cite[Theorem~1]{FJWY} assume at most two nonzeros per
+row or per column. Kober \cite[Problem~2 and Theorem~4]{Kober}
+allows two nonzeros per row after a bounded number of row and
+column deletions, and the remaining matrix need not be TU.
+
+\subsection{Our contributions}\label{sec:introip}
+
+We give a deterministic strongly polynomial algorithm for
+TU optimization with any fixed number of linear congruences
+of arbitrary fixed moduli (\cref{thm:tu}). In particular, this
+resolves Conjecture~2 of N\"agele, N\"obel, Santiago, and Zenklusen
+\cite{NNSZ}, the strictly $\Delta$-modular case of their Conjecture~1, for every fixed $\Delta$ (\cref{thm:strict}).
+
+We state our main result using their group formulation. For a finite abelian group $G$, written additively,
+give each variable a label $\gamma_j\in G$ and prescribe the
+total label $\gamma^\top x=\sum_j x_j\gamma_j$. A system of
+congruences with moduli $m_1,\ldots,m_k$ corresponds to
+$G=\prod_{i=1}^k\Z/m_i\Z$, with the coefficients of variable
+$x_j$ giving the coordinates of $\gamma_j$. In the matching problem
+above, each red edge receives label one in $\Z/m\Z$ and every other
+edge label zero.
+
+\statementspace
+\begin{theorem}[TU optimization with a label constraint]\label{thm:tu}
+Fix a finite abelian group $G$. Let $T\in\Z^{p\times N}$ be TU,
+$b\in\Z^p$, $c\in\Q^N$, $\gamma\in G^N$, $r\in G$, and let
+$\ell,u$ be integral bounds with infinite ends allowed. There is
+a deterministic strongly polynomial algorithm for
+\begin{equation}\label{eq:tu}
+  \min\{c^\top x: Tx=b,\ \ell\le x\le u,\ x\in\Z^N,\
+                                   \gamma^\top x=r\}.
+\end{equation}
+The algorithm reports infeasibility, or returns a minimizer if the
+minimum is finite. In the unbounded case it returns a feasible
+point $x$ and an integral \emph{improving direction} $d$ of label zero: $c^\top d<0$, $\gamma^\top d=0$, and $x+td$ is feasible for
+every integer $t\ge0$.
+\end{theorem}
+
+Inequalities can be included by giving slack variables label zero (\cref{cor:ineq}).
+Strongly polynomial means that, for fixed $G$, the computation cost is polynomial in the dimensions of
+the system, whatever the encoding size of the numbers. Division with remainder costs one operation (\cref{sec:verification}). Every
+number that arises has encoding size polynomial in the dimensions
+and the largest encoding size of an input number. For \cref{thm:tu} the
+degrees of these polynomials are computable functions of $|G|$.
+
+With the red-edge labels above, \cref{thm:tu} gives a deterministic
+matching algorithm for every fixed $m$ (\cref{cor:gra:flows}), with a
+prescribed residue and any linear cost. For every fixed
+modulus, this answers a question
+of N\"obel \cite[Problem~6]{Cargese24}, who asked for a deterministic test of whether a bipartite
+graph has a perfect matching whose number of red edges is divisible by
+a given modulus.
+
+\paragraph{Additional equations.}
+To impose an exact equation alongside the label constraint, we bound
+how much its linear form can change along one circuit of $\ker T$, a primitive integral vector in $\ker T$ of
+inclusion-minimal nonempty support (\cref{sec:foundation}).
+For bipartite perfect matching, $T$ is the vertex-edge incidence
+matrix, and a circuit of $\ker T$ adds and subtracts one alternately
+along a cycle.
+
+\statementspace
+\begin{corollary}[Additional constraints bounded on circuits]\label{cor:activity}
+Fix nonnegative integers $k,\beta$ and a finite abelian group $G$.
+The conclusion of \cref{thm:tu} continues to hold with up to
+$k$ additional constraints $\ell_i'\le w_i x\le u_i'$ with integral rows $w_i$ and integral bounds, infinite ends allowed,
+including equalities, provided
+\[
+                  |w_i f|\le \beta
+          \qquad\text{for every circuit }f\text{ of }\ker T
+                 \text{ and every }i .
+\]
+\end{corollary}
+
+Thus we may prescribe the exact red-edge count if the two
+alternating edge sets of each cycle differ by at most $\beta$ in
+their numbers of red edges.
+
+Aprile et al.~\cite[Problem~1]{Aprile} formulated the case of additional equalities without a label constraint. They proved proximity bounds for general TU matrices and gave a strongly polynomial algorithm for the cographic case. \Cref{cor:activity} solves their problem for every TU matrix and allows a simultaneous label constraint.
+
+\paragraph{A structural result for directed graphs.}
+Fix a perfect matching. Orient every unmatched edge from left to right
+and every matched edge from right to left, negating the labels of the
+matched edges, since an exchange removes them. This gives a directed multigraph $D$ with arc labels. Every
+other perfect matching is obtained by exchanging the edges along
+vertex-disjoint directed cycles of $D$. Its change of label is the sum
+of the arc labels on these cycles.
+
+For a finite directed multigraph $D$ with arc labels in $G$, let
+$\Sigma(D)$, the set of \emph{packing gains}, consist of the total
+labels of collections of vertex-disjoint simple directed cycles,
+including zero for the empty collection; the gain of a cycle
+is its total label. We allow loops and parallel arcs.
+The algorithm for flow problems reduces the group order with the following theorem.
+
+\begin{theorem}[Confining packing gains to a subgroup]\label{thm:subgroup}
+There is an elementary computable function $\kappa$ with the
+following property. Let $m\ge2$ be an integer, let $G$ be a finite
+abelian group with $2\le |G|\le m$, and let $D$ be a finite directed multigraph with arc labels in $G$.
+If $\Sigma(D)\ne G$, there are a proper subgroup $L<G$ and a set
+$X$ of at most $\kappa(m)$ vertices such that
+\[
+                                                            \Sigma(D-X)=L .
+\]
+\end{theorem}
+
+\Cref{thm:subgroup} constrains the gains of packings, unlike
+results on the number of cycles of a given kind, such as the
+half-integral packing of odd directed cycles of Kawarabayashi,
+Kreutzer, Kwon, and Xie \cite[Theorem~1.2]{WallOdd}.
+
+\paragraph{Integer programming with bounded subdeterminants.}
+We return to the integer program at the beginning of the paper,
+allowing a label constraint on the original variables. Thus for
+$A\in\Z^{p\times n}$, $b\in\Z^p$, $c\in\Q^n$, $\gamma\in G^n$,
+and $r\in G$ we consider
+\begin{equation}\label{eq:ip}
+       \min\{c^\top x: Ax\le b,\ x\in\Z^n,\ \gamma^\top x=r\}.
+\end{equation}
+Taking $G$ trivial gives integer programming without a label
+constraint. The
+algorithms below have the same outcomes as in \cref{thm:tu}.
+
+\begin{theorem}[Strictly $\Delta$-modular integer programming]\label{thm:strict}
+Fix a positive integer $\Delta$ and a finite abelian group $G$.
+There is a deterministic strongly polynomial algorithm for
+\eqref{eq:ip} whenever $A$ has full column rank and every
+nonzero maximal minor has magnitude $\Delta$.
+\end{theorem}
+
+Next we relax the requirement that all nonzero maximal minors
+have the same magnitude. We say that $A$ has a \emph{regular row
+matroid} if some TU matrix on the same row indices as $A$ has
+exactly the same linearly independent sets of rows over $\Q$. Strictly $\Delta$-modular matrices qualify, since for $B$ formed by $n$ independent rows,
+$A$ and $AB^{-1}$ have the same independent sets of rows and $AB^{-1}$ is TU.
+
+If $A$ has rank $s$, we call its $s$ by $s$ minors its \emph{rank-order
+minors}.
+
+\begin{theorem}[Integer programming with a regular row matroid]\label{thm:regular}
+Fix a positive integer $\Delta$, a nonnegative integer $k$, and a
+finite abelian group $G$. Let $A\in\Z^{p\times n}$ have all rank-order minors of
+magnitude at most $\Delta$. If
+deleting a set of rows of rank at most $k$ from $A$ leaves a regular
+row matroid, then \eqref{eq:ip} admits a deterministic strongly
+polynomial algorithm. Neither the deletion set nor a TU representation need be given.
+\end{theorem}
+
+The bound on the deleted rows concerns the dimension of their
+span, so their number can be arbitrarily large. The remaining
+rows may have rank less than the rank of $A$. When $A$ has full column
+rank the determinant bound is simply $\Delta(A)\le\Delta$.
+
+\paragraph{Structure of matrices with a regular row matroid.}
+For a strictly
+$\Delta$-modular matrix, every nonzero entry of $AB^{-1}$ has
+magnitude one. When the nonzero maximal minors have several
+different magnitudes, the next theorem, which underlies
+\cref{thm:regular}, keeps the entries of magnitude one and
+shows that the rest, the error, has bounded rank.
+
+\begin{theorem}[A TU matrix and an error of bounded rank]\label{thm:regform}
+Let $A\in\Z^{p\times n}$ have full column rank and a regular
+row matroid. Let $\theta$ be the number of distinct absolute values
+of its nonzero maximal minors. For any row basis $B$, that is, $n$
+linearly independent rows of $A$,
+form $T_0$ from $AB^{-1}$ by keeping the entries of magnitude
+one and setting the others to zero. Then
+\[
+           T_0\text{ is TU},\qquad
+           \operatorname{rank}(AB^{-1}-T_0)\le \theta-1 .
+\]
+\end{theorem}
+
+Thus if also $\Delta(A)\le\Delta$, then $\theta\le\Delta$, and the values
+of at most $\Delta-1$ linear forms in $z=Bx$ determine $(AB^{-1}-T_0)z$.
+
+\paragraph{Deleting rows and columns.}
+If we bound the minors of every order, we can also handle
+deleted columns. The stronger hypothesis lets us impose
+individual variable bounds, since adjoining the identity rows turns every
+minor of $A$, up to sign, into a maximal minor of $\binom IA$.
+
+\begin{corollary}[Matrices made TU by row and column deletions]\label{cor:deletions}
+Fix a positive integer $\Delta$, a nonnegative integer $k$, and
+a finite abelian group $G$. Suppose every
+square minor of $A$ has magnitude at most $\Delta$ and deleting
+at most $k$ rows and at most $k$ columns leaves a TU matrix.
+Then \eqref{eq:ip}, even with integral bounds on the variables,
+admits a deterministic strongly polynomial algorithm. The
+deleted rows and columns need not be given.
+\end{corollary}
+
+\Cref{thm:near} gives a stronger version. It bounds the ranks of the
+deleted columns and of the deleted rows on the remaining columns, and
+asks only that the remaining matrix with unit rows adjoined have a
+regular row matroid.
+\Cref{sec:affine} treats further variants. \Cref{cor:poly-columns}
+allows one deleted column with arbitrary entries if the others have
+polynomially bounded entries, and bounds only the minors of the TU part
+with any one deleted row adjoined. \Cref{thm:alphabet,thm:rankalphabet}
+restrict the minors to a small set of values.
+
+\paragraph{Dilations.}
+The $t$-fold dilation of $\{x:Ax\le b\}$ is $\{x:Ax\le tb\}$.
+For rank-order minors bounded by three, optimizing over the integer
+points of a dilation with $t\ge2$ needs none of the structural
+hypotheses on $A$ of the previous results.
+
+\begin{theorem}[Integer programming over dilations]\label{thm:dilation}
+Let $A$ be integral with all rank-order minors of magnitude
+at most three, $b$ integral, and $c$ rational. There is a
+deterministic strongly polynomial algorithm for
+\[
+               \min\{c^\top x: Ax\le tb,\ x\in\Z^n\}
+\]
+for every integer $t\ge2$, with $t$ part of the input.
+\end{theorem}
+
+\Cref{tab:integer} compares the hypotheses of the integer
+programming results.
+
+\begin{table}[b]
+\caption{Integer programming applications. The determinant and
+deletion bounds are fixed. The first
+three results allow a simultaneous constraint in any fixed finite
+abelian group.}
+\label{tab:integer}
+\medskip
+\centering\small
+\renewcommand{\arraystretch}{1.18}
+\begin{tabular}{@{}l>{\raggedright\arraybackslash}p{.22\linewidth}
+                   >{\raggedright\arraybackslash}p{.385\linewidth}l@{}}
+\toprule
+Result & Bounded minors & Further hypothesis & Proof\\
+\midrule
+\cref{thm:strict} & Maximal & Full column rank and equal magnitudes
+of nonzero maximal minors & \cref{sec:lattice}\\
+\cref{thm:regular} & Rank-order & Regular row matroid after deleting
+rows of bounded rank & \cref{sec:regular}\\
+\cref{cor:deletions} & All orders & TU after deleting boundedly
+many rows and columns & \cref{sec:near}\\
+\cref{thm:dilation} & Rank-order, at most three & Right-hand side $tb$,
+$b$ integral, $t\ge2$ integral & \cref{sec:dilation}\\
+\bottomrule
+\end{tabular}
+\end{table}
+
+\paragraph{Comparison with previous work.}
+For parity constraints ($|G|=2$) the bimodular algorithm of Artmann,
+Weismantel, and Zenklusen optimizes over a TU system
+\cite[Lemma~2.2 and Theorem~1.1]{AWZ}. For larger groups, earlier
+algorithms for a general TU system with a label constraint decide
+feasibility when at most three labels are excluded, while prescribing a single label excludes $|G|-1$ labels.
+One call of \cref{thm:tu} per permitted label gives deterministic
+optimization for every set of permitted labels. \Cref{tab:prior} compares
+our results with earlier work.
+
+\begin{table}[htbp]
+\caption{Comparison with previous results, where $G$ is a fixed finite abelian group.}\label{tab:prior}
+\medskip
+\centering\small
+\renewcommand{\arraystretch}{1.15}
+\begin{tabular}{@{}>{\raggedright\arraybackslash}p{.27\textwidth}>{\raggedright\arraybackslash}p{.36\textwidth}>{\raggedright\arraybackslash}p{.29\textwidth}@{}}
+\toprule
+Problem & Previous result & This paper (deterministic, strongly polynomial)\\
+\midrule
+TU system with a label constraint
+  & \cite[Lemma~2.2 and Theorem~1.1]{AWZ}: optimization for $|G|=2$. \cite[Theorems~1--3]{NSZ}: feasibility for one excluded residue modulo any $m$, deterministic; at most two excluded residues modulo a prime, randomized. \cite[Theorems~5 and~12]{NNSZ}: feasibility with at most three excluded labels, randomized
+  & optimization for every set of permitted labels (\cref{thm:tu})\\
+Strictly $\Delta$-modular integer programs
+ & \cite{AWZ}: optimization for full column rank and $\Delta\le2$. \cite{NSZ} for $\Delta=3$ and \cite[Theorem~4]{NNSZ} for $\Delta=4$: feasibility, randomized
+  & optimization for every fixed $\Delta$ (\cref{thm:strict})\\
+Transposes of network matrices with a label constraint
+ & \cite[Theorem~15]{NSZ}: optimization, prime-power modulus. \cite[Theorem~7]{NNSZ}: feasibility for every $G$
+  & optimization for every $G$ (\cref{thm:cographic})\\
+Network matrices with a label constraint
+ & \cite[Theorem~31]{NNSZ}: optimization with costs given in unary, randomized
+  & optimization with rational costs (\cref{thm:graphic})\\
+TU systems with a fixed number of extra equations bounded on circuits
+ & \cite{Aprile}: optimization in the cographic case without a label constraint
+ & any TU matrix, with a label constraint (\cref{cor:activity})\\
+Bounded minors of all orders and boundedly many row and column deletions
+  & \cite[Theorem~1]{Aprile}: optimization without a label constraint when the deletions leave the transpose of a network matrix
+ & after the deletions the matrix is any TU matrix, with a label constraint (\cref{cor:deletions})\\
+\bottomrule
+\end{tabular}
+\end{table}
+
+\subsection{Proof strategy and organization of the paper}\label{sec:introstrategy}
+
+Our algorithm starts with an LP optimum without the label constraint and
+uses the matroid decomposition to recover an optimum of the prescribed
+label. The first step is to bound the change needed to impose the
+label constraint, assuming it is feasible and the objective
+is bounded below. For instance, compare a minimum-cost perfect
+matching with one of minimum cost among those of the prescribed
+label. Their symmetric difference consists of alternating cycles.
+Exchanging the edges of one cycle in and out of the first matching
+gives another perfect matching, which is no cheaper since the first
+matching is optimal. Among any $|G|$ of these cycles, some nonempty subcollection
+has total label change zero, since two of the $|G|+1$ partial
+sums in $G$ coincide. Leaving these cycles out of the symmetric difference
+keeps the label and does not raise the cost. Repeating this, some
+optimum of the prescribed label differs from the first matching in at most $|G|-1$ cycles.
+
+For TU systems the same argument gives proximity (\cref{lem:local}).
+For any integral optimum $x^0$ without
+the label constraint there is an optimum $x$ with the prescribed
+label such that $x-x^0$ is a sum of at most $|G|-1$ circuits of
+$\ker T$, repetitions allowed. Each circuit is conformal to $x-x^0$: its nonzero
+entries have the signs of the corresponding entries
+of $x-x^0$. N\"agele, Santiago, and Zenklusen \cite[Theorem~5]{NSZ}
+proved the bound $\norm{x-x^0}_\infty\le|G|-1$ in the cyclic case. As observed in~\cite[Lemma~19 and the discussion before Lemma~35]{NNSZ}, the same argument applies to every finite abelian group.
+
+\Cref{thm:tree}
+turns Seymour's decomposition into a tree of systems in the original
+variables, in which neighboring nodes interact through at most three
+integer quantities, the trace of the tree edge
+(\cref{sec:bags}). For example, if a flow network is attached to the
+rest of a graph at three vertices, the trace consists of the net
+outflows at these vertices. All traces are coordinates of one joint TU system
+(\cref{lem:joint}), whose circuits have entries in $\{0,\pm1\}$, so
+each circuit changes each trace coordinate by at most one.
+Proximity therefore gives an optimum of the prescribed label whose
+trace coordinates all lie within $|G|-1$ of their values in an optimum
+without the label constraint. So we process the tree from the
+leaves, and each subtree reports a table: for each of these
+boundedly many traces and each label, the cheapest cost of the
+subtree. At a node whose system is a network matrix or its transpose,
+the problem becomes a flow or potential problem in which each child's
+table acts as a cost term on its trace. The remaining nodes have rank at
+most five and are solved by dynamic programming over their columns.
+
+Both graph algorithms use one
+property of tables, the splitting property
+(\cref{gra:splitdef}), which the tables of subtrees have by
+\cref{gra:split,claim:treeupdate}. The property says that the change
+between two entries splits into small increments. However the increments
+are grouped, applying each group separately to the first entry raises
+the cost in total by no more than the whole change does. It lets a change of flow be split into
+cycles, or a change of potentials into circuits, with the change at
+each table split along with it. Thus the exchange arguments for flows
+and potentials extend to problems with tables. \Cref{sec:assembly} combines the tree
+with the two graph algorithms; \cref{fig:plan} shows the dependencies
+of \cref{thm:tu}.
+
+For potentials (\cref{sec:cographic}), splitting a change into
+conformal circuits shows that some optimum keeps each potential within
+$|G|-1$ of its value in the optimum without the label constraint
+(\cref{lem:levels}). Encoding each potential by an initial segment of a chain of elements turns the cost without the label constraint into
+a submodular function over a ring family, a family of sets closed under
+union and intersection. Each table depends on boundedly many chains, and the prescribed
+total label includes the labels of the chosen table entries. Our
+companion paper, \emph{Submodular Minimization under Congruence
+Constraints for Every Fixed Modulus}, solves this problem
+\cite[Theorem~6.2]{Companion}, and the splitting property gives the
+condition it requires of the tables.
+
+For flows (\cref{sec:graphic}), as for matchings above, the label is
+changed by sending flow around directed cycles in the residual graph of
+an optimum without the label constraint, and by changing table labels.
+These cycles can pass through tables, can be long, and can lie anywhere
+in the graph. For a suitable cost estimate, the packing test of
+\cref{gra:toll} and \cref{thm:subgroup} give vertex lengths in which
+the cycles of an optimal change have bounded total length. They also
+give a proper subgroup $L$ of $G$ that contains the gains of all closed
+walks of length less than one in the graph of the test
+(\cref{gra:estimate}). The algorithm then cuts the graph into boundedly
+many cells and uses $L$ in its recursive calls, by induction on the
+group order (\cref{gra:cellstep}).
+
+\Cref{sec:walls} proves \cref{thm:subgroup} by induction on the
+number of packing gains. In a minimal counterexample no small deletion
+changes the set of packing gains, and the graph contains a long cycle of well-linked
+sets (\cref{wall:sets}). After a switch of the labels, in some intervals of this cycle, any few prescribed inputs and equally many
+outputs can be joined, together with disjoint cycles, at every gain in some subgroup
+(\cref{wall:route}). An element of the subgroup generated by the packing gains that is not a packing gain
+then yields, through the cut theorem (\cref{wall:cut}) applied outside a few of these intervals, small
+deletions whose union confines the remaining cycle gains to a subgroup excluding some packing gain (\cref{wall:combine}), a contradiction.
+The sketch at the start of \cref{sec:walls} gives the details. 
+
+\begin{figure}[!t]
+\centering
+\begin{tikzpicture}[
+  node distance=1cm, font=\small,
+  block/.style={draw=ink, rounded corners=2pt, fill=ink!3, align=center,
+               minimum height=1.05cm,text width=3.95cm,inner sep=3pt},
+  part/.style={block,draw=accent,fill=accent!5},
+  link/.style={draw=ink,semithick,-{Stealth[length=2mm]}}]
+  \node[block] (sub) at (0,0) {Minimization with tables\\\cite[Theorem~6.2]{Companion}};
+  \node[block] (prices) at (5,0) {Tables and splitting\\\cref{sec:bags,sec:ports}};
+  \node[block] (pack) at (10,0) {Directed packings\\\cref{sec:walls,sec:gra:packing}};
+  \node[part] (pot) at (0,-1.97) {Potentials\\\cref{sec:cographic}};
+  \node[block] (tree) at (5,-1.97) {Decomposition tree\\\cref{app:tree,app:stars}};
+  \node[part] (flow) at (10,-1.97) {Flows\\\cref{sec:graphic}};
+  \node[block,draw=rust,fill=rust!5,text width=5.6cm] (main) at (5,-3.98)
+    {TU optimization with a label constraint\\\cref{sec:assembly}};
+  \draw[link] (sub) -- (pot);
+  \draw[link] (pack) -- (flow);
+  \draw[link] (prices.south west) -- ([xshift=1.25cm]pot.north);
+  \draw[link] (prices.south east) -- ([xshift=-1.25cm]flow.north);
+  \draw[link] (tree) -- (main);
+  \draw[link] (pot.south) |- (main.west);
+  \draw[link] (flow.south) |- (main.east);
+\end{tikzpicture}
+\caption{Dependencies of \cref{thm:tu}. An arrow from one box to
+another means that the second uses the first.}
+\label{fig:plan}
+\end{figure}
+
+The integer programming results reduce to \cref{thm:tu}.
+\Cref{sec:eqs} replaces each additional equation by a congruence modulo a
+large fixed number and recovers the exact value, since the minimum cost is
+convex, as a function of that value, on each residue class
+(\cref{thm:prefix}). For
+\cref{thm:strict}, integrality of $x=B^{-1}z$ and the label are
+imposed together by one group of order at most $\Delta|G|$
+(\cref{lem:lattice}). For a regular row matroid the entries of $AB^{-1}$ are a TU sign
+pattern scaled by row and column factors (\cref{lem:scales}), which
+gives \cref{thm:regform}. \Cref{sec:regular,sec:near} reduce the system to a TU matrix plus an error of bounded rank. On a box of polynomial width given by proximity, they enumerate the values of the few linear forms that determine the error's product with the variable vector and impose them as additional equations. For \cref{thm:dilation}, \cref{sec:dilation} reduces to full column rank, takes a vertex of the dilated relaxation chosen by linear programming, and returns it if it is integral. Otherwise it reduces the problem to TU optimization with a label constraint on the rows tight there, and shows that a suitable optimum of this problem satisfies the other rows. \Cref{sec:affine} adjoins one integer variable with arbitrary coefficients (\cref{thm:column}) and uses it for one arbitrary deleted column and for rank-one changes, supplied or forced by determinant restrictions.
+
+Readers interested in the integer programming applications can read
+\cref{sec:foundation} and then skip to \cref{sec:eqs}, taking
+\cref{thm:tu} and \cref{cor:ineq} as given.
+
+\subsection{Open questions}\label{sec:introopen}
+
+\paragraph{Bounded maximal minors.}
+Does a fixed bound on $\Delta(A)$ alone suffice for polynomial-time
+integer optimization \cite[Conjecture~1]{NNSZ}? Already for
+$\Delta(A)\le3$, the results here leave open the case $t=1$ of
+\cref{thm:dilation}, an arbitrary integral right-hand side with no
+structural assumption on $A$.
+
+\paragraph{The size of the vertex set in \cref{thm:subgroup}.}
+Can the number of vertices deleted in \cref{thm:subgroup} be bounded
+by a polynomial in $|G|$? Our proof gives a much larger bound. For the cyclic group of order $m\ge2$, take
+$m-2$ disjoint directed cycles, each with gain one.
+Their attainable sums omit $m-1$, but any surviving cycle
+contributes a generator, so every cycle must be met and
+$|X|\ge m-2$.

@@ -1,0 +1,12 @@
+{
+  "challenge_module": "Challenges.GroupConstrainedIP.Lemmas.StrictModularityAndProximity",
+  "solution_module": "GroupOptimization.GroupConstrainedIP.Lemmas.StrictModularityAndProximity",
+  "theorem_names": [
+    "GroupOptimization.GroupConstrainedIP.integralityAndLabel"
+  ],
+  "permitted_axioms": [
+    "propext",
+    "Quot.sound",
+    "Classical.choice"
+  ]
+}

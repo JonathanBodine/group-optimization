@@ -1,0 +1,12 @@
+{
+  "challenge_module": "Challenges.CongruencySubmodular.Lemmas.MinimizationByEnumeration",
+  "solution_module": "GroupOptimization.CongruencySubmodular.Lemmas.MinimizationByEnumeration",
+  "theorem_names": [
+    "GroupOptimization.CongruencySubmodular.enumerationOfLeastMinimizers"
+  ],
+  "permitted_axioms": [
+    "propext",
+    "Quot.sound",
+    "Classical.choice"
+  ]
+}

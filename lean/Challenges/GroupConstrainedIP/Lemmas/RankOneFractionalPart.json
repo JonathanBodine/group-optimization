@@ -1,0 +1,12 @@
+{
+  "challenge_module": "Challenges.GroupConstrainedIP.Lemmas.FewMinorValues",
+  "solution_module": "GroupOptimization.GroupConstrainedIP.Lemmas.FewMinorValues",
+  "theorem_names": [
+    "GroupOptimization.GroupConstrainedIP.rankOneFractionalPart"
+  ],
+  "permitted_axioms": [
+    "propext",
+    "Quot.sound",
+    "Classical.choice"
+  ]
+}

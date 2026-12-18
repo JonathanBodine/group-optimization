@@ -1,0 +1,117 @@
+\section{Tables and the two graph problems}\label{sec:bags}
+
+This section defines the tables through which a node of the decomposition tree (\cref{sec:assembly}) sees its children, and the flow and potential problems that Sections~\ref{sec:ports}, \ref{sec:cographic}, and~\ref{sec:graphic} solve with them.
+In a flow problem, a
+child contributes net outflows at three vertices. In a problem
+on vertex potentials, the child specifies three differences of
+potentials in cyclic order. In either case, the three numbers
+sum to zero. We call the triple a \emph{trace} and write
+\[
+               W=\{q\in\Z^3:q_1+q_2+q_3=0\}.
+\]
+
+\subsection{Minimum costs for a prescribed trace and label}
+
+Each child supplies a table $C(q,h)$ giving the minimum cost
+of a solution with trace $q\in W$ and total label $h\in G$.
+Finite costs are rational, and an infeasible pair has cost
+$+\infty$. We write
+\[
+       f(q)=\min_{h\in G}C(q,h),\qquad
+       \Omega=\{q\in W:f(q)<+\infty\}.
+\]
+Throughout, the feasible traces
+form a finite nonempty set $\Omega$.
+
+These tables are a weighted analogue of the patterns used to analyze $3$-sums in~\cite{NSZ} and~\cite[Section~4.2]{NNSZ}. The map $q\mapsto\{h:C(q,h)<+\infty\}$ plays the role of the pattern, and the finite entries give the cost of attaining each label.
+
+For the tables in our decomposition, the minimizations defining
+all entries of $C$ use a common TU system. Its internal
+variables $z$ describe the child's solution, while the
+coordinates of $q$ are the only variables visible to the parent.
+
+\statementspace[4]
+\begin{definition}[TU-realizable tables]\label{def:realization}
+A table $C$ is \emph{TU-realizable} if there are a TU matrix $M$,
+a finite integral box $P\subset\R^{s+3}$, costs $\tilde c\in\Q^s$, and
+labels $\tilde\gamma\in G^s$ with the following properties. Every integer
+solution of $M\binom{z}{q}=0$ has $q\in W$, even before imposing
+the box. For all $q\in W$ and $h\in G$ we have
+\[
+  C(q,h)=\min\{\tilde c^\top z:M\binom{z}{q}=0,\ (z,q)\in P,\ z\in\Z^s,
+                         \ \tilde\gamma^\top z=h\}.
+\]
+\end{definition}
+The algorithm receives only the costs $C(q,h)$ for $q\in\Omega$ and $h\in G$, so its complexity
+must be independent of the size of the realization.
+
+\par\smallskip\noindent\begin{minipage}{\linewidth}
+\begin{example}[A table for two routes]\label{ex:table}
+Consider two routes of unit capacity from the first vertex to
+the second, one of cost $1$ and label $0$, the other of cost
+$3$ and label $g\ne0$. For route flows $z_1,z_2$ the trace is
+$q=(z_1+z_2)(1,-1,0)$. The TU equations
+$z_1+z_2=q_1$, $q_2=-q_1$, $q_3=0$ give the table
+\[
+\begin{array}{cccc}
+ \toprule
+ q & C(q,0)&C(q,g)& f(q)\\ \midrule
+ (0,0,0)   & 0       &+\infty&0\\
+ (1,-1,0)  & 1       &3      &1\\
+  (2,-2,0)  &+\infty  &4      &4\\
+ \bottomrule
+\end{array}
+\]
+with all other entries infinite. Prescribing label $g$ costs two
+extra units at trace $(1,-1,0)$ and nothing extra at $(2,-2,0)$, where both routes
+are used.
+\end{example}
+\end{minipage}\par
+
+\subsection{Inputs and outputs for flows and potentials}
+
+The algorithms in \cref{thm:cographic,thm:graphic} take the tables
+as input and require the splitting property defined in \cref{sec:ports}.
+Both use a loopless directed multigraph $(V,E)$ with integral
+finite bounds $\ell_e\le x_e\le u_e$, cost $c_e\in\Q$, and
+label $\gamma_e\in G$ per unit of an arc $e$. We use $uv$ to
+denote an individual arc from $u$ to $v$, even when there are
+parallel arcs. Table $j$ is placed on an ordered triple of
+vertices $(v_{j1},v_{j2},v_{j3})$, called its \emph{terminals}.
+A vertex may appear more than once. We choose integral arc
+values and a finite entry $(q_j,h_j)$ in each table to solve
+\begin{equation}\label{eq:bag}
+ \min\ c^\top x+\sum_j C_j(q_j,h_j),
+ \qquad \gamma^\top x+\sum_j h_j=r .
+\end{equation}
+If we omit the label constraint, the contribution
+of each table reduces to $f_j(q_j)$. In either case the algorithm
+must return an optimal assignment, including the selected entries,
+or report infeasibility.
+
+\begin{description}
+\item[Flow problem.]
+We have prescribed balances $b\in\Z^V$. Let $\partial x$ denote
+the vector of net outflows. Write $\partial_jq=\sum_{i=1}^3q_i e_{v_{ji}}$,
+where $e_v$ is the unit vector at vertex $v$. We require
+\[
+                 \partial x+\sum_j \partial_j q_j=b.
+\]
+A trace $(1,-1,0)$ contributes the balance of one
+unit on an arc from the first to the second terminal.
+\item[Potential problem.]
+The underlying undirected graph is connected. We fix an
+\emph{anchor} vertex and seek an integral potential $\phi$ that
+is zero there. With $\phi_i=\phi(v_{ji})$ at table $j$, we require
+\begin{equation}\label{eq:tension}
+ x_{uv}=\phi(v)-\phi(u),\qquad
+ q_j=Q_j(\phi)=(\phi_3-\phi_1,\ \phi_1-\phi_2,\ \phi_2-\phi_3).
+\end{equation}
+A vector $x$ of arc values obtained from a vertex potential
+in this way is called a \emph{tension}. 
+\end{description}
+The input size for counting operations at fixed $G$ is measured by
+$2+|V|+|E|+\sum_j|\Omega_j|$.
+Both problems have finite feasible sets. For the potential
+problem this follows by summing the bounds along paths from the
+anchor.

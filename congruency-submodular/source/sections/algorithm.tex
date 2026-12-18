@@ -1,0 +1,102 @@
+\section{Minimization by enumeration (proof of Theorem~\ref*{thm:main})}\label{sec:algorithm}
+
+This section reduces \cref{thm:main} to \cref{thm:positive}.
+\Cref{sec:limitations,sec:applications,sec:tables} reuse
+\cref{lem:isolation,lem:least}, and \cref{sec:localproof} reuses \cref{lem:isolation}.
+
+For $P,Q\subseteq V$ we can require that a solution contain $P$
+and avoid $Q$ by restricting the search to
+\[
+   \pin{P}{Q}=\{X\in\cL : P\subseteq X,\ X\cap Q=\emptyset\}.
+\]
+If this family is nonempty, the
+minimizers of $f$ over it form a ring family by submodularity,
+so their intersection is the unique least minimizer.
+
+The proof follows the isolation argument of N\"agele, Sudakov, and Zenklusen~\cite[Lemmas~2.4 and~2.6]{NSZ}, building on Goemans and Ramakrishnan~\cite[Theorem~2]{GR}. Here we choose $P$ and $Q$ by applying \cref{thm:positive} separately to deletions and additions.
+
+\begin{lemma}[Isolation by membership requirements]\label{lem:isolation}
+Let $G$ be a finite abelian group of order $m$, $\cL\subseteq2^V$ a ring family on a finite set $V$, $f\colon\cL\to\R$ submodular, $\lambda\in G^V$, and $r\in G$. Let $S$ be an inclusion-minimal optimum of $f$ over the members of label $r$.
+Let $h$ be such that the conclusion of \cref{thm:positive} holds
+with $h$ in place of $12(m-1)$ for every instance over $G$.
+There are $P\subseteq S$ and $Q\subseteq V\setminus S$ with
+$|P|,|Q|\le h$ such that $S$ is the least minimizer of $f$ on
+$\pin{P}{Q}$.
+\end{lemma}
+\begin{proof}
+To make $S$ the least minimizer, we perturb the function for
+deletions alone; ties with supersets are harmless. Use the ring families
+\[
+ \cL^-=\{Y\subseteq S:S\setminus Y\in\cL\},
+ \qquad
+ \cL^+=\{Y\subseteq V\setminus S:S\cup Y\in\cL\}.
+\]
+For $\eps>0$ chosen below, define on them the functions
+\[
+      F^-(Y)=F_S(Y)+\eps |Y|=f(S)-f(S\setminus Y)+\eps |Y|,
+   \qquad
+   F^+(Y)=f(S)-f(S\cup Y).
+\]
+Both functions vanish at the empty set and are supermodular: $Y\mapsto
+S\setminus Y$ interchanges union and intersection, $Y\mapsto S\cup Y$
+preserves them,
+and the perturbation is modular. Every nonempty deletion of label zero
+strictly increases $f$ by the choice of $S$. By finiteness we may
+choose $\eps>0$ so small that all such deletions still
+have $F^-(Y)<0$. Additions of label zero have $F^+(Y)\le0$ by
+optimality.
+
+Apply the bound $h$ to $F^-$ on $\cL^-$ with $\lambda$ restricted to $S$,
+and to $F^+$ on $\cL^+$ with $\lambda$ restricted to
+$V\setminus S$. This gives transversals $P\subseteq S$ and $Q\subseteq V\setminus S$. For $X\in\pin{P}{Q}$ the deletion $S\setminus X$
+and the addition $X\setminus S$ are allowed, since $X\cap S$
+and $X\cup S$ belong to $\cL$. They avoid their respective
+transversals, so $F^-(S\setminus X)\le0$ and $F^+(X\setminus S)\le0$. Hence
+\[
+  f(X)+f(S)\ \ge\ f(X\cap S)+f(X\cup S)
+     \ge\ 2f(S)+\eps |S\setminus X|,
+\]
+so $f(X)\ge f(S)+\eps|S\setminus X|$. Thus $S$ minimizes $f$ on
+$\pin{P}{Q}$ and is contained in every minimizer.
+\end{proof}
+
+\subsection{Generating the list of candidates}\label{sec:oracle}
+
+Write $\En(h)$ for the enumeration of depth $h$ described in
+\cref{sec:intro}. It lists the least
+minimizer of $f$ on each nonempty $\pin{P}{Q}$ for disjoint $P,Q$
+of size at most $h$ each. Computing this list requires no knowledge
+of the labels. Its only subroutine, the \emph{minimization oracle}, takes $P,Q$
+and returns
+a minimizer of $f$ on $\pin{P}{Q}$ together with its value,
+or reports emptiness.
+
+\statementspace[5]
+\begin{lemma}[Enumeration of least minimizers]\label{lem:least}
+For $n=|V|$ and any integer $h\ge0$, $\En(h)$ produces at most
+$(n+1)^{2h}$ candidates using at most $(n+1)^{2h+1}$ calls to the
+minimization oracle. Each call requires at most $h$ inclusions and $h+1$
+exclusions.
+\end{lemma}
+\begin{proof}
+For a given pair $P,Q$, first compute the minimum, skipping
+the pair if $\pin{P}{Q}$ is empty. For each $v\notin P\cup Q$
+repeat the call with $Q$ replaced by $Q\cup\{v\}$. The element $v$
+belongs to the least minimizer precisely when this makes the
+family empty or raises the minimum. The least minimizer is $P$
+together with these $v$. This takes at most $n+1$ calls per pair.
+There are at most $(n+1)^{2h}$ pairs.
+\end{proof}
+
+\subsection{Finding an optimum for each label}
+
+\begin{proof}[Proof of \cref{thm:main} assuming \cref{thm:positive}]
+Run $\En(h(m))$, where $h(m)=12(m-1)$. For each label $r$, return a
+cheapest candidate $X$ of label $r$ and its value, or $+\infty$
+if none occurs. By \cref{lem:isolation}, every inclusion-minimal
+optimum occurs in the list.
+
+By \cref{lem:least}, with the minimization oracle implemented as in \cref{lem:implementation}, the cost is
+$(2+|V|+|E|)^{O(m)}$. Only sets and values pass between calls, so the
+register sizes of \cref{sec:implementation} stay polynomial.
+\end{proof}

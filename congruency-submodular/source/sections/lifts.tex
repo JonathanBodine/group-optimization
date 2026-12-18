@@ -1,0 +1,116 @@
+\section{Monomial families that are strict sublevel sets}\label{sec:lifts}
+
+Brakensiek, Gopi, and Guruswami
+\cite[Conjecture~3.33]{BGG} conjectured that for
+all $0\le\kappa\le \eta$ the intersection-closed family $\mathcal M_{\kappa,\eta}$
+defined below is the strict sublevel set $\{\mathcal A:f(\mathcal A)<0\}$
+of an integer-valued submodular function $f$ evaluable in polynomial time. Their $r$
+and $d$ are our $\kappa$ and $\eta$. We
+determine exactly when this is possible. In particular, the
+conjecture fails for $\kappa=2$ and $\eta\ge5$. The same argument applies to any set of monomials that contains
+three disjoint pairs and their singletons (\cref{cor:matching}).
+This appendix does not depend on the rest of the paper.
+
+For integers $0\le\kappa\le \eta$, let $\mathcal E=\{\Lambda\subseteq[\eta]:|\Lambda|\le\kappa\}$ and
+\[
+      \Phi(X)=\{\Lambda\in\mathcal E:\Lambda\subseteq X\},\qquad
+      \mathcal M_{\kappa,\eta}=\{\Phi(X):X\subseteq[\eta]\}.
+\]
+In binary coordinates the map $\Phi$ evaluates all square-free
+monomials of degree at most $\kappa$. For $\kappa\ge1$ membership in
+$\mathcal M_{\kappa,\eta}$ thus requires each monomial to be present
+precisely when all its singletons are present.
+
+\begin{proposition}[Classification of the families $\mathcal M_{\kappa,\eta}$]\label{prop:lifts}
+A submodular function $f\colon 2^{\mathcal E}\to\R$ with
+$\{\mathcal A:f(\mathcal A)<0\}=\mathcal M_{\kappa,\eta}$ exists precisely in the cases
+\[
+          \kappa\le1,\qquad \kappa=2\text{ and }\eta\le4,\qquad \kappa=\eta=3.
+\]
+In each listed case, $f$ can be integer-valued and evaluable in polynomial time. The same classification and guarantee hold if the empty monomial is omitted. They also hold with the strict sublevel set $\{\mathcal A:\min_Y f'(\mathcal A,Y)<0\}$, where $f'$ is submodular jointly in $\mathcal A$ and finitely many additional bits $Y$.
+\end{proposition}
+
+\begin{lemma}[Four families of negative value]\label{clm:four}
+Let $f$ be a submodular function on all families of monomials, let
+$\Phi_1,\ldots,\Phi_4$ be families with $f(\Phi_i)<0$, and put
+\[
+\begin{aligned}
+ \Phi'_1&=(\Phi_1\cap\Phi_2)\cap(\Phi_3\cup\Phi_4),&
+ \Phi'_2&=(\Phi_1\cap\Phi_2)\cup(\Phi_3\cup\Phi_4),\\
+ \Phi'_3&=(\Phi_3\cap\Phi_4)\cap(\Phi_1\cup\Phi_2),&
+ \Phi'_4&=(\Phi_3\cap\Phi_4)\cup(\Phi_1\cup\Phi_2).
+\end{aligned}
+\]
+Then $f(\Phi'_i)<0$ for at least one $i$.
+\end{lemma}
+\begin{proof}
+Apply submodularity to the two initial pairs, then to the meet of each pair with the join of the other. This gives
+$\sum_i f(\Phi'_i)\le\sum_i f(\Phi_i)<0$.
+\end{proof}
+
+\begin{proof}[Proof of \cref{prop:lifts}]
+Let $f'$ be submodular jointly in the given monomials $\mathcal A\subseteq\mathcal E$ and the additional bits. Then
+minimizing $f'$ over the additional bits preserves submodularity in
+$\mathcal A$: choose minimizers in the two input fibers and apply the
+inequality for $f'$. Thus we can work
+with the given monomials alone.
+
+Each row displayed below lists members $\Phi_1,\ldots,\Phi_4$ of
+$\mathcal M_{\kappa,\eta}$ for which no $\Phi'_i$ lies in
+$\mathcal M_{\kappa,\eta}$, contradicting \cref{clm:four}. In each row the first four entries are
+the sets $X_i$ for which $\Phi_i=\Phi(X_i)$, writing $123$ for
+$\{1,2,3\}$, and so on. Each of the last four entries is a monomial
+missing from $\Phi'_i$ despite the presence of all its singletons.
+\[
+\begin{array}{ccccccccc}
+   \toprule
+      &X_1&X_2&X_3&X_4&\notin\Phi'_1&\notin\Phi'_2&\notin\Phi'_3&\notin\Phi'_4\\ \midrule
+ \eta\ge5,\ \kappa\ge2 &123&1245&134&2345&12&15&34&35\\
+ \eta\ge4,\ \kappa\ge3 &123&124 &134&234 &12&123&34&134\\
+   \bottomrule
+\end{array}
+\]
+The singletons present in $\Phi'_1,\Phi'_3$ are those of $12$ and $34$, respectively, and both $\Phi'_2$ and $\Phi'_4$ contain all the singletons used in the row. In the first
+row, for instance, $15$ occurs in neither $\Phi_3$ nor $\Phi_4$, and is
+absent from $\Phi_1\cap\Phi_2=\Phi(12)$.
+
+It remains to construct $f$ for the cases in the statement. Write $z_\Lambda=\ind_{\Lambda\notin\mathcal A}$ for the
+absence indicator of the monomial $\Lambda$ in $\mathcal A\subseteq\mathcal E$,
+with $z_\emptyset=0$ if the empty monomial is omitted. For
+$\kappa\le1$ the function $z_\emptyset-1$ works.
+Otherwise let $\mathcal A_1,\mathcal A_2,\mathcal A_3$ be the sets of
+selected monomials of degrees $1,2,3$, and use the function
+\[
+     -\theta+5|\mathcal A_1|-2|\mathcal A_2|-2|\mathcal A_3|
+       +12\left(z_\emptyset+
+          \sum_{\substack{\Lambda\in\mathcal E\\|\Lambda|\ge2}}
+                    (1-z_\Lambda)\sum_{i\in\Lambda}z_{\{i\}}\right),
+\]
+with $\theta=10$ for $\kappa=2,\eta\le4$ and $\theta=9$ for $\eta=\kappa=3$.
+The penalty terms are directed cut costs or modular, so the function
+is submodular. For a fixed set of singletons, selecting exactly
+all its subsets in $\mathcal E$ gives the values
+$-10,-5,-2,-1,-2$ for $|\mathcal A_1|=0,\ldots,4$ in the first case
+and $-9,-4,-1,-2$ for $|\mathcal A_1|=0,\ldots,3$ in the second
+(each list stops at $|\mathcal A_1|=\eta$). Excluding
+$\emptyset$ from $\mathcal A$ increases the value by $12$, while adding an
+extraneous pair or triple increases it by at least $10$. Excluding
+a required pair or triple increases the value by $2$ and requires
+$|\mathcal A_1|\ge2$, in which case the value on $\mathcal M_{\kappa,\eta}$ is at least $-2$. Since these changes add
+for a fixed set of singletons, every set outside $\mathcal M_{\kappa,\eta}$ has nonnegative value.
+\end{proof}
+
+\begin{corollary}[Three disjoint pairs]\label{cor:matching}
+Let $\mathcal E'\subseteq2^{[\eta]}$ be a set of monomials that contains
+three pairwise disjoint pairs and their singletons. The family of sets $\{\Lambda\in\mathcal E':\Lambda\subseteq X\}$, $X\subseteq[\eta]$,
+cannot be represented as the strict sublevel set of a submodular
+function, even with additional bits minimized over.
+\end{corollary}
+\begin{proof}
+Suppose a submodular function $f$ represents the family; by the proof of \cref{prop:lifts} we may minimize over the additional bits. Let the pairs be $\{u_i,v_i\}$ for $i=1,2,3$, and let $\Phi_1,\ldots,\Phi_4$ consist of the monomials in $\mathcal E'$ contained in
+\[
+ \{u_1,v_1,u_2,u_3\},\quad \{u_1,v_1,v_2,v_3\},\quad
+ \{u_1,u_2,v_2,u_3\},\quad \{v_1,u_2,v_2,v_3\},
+\]
+respectively. Each $\Phi_i$ lies in the family, so $f(\Phi_i)<0$. Meets and joins act on each monomial separately, so the families $\Phi'_1,\Phi'_2,\Phi'_3,\Phi'_4$ of \cref{clm:four} contain both singletons, but not the pair, of $\{u_1,v_1\}$, $\{u_3,v_3\}$, $\{u_2,v_2\}$, $\{u_3,v_3\}$, respectively. So each $\Phi'_i$ lies outside the family, contradicting \cref{clm:four}.
+\end{proof}

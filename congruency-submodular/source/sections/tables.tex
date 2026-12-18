@@ -1,0 +1,212 @@
+\section{Labels and penalties chosen at tables}\label{sec:tables}
+
+We now let a set $X\in\cL$ also determine which further labels are
+available, each with a penalty. We arrange them in tables, each
+depending on at most $d$ chains for a fixed integer $d\ge1$. \Cref{thm:localopt} bounds the
+enumeration depth in terms of $G$ and $d$ alone, by reduction to a
+transversal theorem proved in \cref{sec:localproof} (\cref{thm:local}).
+
+A \emph{chain} is an ordered list of distinct elements of $V$
+whose intersection with every member of $\cL$ is an initial segment of the list, the segment \emph{selected} by that member. For every lattice homomorphism
+$\zeta\colon\cL\to\Z$, taking intersections to minima and unions to
+maxima, there is a chain on which the length of the segment selected by
+any $X\in\cL$ determines $\zeta(X)$ (\cref{prop:chains}).
+
+A \emph{table} lists options indexed by the lengths of the segments
+selected by a set $X\in\cL$ on at most $d$ chains.
+We call the tuple of lengths at $X$ the \emph{pattern} of $X$
+at that table. If $X,Y$ have patterns $x,y$, then $X\cap Y$
+and $X\cup Y$ have patterns $x\wedge y$ and $x\vee y$, their
+coordinatewise minimum and maximum.
+
+At each pattern that occurs the table offers a nonempty finite list
+of \emph{options} $(a,p)$, each consisting of a label $a\in G$ and a
+\emph{penalty} $p\ge0$. One of them is the \emph{default}
+option, of penalty zero. Options at different tables are chosen independently, and there are finitely many
+tables.
+
+Let $F\colon\cL\to\R$ be supermodular.
+For options $(a_j,p_j)$ chosen at $X$ the total label and the value of $F$
+minus penalties are
+\[
+       \lambda_0+\lambda(X)+\sum_j a_j,\qquad F(X)-\sum_j p_j ,
+\]
+where $\lambda_0\in G$ is an \emph{offset}. The \emph{default label} of $X$
+is its total label when every table uses its default; we write $\bar g(X)$ for it.
+
+Replacing $X,Y$ by $X\cap Y,X\cup Y$ increases $F(X)+F(Y)$ by
+the nonnegative \emph{slack}
+\[
+          \Delta_F(X,Y)=F(X\cap Y)+F(X\cup Y)-F(X)-F(Y).
+\]
+The replacement preserves the sum of the two additive labels.
+We impose the following condition separately on each table. For any options $(a,p),(a',p')$ at $X,Y$, the
+table must offer options $(a_\cap,p_\cap),(a_\cup,p_\cup)$
+at $X\cap Y,X\cup Y$ satisfying
+\begin{equation}\label{eq:uncross}
+   a_\cap+a_\cup=a+a',
+   \qquad p_\cap+p_\cup\le p+p'+\Delta_F(X,Y).
+\end{equation}
+Labels that depend on $X$ through tables cannot in general be
+replaced by additive labels, even under condition \eqref{eq:uncross}
+(\cref{prop:localflow}).
+
+\subsection{The transversal and minimization theorems}\label{sec:localtheorems}
+\Cref{lem:localisolation} and the induction in \cref{sec:localproof}
+need \cref{thm:local} for sets $Z$ larger than $\{0\}$. For $0\in Z\subseteq G$, with $m=|G|$ and $h(m)=12(m-1)$ from
+\cref{thm:positive}, put
+\begin{equation}\label{eq:B}
+              \nu=(d+1)m+h(m)+2dm,\qquad \beta(G,d,Z)=(m-|Z|)(d+2\nu),
+\end{equation}
+and write $h(m,d)=\beta(G,d,\{0\})$.
+
+\begin{samepage}
+\begin{theorem}[Transversal with tables]\label{thm:local}
+Let $G$ be a finite abelian group of order $m$ and $d\ge1$ an integer. Let
+$V$ be a finite set and $\cL\subseteq2^V$ a ring family containing
+$\emptyset$. Take element labels $\lambda\in G^V$, an offset $\lambda_0\in G$, and chains and tables as in \cref{sec:tables},
+each table depending on at most $d$ chains. Let $F\colon\cL\to\R$ be
+supermodular with $F(\emptyset)=0$, assume the tables satisfy condition
+\eqref{eq:uncross} for $F$, and let
+$0\in Z\subseteq G$. Suppose the default label of $\emptyset$ is
+zero and, for every $X\in\cL$ and every choice of options at $X$ with
+$F(X)-\sum_jp_j>0$, the total label lies outside $Z$. Then some set of at most $\beta(G,d,Z)$ elements meets every
+$X\in\cL$ with $F(X)>0$.
+\end{theorem}
+\end{samepage}
+
+Given a submodular $f$ on $\cL$ and a target $r$, choose $X\in\cL$ and
+one option $(a_j,p_j)$ offered at $X$ by each table $j$, and minimize
+\begin{equation}\label{eq:localmin}
+   f(X)+\sum_j p_j\quad\text{subject to}\quad
+       \lambda_0+\lambda(X)+\sum_j a_j=r.
+\end{equation}
+
+\begin{theorem}[Minimization with tables]\label{thm:localopt}
+Let $G$ be a fixed finite abelian group of order $m$ and $d\ge1$ a
+fixed integer. Let $V$ be a finite set and $\cL\subseteq2^V$ a ring family, not necessarily containing $\emptyset$. Take element labels $\lambda\in G^V$, an offset $\lambda_0\in G$, a target $r\in G$, and chains and tables as in \cref{sec:tables}, each table depending on at most $d$ chains. Let $f\colon\cL\to\Q$ be submodular, and let the tables
+have rational penalties and satisfy condition \eqref{eq:uncross} for $F=-f$.
+Suppose the chains, labels, and tables are given explicitly and a
+minimization oracle returns, for any sets $P,Q\subseteq V$ of required and excluded elements, a minimizer of $f$ on
+$\pin{P}{Q}$ and its value, or reports that $\pin{P}{Q}$ is empty. Put $n=|V|$.
+There is a deterministic strongly polynomial oracle algorithm
+returning a minimizing set and options for problem \eqref{eq:localmin}, or reporting infeasibility. It uses at most
+$(n+1)^{2h(m,d)+1}$ calls to the minimization oracle, each requiring at most $h(m,d)$ inclusions and
+$h(m,d)+1$ exclusions. Here $h(m,d)=O(dm^2)$.
+\end{theorem}
+
+When $\cL$ and $f$ are given as in \cref{thm:main}, \cref{lem:implementation}
+implements the minimization oracle.
+
+For groups of prime-power order one can take depth $d\cdot h^*(G)$ with $h^*(G)$ as
+in \cref{prop:pgroups}, even without condition \eqref{eq:uncross}. This depth
+cannot be lowered in general (\cref{cor:localp}).
+
+\subsection{Isolating an optimal set (proof of Theorem~\ref*{thm:localopt})}\label{sec:localisolation}
+
+Compared with \cref{sec:algorithm}, the extra step is to
+fix the patterns of the tables at which an optimum incurs a positive
+penalty.
+
+\statementspace[6]
+\begin{lemma}[Isolation with tables]\label{lem:localisolation}
+Under the hypotheses of \cref{thm:localopt}, let $S$ be
+an inclusion-minimal optimum of problem \eqref{eq:localmin}.
+There are $P\subseteq S$ and $Q\subseteq V\setminus S$ with
+$|P|,|Q|\le h(m,d)$ such that $S$ is the least minimizer of $f$
+on $\pin{P}{Q}$.
+\end{lemma}
+\begin{proof}
+
+Fix optimal options $(a_j,p_j)$ at $S$. Let $I$ be the set of tables at which
+the chosen penalty is positive, and for $j\in I$ let $\tilde a_j$ be the
+change in label on reverting table $j$ to its default. No nonempty
+sublist of the $\tilde a_j$ sums to zero, since reverting those options
+would keep the label $r$ and lower the penalty. Thus the $|I|+1$ prefix sums of the $\tilde a_j$ are distinct, so
+the set $\Sigma$ of all subset sums satisfies $|I|+1\le|\Sigma|\le m$.
+
+To fix the patterns at the tables in $I$, require the inclusion of
+the last selected element and the exclusion of the first unselected
+element on each chain they use, whenever present. This requires
+at most $d|I|$ inclusions and $d|I|$ exclusions. Set these tables
+aside, fixing their chosen labels $a_j$. At each remaining
+table make the chosen option, which has penalty zero, the default at the pattern of $S$;
+condition \eqref{eq:uncross} does not refer to defaults.
+
+On the subfamily of $\cL$ satisfying these requirements, the deletions
+and additions of \cref{lem:isolation}, on the ground sets $S$ and
+$V\setminus S$, give two instances of \cref{thm:local} with
+$Z=-\Sigma$.
+
+For deletions, each chain becomes the segment selected by $S$, in reverse order. A deletion $Y$ then selects the removed elements, so on each chain the original length at $S\setminus Y$ is the length at $S$ minus the number of elements of $Y$ on it. For additions, keep the unselected elements of each chain in their original order. On each chain the original length at
+$S\cup Y$ is then the length at $S$ plus the number of elements of $Y$ on it.
+
+Each
+remaining table offers at $Y$ what it offered at the original pattern
+of $S\setminus Y$ or $S\cup Y$. Negate the element labels for
+deletions, keep them for additions, and take the offset
+$\lambda_0+\sum_{j\in I}a_j+\lambda(S)-r$. Then the total label of
+$Y$ is the original total label minus $r$, and the default label of
+$\emptyset$, which corresponds to $S$, is zero.
+
+Use the functions $F^-$ and $F^+$ of the proof of
+\cref{lem:isolation}, with $\eps\ge0$ chosen below,
+\[
+       F^-(Y)=f(S)-f(S\setminus Y)+\eps |Y|,\qquad F^+(Y)=f(S)-f(S\cup Y).
+\]
+Their slacks are those of $-f$, with meet and join interchanged
+for deletions, so \eqref{eq:uncross} holds.
+
+For $\eps=0$, take a deletion $Y$ with options at the remaining
+tables of total penalty $p$ and new label $-\sigma$ with
+$\sigma\in\Sigma$. Reverting the tables of a subset $I'\subseteq I$
+with changes summing to $\sigma$ restores the target $r$, so
+optimality gives
+\[
+  f(S\setminus Y)+p+\sum_{j\in I\setminus I'}p_j\ge f(S)+\sum_{j\in I}p_j,
+\]
+that is, $f(S)-f(S\setminus Y)-p\le-\sum_{j\in I'}p_j\le0$. The same
+argument gives $f(S)-f(S\cup Y)-p\le0$ for additions. Suppose
+$f(S)-f(S\setminus Y)-p=0$. Then $I'=\emptyset$, as $p_j>0$ for $j\in I$, so $S\setminus Y$ with
+these options has label $r$ and the optimal value. For
+$Y\ne\emptyset$ this contradicts the minimality of $S$. So for options with total label in $Z$, the value minus the penalties
+is nonpositive on both families and negative on nonempty deletions. A sufficiently small $\eps>0$
+preserves these strict inequalities by finiteness.
+
+Apply \cref{thm:local} with $Z=-\Sigma$ to both families, requiring
+the deletion transversal and excluding the addition transversal.
+Since $|Z|\ge |I|+1$, we can include the requirements fixing the
+$|I|$ patterns and still use at most
+\[
+  d|I|+\beta(G,d,-\Sigma)\le d|I|+(m-|I|-1)(d+2\nu)\le h(m,d)
+\]
+inclusions and as many exclusions. For every $X$ satisfying these inclusions and exclusions,
+the argument of
+\cref{lem:isolation} gives $f(X)\ge f(S)+\eps |S\setminus X|$,
+so $S$ is the least minimizer.
+\end{proof}
+
+\begin{proof}[Proof of \cref{thm:localopt} assuming \cref{thm:local}]
+Run $\En(h(m,d))$ with the given minimization oracle. For each
+candidate $X$, a dynamic program over the tables finds options at $X$
+of least total penalty with total label $r$. After table $j$ it
+stores, for each $a\in G$, the least penalty of options at the first
+$j$ tables whose labels sum to $a-\lambda_0-\lambda(X)$, with a
+predecessor to recover them. Keep a candidate $X$ minimizing $f(X)$
+plus this penalty. If the problem is feasible,
+\cref{lem:localisolation} ensures that the
+enumeration lists an inclusion-minimal optimum, so the algorithm
+returns an optimum. If no candidate has a finite value, the problem is
+infeasible.
+
+\Cref{lem:least} gives both the bound on oracle calls and the
+limits on inclusions and exclusions. For each candidate, scanning the chains and the explicit tables
+locates its options. The dynamic program then takes at most one
+addition and comparison per option and group element, so for fixed
+$m$ and $d$ the additional work is polynomial in the number of input
+entries.
+Each finite stored penalty is a sum of at most one penalty per table, so all
+register lengths are polynomial in the input and oracle answer
+lengths.
+\end{proof}
+

@@ -1,0 +1,12 @@
+{
+  "challenge_module": "Challenges.GroupConstrainedIP.StrictModularity",
+  "solution_module": "GroupOptimization.GroupConstrainedIP.StrictModularity",
+  "theorem_names": [
+    "GroupOptimization.GroupConstrainedIP.strictModularity"
+  ],
+  "permitted_axioms": [
+    "propext",
+    "Quot.sound",
+    "Classical.choice"
+  ]
+}

@@ -1,0 +1,12 @@
+{
+  "challenge_module": "Challenges.GroupConstrainedIP.ConfiningPackingGains",
+  "solution_module": "GroupOptimization.GroupConstrainedIP.ConfiningPackingGains",
+  "theorem_names": [
+    "GroupOptimization.GroupConstrainedIP.confiningPackingGains"
+  ],
+  "permitted_axioms": [
+    "propext",
+    "Quot.sound",
+    "Classical.choice"
+  ]
+}

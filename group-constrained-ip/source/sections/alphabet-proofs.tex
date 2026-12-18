@@ -1,0 +1,317 @@
+\section{Proofs for few minor values}\label{app:alphabet}
+
+This appendix proves \cref{thm:alphabet,thm:rankalphabet}, \cref{cor:alphabetbox}, and \cref{prop:recognize} of \cref{sec:affine}.
+
+\subsection{All minors in \texorpdfstring{$\mathcal S(a)$}{S(a)}}
+
+For the numerical case we first recover $T$ and $T'$ when
+$a\ge3$ is known. Every
+allowed number has a unique expression
+\[
+                 (a+1)\sigma-a \sigma',\qquad \sigma,\sigma'\in\{0,1,-1\}.
+\]
+Indeed, equality of two representations forces $a$ to divide a
+difference of two \emph{ternary} coefficients, those in $\{0,\pm1\}$; such a difference has magnitude at
+most two. Write $A=(a+1)T-aT'$ entrywise in this way.
+
+\begin{stepclaim}[Recovering the two TU matrices]\label{clm:endpoints}
+Both $T$ and $T'$ are TU and $\operatorname{rank}(T-T')\le1$.
+\end{stepclaim}
+\begin{proof}
+For any square submatrix write its determinant
+in $A$ as $(a+1)\sigma-a \sigma'$. The corresponding determinant in $T'$
+is congruent to $\sigma'$ modulo $a+1$. A ternary matrix failing total
+unimodularity has a minor of magnitude two. Indeed, on a smallest
+violation pivot on an entry of magnitude one. The Schur complement
+has the same absolute determinant and every proper minor still
+has magnitude at most one by bordering with the pivot. Repeating reaches a $2$ by $2$ ternary violation with the same absolute determinant, which is therefore two. But neither sign
+of two is congruent to $0,1,-1$ modulo $a+1\ge4$. This proves
+that $T'$ is TU, and the determinant in $T'$ equals $\sigma'$.
+
+On a $2$ by $2$ block the determinant in $T$ has magnitude at
+most two and is congruent to $\sigma$ modulo $a$. The only possible
+discrepancy is at $a=3$, with determinant $\pm2$ and $\sigma=\mp1$.
+In this case both signed determinant terms of the block in $T$
+are nonzero of the same sign. Wherever an entry of $T$ is nonzero
+the corresponding entry of $A$ has its sign. The determinant in
+$A$ would therefore have the sign opposite to $\sigma$, impossible
+since $(a+1)\sigma-a \sigma'$ has the sign of $\sigma$ when $\sigma\ne0$.
+
+Consequently on each such block the determinant polynomial in
+$T+\lambda(T-T')$ agrees with $(\lambda+1)\sigma-\lambda\sigma'$ at $\lambda=0,-1,a$.
+Its degree is at most two, hence its quadratic coefficient is
+zero. This proves $\operatorname{rank}(T-T')\le1$. All larger
+minors are now affine by multilinearity. Their values at $-1,a$
+agree with the corresponding affine expressions just as above,
+so their values at zero are also ternary. Hence $T$ is TU.
+\end{proof}
+
+\begin{proof}[Proof of \cref{thm:alphabet}]
+In the symbolic case take $T=M(0)$ and $T'=M(-1)$, which are
+TU. Since the entries are affine, the vanishing of the quadratic
+coefficient of each $2$ by $2$ minor gives
+$\operatorname{rank}(T-T')\le1$, as needed for \cref{prop:rankone}.
+
+In the numerical case first test $A$ for total unimodularity
+and use \cref{thm:near} if the test succeeds. Otherwise $a=0,-1$
+are excluded, so we may assume $a\ge3$ by the symmetry
+$\mathcal S(-1-a)=\mathcal S(a)$. There must be an entry of
+magnitude $w>1$, since a ternary violation would give a minor
+of magnitude two. Try
+$a=w,w-1,(w-1)/2$, keeping integers at least three. Discard an
+unsuccessful entry decomposition, or a pair failing the rank or
+TU tests. The correct parameter succeeds by
+\cref{clm:endpoints}, and any successful pair suffices by
+\cref{prop:rankone}. This takes only a constant
+number of tests by \cref{cor:tutest} and exact elimination, with
+polynomial register lengths.
+\end{proof}
+
+\subsection{Rank-order minors in \texorpdfstring{$\mathcal S(a)$}{S(a)}}\label{sec:alphabet:basis}
+
+\subsubsection*{Choosing a basis and isolating the fractional part}
+
+We first treat full column rank $n>0$. Normalizing on a basis
+with determinant of magnitude $d>1$ introduces fractions. We
+will show that all fractional terms come from one rank-one
+matrix, then use its linear form to express the index-$d$
+lattice condition with a single variable, avoiding enumeration
+of the $d$ cosets.
+
+By the symmetry
+$a\mapsto-1-a$ it suffices to consider $a\ge3$ and $a=0$.
+Choose any row basis $B$ of $A$ and put
+\[
+                d=|\det B|,\qquad M=AB^{-1}.
+\]
+Every square minor of $M$ multiplied by $d$ belongs to
+$\mathcal S(a)$, by completing with complementary identity rows
+and taking determinants. Repeated rows only give zero. If $d=1$,
+use \cref{thm:alphabet} on $M$, transforming labels and cost by
+the integral inverse $B^{-1}$. This covers $a=0$.
+
+For $d>1$, some entry of $M$ is nonintegral, since otherwise
+every maximal minor of $A$ would be divisible by $d$. Thus a
+single row exchange gives a basis of different magnitude. Use
+a unit basis immediately if found. Otherwise the two magnitudes
+identify $a$. In increasing order they are $a,a+1$ if consecutive,
+and in the other cases the larger is twice the smaller plus
+or minus one, distinguishing $a,2a+1$ from $a+1,2a+1$.
+Use the basis whose magnitude is $a$ or $2a+1$, preferring
+$a$ if both occur. Recompute $d,M$ and use a unit exchange if
+available. We are left with
+\[
+             \zeta=a+1,\qquad d=\nu \zeta-1,\qquad \nu\in\{1,2\},
+\]
+and no entry of $dM$ has magnitude one.
+
+\begin{stepclaim}[Rank-one fractional part]\label{clm:fracpart}
+We can write $M=T+(\zeta/d)uv^\top$ with $T$ TU and $u,v$
+nonzero ternary vectors. Every square minor of
+$\binom{T}{v^\top}$ has magnitude at most two.
+\end{stepclaim}
+\begin{proof}
+The choice $d=\nu \zeta-1$ allows a common denominator and very
+small coefficients. The four positive magnitudes have the following representations
+as $d\alpha+\zeta\alpha'$:
+\begin{equation}\label{eq:pairs}
+\begin{array}{crrrr}
+ \toprule
+            &1 &a &a+1 &2a+1\\ \midrule
+  \alpha     &-1&1 &0 &1\\
+ \alpha'      &\nu &1-\nu &1 &2-\nu\\
+ \bottomrule
+\end{array}.
+\end{equation}
+With negatives for negative values and $(0,0)$ for zero,
+\eqref{eq:pairs} gives $dM=dT+\zeta U$ entrywise. The only possible
+coefficient of magnitude two belongs to the pair for magnitude $1$, absent
+from these entries, so $T,U$ are ternary. Every $2$ by $2$ minor
+of $dM$ is divisible by $d$ since multiplying a minor of $M$ by
+$d$ gives an integer. Reducing modulo $d$ and using
+$\gcd(d,\zeta)=1$ shows the same for $U$, whose $2$ by $2$ minors
+have magnitude at most two. They therefore vanish since $d\ge3$.
+As $M$ is nonintegral, $U\ne0$ has rank one. Pivot on a nonzero
+entry to obtain $U=uv^\top$ with both vectors ternary and each
+having a unit entry.
+
+\paragraph{Controlling the integral part.}
+On any square submatrix, the determinant in $T+\lambda U$ is affine,
+say $\sigma+\lambda\xi$, with integral coefficients. Hence
+\[
+      d\sigma+\zeta\xi=d\alpha+\zeta\alpha'
+\]
+for one of the signed pairs in \eqref{eq:pairs} or zero. Thus
+$\sigma$ is congruent to $\alpha$ modulo $\zeta\ge4$. The smallest-violation
+argument in \cref{clm:endpoints} proves that $T$ is TU. Consequently
+$\sigma=\alpha$ and $\xi=\alpha'$. In particular,
+\begin{equation}\label{eq:two-unit}
+       |\sigma|\le1,\qquad |\xi+(\nu-1)\sigma|\le1.
+\end{equation}
+
+Taking $\varsigma=1-\nu$ in \cref{lem:twoRows} therefore bounds every
+minor of $\binom{T}{v^\top}$ in magnitude by two.
+\end{proof}
+
+\subsubsection*{Encoding lattice membership with one variable}
+
+By \cref{clm:fracpart}, divisibility of $v^\top z$ by $d$
+makes $Mz$ integral. This one test also guarantees that the
+original variables $x=B^{-1}z$ are integral.
+
+\begin{stepclaim}[An integral change of variables]\label{clm:decode}
+The map $x\mapsto(z,t)=(Bx,v^\top Bx/d)$ is a bijection from
+$\Z^n$ to the integer solutions of $v^\top z=dt$. Its inverse
+extends to an integral linear map on all of $\Z^{n+1}$.
+\end{stepclaim}
+\begin{proof}
+In the coordinates $z=Bx$ the image lattice is exactly
+\[
+       B\Z^n=\{z\in\Z^n:v^\top z\equiv0\pmod d\}.
+\]
+Indeed $(dT+\zeta uv^\top)B=dA$ gives inclusion by coprimality and
+the unit entry of $u$. Both lattices have index $d$, using the
+unit entry of $v$ on the right. This proves bijectivity.
+For the extension, correct $z$ by the discrepancy in the equation
+before applying the inverse. Use the map
+\[
+                  (z,t)\longmapsto
+             B^{-1}\bigl(z-w(v^\top z-dt)\bigr),
+\]
+where $w=v_j e_j$ for any $j$ with $|v_j|=1$.
+Indeed, $v^\top$ evaluates to $dt$ on the argument of $B^{-1}$,
+so this argument always lies in the image lattice. On the
+equation the map returns $B^{-1}z$, as required.
+\end{proof}
+
+For full column rank the nonunit case now reduces to
+\[
+                  Tz+\zeta ut\le b,\qquad v^\top z=dt .
+\]
+To assign a cost and a label to each variable, compose the
+original cost and label with the extension in \cref{clm:decode}.
+Apply
+\cref{thm:column} to the $t$ column, using \cref{thm:near} on
+the remaining matrix. Both solutions and directions correspond
+bijectively, with the original group. For general intervals keep
+all rows for the basis changes, then impose the requested bounds
+on $Tz+\zeta ut$. Omitting vacuous inequalities or taking opposite
+copies, including for the last equation, preserves the bound
+on minors of every order and the deletion of rows of rank one
+to TU.
+
+\subsubsection*{Reduction to independent columns}
+
+\begin{proof}[Completion of the proof of \cref{thm:rankalphabet}]
+If $s=\operatorname{rank}A=0$, \cref{lem:rank} gives empty factors,
+the reduced problem has no variables and is decided by substitution,
+and the lifting applies as stated. Otherwise choose a nonsingular block $B=A_{I,J}$ of order $s$. Put
+\[
+  C=A_{\cdot,J},\quad H=A_{I,\cdot},\quad
+  X=CB^{-1},\quad Y=B^{-1}H,\qquad A=CY=XH.
+\]
+Either $X$ or $Y$ is TU, even without assuming gcd one.
+Indeed, if the nonzero maximal minors of $C$ have one
+magnitude, $X$ is TU by identity completion. Otherwise
+choose two magnitudes $d_1\ne d_2$. For each nonzero
+maximal-minor magnitude $d_3$ of $Y$, both $d_1d_3,d_2d_3$
+are rank-order minor magnitudes of $A$. So are $d_1,d_2$, as maximal
+minors of $C$. Distinct positive members of
+$\mathcal S(a)$ are coprime. So
+$d_1d_3,d_2d_3\in\Z$ with $\gcd(d_1,d_2)=1$ forces
+$d_3\in\Z$, and then $d_3=\gcd(d_1d_3,d_2d_3)=1$. Now $Y$ is TU by identity completion.
+
+In lifting we use only the last assertion of \cref{lem:rank}, for
+integral $P,Q$ with $QP=I_s$ and $APQ=A$, which requires no
+determinant bound.
+
+If $Y$ is TU, the nonzero magnitudes for $A$ are exactly
+those for $C$. Apply the full-column-rank algorithm to $C$,
+using the lifting in \cref{lem:rank} with $Q=Y$ and $P$
+the insertion on $J$.
+
+Otherwise $X$ is TU and $H$ has all the magnitudes of $A$.
+We construct an integral $P$ with $HP=I_s$. If $|\det B|>1$,
+$Y$ has a nonintegral entry by the gcd hypothesis, giving
+a column exchange in $H$ of different determinant magnitude.
+Two distinct allowed magnitudes admit a signed combination
+equal to one with coefficients of magnitude at most two, one a
+unit. For two nonunits this follows from
+\[
+ (a+1)-a=(2a+1)-2a=2(a+1)-(2a+1)=1 .
+\]
+Use this combination with both alternatives in the same
+column position, keeping the others, to obtain $P_0$ with $HP_0$ unimodular. For a unit
+basis take $P_0$ to be insertion on $J$.
+Then $P=P_0(HP_0)^{-1}$ works. Apply \cref{cor:ineq} to $X$,
+using \cref{lem:rank} with $Q=H$. Both reductions need only
+exact linear algebra, bounded searches, and TU tests.
+\end{proof}
+
+\begin{proof}[Proof of \cref{cor:alphabetbox}]
+If $s=0$, then $A=0$; require $b=0$ and apply \cref{thm:tu} with no equations. Otherwise use $I,J,B,C,H,X,Y$ of the proof of \cref{thm:rankalphabet}.
+Reject inconsistency over
+the rationals and retain $Hx=b_I$. If $Y$ is TU,
+use $Yx=B^{-1}b_I$, rejecting a nonintegral right-hand
+side and otherwise applying \cref{thm:tu}.
+
+Otherwise $X$ is TU and $H$ has two different nonzero
+minor magnitudes of order $s$, hence gcd one. Take $P$
+with $HP=I_s$ as above. It has a unit minor since $P_0$
+selects coordinates or combines two with one unit coefficient and
+$(HP_0)^{-1}$ is unimodular. Complete $P$ by coordinate
+columns $S$ to a unimodular matrix and put $N=(I_n-PH)S$.
+Then $[P,N]$ is still unimodular, with first $s$ inverse
+rows $H$. Thus the maximal minors of $N$ agree up to sign
+with the complementary minors of $H$. Indeed append the
+complementary coordinate columns to $N$ and multiply on the left by $[P,N]^{-1}$.
+
+Consequently $x=Pb_I+Nz$ parametrizes the integral
+solutions bijectively for $z\in\Z^{n-s}$, and $N$ satisfies
+\cref{thm:rankalphabet}. Translate the intervals and label
+by the constant term and substitute in the cost.
+The homogeneous substitution lifts improving directions.
+\end{proof}
+
+\subsection{Recognition}
+
+\begin{proof}[Proof of \cref{prop:recognize}]
+We first test the promise of \cref{thm:rankalphabet} for a matrix $A$ of full column rank $n>0$. By the symmetry $\mathcal S(-1-a)=\mathcal S(a)$ we may look for $a\ge3$ or $a=0$, and $\mathcal S(0)=\pm\{0,1\}$. Choose a row basis $B$ and put $d=|\det B|$ and $M=AB^{-1}$. By identity completion the rank-order minors of $A$ lie in $\mathcal S(a)$ exactly when $d$ times every square minor of $M$ does.
+
+\paragraph{Unit case, $d=1$.} The promise says that every square minor of $M$ lies in $\mathcal S(a)$, and the gcd is one. Accept if $M$ is TU. Otherwise let $w>1$ be the magnitude of an entry of $M$, rejecting if there is none, and try each $a\in\{w,w-1,(w-1)/2\}$ that is an integer at least three. Write $M=(a+1)T-aT'$ entrywise with ternary $T,T'$, and accept if for some candidate this is possible, $T$ and $T'$ are TU, and $\operatorname{rank}(T-T')\le1$. If the promise holds, then $a\ge3$, since otherwise $M$ is TU; $w\in\{a,a+1,2a+1\}$ makes $a$ a candidate, and \cref{clm:endpoints} shows that it passes. Conversely, a passing candidate gives the promise, since every minor of $(a+1)T-aT'$ equals $(a+1)\sigma-a\sigma'$ with $\sigma,\sigma'$ the corresponding minors of $T,T'$, as shown at the start of \cref{sec:affine:alphabet}.
+
+\paragraph{Nonunit case, $d>1$.} Reject if $M$ is integral, since then $d$ divides every maximal minor of $A$. Otherwise exchange the basis along a nonintegral entry; the new basis has a different magnitude. If either magnitude is one, continue with the unit case on that basis. Otherwise infer $a$ from the two magnitudes as in \cref{sec:alphabet:basis}, rejecting unless they fit one of its cases with $a\ge3$. Pass to the basis of magnitude $a$ or $2a+1$, preferring $a$, and recompute $d$ and $M$. If some entry of $dM$ has magnitude one, exchange the basis along it, which gives magnitude one, and continue with the unit case. Now $d=\nu\zeta-1$ with $\zeta=a+1$ and $\nu\in\{1,2\}$. Write $dM=dT+\zeta U$ entrywise by \eqref{eq:pairs}, rejecting an entry of any other value, and require that $T$ is TU and that $U=uv^\top$ for ternary vectors $u,v$. If $U=0$, then $M$ is integral and we reject as above; otherwise $v$ has a unit entry.
+
+Finally test the second bound of \eqref{eq:two-unit} on full row sets, as follows. Put $T^+=[T\ u]$ and $g=(v^\top,1-\nu)$, the matrix
+and row of the proof of \cref{lem:twoRows} for $\varsigma=1-\nu$.
+For $n$ rows $I$ of $T^+$ the determinant of $T^+_I$ with $g$ appended is
+$(1-\nu)\sigma-\xi=-(\xi+(\nu-1)\sigma)$. Here $T$ already contains the identity with
+$u$ zero on those rows. Pivot on a unit entry of $g$, clearing its
+column in $T^+$, and delete that column from $T^+$. Each maximal minor of the
+result is, up to sign, the corresponding determinant with $g$
+appended. This integral matrix has full column rank, since the cleared rows of $T^+$
+together with $g$ still span $\Q^{n+1}$, so it suffices to check a basis determinant for magnitude
+one and test the matrix normalized on it for total unimodularity. Accept if all tests pass.
+
+If the promise holds, the inferred $a$ is correct and every test passes, by \cref{clm:fracpart} and \eqref{eq:two-unit}. Conversely, suppose all tests pass. For $n$ rows $I$, the determinant of $T_I+\lambda U_I$ is affine in $\lambda$, say $\sigma+\lambda\xi$, so the corresponding minor of $A$ has magnitude $|d\sigma+\zeta\xi|$, and
+\[
+         d\sigma+\zeta\xi=a\sigma+(a+1)\bigl(\xi+(\nu-1)\sigma\bigr).
+\]
+Both $\sigma$ and $\xi+(\nu-1)\sigma$ lie in $\{0,\pm1\}$, by total unimodularity of $T$ and the last test, so this value lies in $\mathcal S(a)$. The two basis magnitudes found are distinct positive members of $\mathcal S(a)$, hence coprime, so the gcd is one.
+
+For rank zero accept in both tests, since the only rank-order minor, the empty one, is one. For any other rank $s$, form $B,C,H,X,Y$ as in the proof of
+\cref{thm:rankalphabet}. If $Y$ is TU, test $C$ by the
+full-column-rank procedure. Otherwise require $X$ TU
+and test $H^\top$. This is exact by the same product
+identity, since the indicated factor has all the nonzero
+determinant magnitudes of order $s$ of $A$ and no others.
+
+Without the gcd condition accept also when $X,Y$ are
+both TU and $|\det B|\ne2$. Indeed two distinct nonzero
+magnitudes already imply gcd one under the promise.
+A single common magnitude occurs precisely when both
+normalized factors are TU, in which case it is $|\det B|$
+and is allowed exactly when different from two. All procedures use a bounded
+number of basis changes and TU tests with polynomial
+register lengths.
+\end{proof}

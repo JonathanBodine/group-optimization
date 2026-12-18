@@ -1,0 +1,12 @@
+{
+  "challenge_module": "Challenges.GroupConstrainedIP.Lemmas.RegularRowMatroids",
+  "solution_module": "GroupOptimization.GroupConstrainedIP.Lemmas.RegularRowMatroids",
+  "theorem_names": [
+    "GroupOptimization.GroupConstrainedIP.findingRegularSubmatrix"
+  ],
+  "permitted_axioms": [
+    "propext",
+    "Quot.sound",
+    "Classical.choice"
+  ]
+}

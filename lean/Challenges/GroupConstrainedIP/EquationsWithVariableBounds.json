@@ -1,0 +1,12 @@
+{
+  "challenge_module": "Challenges.GroupConstrainedIP.EquationsWithVariableBounds",
+  "solution_module": "GroupOptimization.GroupConstrainedIP.EquationsWithVariableBounds",
+  "theorem_names": [
+    "GroupOptimization.GroupConstrainedIP.equationsWithVariableBounds"
+  ],
+  "permitted_axioms": [
+    "propext",
+    "Quot.sound",
+    "Classical.choice"
+  ]
+}

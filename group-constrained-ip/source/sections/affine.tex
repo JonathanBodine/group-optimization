@@ -1,0 +1,440 @@
+\section{Adjoining a column and rank-one changes}\label{sec:affine}
+
+We extend \cref{cor:deletions,thm:near} in two ways. First, an integer variable
+with arbitrary coefficients can be adjoined (\cref{thm:column});
+\cref{cor:poly-columns} uses this to allow one deleted column with arbitrary entries. Second, consider changing a matrix $T$
+by adding a multiple of the same row $v^\top$ to each of its rows. If $u$ lists the multipliers,
+we can express the modified left-hand sides as
+\[
+             (T+uv^\top)x=Tx+ut,\qquad t=v^\top x.
+\]
+Even arbitrarily large multipliers are confined to one column
+of this enlarged system, so \cref{thm:column} lets us work with
+$T$ augmented by the row $v^\top$. We first use a supplied
+factorization, then derive one from restrictions on minors, even when these involve
+an unknown integer parameter.
+
+\subsection{One arbitrary integer column}\label{sec:affine:column}
+
+An integer variable can have arbitrary coefficients because the
+cofactor determinants controlling its motion omit its column.
+For directional determinant bounds, see~\cite[Definition~1 and Theorem~5]{CKPW}. Celaya, Kuhlmann, and Weismantel~\cite[Lemma~20]{CKW} use directional proximity to
+enumerate an auxiliary variable for polynomial matrices. Here we
+give a strongly polynomial reduction for an arbitrary last column,
+with a label constraint and possibly dependent original columns.
+
+\statementspace[4]
+\begin{theorem}[Adjoining a column]\label{thm:column}
+Let $F\in\Z^{p\times n}$ have rank $s$ and let $D$, given as an index, be a known
+positive integer bound on the magnitudes of the rank-order minors of $F$, its $s$ by $s$ minors. Let $b,c,\gamma,r$ be as in
+\eqref{eq:ip}. Given an arbitrary $F_t\in\Z^p$, $\gamma_t\in G$, $c_t\in\Q$,
+and integral bounds $\ell_t,u_t$ with infinite ends allowed, consider
+\begin{equation}\label{eq:addcol}
+  \min\{c^\top x+c_t t: Fx+F_t t\le b,\ \ell_t\le t\le u_t,\
+       \gamma^\top x+t \gamma_t=r,\ (x,t)\in\Z^{n+1}\}.
+\end{equation}
+There is an algorithm that solves \eqref{eq:addcol}, with all three
+outcomes of \cref{thm:tu}, using at most $2(s+|G|)D+1$ calls to a
+solver for \eqref{eq:ip} with matrix $F$ and the original labels on
+$x$. Besides these calls it performs a number of operations
+polynomial in the dimensions, $D$, and $|G|$, on numbers of
+polynomial length in the input and the replies.
+In particular, if $D$ is polynomially bounded and $G$ fixed, it
+preserves deterministic strong polynomiality.
+\end{theorem}
+
+Let $m=|G|$. We use the objective in \eqref{eq:addcol} as the working
+objective until we find a label-preserving
+integral improving direction, in which case we save that direction
+and use the zero objective to search for a feasible point.
+
+\begin{stepclaim}[Locating the last coordinate]\label{clm:colwindow}
+One can detect infeasibility of the real relaxation or find an
+optimum of that relaxation for the working objective with last
+coordinate $t^*$. If \eqref{eq:addcol} is feasible, it has an
+optimum for the working objective with $|t-t^*|\le (s+m)D$.
+\end{stepclaim}
+\begin{proof}
+Choose independent columns $C=F_{\cdot,J}$ spanning
+$\operatorname{col} F$
+and a nonsingular row basis $B$ of $C$. If $c^\top$ does not
+vanish on $\ker F$, record a direction of negative cost in this
+kernel with $t$-component zero. Take a rational kernel basis vector of nonzero cost, negated if its
+cost is positive. Clear its denominators and multiply by $m$.
+In this case set both $c$ and $c_t$ to zero for the remaining search. Henceforth the working
+objective on $x$ factors through $Fx$.
+
+In the real relaxation we can therefore represent $Fx$ by
+$Cz$, putting $x_J=z$ and setting the remaining coordinates to
+zero. With $y=Bz$ and $d=|\det B|$, the main inequalities
+become
+\[
+           d C B^{-1}y+d F_t t\le d b .
+\]
+The first block has integral entries of magnitude at most $D$
+by row replacement, so \cref{lem:onecolumnLP} handles this
+system with the arbitrary last column, the interval on $t$, and
+the working objective $c_J^\top B^{-1}y+c_t t$. Reject the problem
+if the relaxation is infeasible. In case of unboundedness
+decode a rational improving direction in the original variables,
+clear its denominators, multiply by $m$, and switch to zero
+objective. In all cases with a nonempty relaxation, obtain an LP optimum
+$(z^*,t^*)$ for the working objective, representing the original
+variables by $x_J=z^*$ and $x_{\bar J}=0$.
+To prove the proximity bound, apply the column-space bound
+\eqref{eq:directional} of \cref{lem:rowproximity}(ii) with the matrix
+\[
+                    R=\begin{pmatrix} F&F_t\\0&1\end{pmatrix}.
+\]
+Its rank is $s+1$, so the factor in \eqref{eq:directional} is $s+m$. Its column space is unchanged if we
+replace $F$ by $C$. For each circuit line choose an integral lift
+supported on $J$ and the last coordinate, using the cofactors of
+$s$ independent vanishing rows of this full-column-rank
+representation. The last cofactor omits $F_t$, so it is zero or
+an $s$-row minor of $C$ up to sign. Consequently, whenever the
+integer problem is feasible, there is an optimum for the working objective within the asserted distance.
+\end{proof}
+
+\begin{proof}[Proof of \cref{thm:column}]
+Apply \cref{clm:colwindow} and stop if the relaxation is
+infeasible. Enumerate all integers in
+$[t^*-(s+m)D,t^*+(s+m)D]\cap[\ell_t,u_t]$,
+rounding the endpoints by integer division. At a candidate $t$,
+call the original solver with right-hand side $b-F_tt$, target
+$r-t\gamma_t$, and the current cost vector on $x$. Add back the term
+$c_t t$ and keep a cheapest feasible pair. The real lower bound
+excludes unboundedness for each fixed $t$. If none is feasible,
+the proximity conclusion proves infeasibility. A saved direction
+is returned only together with a feasible pair. All linear solves,
+products of denominators, evaluations of labels, and right-hand
+side shifts have polynomial bit length. The stated call bound
+follows from the width of the window.
+\end{proof}
+
+\subsection{Deleted columns under a weaker minor bound}\label{sec:affine:delcol}
+
+Suppose deleting rows and columns of bounded rank, as in \cref{thm:near}, leaves a TU matrix, and all but one deleted column have polynomially bounded entries. Then it suffices to bound the minors of the TU part after adjoining any single deleted row, instead of all minors of $A$.
+
+\begin{proposition}[Unknown deleted columns]\label{cor:poly-columns}
+Fix a finite abelian group $G$, positive integers $h,k,\omega$, and an
+integer polynomial bound $\Phi$ in the dimensions, with $\Phi\ge \omega$. Let
+$A\in\Z^{p\times n}$, $c\in\Q^n$, $\gamma\in G^n$, and $r\in G$, and
+impose integral intervals on $x$ and on $Ax$, infinite ends allowed.
+Suppose there exist sets
+of columns $J$ and rows $R$, with complements $\bar J$ and $\bar R$, such that
+\begin{enumerate}
+\item $\operatorname{rank} A_{\cdot,J}\le h$, and all but at most
+      one of these columns have entries of absolute value at most $\Phi$,
+\item $\operatorname{rank} A_{R,\bar J}\le k$ and
+      $T=A_{\bar R,\bar J}$ is TU,
+\item adjoining any single row of $A_{R,\bar J}$ to $T$ gives
+      a matrix all of whose square minors have magnitude at most $\omega$.
+\end{enumerate}
+Then minimizing $c^\top x$ over integral $x$ in these intervals with
+$\gamma^\top x=r$ admits a deterministic strongly polynomial algorithm
+with all the outputs of \cref{thm:tu}. The sets $J,R$ need not be
+given.
+\end{proposition}
+\begin{proof}[Proof of \cref{cor:poly-columns}]
+We first bound the entries and minors of $A_{\cdot,\bar J}$, then
+reduce to columns of bounded entries, and then treat that case.
+
+\paragraph{Entry and minor bounds.}
+Every entry of $A_{\cdot,\bar J}$ is a $1$ by $1$ minor of $T$ with at
+most one row of $A_{R,\bar J}$ adjoined, so it has magnitude at most
+$\omega\le \Phi$. Every square minor of $A_{\cdot,\bar J}$ has magnitude at
+most $K=k!\omega^k$. In a nonzero minor at most $k$ rows come from $R$.
+The rows of the minor taken from $T$ are independent, since the
+minor is nonzero, so some square submatrix of them is nonsingular,
+hence of determinant $\pm1$ since $T$ is TU.
+Pivot on such a full set of columns for the other rows. Each remaining entry after elimination is a bordered pivot
+determinant divided by that unit determinant, hence has magnitude
+at most $\omega$. Expand the remaining determinant, allowing the pivot
+or the remainder to be empty. If the column of $J$ with large entries
+is omitted, any nonzero minor of $A$ uses at most $h$ columns of $J$,
+and expanding on these columns bounds all minors by $D'=K(1+p\Phi)^h$ for
+$p$ rows.
+
+\paragraph{Reduction to bounded entries.}
+Suppose some entry exceeds $\Phi$ in magnitude. By the entry bound it lies
+in the one column of $J$ with large entries, which it thus identifies; without it all minors are bounded by $D'$. Write the finite bounds on $Ax$ as inequalities on rows $\pm A_i$ and
+the finite bounds on the other variables as signed unit rows. Negating or repeating
+rows of $A$ adds no new nonzero minor magnitudes, and expansion along
+the unit rows keeps this bound for all orders. Apply
+\cref{thm:column} with the variable of the large column as $t$, its bounds as $\ell_t,u_t$, and these
+rows included. In each call, with $t$ fixed, pass the variable bounds
+as bounds on single coordinates, not as rows: as rows they could raise
+the rank of the remaining columns of $J$ above $h$. Each call is then an
+instance of the bounded case below, with shifted intervals and target
+and the same bound $\Phi$.
+
+\paragraph{Columns of bounded entries.}
+Now all entries have magnitude at most $\Phi$, so all minors are bounded
+by $D'$. Apply \cref{cor:finite} to $(x,Ax)$ with $D'$ as $D$; the
+intervals on $x$ and on $Ax$ then have polynomial width. This stops if the relaxation is
+infeasible and supplies the working objective and any improving
+direction.
+
+\begin{stepclaim}[Deleted columns]\label{clm:neartable}
+Suppose $\operatorname{rank} A_{\cdot,J}\le h$, the entries of
+$A_{\cdot,J}$ have magnitude at most $\Phi$, and the coordinate
+intervals have polynomial width. Over the intervals
+for $x_J$ alone we can list all attainable values
+$(A_{\cdot,J}x_J,\gamma_J^\top x_J)$ and a cheapest assignment
+for each in strongly polynomial time.
+\end{stepclaim}
+\begin{proof}
+Translate the intervals by their lower ends. Process the
+variables in turn, trying each allowed value and keeping a
+cheapest witness for each label and partial sum on a row basis
+of $A_{\cdot,J}$. There are at most $h$ sums of polynomial range
+by the entry and width bounds. Undo the translation and recover
+the full contribution by linearity.
+\end{proof}
+
+Call a pair $(J,R)$ \emph{correct} if it satisfies hypotheses 1--3.
+The algorithm runs the following steps.
+\begin{enumerate}[label=\textup{(\alph*)}]
+\item Run over the polynomially many pairs $(J,R)$ enumerated in the
+      proof of \cref{clm:findnear} in \cref{app:recognition}, and keep a pair only if $A_{\bar R,\bar J}$ is TU.
+\item For a kept pair, list the values of \cref{clm:neartable}. For each,
+      shift the intervals on $Ax$ by $-A_{\cdot,J}x_J$ and the target by
+      $-\gamma_J^\top x_J$, and restrict to the columns $\bar J$.
+\item Let $M=\binom{I_{\bar J}}{A_{\cdot,\bar J}}$, let $T_0$ be $M$
+            with the rows of $A_{R,\bar J}$ set to zero, and let $E'$ be a row basis of $M-T_0$ chosen among its rows. Its
+      rows are rows of $A_{R,\bar J}$, which has rank at most $k$ by the
+      construction in the proof of \cref{clm:findnear}, so $E'$ has at most $k$ rows.
+\item Enumerate the values of $E'x_{\bar J}$ as in the proof of
+      \cref{thm:near}. Each determines $(M-T_0)x_{\bar J}$; skip a value for which this vector is not integral. The intervals on $x_{\bar J}$ and those of
+      step~(b) on $A_{\cdot,\bar J}x_{\bar J}$ together bound
+            $Mx_{\bar J}$; subtracting $(M-T_0)x_{\bar J}$ from these bounds
+      gives intervals of polynomial width on $y=T_0x_{\bar J}$. Let $S$ index the identity rows of
+      $T_0$, so that $y_S=x_{\bar J}$. Take $y_{\bar S}=(T_0)_{\bar S}y_S$ as the initial TU
+      system, with cost and labels on $y_S$, and run one trial of
+      \cref{lem:trial} with the added equations $E'y_S=\tau$ for the enumerated
+            value $\tau$, with $D=K$, and with the index $2(n+p)|G|D'$ bounding the interval widths.
+\end{enumerate}
+
+\begin{stepclaim}[Correct pairs]\label{clm:correctpair}
+Step~\textup{(a)} keeps a correct pair. On a correct pair, $|e'v|\le\omega$ for every row $e'$ of $E'$ and every
+circuit direction $v$ of $T_0$. Hence, on a correct pair, for each value listed in
+step~\textup{(b)}, if the shifted problem is feasible, the cheapest
+point returned by its trials is optimal for it; otherwise every trial
+fails. On any other kept pair each trial returns a
+feasible point or nothing.
+\end{stepclaim}
+
+\begin{proof}
+Adding to the promised sets the columns and rows they span keeps the
+rank bounds and gives a pair enumerated in step~(a). The added columns
+lie in the promised $\bar J$, so their entries have magnitude at most
+$\omega\le \Phi$ by the entry bound. Removing columns from $\bar J$ and
+moving rows of the TU part into $R$ keep hypotheses 2 and 3. So this
+pair is correct, and step~(a) keeps it.
+
+The matrix $T_0$ is TU, being $T$ with unit and zero rows
+added, and has full column rank, since it contains $I_{\bar J}$. Choose $|\bar J|-1$ independent rows $N$ of
+$T_0$ vanishing on $v$. As in the paragraph before
+\cref{cor:readings}, $v$ is up to sign the vector of signed cofactors
+of $N$, so expanding along $e'$ gives $e'v=\pm\det\binom{N}{e'}$.
+Expanding this determinant along the unit rows of $N$ leaves a square
+minor of $T$ with the row $e'$ of $A_{R,\bar J}$ adjoined, so
+$|e'v|\le\omega$ by hypothesis~3. Since a trial retains only independent rows, the proof of
+\cref{cor:activity} gives the bounds $\mu_{H_i}\le i!\,\omega^i\le D$ that \cref{lem:trial} requires. On a row of $R$,
+where $T_0$ is zero, the shifted interval of step~(d) checks the
+enumerated value. \Cref{lem:trial} gives the rest.
+\end{proof}
+
+Finally, check each answer against the original intervals and label,
+add the working objective of the stored assignment of $x_J$, and return the cheapest verified answer
+together with the $x$-part of any saved improving direction, or report infeasibility
+if all fail.
+\end{proof}
+
+\subsection{A supplied rank-one change}\label{sec:affine:rankone}
+
+When $u$ is integral and $\binom{T}{v^\top}$ is TU, the expression $T+uv^\top$
+gives a one-row affine TU decomposition in the sense of
+Bader, Hildebrand, Weismantel, and Zenklusen
+\cite[Definition~1]{BHWZ}.
+
+Two applications below require bounds on the minors created by
+adjoining $v^\top$. The following form of the determinant
+argument of Celaya, Kuhlmann, and Weismantel \cite[Lemmas~12 and~19]{CKW}
+treats both.
+
+\statementspace
+\begin{lemma}[Minors after adjoining a row]\label{lem:twoRows}
+Let $T,u,v$ be integral, with $u\ne0$, and fix
+$\varsigma\in\{-1,0,1\}$. Every square minor of $T+\lambda uv^\top$
+is affine in $\lambda$ by multilinearity. Suppose that, writing
+each such minor as $\sigma+\lambda\xi$, we have $|\sigma|\le \omega$ and
+$|\varsigma\sigma-\xi|\le \omega'$ for some $\omega,\omega'\ge1$. Then every minor of
+$\binom{T}{v^\top}$ has magnitude at most $2\omega\omega'$.
+\end{lemma}
+\begin{proof}
+Assume $T$ has at least one column. Append the identity to $T$
+as rows and extend $u$ by zeros.
+The hypotheses persist by unit expansion, and it suffices to
+check full-size minors. For $n$ columns in $T$, put
+\[
+        T^+=[T\ u],\qquad f=(0,1),\qquad g=(v^\top,\varsigma).
+\]
+A determinant on $n$ rows of $T^+$ with $f$ appended equals
+$\sigma$. Appending $g$ instead gives $\varsigma\sigma-\xi$ by expansion
+along the last row, since $\xi$ sums the terms with one
+column replaced by its rank-one increment.
+
+For $n-1$ rows $I$ of $T^+$ write $[a,b]=\det(T^+_I,a,b)$ with
+$a,b$ appended as rows. Up to sign $[f,g]$ is the minor with
+$v^\top$ appended to $T_I$. If nonzero, complete $T^+_I$ to a
+basis with rows $p,p'$ of $T^+$. This is possible since $T^+$ has full
+column rank: in a dependence $Tw+cu=0$ the appended identity rows give
+$w=0$, and then $c=0$ since $u\ne0$. Expanding $f,g$ modulo the span of $T^+_I$ gives
+\[
+                    [f,g][p,p']=[f,p][g,p']-[f,p'][g,p].
+\]
+The right side has magnitude at most $2\omega\omega'$ and $[p,p']$ is a
+nonzero integer.
+\end{proof}
+
+\statementspace[5]
+\begin{proposition}[Optimization after a rank-one change]\label{prop:rankone}
+Let $T$ satisfy the hypotheses of \cref{thm:near}, and let $u,v$
+be integral vectors such that every square minor of
+$\binom{T}{v^\top}$ is bounded in magnitude by a fixed number.
+Given $T,u,v$, the problem of \cref{thm:near} for the matrix
+$T+uv^\top$, with the same cost, intervals, and label, has a
+deterministic strongly polynomial algorithm.
+
+In particular, let $T'$ be an integral matrix with all square
+minors bounded in magnitude by a fixed number and
+$\operatorname{rank}(T-T')\le1$. The same holds for
+$T+a(T-T')$, given $T,T'$ and any integer $a$.
+\end{proposition}
+
+\begin{proof}
+Introduce $t=v^\top x$ with zero label and cost, replacing
+$(T+uv^\top)x$ by $Tx+ut$. Off the $t$ column the matrix has
+the claimed all-orders bound and satisfies \cref{thm:near} with bounds
+$h+1,k+1$, the new row added to the deleted rows. The new row raises
+both ranks by at most one. Use
+\cref{thm:column}, treating the equation as two inequalities and
+the finite variable bounds as signed unit rows. In each call, pass the
+variable bounds as bounds on single coordinates rather than rows, as in the proof of \cref{cor:poly-columns}. The variable $t$ is
+determined by $x$ on both solutions and recession directions.
+
+For the second assertion the case $T=T'$ is immediate. Otherwise
+we must recover $v^\top$ and bound the minors using this extra row. Write
+$T-T'=u_0v^\top$ integrally, by taking for $v^\top$ a primitive
+direction of a nonzero row of the difference. Primitivity makes the coefficients in
+$u_0$ integral, and computing them requires only bounded integers.
+Apply \cref{lem:twoRows} with $\varsigma=1$, since $\sigma-\xi$ is
+the corresponding minor of $T'=T-u_0v^\top$. The first assertion
+now applies with $u=au_0$.
+\end{proof}
+
+\subsection{All minors in \texorpdfstring{$\mathcal S(a)$}{S(a)}}\label{sec:affine:alphabet}
+
+We first determine the minors of $T+a(T-T')$ when $T,T'$ are TU
+and $T-T'$ has rank at most one. Every square minor is affine
+in $a$, since terms using two columns of $T-T'$ vanish. Its
+values at $0$ and $-1$ are the corresponding minors $\sigma,\sigma'$ of
+$T,T'$. Thus its value at $a$ is $(a+1)\sigma-a\sigma'$, which belongs to
+\[
+          \mathcal S(a)=\pm\{0,1,a,a+1,2a+1\}.
+\]
+
+Celaya, Kuhlmann, and Weismantel
+\cite[Theorem~2 and Corollaries~1--2]{CKW} give polynomial-time
+algorithms for full-column-rank evaluations of polynomial matrices
+with these subdeterminants and for numerical matrices with the
+corresponding promise outside four exceptional parameter values.
+We recover $T$ and $T'$ directly from the numerical
+matrix and optimize with label constraints in strongly polynomial
+time.
+
+\begin{theorem}[A restriction on all minors]\label{thm:alphabet}
+Fix a finite abelian group $G$. Suppose that all square minors of an integral matrix
+$A$ with $n$ columns belong to $\mathcal S(a)$ for some integer
+$a\notin\{-3,-2,1,2\}$. Then minimizing $c^\top x$ for $c\in\Q^n$ over integral $x$ with integral interval bounds on
+$x$ and on $Ax$, infinite ends allowed, and a prescribed label in $G$ has a deterministic strongly polynomial algorithm with all
+the outputs of \cref{thm:tu}. Neither $a$ nor a representation
+over a polynomial ring is needed, and $A$ may have arbitrary rank.
+
+If a polynomial matrix $M(\lambda)$ is given with all square minors
+in $\pm\{0,1,\lambda,\lambda+1,2\lambda+1\}$, the same conclusion holds for
+$A=M(a)$ at every integer $a$.
+\end{theorem}
+
+\Cref{app:alphabet} proves \cref{thm:alphabet}. For the numerical case it first tests total unimodularity. Otherwise it assumes $a\ge3$ by the symmetry $\mathcal S(-1-a)=\mathcal S(a)$ and tries a constant number of candidates for $a$. It applies \cref{prop:rankone} to a candidate $a$ for which $A=(a+1)T-aT'$ with TU matrices $T,T'$ and $\operatorname{rank}(T-T')\le1$.
+
+\subsection{Rank-order minors in \texorpdfstring{$\mathcal S(a)$}{S(a)}}\label{sec:affine:rankalphabet}
+
+For inequalities we can often dispense with the promise on
+smaller minors. We return to \eqref{eq:ip}, where any coordinate
+bounds must already be included as rows of $A$. Suppose $A$ has full column rank and rank-order minors in $\mathcal S(a)$ for some integer $a\notin\{-3,-2,1,2\}$, and fix a row basis $B$.
+If $|\det B|=1$, adjoining unit rows turns each nonzero square minor of $AB^{-1}$ into a maximal minor of $A$ up to sign, so \cref{thm:alphabet} applies after the change
+of variables $z=Bx$.
+
+If $|\det B|>1$, we must enforce membership in $B\Z^n$.
+The group of \cref{lem:lattice} grows with $|\det B|$, which here can be arbitrarily large. The next theorem shows when a single auxiliary variable
+suffices for both the rank-one change and the lattice condition.
+
+\statementspace[5]
+\begin{theorem}[A restriction on rank-order minors]\label{thm:rankalphabet}
+Fix a finite abelian group $G$, and let $A,b,c,\gamma,r$ be as in \eqref{eq:ip}. Suppose the rank-order minors of $A$ have gcd one and
+belong to $\mathcal S(a)$ for some integer
+$a\notin\{-3,-2,1,2\}$. Then \eqref{eq:ip} admits a deterministic
+strongly polynomial algorithm with all the outputs of
+\cref{thm:tu}. This includes arbitrary integral interval bounds on
+$Ax$, infinite ends allowed; rows with vacuous bounds still count in the
+promise. The parameter $a$ need not be given.
+\end{theorem}
+
+For $a\ge3$ the four positive magnitudes in $\mathcal S(a)$ are
+pairwise coprime, so the gcd hypothesis rules out a
+single common nonzero magnitude greater than one. It allows,
+for example, rows $(a,0),(a+1,0),(0,1)$ transformed on the right
+by any unimodular matrix. These have no unimodular row basis
+and can have arbitrarily large entries even at fixed $a$.
+
+\paragraph{The gcd hypothesis.}
+Without this assumption the inequality problem includes subset
+sum. Given positive integer weights $w$ and $0\le b\le\sum_i w_i$,
+choose $d>\max\{2,\sum_i w_i\}$ and impose $0\le x\le1$ and
+$w^\top x+dt=b$ by inequalities in integer variables $x,t$.
+All nonzero maximal minors have magnitude $d$, allowed at $a=d$,
+and the equation forces $t=0$.
+
+\Cref{app:alphabet} proves \cref{thm:rankalphabet}. On a suitable row basis $B$ of determinant magnitude $d>1$, all fractional entries of $AB^{-1}$ come from one rank-one matrix. A single auxiliary variable then encodes both the rank-one change and membership in $B\Z^n$, and \cref{thm:column} applies to its column. For dependent columns, \cref{app:alphabet} constructs a full-column-rank factorization directly and uses only the lifting of \cref{lem:rank}.
+
+For equations with coordinate bounds we can instead impose the
+determinant promise on the equation matrix alone.
+
+\begin{corollary}[Equations with variable bounds]\label{cor:alphabetbox}
+Fix a finite abelian group $G$, and let the rank-order minors of an integral matrix $A$ belong to $\mathcal S(a)$ for
+some integer $a\notin\{-3,-2,1,2\}$. For $Ax=b$ with integral $b$ and integral interval
+bounds on the variables, infinite ends allowed, together with the objective, integrality, and label
+constraint of \eqref{eq:ip}, the conclusion of
+\cref{thm:rankalphabet} holds without the gcd assumption.
+\end{corollary}
+\Cref{app:alphabet} proves \cref{cor:alphabetbox}. When $Ax=b$ normalizes to a TU system it rejects a nonintegral right-hand side or applies \cref{thm:tu} directly; otherwise it parametrizes the integral solutions by a matrix whose maximal minors have gcd one.
+
+\subsection{Recognition from numerical data}
+
+Glanzer, Stallknecht, and Weismantel \cite[Theorems~1--3]{GSW}
+studied recognition, decomposition, and optimization for sets
+of at most three absolute maximal-minor values, counting zero; their recognition excludes two nonzero values in ratio two.
+Here the set can include five absolute values. While the
+maximal-minor structure of Celaya, Kuhlmann, and Weismantel \cite[Theorem~4]{CKW} concerns matrices
+over a polynomial ring, we can check the numerical promise directly.
+
+\statementspace
+\begin{proposition}[Testing the rank-order promises]\label{prop:recognize}
+There are deterministic strongly polynomial tests for both
+rank-order minor promises in \cref{thm:rankalphabet,cor:alphabetbox},
+with the integer parameter unspecified.
+\end{proposition}
+
+\Cref{app:alphabet} gives the tests and proves that they are exact.

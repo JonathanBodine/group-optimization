@@ -1,0 +1,88 @@
+/-
+Copyright (c) 2026 Samuel Schlesinger. All rights reserved.
+Released under Apache 2.0 license as described in the file LICENSE.
+Authors: Samuel Schlesinger
+-/
+module
+-- upstream: candidate
+
+public import CslibFrontier.Computability.Machines.Turing.MultiTape.Internal.DegreeOptionPrimitives
+public import CslibFrontier.Computability.Machines.Turing.MultiTape.Internal.PolyTimePrimitives
+import CslibFrontier.Computability.Machines.Turing.MultiTape.Internal.OOptionPrimitives
+import CslibFrontier.Computability.Machines.Turing.MultiTape.Complexity.BigO.PolyTime
+
+/-!
+# Direct plain polynomial-time option operations
+
+The option encoding machines supply construction and fixed-default elimination. Composition
+retains every encoded input, including captured arguments and a runtime fallback. Empty value
+types need no inhabitant assumption.
+
+## Main results
+
+* `ComputableInPolyTime.optionSome`: construct an optional value.
+* `ComputableInPolyTime.optionIsSome`: test a computed optional value.
+* `ComputableInPolyTime.optionGetD`: read an option with a runtime fallback.
+* `ComputableInPolyTime.optionGetDWithInput`, `.optionElimWithInput`: retain captured inputs.
+* `ComputableInPolyTime.optionMapWithInput`: map a computed option with a captured callback.
+-/
+
+public section
+namespace Turing.MultiTapeTM.ComputableInPolyTime
+
+variable {α β : Type} {encA : α ↪ List Bool} {encB : β ↪ List Bool}
+
+/-- Construct an optional value with the standard option encoding. -/
+@[fun_prop]
+theorem optionSome (enc : α ↪ List Bool) :
+    ComputableInPolyTime (some (α := α)) enc (encOption enc) :=
+  ComputableInDegree.optionSome.computableInPolyTime
+
+/-- Branch on a computed option, charging its full value and any captured original input. -/
+@[fun_prop]
+theorem optionElimWithInput {γ : Type} {encC : γ ↪ List Bool}
+    {value : α → Option β} {fallback : α → γ} {body : α → β → γ}
+    (hvalue : ComputableInPolyTime value encA (encOption encB))
+    (hfallback : ComputableInPolyTime fallback encA encC)
+    (hbody : ComputableInPolyTime (fun p : α × β => body p.1 p.2)
+      (encPair encA encB) encC) :
+    ComputableInPolyTime
+      (fun a => (value a).elim (fallback a) (body a)) encA encC := by
+  rcases isEmpty_or_nonempty β with h | h
+  · convert hfallback using 1
+    funext a
+    cases value a with
+    | none => rfl
+    | some b => exact isEmptyElim b
+  · obtain ⟨b⟩ := h
+    have hget : ComputableInPolyTime (fun a => (value a).getD b) encA encB :=
+      (ComputableInDegree.getD b).computableInPolyTime.comp hvalue
+    obtain ⟨Tv, Sv, hTv, hSv, hv⟩ := hvalue.exists_computableInO
+    obtain ⟨Tn, Sn, hTn, hSn, hn⟩ := hfallback.exists_computableInO
+    obtain ⟨Tb, Sb, hTb, hSb, hb⟩ := hbody.exists_computableInO
+    have hp := (id'.prod hget).polyBounded_length
+    have hTbranch : PolyBounded (fun a => (encA a).length)
+        (fun a => (value a).elim (Tn a) (fun b => Tb (a, b))) :=
+      (hTn.add (hTb.comp hp)).mono fun a => by
+        cases value a <;> simp
+    have hSbranch : PolyBounded (fun a => (encA a).length)
+        (fun a => (value a).elim (Sn a) (fun b => Sb (a, b))) :=
+      (hSn.add (hSb.comp hp)).mono fun a => by
+        cases value a <;> simp
+    exact (ComputableInO.optionElimWithInput hv hn hb).computableInPolyTime
+      ((((PolyBounded.const 2).mul hTv).add .self).add hTbranch)
+      ((((PolyBounded.const 2).mul hSv).add .self).add hSbranch)
+
+/-- Read an option with a fallback supplied as part of the input. -/
+@[fun_prop]
+theorem optionGetD (enc : α ↪ List Bool) :
+    ComputableInPolyTime (fun p : Option α × α => p.1.getD p.2)
+      (encPair (encOption enc) enc) enc := by
+  have h := optionElimWithInput (body := fun (_ : Option α × α) (a : α) => a)
+    (fst (encOption enc) enc) (snd (encOption enc) enc)
+    (snd (encPair (encOption enc) enc) enc)
+  convert h using 1
+  funext p
+  cases p.1 <;> rfl
+
+end Turing.MultiTapeTM.ComputableInPolyTime

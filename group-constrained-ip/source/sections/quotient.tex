@@ -1,0 +1,141 @@
+\section{Dependent columns and recognition of regular submatrices}\label{sec:layout}
+
+We give the reduction to independent columns used in \cref{sec:lattice,sec:regular,sec:affine,sec:dilation}, and prove
+\cref{lem:scales,clm:regcore,clm:findnear}.
+
+\subsection{Quotienting the integer kernel}
+
+Let $A\in\Z^{p\times n}$ have rank $s$. To remove the lineality
+space $\ker A$ of the linear relaxation while
+retaining integer solutions, we seek an independent set of
+generators for $A\Z^n$ and integral maps between the two coordinate
+systems.
+
+\begin{lemma}[Removing lineality]\label{lem:rank}
+Let $A\in\Z^{p\times n}$ have rank $s$, and suppose
+the rank-order minors of $A$, its $s$ by $s$ minors, have magnitude at most $\Delta$ for an integer $\Delta\ge1$. One can compute
+integral matrices $P\in\Z^{n\times s}$ and $Q\in\Z^{s\times n}$ with
+\[
+           QP=I_s,\qquad A=FQ,\qquad F=AP,\qquad
+           \Delta(F)\le\Delta .
+\]
+The matrix $F$ has full column rank and the same column space
+and row matroid as $A$.
+The integer program \eqref{eq:ip}, also with integral interval bounds on $Ax$, reduces to the full-column-rank
+problem for $F$, with label group a quotient of $G$. Computing $P,Q$ is deterministic and strongly polynomial for fixed
+$\Delta$. Given any integral $P,Q$ with $QP=I_s$ and $APQ=A$, whatever the minors
+of $A$, the reduction and lifting of all outputs are deterministic and strongly polynomial for fixed $G$.
+\end{lemma}
+\begin{proof}
+We will replace generators until the lattice of $s$ independent
+columns contains all columns of $A$. To measure progress, choose $s$ independent rows $D$ of $A$ and $J$ with $D_{\cdot,J}$ nonsingular. Initialize $P$ with columns $e_j$ for $j\in J$, so $B=DP=D_{\cdot,J}$. Whenever some $v=B^{-1}D_{\cdot j}$
+has a nonintegral entry $v_i$, replace column $i$ of $P$ by
+$e_j-P\lfloor v\rfloor$ and update $B=DP$.
+Each replacement multiplies $\det B$ by
+$v_i-\lfloor v_i\rfloor\in(0,1)$, so the positive integer
+$|\det B|$ decreases strictly and there are fewer than $\Delta$
+replacements. All floors use determinant ratios, and only a bounded number
+of successive basis updates on polynomial-length data occur. At termination
+$Q=B^{-1}D$ is integral and $QP=I_s$. Since the rows of $D$ span
+those of $A$, also $APQ=A$. Thus $F=AP$ has full column rank and the asserted column space
+and row matroid. For the initial column basis indices $J$
+we have $A_{\cdot,J}=FQ_{\cdot,J}$ with the second factor
+nonsingular and integral. Taking $s$-row minors proves the bound
+on $F$. Rank zero gives the empty factors.
+
+The cost and label may differ at points with the same value of
+$Ax$. Write $\Pi(x)=\gamma^\top x$
+and put $L=I_n-PQ$. The integral preimages of $y=Qx$ are exactly
+$Py+L\Z^n$, because $QL=0$ and $x=PQx+Lx$. Let $K=\Pi(L\Z^n)$.
+Use the label of $Py$ modulo $K$ with target $r+K$, where $r$
+denotes the original group target. Generate $K$ by the labels
+of the columns of $L$, keeping a preimage for each element.
+A feasible $y$ then lifts to $Py+Lz$ by choosing the preimage
+of $r-\Pi(Py)$. An improving direction of label zero lifts by the same rule with
+target zero.
+
+If $c^\top L=0$, optimize with cost $c^\top P$ on $y$ and lift
+points and improving directions as above. Otherwise use zero cost, and on finding
+a feasible point return also $|G|$ times a suitably signed column
+of $L$ of negative cost. This direction has label zero and lies in
+$\ker A$. The rank-zero case checks the bounds at zero and uses the same
+subgroup and cost tests.
+\end{proof}
+
+\subsection{Recognizing the regular submatrices}\label{app:recognition}
+
+We give the tests used in \cref{sec:regular,sec:near}. First we
+recover a TU representation when one exists. Then we search for
+a submatrix to which this test applies.
+
+\begin{proof}[Proof of \cref{lem:scales}]
+If $T$ is TU and \eqref{eq:scales} holds, the scalings and the invertible change $M=CB^{-1}$ give $C$ the regular row matroid of $T$. Conversely, suppose $C$ has a regular
+row matroid. Take a TU representation, keep independent columns
+spanning its column space, and normalize it on the same row basis
+as $C$. The resulting matrix $S$ is TU by completion with identity
+rows. A square submatrix of $S$ is singular precisely when the
+corresponding submatrix of $M$ is. Indeed, adjoining the complementary
+identity rows tests whether the resulting row indices form a basis.
+Repeated indices force both determinants to vanish. In particular
+$S$ and $M$ have the same support.
+
+On each edge $ij$ of the support graph put $r_{ij}=M_{ij}/S_{ij}$.
+An induced cycle gives a square submatrix with two nonzero
+determinant terms. In $S$ these are units and must cancel by
+total unimodularity. Thus the two terms cancel in $M$ as well,
+so the products of the ratios $r_{ij}$ on alternate edges agree.
+Splitting along chords and canceling common factors gives the
+same identity on every cycle.
+
+It follows that $r_{ij}=a_i/b_j$ for nonzero scalars $a_i,b_j$.
+Indeed, start one scalar at one per component and propagate
+along a spanning tree. Each remaining edge closes a cycle,
+whose product identity gives the required ratio on that edge.
+Taking absolute values gives $u_i=|a_i|$ and $t_j=|b_j|$.
+Taking signs shows that $\operatorname{sign}M$ is a row and
+column signing of $S$ and hence TU.
+
+For the test we need only $M$. Propagate positive scales by
+$u_i=|M_{ij}|t_j$, check all edge ratios, and test
+$\operatorname{sign}M$ by \cref{cor:tutest}. Each scale is
+a product or quotient of linearly many entries of polynomial
+bit length, so the test is strongly polynomial.
+\end{proof}
+
+\begin{proof}[Proof of \cref{clm:regcore}]
+Enumerate sets of at most $k$ independent rows. This takes at
+most $(p+1)^k$ trials by padding an increasing list with a null
+symbol. Remove all rows in the span of the chosen set and
+restore a minimal set of removed rows giving full column rank.
+Test the resulting matrix by \cref{lem:scales}.
+
+When the chosen set spans the promised deleted rows,
+the retained rows before restoration form a restriction of a
+regular matroid. By minimality each restored row is a coloop of the result, and adding coloops keeps a matroid regular.
+The test therefore succeeds on this trial. On any successful
+trial all omitted rows lie in the chosen span.
+\end{proof}
+
+\begin{proof}[Proof of \cref{clm:findnear}]
+Enumerate sets of at most $h$ independent columns and let $J$
+consist of all columns in their span. For each choice enumerate
+sets of at most $k$ independent rows on $\bar J$, taking $R$ to
+consist of all rows in their span there. Test \eqref{eq:near}
+by \cref{lem:scales}. The two rank bounds hold by construction,
+and there are polynomially many trials for fixed $h,k$.
+
+Let $J_0,R_0$ satisfy the promise of \cref{thm:near}. Choosing a
+basis of the columns in $J_0$ gives $J\supseteq J_0$. The rows
+in $R_0$ restricted to $\bar J$ still have rank at most $k$, so
+we can choose a basis of these rows and obtain $R\supseteq R_0$.
+
+Removing the columns in $J\setminus J_0$ from \eqref{eq:near} for $J_0,R_0$ amounts to
+contracting their unit rows in the row matroid. To see this,
+normalize a TU representation on the unit row indices. In both
+representations delete the columns in $J\setminus J_0$ and the corresponding
+unit rows. A set of remaining rows is independent precisely when
+it was independent together with those unit rows before deletion.
+Thus the reduced matrix still has a TU representation, and so
+does its restriction obtained by deleting the rows
+in $R\setminus R_0$. This trial passes the test.
+\end{proof}

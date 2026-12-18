@@ -1,0 +1,12 @@
+{
+  "challenge_module": "Challenges.GroupConstrainedIP.RegularRows",
+  "solution_module": "GroupOptimization.GroupConstrainedIP.RegularRows",
+  "theorem_names": [
+    "GroupOptimization.GroupConstrainedIP.regularRows"
+  ],
+  "permitted_axioms": [
+    "propext",
+    "Quot.sound",
+    "Classical.choice"
+  ]
+}

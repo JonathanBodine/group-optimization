@@ -1,0 +1,387 @@
+\section{Transversals of positive sets (proof of Theorem~\ref*{thm:positive})}\label{sec:transversal}
+
+This section proves \cref{thm:positive}, used in \cref{sec:algorithm},
+\cref{sec:applications}, and \cref{sec:localproof}. \Cref{clm:trim} is reused in
+\cref{sec:limitations,sec:localproof}, and \cref{lem:scale,lem:sumset}
+in \cref{sec:localproof}.
+
+Let $G$,
+$\cL$, $F$, and $g$ satisfy the hypotheses of \cref{thm:positive}.
+Recall that $X\in\cL$ is positive if $F(X)>0$, and minimal positive if
+it is positive and no proper subset of $X$ in $\cL$ is positive.
+For $J\subseteq V$ let $\cL_J=\pin{\emptyset}{J}$, the members
+avoiding $J$, a ring family containing $\emptyset$. Write $\tau$ for the
+\emph{transversal number} of the positive sets of $\cL$, the minimum size of
+a set meeting all of them. Excluding $j$
+elements  lowers the transversal number by at most $j$.
+
+For $J\subseteq V$ let $T_J$ be the union of the minimal positive
+sets avoiding $J$, which are the minimal positive sets of $\cL_J$.
+Then $T_J\in\cL$.
+
+\begin{proof}[Proof of \cref{thm:positive} assuming \cref{lem:scale,lem:regions,lem:exchange}]
+For $m=1$ there are no positive sets. Let $m\ge2$, assume the
+result for smaller groups, and suppose that $\tau>12(m-1)$.
+
+Put $b=4(m-1)+1\le\tau$. \Cref{lem:scale} gives a set $J_0$ of
+fewer than $b$ elements and $\delta>0$ with $F(T_J)\ge(b-|J|)\delta$
+for all $J$ and equality at $J_0$. Write $T=T_{J_0}$, $M=F(T)$, and $N_v=T_{J_0\cup\{v\}}$. Inequality \eqref{eq:trim} gives
+$M-F(N_v)\le\delta$ for every $v\in V$.
+
+Excluding $J_0$ leaves transversal number more than $8(m-1)$, since
+$|J_0|\le4(m-1)$. So \cref{lem:regions} applies with $J=J_0$. It builds a member $U\subseteq T$ and $2(m-1)$
+disjoint sets $D_i\subseteq U$, two for each nonzero character, with the character nonzero on their labels. \Cref{lem:exchange} needs two sets per character because \cref{lem:onepin} loses a factor of two.
+
+\Cref{lem:exchange} chooses one element in each $D_i$ and shows that
+every member $X$ avoiding these $2(m-1)$ elements has
+$F(X)\le2(m-1)\delta$. Return to the original family and exclude only
+the set $J_1$ of chosen elements. Then $T_{J_1}$ avoids $J_1$, so
+$F(T_{J_1})\le2(m-1)\delta$, while \cref{lem:scale} gives
+$F(T_{J_1})\ge(b-2(m-1))\delta=(2m-1)\delta$, a contradiction.
+\end{proof}
+
+\subsection{Minimal positive sets and the values of their unions}
+
+\begin{lemma}[Unions of minimal positive sets]\label{clm:trim}
+Let $V$ be a finite set, let $\cL\subseteq2^V$ be a ring family containing $\emptyset$, and let
+$F\colon\cL\to\R$ be supermodular with $F(\emptyset)=0$. Every union
+of minimal positive sets maximizes $F$ among its subsets in $\cL$,
+and has positive value if it is nonempty.
+\end{lemma}
+\begin{proof}
+Starting with any such subset $X$, adjoin in turn the minimal
+positive sets $R$ forming the union. If $R\not\subseteq X$, then
+$X\cap R\subsetneq R$, so $F(X\cap R)\le0$ by minimality and
+$F(X\cup R)\ge F(X)+F(R)-F(X\cap R)>F(X)$. Starting
+at $X=\emptyset$ shows that a nonempty union has positive value.
+\end{proof}
+
+\begin{lemma}[Values after excluding elements]\label{lem:scale}
+Let $V$ be a finite set, let $\cL\subseteq2^V$ be a ring family containing $\emptyset$, and let $F\colon\cL\to\R$ be supermodular with $F(\emptyset)=0$. For
+$J\subseteq V$ let $T_J$ be the union of the minimal positive sets
+avoiding $J$, and let $\tau$ be the transversal number of the
+positive sets. For an integer $1\le b\le\tau$ put
+\[
+       \delta=\min_{|J|<b}\frac{F(T_J)}{b-|J|},
+\]
+and let $J_0\subseteq V$ with $|J_0|<b$ attain this minimum. Then $\delta>0$, and for every $J\subseteq V$,
+\begin{equation}\label{eq:floor}
+       F(T_J)\ge (b-|J|)\delta .
+\end{equation}
+Write $T=T_{J_0}$, $M=F(T)$, and $N_v=T_{J_0\cup\{v\}}$, the union of the minimal positive sets of $\cL_{J_0}$ that avoid $v$. For every
+$v\in V$ and every $X\in\cL$ contained in $T$,
+\begin{equation}\label{eq:trim}
+       F(X)-F(X\cap N_v)\le M-F(N_v)\le\delta .
+\end{equation}
+\end{lemma}
+\begin{proof}
+For $|J|<b$ some minimal positive set avoids $J$, so the
+ratios are positive by \cref{clm:trim}. For $|J|\ge b$ the
+bound \eqref{eq:floor} follows from $F(T_J)\ge0$ (\cref{clm:trim} for $\cL_J$).
+Since $F(T_{J_0})=(b-|J_0|)\delta$, applying \eqref{eq:floor} to
+$J=J_0\cup\{v\}$, of size at most $|J_0|+1$, gives $M-F(N_v)\le\delta$. The first inequality
+in \eqref{eq:trim} follows from supermodularity and
+$F(X\cup N_v)\le M$ (\cref{clm:trim}).
+\end{proof}
+
+\subsection{Disjoint sets with nonzero labels}\label{sec:profiles}
+
+Recall that a character of $G$ is a homomorphism $\chi\colon G\to\Q/\Z$;
+by duality for finite abelian groups there are $m$ of them.
+
+\begin{lemma}[Disjoint sets with nonzero labels]\label{lem:regions}
+Let $G$, $\cL$, $F$, and $g$ be as in \cref{thm:positive}, let
+$m\ge2$, and assume that \cref{thm:positive} holds for groups of
+smaller order. Let $J\subseteq V$ be such that the family $\cR$ of
+minimal positive sets of $\cL_J$ has transversal number at least
+$8(m-1)$. Put
+$T=\bigcup\cR$, $M=F(T)$, and
+$N_v=\bigcup\{X\in\cR:v\notin X\}$, and let $\delta>0$ satisfy
+$M-F(N_v)\le\delta$ for all $v\in V$. Then there is a member $U\in\cL_J$ contained in $T$, with $2(m-1)$ pairwise disjoint subsets $D_i$. Each $D_i$ has a character $\chi_i$ that is nonzero on $g(D_i)$, each nonzero character occurs exactly twice, and the following hold.
+\begin{enumerate}[label=\textup{(\roman*)}]
+\item Each $D_i=U\setminus N_i$ for some $N_i\in\cL_J$ contained in
+$T$ with $F(N_i)\ge M-\delta$.
+\item The set $U$ consists of those elements of $T$ outside at most one $N_i$.
+\end{enumerate}
+\end{lemma}
+\begin{proof}
+For each $v\in T$ record its
+\emph{profile} $\cP(v)=\{X\in\cR:v\in X\}$. Write $C_\cP$ for the set of
+elements with profile $\cP$, an atom of the set algebra on $T$ generated by
+$\cR$, and give $\cP$ the label $g(C_\cP)$.
+Let $v\in C_\cP$. An atom lies inside or is
+disjoint from each member of $\cR$, hence inside or disjoint from the
+union $N_v$. So $C_{\cP'}\subseteq N_v$ exactly when some member of $\cR$ containing
+$C_{\cP'}$ avoids $v$, that is, when $\cP'\not\subseteq\cP$.
+
+\begin{stepclaim}[Choosing profiles]\label{clm:profiles}
+We can assign two profiles to each nonzero character so that
+all $2(m-1)$ profiles are pairwise incomparable and every profile $\cP$
+assigned to $\chi$ satisfies $\chi(g(C_\cP))\ne0$.
+\end{stepclaim}
+\begin{proof}
+Scan the profiles in order of nonincreasing size. A profile contained in a chosen one is \emph{skipped}. For any other profile $\cP$, if some nonzero character $\chi$ with fewer than two profiles satisfies $\chi(g(C_\cP))\ne0$, assign $\cP$ to such a $\chi$ and call
+$\cP$ \emph{chosen}; otherwise call $\cP$ \emph{unused}. Each atom is
+called chosen, skipped, or unused according to its profile. The chosen profiles are
+pairwise incomparable: a profile reached later is no larger than any already chosen, so it cannot strictly contain one; not being skipped, it is not contained in one either.
+
+Suppose some nonzero character $\chi$ has fewer than two profiles at the end.
+Every unused profile then has label in
+$\ker\chi$: when such a profile was reached, $\chi$ had fewer than two, so $\chi$ vanishes on its label. Exclude
+one representative of each of the fewer than $2(m-1)$ chosen atoms, keeping the members
+of $\cR$ that avoid them. Each
+surviving member avoids all chosen atoms, hence also all
+skipped atoms, since a member containing a skipped atom also contains
+a chosen atom whose profile contains the skipped one.
+
+Consider the ring family of members of $\cL_J$ that are unions
+of unused atoms. This family contains
+$\emptyset$ and all the surviving members of $\cR$. Give one
+element of each unused atom the label of the whole atom, which lies in $\ker\chi$, and give
+all other elements label zero. This preserves the label of every
+member of the new family. Its members of label zero therefore still
+have nonpositive value, and the induction hypothesis for $\ker\chi$ gives a transversal of
+size at most $12(|\ker\chi|-1)$ for its positive sets.
+
+But a transversal of the surviving members, together with the fewer than $2(m-1)$
+excluded representatives, meets all of $\cR$. So the surviving members
+alone require at least $6(m-1)$ elements, which exceeds $12(|\ker\chi|-1)$ since $|\ker\chi|\le m/2$. Hence every nonzero character
+receives two profiles.
+\end{proof}
+
+Among all assignments satisfying \cref{clm:profiles},
+choose $\cP_1,\ldots,\cP_{2(m-1)}$, with $\cP_i$ assigned to the
+character $\chi_i$, minimizing $\sum_i|\cP_i|$.
+Set $N_i=N_v$ for some $v\in C_{\cP_i}$ and let
+$U$ consist of the elements of $T$ outside at most one $N_i$.
+Then $U=\bigcup_i\bigcap_{j\ne i}N_j$, so $U\in\cL_J$.
+The sets $D_i=U\setminus N_i$ are disjoint and
+$F(N_i)\ge M-\delta$ for every $i$ by hypothesis.
+
+Incomparability gives $C_{\cP_i}\subseteq D_i$. Every other atom
+in $D_i$ has profile $\cP'\subsetneq \cP_i$ incomparable with all
+$\cP_j$ for $j\ne i$. Indeed $\cP'\not\subseteq \cP_j$ because the
+atom lies in $N_j$, and $\cP_j\not\subseteq\cP'$, since $\cP'\subseteq\cP_i$
+and $\cP_j\not\subseteq\cP_i$. If $\chi_i$
+were nonzero on the label of that atom, replacing $\cP_i$ by $\cP'$
+would contradict minimality. Thus
+$\chi_i(g(D_i))=\chi_i(g(C_{\cP_i}))\ne0$.
+\end{proof}
+
+\subsection{A nonzero label at bounded cost}
+
+In \cref{sec:exchange} we must choose an element $v$ of a set $D$ of
+nonzero label before knowing which subset of $D$ containing $v$ will be
+available for deletion.
+
+\statementspace[4]
+\begin{lemma}[Nonzero label at bounded cost]\label{lem:onepin}
+Let $D$ be a finite set, let $\cD\subseteq2^D$ be a ring family containing $D$, and let
+$c\colon\cD\to\R_{\ge0}$ be submodular. Give the elements additive
+labels $g_v$ in an abelian group with $g(D)\ne0$. There is an element
+$v\in D$ such that every $X\in\cD$ containing $v$ contains some
+$Y\in\cD$ with
+\[
+             g(Y)\ne0,\qquad c(Y)\le2c(X).
+\]
+\end{lemma}
+\begin{proof}
+Call $X\in\cD$ \emph{bad} if it contains no such $Y$.
+Every bad set has label zero, since otherwise $Y=X$ works. Suppose,
+for contradiction, that the bad sets have union $D$. Take a smallest collection $X_1,\ldots,X_{i^*}$ of them whose union
+$\bigcup_jX_j$ has nonzero label. The collection has at least two members, and every proper
+nonempty subunion has label zero. Put $O_i=X_i\cap\bigcup_{j\ne i}X_j$.
+Both sets in this intersection have label zero, so additivity gives
+\[
+       g(O_i)=g(X_i)+g\Bigl(\bigcup_{j\ne i}X_j\Bigr)-g\Bigl(\bigcup_jX_j\Bigr)
+             =-g\Bigl(\bigcup_jX_j\Bigr)\ne0 .
+\]
+Put
+$O_i^-=X_i\cap\bigcup_{j<i}X_j$ for $i>1$ and
+$O_i^+=X_i\cap\bigcup_{j>i}X_j$ for $i<i^*$. Scanning the sets in order,
+submodularity gives
+\[
+        \sum_{i>1} c(O_i^-)
+        \le\sum_i c(X_i)-c\Bigl(\bigcup_jX_j\Bigr)
+        \le\sum_i c(X_i),
+\]
+and scanning in reverse order gives the same bound for the
+sum of the $c(O_i^+)$. Now $O_1=O_1^+$, $O_{i^*}=O_{i^*}^-$, and
+$O_i=O_i^-\cup O_i^+$ for $1<i<i^*$, where submodularity
+and $c\ge0$ give $c(O_i)\le c(O_i^-)+c(O_i^+)$. Hence $\sum_i c(O_i)\le 2\sum_i c(X_i)$,
+so $c(O_i)\le2c(X_i)$ for some $i$.
+Then $X_i$ contains $O_i$, which has nonzero label, contradicting that
+$X_i$ is bad. So the bad sets do not cover $D$, and
+any $v\in D$ outside all of them works.
+\end{proof}
+
+\subsection{Covering the group by subset sums}
+
+In \cref{sec:exchange} a prescribed label must be reached as a sum of labels of disjoint deletions, at most one for each nonzero character.
+
+For $A\subseteq G$ let $\stab(A)=\{a\in G:A+a=A\}$ be its
+stabilizer, a subgroup of $G$.
+
+\begin{lemma}[Greedy selection of summands]\label{lem:sumset}
+Let $G$ be a finite abelian group, let $(A_j)_{j\in I}$ be a finite list of subsets of $G$ containing $0$, and let $A$ be their sumset. Go through the sets in any given order and keep $A_j$ exactly
+when it enlarges the sumset of the sets kept so far, initially $\{0\}$. Then at most
+$|A|-1$ sets are kept, their sumset is $A$, and every discarded set
+lies in $\stab(A)$.
+\end{lemma}
+\begin{proof}
+The kept sumset grows strictly from $\{0\}$ to at most $|A|$
+elements, so at most $|A|-1$ sets are kept. If $A_j$ is discarded
+when the kept sets have sumset $A'$, then $A'\subseteq A'+A_j$ since
+$0\in A_j$, and equal sizes give $A'+a=A'$ for every $a\in A_j$. So the kept sumset always equals the sumset of all sets processed so
+far, and finally equals $A$. Since $A$ is $A'$ plus the sets after
+$A_j$, each $a\in A_j$ fixes $A$, so every discarded set lies in $\stab(A)$.
+\end{proof}
+
+\statementspace
+\begin{lemma}[Subset sums]\label{lem:characters}
+Let $G$ be a finite abelian group, and for each nonzero character
+$\chi$ of $G$ let $a_\chi\in G$ satisfy
+$\chi(a_\chi)\ne0$. Then every element of $G$ is a sum
+$\sum_{\chi\in I}a_\chi$ for some set $I$ of nonzero characters.
+\end{lemma}
+\begin{proof}
+Let $\Sigma$ be the set of these sums and $K=\stab(\Sigma)$. Since
+$\Sigma$ is a union of $K$-cosets, its image in $G/K$ has trivial
+stabilizer. The following estimate for the size of this image is a special case of Kneser's addition theorem~\cite{Kneser}. We give a direct argument. Apply \cref{lem:sumset} to the sets $\{0,a_\chi+K\}$ in
+this quotient. A discarded set lies in the trivial stabilizer of the image of
+$\Sigma$, so every set $\{0,a_\chi+K\}$ with $a_\chi\notin K$ is
+kept. Hence the image of $\Sigma$ has size at least one plus the
+number of characters $\chi$ with $a_\chi\notin K$. By duality for finite abelian groups, exactly $|G/K|-1$ nonzero
+characters vanish on $K$, and each has $a_\chi\notin K$, since
+$\chi(a_\chi)\ne0$. Thus the image is all of $G/K$, giving
+$\Sigma=G$.
+\end{proof}
+
+\subsection{Correcting the label by a deletion}\label{sec:exchange}
+
+\begin{lemma}[Label correction]\label{lem:exchange}
+In the setting of \cref{lem:regions}, with $U$, $D_i$, $N_i$, and
+$\chi_i$ as given there, one can choose one element of each $D_i$ such that every $X\in\cL$ avoiding these $2(m-1)$ elements
+satisfies $F(X)\le2(m-1)\delta$.
+\end{lemma}
+\begin{proof}
+Define the family of allowed deletions from $U$ and their \emph{loss} by
+\[
+ \mathcal Y=\{Y\subseteq U:U\setminus Y\in\cL\},\qquad
+ c(Y)=F(U)-F(U\setminus Y).
+\]
+Then $c$ is submodular on the ring family $\mathcal Y$, and $c(\emptyset)=0$.
+For $X\in\cL$ put $W=U\setminus X$. Then $W\in\mathcal Y$. For
+$Y\subseteq W$ the intersection $X\cap(U\setminus Y)$ equals $U\setminus W$, which has
+value $F(U)-c(W)$. So supermodularity gives
+\begin{equation}\label{eq:join}
+   F\bigl(X\cup(U\setminus Y)\bigr)\ge F(X)+c(W)-c(Y)
+                   \qquad(Y\in\mathcal Y,\ Y\subseteq W).
+\end{equation}
+It suffices to find $Y\in\mathcal Y$ with
+$Y\subseteq W$, $g(Y)=g(X\cup U)$, and $c(Y)\le c(W)+2(m-1)\delta$. Then $X\cup(U\setminus Y)$ has label zero, since $Y$ avoids $X$. So its value is at most zero, and \eqref{eq:join} gives $F(X)\le2(m-1)\delta$.
+
+\Cref{lem:onepin} needs a nonnegative function, so choose $U_i\in\cL$ with $U\setminus D_i\subseteq U_i\subseteq U$
+maximizing $F$. Let $\cD_i=\{Y\in\mathcal Y:Y\subseteq D_i\}$, a ring family with largest
+member $D_i$, since $U\setminus D_i=U\cap N_i\in\cL$ by
+\cref{lem:regions}(i). Define the shifted loss
+\[
+ c_i(Y)=F(U_i)-F(U\setminus Y)\qquad(Y\in\cD_i).
+\]
+Then $c_i\ge0$, since $U\setminus Y$ lies between $U\setminus D_i$
+and $U$. Also $c_i=c+\bigl(F(U_i)-F(U)\bigr)\ge c$, since $U$ itself was a
+candidate for $U_i$.
+
+Now use \cref{lem:onepin} with the function $c_i$ and labels $\chi_i\circ g$ to
+choose $v_i\in D_i$. For any $X\in\cL$ avoiding all $v_i$, the subset
+$W_i=D_i\cap W=D_i\setminus X$ contains $v_i$ and belongs to $\cD_i$ by
+intersection. For each nonzero character order its two sets
+$D_i,D_j$ so that $c_i(W_i)\le c_j(W_j)$; the order depends on $X$,
+but the elements $v_i$ do not. Applying \cref{lem:onepin}
+in $\cD_i$ gives a deletion $Y_i\in\cD_i$ inside $W_i$ with
+\[
+    \chi_i(g(Y_i))\ne0,\qquad
+    c_i(Y_i)\le 2c_i(W_i)\le c_i(W_i)+c_j(W_j).
+\]
+Thus each nonzero character gets a deletion $Y_i$ inside the first set $D_i$ of its pair (\cref{fig:regions}). By \cref{lem:characters} we may choose a set $I$ of indices of these
+deletions whose labels sum to $g(X\cup U)$. Put $Y=\bigcup_{i\in I}Y_i$.
+
+\begin{figure}[tb]
+\centering
+\begin{tikzpicture}[x=.94cm,y=.83cm,font=\small]
+ \fill[ink!6] (0,0) rectangle (11.8,2.95);
+ \foreach \x in {.35,4.03,7.71}{
+   \fill[accent!12] (\x,.34) rectangle ++(3.15,2.27);
+   \fill[ink!14] (\x,.34) rectangle ++(3.15,.78);
+ }
+ \fill[ink!14] (-.6,-.37) rectangle (12.45,1.12);
+ \draw[ink,dashed,thick] (-.6,-.37) rectangle (12.45,1.12);
+ \draw[ink,thick] (0,0) rectangle (11.8,2.95);
+ \foreach \x in {.35,4.03,7.71}{
+    \draw[accent,thick] (\x,.34) rectangle ++(3.15,2.27);
+ }
+ \filldraw[fill=rust!18,draw=rust,thick] (.72,1.48) rectangle (2.08,2.31);
+ \node[text=rust] at (1.4,1.9) {$Y_i$};
+ \node[text=accent] at (2.81,1.91) {$W_i$};
+ \node[text=accent] at (5.61,1.91) {$W_j$};
+ \node[text=accent] at (9.29,1.91) {$\cdots$};
+ \node[text=ink] at (1.92,.72) {$D_i\cap X$};
+ \node[text=ink] at (5.61,.72) {$D_j\cap X$};
+ \node[text=ink] at (9.29,.72) {$\cdots$};
+ \node[above,text=ink] at (11.49,2.95) {$U$};
+ \node[right,text=ink] at (12.45,.35) {$X$};
+\end{tikzpicture}
+\caption{For the two sets $D_i,D_j$ of one character, with $c_i(W_i)\le c_j(W_j)$,
+we choose $Y_i$ inside $W_i=D_i\setminus X$. Deleting $Y_i$
+from $U$ preserves $U\cap X$. The outer solid box is $U$, the dashed box is $X$, and the large inner boxes represent the sets $D_i$.}\label{fig:regions}
+\end{figure}
+
+Each pair $D_i,D_j$ contributes at most $c_i(W_i)+c_j(W_j)$ to the
+sum of the $c_i(Y_i)$, and every $c_i$ is nonnegative. Since the $Y_i$
+are disjoint, submodularity and $c(\emptyset)=0$ therefore give
+\begin{equation}\label{eq:cYI}
+        c(Y)\le\sum_{i\in I}c(Y_i)\le\sum_{i\in I} c_i(Y_i)
+               \le\sum_{i=1}^{2(m-1)} c_i(W_i).
+\end{equation}
+To compare with $c(W)$, adjoin the full sets $D_i$ to $W$
+one at a time; all these sets lie in the ring family $\mathcal Y$. Since the $D_i$ are disjoint, each intersects the current set in $W_i$, so
+by submodularity the increase is at most
+$c(D_i)-c(W_i)=c_i(D_i)-c_i(W_i)$. Deleting $W\cup\bigcup_iD_i$ from $U$ leaves a member of $\cL_J$ inside $T$, of value at most $M$ by \cref{clm:trim} for $\cL_J$. So this deletion has loss at least $F(U)-M$, and hence
+\begin{equation}\label{eq:lossU}
+   F(U)-M\le c(W)+\sum_i\bigl(c_i(D_i)-c_i(W_i)\bigr).
+\end{equation}
+
+\statementspace[4]
+\begin{stepclaim}[Shifted loss of deleting the sets $D_i$]\label{clm:total}
+We have $\sum_ic_i(D_i)\le 2(m-1)\delta+F(U)-M$.
+\end{stepclaim}
+\begin{proof}
+The set $U\setminus D_i=U\cap N_i$ lies in both $U_i$ and $N_i$, and
+$U_i\subseteq U$. So $U_i\cap N_i=U\setminus D_i$, and
+supermodularity gives $c_i(D_i)\le F(U_i\cup N_i)-F(N_i)$.
+Replace two incomparable sets among the $U_i\cup N_i$ by their union
+and intersection until the sets are nested; this ends, since the sum of the squared sizes increases at each step. All sets stay in $\cL_J$ and every element is covered as often as
+before; by supermodularity the sum of the values of $F$ does not
+decrease.
+
+So the $j$th largest of the $2(m-1)$ nested sets
+consists of the elements covered at least $j$ times. The
+$(2m-3)$rd largest, the second smallest, is $U$.
+Indeed, by \cref{lem:regions}(ii) and $N_i\subseteq T$, the elements covered by at least $2m-3$ of the $N_i$ form $U$, and adding $U_i\subseteq U$ to each $N_i$ does not change this set. All other nested sets
+have value at most $M$, by \cref{clm:trim} applied to $\cL_J$. Hence
+$\sum_i(c_i(D_i)+F(N_i))\le\sum_iF(U_i\cup N_i)\le F(U)+(2m-3)M$,
+and $F(N_i)\ge M-\delta$ gives
+\[
+   \sum_i c_i(D_i)
+      \le (2m-3)M+F(U)-2(m-1)(M-\delta)
+      = 2(m-1)\delta + F(U)-M.\qedhere
+\]
+\end{proof}
+
+Combining \eqref{eq:cYI} and \eqref{eq:lossU} with \cref{clm:total} gives
+\[
+                c(Y)-c(W)\le \sum_ic_i(D_i)+M-F(U)\le2(m-1)\delta.
+\]
+The deletions in $I$ are disjoint, so $Y$ has label $g(X\cup U)$.
+\end{proof}
+

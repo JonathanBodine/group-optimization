@@ -1,0 +1,169 @@
+\subsection{LP preprocessing and recovery of improving directions}\label{app:status}
+
+We use the working objective of \cref{cor:center} here and in the
+reductions to finite intervals below. An infeasible relaxation settles
+the integer problem. When the relaxation is unbounded we also record a
+rational improving direction.
+
+Map the direction back by the linear part of each change of
+coordinates. In the original variables, multiply it by the product
+of the coordinate denominators and then by $m=|G|$. This gives an integral
+improving direction of label zero. The denominators are available
+from \cref{lem:lp} and linear solves, so the scaling uses polynomially
+many operations and its bit length is polynomial in the full input.
+If the remaining problem is infeasible, report infeasibility.
+Otherwise return the point found, together with the direction
+if one was recorded. Adding any nonnegative integer multiple of
+that direction preserves the constraints and the label.
+
+For \cref{cor:center}, the only further requirement is an integral
+optimum $x^0$ of the relaxation for the working objective.
+For this LP alone split each variable unbounded in both directions
+into the difference of two nonnegative variables. This duplicates
+columns with opposite signs, preserving total unimodularity, and
+the resulting polyhedron is pointed. Request an optimal vertex
+by \cref{lem:lp}. Independent tight equations have determinant
+$\pm1$ since bound constraints add only unit rows, so the vertex
+is integral. Recombining the split variables gives $x^0$.
+
+\subsection{Proximity beyond TU systems}\label{app:generalbox}
+
+We give the details of the extension used from \cref{sec:eqs}
+onward. Recall that $\mu(U)$ is the maximum absolute maximal
+minor of an integral column basis of $U$ divided by the gcd
+of those minors.
+
+\begin{lemma}[Circuit entries]\label{lem:minor}
+For every rational subspace $U$ we have
+\begin{equation}\label{eq:orth}
+                  \mu(U)=\mu(U^\perp).
+\end{equation}
+Every circuit $f$ of $U$ has $\norm{f}_\infty\le\mu(U)$.
+\end{lemma}
+\begin{proof}
+For \eqref{eq:orth}, take bases $\binom{I}{D}$ and
+$\binom{-D^\top}{I}$ after a row permutation. Expanding along
+the unit rows identifies complementary minors up to sign,
+so their primitive integer lists agree up to signs and order.
+
+Write $U=\ker A$ with $A$ integral of full row rank. For a circuit
+$f$ with support $S$, the columns indexed by $S$ are minimally
+dependent, so their dependence is unique up to scaling.
+Choose $j\in S$, extend $S\setminus\{j\}$ to a column basis,
+and adjoin $j$. On this enlarged set the signed determinants
+obtained by deleting one column at a time give a nonzero
+dependence proportional to $f$, vanishing on the basis columns
+outside $S$.
+
+Divide these determinants by the gcd of all maximal minors
+of $A$. The result is still integral, hence an integer multiple of
+$f$ since $f$ is primitive. Each entry is bounded in magnitude by
+$\mu(U^\perp)=\mu(U)$ by \eqref{eq:orth}, which proves the bound.
+\end{proof}
+
+A single argument gives proximity both for variables in an affine
+space and for the values $y=Ax$. In the latter case we must preserve a
+label on the original variables, so we choose the integral summands
+in those variables before measuring their effect on any row.
+
+\begin{lemma}[Proximity in two coordinate systems]\label{lem:rowproximity}
+Let $G$ be a finite abelian group of order $m$, let $c\in\Q^N$, $\gamma\in G^N$, and $r\in G$, and let $F\subseteq\R^N$
+be the feasible set in one of the two settings below, with
+integral interval bounds whose ends may be infinite. Let $x^*$
+minimize $c^\top x$ over $F$. If some integral $x\in F$ has
+$\gamma^\top x=r$, there is such an integral $x$ minimizing
+$c^\top x$ among them with the following bound.
+\begin{enumerate}[label=\textup{(\roman*)}]
+\item $F$ is an affine translate of a rational subspace $U$ intersected
+with intervals on $x$, and
+\[
+       \norm{x-x^*}_\infty\le(\dim U+m-1)\mu(U).
+\]
+\item $F$ is given by intervals on $Rx$, where $R$ is integral of
+rank $s$. Choose on each circuit line $L$ of $\operatorname{col}R$
+an image $Rv_L\in L\setminus\{0\}$ with $v_L$ integral. Then
+\begin{equation}\label{eq:directional}
+ |(R(x-x^*))_i|\le(s+m-1)\max_L |(Rv_L)_i|
+\end{equation}
+for all $i$, using zero for an empty maximum.
+\end{enumerate}
+\end{lemma}
+\begin{proof}
+Write $P=I$ in (i) and $P=R$ in (ii). Among labeled integer optima $z$, minimize $\norm{P(z-x^*)}_1$,
+which is attained since $Pz$ is integral.
+
+Expand $P(z-x^*)$
+conformally by \cref{lem:circuit} in $U$ or $\operatorname{col}R$,
+respectively. In (i) use the primitive circuits. In (ii) rescale
+each term to use the chosen $Rv_L$, changing its sign as needed.
+
+Treat the integer part of each coefficient as a list of unit
+copies of the corresponding vector in the original variables. If there were
+$m$ or more copies, some nonempty sublist would sum to a vector
+$d$ of label zero. Both $x^*+d$ and $z-d$ respect the intervals
+by conformality, and in (i) both remain in the affine space.
+The same comparison as in \cref{lem:local} makes $z-d$ an optimum.
+Its distance is smaller since $Pd$ is a nonempty sum of conforming
+nonzero vectors. This is a contradiction.
+
+Thus at most $m-1$ copies and at most $\dim U$ or $s$ fractional
+parts remain. Bounding each coordinate separately and using
+\cref{lem:minor} in (i) proves the two assertions.
+\end{proof}
+
+\begin{corollary}[Finite intervals and improving directions]\label{cor:finite}
+Fix a finite abelian group $G$ of order $m$, and let $D$ be a positive integer.
+Let a rational affine space $\bar x+U$ in $\R^N$ with $\mu(U)\le D$ be
+given by equations or by a point and a basis, and impose integral
+intervals on its coordinates, allowing infinite ends. Given a rational
+objective and a label constraint in $G$, in strongly polynomial time for $D$ fixed, or given as an index and bounded by a polynomial in $N$,
+we can perform the
+preprocessing of \cref{app:status} and restrict the integer
+search for the working objective to intervals of width at
+most $2NmD$. The restriction preserves feasibility and retains
+an optimum if feasible.
+\end{corollary}
+\begin{proof}
+Check consistency and compute a point and a basis if needed.
+Normalize a column basis of $U$ to the identity on a row
+basis $I$, obtaining $M$. Each entry of $M$ is a ratio of
+maximal minors. After dividing these minors by their gcd in
+an integral representation, we see that the entries have a
+common denominator at most $D$ and numerators of magnitude
+at most $D$. Try $1,\ldots,D$ for a multiplier clearing
+the denominators of $M$ in $x-\bar x=M(x_I-\bar x_I)$. The least such
+multiplier gives integral coefficients of polynomial size. 
+
+This representation allows us to apply \cref{lem:lp} as in
+\cref{app:status}.
+Let $v$ be the resulting real optimum for the working objective.
+Intersect the intervals with the box of radius $NmD$ about $v$
+and round inward. By \cref{lem:rowproximity}(i) this suffices
+since $\dim U+m-1\le Nm$ for $N\ge1$, and the case $N=0$
+is immediate. The fractions for $v$ have polynomial bit length,
+and rounding each endpoint takes one division with remainder.
+\end{proof}
+
+\subsection{Bounds in the column space (proof of Lemma~\ref*{lem:readbox})}\label{app:rowbox}
+
+\begin{proof}
+Choose a row basis $B$ of $A$ and put $d=|\det B|$. In the
+coordinates $z=Bx$, the real relaxation has inequalities
+\[
+             dAB^{-1}z\le d b
+\]
+and cost $c^\top B^{-1}z$. By row replacement, $dAB^{-1}$
+has integral entries of magnitude at most $\Delta$. Hence
+\cref{lem:lp} and the procedure in \cref{app:status} apply.
+Since $AB^{-1}$ has full column rank, the polyhedron is pointed. An optimal vertex for
+the working objective maps to an optimal vertex $x^*$ via $B^{-1}$.
+
+For each circuit line $L$ in $\operatorname{col} A$, the rows
+that vanish on its preimage have rank $n-1$, since the vectors
+in this space supported on a circuit form a line. The signed
+cofactor vector $v_L$ of $n-1$ independent such rows is nonzero
+and integral. Expanding by one more row gives
+$\norm{Av_L}_\infty\le\Delta$. Thus \cref{lem:rowproximity}(ii)
+with $R=A$ proves \eqref{eq:readbox}, and \cref{lem:lp} supplies $Bx^*$, hence $x^*$
+and $Ax^*$, as explicit fractions for rounding the bounds.
+\end{proof}

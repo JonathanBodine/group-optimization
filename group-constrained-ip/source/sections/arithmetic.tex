@@ -1,0 +1,224 @@
+\section{Linear programming and reduction to finite intervals}\label{app:lp}
+
+This appendix proves \cref{lem:lp} and its extension to one
+arbitrary column (\cref{lem:onecolumnLP}), then gives the LP
+preprocessing and the proximity bounds behind \cref{cor:finite} and
+\cref{lem:readbox}. We prove \cref{lem:lp} by adapting the objective rounding method of
+Tardos \cite{Tardos}. We give the argument because the
+extension to one arbitrary column will use a property of the
+comparisons made by the algorithm. Our only algorithmic input is
+Khachiyan's polynomial bit-time theorem for explicit LP
+\cite[Section~6]{Khachiyan}. The argument does not use the general LP algorithm announced by OpenAI \cite{OpenAILP}.
+
+Say a vector has \emph{polynomial size} if its encoding length is polynomial in
+the dimensions and the entry bit bound for the matrix. Integers of polynomial size computed by arithmetic can be written in binary by repeated
+division by two. Clearing denominators on data of polynomial size suffices for
+Khachiyan's integral input convention.
+
+\subsection{The subroutine for matrices of polynomial size (proof of Lemma~\ref*{lem:lp})}
+
+We first determine the equations of the optimal face for a
+bounded problem. A separate feasibility procedure will recover
+points and certificates, even if the feasible region contains lines.
+
+\subsubsection{Finding the optimal face}
+
+Consider a nonempty bounded polyhedron $P=\{x:Ax\le b\}$ with
+integral $p$ by $n$ matrix $A$. We maximize $c^\top x$ for arbitrary
+rational $b,c$.
+
+\begin{stepclaim}[Equations for the optimal face]\label{claim:lpface}
+Within the complexity bounds of \cref{lem:lp}, we can find independent
+rows $E$ such that $c$ is in their span and every maximizer
+is tight on them. Thus the optimal face is exactly the part
+of $P$ satisfying $A_E x=b_E$.
+\end{stepclaim}
+\begin{proof}
+Begin with $E$ empty and write $F$ for the current face, which
+contains all maximizers.
+
+Project $c$ orthogonally onto $\ker A_E$. If the projection vanishes,
+the objective is constant on $F$ and we are done. Otherwise scale the
+projection to a vector $u$ with $\norm{u}_\infty=1$. Maximizing
+$u^\top x$ on $F$ gives the same maximizers. Set
+\[
+ K=\max\bigl(\{1\}\cup\{|A_{ij}|:i,j\}\bigr),\qquad H=n!K^n,\qquad
+ D=n+1+pn^2KH,\qquad w=\lfloor Du\rfloor.
+\]
+Each entry of $w$ is computable by binary search in $[-D,D]$
+without reading any long encoding. For this objective of polynomial size on
+$F$, take an optimal dual multiplier
+\[
+ y^*\in\operatorname*{arg\,min}\{b^\top y:A^\top y=w,\ y_i\ge0\ (i\notin E)\}.
+\]
+Since $\norm{u}_\infty=1$, rounding gives
+\[
+       \sum_{i\notin E}y^*_i A_i u=w^\top u
+          \ge D\norm{u}_2^2-n\ge D-n.
+\]
+As $|A_i u|\le nK$, some $i\notin E$ has $A_i u>0$ and
+$y^*_i>nH$. Take the first such row in a fixed order.
+
+We claim that every maximizer $z$ for the original cost $c$ is
+tight on row $i$. Indeed,
+let $x$ maximize $w^\top x$ on $F$. Row $i$ is tight at $x$ by
+complementary slackness. If it were slack at $z$, apply
+\cref{lem:circuit} to $\binom{I}{A}(z-x)$ in the column space of
+$\binom{I}{A}$. Some conforming circuit $\binom{g}{Ag}$ has
+$A_i g\le-1$, and $\norm{g}_\infty\le H$ by \cref{lem:minor} and the determinant bound.
+Small enough steps from $x$ along $g$ and from $z$ along $-g$
+stay in $F$. Hence $u^\top g\ge0$, and $A_E g=0$. Complementary slackness
+gives $A_jg\le0$ for each $j\notin E$ with $y^*_j>0$.
+Consequently
+\[
+       0\le Du^\top g\le w^\top g+nH\le-y^*_i+nH<0.
+\]
+Add row $i$ to $E$. Its normal is independent of the preceding ones
+since $A_i u>0$, so at most $n$ rounds suffice.
+
+\paragraph{Computing the multipliers.}
+When $b$ has polynomial size, each dual problem has data of polynomial size and we can solve
+it by a linear programming algorithm polynomial in the bit length. At termination a further such call
+finds a point of the optimal face. Thus we can optimize an arbitrary
+objective over a bounded polyhedron with data of polynomial size.
+
+For general $b$, apply this last algorithm to the multiplier problem
+itself, with objective $-b$. Its right-hand side $w$ has polynomial size.
+Split each unrestricted variable into a difference of two
+nonnegative variables, and bound every variable of the resulting
+pointed system by $n!(K+D)^n$. This keeps an optimal basic solution,
+which satisfies the bound by Cramer's rule on at most $n$ equations, and makes the region
+bounded. Hence this use of the algorithm has only two levels.
+\end{proof}
+
+\subsubsection{Recovering a point and certifying the LP status}
+
+\begin{stepclaim}[Feasibility and recovery]\label{claim:lpfeas}
+For arbitrary $P=\{x:Ax\le b\}$, within the same complexity
+bounds we can return a Farkas certificate or a feasible point.
+If $A$ has full column rank, the point can be chosen to be a vertex.
+\end{stepclaim}
+\begin{proof}
+Maximize $-b^\top y$ subject to $A^\top y=0$ and $0\le y\le1$.
+This region has data of polynomial size and contains zero, so the
+case of \cref{claim:lpface} for data of polynomial size gives an optimizer. By Farkas's lemma
+and scaling, the optimum is positive precisely when $P$ is empty,
+in which case the optimizer is the required certificate.
+
+Otherwise use Khachiyan's row scan \cite[Section~6]{Khachiyan}.
+Test each row once, imposing equality whenever the feasibility
+test shows that this is possible. At the end the
+chosen rows span the row space of $A$. Otherwise a direction fixing
+them could increase some other row, and a first finite step from a
+feasible point would make another row tight. That equality was
+therefore possible when tested. Solve the chosen equalities, setting
+nonpivot variables to zero. The result is feasible since all row
+values are determined, and is a vertex whenever $A$ has full column
+rank.
+\end{proof}
+
+\begin{proof}[Proof of \cref{lem:lp}]
+Write the problem as $\max\{c^\top x:Ax\le b\}$, using both signs
+for equalities. Apply \cref{claim:lpfeas}, stopping if infeasible.
+Maximize $c^\top v$ over $Av\le0$, $-1\le v\le1$ by the
+case of \cref{claim:lpface} for data of polynomial size. A positive optimum gives an improving
+direction. Otherwise the optimum of the original problem is finite.
+
+With $H$ as in the proof of \cref{claim:lpface}, add a box of radius
+$1+H\max(1,\norm{b}_\infty)$. Some optimum lies strictly inside it.
+Indeed, intersect with a closed orthant containing an optimum.
+This pointed intersection has an optimal vertex, to which Cramer's
+rule gives the stated strict bound. Apply \cref{claim:lpface} to
+the boxed problem.
+No box row can be selected since all selected rows must be tight
+at that optimum. Drop the box and impose the
+selected equalities. Every remaining point is optimal since $c$
+lies in the span of the selected rows. Use \cref{claim:lpfeas}
+to find the requested point. Recover dual multipliers by
+the same procedure on $A^\top y=c$, $y\ge0$, setting $y_i=0$ on
+the rows slack at that point.
+
+All operation counts are polynomial in the dimensions and the
+matrix entry bit bound. Each projection uses the original objective
+and independent rows of a matrix of polynomial size. Thus linear solves,
+projections, and comparisons have polynomial bit lengths by minors.
+Only explicit data of polynomial size go to bit algorithms. With explicit
+input fractions, the final primal and dual row solves give
+explicit numerator--denominator pairs by the same minor formulas.
+\end{proof}
+
+\subsection{One arbitrary column}\label{app:long-column}
+
+\begin{lemma}[LP with one arbitrary column]\label{lem:onecolumnLP}
+With one arbitrary integral column we can still determine the LP
+status, find a feasible point if one exists, and return a primal
+optimizer or an improving direction as appropriate. The optimizer need
+not be a vertex. The operation bound of \cref{lem:lp} uses only
+a bound, given as an index, on the bit lengths of the entries of the other columns, and the stored bit
+bound uses the full input. For explicitly represented rational
+data we can return numerator--denominator pairs.
+\end{lemma}
+
+We first study the algorithm as a function of the adjoined
+variable. Suppose there are finite rational bounds on every
+variable, and include those on $x$ as rows of $A$. For a fixed value $t\in[\ell_t,u_t]$ of the adjoined
+variable the problem becomes
+\[
+               \max\{c^\top x+c_tt:Ax\le b-a_tt\},
+\]
+where $a_t$ is zero on the bound rows.
+\begin{stepclaim}[Dependence on the adjoined variable]\label{claim:affineLP}
+With these bounds, we can decide feasibility and find an optimal $x(t)$ using
+comparisons of affine functions of $t$, with an affine answer on
+each feasible branch. Only the entries of $A$ enter the matrix
+bit bound in \cref{lem:lp}.
+\end{stepclaim}
+\begin{proof}
+The box is already present. Use the procedures of
+\cref{claim:lpfeas,claim:lpface} for arbitrary right-hand sides. Thus the changing right-hand side
+enters the feasibility test and the bounded multiplier computation
+as the objective of a problem with fixed data of polynomial size. For an affine objective the
+projection is affine once the selected rows are fixed. Choosing
+its largest absolute coordinate and its sign uses affine comparisons.
+Rounding to $w$ uses binary search in $[-D,D]$, clearing the positive
+normalizing factor in each comparison. Testing whether the projection vanishes and
+testing $A_iu>0$ in \cref{claim:lpface} likewise reduce to affine comparisons. On each branch, the bit computations therefore have fixed inputs, so $y^*$ and the tests $y^*_i>nH$ are fixed.
+The sign of the Farkas optimum is then an affine comparison as
+well. Solving the chosen equalities gives an affine primal point.
+\end{proof}
+
+\begin{proof}[Proof of \cref{lem:onecolumnLP}]
+For a bounded box we use Megiddo's parametric search
+\cite[Section~2]{Megiddo}. If $\ell_t>u_t$, report infeasibility. Test both endpoints, keeping the best
+feasible solution found and finishing if $\ell_t=u_t$. Simulate
+\cref{claim:affineLP} on the intervening open interval. Whenever a comparison
+changes sign, solve at its unique zero $t_0$ by \cref{lem:lp}.
+\begin{itemize}
+\item If infeasible, a Farkas certificate gives an affine inequality
+$y^\top(b-a_tt)\ge0$ required for feasibility and violated at $t_0$.
+Keep the only open side that can satisfy it, if any.
+\item Otherwise record the candidate. An optimal dual multiplier $y$
+gives an affine upper bound $c_tt+y^\top(b-a_tt)$, tight at $t_0$.
+Only the side where this bound increases can improve on the
+candidate. If the slope vanishes, stop.
+\end{itemize}
+At a terminal feasible branch extend its affine solution to the two
+endpoints by continuity. The objective there is affine as well,
+so the better endpoint suffices. Return the best solution seen or
+infeasibility. We follow one branch, with at most one extra LP
+per comparison. All zeros are computed in the original coordinate
+$t$ from the affine projections above, so no sequence of interval
+changes compounds their bit lengths.
+
+For a general instance, the box argument in \cref{lem:lp} applies
+with $K$ now including the arbitrary column and $n$ counting all
+variables. Applying the same argument with objective zero shows
+that the box contains a feasible point whenever one exists.
+The size of the box affects only the right-hand sides.
+If the boxed problem is feasible, test for an improving direction in the recession cone
+intersected with the unit box, another instance of the same type.
+With explicit inputs, compute the linear forms and their zeros
+using common denominators, and recover solutions from independent
+rows by minors. This gives explicit fractions of polynomial bit
+length.
+\end{proof}

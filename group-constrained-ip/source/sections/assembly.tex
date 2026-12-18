@@ -1,0 +1,356 @@
+\section{The TU algorithm (proof of Theorem~\ref*{thm:tu})}\label{sec:assembly}
+
+\paragraph{Sketch of the proof.}
+By \cref{thm:tree}, $T$ is built along a tree of simpler systems
+whose solutions must agree on the traces of the marker sets along
+the edges of the tree. \Cref{lem:joint} gives one TU system that
+contains all these traces as variables, so proximity
+(\cref{lem:local}) bounds every trace at once around an
+optimum without the label constraint (\cref{claim:treebox}). The algorithm then
+computes the tables from the leaves to the root
+(\cref{claim:treeupdate}), solving each node by
+\cref{thm:cographic,thm:graphic} or by dynamic programming, and
+reconstructs an optimum from the root down.
+
+\subsection{The signed decomposition theorem}
+
+Each node of the decomposition tree carries a homogeneous system
+of equations. We refer to the columns of a node's matrix as its
+elements. Every original column of $T$ belongs to exactly one
+node. The additional elements, called \emph{virtual} elements,
+allow neighboring nodes to impose consistency conditions on
+their solutions.
+
+Each edge of the tree has a \emph{marker set}, which is empty, a singleton, or an ordered triple. Its two endpoints each have a
+copy of the marker set, and all these copies partition the
+virtual elements.
+
+For a marker triple, we require that the dependences supported
+on it form the line spanned by $(1,1,1)$. Thus adding the same
+integer to all three coordinates $a_1,a_2,a_3$ preserves the
+equations at the node. We can describe the triple up to this
+shift by its trace, here the vector of differences
+\begin{equation}\label{eq:trace}
+    q=(a_1-a_3,\ a_2-a_1,\ a_3-a_2)\in W .
+\end{equation}
+The trace of a singleton is its coordinate and that of an empty
+marker set is empty. Two copies of a marker set \emph{match}
+if they have identical traces. For triples this means that the
+coordinates agree after a common shift on one side. Disjointness
+lets us perform these shifts independently. A \emph{matched} integer
+kernel vector of the tree is a choice of an integer kernel vector at
+every node such that the two copies of each marker set match.
+
+A \emph{circulation} has zero net outflow at every vertex, and a tension
+records differences of endpoint potentials as in \eqref{eq:tension}.
+
+\begin{theorem}[Signed decomposition]\label{thm:tree}
+From an explicit $p$ by $N$ TU matrix $T$ with $N\ge1$ one can
+construct in $(p+N)^{O(1)}$ deterministic bit operations a tree
+as above with $O(N)$ nodes and element occurrences. Projecting its
+matched integer kernel vectors to the original elements gives exactly
+$\ker_{\Z}T$. The system at each node is one of the following.
+\begin{enumerate}
+\item A circulation kernel on a loopless directed multigraph.
+      Every marker triple is a directed triangle whose
+      arcs occur in the given order.
+\item A tension kernel on a connected loopless directed multigraph.
+      Every marker triple is a \emph{star}: the three arcs at a vertex of degree three, directed toward it, with three distinct neighbors.
+\item The kernel of an explicit TU matrix of rank at most five.
+      In this case there are no marker triples.
+\end{enumerate}
+The kernel identities hold over the reals as well.
+\end{theorem}
+
+The tree and the star requirement have precedents in regular
+matroid theory. Gurjar and Vishnoi~\cite[Lemma~3.7]{GV} state the
+unordered tree decomposition, without the star condition.
+For $3$-connected matroids, Aprile and Fiorini
+\cite[Theorem~3, Lemma~B.6, and Proposition~C.1]{AF}
+preserve previously designated triangles and expose stars in
+cographic pieces. Chandrasekaran, Chekuri, and Zhu use the general
+tree with the star condition and triangle--star
+transformations \cite[Definition~12, Lemma~8, Remark~3, and Section~4]{CCZ}.
+
+Our optimization argument needs a map in the given signed
+integer coordinates, both ways across every tree edge. We give the
+construction in \cref{app:tree,app:stars}. First decompose the
+columns modulo two, finding the partitions by submodular
+minimization. Seymour's theorem classifies the resulting pieces,
+and the choice of partitions forces the star condition on the
+simplified graphs. Once we have a TU system with the right
+binary kernel, a single choice of signs on the original columns
+recovers the required kernel over the integers.
+
+\subsection{A joint TU system for all traces}
+
+\begin{lemma}[Replacing the marker sets at one node]\label{claim:singletrace}
+At a single node we can replace all marker set coordinates by
+their traces and obtain a TU system. Every solution of this
+system lifts to a solution at the node, and every solution at the node gives one of this system by taking traces. If the given solution is
+integral, the lift can be chosen integral as well.
+\end{lemma}
+\begin{proof}
+The two graph cases use opposite operations, shown in
+\cref{fig:transform}.
+
+\begin{figure}[!b]
+\centering
+\begin{tikzpicture}[scale=.92,>=Stealth, every node/.style={font=\small},
+ edge/.style={ink,thick,->}, port/.style={accent,very thick,->,shorten >=2pt}]
+\foreach \u in {0,7.3}{
+ \begin{scope}[xshift=\u cm]
+ \coordinate (v1) at (0,1.57);
+ \coordinate (v2) at (-1.54,-.96);
+ \coordinate (v3) at (1.54,-.96);
+ \ifdim \u pt=0pt
+ \draw[edge] (v1)--node[left,xshift=-1mm]{$a_1$}(v2);
+ \draw[edge] (v2)--node[below]{$a_2$}(v3);
+ \draw[edge] (v3)--node[right,xshift=1mm]{$a_3$}(v1);
+ \else
+ \fill[rust] (0,0) circle (2pt);
+ \draw[port] (v1)--node[right]{$q_1$}(0,0);
+ \draw[port] (v2)--node[above left,inner sep=1pt]{$q_2$}(0,0);
+ \draw[port] (v3)--node[above right,inner sep=1pt]{$q_3$}(0,0);
+ \fi
+ \foreach \i in {1,2,3}{\fill[ink](v\i)circle(2pt);}
+ \node[above] at (v1){$v_1$};
+ \node[left] at (v2){$v_2$};
+ \node[right] at (v3){$v_3$};
+ \end{scope}
+}
+\draw[->,ink] (2.27,.58)--node[above]{flows}(5.03,.58);
+\draw[<-,ink] (2.27,-.22)--node[below]{tensions}(5.03,-.22);
+\end{tikzpicture}
+\caption{For flows the star reproduces the net outflow of the
+triangle, with $q_i=a_i-a_{i-1}$ (cyclic indices). For
+tensions the roles swap: the star carries $a_1,a_2,a_3$, and the
+triangle, oriented oppositely with arcs $v_1\to v_3,v_2\to v_1,v_3\to v_2$,
+carries $q_1,q_2,q_3$ in the order of \eqref{eq:tension}.}
+\label{fig:transform}
+\end{figure}
+
+\paragraph{From a triangle to a star.}
+At a circulation node let $v_i$ be the tail of arc $i$ in the
+ordered triangle, with cyclic indices. The net outflow at
+$v_i$ along the triangle is $a_i-a_{i-1}=q_i$. Replace the
+three arcs by a star with an arc of value $q_i$ from $v_i$
+to a new center. Balance there enforces $q\in W$.
+Conversely $a=(0,q_2,-q_1)$ realizes $q$.
+
+\paragraph{From a star to a triangle.}
+At a tension node write $v_i$ for the neighbor of the center
+on its $i$th arc. Since the arc enters the center $z$, we have
+$a_i=\phi(z)-\phi(v_i)$ and $q_i=\phi(v_{i-1})-\phi(v_i)$.
+Delete the center and replace its arcs by
+$v_1\to v_3,v_2\to v_1,v_3\to v_2$. Their tensions
+are precisely $q_1,q_2,q_3$.
+A potential on the retained vertices extends by giving the deleted
+center value zero. The centers of different such stars cannot be
+adjacent, since each center has degree three and the stars are edge-disjoint. Thus the replacements
+preserve connectivity.
+
+\paragraph{Local TU descriptions.}
+These are TU kernels. For circulations use the incidence matrix.
+For tensions, order the arcs of a spanning tree first, then the
+other arcs. Delete one vertex row of the incidence matrix, leaving
+$[L\ N']$ with $L$ the tree block. Then $P=L^{-1}N'$ is a network
+matrix, hence TU. The tensions are exactly
+the vectors in the kernel of $[-P^\top\ I]$. One recovers a potential
+by integrating the differences along the tree, which preserves
+integrality. Singletons need no replacement, so the bounded-rank
+systems are unchanged.
+\end{proof}
+
+\Cref{claim:treebox,claim:treeupdate} below and the proof of \cref{thm:tree} in \cref{app:stars} use the following lemma.
+
+\begin{lemma}[Joint TU system]\label{lem:joint}
+Let a tree have node types and marker sets as in \cref{thm:tree};
+nothing is assumed about its projection to the original elements.
+For a connected subtree, let its
+variables be the original elements at its nodes, the traces on edges leaving the
+subtree, and one trace for each edge inside it. Then the integer vectors
+in these variables obtained from matched integer solutions of the
+nodes of the subtree are exactly the integer kernel of a TU matrix
+$[-P\ \ I]$. The same holds over the reals, and in both cases after
+projection to any subset of the variables. In all these cases the columns of $P$ can be indexed by any set $J$ of
+coordinates whose coordinate functionals form a basis on the span of
+the vectors.
+\end{lemma}
+
+\begin{proof}
+Use the systems of \cref{claim:singletrace}. We show by tree
+induction that every integral solution is a conformal sum of
+solutions with entries in $\{0,\pm1\}$. At one node this is
+\cref{lem:circuit}, counting multiplicities.
+
+Cut a tree edge and decompose the restrictions to the two sides.
+The lists of nonzero traces on the cut agree up to order.
+For an empty marker set both lists are empty. For a singleton this follows from conformity. For a triple,
+both lists consist of unit transfers conformal to the trace on the cut and summing to it. A nonzero vector of $W$ has a unique positive or a unique negative coordinate, so the two lists agree up to order. Pair equal traces and join each pair,
+counting the shared trace once. Extend summands of zero trace
+by zero. This gives the required conformal sum.
+
+Let $\Lambda$ be the set of these integral solutions, or its
+projection to a subset of the variables. The same property holds
+for $\Lambda$. Lift a vector of $\Lambda$ to an integral solution,
+decompose the lift, and project each summand. Discard zero
+projections. The remaining summands are still conformal since
+projection just forgets coordinates.
+
+Choose any basis $J$ of coordinate functionals
+on the rational span of $\Lambda$. For each $i\in J$, some vector of
+$\Lambda$ restricts on $J$ to a positive multiple of $e_i$, by clearing
+denominators. One conformal summand therefore restricts to $e_i$.
+Thus, up to reordering,
+\[
+              \Lambda=\{(x,Px):x\in\Z^J\}
+\]
+for an integral matrix $P$.
+
+Let $J'$ be the rows of a nonsingular square block of full column
+size in $\binom{I}{P}$. The argument above applies to $J'$ in place
+of $J$, so $\Lambda$ projects onto $\Z^{J'}$. Thus the block maps $\Z^J$
+onto $\Z^{J'}$ and has determinant $\pm1$. Every minor of $P$ completes
+by identity rows to a maximal minor. Hence $[-P\ I]$ is TU.
+The real statement follows since the local equations are rational.
+One finds $J,P$ by elimination on the stacked equations.
+\end{proof}
+
+\subsection{Bounding the variables and all traces at once}
+
+By \cref{cor:center} we may take $b=0$, with zero optimal for the working objective
+before imposing the label, and all variable bounds in
+$[-(m-1),m-1]$. The tree of \cref{thm:tree} introduces new
+variables, namely the traces. Give them zero cost, zero label,
+and initially no bounds.
+
+\begin{stepclaim}[Simultaneous proximity]\label{claim:treebox}
+If the target is attainable, there is an optimum in which
+all traces lie coordinatewise in
+\begin{equation}\label{eq:width}
+                      [-(m-1),m-1] .
+\end{equation}
+\end{stepclaim}
+\begin{proof}
+By \cref{thm:tree,lem:joint} the joint TU system projects exactly
+to the given system. Its origin, including all traces, is optimal
+before imposing the label. Apply \cref{lem:local} at this origin.
+\end{proof}
+
+We impose \eqref{eq:width} once, before computing any conditional
+minimum.
+
+\subsection{Computing one table from its children}
+
+Root the tree. For a node $j$ let $C_j(q,h)$ be the minimum
+cost in its subtree at trace $q$ on the edge to its parent and
+total subtree label $h$. Only original elements contribute to
+cost and label. At the root, and at a node whose parent edge has an
+empty marker set, the trace is empty. Encode a singleton
+of value $w$ by $\epsilon(w)=(w,-w,0)$ and the empty trace by $(0,0,0)$.
+
+\begin{stepclaim}[Table computation]\label{claim:treeupdate}
+Every $C_j$ is TU-realizable. Given the tables of the children
+of $j$, we can compute $C_j$ in strongly polynomial time for fixed
+$G$. For each finite entry we can also find an attaining local
+assignment and the corresponding entry of each child.
+\end{stepclaim}
+\begin{proof}
+Apply \cref{lem:joint} to the subtree at $j$, counting all internal
+traces among its internal variables. For a singleton $w$, the encoding adds variables $q_1,q_2,q_3$ and rows $q_1-w=0$, $q_2+w=0$, $q_3=0$. First adjoining the rows $-e_w$, $e_w$, and $0$ preserves TU, and then adjoining the unit columns of $q_1,q_2,q_3$ preserves it as well; the rows force $q=\epsilon(w)$. For an empty trace the rows are $q_i=0$. The origin witnesses
+feasibility at trace and label zero, and \cref{gra:split} applies
+to every child table.
+
+An entry is $+\infty$ unless its trace $q$ lies within \eqref{eq:width} and has the form the parent edge allows: a member of $W$ for a triple, $\epsilon(w)$ for a singleton, and $0$ for an empty marker set or the root. Fix $h$ and such a trace $q$. Once the child traces and labels are specified, the
+subtrees are independent. Every solution costs at least the local
+cost plus the sum of the selected child minima. Conversely,
+matching traces suffice to join any minimizing child assignments
+to a compatible local solution. We minimize this sum in one of
+three ways, according to the node.
+
+\paragraph{Circulation node.}
+Remove all virtual arcs. The remaining arcs keep their bounds,
+costs, and labels. For a child triangle place its table at
+$(v_1,v_2,v_3)$, since its trace equals its deleted net
+outflows. For a singleton $u\to v$ use the triple $(u,v,v)$.
+In this encoding $\epsilon(w)$ contributes net outflow $w$ at $u$ and
+$-w$ at $v$. An empty marker set may use any triple of coincident
+vertices, adding an isolated vertex if necessary.
+
+Use minus the deleted outflow of the fixed parent trace as the
+balance vector, taking zero when the parent trace is empty. Since every triple trace
+lifts by \eqref{eq:trace}, this restores the original balances
+and we can compute the entry by \cref{thm:graphic}.
+
+\paragraph{Tension node.}
+Replace every virtual star by a triangle and place child $i$'s table
+at the star's neighbors $(v_1,v_2,v_3)$; the new arc values give its trace $q'=Q_i(\phi)$. Impose the bounds \eqref{eq:width} on these arcs. For the edge to the parent,
+fix the arc values at the prescribed trace $q$.
+
+Retain a virtual singleton $u\to v$ with the trace bounds or the
+prescribed parent value. For a singleton child $i$ use the triple
+$(u,v,v)$, which gives $Q_i(\phi)=\epsilon(\phi(v)-\phi(u))$. All virtual arcs carry zero cost and label.
+Anchor any remaining vertex and place children with empty
+marker sets there. The star replacements preserve connectivity
+and allow potentials to be lifted, so \cref{thm:cographic}
+gives the required minimum.
+
+\paragraph{Bounded-rank node.}
+Retain a basis of at most five equations and process the columns
+one at a time, recording the contribution $d$ to their left-hand
+sides, label $g$, and cost $c'$ of each possible choice. For an original
+element the choices are the integers in its restricted interval.
+For a singleton child they are the finite entries of its table
+at the corresponding local values; for a singleton on the parent
+edge the only choice is its fixed value, at zero cost and label. Treat each child with an empty
+marker set as one further step with $d=0$, whose choices are the finite entries of its table.
+
+Store the least cost $\hat C(y,h')$ at partial left-hand side $y$ and
+partial label $h'$. Initialize $\hat C(0,0)=0$ and all other entries at
+infinity. Update by
+\[
+          \hat C_{\mathrm{new}}(y,h')=
+               \min_{(d,g,c')}\{\hat C(y-d,h'-g)+c'\},
+\]
+keeping a predecessor at every finite state. If the node is processed in $n_j$ steps, $y$ lies in $[-n_j(m-1),n_j(m-1)]^5$ after padding with zeros,
+since each matrix coefficient is $0$ or $\pm1$. Read the answer
+at zero left-hand side and the required label.
+
+In all three cases we store the chosen options for finite entries.
+There are at most $m(2m-1)^2$ entries to compute since the third
+trace coordinate is determined by the first two. The two graph
+algorithms and the bounded-rank recurrence give the stated bound.
+\end{proof}
+
+\subsection{Reconstructing an optimum}
+
+\begin{proof}[Proof of \cref{thm:tu}]
+By \cref{cor:center} it suffices to solve the bounded problem.
+Construct the tree by \cref{thm:tree}, impose \eqref{eq:width}
+by \cref{claim:treebox}, and process the nodes from the leaves
+to the root by \cref{claim:treeupdate}. Induction gives the
+exact minimum at each trace and label in the restricted system.
+If the root entry for $r$ is infinite, report infeasibility.
+Otherwise follow the stored choices down the tree to recover
+an optimum.
+
+There are $O(N)$ nodes and marker sets. Each table has bounded size
+for fixed $m$, so after discarding isolated vertices of balance zero that appear in no table
+each graph call has size $O_m(N+1)$, where the constant depends only on $m$. Hence the total operation
+count is polynomial. Scale the original costs to integers once. Every
+finite cost passed to a parent is a sum of at most $N$ original
+cost contributions, each of magnitude at most $(m-1)\norm{c}_\infty$,
+so all cost encodings stay polynomial in the original length.
+\end{proof}
+
+\begin{corollary}[Inequalities and coordinate bounds]\label{cor:ineq}
+An explicit TU system of integral inequalities and equations, with
+arbitrary integral coordinate bounds and a prescribed label in a
+fixed finite abelian group, admits the same algorithm and outputs.
+\end{corollary}
+\begin{proof}
+Add nonnegative integral slack variables of zero cost and label to
+inequalities. Unit columns preserve TU. Projection preserves feasibility
+and optimality, and an improving direction has an improving projection.
+\end{proof}

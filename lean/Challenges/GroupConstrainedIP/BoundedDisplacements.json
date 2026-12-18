@@ -1,0 +1,12 @@
+{
+  "challenge_module": "Challenges.GroupConstrainedIP.BoundedDisplacements",
+  "solution_module": "GroupOptimization.GroupConstrainedIP.BoundedDisplacements",
+  "theorem_names": [
+    "GroupOptimization.GroupConstrainedIP.boundedDisplacements"
+  ],
+  "permitted_axioms": [
+    "propext",
+    "Quot.sound",
+    "Classical.choice"
+  ]
+}

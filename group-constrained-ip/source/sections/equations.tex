@@ -1,0 +1,264 @@
+\section{Ordered equations and constraints bounded on circuits}\label{sec:eqs}
+
+This section proves \cref{thm:prefix} and
+\cref{cor:activity,cor:readings}. \Cref{sec:regular,sec:near}
+use \cref{cor:readings} to impose the enumerated values of a few
+linear forms as additional equations. \Cref{sec:dilation} uses the
+coordinate change in the proof of \cref{cor:readings}, and \cref{sec:affine} uses the description of circuit directions by cofactors before \cref{cor:readings}, the minor bound in the proof of \cref{cor:activity}, and the trials of \cref{lem:trial}. We replace an added equation $wx=t$
+by $wx\equiv t\pmod M$, with $M$ chosen so that the minimum cost as a
+function of the level $wx$ is convex on each residue class, and then
+tilt the cost to reach $t$. For several equations we choose the moduli
+in reverse order and, starting with \cref{thm:tu}, restore one
+equation at a time.
+
+To choose the modulus of each equation we bound how much its left-hand side changes
+along one integral step in the kernel of the preceding equations.
+For a rational subspace $U$ take an integral
+matrix $B$ whose columns form a basis of $U$. For a set $I$ of
+$\dim U$ row indices let $B_I$ be the corresponding square submatrix.
+Define
+\[
+   \mu(U)=\frac{\max_I|\det B_I|}{\gcd_I|\det B_I|},
+   \qquad \mu(0)=1,\qquad \mu_H=\mu(\operatorname{row}H).
+\]
+Changing the basis scales all maximal minors by the same factor, so
+$\mu(U)$ is well defined.
+
+Two elementary facts, proved in \cref{lem:minor}, explain the
+choice of parameter. Passing to the orthogonal complement
+preserves $\mu$, and every circuit of $U$ has entries of
+magnitude at most $\mu(U)$. Thus a bound on $\mu_H$ controls
+circuits of $\ker H$, even if individual entries of $H$ are large.
+
+\begin{theorem}[Ordered equations]\label{thm:prefix}
+Fix integers $k\ge0$, $D\ge1$, and a finite abelian group $G$.
+Let $T$, $b$, $c$, $\gamma$, $r$, $\ell$, $u$ be as in \cref{thm:tu}, and
+let $w_1,\ldots,w_k$ be integral rows with rational targets
+$t_1,\ldots,t_k$, given in this order. Put $H_0=T$ and let $H_i$ be
+$H_{i-1}$ with the row $w_i$ adjoined. If $\mu_{H_i}\le D$ for every
+$i$, there is a deterministic strongly polynomial algorithm for
+\eqref{eq:tu} with the additional equations $w_ix=t_i$, with the
+outputs of \cref{thm:tu}. The algorithm does not verify the bounds
+$\mu_{H_i}\le D$.
+\end{theorem}
+
+\subsection{Bounding the change in an added row}
+
+Check rational consistency, then retain independent equations in order, starting with the rows of $T$, and number the $k_0\le k$ retained added equations from $1$.
+Since the final kernel has $\mu\le D$, \cref{cor:finite} does the LP
+preprocessing and lets us search, for the working objective, in a box of width at most
+$2NmD$ in each coordinate, where $N$ is the number of variables
+and $m=|G|$.
+
+\statementspace[5]
+\begin{stepclaim}[Row normalization]\label{clm:normalization}
+In strongly polynomial time we can certify integer infeasibility
+or replace the added equations by equivalent integral equations
+$w_ix=t_i$ preserving all prefix row spaces, with
+$\norm{w_i}_\infty\le D$ and, for every circuit $f$ of $\ker H_{i-1}$,
+\begin{equation}\label{eq:one-gain}
+              |w_i f|\le D^2.
+\end{equation}
+\end{stepclaim}
+To obtain $w_i$, eliminate the entries on a column basis of
+the preceding equations. Ratios of maximal minors give the
+remaining coefficients up to a common factor. Expanding one
+more minor along the new row bounds its change on a circuit.
+\Cref{app:rownormal} gives the details. Henceforth $H_i$ denotes
+the system with these normalized rows.
+
+The steps we need are \emph{Graver vectors}~\cite{Graver}, nonzero integer
+kernel vectors that cannot be written as a conformal sum of two nonzero
+integer kernel vectors. Induction on the one-norm
+decomposes any integral kernel vector conformally into such steps.
+To apply \eqref{eq:one-gain} to a Graver vector, we expand it
+in conforming circuits. The coefficients may be fractional, but
+the next lemma bounds their sum independently of the dimension.
+
+\statementspace[5]
+\begin{lemma}[Conformal length]\label{lem:length}
+Let $H_0,\dots,H_{k_0}$ be the prefix systems of the retained equations of \cref{thm:prefix}, with the rows
+normalized as in \cref{clm:normalization}. There are computable
+integers $\Lambda_j$ depending only on $D,j$, given by \eqref{eq:length}, such that, for any Graver vector $h$ of $H_j$ and any conformal expansion
+$h=\sum_f c_f f$ in circuits of $\ker H_j$ with
+$c_f\ge0$, we have $\sum_f c_f\le \Lambda_j$.
+In particular
+\[
+              |w_i h|\le D^2 \Lambda_{i-1}
+       \qquad\text{for every Graver vector $h$ of } H_{i-1}.
+\]
+\end{lemma}
+
+Reverse column signs so $h\ge0$. We delete
+coordinates until every nonnegative $T$-circuit on the remaining
+support satisfies the added equations. To enforce one row, maximize
+it and its negative on the remaining part of the box $[0,h]$
+in $\ker T$. A positive maximum gives a coordinate tight at every optimizer, which we delete. This lowers the maximum by at least that entry of $h$, and the previous stage bounds the maximum. After at most one more deletion, every conforming circuit of $\ker H_j$ meets the deleted coordinates, so $\sum_f c_f$ is at most the sum of $h$ over them. \Cref{app:conformal} gives
+the details.
+
+\subsection{From congruences to equations (proof of Theorem~\ref*{thm:prefix})}
+
+\subsubsection{Interpolation at one level}
+
+Take the $k_0$ normalized equations $w_i x=t_i$. Fix
+a finite box and choose moduli in decreasing order of $i$ by
+\[
+  \tilde G_i=G\times\prod_{j>i}\Z/M_j\Z,\qquad
+  E_i=|\tilde G_i|D^2\Lambda_{i-1},\qquad M_i=E_i\cdot E_i!.
+\]
+Let $X_i$ consist of the integral points satisfying the original TU
+system, box, and label constraint, the first $i$ additional equations,
+and $w_jx\equiv t_j\bmod M_j$ for $j>i$. Thus $X_0$ requires only
+one label constraint on the TU system, and $X_{k_0}$ is our target set.
+In $\tilde G_i$ a point $x$ has label $(\gamma^\top x,(w_jx\bmod M_j)_{j>i})$.
+At step $i$ call $s(x)=w_i x$ the \emph{level} of $x$.
+All levels in $X_{i-1}$ are congruent to $t_i$ modulo $M_i$.
+
+\statementspace[4]
+\begin{lemma}[Interpolation]\label{lem:interpolate}
+If a convex combination of points of $X_{i-1}$ has level
+$\bar t\equiv t_i\bmod M_i$, the same vector is a convex combination
+of points of level $\bar t$ in that set.
+\end{lemma}
+\begin{proof}
+Put $M=M_i$ and $E=E_i$. Take $x,y\in X_{i-1}$ at levels
+$s^-,s^+$ with $s^+-s^-\ge2M$. Split $y-x$ conformally into Graver
+vectors of $H_{i-1}$. Since $x$ and $y$ have the same label in
+$\tilde G_i$, we can group these into minimal nonempty zero sums of
+their labels in $\tilde G_i$. Each group has at most
+$|\tilde G_i|$ terms, so its level change has magnitude at most $E$
+by \cref{lem:length}.
+
+For each positive change $d$, batch the groups of that change
+in lots of $E!/d$. The unused positive changes contribute less
+than $E!$ per $d$, hence less than $M$ altogether. Since the
+positive changes sum to at least $2M$, take $E$ full batches.
+Their sum $v$ has level $M$. Thus $x+v,y-v$ belong to
+$X_{i-1}$ by conformity, the zero labels, and the fact that
+$M$ preserves the current congruence.
+
+Now take a combination as in the statement. Among the
+representations of the same vector as a convex combination of points
+of the finite set $X_{i-1}$, choose one minimizing the weighted sum of
+$(s-\bar t)^2$ over its points. Unless all points of positive weight have level $\bar t$,
+two of them have levels on opposite sides of
+$\bar t$. Both are congruent to $\bar t$ modulo $M$, so they differ by
+at least $2M$. Moving the same small weight from each to its inward
+replacement preserves the vector and lowers the sum, a contradiction.
+\end{proof}
+
+Thus if $X_{i-1}$ is nonempty, every level congruent to $t_i$
+modulo $M_i$ between two attained levels is attained: apply
+\cref{lem:interpolate} to a convex combination of two points with
+that level. For every linear cost the minimum costs at these levels
+form a convex sequence. Indeed, joining two cheapest points and
+applying \cref{lem:interpolate} gives a point at each intermediate
+level at or below the line.
+
+\subsubsection{Finding the point at a prescribed level}
+
+\begin{proof}[Proof of \cref{thm:prefix}]
+Use the finite box and normalization above. Given an optimizer
+over $X_{i-1}$ for arbitrary linear costs, we construct one over
+$X_i$. In each invocation clear the incoming denominators
+and apply \eqref{eq:digits} afresh; write $\hat c$ for the resulting
+cost and keep it fixed throughout the invocation. Each attained level now has a unique
+cheapest vector.
+
+Let $K$ be one more than the sum of $|\hat c_j|$ times the width of
+coordinate $j$, so $K$ exceeds the range of $\hat c$ on the box.
+Minimizing $\hat c\pm Ks$ gives cheapest points at the two extreme
+levels. Report infeasibility if there is no point or if $t_i$
+is outside this bracket. Whenever we find a cheapest point at
+$t_i$, return it.
+
+Otherwise let $x,y$ be our cheapest points at levels $s^-<t_i<s^+$; from
+now on the bracket is $[s^-,s^+]$.
+Let $\vartheta$ be the line through their level-cost pairs. Minimize
+$\hat c-\vartheta(s)$ over $X_{i-1}$, clearing the slope by $s^+-s^-$.
+\begin{itemize}
+\item If the minimum is negative, the minimizer is cheapest
+at its level, which lies strictly inside the bracket.
+Indeed, a convex function lies on or above the extension of a secant
+outside its interval, by \cref{lem:interpolate}. Unless we
+have finished, replace the endpoint on the same side of $t_i$
+and repeat.
+\item Otherwise $\vartheta$ lies on or below the minimum cost at every level. Return
+\[
+             \frac{(s^+-t_i)x+(t_i-s^-)y}{s^+-s^-}.
+\]
+By \cref{lem:interpolate} this point is a convex combination of points of $X_i$. It attains the lower bound
+$\vartheta(t_i)$, so is a convex combination of cheapest
+points of $X_i$. These all coincide by \eqref{eq:digits}.
+\end{itemize}
+
+Let $R\le2NmD$ be the width of the box. The level range is at most
+$NDR$ by \cref{clm:normalization}. Each improvement shrinks the
+integer gap, so at most $NDR+2$ calls suffice per invocation.
+The recursion has depth $k_0$ and makes at most $(NDR+2)^{k_0}$ calls to \cref{thm:tu} on
+$X_0$. For fixed $k,D,G$ this is polynomial, and the label group has order depending only on $k,D,|G|$.
+No Graver decomposition is needed by the algorithm.
+
+Every query of an
+invocation passes to the optimizer over $X_{i-1}$ one of the linear
+costs $\hat c\pm Kw_i$ and $(s^+-s^-)\hat c-(\hat c(y)-\hat c(x))w_i$, where $\hat c(x)$ denotes
+the cost of $x$. Since $K$ and $|\hat c(y)-\hat c(x)|$ are at most $1+NR\|\hat c\|_\infty$, each entry of these costs has
+encoding size at most that of $\hat c$ plus
+$O(\log(2+NDR))$ bits. Applying \eqref{eq:digits} at the next level adds
+$O(N\log b_0)$ bits, with $b_0$ polynomial in $N$ and $R$. So the
+encoding size grows by an additive polynomial amount per level, over
+at most $k$ levels. The returned point is the unique cheapest point
+at level $t_i$, so it is integral and the final division is exact. At the top level we return it together with any improving direction saved by \cref{cor:finite}.
+\end{proof}
+
+\subsection{Constraints bounded on circuits (proof of Corollary~\ref*{cor:activity})}
+
+We give
+one version for systems of equations with bounds on $x$ and
+another for systems with bounds on $Tx$.
+
+Aprile et al.~\cite[Lemma~3]{Aprile} relate a bound on minors after adding one row to a bound on its values on circuits. They use the latter condition to prove proximity for additional equations~\cite[Theorem~4 and Proposition~5]{Aprile}. Here we use it to bound the minors at each stage of \cref{thm:prefix}.
+
+\begin{proof}[Proof of \cref{cor:activity}]
+Give each linear form its own variable $s_i$ with the prescribed bounds
+and impose $w_i x-s_i=0$. The circuits of $\ker[T\ 0]$ are those of
+$\ker T$, extended by zeros, and the signed unit vectors of the $s_i$. Each row $w_ix-s_i$ takes
+a value of magnitude at most $\beta'=\max\{1,\beta\}$ on all of them.
+After retaining independent initial rows, every nonzero maximal
+minor with $i$ added equations contains a column basis for the
+initial rows. Eliminating this unimodular basis leaves an $i$ by $i$
+matrix of evaluations on fundamental circuits, obtained by placing
+a one in an outside column and completing on the basis. Hence $\mu_{H_i}\le i!(\beta')^i\le D:=k!(\beta')^k$ for all $i\le k$, and \cref{thm:prefix} applies. The
+extra variables have zero cost and label, and their values agree
+with $w_i x$ even along recession directions.
+\end{proof}
+
+For a rational full-column-rank matrix $A$ with $n$ columns, a \emph{circuit direction} of $A$ is
+a primitive integral vector $v$ such that the rows vanishing on $v$
+have rank $n-1$. This is equivalent to $Av$ spanning a circuit line of
+$\operatorname{col} A$. Indeed, the common nullspace of the vanishing
+rows maps under $A$ bijectively onto the vectors in
+$\operatorname{col} A$ supported on $\operatorname{supp}(Av)$. When $A$ is TU, choosing
+$n-1$ independent vanishing rows gives $v$ up to sign by their signed
+cofactors. These cofactors are minors of $A$, so they lie in
+$\{0,\pm1\}$ and are not all zero. Each nonzero entry of $Av$ is, up to sign, a minor of
+$A$ as well, so $Av$ is primitive.
+
+\statementspace
+\begin{corollary}[Constraints bounded on circuit directions]\label{cor:readings}
+Fix nonnegative integers $k,\beta$ and a finite abelian group $G$. Let $T$ be TU of
+full column rank, and let up to $k$ integral rows $w_i$ satisfy $|w_i v|\le \beta$ for
+every circuit direction $v$ of $T$. Then the conclusion of \cref{thm:tu} holds for
+minimizing a rational linear cost over integral $x$ subject to integral interval
+constraints, with infinite ends allowed, on $Tx$ and on the forms $w_ix$, and to a
+prescribed label on $x$ in $G$.
+\end{corollary}
+\begin{proof}
+Write $y=Tx$ with the rows of a row basis $P=T_S$ first; $\det P=\pm1$
+since $T$ is TU. Since $TP^{-1}=\binom{I}{T'}$ is TU by completion with identity rows,
+$y$ satisfies the TU equations
+$[-T'\ I]y=0$. Substituting $x=P^{-1}y_S$ recovers
+the integer variables and expresses the cost, the extra forms, and
+the label in terms of $y$. Since $\ker[-T'\ I]=\operatorname{col}T$, the preceding paragraph shows that its circuits are the vectors $Tv$ for
+circuit directions $v$ of $T$, on which the substituted forms take the values $w_iv$. So \cref{cor:activity} applies.
+\end{proof}

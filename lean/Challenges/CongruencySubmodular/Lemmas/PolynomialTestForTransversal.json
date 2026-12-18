@@ -1,0 +1,12 @@
+{
+  "challenge_module": "Challenges.CongruencySubmodular.Lemmas.PolynomialTestForTransversal",
+  "solution_module": "GroupOptimization.CongruencySubmodular.Lemmas.PolynomialTestForTransversal",
+  "theorem_names": [
+    "GroupOptimization.CongruencySubmodular.polynomialTestForTransversal"
+  ],
+  "permitted_axioms": [
+    "propext",
+    "Quot.sound",
+    "Classical.choice"
+  ]
+}

@@ -1,0 +1,12 @@
+{
+  "challenge_module": "Challenges.CongruencySubmodular.MonomialFamilies",
+  "solution_module": "GroupOptimization.CongruencySubmodular.MonomialFamilies",
+  "theorem_names": [
+    "GroupOptimization.CongruencySubmodular.monomialFamilies"
+  ],
+  "permitted_axioms": [
+    "propext",
+    "Quot.sound",
+    "Classical.choice"
+  ]
+}

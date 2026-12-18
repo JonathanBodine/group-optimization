@@ -1,0 +1,321 @@
+\section{Introduction}\label{sec:intro}
+
+Submodular minimization covers classical problems such as minimum cuts and maximum-weight closures in digraphs. Given two vertices
+$s$ and $t$ of a capacitated digraph, we can ask for a minimum
+$s$--$t$ cut among those with an odd number of vertices on the
+side containing $s$. More generally, one can prescribe the size of that side modulo an
+integer $q$.
+
+Let $V$ be a finite set and let $\cL\subseteq 2^V$ be a
+\emph{ring family}, that is, a family closed under union and
+intersection. Given a value oracle for a submodular function $f\colon\cL\to\Q$, a positive integer $q$,
+and a residue $r$, we consider the problem
+\begin{align}
+                              \min\{f(X):X\in\cL,\ |X|\equiv r\pmod q\}. \label{problem: main-problem}
+\end{align} 
+In the cut problem, $\cL$ consists of the sets containing $s$
+and avoiding $t$, and $f(X)$ is the capacity of the cut leaving
+$X$. We consider fixed moduli, since for $q>|V|$ a congruence fixes $|X|$ exactly. With $s$ and $t$ added as isolated vertices, fixing $|X|$ so that half of the other vertices lie on each side expresses the NP-hard minimum bisection problem.
+
+For parity constraints, Padberg and Rao~\cite{PadbergRao} gave a polynomial-time algorithm for minimum odd cuts in undirected graphs. Gr\"otschel, Lov\'asz, and Schrijver~\cite{GLS81,GLS84} showed more generally how to minimize a submodular function over sets of prescribed parity.
+Goemans and Ramakrishnan~\cite[Theorem~2, Corollary~3, and Lemma~4]{GR} give a polynomial-time
+algorithm for forbidding a single residue of $|X|$ for any modulus $q$. The cardinality case of their Lemma~4 already appears in~\cite[Corollary~10.4.7]{GLS}.
+For $q>2$, however, prescribing a residue amounts to forbidding the other $q-1$
+residues at once, which their result does not cover. N\"agele, Sudakov, and
+Zenklusen~\cite[Theorems~1.1 and~1.2]{NSZ} gave a strongly polynomial
+algorithm for integer-valued $f$ and every fixed prime power $q$, and left open whether the problem remains polynomial-time solvable
+when $q$ has several distinct prime divisors \cite[Section~7]{NSZ}.
+As a route to conditional hardness for these moduli,
+Brakensiek, Gopi, and Guruswami conjectured that certain set
+families defined by square-free monomials are strict sublevel sets
+$\{X:f(X)<0\}$ of submodular functions $f$ \cite[Section~3.5 and Conjecture~3.33]{BGG}.
+In \Cref{sec:lifts}, we show that this conjecture \textit{fails}.
+More recently, N\"agele, N\"obel, Santiago, and Zenklusen~\cite[Theorem~10]{NNSZ}
+solve a feasibility version, finding a member of a ring family whose element labels sum to a prescribed value in a
+fixed finite abelian group, or reporting that none exists.
+
+\subsection{Our contributions}
+
+We show that the problem (\ref{problem: main-problem}) is polynomial-time solvable for every fixed modulus.
+Our algorithm also handles any fixed number of linear congruences
+with arbitrary integer coefficients and possibly different fixed
+moduli. Let $G$ be a finite abelian group of order $m$, written
+additively. Given labels $\lambda_v\in G$ for $v\in V$ and a
+target $r\in G$, we consider
+\begin{equation}\label{eq:sfm}
+       \min\{f(X):X\in\cL,\ \lambda(X)=r\},
+       \qquad \lambda(X)=\sum_{v\in X}\lambda_v .
+\end{equation}
+For $k$ congruences $\sum_{v\in X}\xi_{iv}\equiv r_i\pmod{q_i}$
+take $G=\bigoplus_{i=1}^k\Z/q_i\Z$ and $r=(r_1,\ldots,r_k)$, with the $i$th coordinate of
+$\lambda_v$ equal to $\xi_{iv}$ modulo $q_i$ (\cref{cor:weighted}).
+
+We specify $\cL$ by sets of required and excluded elements and
+a digraph $(V,E)$ in which an arc $uv$ means that selecting $u$
+requires selecting $v$. The members are the sets that contain the
+required elements, avoid the excluded ones, and are closed under the
+arcs. Every ring family on a nonempty ground set has such a description (\cref{sec:implementation}).
+
+\begin{theorem}[Congruence-constrained minimization]\label{thm:main}
+Let $G$ be a fixed finite abelian group of order $m$, $V$ a finite set,
+$\cL\subseteq 2^V$ a ring family given by sets of required and
+excluded elements and a digraph $(V,E)$ of implications, and
+$f\colon\cL\to\Q$ a submodular function given by a value oracle.
+For labels $\lambda\in G^V$ write $\lambda(X)=\sum_{v\in X}\lambda_v$.
+There is a deterministic strongly polynomial algorithm that, given
+$\lambda$, computes simultaneously for all $r\in G$
+\[
+       \operatorname{opt}(r)=\min\{f(X):X\in\cL,\ \lambda(X)=r\}
+       \qquad(\min\emptyset=+\infty)
+\]
+and a minimizing set for every $r$ with $\operatorname{opt}(r)<+\infty$. The algorithm has cost
+$(2+|V|+|E|)^{O(m)}$ in the oracle model of \cref{sec:implementation}, and
+all its oracle queries are to members of $\cL$.
+\end{theorem}
+
+\paragraph{Depth of the enumeration.}
+We use the enumeration of N\"agele, Sudakov, and Zenklusen
+\cite[Section~1.2]{NSZ}. Choose at most $h$ elements to include and
+at most $h$ to exclude. Among sets satisfying these requirements,
+we minimize $f$ without the congruence, using a strongly
+polynomial algorithm for submodular minimization such as
+Schrijver's~\cite{Schrijver} or that of Iwata, Fleischer, and Fujishige~\cite{IFF}.
+If any such sets exist, we retain the least minimizer under inclusion.
+Trying all $(|V|+1)^{O(h)}$ choices gives a list of candidates, and
+for each target label we output the cheapest candidate of that
+label. We call $h$ the \emph{depth} of the enumeration.
+
+For one cardinality congruence modulo a prime power $q$, depth $q-1$ suffices
+\cite[Theorems~1.4 and~1.5]{NSZ}. We prove that for any finite abelian
+group of order $m$, depth $h(m)=12(m-1)$ produces a list containing every inclusion-minimal optimum of problem \eqref{eq:sfm} for every target label. We call an optimum \emph{inclusion-minimal} if no proper subset of it is optimal for the same target.
+
+To see that the list contains a given inclusion-minimal optimum
+$S$ of label $r$, consider the family $\cL^-=\{Y\subseteq S:S\setminus Y\in\cL\}$ of
+deletions from $S$, a ring family containing $\emptyset$. Define the
+decrease of $f$ under a deletion $Y$ by
+\[
+                    F_S(Y)=f(S)-f(S\setminus Y),
+\]
+so $F_S(\emptyset)=0$.
+The function $F_S$ is supermodular, as $f$ is submodular. A deletion $Y$ with $\lambda(Y)=0$ leaves $S\setminus Y$ with label $r$, so $F_S(Y)\le0$ since $S$ is optimal. This is the hypothesis of
+\cref{thm:positive} below, with ground set $S$, family $\cL^-$,
+$F=F_S$, and $g$ the restriction of $\lambda$ to $S$.
+
+For a supermodular function $F$, call a member $X$ with $F(X)>0$ \emph{positive}. Requiring the minimized sets to contain a set
+$P\subseteq S$ that meets every positive deletion forbids all of
+them, since a deletion cannot remove an element of $P$. Such a set $P$ is a
+\emph{transversal} (hitting set) of the positive sets, and our main structural result bounds its size.
+
+\statementspace[7]
+\begin{samepage}
+\begin{theorem}[Positive-set transversal]\label{thm:positive}
+Let $G$ be a finite abelian group of order $m$, and let $\cL\subseteq 2^V$ be a ring family on a finite set $V$ with $\emptyset\in\cL$. Let $F\colon\cL\to\R$ be supermodular with $F(\emptyset)=0$, and let $g\in G^V$.
+If $F(X)\le0$ for every $X\in\cL$ with $g(X)=\sum_{v\in X}g_v=0$,
+then there exists $P\subseteq V$ with $|P|\le12(m-1)$ such that
+\[
+                          X\cap P\ne\emptyset
+                          \qquad\text{for every } X\in\cL\text{ with }F(X)>0.
+\]
+\end{theorem}
+\end{samepage}
+
+For the family $\cL^+=\{Y\subseteq V\setminus S:S\cup Y\in\cL\}$
+of additions, the decrease
+$F^+(Y)=f(S)-f(S\cup Y)$ is again supermodular and at most zero when $\lambda(Y)=0$. The theorem then gives a set of at most $h(m)$ elements outside $S$ to exclude. Including $P$ and excluding these elements makes $S$ a minimizer of $f$ among the sets satisfying both requirements. By submodularity, any such $X$ with $f(X)<f(S)$ would make $S\setminus X$ a positive deletion missing $P$ or
+$X\setminus S$ a positive addition missing the excluded elements.
+\Cref{lem:isolation} shows that the requirements can be chosen so that $S$ is the least minimizer.
+
+For cyclic groups $G=\Z/m\Z$ both bounds, the transversal size and the depth, are optimal up to a constant factor. 
+Let $\cL=2^V$ for a set $V$ of $m-1$ elements labeled one
+modulo $m$, and take $F(X)=|X|$. Only the empty set has label
+zero, and every singleton must be met, so $P=V$. For the depth, take $f(X)=-|X|$ and target zero. The only optimum is then
+the empty set. With any elements excluded and none included, the only minimizer of $f$ is
+the set of elements not excluded. So the empty set is found only if
+all $m-1$ elements are excluded, matching the lower bound in~\cite[Section~6]{NSZ}.
+ 
+
+\paragraph{Comparison with the prime-power case.}
+Call the inclusion-minimal sets with $F>0$ the \emph{minimal positive sets}.
+Every nonempty union of minimal positive sets is positive (\cref{clm:trim}). For labels all equal to one modulo $q$, no such union has size
+divisible by $q$, by the hypothesis of \cref{thm:positive}. The complements of these nonempty unions form an intersection-closed family with no member of size congruent to $|V|$ modulo $q$. For prime powers $q$, N\"agele, Sudakov, and Zenklusen \cite[Definition~1.3 and
+Theorem~1.5]{NSZ} show that for every such family some set of at most $q-1$ elements is contained in no member. That set meets every nonempty union, in particular every minimal positive set, so it is a transversal. For $q$ with
+several distinct prime factors, Brakensiek, Gopi, and Guruswami
+\cite[Corollary~3.19]{BGG} give, for every $h$, such an intersection-closed family in
+which every set of at most $h$ elements lies in some member. Their construction uses low-degree polynomials of Barrington, Beigel, and Rudich~\cite{BBR} that vanish modulo $q$ on the Boolean cube only at the all-zero vector. So for these moduli
+intersection closure and the avoided residue alone give no bound, and the
+proof of \cref{thm:positive} must use that the sets come from a
+supermodular function.
+
+\paragraph{Applications and extensions.}
+Returning to the cut problem, we can prescribe the total label
+of the selected side and include a weight for each vertex.
+
+\begin{corollary}[Congruence-constrained cuts and closures]\label{cor:cuts}
+Fix a finite abelian group $G$. Given a digraph with nonnegative
+rational arc capacities, rational vertex weights, vertex labels
+$\lambda_v\in G$, and a target $r\in G$, one can minimize over vertex sets $X$ the
+capacity leaving $X$ minus the total weight of $X$ subject to
+$\lambda(X)=r$ in deterministic strongly polynomial time.
+One can also require or exclude individual vertices,
+impose implications on membership in $X$, and require $X$ to be
+nonempty and proper. The only optimization subroutine needed
+is a directed minimum cut without the congruence.
+\end{corollary}
+
+With zero capacities we obtain maximum-weight closures with
+prescribed labels. In the problem of N\"agele and Zenklusen~\cite{NZ}, a congruence is imposed on the sum of nonnegative integer
+vertex labels on one side of an undirected global cut.
+For each fixed modulus, \cref{cor:cuts} solves it exactly for rational capacities, with each edge replaced by two
+opposite arcs of equal capacity.
+
+When $\cL$ is given by implications alone and $f(\emptyset)=0$, \cref{prop:heights} extends \cref{thm:main} to integer potentials. It minimizes the Lov\'asz extension of $f$ over integer vectors $\varphi$ with $\varphi_o=0$ at a fixed vertex $o$, $\varphi_u\le\varphi_v$ for each implication $uv$, and $\sum_v\varphi_v\lambda_v=r$. 
+
+\paragraph{Combining solutions to subproblems.}
+In \eqref{eq:sfm}, choosing $X$ determines the total label.
+In our companion paper on integer programming, we encounter a
+variant in which fixing $X$ leaves several subproblems to solve.
+Each contributes a label of its own, and these labels must sum to
+$r-\lambda(X)$. We therefore need to know, for each subproblem,
+which labels are attainable and how much it costs to attain each one.
+
+We record this information in a \emph{table} for each subproblem.
+We include the minimum cost of the subproblem at $X$ in $f(X)$
+and record as a \emph{penalty} the extra cost of attaining a given
+label. Thus at each $X\in\cL$ a table offers a finite list of
+options, each consisting of a label in $G$ and a nonnegative penalty.
+There is always a default option of penalty zero. We choose $X$ and
+one option from each table to minimize $f(X)$ plus the total penalty
+subject to the label constraint.
+
+The options a table offers may depend, for example, on which of
+a few specified elements belong to $X$. More generally, fix an
+integer $d\ge1$. We allow each table to depend on $X$ through its
+intersections with at most $d$ chains. Here a chain is an ordered
+list of distinct elements whose intersection with every member
+of $\cL$ is an initial segment of the list. A single element is a chain.
+
+Each table must satisfy the following condition. For any $X,Y\in\cL$ and an option offered at each, the table offers one option at $X\cap Y$ and one at $X\cup Y$ with the same sum of labels. The new
+penalties sum to at most the given ones plus
+$f(X)+f(Y)-f(X\cap Y)-f(X\cup Y)$ (condition \eqref{eq:uncross} in
+\cref{sec:tables}). Under this condition, depth $O(dm^2)$ suffices,
+however many tables there are (\cref{thm:localopt}). Here the enumeration
+minimizes $f$ alone, and each candidate is charged the least total
+penalty of options that give it the target label.
+
+\Cref{tab:prior} compares our results with earlier work.
+
+\begin{table}[!t]
+\caption{Comparison with previous results. Depth $h$ means at most
+$h$ elements included and at most $h$ excluded; $m$ is the group
+order, and $d$ bounds the number of chains each table of options
+depends on
+(\cref{sec:tables}).}\label{tab:prior}
+\medskip
+\centering\small
+\renewcommand{\arraystretch}{1.15}
+\begin{tabular}{@{}>{\raggedright\arraybackslash}p{.29\textwidth}>{\raggedright\arraybackslash}p{.33\textwidth}>{\raggedright\arraybackslash}p{.30\textwidth}@{}}
+\toprule
+Problem & Previous result & This paper\\
+\midrule
+One cardinality congruence modulo $q$
+ & \cite[Theorems~1.4 and~1.5]{NSZ}: prime power $q$, depth $q-1$
+ & every fixed modulus $q$: depth $12(q-1)$ (\cref{thm:positive,lem:isolation})\\
+Congruences on $|X\cap V_i|$ for $V_i\subseteq V$, $i=1,\ldots,k$
+ & \cite[Theorems~4.2 and~4.3]{NSZ}: common prime-power modulus $q$, depth $k(q-1)$
+  & any fixed list of moduli $q_1,\ldots,q_k$ (\cref{cor:weighted}); depth exactly $\sum_i(q_i-1)$ when all $q_i$ are powers of one prime (\cref{prop:pgroups})\\
+Congruences with integer coefficients
+ & \cite[Theorem~16]{NSZtu}: one congruence with a fixed prime-power modulus and integer-valued $f$
+ & any fixed number of congruences with integer coefficients, any fixed moduli (\cref{cor:weighted})\\
+Forbidding one residue
+ & \cite{GR}: any modulus
+ & prescribing a residue, any fixed modulus (\cref{thm:main})\\
+Sets of prescribed label in a fixed finite abelian group
+ & \cite[Theorem~10]{NNSZ}: feasibility, find such a set
+ & minimizing a submodular function over these sets (\cref{thm:main})\\
+Vertex-label congruences on undirected global cuts
+ & \cite[Theorems~1 and~2]{NZ}: randomized approximation scheme for fixed moduli, randomized exact for fixed products of two primes. \cite[Theorem~1.1]{NSZ} with integer capacities, as observed in~\cite[Section~1]{NZ}: deterministic exact for fixed prime-power moduli
+  & deterministic exact, any fixed finite abelian group (\cref{cor:cuts})\\
+Vertex-label congruences on $s$--$t$ cuts
+ & \cite[Theorem~16]{NSZtu}, applied with integer capacities: deterministic exact for fixed prime-power moduli
+  & deterministic exact, any fixed finite abelian group (\cref{cor:cuts})\\
+Tables of labeled options depending on the selected set through at most $d$ chains
+ & ---
+ & depth $O(dm^2)$ under condition \eqref{eq:uncross} (\cref{thm:localopt})\\
+\bottomrule
+\end{tabular}
+\end{table}
+
+\subsection{Overview of the proof}\label{sec:overview}
+
+\Cref{sec:algorithm} derives \cref{thm:main} from \cref{thm:positive}
+as above (\cref{lem:isolation,lem:least}).
+
+\Cref{sec:transversal} proves \cref{thm:positive} by induction on the
+group order $m$. Suppose, for a contradiction, that the positive sets
+cannot all be met by $12(m-1)$ elements. After any set of elements is
+excluded, the union of the remaining minimal positive sets has the largest value of $F$ among its subsets in $\cL$ (\cref{clm:trim}). \Cref{lem:scale} bounds this value from below, whatever set is excluded, by an amount that falls by a fixed $\delta>0$ for each excluded element. \Cref{lem:exchange} chooses a few elements and bounds the value from above when only these are excluded, contradicting the lower bound.
+
+The upper bound uses the \emph{characters} of $G$, the homomorphisms
+$\chi\colon G\to\Q/\Z$; a label is zero exactly when every character
+vanishes on it. After a few exclusions, \cref{lem:regions} finds a member $U$ of $\cL$
+inside the union and pairwise disjoint subsets of $U$, each cheap to
+delete, two for each nonzero character, with labels on which that character is nonzero. If a nonzero character had fewer than two such subsets, excluding a few more elements would
+reduce the problem to the kernel of that character, a smaller group.
+The induction hypothesis, together with the excluded elements, would then
+give a small transversal, contrary to the assumption (\cref{clm:profiles}).
+\Cref{lem:exchange} chooses one element in each subset. For a member $X$
+avoiding them, deleting suitable pieces of these subsets from $U$ leaves
+a set whose union with $X$ is a member of label zero
+(\cref{lem:onepin,lem:characters}), where the hypothesis gives $F\le0$.
+Supermodularity turns this into the upper bound.
+
+\Cref{tab:dependencies} shows where each principal result is proved and
+what it uses.
+
+\begin{table}[!htb]
+\caption{Direct dependencies of the principal results and of three key
+lemmas.}\label{tab:dependencies}
+\medskip
+\centering\small
+\renewcommand{\arraystretch}{1.05}
+\begin{tabular}{@{}ll>{\raggedright\arraybackslash}p{.56\textwidth}@{}}
+\toprule
+Result & Proved in & Uses\\
+\midrule
+\cref{thm:main} & \cref{sec:algorithm} & \cref{lem:isolation}, \cref{lem:least}, \cref{thm:positive}, \cref{lem:implementation}\\
+\cref{thm:positive} & \cref{sec:transversal} & \cref{lem:scale}, \cref{lem:regions}, \cref{lem:exchange}\\
+\quad\cref{lem:regions} & \cref{sec:profiles} & \cref{thm:positive} for smaller groups\\
+\quad\cref{lem:exchange} & \cref{sec:exchange} & \cref{clm:trim}, \cref{lem:regions}, \cref{lem:onepin}, \cref{lem:characters}\\
+\cref{prop:pgroups} & \cref{sec:limitations} & \cref{clm:trim}, \cref{lem:polynomial}\\
+\cref{cor:weighted} & \cref{sec:applications} & \cref{thm:main}\\
+\cref{cor:cuts} & \cref{sec:cutproof} & \cref{lem:isolation}, \cref{lem:least}, \cref{thm:positive}, \cref{clm:cut}\\
+\cref{prop:heights} & \cref{sec:heights} & \cref{thm:main}, \cref{lem:range}\\
+\cref{thm:local} & \cref{sec:localproof} & \cref{clm:trim}, \cref{lem:scale}, \cref{thm:positive}, \cref{lem:patternloss}, \cref{lem:grow}\\
+\cref{thm:localopt} & \cref{sec:localisolation} & \cref{lem:least}, \cref{lem:localisolation}\\
+\quad\cref{lem:localisolation} & \cref{sec:localisolation} & \cref{lem:isolation}, \cref{thm:local}\\
+\cref{cor:localp} & \cref{sec:localproof} & \cref{lem:isolation}, \cref{clm:trim}, \cref{prop:pgroups}, \cref{lem:polynomial}\\
+\bottomrule
+\end{tabular}
+\end{table}
+
+\Cref{sec:tables} and \cref{sec:localproof} treat tables
+(\cref{thm:local,thm:localopt}) by a different induction.
+\Cref{lem:localisolation} reduces \cref{thm:localopt} to \cref{thm:local}, a transversal bound with tables. \Cref{thm:local} assumes that wherever $F$ exceeds the total penalty of the chosen options, the total label lies outside a given set $Z$ of labels containing zero, extending the label condition of \cref{thm:positive}. The induction is on the number of labels outside $Z$. If no table offered two labels of small penalty, the default options would act like element labels on the sets the proof needs, and \cref{thm:positive} would apply, so the difficulty is a table that offers two such labels. The plan at the start of \cref{sec:localproof} shows how the proof handles it.
+
+\subsection{Open questions}\label{sec:questions}
+
+\paragraph{The exact bound for one modulus.}
+How does the best bound in \cref{thm:positive} for $\Z/q\Z$
+depend on the prime factorization of $q$? It lies between
+$q-1$ and $12(q-1)$ and equals $q-1$ for prime powers.
+\Cref{sec:depth} shows that $q-1$ does not always
+suffice, even for labels all equal to one (\cref{prop:six}), and that depth five can fail for undirected $s$--$t$ cuts modulo six (\cref{prop:sixcut}).
+
+\paragraph{The number of congruences.}
+For $G=(\Z/q\Z)^k$, can one bound the transversal size by
+$k$ times a constant depending only on $q$? This would make
+the exponent in the running time linear in $k$. For prime
+powers $q$ the exact bound is $k(q-1)$ (\cref{prop:pgroups}),
+whereas our general bound $12(q^k-1)$ is exponential in $k$.
+
+\FloatBarrier

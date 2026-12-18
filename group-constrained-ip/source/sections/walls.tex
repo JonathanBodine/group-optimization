@@ -1,0 +1,439 @@
+\section{Cycle packings and missing gains (proof of Theorem~\ref*{thm:subgroup})}\label{sec:walls}
+
+This section proves \cref{thm:subgroup}, which the flow algorithm of
+\cref{sec:gra:packing,sec:graphic} uses. Sending one unit of flow
+around a directed cycle preserves every vertex balance and changes the
+label by the sum of the arc labels. Before taking costs into account,
+we study the changes attainable by several such cycles on disjoint
+sets of vertices.
+
+Let $D$ be a finite directed multigraph with arc labels $\gamma_e$
+in a finite abelian group $G$. We allow loops and parallel arcs.
+The \emph{gain} $\gamma(P)$ of a directed walk $P$ is the sum of its arc labels,
+counted with multiplicity. A \emph{packing} is a collection of
+vertex-disjoint simple directed cycles, and $\Sigma(D)$ is the set of
+total gains of packings in $D$, including zero for the empty packing (\cref{sec:introip}).
+
+\paragraph{Sketch of the proof.}
+Cut a packing where it passes between two regions of $D$. On
+one side we see disjoint paths and cycles, while the other side
+must provide disjoint return paths and perhaps additional cycles.
+The pairing of the ends is immaterial, since any pairing yields
+a union of disjoint directed cycles. So we can study the gains
+available on the two sides separately. \Cref{wall:open} shows that if
+the gains of these linkages with cycles omit a group element, a small
+deletion constrains even individual walks on that side.
+
+We prove \cref{thm:subgroup} by induction on the number of packing
+gains. In a minimal counterexample no small deletion changes the set
+of packing gains. After any such deletion, the cycles with gain outside
+the stabilizer of the packing gains lie in one strong component. These
+components form a bramble of large order, which yields a long cycle of well-linked sets
+(\cref{wall:sets}). Modulo the stabilizer of the packing gains, the packing gains generate
+a group $\bar G$; fix $\rho\in\bar G$ that is not the
+image of a packing gain. After a switch of the labels, the cycle has
+many slots. Each has a middle interval that joins any few prescribed inputs and equally many
+outputs, together with disjoint cycles, at every gain in some subgroup
+$K$ (\cref{wall:route}). If $K=\bar G$, then $\rho$ would be
+realized. Consider, in the exterior of a slot's middle interval, a linkage
+with cycles that has a positive, bounded number of paths, all returning
+from the outputs to the inputs of that middle interval. Its gain is not
+in $\rho+K$, since the middle interval would complete it to a packing of
+gain $\rho$. For each slot, the cut theorem
+turns this into a bounded deletion after which every surviving walk
+in the exterior between the same terminal sets has gain, modulo $K$, in
+a proper subgroup. Combining the deletions of three suitably chosen
+slots confines the remaining cycle gains to a subgroup that excludes
+some packing gain (\cref{wall:combine}), a contradiction.
+
+\subsection{A cut theorem for linkages with cycles}\label{wall:open}
+
+A \emph{linkage} of order $k$ from $A$ to $B$ consists of $k$
+vertex-disjoint directed paths with starts in $A$ and ends in $B$.
+We prescribe no pairing of the endpoints. The sets $A,B$ may
+overlap, paths may pass through other terminals, a path may consist of one vertex, and a linkage may be empty.
+By Menger's theorem, such a linkage exists if and only if
+every deletion of fewer than $k$ vertices, including terminals,
+leaves an $A$-to-$B$ walk.
+
+An $A$-to-$B$ \emph{linkage with cycles} is an $A$-to-$B$ linkage
+together with a packing of cycles disjoint from it; its gain sums the labels
+of all arcs used. We describe a restriction on walk gains by a
+\emph{character}, a homomorphism $\chi\colon\Gamma\to\mathbb C^\times$
+from a finite abelian label group $\Gamma$. Write $1$ for the trivial character.
+
+\statementspace[4]
+\begin{theorem}[Cut theorem for linkages with cycles]\label{wall:cut}
+Let $D$ be a finite directed multigraph with arc labels in a finite
+abelian group $\Gamma$ of order $d\ge2$, and let $A,B\subseteq V(D)$.
+Suppose some element of $\Gamma$ is not the gain of any $A$-to-$B$
+linkage with cycles with at most $d-1$ paths. Then one can delete at most
+$2(d-2)$ vertices so that all remaining $A$-to-$B$ walks have gain
+in the kernel of a common nontrivial character of $\Gamma$.
+\end{theorem}
+
+\subsubsection{A missing gain forces a rank deficiency}
+
+By character orthogonality, $\sum_\chi\chi(g)$ equals $d$ for
+$g=0$ and zero otherwise. 
+
+The determinant expansion below uses the same description of path families and disjoint cycles as Talaska's formula for minors of weighted path matrices~\cite[Theorem~2.5]{Talaska}. We weight each arc by a character of its label so that summing over characters selects a prescribed gain.
+
+Introduce independent variables $x_e$ for arcs and $y_v$ for vertices,
+and work over their rational function field over $\mathbb C$. For a
+character $\chi$ put
+\[
+  \Psi_\chi=\operatorname{diag}(y_v)-
+     \left(\sum_{e:u\to v}x_e\chi(\gamma_e)\right)_{u,v},
+ \qquad T_\chi=\Psi_\chi^{-1},\qquad L_\chi=T_\chi[A,B].
+\]
+The inverse exists over the rational function field since
+$\Psi_\chi$ becomes the identity at $x=0$, $y=\mathbf 1$.
+Fix a missing gain $\rho$.
+
+\statementspace[5]
+\begin{stepclaim}[Bordered relation]\label{wall:relation}
+For $k\le d-1$, lists $I\in A^k,J\in B^k$ with repetitions
+allowed, and any $k$ by $k$ matrix $C$ over our field fixed throughout the sum,
+\begin{equation}\label{wall:minors}
+  \sum_\chi \chi(-\rho)\det(\Psi_\chi)\det(C-L_\chi[I,J])=0 .
+\end{equation}
+
+\end{stepclaim}
+\begin{proof}
+With $E_I,E_J$ the indicated columns of the identity, the product
+of determinants is, by a Schur complement,
+\[
+   \det\begin{pmatrix} \Psi_\chi&E_J\\ E_I^\top&C\end{pmatrix}.
+\]
+Expand by permutations, distinguishing each arc, including each
+loop, from the unused diagonal term $y_v$. In a nonzero term the
+arcs have indegrees and outdegrees at most one. Each vertex not using $y_v$ with indegree zero uses one of the $k$
+rows of $E_I^\top$, and with outdegree zero one of the $k$ columns of
+$E_J$; both together give a singleton path. Thus the chosen arcs and
+singleton vertices form an $A$-to-$B$ linkage with cycles of at most
+$k$ paths, starting in $I\subseteq A$ and ending in $J\subseteq B$.
+If its gain is $g$, the term is $\chi(g)$ times a coefficient
+independent of $\chi$. Since $\rho$ is missing, no such linkage has
+gain $\rho$, so $g\ne\rho$ for every nonzero term and
+$\sum_\chi\chi(g-\rho)=0$.
+\end{proof}
+
+\statementspace[5]
+\begin{stepclaim}[Rank bound]\label{wall:rank}
+For some $\chi\ne1$ we have
+\[
+  \operatorname{rank}(L_1-L_\chi)\le d-2 .
+\]
+\end{stepclaim}
+\begin{proof}
+Otherwise choose, for each $\chi'\ne1$ in turn, a column $j_{\chi'}$
+of $L_1-L_{\chi'}$ outside the span of those already chosen, which has
+dimension less than $d-1$. Take $d-1$ rows $I$ witnessing their
+independence. In \eqref{wall:minors} of \cref{wall:relation} use $J=(j_{\chi'})_{\chi'\ne1}$
+and give $C$ column $L_{\chi'}[I,j_{\chi'}]$ at position $\chi'$.
+Every nontrivial $\chi$ now gives a zero column at position $\chi$,
+whereas the term for $1$ is nonzero.
+\end{proof}
+
+\subsubsection{Extracting two vertex cuts}
+
+\begin{proof}[Proof of \cref{wall:cut}]
+For any vertex sets $U,V$, at most $\operatorname{rank}T_1[U,V]$
+deletions separate $U$ from $V$. Indeed, given disjoint paths,
+set $y=\mathbf1$ and take $x$ to be one on their arcs and zero
+elsewhere. The resulting adjacency matrix is nilpotent, so the
+inverse is its finite geometric series. On the corresponding starts
+and ends it gives the identity, including singleton paths.
+Thus the rank bounds the linkage size, and Menger applies.
+
+Fix $\chi$ as in \cref{wall:rank} and put $Z=L_1-L_\chi$.
+Separate $A$ from the vertices $u$ with $T_1[A,u]$ in the column
+space of $Z$, and the vertices $u$ with $T_1[u,B]$ in its row
+space from $B$. Each cut costs at most $d-2$, hence together at most
+$2(d-2)$.
+
+Consider any surviving walk $v_0,\ldots,v_t$ from $A$ to $B$.
+A prefix reaches $v_i$ from $A$ and a suffix reaches $B$ from
+$v_i$, and both survive the two cuts. So $T_1[A,v_i]$ lies outside the
+column space of $Z$ and $T_1[v_i,B]$ outside its row space.
+Thus for each $i$ choose $a_i^\top Z=0$ and $Zb_i=0$ so that,
+writing
+\[
+ p_i^\eta=a_i^\top T_\eta[A,v_i],\qquad
+ s_i^\eta=T_\eta[v_i,B]b_i \quad(\eta=1,\chi),
+\]
+we have $p_i^1s_i^1\ne0$. Differentiating $a_i^\top Zb_j=0$
+gives $a_i^\top Z'b_j=0$ since the terms differentiating the
+null vectors vanish. By $T_\eta'=-T_\eta\Psi_\eta'T_\eta$, the
+variables $x_e$ of walk arcs and $y_{v_i}$ give respectively
+\begin{align}
+ p_i^1s_{i+1}^1&=\chi(\gamma_e)p_i^\chi s_{i+1}^\chi
+                &&(e:v_i\to v_{i+1}), \label{wall:arc}\\
+ p_i^1s_i^1&=p_i^\chi s_i^\chi. \label{wall:vertex}
+\end{align}
+By \eqref{wall:vertex} we can write
+$c_i=p_i^1/p_i^\chi=s_i^\chi/s_i^1$. Thus \eqref{wall:arc}
+says $c_i/c_{i+1}=\chi(\gamma_e)$. At the ends, $v_t\in B$
+and $a_t^\top Z=0$ give $p_t^1=p_t^\chi$, while $v_0\in A$
+and $Zb_0=0$ give $s_0^1=s_0^\chi$. Hence $c_t=c_0=1$.
+Multiplying $c_i/c_{i+1}=\chi(\gamma_e)$ along the walk shows that $\chi$ maps the walk's gain to $c_0/c_t=1$.
+\end{proof}
+
+\subsection{Cycles of well-linked sets}\label{wall:rooted}
+
+We use a \emph{cycle of well-linked sets}, as do Hatzel, Kreutzer, Garlet Milani, and Muzi \cite{WallHKMM,WallHKMMII} and Campos et al.\ \cite{WallCILNS}.
+It consists of $\ell$ disjoint \emph{clusters} in cyclic order.
+Each cluster has disjoint input and output sets of size $w$,
+and inside it we can link any subset of the inputs onto any
+equally large subset of the outputs. A linkage of order $w$
+joins the outputs of each cluster to the inputs of the next.
+All these joining paths are disjoint and meet the clusters
+only at their own ends. Throughout this
+section and \cref{wall:proofs} we trim each cluster to the
+union of its input-to-output paths. This preserves every
+required linkage. An \emph{interval} consists of a list of
+consecutive distinct clusters and the joining paths from each
+to the next, omitting any from the last back to the first.
+Its inputs and outputs are those of its first and last clusters.
+It inherits the linkage property by concatenation.
+
+An \emph{intersecting bramble} is a family of pairwise
+vertex-intersecting nonempty strongly connected subgraphs.
+Its order is the fewest vertices meeting them all.
+
+\statementspace
+\begin{theorem}[Cycle of well-linked sets]\label{wall:sets}
+For integers $w,\ell\ge2$, every finite directed multigraph with an intersecting bramble
+of order at least $w_c(w,\ell)$ contains a cycle of well-linked
+sets of width $w$ on $\ell$ clusters, for a computable elementary
+function $w_c$.
+\end{theorem}
+
+We give the deduction in \cref{wall:appendix}. We also need control of the location
+of the cycle. For $X$ of size less than the order of the bramble,
+let $\operatorname{Comp}(X)$ be the strong component of $D-X$ containing its
+unhit members. This is well defined by pairwise intersection.
+
+\begin{lemma}[Location]\label{wall:local}
+Let $D$ be a finite directed multigraph with an intersecting bramble of order at
+least $Nw_c(w,\ell)$, where $N,w,\ell$ are integers with $N\ge1$, $w\ge3N$, and $\ell\ge2$. Then
+$D$ contains a single cycle of well-linked sets of
+width $w$ on $\ell$ clusters such that for every $X$ with
+$|X|<N$, each cluster has an input in $\operatorname{Comp}(X)$.
+\end{lemma}
+
+The proof is in \cref{wall:proofs}.
+
+\subsection{Closing a packing with the missing gain}\label{wall:combine}
+
+\paragraph{Changing the label group.}
+A \emph{switch} by a potential $\phi\colon V(D)\to G$ replaces
+$\gamma_{uv}$ by $\gamma_{uv}+\phi(u)-\phi(v)$. The potential terms
+telescope, preserving cycle gains. If all cycles of a strongly
+connected subgraph have gains in $H\le G$, we can switch all
+its arc labels into $H$. Fix a root and take $\phi(v)$ to be the
+gain of a path from the root to $v$. The switched label on $uv$
+is a difference of two root-to-$v$ walk gains. Appending the same
+return path to both walks preserves this difference, which belongs
+to $H$ since the resulting closed walks split into cycles.
+
+Consequently, if $\Sigma(D)\subseteq H$, we may switch separately
+in each strong component and drop the arcs between components.
+This gives a graph labeled in $H$ with the same set $\Sigma$,
+even after further vertex deletions. Indeed, deleting vertices
+cannot create a cycle across components.
+
+\begin{lemma}[Slots with linkages of every gain in $K$]\label{wall:route}
+Let $m\ge2$ and $w\ge2$ be integers and put $\ell=\bigl(24m^2(m2^w+2)\bigr)^m$. In a directed multigraph with arc labels in a finite abelian group $G$ of order at most $m$
+containing a cycle of well-linked sets of width $w$ on $\ell$ clusters, after trimming as above
+we can find the following.
+\begin{enumerate}[label=\textup{(\roman*)}]
+\item A switch of the labels of the whole directed multigraph by a potential
+      and an interval of the cycle with all arc labels in a subgroup
+      $K\le G$.
+\item Inside this interval, $24m^2$ disjoint subintervals called
+      \emph{slots}, each consisting of a middle interval $R$, two nonempty
+      end intervals, and the joining paths between them.
+\item For every slot and every $1\le t<w$, any prescribed $t$ inputs
+      and $t$ outputs of its middle interval $R$ admit a linkage with
+      cycles inside $R$ of any gain in $K$.
+\end{enumerate}
+\end{lemma}
+
+The proof is in \cref{wall:proofs}.
+
+\begin{proof}[Proof of \cref{thm:subgroup}]
+Put $N=12m$ and $w=3N$, let $\ell$ be as in \cref{wall:route}, and take $S=Nw_c(w,\ell)$ and $\kappa(m)=3^m S$, an elementary computable
+bound.
+
+\paragraph{A counterexample gives a bramble.}
+Call a graph over a group of order at most $m$ \emph{bad} if more than
+$3^{|\Sigma(D)|}S$ vertex deletions are needed to make its set of
+packing gains a subgroup. If the theorem fails, some graph is bad,
+since $|\Sigma(D)|<|G|\le m$ and deletions cannot add a missing gain.
+Choose a bad $D$ with $|\Sigma|$ minimal, where $\Sigma=\Sigma(D)$.
+In particular $\Sigma$ is not a subgroup.
+Every deletion of a set $X$ of at most $2S$ vertices leaves $\Sigma$
+unchanged. Otherwise $\Sigma(D-X)$ has fewer than $|\Sigma|$ elements, so by
+minimality at most $3^{|\Sigma|-1}S$ further deletions make it a subgroup,
+and $2S+3^{|\Sigma|-1}S\le3^{|\Sigma|}S$ deletions suffice for $D$, contradicting
+badness. We apply this below to unions of two sets of fewer than $S$
+vertices.
+
+Let $H_\Sigma=\stab(\Sigma)=\{g:\Sigma+g=\Sigma\}$ be the stabilizer of $\Sigma$. For $|X|<S$, all cycles in $D-X$ of
+gain outside $H_\Sigma$ lie in one strong component $\operatorname{Comp}(X)$ of $D-X$.
+If two components contain such cycles,
+split the components into two parts each with such a cycle.
+Their sets of packing gains $\Sigma_1,\Sigma_2$ satisfy $\Sigma=\Sigma_1+\Sigma_2$. Both have size less
+than $|\Sigma|$. For instance, $0\in \Sigma_2$ gives $\Sigma_1\subseteq \Sigma$, and
+$\Sigma_1=\Sigma$ would imply $\Sigma_2\subseteq H_\Sigma$. By minimality each part needs
+at most $3^{|\Sigma|-1}S$ deletions to make its set of packing gains a subgroup.
+Their sum is then a subgroup, and including $X$ we used fewer
+than $S+2\cdot3^{|\Sigma|-1}S\le3^{|\Sigma|} S$ deletions, a contradiction.
+
+For $|X|<S$ we have $\Sigma(D-X)=\Sigma$, which is not contained in $H_\Sigma$ since $0\in\Sigma$ and
+$\Sigma$ is not a subgroup, so $D-X$ has a cycle of gain outside $H_\Sigma$, and $\operatorname{Comp}(X)$ exists.
+Project to $G/H_\Sigma$ and, as at the start of \cref{wall:combine}, switch to the subgroup $\bar G$ generated by the
+image of $\Sigma$. This image is proper in $\bar G$, since its full preimage $\Sigma$ is not a subgroup. Every packing
+gain is a sum of cycle gains, and all cycles of nonzero projected
+gain lie in $\operatorname{Comp}(X)$, so the projected cycle gains in $\operatorname{Comp}(X)$ generate $\bar G$.
+Moreover $\operatorname{Comp}(X)$ and $\operatorname{Comp}(Y)$ intersect, as a cycle of nonzero
+projected gain survives $X\cup Y$. These components form an
+intersecting bramble of order at least $S$, since $X$ misses
+$\operatorname{Comp}(X)$. Each member missing $X$ lies in $\operatorname{Comp}(X)$ by strong
+connectivity and intersection, so $\operatorname{Comp}(X)$ is the
+component of \cref{wall:rooted}. Fix $\rho\in\bar G$ outside the image of $\Sigma$.
+
+\paragraph{Exteriors of the slots.}
+Apply \cref{wall:local,wall:route} in this order. From here on, labels and the gains of
+walks refer to the graph after any switching made by
+\cref{wall:route}. If $K=\bar G$,
+choose a path $P$ from an output of a middle interval $R$
+around the remaining clusters to an input of $R$. Join its ends
+inside $R$ by a linkage with cycles of gain $\rho-\gamma(P)$. This realizes
+$\rho$, a contradiction.
+
+Write $R_i$ for the middle interval in slot $i$ (\cref{fig:slots}), and $A_i,B_i$
+for the outputs and inputs of $R_i$, respectively. Take all arcs
+with both ends outside $R_i$ and add the two sets of joining paths
+incident with $R_i$. In the resulting exterior $\bar E_i$, the sets
+$A_i,B_i$ are disjoint sources and sinks. They are the only
+vertices shared by $\bar E_i$ and $R_i$.
+
+Write $\Gamma=\bar G/K$, $d=|\Gamma|\ge2$. Suppose $\Lambda$ is an $A_i$-to-$B_i$ linkage with
+cycles in $\bar E_i$ with $1$ to $2d-1$ paths whose gain $\gamma(\Lambda)$
+lies in $\rho+K$. Since $2d-1<w$, \cref{wall:route} gives a linkage
+with cycles inside $R_i$ between the ends of these paths of gain
+$\rho-\gamma(\Lambda)\in K$. Since $A_i,B_i$ are sources and sinks
+in $\bar E_i$, $\Lambda$ meets $R_i$ only at the ends of its paths, so
+together with $\Lambda$ this linkage is a packing of gain $\rho$,
+contradicting the choice of $\rho$. So no such $\Lambda$ exists.
+
+Reduce the labels of $\bar E_i$ modulo $K$. To exclude the empty linkage,
+work over $\Gamma\times\Z/2\Z$. Replace each arc of label
+$g$ leaving $A_i$ by parallel arcs labeled $(g,0),(g,1)$
+and give every other arc label $(g,0)$. No cycle visits $A_i$.
+Thus linkages with cycles with at most $2d-1$ paths miss $(\rho+K,1)$.
+Apply \cref{wall:cut} to $\Gamma\times\Z/2\Z$, of order $2d$.
+It gives a set $X_i$ of at most $b=2(2d-2)$
+vertices whose deletion puts all surviving walk gains from $A_i$ to
+$B_i$ in the kernel of a nontrivial character. A walk survives, since the rest of
+the cycle of sets provides $w>b$ disjoint routes. Every such
+walk has both lifts. The character therefore kills $(0,1)$
+and induces a nontrivial character of $\Gamma$.
+
+\paragraph{Three slots with the same character.}
+Take $s=24m$ slots with the same character, possible since
+there are only $d-1$ choices. Write $K'<\bar G$ for its kernel preimage.
+Each $X_i$ hits at most $b$ other slots, counting their
+end intervals and internal joining paths. At most $sb(s-2)$ triples
+contain such a hit. Since $6b<s-1$, this is less than
+$\binom s3$. Choose three slots whose deletions miss each
+other's slots and relabel them $1,2,3$. The union $X$ of the
+three deletions has size at most $3b<N$. Some input of $R_1$ lies in $\operatorname{Comp}(X)$. From it
+take a walk to a cycle of gain outside $K'$ and back within
+that component. With or without one traversal of the cycle
+we obtain a closed walk of gain outside $K'$.
+
+Split the walk at every vertex belonging to one of the three middle intervals.
+A piece $\xi$ from $u$ to $v$ meets them only at its ends.
+Thus it misses at least one of the three, say $R_i$, and lies
+in $\bar E_i-X_i$. We will show that $\xi$ has gain in $K'$ by extending
+it to an $A_i$-to-$B_i$ walk (\cref{fig:slots}).
+
+\begin{figure}[!tb]
+\centering
+\begin{tikzpicture}[x=1cm,y=1cm,>=Stealth,
+    every node/.style={font=\small},
+    route/.style={line width=.95pt,accent,->},
+    slot/.style={rounded corners=2pt,line width=.55pt,draw=ink},
+    note/.style={font=\small,text=ink}]
+  \foreach \x/\s in {0/i,5/j,10/k}{
+    \begin{scope}[shift={(\x,0)}]
+      \fill[ink!7,rounded corners=2pt] (0,0) rectangle (3.4,.79);
+      \fill[accent!10] (.68,0) rectangle (2.72,.79);
+      \draw[slot] (0,0) rectangle (3.4,.79);
+      \draw[ink!60] (.68,0)--(.68,.79) (2.72,0)--(2.72,.79);
+      \node[ink] at (1.7,.38) {$R_{\s}$};
+    \end{scope}
+  }
+  \draw[ink,->] (3.4,.39)--(5,.39);
+  \draw[ink,->] (8.4,.39)--(10,.39);
+  \draw[ink,densely dotted] (-.35,.39)--(0,.39) (13.4,.39)--(13.75,.39);
+  \node[note] at (1.7,1.23) {test in $\bar E_i-X_i$};
+  \coordinate (u) at (7.32,.39);
+  \coordinate (v) at (11.08,.39);
+  \draw[->,rust,line width=1pt] (u) to[out=65,in=115]
+    node[above,fill=white,font=\small] {walk piece $\xi$} (v);
+  \fill[rust] (u) circle (1.65pt) (v) circle (1.65pt);
+  \node[rust,below] at (7.32,.37) {$u$};
+  \node[rust,below] at (11.08,.37) {$v$};
+  \fill[ink!7,rounded corners=2pt] (3.2,-2.21) rectangle (10.2,-1.03);
+  \fill[accent!10] (5.15,-2.21) rectangle (8.25,-1.03);
+  \draw[slot] (3.2,-2.21) rectangle (10.2,-1.03);
+  \draw[ink!60] (5.15,-2.21)--(5.15,-1.03) (8.25,-2.21)--(8.25,-1.03);
+  \node[note] at (4.18,-.75) {first end interval};
+  \node[note] at (6.7,-.75) {$R_j$};
+  \node[note] at (9.22,-.75) {last end interval};
+  \node[ink] at (.32,-1.93) {$A_i$};
+  \node[ink] at (13.08,-1.93) {$B_i$};
+  \draw[route] (.65,-1.93)-- node[above] {$P_u$} (3.2,-1.93);
+  \draw[route] (3.2,-1.93) to[out=0,in=180] (5.15,-1.37);
+  \draw[route] (5.15,-1.37)--(6.7,-1.63);
+  \draw[route] (6.7,-1.63)--(8.25,-1.37);
+  \draw[route] (8.25,-1.37) to[out=0,in=180] (10.2,-1.93);
+  \draw[route] (10.2,-1.93)-- node[above] {$S_u$} (12.75,-1.93);
+  \fill[rust] (6.7,-1.63) circle (1.65pt) node[below,rust] {$u$};
+\end{tikzpicture}
+\caption{Of the three middle intervals, choose $R_i$ to contain neither endpoint of the walk piece $\xi$.
+The ends may lie in the same middle interval. Below, the two
+end intervals connect surviving routes to a path through $u$.
+The walks used at $u$ and $v$ may overlap $\xi$ and each other.}\label{fig:slots}
+\end{figure}
+
+\statementspace[5]
+Consider the end $u\in R_j$, where $j\ne i$. We need walks
+$P_u$ from $A_i$ to $u$ and $S_u$ from $u$ to $B_i$ in $\bar E_i-X_i$.
+Follow the cycle of clusters from $A_i$ up to the first end interval
+of slot $j$, and from its last end interval back to $B_i$. On each
+side one of $w>b$ disjoint routes survives $X_i$. The whole
+slot $j$ is intact. If $u$ lies in a cluster, take an
+input-to-output path through $u$ inside that cluster, possible by
+trimming. If $u$ lies on a joining path, take that path. Join the
+ends to the surviving routes through the rest of the slot, using
+the end intervals and joining paths, since an interval links any
+single input to any single output.
+
+Of the two routes around the cycle, one stays in the interval
+of \cref{wall:route} from end to end. All its arc labels lie
+in $K$, so one of $P_u,S_u$ has gain in $K\le K'$.
+The walk $P_uS_u$ has gain in $K'$ by the choice of $X_i$, so
+both gains lie in $K'$. The same argument applies at $v$. Finally
+$P_u\xi S_v$ is also a walk in $\bar E_i-X_i$ from $A_i$ to $B_i$,
+even if its parts overlap. Subtracting the two known gains puts
+$\gamma(\xi)$ in $K'$. Summing over the pieces contradicts our
+choice of the closed walk.
+\end{proof}
+
+\FloatBarrier

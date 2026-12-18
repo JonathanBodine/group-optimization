@@ -1,0 +1,12 @@
+{
+  "challenge_module": "Challenges.CongruencySubmodular.Lemmas.MinimumCutWithRequirements",
+  "solution_module": "GroupOptimization.CongruencySubmodular.Lemmas.MinimumCutWithRequirements",
+  "theorem_names": [
+    "GroupOptimization.CongruencySubmodular.minimumCutWithRequirements"
+  ],
+  "permitted_axioms": [
+    "propext",
+    "Quot.sound",
+    "Classical.choice"
+  ]
+}

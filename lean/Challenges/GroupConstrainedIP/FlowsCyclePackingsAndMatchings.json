@@ -1,0 +1,12 @@
+{
+  "challenge_module": "Challenges.GroupConstrainedIP.FlowsCyclePackingsAndMatchings",
+  "solution_module": "GroupOptimization.GroupConstrainedIP.FlowsCyclePackingsAndMatchings",
+  "theorem_names": [
+    "GroupOptimization.GroupConstrainedIP.flowsCyclePackingsAndMatchings"
+  ],
+  "permitted_axioms": [
+    "propext",
+    "Quot.sound",
+    "Classical.choice"
+  ]
+}

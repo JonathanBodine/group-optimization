@@ -1,0 +1,12 @@
+{
+  "challenge_module": "Challenges.GroupConstrainedIP.Lemmas.CyclePackingsAndMissingGains",
+  "solution_module": "GroupOptimization.GroupConstrainedIP.Lemmas.CyclePackingsAndMissingGains",
+  "theorem_names": [
+    "GroupOptimization.GroupConstrainedIP.slotsWithLinkages"
+  ],
+  "permitted_axioms": [
+    "propext",
+    "Quot.sound",
+    "Classical.choice"
+  ]
+}

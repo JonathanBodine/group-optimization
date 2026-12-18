@@ -1,0 +1,23 @@
+For width $w$ and $\ell$ clusters take $r,W,p$ from
+\cref{wall:close}. By Hatzel, Kreutzer, Garlet
+Milani, and Muzi \cite[Theorem~23]{WallHKMM}, also
+\cite[Theorem~9.9 of Part~I]{WallHKMMFull}, directed
+treewidth at least an elementary computable threshold $f(W,p-1)$
+suffices
+for a path of width $W$ on $p$ clusters with $O_p$ well-linked
+to $I_1$ in the graph. In particular the required return linkage
+of order $r$ exists.
+
+We verify that $w_c(w,\ell)=f(W,p-1)+1$ suffices. Discard loops and
+duplicate arcs, preserving the vertex sets of all bramble members.
+In a directed tree decomposition of width $b$, the vertices
+are partitioned among the tree nodes. Each tree edge has a guard
+whose deletion prevents a closed walk from visiting both sides.
+At each node the assigned vertices and the incident guards together
+have size at most $b+1$. Orient each edge toward the side containing
+all bramble members missed by its guard, arbitrarily if there are
+none. Such members lie on one side by strong connectivity and
+pairwise intersection. At a sink the assigned vertices and incident
+guards hit every member. Thus the bramble order is at most $b+1$.
+The assumed bramble order $w_c(w,\ell)=f(W,p-1)+1$ therefore gives
+$b\ge f(W,p-1)$. Applying \cref{wall:close} gives the cycle.\qed

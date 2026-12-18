@@ -1,0 +1,12 @@
+{
+  "challenge_module": "Challenges.GroupConstrainedIP.FiniteIntervals",
+  "solution_module": "GroupOptimization.GroupConstrainedIP.FiniteIntervals",
+  "theorem_names": [
+    "GroupOptimization.GroupConstrainedIP.finiteIntervals"
+  ],
+  "permitted_axioms": [
+    "propext",
+    "Quot.sound",
+    "Classical.choice"
+  ]
+}

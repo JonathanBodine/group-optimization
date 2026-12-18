@@ -1,0 +1,12 @@
+{
+  "challenge_module": "Challenges.CongruencySubmodular.Lemmas.TransversalsOfPositiveSets",
+  "solution_module": "GroupOptimization.CongruencySubmodular.Lemmas.TransversalsOfPositiveSets",
+  "theorem_names": [
+    "GroupOptimization.CongruencySubmodular.disjointSetsWithNonzeroLabels"
+  ],
+  "permitted_axioms": [
+    "propext",
+    "Quot.sound",
+    "Classical.choice"
+  ]
+}

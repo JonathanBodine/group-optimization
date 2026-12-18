@@ -1,0 +1,12 @@
+{
+  "challenge_module": "Challenges.GroupConstrainedIP.RankOneChange",
+  "solution_module": "GroupOptimization.GroupConstrainedIP.RankOneChange",
+  "theorem_names": [
+    "GroupOptimization.GroupConstrainedIP.rankOneChange"
+  ],
+  "permitted_axioms": [
+    "propext",
+    "Quot.sound",
+    "Classical.choice"
+  ]
+}

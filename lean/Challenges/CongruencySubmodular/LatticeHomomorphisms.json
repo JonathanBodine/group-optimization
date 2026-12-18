@@ -1,0 +1,12 @@
+{
+  "challenge_module": "Challenges.CongruencySubmodular.LatticeHomomorphisms",
+  "solution_module": "GroupOptimization.CongruencySubmodular.LatticeHomomorphisms",
+  "theorem_names": [
+    "GroupOptimization.CongruencySubmodular.latticeHomomorphisms"
+  ],
+  "permitted_axioms": [
+    "propext",
+    "Quot.sound",
+    "Classical.choice"
+  ]
+}

@@ -1,0 +1,367 @@
+\subsection{Closing a path of well-linked sets}\label{wall:bridge}
+
+Consider disjoint subgraphs $C_1,\ldots,C_p$, called clusters.
+Each $C_i$ has disjoint input and output sets $I_i,O_i$ of
+size $W$. We require a linkage within $C_i$ from any subset of
+$I_i$ onto any equally large subset of $O_i$. For $i<p$ a
+linkage of order $W$ joins $O_i$ to $I_{i+1}$. These linkages are pairwise
+disjoint and meet the clusters only at their ends. The union is a
+\emph{path of well-linked sets} of width $W$. Adding a linkage
+of order $W$ from $O_p$ to $I_1$ that meets this path only at its ends gives a
+cycle of well-linked sets \cite[Definition~18 and the paragraph after it]{WallHKMM}.
+Here length counts clusters. In~\cite{WallHKMM}, length counts joining linkages, so a path on $p$ clusters has length $p-1$ and a cycle on $p$ clusters has length $p$.
+
+The following version of a theorem of Hatzel, Kreutzer, Garlet
+Milani, and Muzi \cite[Theorem~24]{WallHKMM}, also \cite[Theorem~1.2]{WallHKMMII}, is proved with polynomial
+bounds by Campos et al.\ \cite[Theorem~1.3 and
+Section~12]{WallCILNS}. We need only elementary bounds, so we give a self-contained proof along their strategy. The proof cuts the residual
+digraph of a linkage along a sequence of cuts to find the portion to
+close and selects our paths by comparing their first visits to a few
+specified sets.
+
+\statementspace[5]
+\begin{lemma}[Closing a path]\label{wall:close}
+For $w,\ell\ge2$ there are computable elementary bounds $r,W,p$,
+with $r\le W$, for the following assertion. Given a path of
+well-linked sets of width $W$ on $p$ clusters and a linkage of
+order $r$ from $O_p$ to $I_1$, their union contains a cycle of
+well-linked sets of width $w$ on $\ell$ clusters. The given linkage
+may meet the path of sets arbitrarily.
+\end{lemma}
+
+To close a path of width at least $w$ on $\ell$ clusters,
+remove from the given union all vertices of this path of sets
+except its last outputs and first inputs. It suffices that
+after any further deletion of fewer than $w$ vertices some
+last output can still reach some first input. Indeed, Menger
+gives $w$ disjoint paths. On each path, stop at the first such input
+and start at the last preceding such output. Keep their ends and
+any $w$ paths per intervening linkage, restricting the input and
+output sets accordingly. The cluster condition is inherited.
+
+\subsubsection{Building clusters from ordered paths}
+
+Suppose $u$ disjoint paths, called \emph{lines}, are met by $v$ disjoint
+paths $T_1,\ldots,T_v$, each meeting every line. They are
+\emph{ordered} if on each line all visits by $T_i$ precede all
+visits by $T_{i+1}$. A line's \emph{hull} runs from its first to
+its last meeting with these paths.
+
+\statementspace[5]
+\begin{stepclaim}[First visits]\label{wall:visits}
+For any integers $s\ge1$ and $\ell\ge2$, suppose the paths are
+ordered with
+\begin{equation}\label{wall:first}
+             u=s(\ell+1),\qquad v=\ell\bigl((s-1)u+1\bigr).
+\end{equation}
+The hulls and the $T_i$ contain a path of well-linked sets of
+width $s$ on $\ell$ clusters. Its first inputs are starts of
+$s$ distinct hulls, and its last outputs are ends of $s$ other
+distinct hulls.
+\end{stepclaim}
+\begin{proof}
+Divide the $T_i$ into $\ell$ consecutive batches of equal size.
+From each batch $i$ in turn obtain a set $L_{i-1}$ of $s$
+previously unassigned lines, choosing one line at a time. Each
+path of the batch has a first visit to a currently unassigned
+line. Since there are at most $u$ choices, at least $s$ paths
+visit the same line first. Assign that line and recompute the
+first visits for the entire batch. Let $L_\ell$ be the $s$ lines left over.
+
+For cluster $i$ take all paths of batch $i$ and
+the portions of the lines in $L_{i-1}\cup L_i$ between their
+first and last meetings with that batch. The starts on $L_{i-1}$
+are the inputs and the ends on $L_i$ are the outputs. For $1\le a\le s$, after fewer
+than $a$ deletions, among $a$ prescribed inputs and $a$ prescribed
+outputs one line from each side survives. When the
+surviving input line was chosen, the surviving output line was
+still unassigned. Thus at least $s$ paths of the batch first
+visit the former before visiting the latter. One of these paths survives. Follow the surviving input line to it,
+that path between those visits, and the surviving output line to its end. Menger proves the
+cluster condition.
+
+The order on each line makes the clusters disjoint. Intervening
+segments of $L_i$ join clusters $i,i+1$ and have no internal
+contacts with any batch, even when a path visits a line repeatedly.
+Using the entire first and last batches gives the stated hull ends.
+\end{proof}
+
+\subsubsection{Ordering the intersections of two linkages}
+
+The return paths may visit another path many times. To separate
+the visits we will order the vertices along each return path in
+such a way that the opposite order holds on the other paths,
+apart from a few exceptions at each cutoff.
+
+\statementspace[5]
+\begin{stepclaim}[Residual order]\label{wall:resorder}
+Let $\mathcal R$ be a linkage of order $r$ and $F$ a reference
+subgraph. Suppose every arc of $\mathcal R$ outside $F$ is needed
+to link the same terminal sets in $F\cup\mathcal R$. There is
+an integer function $d_F$ nondecreasing along $\mathcal R$,
+strictly increasing on its arcs outside $F$, such that for every
+integer cutoff $b$ there is an exceptional set $X_b$ of at most $r$ vertices with
+\begin{equation}\label{wall:residual}
+ \text{on each path of } F-X_b,\text{ the vertices with } d_F\le b
+ \text{ form a suffix, possibly empty.}
+\end{equation}
+\end{stepclaim}
+\begin{proof}
+Split vertices into unit arcs $x^-x^+$ and give
+the arcs $x^+y^-$ capacity two in $F$, one elsewhere. Send a unit
+along each path of $\mathcal R$, fixing supplies at the starting
+$x^-$ and demands at the ending $y^+$. Number the strong components of the residual graph
+in reverse topological order and denote the numbers by $\iota$.
+The unit vertex arcs keep all arc flows at most one. Hence no reverse arc of a used arc outside $F$ lies on a residual cycle,
+since augmenting would remove that arc and, after discarding circulations, give a linkage avoiding it. Thus along a used arc
+$xy$ we have
+\[
+ \iota(x^-)\le\iota(x^+)\le\iota(y^-)\le\iota(y^+),
+\]
+with strict middle inequality outside $F$. Put $d_F(x)=\iota(x^+)$
+and $X_b=\{x:\iota(x^-)\le b<\iota(x^+)\}$. Only used vertices
+can belong to $X_b$, at most one per path. Every arc $xy$ of $F$
+retains forward capacity, so $\iota(y^-)\le d_F(x)$. Thus if
+$d_F(x)\le b$ and $y\notin X_b$, then $d_F(y)\le b$.
+\end{proof}
+
+For any integer interval $[a,b]$, avoiding $X_{a-1}$ and $X_b$
+makes the vertices in this range consecutive on a path in $F$.
+Indeed, these vertices form the difference of two nested suffixes.
+We use both cutoffs in the next lemma.
+
+\statementspace[5]
+\begin{lemma}[Ordered intersections]\label{wall:contacts}
+For $u,v,s\ge1$ there are elementary computable integers $z,K$
+with the following property. Under the hypotheses of
+\cref{wall:resorder}, let $F$ be a union of disjoint paths. Suppose subpaths of $z$ distinct paths
+of $\mathcal R$ all meet the same $Kr$ subpaths of distinct paths
+of $F$. Among these two families of subpaths one supplies $u$
+lines, and the other supplies both $v$ ordered paths meeting every line
+and $s$ more paths missing all the hulls. We may shorten
+the $v$ paths.
+\end{lemma}
+\begin{proof}
+Call the subpaths of $\mathcal R$ rows and the subpaths of $F$
+columns. Set
+\[
+ h=v+s,\qquad z=uh,\qquad D=2^z h,\qquad K=(z+3)D+uD^z.
+\]
+For each row and column mark the minimum $d_F$ at their
+contacts. Marks on a row are distinct, since travel between
+columns uses an arc outside $F$.
+
+Scan the marks in increasing order, taking ties together.
+Complete the current interval $(a,b]$ as soon as $2r+1$
+columns qualify, meaning each has marks there on at least $u$
+rows. Start afresh after $b$. Include any unfinished interval,
+taking exceptional sets empty at infinite boundaries.
+
+If at least $D$ intervals are completed, in each choose a qualifying
+column avoiding $X_a$ and $X_b$, possible by disjointness.
+In $h$ intervals the set of rows marking that column there
+is the same, by pigeonhole. Use $u$ of them as lines.
+The columns in these $h$ intervals are distinct because they share a marking row, and each row--column pair has only one mark.
+Restrict the first $v$ columns to their intervals. These are
+subpaths by \eqref{wall:residual}, meeting every line in order
+by monotonicity on rows. Even the minimum contacts of the
+last $s$ columns lie beyond the hulls.
+
+Otherwise discard every column qualifying in any interval
+or meeting $X_b$ at any right endpoint. Each of at most $D$
+intervals costs at most $3r+z$ columns, since at most $2r$
+qualify before the last value and at most $z$ marks tie there.
+At least $Kr-D(3r+z)\ge uD^z$ columns remain. Take $u$ whose
+mark intervals agree on every row. Use them as lines. Fewer
+than $u$ rows mark in each interval, so the $uh$ rows occupy
+at least $h$ different intervals.
+
+Take one row from each of $h$ such intervals. Restrict the
+lowest $v$ to their intervals, obtaining subpaths by monotonicity.
+Each meets every line. On each line the intervals occur in
+decreasing order by \eqref{wall:residual}. Its hull lies in
+the suffix below or at the highest retained cutoff, which is finite since $s\ge1$, so even
+the unshortened remaining $s$ rows miss the hulls.
+\end{proof}
+
+\subsubsection{Proof of Lemma~\ref*{wall:close}}
+
+Our aim is to find two families crossing a middle region in
+opposite directions. One family will give the lines and the other
+will provide $s$ paths back. We leave room on both sides to get
+from the lines to these paths and back again.
+
+With $s=w$, use $u,v$ from \eqref{wall:first} and $z,K$ from
+\cref{wall:contacts}. We will select $n$ middle blocks of clusters
+and $s$ outer blocks on each side. Set
+\begin{align*}
+ b&=u+s, & n&=2v\binom bu\binom bs, & \eta&=n+2s,\\
+g&=z+b, & r&=g+3w\eta, & W&=2r+2^g\max\{b,Kr\}.
+\end{align*}
+Take $2\eta$ sample clusters, with
+$(2r+1)((r+1)(u+4)+4)$ clusters in every gap between successive
+samples. This specifies $p$, counting both extremes as samples.
+
+Write $P$ for the given path of sets. Absorb the interior of each
+joining path into its preceding cluster, moving the output
+to the last vertex before the next input. Within each cluster
+keep only vertices on input-to-output paths. This preserves the
+linkages we need. Now every vertex of a cluster can reach any
+vertex two or more clusters later using only the intervening
+part of $P$. Indeed, go to an output, use the next cluster to
+change to any desired output, and continue to the destination
+via an input. Fix $W$ disjoint paths running through all clusters,
+one per input and output, and denote their union by $J$.
+
+Keeping the terminal sets fixed, reroute the returns in their
+union with $P$ to minimize the number of arcs outside $P$.
+Repeat with $J$ in place of $P$, using the new returns.
+Since $J\subseteq P$, this second step introduces no arc
+outside $P$ and hence preserves the first minimum. Thus
+\cref{wall:resorder} applies with either reference.
+
+Take any $\ell$ consecutive interior clusters. They close if
+we can find $3w$ returns each of which either misses this
+window or leaves it only through its last outputs. Link $3w$
+last outputs to the starts of these returns through the later
+clusters, and their ends to $3w$ first inputs through the
+earlier clusters. The cluster condition gives both linkages.
+Each deletion hits at most one path of each linkage and one
+return. Thus after fewer than $w$ deletions one entire route
+survives. If its return visits the window, start the walk
+at its last visit. This proves the closing test.
+
+\statementspace[6]
+\begin{stepclaim}[Opposite orders]\label{wall:opposite}
+Unless the desired cycle already exists, we can choose $\eta$
+disjoint blocks of $u+4$ consecutive clusters each. In their order
+along $P$, the blocks have strictly decreasing, disjoint ranges of
+$d_P$. There are $g$ returns, each meeting at least one of the
+central $u$ clusters of every block.
+\end{stepclaim}
+\begin{proof}
+On the inputs of sample $i$ take the lower median $\mu_i$ of
+$d_P$. In the following gap choose $(r+1)(u+4)+4$ consecutive
+clusters avoiding the exceptional sets for $\mu_i$ and
+$\mu_{i+1}-1$. Such a run exists since at most $2r$ clusters
+are hit. Throughout the run, apart from two clusters at either
+end,
+\begin{equation}\label{wall:bracket}
+                        \mu_{i+1}\le d_P\le\mu_i .
+\end{equation}
+Indeed, a path of $J$ avoiding $X_{\mu_i}$ starts the gap
+with value at most $\mu_i$, since $W/2>r$. Follow it into
+the run and then use the reachability just proved to reach
+any designated vertex. The suffix property gives the upper bound.
+For the lower bound reach a path of $J$ at the end of the run that
+has value at least $\mu_{i+1}$ at the next sample and avoids
+$X_{\mu_{i+1}-1}$, then follow it. This also proves that the medians do not
+increase.
+
+If two successive medians agree, each return has at most one
+stretch with that value, and every arc within the stretch is
+in $P$. Choose $\ell$ consecutive clusters in the range of
+\eqref{wall:bracket} containing none of the at most $r$ last
+vertices of such stretches. There are $r+1$ disjoint choices.
+Each arc of a return leaving the window stays in that
+stretch, hence follows $P$ and leaves by a last output.
+As $r\ge3w$, the closing test shows that the window closes.
+
+We may thus take alternate gaps to obtain $\eta$ blocks of $u+4$
+clusters in strictly decreasing, disjoint value ranges. In each
+block fewer than $3w$ returns miss its central $u$ clusters, since $u\ge\ell$ and the
+closing test applies to a window of $\ell$ central clusters, so
+at least $r-\eta(3w-1)\ge g$ returns meet all these central portions.
+\end{proof}
+
+It remains to consider the case in which \cref{wall:opposite}
+gives us the blocks and the $g$ returns.
+Let $Y$ be
+the vertices with $d_P$ in the smallest interval $[d_0,d_1]$
+containing the ranges of the $n$ middle blocks. Each retained
+return meets $Y$ in one subpath, visiting the blocks in reverse
+order. Discard paths of $J$ meeting $X_{d_0-1}$ or $X_{d_1}$.
+By \eqref{wall:residual} each remaining path meets $Y$ in one
+subpath and visits all the middle blocks in forward order.
+
+\statementspace[5]
+\begin{stepclaim}[Choosing the lines]\label{wall:lines}
+Inside $Y$ one of the two families supplies $u$ lines and the other
+supplies $s$ paths. There are $v$ disjoint ordered paths meeting every
+line, and the $s$ paths miss both the ordered paths and the hulls of the lines.
+\end{stepclaim}
+\begin{proof}
+Group the forward subpaths by the set of return subpaths they
+meet. A largest group has at least $(W-2r)/2^g\ge\max\{b,Kr\}$
+members. If it meets at least $z$ returns, apply
+\cref{wall:contacts} with reference $J$ and order $d_J$. This
+gives the desired paths, since the $s$ spare paths and the $v$
+ordered paths belong to the same disjoint family.
+
+Otherwise take $b$ forward paths in the group and $b$ returns
+disjoint from them in $Y$. In each middle block build a path
+meeting at least $u$ of the chosen forward paths. For instance,
+visit an input of a different one in each successive cluster,
+using the cluster condition to reach the output leading to the
+next input. Stop as soon as the path meets $u$ distinct members
+of either family. At least $s$ members of the opposite family
+are untouched. By the choice of $n$, in $v$ blocks we get the
+same family, the same $u$ members, and the same $s$ reserved
+members. The paths thus obtained are ordered on the $u$ lines,
+using reverse block order when the lines are returns. The $s$
+reserved paths also miss the lines.
+\end{proof}
+
+\paragraph{Closing the cycle.}
+Apply \cref{wall:visits} to the selection in \cref{wall:lines},
+obtaining $\ell$ clusters of width $w$. Delete fewer than $w$
+vertices. Among the whole paths before restriction to $Y$,
+choose intact ones carrying a last output, a first input, and
+a reserved path, respectively. Also choose one intact early
+and one intact late block. Each choice has $w$ pairwise
+disjoint candidates.
+The two transfers are shown in \cref{fig:returns}.
+
+\begin{figure}[b]
+\centering
+\begin{tikzpicture}[x=.96cm,y=.85cm,>=Stealth,
+  forward/.style={ink,very thick,->},
+  returning/.style={accent,very thick,->},
+  transfer/.style={rust,thick,->}]
+  \fill[ink!5] (3.35,-.34) rectangle (10.25,1.78);
+  \foreach \x in {0,1.4,3.7,5.1,7.65,9.05,11.2,12.6}{
+    \draw[black!36,rounded corners=1pt] (\x,-.21) rectangle ++(.84,1.86);}
+  \node[font=\small] at (6.8,.72) {$\cdots$};
+  \node[font=\small] at (6.8,2.15) {$n$ middle blocks in $Y$};
+  \node[font=\small] at (1.12,2.15) {$s$ early blocks};
+  \node[font=\small] at (12.32,2.15) {$s$ late blocks};
+  \draw[forward] (1.82,1.28)--(12.98,1.28);
+  \draw[forward] (7.16,1.28)--(8.20,1.28);
+  \draw[returning] (12.98,.16)--(1.82,.16);
+  \draw[returning] (6.42,.16)--(5.39,.16);
+  \draw[transfer] (1.82,.16)--(1.82,1.28);
+  \draw[transfer] (12.98,1.28)--(12.98,.16);
+  \node[above,text=ink,font=\small,inner sep=1.4pt] at (6.8,1.28) {forward};
+  \node[below,text=accent,font=\small,inner sep=1.4pt] at (6.8,.16) {return};
+\end{tikzpicture}
+\caption{The transfers take place in the chosen intact blocks outside $Y$.
+Inside $Y$ either family may supply the lines. In both cases the
+other family supplies the paths back.}
+\label{fig:returns}
+\end{figure}
+
+Follow the output line, transfer to the reserved path, follow
+it across $Y$, then transfer to the input line and reach the
+input. To transfer from a forward path to a return, go from
+the first cluster of the chosen late block to a central contact
+of that return. In the chosen early block go from a central
+contact on a return to the last cluster on a forward path.
+The two spare clusters ensure reachability within the block.
+If the lines are returns, use the early transfer first.
+
+Both blocks lie outside $Y$. On every chosen path the two
+blocks bracket its entire subpath in $Y$, in the appropriate
+order. Thus inside $Y$ we use only the reserved path and
+the extensions of the two lines beyond their hulls, apart
+from the ends. These miss all hulls and ordered paths, so the resulting walk avoids the
+new path of sets internally, as the criterion after \cref{wall:close} requires.\qed

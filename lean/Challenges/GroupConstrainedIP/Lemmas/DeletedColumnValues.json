@@ -1,0 +1,12 @@
+{
+  "challenge_module": "Challenges.GroupConstrainedIP.Lemmas.AdjoiningAColumnAndRankOneChanges",
+  "solution_module": "GroupOptimization.GroupConstrainedIP.Lemmas.AdjoiningAColumnAndRankOneChanges",
+  "theorem_names": [
+    "GroupOptimization.GroupConstrainedIP.deletedColumnValues"
+  ],
+  "permitted_axioms": [
+    "propext",
+    "Quot.sound",
+    "Classical.choice"
+  ]
+}

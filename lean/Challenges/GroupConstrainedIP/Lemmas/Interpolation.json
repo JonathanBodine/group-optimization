@@ -1,0 +1,12 @@
+{
+  "challenge_module": "Challenges.GroupConstrainedIP.Lemmas.OrderedEquationsAndCircuits",
+  "solution_module": "GroupOptimization.GroupConstrainedIP.Lemmas.OrderedEquationsAndCircuits",
+  "theorem_names": [
+    "GroupOptimization.GroupConstrainedIP.interpolation"
+  ],
+  "permitted_axioms": [
+    "propext",
+    "Quot.sound",
+    "Classical.choice"
+  ]
+}

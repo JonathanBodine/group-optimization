@@ -1,0 +1,159 @@
+\section{The algorithm for vertex potentials}\label{sec:cographic}
+
+We prove \cref{thm:cographic}, which solves the tension nodes
+of \cref{sec:assembly}.
+
+\begin{theorem}[Optimization over potentials]\label{thm:cographic}
+For each fixed finite abelian group, the potential problem
+\eqref{eq:bag}--\eqref{eq:tension} with explicit tables satisfying
+\cref{gra:splitdef} is solvable in deterministic strongly polynomial
+time. It returns optimizing integral potentials, traces, and labels,
+or reports infeasibility.
+\end{theorem}
+
+\paragraph{Sketch of the proof.}
+For transposed network matrices, N\"agele, Santiago, and Zenklusen~\cite[Section~4.2]{NSZ} encoded a chain of cuts as a member of a lattice. The feasibility reduction was later extended to finite abelian groups~\cite[Theorem~9]{NNSZ}. Here we also need to account for the costs and labels of the table entries.
+By pairing transfers with table increments (\cref{lem:pairing}), \cref{lem:levels} restricts every vertex to $2m-1$ consecutive
+potential values. Each table then depends on the initial segments
+of three chains, as required by the theorem on minimization
+with tables in the companion paper \cite[Theorem~6.2]{Companion}.
+\Cref{lem:uncross} supplies the remaining hypothesis of that
+theorem: the cost is submodular, and uncrossing two choices of table
+entries raises their penalties by at most the submodularity slack.
+
+\subsection{A bound on the number of potential levels}
+
+\begin{lemma}[Bounded change of potentials]\label{lem:levels}
+For tables satisfying \cref{gra:splitdef}, let $\phi^0$ be any optimal potential without the label constraint. If the prescribed label is attainable,
+there is an optimal potential $\phi^*$ for that label satisfying
+\[
+                 \norm{\phi^*-\phi^0}_\infty\le m-1 .
+\]
+\end{lemma}
+\begin{proof}
+Give each table at $\phi^0$ a minimizing label, and compare this assignment with an optimal assignment at the target. The equations \eqref{eq:tension} in
+$(\phi,x,(q_j)_j)$ are TU. Apart from the unit columns for $x$ and
+$q$, every row is $e_v-e_u$ for an arc $uv$ or for a pair of terminals
+of a table, or zero if the terminals coincide. So the matrix is the
+transpose of an incidence matrix with unit columns adjoined. Fix the anchor by a unit row.
+By \cref{lem:circuit} decompose the difference into conformal
+circuits, whose entries lie in $\{0,\pm1\}$, and apply
+\cref{lem:pairing}.
+Retain a shortest set of these moves with the same total label change.
+Its partial sums are distinct, so it has at most $m-1$ moves.
+This gives the target at no higher cost and changes each
+potential by at most $m-1$.
+\end{proof}
+
+\subsection{Submodularity and the cost of prescribing labels}
+
+For the reduction to submodular minimization, separate the cost
+of the potential from the penalty for prescribing a label at each
+table.
+
+Write $\mathcal D$ for the integral anchored potentials satisfying
+the arc bounds and $Q_j(\phi)\in\Omega_j$ at every table. Define
+$c(\phi)$ to be the minimum cost at $\phi$ without the constraint
+on the total label. Since the tables can then be minimized
+independently,
+\[
+    c(\phi)=\sum_{uv\in E} c_{uv}\cdot(\phi(v)-\phi(u))
+               +\sum_j f_j(Q_j(\phi)).
+\]
+At table $j$ and trace $q$, the penalty of choosing $h$ is
+$p_j(q,h)=C_j(q,h)-f_j(q)$ for finite entries. We will write simply
+$p_j(\phi,h)$ when the argument is $Q_j(\phi)$.
+
+\begin{lemma}[Uncrossing with penalties]\label{lem:uncross}
+For tables satisfying \cref{gra:splitdef}, the family $\mathcal D$ is closed under componentwise minimum and maximum,
+and $c$ is submodular on $\mathcal D$. More precisely, for $\phi_1,\phi_2\in\mathcal D$ write $\phi_1\wedge\phi_2$ and
+$\phi_1\vee\phi_2$ for their componentwise minimum and maximum. At a table $j$, take labels $h,h'$ with finite costs at
+$\phi_1,\phi_2$, respectively; there are labels $h_\wedge,h_\vee$ at $\phi_1\wedge\phi_2,\phi_1\vee\phi_2$ with
+$h_\wedge+h_\vee=h+h'$ and
+\begin{align*}
+ p_j(\phi_1\wedge\phi_2,h_\wedge)+p_j(\phi_1\vee\phi_2,h_\vee)\le{}&
+ p_j(\phi_1,h)+p_j(\phi_2,h')\\
+  &+ c(\phi_1)+c(\phi_2)-c(\phi_1\wedge\phi_2)-c(\phi_1\vee\phi_2).
+\end{align*}
+\end{lemma}
+\begin{proof}
+Any inequality $\phi(u)\le\phi(v)+b$ true for two potentials
+is true for their minimum and maximum. Thus each potential
+difference at $\phi_1\wedge\phi_2,\phi_1\vee\phi_2$ lies between the corresponding
+differences at $\phi_1,\phi_2$. Their sum is unchanged since
+$\phi_1\wedge\phi_2+\phi_1\vee\phi_2=\phi_1+\phi_2$.
+
+Thus the arc bounds persist. At each table apply \cref{gra:split}(ii)
+with $q''=Q_j(\phi_1\wedge\phi_2)$, whose complementary trace is $Q_j(\phi_1\vee\phi_2)$.
+This proves domain closure and gives labels $h_\wedge,h_\vee$ with the required
+sum and
+\[
+ C_j(Q_j(\phi_1\wedge\phi_2),h_\wedge)+C_j(Q_j(\phi_1\vee\phi_2),h_\vee)
+     \le C_j(Q_j(\phi_1),h)+C_j(Q_j(\phi_2),h').
+\]
+Using minimizing input labels proves submodularity of $f_j\circ Q_j$.
+The arc cost is modular, so $c$ is submodular as well. For arbitrary
+input labels subtract the two output minima from the displayed
+inequality. This gives the penalty bound with the submodularity
+slack of $f_j\circ Q_j$ alone, which is at most the slack of $c$.
+\end{proof}
+
+\subsection{Proof of Theorem~\ref*{thm:cographic} by submodular minimization}
+
+\begin{proof}
+Compute $\phi^0$ by \cref{gra:uncolored}, stopping if infeasible.
+For $m=1$ this solves the problem. Otherwise restrict each potential
+to the interval of radius $m-1$ about $\phi^0(v)$, which suffices
+by \cref{lem:levels}.
+
+\paragraph{The ring family.}
+Represent $\phi(v)$ by the first $\phi(v)-\phi^0(v)+m-1$ elements
+of a chain of length $2(m-1)$, selecting exactly $m-1$ elements
+at the anchor. Since intersection and union implement minimum
+and maximum, \cref{lem:uncross} makes this a ring family with
+submodular cost $c$. Requiring or forbidding an element imposes
+a lower or upper bound on its potential, so \cref{gra:uncolored}
+implements minimization without the label constraint on every such
+restriction,
+including the test for emptiness.
+
+\paragraph{Labels chosen at tables.}
+We use the theorem on minimization with tables of the companion
+paper \cite[Theorem~6.2]{Companion} in the following form, with our
+submodular $c$ in the role of the submodular function $f$ there.
+\begin{itemize}
+\item A ring family on a finite ground set with \emph{chains}: ordered
+      lists of elements that every member meets in an initial segment.
+\item An additive label in $G$ on the selected elements and a constant offset.
+\item Tables, each depending on the tuple of lengths of the selected initial
+      segments on a bounded number of chains; this tuple is its \emph{pattern}. At each
+      pattern that occurs a table offers a finite list of options, each a
+      label in $G$ with a nonnegative penalty, among them a default of
+      penalty zero.
+\item For options chosen at a table for two members, the table offers
+      options at their intersection and union with the same sum of
+      labels and with penalties summing to at most the two old
+      penalties plus the submodularity slack of $c$, as in \cref{lem:uncross}.
+\item An oracle that minimizes $c$ over the members containing given
+      elements and avoiding others, or reports that there is none.
+\end{itemize}
+For fixed $G$ and a fixed bound on the chains per table, the theorem minimizes $c$ plus penalties for a
+prescribed label with polynomially many oracle calls and strongly polynomial overhead.
+It returns a minimizing member and the chosen option at each table, or reports infeasibility.
+
+Here each table reads at most three chains. For every tuple of
+lengths giving a trace in its domain, list as options all labels of finite penalty, with their penalties $p_j$, designating a minimizing label as
+the default. Other patterns never occur, and \cref{lem:uncross}
+is exactly the required inequality.
+
+The lower corner $\phi^0-(m-1)\mathbf1$ has the same arc
+differences as $\phi^0$, so use their total label as the offset.
+Each selected element at $v$ raises $\phi(v)$ by one and therefore
+receives the sum of $\gamma$ over the arcs entering $v$ minus the
+sum over the arcs leaving $v$.
+This gives \eqref{eq:bag}, with the potentials recovered from
+the selected lengths. By \cref{lem:levels}, a report of infeasibility holds for the original problem as well. Each table uses at most $(2m-1)^3$ patterns,
+and each oracle call computes bounds directly from $\phi^0$,
+the input bounds, and chain indices. These numbers and all
+penalties have polynomial bit length, giving both complexity bounds.
+\end{proof}

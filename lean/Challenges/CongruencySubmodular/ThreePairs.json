@@ -1,0 +1,12 @@
+{
+  "challenge_module": "Challenges.CongruencySubmodular.ThreePairs",
+  "solution_module": "GroupOptimization.CongruencySubmodular.ThreePairs",
+  "theorem_names": [
+    "GroupOptimization.CongruencySubmodular.threePairs"
+  ],
+  "permitted_axioms": [
+    "propext",
+    "Quot.sound",
+    "Classical.choice"
+  ]
+}

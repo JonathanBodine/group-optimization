@@ -1,0 +1,12 @@
+{
+  "challenge_module": "Challenges.GroupConstrainedIP.LinkagesWithCycles",
+  "solution_module": "GroupOptimization.GroupConstrainedIP.LinkagesWithCycles",
+  "theorem_names": [
+    "GroupOptimization.GroupConstrainedIP.linkagesWithCycles"
+  ],
+  "permitted_axioms": [
+    "propext",
+    "Quot.sound",
+    "Classical.choice"
+  ]
+}

@@ -1,0 +1,130 @@
+\section{Packings of bounded cost and vertex lengths}\label{sec:gra:packing}
+
+We use \cref{thm:subgroup} to prove \cref{gra:toll}, an alternative
+for a directed multigraph with nonnegative arc costs and a subgroup $H$
+of $G$. Either a subgraph of small total
+cost contains, for each coset of $H$, a packing whose gain lies in that coset, or we can assign
+lengths to the vertices so that all short closed walks have gains
+in a proper subgroup. \Cref{sec:graphic} uses it to test each estimate of the
+cost of the label constraint.
+
+Let $m\ge2$ bound the group order and let $\kappa=\kappa(m)$ be
+the bound on deletions in \cref{thm:subgroup}. Both are fixed in this section.
+
+Give each arc $e$ a nonnegative rational cost $c_e$ and fix a
+rational scale $a>0$. We give vertices nonnegative
+lengths $y_v$, counting the length of $v$ each time a walk
+enters $v$. Thus the length of an arc $e$ with head $v$ is
+\begin{equation}\label{gra:length}
+        \ell(e)=c_e/a+y_v.
+\end{equation}
+Lengths and costs count occurrences in a walk. The cost of a
+subgraph counts its arcs once each.
+
+\begin{theorem}[Packings or vertex lengths]\label{gra:toll}
+Fix an integer $m\ge2$. There are computable positive integers $\Xi_1,\Xi_2$ depending only on
+$m$ with the following property. Let the input be a finite directed multigraph with arc labels in a finite abelian group $G$ of order at most $m$,
+nonnegative rational arc costs $c_e$, a rational scale $a>0$, and a subgroup $H\le G$. A deterministic
+strongly polynomial algorithm finds one of the following.
+\begin{enumerate}[label=\textup{(\roman*)}]
+\item A subgraph of cost at most $2^m \Xi_1 a$ containing, for every coset
+      of $H$ in $G$, a packing whose gain lies in that coset.
+\item A maximal proper subgroup $L$ of $G$ containing $H$, and
+      nonnegative rational vertex lengths $y_v$ with $\sum_v y_v\le \Xi_2$, such that
+            every closed walk of gain outside $L$ has length at least one,
+      where an arc $e$ with head $v$ has length $c_e/a+y_v$ and a walk counts each arc occurrence.
+\end{enumerate}
+\end{theorem}
+
+The idea is to test each maximal proper subgroup $L$ containing
+$H$. Working in $\Gamma=G/L$, we either find vertex lengths as in (ii)
+or construct a subgraph of cost at most $\Xi_1a$ in which a cycle
+of nonzero gain survives every deletion of at most $\kappa$
+vertices. If the second outcome holds for every $L$, the union
+of the subgraphs will satisfy (i).
+
+\subsection{The test for one quotient}
+
+\begin{lemma}[Rounding a list of cycles of bounded cost]\label{gra:round}
+Fix an integer $m\ge2$, let $\kappa=\kappa(m)$ be the bound of \cref{thm:subgroup}, and take the integers $\Xi_1,\Xi_2$ of \eqref{gra:constants}. They depend only on $m$ and have the following property.
+Let $D$ be a finite directed multigraph with nonnegative rational arc costs and arc
+labels in a finite abelian group $G$, let $a>0$ be rational, and let $\Gamma$ be a quotient of $G$ of order at
+most $m$, with the image in $\Gamma$ of each arc label given. Consider a list of simple cycles of $D$ of nonzero gain in $\Gamma$,
+each of cost less than $a$ and with a positive rational mass. Suppose the total mass is
+at least $\Xi_2$ and the mass through each vertex is at most one.
+We can find a subgraph of cost at most $\Xi_1a$ in which every
+deletion of at most $\kappa$ vertices leaves a cycle of nonzero gain in $\Gamma$.
+The algorithm is strongly polynomial in the graph and the list.
+\end{lemma}
+
+Write $\bar\gamma_e$ for the image of the label $\gamma_e$ of an arc
+$e$ in $\Gamma$, so $\bar\gamma_e=\gamma_e+L$ when $\Gamma=G/L$.
+The proof in \cref{gra:roundproof} lifts the cycles to paths
+in the graph with vertices $(v,g)$ for $g\in\Gamma$ and arcs
+\[
+                 (u,g)\longrightarrow(v,g+\bar\gamma_e)
+\]
+of cost $c_e$ for each original arc $e$ from $u$ to $v$. A cycle of nonzero gain
+becomes a path between different copies of one vertex. By
+splicing such paths where they meet, we can use flow integrality
+to recover many disjoint paths with a bound on their total cost.
+A reference cycle provides the return paths after projecting back
+to the graph. 
+
+\statementspace[4]
+\begin{stepclaim}[Test for a fixed subgroup]\label{gra:quotienttest}
+For a maximal proper subgroup $L$ containing $H$, we can find
+either lengths satisfying \cref{gra:toll}(ii) for this $L$ or a list
+satisfying the hypotheses of \cref{gra:round} in $\Gamma=G/L$.
+The test is deterministic and strongly polynomial.
+\end{stepclaim}
+\begin{proof}
+Use the lifted graph above. For each $v$ and each nonzero $g\in\Gamma$
+allow a separate nonnegative fractional flow of value $x_{vg}\ge0$
+from $(v,0)$ to $(v,g)$. For each original vertex impose one
+capacity constraint, capping at one the combined inflow to its copies. Maximize
+\[
+                 \sum_{v,g}x_{vg}-\frac{1}{a}\,
+                              \text{(total flow cost)} .
+\]
+This is a bounded LP whose matrix has entries in $\{0,\pm1\}$, so \cref{lem:lp}
+gives primal and dual optima. Let $y_v\ge0$ be the dual prices
+of the capacity constraints. All balance equations, with $x_{vg}$
+included, are homogeneous, so the optimum is $\sum_v y_v$.
+
+Every walk from $(v,0)$ to $(v,g)$ has length at least one
+in \eqref{gra:length}. Indeed, sum the dual inequalities for $x_{vg}$ and for one unit on
+each arc occurrence $e$ of the walk, with head $w_e$. The balance multipliers cancel
+and the remaining inequality is $1-\sum_e c_e/a\le\sum_e y_{w_e}$,
+with both sums over the arc occurrences of the walk. Every closed walk of nonzero gain in $\Gamma$ lifts to
+such a walk, giving the required lengths if $\sum_v y_v\le \Xi_2$.
+
+Otherwise decompose the flows into paths and cycles. Drop the
+cycles and all paths costing at least $a$ per unit. Their
+contributions were nonpositive, so the remaining path mass
+exceeds $\Xi_2$. Each path projects to a closed walk of nonzero gain.
+Split it at repetitions and take one simple cycle of nonzero
+gain with the mass of that path. This costs less than $a$, and
+the mass through each vertex is at most one because each chosen
+cycle enters it along an arc of its projected walk. This is
+the list required by \cref{gra:round}.
+
+Each decomposition takes polynomially many steps, since subtracting
+a path or cycle exhausts an arc or the remaining demand. A common
+denominator of the LP outputs suffices for all subtractions.
+\end{proof}
+
+\subsection{Proof of Theorem~\ref*{gra:toll}}
+
+If $H=G$, use the empty subgraph. Otherwise apply
+\cref{gra:quotienttest} to each maximal proper subgroup
+$L\supseteq H$. Stop as soon as a test gives (ii). If every test
+returns a list, round each list by \cref{gra:round} and take the
+union of the resulting subgraphs. There are at most $2^m$ tests,
+giving the cost bound in (i) and the claimed running time.
+
+If this union contained no packing with gain in some coset of $H$, \cref{thm:subgroup}
+would give a deletion of at most $\kappa$ vertices leaving all
+cycle gains in a proper subgroup of $G/H$. Its inverse image is
+contained in a tested $L$, contradicting the surviving cycle of
+nonzero gain in $G/L$ guaranteed by \cref{gra:round}.\qed

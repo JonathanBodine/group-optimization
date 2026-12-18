@@ -1,0 +1,12 @@
+{
+  "challenge_module": "Challenges.GroupConstrainedIP.Lemmas.FlowsWithThreeTerminalTables",
+  "solution_module": "GroupOptimization.GroupConstrainedIP.Lemmas.FlowsWithThreeTerminalTables",
+  "theorem_names": [
+    "GroupOptimization.GroupConstrainedIP.cellSubroutine"
+  ],
+  "permitted_axioms": [
+    "propext",
+    "Quot.sound",
+    "Classical.choice"
+  ]
+}

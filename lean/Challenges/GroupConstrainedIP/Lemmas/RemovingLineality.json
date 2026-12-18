@@ -1,0 +1,12 @@
+{
+  "challenge_module": "Challenges.GroupConstrainedIP.Lemmas.DependentColumnsAndRecognition",
+  "solution_module": "GroupOptimization.GroupConstrainedIP.Lemmas.DependentColumnsAndRecognition",
+  "theorem_names": [
+    "GroupOptimization.GroupConstrainedIP.removingLineality"
+  ],
+  "permitted_axioms": [
+    "propext",
+    "Quot.sound",
+    "Classical.choice"
+  ]
+}

@@ -1,0 +1,12 @@
+{
+  "challenge_module": "Challenges.GroupConstrainedIP.Lemmas.TUAlgorithm",
+  "solution_module": "GroupOptimization.GroupConstrainedIP.Lemmas.TUAlgorithm",
+  "theorem_names": [
+    "GroupOptimization.GroupConstrainedIP.jointTUSystem"
+  ],
+  "permitted_axioms": [
+    "propext",
+    "Quot.sound",
+    "Classical.choice"
+  ]
+}

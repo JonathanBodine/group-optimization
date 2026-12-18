@@ -1,0 +1,497 @@
+# yaml-language-server: $schema=https://raw.githubusercontent.com/mathlib-initiative/formalization.yaml/main/schema/formalization.schema.json
+version: "v0.4"
+project:
+  name: "Group optimization in Lean"
+  description: >-
+    Strongly polynomial algorithms for congruence-constrained submodular
+    minimization and integer programming, with transversal and matrix structure theorems.
+  authors: ["Jonathan Bodine", "Phillip Kerger"]
+  license: "Apache-2.0"
+
+sources:
+  - title: "Submodular Minimization under Congruence Constraints for Every Fixed Modulus"
+    authors: ["Jonathan Bodine", "Phillip Kerger"]
+    id: ../congruency-submodular/congruency-submodular.pdf
+    type: article
+  - title: "Strongly Polynomial Algorithms for Integer Programming beyond Total Unimodularity"
+    authors: ["Jonathan Bodine", "Phillip Kerger"]
+    id: ../group-constrained-ip/group-constrained-ip.pdf
+    type: article
+
+related_formalizations:
+  - id: https://github.com/leanprover/lean4
+    relationship: builds-on
+  - id: https://github.com/leanprover-community/mathlib4
+    relationship: builds-on
+  - id: https://github.com/leanprover/cslib
+    relationship: builds-on
+  - id: https://github.com/leanprover-community/batteries
+    relationship: builds-on
+  - id: https://github.com/openai/math
+    relationship: builds-on
+  - id: https://github.com/leanprover/hex-arith
+    relationship: builds-on
+  - id: https://github.com/leanprover/hex-bareiss
+    relationship: builds-on
+  - id: https://github.com/leanprover/hex-bareiss-mathlib
+    relationship: builds-on
+  - id: https://github.com/leanprover/hex-basic
+    relationship: builds-on
+  - id: https://github.com/leanprover/hex-determinant
+    relationship: builds-on
+  - id: https://github.com/leanprover/hex-determinant-mathlib
+    relationship: builds-on
+  - id: https://github.com/leanprover/hex-gram-schmidt
+    relationship: builds-on
+  - id: https://github.com/leanprover/hex-gram-schmidt-mathlib
+    relationship: builds-on
+  - id: https://github.com/leanprover/hex-lll
+    relationship: builds-on
+  - id: https://github.com/leanprover/hex-lll-theory
+    relationship: builds-on
+  - id: https://github.com/leanprover/hex-matrix
+    relationship: builds-on
+  - id: https://github.com/leanprover/hex-matrix-mathlib
+    relationship: builds-on
+  - id: https://github.com/leanprover/hex-row-reduce
+    relationship: builds-on
+  - id: https://github.com/leanprover/hex-row-reduce-mathlib
+    relationship: builds-on
+  - id: https://github.com/cslib-community/cslib-frontier
+    relationship: builds-on
+  - id: https://github.com/YaelDillies/misc-yd
+    relationship: builds-on
+
+status:
+  scope: >-
+    All 137 numbered results of the two papers: 36 on congruence-constrained
+    submodular minimization (15 theorems, propositions and corollaries, and 21
+    lemmas and claims) and 101 on group-constrained integer programming (29
+    theorems, propositions and corollaries, and 72 lemmas and claims). The
+    computational model for both papers is defined in Challenges/Model.lean and
+    described in MODEL.md. The STATEMENTS.md file of each challenge folder maps
+    the numbered statements to their library declarations.
+  # Default library targets only. Statement-only challenges are separate.
+  sorry_count: 0
+  sorry_in_definitions: 0
+  axioms: [propext, Quot.sound, Classical.choice]
+  main_results:
+    - comparator_config: Challenges/CongruencySubmodular/CongruencesWithIntegerCoefficients.json
+      declaration: GroupOptimization.CongruencySubmodular.congruencesWithIntegerCoefficients
+      file: GroupOptimization/CongruencySubmodular/CongruencesWithIntegerCoefficients.lean
+    - comparator_config: Challenges/CongruencySubmodular/Cuts.json
+      declaration: GroupOptimization.CongruencySubmodular.cuts
+      file: GroupOptimization/CongruencySubmodular/Cuts.lean
+    - comparator_config: Challenges/CongruencySubmodular/IntegerPotentials.json
+      declaration: GroupOptimization.CongruencySubmodular.integerPotentials
+      file: GroupOptimization/CongruencySubmodular/IntegerPotentials.lean
+    - comparator_config: Challenges/CongruencySubmodular/LatticeHomomorphisms.json
+      declaration: GroupOptimization.CongruencySubmodular.latticeHomomorphisms
+      file: GroupOptimization/CongruencySubmodular/LatticeHomomorphisms.lean
+    - comparator_config: Challenges/CongruencySubmodular/Minimization.json
+      declaration: GroupOptimization.CongruencySubmodular.minimization
+      file: GroupOptimization/CongruencySubmodular/Minimization.lean
+    - comparator_config: Challenges/CongruencySubmodular/MinimizationWithTables.json
+      declaration: GroupOptimization.CongruencySubmodular.minimizationWithTables
+      file: GroupOptimization/CongruencySubmodular/MinimizationWithTables.lean
+    - comparator_config: Challenges/CongruencySubmodular/MonomialFamilies.json
+      declaration: GroupOptimization.CongruencySubmodular.monomialFamilies
+      file: GroupOptimization/CongruencySubmodular/MonomialFamilies.lean
+    - comparator_config: Challenges/CongruencySubmodular/NonadditiveTable.json
+      declaration: GroupOptimization.CongruencySubmodular.nonadditiveTable
+      file: GroupOptimization/CongruencySubmodular/NonadditiveTable.lean
+    - comparator_config: Challenges/CongruencySubmodular/PositiveTransversal.json
+      declaration: GroupOptimization.CongruencySubmodular.positiveTransversal
+      file: GroupOptimization/CongruencySubmodular/PositiveTransversal.lean
+    - comparator_config: Challenges/CongruencySubmodular/PrimePower.json
+      declaration: GroupOptimization.CongruencySubmodular.primePower
+      file: GroupOptimization/CongruencySubmodular/PrimePower.lean
+    - comparator_config: Challenges/CongruencySubmodular/PrimeTableDepth.json
+      declaration: GroupOptimization.CongruencySubmodular.primeTableDepth
+      file: GroupOptimization/CongruencySubmodular/PrimeTableDepth.lean
+    - comparator_config: Challenges/CongruencySubmodular/ThreePairs.json
+      declaration: GroupOptimization.CongruencySubmodular.threePairs
+      file: GroupOptimization/CongruencySubmodular/ThreePairs.lean
+    - comparator_config: Challenges/CongruencySubmodular/TransversalWithTables.json
+      declaration: GroupOptimization.CongruencySubmodular.transversalWithTables
+      file: GroupOptimization/CongruencySubmodular/TransversalWithTables.lean
+    - comparator_config: Challenges/CongruencySubmodular/UndirectedCuts.json
+      declaration: GroupOptimization.CongruencySubmodular.undirectedCuts
+      file: GroupOptimization/CongruencySubmodular/UndirectedCuts.lean
+    - comparator_config: Challenges/CongruencySubmodular/WittDesign.json
+      declaration: GroupOptimization.CongruencySubmodular.wittDesign
+      file: GroupOptimization/CongruencySubmodular/WittDesign.lean
+    - comparator_config: Challenges/CongruencySubmodular/Lemmas/ChoosingProfiles.json
+      declaration: GroupOptimization.CongruencySubmodular.choosingProfiles
+      file: GroupOptimization/CongruencySubmodular/Lemmas/TransversalsOfPositiveSets.lean
+    - comparator_config: Challenges/CongruencySubmodular/Lemmas/DisjointSetsWithNonzeroLabels.json
+      declaration: GroupOptimization.CongruencySubmodular.disjointSetsWithNonzeroLabels
+      file: GroupOptimization/CongruencySubmodular/Lemmas/TransversalsOfPositiveSets.lean
+    - comparator_config: Challenges/CongruencySubmodular/Lemmas/EnumerationOfLeastMinimizers.json
+      declaration: GroupOptimization.CongruencySubmodular.enumerationOfLeastMinimizers
+      file: GroupOptimization/CongruencySubmodular/Lemmas/MinimizationByEnumeration.lean
+    - comparator_config: Challenges/CongruencySubmodular/Lemmas/FinalSet.json
+      declaration: GroupOptimization.CongruencySubmodular.finalSet
+      file: GroupOptimization/CongruencySubmodular/Lemmas/TransversalsWithTables.lean
+    - comparator_config: Challenges/CongruencySubmodular/Lemmas/FourFamiliesOfNegativeValue.json
+      declaration: GroupOptimization.CongruencySubmodular.fourFamiliesOfNegativeValue
+      file: GroupOptimization/CongruencySubmodular/Lemmas/FourFamiliesOfNegativeValue.lean
+    - comparator_config: Challenges/CongruencySubmodular/Lemmas/GreedySelectionOfSummands.json
+      declaration: GroupOptimization.CongruencySubmodular.greedySelectionOfSummands
+      file: GroupOptimization/CongruencySubmodular/Lemmas/TransversalsOfPositiveSets.lean
+    - comparator_config: Challenges/CongruencySubmodular/Lemmas/IncreaseInSizeOfZ.json
+      declaration: GroupOptimization.CongruencySubmodular.increaseInSizeOfZ
+      file: GroupOptimization/CongruencySubmodular/Lemmas/TransversalsWithTables.lean
+    - comparator_config: Challenges/CongruencySubmodular/Lemmas/IsolationByMembership.json
+      declaration: GroupOptimization.CongruencySubmodular.isolationByMembership
+      file: GroupOptimization/CongruencySubmodular/Lemmas/IsolationByMembership.lean
+    - comparator_config: Challenges/CongruencySubmodular/Lemmas/IsolationWithTables.json
+      declaration: GroupOptimization.CongruencySubmodular.isolationWithTables
+      file: GroupOptimization/CongruencySubmodular/Lemmas/IsolationWithTables.lean
+    - comparator_config: Challenges/CongruencySubmodular/Lemmas/LabelCorrection.json
+      declaration: GroupOptimization.CongruencySubmodular.labelCorrection
+      file: GroupOptimization/CongruencySubmodular/Lemmas/TransversalsOfPositiveSets.lean
+    - comparator_config: Challenges/CongruencySubmodular/Lemmas/MinimizationOverRestriction.json
+      declaration: GroupOptimization.CongruencySubmodular.minimizationOverRestriction
+      file: GroupOptimization/CongruencySubmodular/Lemmas/MinimizationOverRestriction.lean
+    - comparator_config: Challenges/CongruencySubmodular/Lemmas/MinimumCutWithRequirements.json
+      declaration: GroupOptimization.CongruencySubmodular.minimumCutWithRequirements
+      file: GroupOptimization/CongruencySubmodular/Lemmas/MinimumCutWithRequirements.lean
+    - comparator_config: Challenges/CongruencySubmodular/Lemmas/NonzeroLabelAtBoundedCost.json
+      declaration: GroupOptimization.CongruencySubmodular.nonzeroLabelAtBoundedCost
+      file: GroupOptimization/CongruencySubmodular/Lemmas/TransversalsOfPositiveSets.lean
+    - comparator_config: Challenges/CongruencySubmodular/Lemmas/OneGrowthStep.json
+      declaration: GroupOptimization.CongruencySubmodular.oneGrowthStep
+      file: GroupOptimization/CongruencySubmodular/Lemmas/TransversalsWithTables.lean
+    - comparator_config: Challenges/CongruencySubmodular/Lemmas/PolynomialTestForTransversal.json
+      declaration: GroupOptimization.CongruencySubmodular.polynomialTestForTransversal
+      file: GroupOptimization/CongruencySubmodular/Lemmas/PolynomialTestForTransversal.lean
+    - comparator_config: Challenges/CongruencySubmodular/Lemmas/ShiftedLossOfDeletingSets.json
+      declaration: GroupOptimization.CongruencySubmodular.shiftedLossOfDeletingSets
+      file: GroupOptimization/CongruencySubmodular/Lemmas/TransversalsOfPositiveSets.lean
+    - comparator_config: Challenges/CongruencySubmodular/Lemmas/SubsetSums.json
+      declaration: GroupOptimization.CongruencySubmodular.subsetSums
+      file: GroupOptimization/CongruencySubmodular/Lemmas/TransversalsOfPositiveSets.lean
+    - comparator_config: Challenges/CongruencySubmodular/Lemmas/TelescopingBoundForOneTable.json
+      declaration: GroupOptimization.CongruencySubmodular.telescopingBoundForOneTable
+      file: GroupOptimization/CongruencySubmodular/Lemmas/TransversalsWithTables.lean
+    - comparator_config: Challenges/CongruencySubmodular/Lemmas/UnionsOfMinimalPositiveSets.json
+      declaration: GroupOptimization.CongruencySubmodular.unionsOfMinimalPositiveSets
+      file: GroupOptimization/CongruencySubmodular/Lemmas/TransversalsOfPositiveSets.lean
+    - comparator_config: Challenges/CongruencySubmodular/Lemmas/ValuesAfterExcludingElements.json
+      declaration: GroupOptimization.CongruencySubmodular.valuesAfterExcludingElements
+      file: GroupOptimization/CongruencySubmodular/Lemmas/TransversalsOfPositiveSets.lean
+    - comparator_config: Challenges/CongruencySubmodular/Lemmas/WalksAndPotentials.json
+      declaration: GroupOptimization.CongruencySubmodular.walksAndPotentials
+      file: GroupOptimization/CongruencySubmodular/Lemmas/WalksAndPotentials.lean
+    - comparator_config: Challenges/GroupConstrainedIP/AdjoiningColumn.json
+      declaration: GroupOptimization.GroupConstrainedIP.adjoiningColumn
+      file: GroupOptimization/GroupConstrainedIP/AdjoiningColumn.lean
+    - comparator_config: Challenges/GroupConstrainedIP/AllMinorsRestriction.json
+      declaration: GroupOptimization.GroupConstrainedIP.allMinorsRestriction
+      file: GroupOptimization/GroupConstrainedIP/AllMinorsRestriction.lean
+    - comparator_config: Challenges/GroupConstrainedIP/BoundedDisplacements.json
+      declaration: GroupOptimization.GroupConstrainedIP.boundedDisplacements
+      file: GroupOptimization/GroupConstrainedIP/BoundedDisplacements.lean
+    - comparator_config: Challenges/GroupConstrainedIP/BoundedRankError.json
+      declaration: GroupOptimization.GroupConstrainedIP.boundedRankError
+      file: GroupOptimization/GroupConstrainedIP/BoundedRankError.lean
+    - comparator_config: Challenges/GroupConstrainedIP/ConfiningPackingGains.json
+      declaration: GroupOptimization.GroupConstrainedIP.confiningPackingGains
+      file: GroupOptimization/GroupConstrainedIP/ConfiningPackingGains.lean
+    - comparator_config: Challenges/GroupConstrainedIP/ConstraintsBoundedOnCircuitDirections.json
+      declaration: GroupOptimization.GroupConstrainedIP.constraintsBoundedOnCircuitDirections
+      file: GroupOptimization/GroupConstrainedIP/ConstraintsBoundedOnCircuitDirections.lean
+    - comparator_config: Challenges/GroupConstrainedIP/ConstraintsBoundedOnCircuits.json
+      declaration: GroupOptimization.GroupConstrainedIP.constraintsBoundedOnCircuits
+      file: GroupOptimization/GroupConstrainedIP/ConstraintsBoundedOnCircuits.lean
+    - comparator_config: Challenges/GroupConstrainedIP/CycleOfWellLinkedSets.json
+      declaration: GroupOptimization.GroupConstrainedIP.cycleOfWellLinkedSets
+      file: GroupOptimization/GroupConstrainedIP/CycleOfWellLinkedSets.lean
+    - comparator_config: Challenges/GroupConstrainedIP/DeletedColumns.json
+      declaration: GroupOptimization.GroupConstrainedIP.deletedColumns
+      file: GroupOptimization/GroupConstrainedIP/DeletedColumns.lean
+    - comparator_config: Challenges/GroupConstrainedIP/Deletions.json
+      declaration: GroupOptimization.GroupConstrainedIP.deletions
+      file: GroupOptimization/GroupConstrainedIP/Deletions.lean
+    - comparator_config: Challenges/GroupConstrainedIP/Dilation.json
+      declaration: GroupOptimization.GroupConstrainedIP.dilation
+      file: GroupOptimization/GroupConstrainedIP/Dilation.lean
+    - comparator_config: Challenges/GroupConstrainedIP/EquationsWithVariableBounds.json
+      declaration: GroupOptimization.GroupConstrainedIP.equationsWithVariableBounds
+      file: GroupOptimization/GroupConstrainedIP/EquationsWithVariableBounds.lean
+    - comparator_config: Challenges/GroupConstrainedIP/FiniteIntervals.json
+      declaration: GroupOptimization.GroupConstrainedIP.finiteIntervals
+      file: GroupOptimization/GroupConstrainedIP/FiniteIntervals.lean
+    - comparator_config: Challenges/GroupConstrainedIP/FlowsCyclePackingsAndMatchings.json
+      declaration: GroupOptimization.GroupConstrainedIP.flowsCyclePackingsAndMatchings
+      file: GroupOptimization/GroupConstrainedIP/FlowsCyclePackingsAndMatchings.lean
+    - comparator_config: Challenges/GroupConstrainedIP/InequalitiesAndCoordinateBounds.json
+      declaration: GroupOptimization.GroupConstrainedIP.inequalitiesAndCoordinateBounds
+      file: GroupOptimization/GroupConstrainedIP/InequalitiesAndCoordinateBounds.lean
+    - comparator_config: Challenges/GroupConstrainedIP/LinkagesWithCycles.json
+      declaration: GroupOptimization.GroupConstrainedIP.linkagesWithCycles
+      file: GroupOptimization/GroupConstrainedIP/LinkagesWithCycles.lean
+    - comparator_config: Challenges/GroupConstrainedIP/OptimizationOverFlows.json
+      declaration: GroupOptimization.GroupConstrainedIP.optimizationOverFlows
+      file: GroupOptimization/GroupConstrainedIP/OptimizationOverFlows.lean
+    - comparator_config: Challenges/GroupConstrainedIP/OptimizationOverPotentials.json
+      declaration: GroupOptimization.GroupConstrainedIP.optimizationOverPotentials
+      file: GroupOptimization/GroupConstrainedIP/OptimizationOverPotentials.lean
+    - comparator_config: Challenges/GroupConstrainedIP/OrderedEquations.json
+      declaration: GroupOptimization.GroupConstrainedIP.orderedEquations
+      file: GroupOptimization/GroupConstrainedIP/OrderedEquations.lean
+    - comparator_config: Challenges/GroupConstrainedIP/RankOneChange.json
+      declaration: GroupOptimization.GroupConstrainedIP.rankOneChange
+      file: GroupOptimization/GroupConstrainedIP/RankOneChange.lean
+    - comparator_config: Challenges/GroupConstrainedIP/RankOrderMinorsRestriction.json
+      declaration: GroupOptimization.GroupConstrainedIP.rankOrderMinorsRestriction
+      file: GroupOptimization/GroupConstrainedIP/RankOrderMinorsRestriction.lean
+    - comparator_config: Challenges/GroupConstrainedIP/RegularRows.json
+      declaration: GroupOptimization.GroupConstrainedIP.regularRows
+      file: GroupOptimization/GroupConstrainedIP/RegularRows.lean
+    - comparator_config: Challenges/GroupConstrainedIP/RegularityWithUnitRows.json
+      declaration: GroupOptimization.GroupConstrainedIP.regularityWithUnitRows
+      file: GroupOptimization/GroupConstrainedIP/RegularityWithUnitRows.lean
+    - comparator_config: Challenges/GroupConstrainedIP/SignedDecomposition.json
+      declaration: GroupOptimization.GroupConstrainedIP.signedDecomposition
+      file: GroupOptimization/GroupConstrainedIP/SignedDecomposition.lean
+    - comparator_config: Challenges/GroupConstrainedIP/StrictModularity.json
+      declaration: GroupOptimization.GroupConstrainedIP.strictModularity
+      file: GroupOptimization/GroupConstrainedIP/StrictModularity.lean
+    - comparator_config: Challenges/GroupConstrainedIP/TestingRankOrderPromises.json
+      declaration: GroupOptimization.GroupConstrainedIP.testingRankOrderPromises
+      file: GroupOptimization/GroupConstrainedIP/TestingRankOrderPromises.lean
+    - comparator_config: Challenges/GroupConstrainedIP/TestingTotalUnimodularity.json
+      declaration: GroupOptimization.GroupConstrainedIP.testingTotalUnimodularity
+      file: GroupOptimization/GroupConstrainedIP/TestingTotalUnimodularity.lean
+    - comparator_config: Challenges/GroupConstrainedIP/TotalUnimodularity.json
+      declaration: GroupOptimization.GroupConstrainedIP.tuOptimization
+      file: GroupOptimization/GroupConstrainedIP/TotalUnimodularity.lean
+    - comparator_config: Challenges/GroupConstrainedIP/VertexLengths.json
+      declaration: GroupOptimization.GroupConstrainedIP.vertexLengths
+      file: GroupOptimization/GroupConstrainedIP/VertexLengths.lean
+    - comparator_config: Challenges/GroupConstrainedIP/Lemmas/BinaryDecomposition.json
+      declaration: GroupOptimization.GroupConstrainedIP.binaryDecomposition
+      file: GroupOptimization/GroupConstrainedIP/Lemmas/BinaryTreeConstruction.lean
+    - comparator_config: Challenges/GroupConstrainedIP/Lemmas/BlockStructure.json
+      declaration: GroupOptimization.GroupConstrainedIP.blockStructure
+      file: GroupOptimization/GroupConstrainedIP/Lemmas/RegularRowMatroids.lean
+    - comparator_config: Challenges/GroupConstrainedIP/Lemmas/BorderedRelation.json
+      declaration: GroupOptimization.GroupConstrainedIP.borderedRelation
+      file: GroupOptimization/GroupConstrainedIP/Lemmas/CyclePackingsAndMissingGains.lean
+    - comparator_config: Challenges/GroupConstrainedIP/Lemmas/BoundedChangeOfPotentials.json
+      declaration: GroupOptimization.GroupConstrainedIP.boundedChangeOfPotentials
+      file: GroupOptimization/GroupConstrainedIP/Lemmas/VertexPotentials.lean
+    - comparator_config: Challenges/GroupConstrainedIP/Lemmas/CellSubroutine.json
+      declaration: GroupOptimization.GroupConstrainedIP.cellSubroutine
+      file: GroupOptimization/GroupConstrainedIP/Lemmas/FlowsWithThreeTerminalTables.lean
+    - comparator_config: Challenges/GroupConstrainedIP/Lemmas/ChoosingLines.json
+      declaration: GroupOptimization.GroupConstrainedIP.choosingLines
+      file: GroupOptimization/GroupConstrainedIP/Lemmas/ObtainingACycleOfWellLinkedSets.lean
+    - comparator_config: Challenges/GroupConstrainedIP/Lemmas/CircuitEntries.json
+      declaration: GroupOptimization.GroupConstrainedIP.circuitEntries
+      file: GroupOptimization/GroupConstrainedIP/Lemmas/LinearProgrammingAndFiniteIntervals.lean
+    - comparator_config: Challenges/GroupConstrainedIP/Lemmas/CircuitsOnEachBlock.json
+      declaration: GroupOptimization.GroupConstrainedIP.circuitsOnEachBlock
+      file: GroupOptimization/GroupConstrainedIP/Lemmas/RegularRowMatroids.lean
+    - comparator_config: Challenges/GroupConstrainedIP/Lemmas/ClosingPath.json
+      declaration: GroupOptimization.GroupConstrainedIP.closingPath
+      file: GroupOptimization/GroupConstrainedIP/Lemmas/ObtainingACycleOfWellLinkedSets.lean
+    - comparator_config: Challenges/GroupConstrainedIP/Lemmas/ConformalDecomposition.json
+      declaration: GroupOptimization.GroupConstrainedIP.conformalDecomposition
+      file: GroupOptimization/GroupConstrainedIP/Lemmas/ConformalExpansion.lean
+    - comparator_config: Challenges/GroupConstrainedIP/Lemmas/ConformalLength.json
+      declaration: GroupOptimization.GroupConstrainedIP.conformalLength
+      file: GroupOptimization/GroupConstrainedIP/Lemmas/OrderedEquationsAndCircuits.lean
+    - comparator_config: Challenges/GroupConstrainedIP/Lemmas/CorrectPairs.json
+      declaration: GroupOptimization.GroupConstrainedIP.correctPairs
+      file: GroupOptimization/GroupConstrainedIP/Lemmas/AdjoiningAColumnAndRankOneChanges.lean
+    - comparator_config: Challenges/GroupConstrainedIP/Lemmas/CoverByPairsOfBalls.json
+      declaration: GroupOptimization.GroupConstrainedIP.coverByPairsOfBalls
+      file: GroupOptimization/GroupConstrainedIP/Lemmas/FlowsWithThreeTerminalTables.lean
+    - comparator_config: Challenges/GroupConstrainedIP/Lemmas/CoveringOnePiece.json
+      declaration: GroupOptimization.GroupConstrainedIP.coveringOnePiece
+      file: GroupOptimization/GroupConstrainedIP/Lemmas/FlowAlgorithm.lean
+    - comparator_config: Challenges/GroupConstrainedIP/Lemmas/CyclesOfChosenOptimum.json
+      declaration: GroupOptimization.GroupConstrainedIP.cyclesOfChosenOptimum
+      file: GroupOptimization/GroupConstrainedIP/Lemmas/FlowsWithThreeTerminalTables.lean
+    - comparator_config: Challenges/GroupConstrainedIP/Lemmas/DecodingPacking.json
+      declaration: GroupOptimization.GroupConstrainedIP.decodingPacking
+      file: GroupOptimization/GroupConstrainedIP/Lemmas/FlowsWithThreeTerminalTables.lean
+    - comparator_config: Challenges/GroupConstrainedIP/Lemmas/DeletedColumnValues.json
+      declaration: GroupOptimization.GroupConstrainedIP.deletedColumnValues
+      file: GroupOptimization/GroupConstrainedIP/Lemmas/AdjoiningAColumnAndRankOneChanges.lean
+    - comparator_config: Challenges/GroupConstrainedIP/Lemmas/DependenceOnAdjoinedVariable.json
+      declaration: GroupOptimization.GroupConstrainedIP.dependenceOnAdjoinedVariable
+      file: GroupOptimization/GroupConstrainedIP/Lemmas/LinearProgrammingAndFiniteIntervals.lean
+    - comparator_config: Challenges/GroupConstrainedIP/Lemmas/DisjointImprovements.json
+      declaration: GroupOptimization.GroupConstrainedIP.disjointImprovements
+      file: GroupOptimization/GroupConstrainedIP/Lemmas/FlowsWithThreeTerminalTables.lean
+    - comparator_config: Challenges/GroupConstrainedIP/Lemmas/DisjointPathsForBatch.json
+      declaration: GroupOptimization.GroupConstrainedIP.disjointPathsForBatch
+      file: GroupOptimization/GroupConstrainedIP/Lemmas/FlowAlgorithm.lean
+    - comparator_config: Challenges/GroupConstrainedIP/Lemmas/EarlierStages.json
+      declaration: GroupOptimization.GroupConstrainedIP.earlierStages
+      file: GroupOptimization/GroupConstrainedIP/Lemmas/EquationAlgorithmAndTrials.lean
+    - comparator_config: Challenges/GroupConstrainedIP/Lemmas/EnforcingRows.json
+      declaration: GroupOptimization.GroupConstrainedIP.enforcingRows
+      file: GroupOptimization/GroupConstrainedIP/Lemmas/EquationAlgorithmAndTrials.lean
+    - comparator_config: Challenges/GroupConstrainedIP/Lemmas/EquationsForOptimalFace.json
+      declaration: GroupOptimization.GroupConstrainedIP.equationsForOptimalFace
+      file: GroupOptimization/GroupConstrainedIP/Lemmas/LinearProgrammingAndFiniteIntervals.lean
+    - comparator_config: Challenges/GroupConstrainedIP/Lemmas/FeasibilityAfterDecoding.json
+      declaration: GroupOptimization.GroupConstrainedIP.feasibilityAfterDecoding
+      file: GroupOptimization/GroupConstrainedIP/Lemmas/Dilations.lean
+    - comparator_config: Challenges/GroupConstrainedIP/Lemmas/FeasibilityAndRecovery.json
+      declaration: GroupOptimization.GroupConstrainedIP.feasibilityAndRecovery
+      file: GroupOptimization/GroupConstrainedIP/Lemmas/LinearProgrammingAndFiniteIntervals.lean
+    - comparator_config: Challenges/GroupConstrainedIP/Lemmas/FindingRegularSubmatrix.json
+      declaration: GroupOptimization.GroupConstrainedIP.findingRegularSubmatrix
+      file: GroupOptimization/GroupConstrainedIP/Lemmas/RegularRowMatroids.lean
+    - comparator_config: Challenges/GroupConstrainedIP/Lemmas/FindingSeparation.json
+      declaration: GroupOptimization.GroupConstrainedIP.findingSeparation
+      file: GroupOptimization/GroupConstrainedIP/Lemmas/BinaryTreeConstruction.lean
+    - comparator_config: Challenges/GroupConstrainedIP/Lemmas/FirstVisits.json
+      declaration: GroupOptimization.GroupConstrainedIP.firstVisits
+      file: GroupOptimization/GroupConstrainedIP/Lemmas/ObtainingACycleOfWellLinkedSets.lean
+    - comparator_config: Challenges/GroupConstrainedIP/Lemmas/GraphRealization.json
+      declaration: GroupOptimization.GroupConstrainedIP.graphRealization
+      file: GroupOptimization/GroupConstrainedIP/Lemmas/SignedDecomposition.lean
+    - comparator_config: Challenges/GroupConstrainedIP/Lemmas/IntegralChangeOfVariables.json
+      declaration: GroupOptimization.GroupConstrainedIP.integralChangeOfVariables
+      file: GroupOptimization/GroupConstrainedIP/Lemmas/FewMinorValues.lean
+    - comparator_config: Challenges/GroupConstrainedIP/Lemmas/IntegralityAndLabel.json
+      declaration: GroupOptimization.GroupConstrainedIP.integralityAndLabel
+      file: GroupOptimization/GroupConstrainedIP/Lemmas/StrictModularityAndProximity.lean
+    - comparator_config: Challenges/GroupConstrainedIP/Lemmas/Interpolation.json
+      declaration: GroupOptimization.GroupConstrainedIP.interpolation
+      file: GroupOptimization/GroupConstrainedIP/Lemmas/OrderedEquationsAndCircuits.lean
+    - comparator_config: Challenges/GroupConstrainedIP/Lemmas/IntervalsFromDual.json
+      declaration: GroupOptimization.GroupConstrainedIP.intervalsFromDual
+      file: GroupOptimization/GroupConstrainedIP/Lemmas/SplittingAndOptimization.lean
+    - comparator_config: Challenges/GroupConstrainedIP/Lemmas/JointTUSystem.json
+      declaration: GroupOptimization.GroupConstrainedIP.jointTUSystem
+      file: GroupOptimization/GroupConstrainedIP/Lemmas/TUAlgorithm.lean
+    - comparator_config: Challenges/GroupConstrainedIP/Lemmas/LinearProgramming.json
+      declaration: GroupOptimization.GroupConstrainedIP.linearProgramming
+      file: GroupOptimization/GroupConstrainedIP/Lemmas/BoundedTUProblem.lean
+    - comparator_config: Challenges/GroupConstrainedIP/Lemmas/LocatingLastCoordinate.json
+      declaration: GroupOptimization.GroupConstrainedIP.locatingLastCoordinate
+      file: GroupOptimization/GroupConstrainedIP/Lemmas/AdjoiningAColumnAndRankOneChanges.lean
+    - comparator_config: Challenges/GroupConstrainedIP/Lemmas/Location.json
+      declaration: GroupOptimization.GroupConstrainedIP.location
+      file: GroupOptimization/GroupConstrainedIP/Lemmas/CyclePackingsAndMissingGains.lean
+    - comparator_config: Challenges/GroupConstrainedIP/Lemmas/LpWithOneArbitraryColumn.json
+      declaration: GroupOptimization.GroupConstrainedIP.lpWithOneArbitraryColumn
+      file: GroupOptimization/GroupConstrainedIP/Lemmas/LinearProgrammingAndFiniteIntervals.lean
+    - comparator_config: Challenges/GroupConstrainedIP/Lemmas/MarkedBonds.json
+      declaration: GroupOptimization.GroupConstrainedIP.markedBonds
+      file: GroupOptimization/GroupConstrainedIP/Lemmas/Restore/StarData.lean
+    - comparator_config: Challenges/GroupConstrainedIP/Lemmas/MinorsAfterAdjoiningRow.json
+      declaration: GroupOptimization.GroupConstrainedIP.minorsAfterAdjoiningRow
+      file: GroupOptimization/GroupConstrainedIP/Lemmas/AdjoiningAColumnAndRankOneChanges.lean
+    - comparator_config: Challenges/GroupConstrainedIP/Lemmas/NumberOfCircuits.json
+      declaration: GroupOptimization.GroupConstrainedIP.numberOfCircuits
+      file: GroupOptimization/GroupConstrainedIP/Lemmas/Dilations.lean
+    - comparator_config: Challenges/GroupConstrainedIP/Lemmas/OppositeOrders.json
+      declaration: GroupOptimization.GroupConstrainedIP.oppositeOrders
+      file: GroupOptimization/GroupConstrainedIP/Lemmas/ObtainingACycleOfWellLinkedSets.lean
+    - comparator_config: Challenges/GroupConstrainedIP/Lemmas/OptimizationWithoutLabel.json
+      declaration: GroupOptimization.GroupConstrainedIP.optimizationWithoutLabel
+      file: GroupOptimization/GroupConstrainedIP/Lemmas/SplittingAndOptimization.lean
+    - comparator_config: Challenges/GroupConstrainedIP/Lemmas/OrderedIntersections.json
+      declaration: GroupOptimization.GroupConstrainedIP.orderedIntersections
+      file: GroupOptimization/GroupConstrainedIP/Lemmas/ObtainingACycleOfWellLinkedSets.lean
+    - comparator_config: Challenges/GroupConstrainedIP/Lemmas/PairingTransfers.json
+      declaration: GroupOptimization.GroupConstrainedIP.pairingTransfers
+      file: GroupOptimization/GroupConstrainedIP/Lemmas/SplittingAndOptimization.lean
+    - comparator_config: Challenges/GroupConstrainedIP/Lemmas/PartitionSubroutine.json
+      declaration: GroupOptimization.GroupConstrainedIP.partitionSubroutine
+      file: GroupOptimization/GroupConstrainedIP/Lemmas/FlowsWithThreeTerminalTables.lean
+    - comparator_config: Challenges/GroupConstrainedIP/Lemmas/ProximityInColumnSpace.json
+      declaration: GroupOptimization.GroupConstrainedIP.proximityInColumnSpace
+      file: GroupOptimization/GroupConstrainedIP/Lemmas/StrictModularityAndProximity.lean
+    - comparator_config: Challenges/GroupConstrainedIP/Lemmas/ProximityInTUSystem.json
+      declaration: GroupOptimization.GroupConstrainedIP.proximityInTUSystem
+      file: GroupOptimization/GroupConstrainedIP/Lemmas/BoundedTUProblem.lean
+    - comparator_config: Challenges/GroupConstrainedIP/Lemmas/ProximityInTwoCoordinateSystems.json
+      declaration: GroupOptimization.GroupConstrainedIP.proximityInTwoCoordinateSystems
+      file: GroupOptimization/GroupConstrainedIP/Lemmas/LinearProgrammingAndFiniteIntervals.lean
+    - comparator_config: Challenges/GroupConstrainedIP/Lemmas/RankBound.json
+      declaration: GroupOptimization.GroupConstrainedIP.rankBound
+      file: GroupOptimization/GroupConstrainedIP/Lemmas/CyclePackingsAndMissingGains.lean
+    - comparator_config: Challenges/GroupConstrainedIP/Lemmas/RankOneFractionalPart.json
+      declaration: GroupOptimization.GroupConstrainedIP.rankOneFractionalPart
+      file: GroupOptimization/GroupConstrainedIP/Lemmas/FewMinorValues.lean
+    - comparator_config: Challenges/GroupConstrainedIP/Lemmas/Recognition.json
+      declaration: GroupOptimization.GroupConstrainedIP.recognition
+      file: GroupOptimization/GroupConstrainedIP/Lemmas/RegularityWithUnitRows.lean
+    - comparator_config: Challenges/GroupConstrainedIP/Lemmas/RecoveringTwoTUMatrices.json
+      declaration: GroupOptimization.GroupConstrainedIP.recoveringTwoTUMatrices
+      file: GroupOptimization/GroupConstrainedIP/Lemmas/RecoveringTwoTUMatrices.lean
+    - comparator_config: Challenges/GroupConstrainedIP/Lemmas/RemovingLineality.json
+      declaration: GroupOptimization.GroupConstrainedIP.removingLineality
+      file: GroupOptimization/GroupConstrainedIP/Lemmas/DependentColumnsAndRecognition.lean
+    - comparator_config: Challenges/GroupConstrainedIP/Lemmas/ReplacingMarkerSets.json
+      declaration: GroupOptimization.GroupConstrainedIP.replacingMarkerSets
+      file: GroupOptimization/GroupConstrainedIP/Lemmas/MarkerSets.lean
+    - comparator_config: Challenges/GroupConstrainedIP/Lemmas/RepresentingSeparation.json
+      declaration: GroupOptimization.GroupConstrainedIP.representingSeparation
+      file: GroupOptimization/GroupConstrainedIP/Lemmas/BinaryTreeConstruction.lean
+    - comparator_config: Challenges/GroupConstrainedIP/Lemmas/ResidualOrder.json
+      declaration: GroupOptimization.GroupConstrainedIP.residualOrder
+      file: GroupOptimization/GroupConstrainedIP/Lemmas/ObtainingACycleOfWellLinkedSets.lean
+    - comparator_config: Challenges/GroupConstrainedIP/Lemmas/ResidualProblem.json
+      declaration: GroupOptimization.GroupConstrainedIP.residualProblem
+      file: GroupOptimization/GroupConstrainedIP/Lemmas/FlowsWithThreeTerminalTables.lean
+    - comparator_config: Challenges/GroupConstrainedIP/Lemmas/RestoringParallelCopies.json
+      declaration: GroupOptimization.GroupConstrainedIP.restoringParallelCopies
+      file: GroupOptimization/GroupConstrainedIP/Lemmas/SignedDecomposition.lean
+    - comparator_config: Challenges/GroupConstrainedIP/Lemmas/RoundingCycles.json
+      declaration: GroupOptimization.GroupConstrainedIP.roundingCycles
+      file: GroupOptimization/GroupConstrainedIP/Lemmas/PackingsAndVertexLengths.lean
+    - comparator_config: Challenges/GroupConstrainedIP/Lemmas/RowNormalization.json
+      declaration: GroupOptimization.GroupConstrainedIP.rowNormalization
+      file: GroupOptimization/GroupConstrainedIP/Lemmas/OrderedEquationsAndCircuits.lean
+    - comparator_config: Challenges/GroupConstrainedIP/Lemmas/ScalingTest.json
+      declaration: GroupOptimization.GroupConstrainedIP.scalingTest
+      file: GroupOptimization/GroupConstrainedIP/Lemmas/RegularRowMatroids.lean
+    - comparator_config: Challenges/GroupConstrainedIP/Lemmas/SigningTwoRepresentations.json
+      declaration: GroupOptimization.GroupConstrainedIP.signingTwoRepresentations
+      file: GroupOptimization/GroupConstrainedIP/Lemmas/SignedDecomposition.lean
+    - comparator_config: Challenges/GroupConstrainedIP/Lemmas/SimultaneousProximity.json
+      declaration: GroupOptimization.GroupConstrainedIP.simultaneousProximity
+      file: GroupOptimization/GroupConstrainedIP/Lemmas/TUAlgorithm.lean
+    - comparator_config: Challenges/GroupConstrainedIP/Lemmas/SlotsWithLinkages.json
+      declaration: GroupOptimization.GroupConstrainedIP.slotsWithLinkages
+      file: GroupOptimization/GroupConstrainedIP/Lemmas/CyclePackingsAndMissingGains.lean
+    - comparator_config: Challenges/GroupConstrainedIP/Lemmas/SplittingAndInterpolation.json
+      declaration: GroupOptimization.GroupConstrainedIP.splittingAndInterpolation
+      file: GroupOptimization/GroupConstrainedIP/Lemmas/SplittingAndOptimization.lean
+    - comparator_config: Challenges/GroupConstrainedIP/Lemmas/TableComputation.json
+      declaration: GroupOptimization.GroupConstrainedIP.tableComputation
+      file: GroupOptimization/GroupConstrainedIP/Lemmas/TUAlgorithm.lean
+    - comparator_config: Challenges/GroupConstrainedIP/Lemmas/TestForFixedSubgroup.json
+      declaration: GroupOptimization.GroupConstrainedIP.testForFixedSubgroup
+      file: GroupOptimization/GroupConstrainedIP/Lemmas/PackingsAndVertexLengths.lean
+    - comparator_config: Challenges/GroupConstrainedIP/Lemmas/TestingCostEstimate.json
+      declaration: GroupOptimization.GroupConstrainedIP.testingCostEstimate
+      file: GroupOptimization/GroupConstrainedIP/Lemmas/FlowsWithThreeTerminalTables.lean
+    - comparator_config: Challenges/GroupConstrainedIP/Lemmas/TraceBoxes.json
+      declaration: GroupOptimization.GroupConstrainedIP.traceBoxes
+      file: GroupOptimization/GroupConstrainedIP/Lemmas/SplittingAndOptimization.lean
+    - comparator_config: Challenges/GroupConstrainedIP/Lemmas/TryingUnverifiedEquations.json
+      declaration: GroupOptimization.GroupConstrainedIP.tryingUnverifiedEquations
+      file: GroupOptimization/GroupConstrainedIP/Lemmas/EquationAlgorithmAndTrials.lean
+    - comparator_config: Challenges/GroupConstrainedIP/Lemmas/UncrossingWithPenalties.json
+      declaration: GroupOptimization.GroupConstrainedIP.uncrossingWithPenalties
+      file: GroupOptimization/GroupConstrainedIP/Lemmas/VertexPotentials.lean
+
+automation:
+  methods:
+    - method: agent
+review:
+  status: agent-reviewed
+  notes: >-
+    AI agents compared the formal statements with the papers. The proofs are checked by Lean.

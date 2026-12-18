@@ -1,0 +1,142 @@
+\section{Proofs for the equation algorithm and trials with unverified bounds}\label{app:eqextensions}
+
+This appendix proves \cref{clm:normalization,lem:length} of \cref{sec:eqs}, and \cref{lem:trial}, which \cref{sec:affine} uses.
+
+\subsection{Normalizing the added equations (proof of Claim~\ref*{clm:normalization})}\label{app:rownormal}
+
+We use the independent equations retained in \cref{sec:eqs}.
+\begin{proof}
+At step $i$ extend a column basis $B$ of $H_{i-1}$ by
+one column $e$ to a basis of $H_i$, allowing $B$ to be empty.
+For an ordered tuple $K$ of $\operatorname{rank}H_i$ columns, write $\delta(K)$ for the determinant of this new
+system on $K$ divided by the gcd of its maximal minors, so
+$|\delta(K)|\le D$.
+
+Subtract a linear combination of previous equations to clear the
+new row on $B$ and scale its entry at $e$ to one, carrying along the right-hand
+side. Its entry at $j$ is now $\delta(B,j)/\delta(B,e)$, with a
+repeated column giving zero.
+Try $1,\ldots,D$ to find the least positive multiplier $d$
+making the row integral. The multiplier $|\delta(B,e)|$ works,
+so $d\le|\delta(B,e)|$ and the resulting row $w_i$ has entries of
+magnitude at most $D$. Reject if its
+right-hand side is nonintegral. These tests use linear solves
+and division with remainder. We use $H_i$ hereafter for the
+normalized system, whose row space is unchanged.
+
+To prove \eqref{eq:one-gain}, fix a circuit $f$ of $\ker H_{i-1}$. The maximal
+minors retain their ratios. Writing $g$ for
+the gcd of the maximal minors of $H_{i-1}$, and using
+$|\det H_{i,B\cup\{e\}}|=d|\det H_{i-1,B}|$ by expansion along $w_i$, we have
+\[
+    |\det H_{i,K}|
+       =|\delta(K)|\frac{d}{|\delta(B,e)|}
+                                                    |\det H_{i-1,B}|\le D^2g ,
+\]
+using $|\delta(K)|\le D$, $d\le|\delta(B,e)|$, and
+$|\det H_{i-1,B}|\le\mu_{H_{i-1}}g\le Dg$; here $H_{i,K}$ is square,
+since the retained rows of $H_i$ are independent.
+Extend all but one column in the support of $f$ to a basis of
+$H_{i-1}$ and adjoin the omitted column. On this set $K$, expanding $\det H_{i,K}$ along its last row $w_i$, the
+cofactor argument of \cref{lem:minor} gives
+$\det H_{i,K}=a g\, w_i f$ for a nonzero integer $a$, proving
+\eqref{eq:one-gain}.
+\end{proof}
+
+\subsection{Conformal length (proof of Lemma~\ref*{lem:length})}\label{app:conformal}
+
+Write $\Lambda_0=1$ and put
+\begin{equation}\label{eq:length}
+  \Lambda_j=1+(\Lambda_{j-1}-1+2D^2\Lambda_{j-1})(2D^2\Lambda_{j-1}+1).
+\end{equation}
+Work in an arbitrary orthant, reversing column signs so the
+vectors considered are nonnegative. For integral $h\ge0$ in
+$\ker H_j$ write $r_j(h)$ for the largest number of nonzero
+nonnegative integral summands of $h$ in $\ker H_j$.
+
+\begin{stepclaim}[Earlier stages]\label{clm:earlier}
+For $j\ge1$ we have $r_{j-1}(h)\le(2D^2\Lambda_{j-1}+1)r_j(h)$, assuming
+\cref{lem:length} through stage $j-1$.
+\end{stepclaim}
+\begin{proof}
+A longest decomposition at stage $j-1$ uses Graver vectors,
+so their $w_j$-values have magnitude at most $D^2\Lambda_{j-1}$ by \cref{lem:length}. Partition
+these values into minimal nonempty zero sums. Each has size
+at most $2D^2\Lambda_{j-1}+1$. Indeed, always taking a sign opposite to
+the current nonzero sum keeps the partial sums in $[-D^2\Lambda_{j-1},D^2\Lambda_{j-1}]$,
+and those before the final return are distinct. Each part gives
+a nonzero summand at stage $j$.
+\end{proof}
+
+\begin{stepclaim}[Enforcing the rows]\label{clm:hitinitial}
+We can delete coordinates of total weight at most
+$(\Lambda_j-1)r_j(h)$, giving coordinate $a$ weight $h_a$, so every
+integral $0\le y\le h$ in $\ker T$ zero on the deleted coordinates
+lies in $\ker H_j$.
+\end{stepclaim}
+\begin{proof}
+Induct together with \cref{lem:length}. At stage zero delete
+nothing. Given the deletions for stage $j-1$, maximize $w_jy$
+and $-w_jy$ in turn over the remaining box in $\ker T$.
+Each maximum is at most $D^2\Lambda_{j-1}r_{j-1}(h)$. Indeed, take an integral
+optimizer $y$ by total unimodularity; it lies in $\ker H_{j-1}$ by \cref{clm:hitinitial} at stage $j-1$. Its decomposition and that of
+$h-y$ into stage-$(j-1)$ Graver vectors together have at most
+$r_{j-1}(h)$ terms.
+
+While the current maximum $V$ is positive, some upper bound
+$y_a\le h_a$ with $h_a>0$ is tight at every optimizer. Otherwise we could
+average optimizers slack at the respective positive bounds and
+scale up. Lowering this bound by one drops $V$ by at least one
+by integrality. Hence deleting $a$ drops $V$ by at least $h_a$.
+Indeed, average any point with $y_a=0$ and $h_a-1$ copies of an old
+optimizer. The average fits the lowered bound, so the point has
+value at most $h_a(V-1)-(h_a-1)V=V-h_a$.
+
+Thus the two signs together cost at most $2D^2\Lambda_{j-1}r_{j-1}(h)$.
+Both maxima are then zero. Adding the previous deletions and
+using \cref{clm:earlier} and \eqref{eq:length} gives the claim.
+\end{proof}
+
+\begin{proof}[Completion of the induction]
+For a Graver vector $h$ we have $r_j(h)=1$. Any surviving
+nonnegative $T$-circuit on its support has entries zero or one,
+so by \cref{clm:hitinitial} and indecomposability it equals $h$.
+In that case delete one more coordinate of weight one.
+Now every conforming circuit of $\ker H_j$ meets the deleted
+set, since its support contains a conforming $T$-circuit.
+Write $S$ for the deleted set. Each circuit $f$ in the expansion $h=\sum_f c_ff$ has $\sum_{a\in S}f_a\ge1$, so $\sum_f c_f\le\sum_{a\in S}\sum_f c_ff_a=\sum_{a\in S}h_a\le\Lambda_j$.
+This works also for $j=0$. Apply \eqref{eq:one-gain} to the
+expansion to obtain the asserted bound.
+\end{proof}
+
+\subsection{Trials with unverified bounds}
+
+\begin{lemma}[Trying unverified equations]\label{lem:trial}
+Fix $k,D,G$ as in \cref{thm:prefix} and an instance of \eqref{eq:tu}.
+Suppose its coordinate intervals have widths at most $R$, given as an index. A
+\emph{trial} runs the algorithm of \cref{thm:prefix}, with the coordinate intervals as its box, on a list of
+additional equations, stopping without a point whenever a coefficient
+or step leaves the bounds of that algorithm, and verifying every point
+before it is used. For any list of at most $k$ additional
+equations with integral rows and rational targets, a trial runs in time polynomial in the dimensions and $R$, on numbers of polynomial bit length, and returns a
+feasible point or nothing. If the list satisfies the bounds
+$\mu_{H_i}\le D$, the trial returns a cheapest feasible point
+whenever one exists.
+\end{lemma}
+
+\begin{proof}
+Stop without a point if a coordinate interval is empty or the equations are
+rationally inconsistent. Otherwise retain independent rows, starting
+with a basis of the original equations. Stop the algorithm of \cref{sec:eqs} without a point
+if normalization fails, a coefficient exceeds its bound, a new
+target is nonintegral, or a recursive call returns nothing. Require every strict improvement to shrink the
+bracket, divide only by a positive gap, and check divisibility when
+recovering an integral vector. Cap each invocation at $NDR+2$ calls as in
+\cref{sec:eqs}. Every returned point is verified against its box,
+equations, and labels before reuse, and the final point against the
+original problem. Hence a trial never returns an infeasible point,
+and a trial whose list satisfies the bounds $\mu_{H_i}\le D$ returns
+an optimum by \cref{thm:prefix}. Even for a bad list every base call to
+\cref{thm:tu} is legitimate and the same bit bounds apply.
+
+\end{proof}

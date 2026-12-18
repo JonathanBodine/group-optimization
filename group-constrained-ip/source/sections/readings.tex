@@ -1,0 +1,99 @@
+\section{Strict modularity and proximity in the column space}\label{sec:lattice}
+
+We now apply the TU algorithm with a label constraint
+(\cref{cor:ineq}) to integer programs whose constraint matrices have
+bounded maximal minors. This section proves \cref{thm:strict} with
+\cref{lem:lattice}, and states the proximity bound \cref{lem:readbox},
+which \cref{sec:regular,sec:dilation}
+use.
+Recall that \eqref{eq:ip} asks us to minimize $c^\top x$ over
+integral $x$ with $Ax\le b$ and $\gamma^\top x=r$. We can
+include two-sided constraints by repeating and negating rows.
+For dependent columns, \cref{lem:rank} gives a reduction to full
+column rank that preserves a bound $\Delta$ on the magnitudes of rank-order minors.
+
+\subsection{Strict modularity (proof of Theorem~\ref*{thm:strict})}
+
+Choose a row basis $B=A_I$ and put $d=|\det B|$. The vector
+$y=Ax$ determines $x$ through $z=y_I=Bx$, so we need to recognize
+the integral $z$ for which $B^{-1}z$ is integral and has the
+prescribed label. For example, with $B=\operatorname{diag}(2,1)$,
+integrality requires $z_1$ even, while additionally requiring $x_1$
+odd gives $z_1\equiv2\bmod 4$. The two index-two conditions thus
+combine into a single cyclic quotient of order four.
+
+\begin{lemma}[Integrality and label in one group]\label{lem:lattice}
+Let $G$ be a finite abelian group, let $B\in\Z^{n\times n}$ be nonsingular with $d=|\det B|$, let
+$\gamma\in G^n$ and $r\in G$, and let $\Pi\colon\Z^n\to G$ be
+$x\mapsto\gamma^\top x$. One can reject
+an unattainable $r\notin\operatorname{im}\Pi$ or construct the
+group and quotient map
+\[
+    \hat G=\Z^n/B\ker\Pi,\qquad \psi\colon\Z^n\longrightarrow \hat G,
+       \qquad |\hat G|=d\,|\operatorname{im}\Pi|,
+\]
+and a target $\hat r$ such that for $z\in\Z^n$,
+\[
+    \psi(z)=\hat r
+       \quad\Longleftrightarrow\quad
+       B^{-1}z\in\Z^n\ \text{ and }\ \Pi(B^{-1}z)=r.
+\]
+The construction, including coordinate labels for $\psi$, is
+strongly polynomial for bounded $d$ and $|G|$.
+\end{lemma}
+\begin{proof}
+The determinant-index formula gives $[\Z^n:B\Z^n]=d$, and
+injectivity of $B$ gives $[B\Z^n:B\ker\Pi]=|\operatorname{im}\Pi|$.
+Multiplying yields the claimed order. A breadth-first search in $G$
+from zero, adding coordinate labels, finds $x^0$ with $\Pi(x^0)=r$
+or certifies that none exists, since positive sums generate the
+subgroup. Set $\hat r=\psi(Bx^0)$. The equivalence follows by testing
+whether $z-Bx^0\in B\ker\Pi$.
+
+To construct $\hat G$, repeat the search from zero with the images of
+the unit vectors. Two representatives $z,z'$ agree in $\hat G$ precisely
+when $dB^{-1}(z-z')$ is divisible entrywise by $d$ and the resulting
+quotient has zero label. This test uses only linear solves and
+division with remainder, and serves also to tabulate addition and
+evaluate $\hat r$. There are at most $d|G|$ classes, each reached by
+a path of length less than $d|G|$.
+\end{proof}
+
+For strictly $\Delta$-modular matrices without a prescribed
+label, Nägele, Nöbel, Santiago, and Zenklusen \cite[Lemma~3]{NNSZ} give the reduction to simultaneous congruences.
+
+\begin{proof}[Proof of \cref{thm:strict}]
+Every maximal minor of $AB^{-1}$ is $0$ or $\pm1$, so $AB^{-1}$ is TU by
+completion with identity rows, as in \cref{sec:intro}. If \cref{lem:lattice} rejects $r$, the problem is infeasible. Otherwise \cref{cor:ineq} minimizes
+$c^\top B^{-1}z$ subject to $AB^{-1}z\le b$ and the label from
+\cref{lem:lattice}. Applying $B^{-1}$ recovers integral points and
+takes any integral improving direction in $B\ker\Pi$ to an
+improving direction of label zero.
+\end{proof}
+
+\subsection{A proximity bound for the values $y=Ax$}
+
+The values $y=Ax$ can be restricted to short intervals
+even when the coordinates of $x$ have a much larger range.
+
+\statementspace[5]
+\begin{lemma}[Proximity in the column space]\label{lem:readbox}
+Fix $\Delta\ge1$ and a finite abelian group $G$, and let
+$A\in\Z^{p\times n}$ in \eqref{eq:ip} have full column rank and
+$\Delta(A)\le\Delta$. We can perform the LP preprocessing of \cref{app:status} in
+strongly polynomial time and obtain an optimal vertex $x^*$
+for the working objective whenever the relaxation is feasible.
+If \eqref{eq:ip} is feasible, some integer optimum for that
+objective satisfies
+\begin{equation}\label{eq:readbox}
+      \norm{Ax-Ax^*}_\infty\le(n+|G|-1)\Delta.
+\end{equation}
+\end{lemma}
+
+Each circuit line of $\operatorname{col}A$ contains a vector $Av$
+with $v$ integral and $\norm{Av}_\infty\le\Delta$, by cofactors: its
+nonzero entries are, up to sign, maximal minors of $A$. \Cref{app:rowbox}
+proves this and combines it with a zero-sum argument.
+
+Consequently, for any row basis $B$, we may impose
+$\norm{Bx-\lfloor Bx^*\rfloor}_\infty\le(n+|G|-1)\Delta$.

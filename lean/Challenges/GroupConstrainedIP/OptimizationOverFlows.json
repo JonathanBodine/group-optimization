@@ -1,0 +1,12 @@
+{
+  "challenge_module": "Challenges.GroupConstrainedIP.OptimizationOverFlows",
+  "solution_module": "GroupOptimization.GroupConstrainedIP.OptimizationOverFlows",
+  "theorem_names": [
+    "GroupOptimization.GroupConstrainedIP.optimizationOverFlows"
+  ],
+  "permitted_axioms": [
+    "propext",
+    "Quot.sound",
+    "Classical.choice"
+  ]
+}

@@ -1,0 +1,12 @@
+{
+  "challenge_module": "Challenges.GroupConstrainedIP.DeletedColumns",
+  "solution_module": "GroupOptimization.GroupConstrainedIP.DeletedColumns",
+  "theorem_names": [
+    "GroupOptimization.GroupConstrainedIP.deletedColumns"
+  ],
+  "permitted_axioms": [
+    "propext",
+    "Quot.sound",
+    "Classical.choice"
+  ]
+}

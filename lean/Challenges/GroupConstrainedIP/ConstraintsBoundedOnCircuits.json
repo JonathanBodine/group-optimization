@@ -1,0 +1,12 @@
+{
+  "challenge_module": "Challenges.GroupConstrainedIP.ConstraintsBoundedOnCircuits",
+  "solution_module": "GroupOptimization.GroupConstrainedIP.ConstraintsBoundedOnCircuits",
+  "theorem_names": [
+    "GroupOptimization.GroupConstrainedIP.constraintsBoundedOnCircuits"
+  ],
+  "permitted_axioms": [
+    "propext",
+    "Quot.sound",
+    "Classical.choice"
+  ]
+}

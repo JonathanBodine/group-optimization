@@ -1,0 +1,91 @@
+\section{Congruences, cuts, and integer potentials}\label{sec:applications}
+
+This section derives \cref{cor:weighted,cor:cuts} from
+\cref{thm:main} and its proof, and states \cref{prop:heights}, proved
+in \cref{sec:heights}; \cref{sec:depth} reuses \cref{clm:cut}.
+
+\begin{corollary}[Several congruences with integer coefficients]\label{cor:weighted}
+For fixed positive integers $q_1,\ldots,q_k$ and arbitrary integer
+coefficients $\xi_{iv}$, there is a deterministic strongly polynomial
+algorithm to minimize $f$ as in \cref{thm:main} subject to
+\[
+       \left(\sum_{v\in X} \xi_{iv}\bmod q_i\right)_{i=1}^k\in \Omega
+       \qquad\text{for any given }\Omega\subseteq\bigoplus_i\Z/q_i\Z .
+\]
+It uses one division with remainder per coefficient (\cref{sec:implementation}).
+\end{corollary}
+\begin{proof}
+Use the residue vectors of the coefficients as labels. Take the least $\operatorname{opt}(r)$ over $r\in\Omega$, reporting
+infeasibility if none is finite.
+\end{proof}
+
+\subsection{Cuts and closures (proof of Corollary~\ref*{cor:cuts})}\label{sec:cutproof}
+
+In a digraph with rational capacities $c_{uv}\ge0$, rational
+vertex weights $w_v$, and labels $\lambda_v\in G$, let $X$ be the
+selected side of a cut, and minimize
+\begin{equation}\label{eq:cut}
+              \sum_{uv}c_{uv}\ind_{u\in X,\ v\notin X}
+                     -\sum_{v\in X}w_v .
+\end{equation}
+
+\begin{lemma}[Minimum cut with inclusions, exclusions, and implications]\label{clm:cut}
+For a digraph with rational capacities $c_{uv}\ge0$ and rational weights $w_v$, and for
+any inclusions, exclusions, and implications on the selected side $X$, one
+directed minimum cut either finds such an $X$ minimizing
+the objective \eqref{eq:cut} or shows that none exists.
+\end{lemma}
+\begin{proof}
+We use Picard's reduction of maximum-weight closure to minimum cut~\cite{Picard}, retaining the original arcs to account for the cut capacity.
+Add arcs of capacity $|w_v|$ from a new source to each vertex
+of positive weight and from each vertex of negative weight to a
+new sink. This gives \eqref{eq:cut} plus the sum of positive
+weights. Let $c_\infty$ be one more than the total capacity so far.
+Use capacity $c_\infty$ on each implication arc, on arcs from the source
+to required vertices, and on arcs from excluded vertices to the
+sink. The minimum is
+less than $c_\infty$ exactly when the requirements can be satisfied, in which
+case the source side restricted to the original vertices is optimal.
+The new capacities have polynomial bit length.
+\end{proof}
+
+\begin{proof}[Proof of \cref{cor:cuts}]
+The arc indicator $\ind_{u\in X}-\ind_{\{u,v\}\subseteq X}$ is
+submodular and the inclusions, exclusions, and implications define a ring family. So the
+proof of \cref{thm:main} applies, with \cref{clm:cut} implementing
+the minimization oracle in \cref{lem:least} instead of
+\cref{lem:implementation}. For nonempty proper cuts
+we optimize over ordered pairs of distinct vertices forced in and out,
+respectively, reporting infeasibility if no pair is feasible.
+\end{proof}
+
+\subsection{Integer potentials}
+
+We now allow integer potentials in place of the $0/1$ incidence vectors of cuts.
+Consider $\varphi\in\Z^V$ with $\varphi_o=0$ at a fixed vertex $o\in V$, and let
+$\cL$ be described by implications alone, so $\emptyset,V\in\cL$.
+The inequalities $\varphi_u\le \varphi_v$ on implications $uv$ are equivalent
+to requiring $X_j(\varphi)=\{v:\varphi_v\ge j\}\in\cL$ for all $j\in\Z$.
+For a submodular $f$ on $\cL$ with $f(\emptyset)=0$, consider its
+Lov\'asz extension~\cite{Lovasz}
+\begin{equation}\label{eq:extension}
+       \widehat f(\varphi)
+          =\sum_{j>0} f(X_j(\varphi))
+              +\sum_{j\le0}\bigl(f(X_j(\varphi))-f(V)\bigr).
+\end{equation}
+Only levels $\min_v \varphi_v<j\le\max_v \varphi_v$ contribute. For the objective \eqref{eq:cut} this gives
+\[
+  \sum_{uv}c_{uv}\max(0,\varphi_u-\varphi_v)-\sum_v w_v \varphi_v .
+\]
+
+\begin{proposition}[Minimization over integer potentials]\label{prop:heights}
+Let $G$ be a fixed finite abelian group of order $m$, let $V$ be a finite set, let $\cL\subseteq2^V$ be
+a ring family given by implications alone, let $o\in V$, and let
+$f\colon\cL\to\Q$ be submodular with $f(\emptyset)=0$, given by a
+value oracle. Given $\lambda\in G^V$ and $r\in G$, one can minimize the extension \eqref{eq:extension} over $\varphi\in\Z^V$ with $\varphi_o=0$, $\varphi_u\le \varphi_v$ for
+every implication $uv$, and $\sum_v \varphi_v\lambda_v=r$, in
+deterministic strongly polynomial time.
+The algorithm detects infeasibility and unboundedness. For a finite optimal value there is a minimizer with $\max_v \varphi_v-\min_v \varphi_v\le m-1$.
+\end{proposition}
+
+\Cref{sec:heights} reduces the problem to shortest walks from $0$ to $r$ on the elements of $G$, with steps corresponding to members of $\cL$. For a feasible potential $\varphi$, the level sets $X_j(\varphi)$ with $\min_v\varphi_v<j\le\max_v\varphi_v$ give a walk from $0$ to $r$ of the same cost. Conversely, the members along any walk from $0$ to $r$ give a feasible potential of no greater cost (\cref{lem:range}).

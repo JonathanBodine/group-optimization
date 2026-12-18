@@ -1,0 +1,12 @@
+{
+  "challenge_module": "Challenges.CongruencySubmodular.WittDesign",
+  "solution_module": "GroupOptimization.CongruencySubmodular.WittDesign",
+  "theorem_names": [
+    "GroupOptimization.CongruencySubmodular.wittDesign"
+  ],
+  "permitted_axioms": [
+    "propext",
+    "Quot.sound",
+    "Classical.choice"
+  ]
+}

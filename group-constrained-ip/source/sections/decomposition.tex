@@ -1,0 +1,174 @@
+\section{Constructing the tree over the binary field}\label{app:tree}
+
+We prove \cref{thm:tree} in two stages. Here we construct the
+tree over $\F_2$, where the common columns at any separation are
+uniquely determined. We maintain a TU matrix
+representing each piece modulo two, without requiring its signs
+to agree with the preceding piece. In \cref{app:stars} we will
+recover the original signed kernel in a single step.
+
+We continue separating a piece even when it already has a graph representation.
+This will force each three-edge cut we need in a cographic
+piece to be a star, up to parallel elements
+(\cref{app:stars}).
+
+\subsection{Finding the partitions}
+
+Let $E$ index the columns of the current matrix. Write
+$\langle X\rangle$ for the span of the columns in $X\subseteq E$
+and $r(X)$ for its dimension. For a partition $(X,Y)$ into
+nonempty parts, put
+\[
+       U=\langle X\rangle\cap\langle Y\rangle,\qquad
+       \operatorname{conn}(X)=\dim U=r(X)+r(Y)-r(E).
+\]
+In consecutive stages $k=0,1,2$, separate the piece along $(X,Y)$
+whenever $\operatorname{conn}(X)=k$,
+requiring $r(X),r(Y)\ge k+1$ when $k>0$. Call such a partition a \emph{separation} of connectivity $k$. A piece
+is \emph{connected} if it admits no separation of connectivity $0$.
+Below we verify that later separations preserve the
+properties achieved at earlier stages.
+
+A \emph{triangle} is a minimally dependent set of three columns. Mark
+the disjoint triangles serving as marker sets on earlier tree
+edges. They arise only in the last stage and must each stay on
+one side of the partition.
+
+\begin{lemma}[Finding a separation]\label{lem:cutsearch}
+At each stage we can find a partition for the next separation in
+polynomial time, keeping the marked triangles intact, or decide
+that no such partition exists.
+\end{lemma}
+\begin{proof}
+For $k>0$ enumerate $k+1$ independent columns to be included
+on each side. For $k=0$ prescribe one column per side.
+The function $\operatorname{conn}$ is submodular by submodularity of rank,
+so we can minimize it over the remaining choices by
+Schrijver's submodular minimization algorithm \cite{SchrijverSFM}. We can evaluate $\operatorname{conn}$ by elimination.
+Since the earlier stages are complete, the minimum is at
+least $k$. An eligible partition supplies a choice attaining $k$.
+
+For $k=2$, move the lone element of any marked triangle divided by the separation
+to join the other two. The receiving rank stays the same since
+two elements span the third. A decrease of the other rank
+would give connectivity one with both ranks at least two,
+contradicting the completed stage $k=1$. Thus we can repeat until every
+marked triangle lies on one side.
+\end{proof}
+
+\subsection{Constructing TU representations of both pieces}\label{sec:factor}
+
+At a separation append all $2^k-1$ nonzero vectors of $U$ to each
+side, giving the empty, singleton, and triangle marker sets.
+A binary dependence on the parent gives the same sum in $U$ on
+both sides. We can cancel it by assigning the same values to
+the two copies of the marker set. Conversely any such pair of
+dependences gives a dependence on the parent. Reattach earlier
+edges to the piece containing the marker set, choosing either
+piece for an empty one. Every assignment to a new marker set
+extends on each side since the old columns span $U$, and
+surjectivity on earlier marker sets persists by lifting parent
+dependences.
+
+\begin{lemma}[Representing a separation]\label{lem:signedcut}
+Suppose the parent has a TU representation and the separation is taken
+after all stages with smaller $k$ are complete. Then each new binary
+piece has a TU representation, constructible in polynomial time.
+\end{lemma}
+\begin{proof}
+We prove this for the $X$ piece. At each normalization
+discard redundant rows first. We may delete columns and
+contract independent columns, taking the quotient by their
+span. Indeed, normalize a basis beginning with the columns
+to contract and delete them and their rows. This works simultaneously on
+a TU matrix and its reduction modulo two, since normalization
+preserves total unimodularity by completion with identity columns.
+
+For $k=0$ deletion suffices. Otherwise choose $B\subset Y$ whose
+images form a basis modulo $\langle X\rangle$. Write
+\[
+                 y=\sum_{b\in B} a_{by} b + d_y
+           \qquad (y\in Y,\ d_y\in U)
+\]
+over $\F_2$. For $k=1$ contract $B$ and retain one nonzero
+remainder from $Y$, which exists since the remainders span $U$.
+
+For $k=2$ we will reduce $Y$ to three columns whose pairwise sums
+are the three nonzero vectors of $U$. Consider the bipartite
+support graph of $(a_{by})$ for $y\in Y\setminus B$. Some
+component containing a row has columns of two distinct nonzero
+remainders. Indeed $B$ is nonempty since $r(Y)\ge3$. If such a
+component had only zero remainders, its columns together with
+its basis elements would separate off at connectivity zero. If its
+only nonzero remainder were $u$, these elements would span the
+basis elements together with $u$, meeting the opposite span
+exactly in $\langle u\rangle$. Both ranks would be at least
+two, contradicting the completed stage $k=1$.
+
+Take a shortest path among all paths joining two columns of
+distinct nonzero remainders, say $u\ne v$. Its internal columns have
+zero remainder, since otherwise a shorter such path exists.
+Contract the basis elements off the path. As the path is
+chordless, its internal columns now sum consecutive pairs of
+path basis elements. Contracting these independent columns
+identifies all path basis elements, leaving a single
+direction $b$ independent of $\langle X\rangle$. The endpoint columns become $b+u,b+v$.
+Keep them and one column for $b$, deleting the rest of $Y$.
+
+Normalize the resulting TU representation on a basis of $X$
+followed by $b$. In the last row, the $X$ entries vanish and
+we can sign the three retained columns to have entry one.
+Replace these three columns by their cyclic differences and
+remove the last row. Modulo two this gives precisely the required
+marker set. Every maximal minor using one or two differences
+lifts up to sign to a maximal minor before replacement. Adjoin
+a common endpoint of the differences and undo the subtractions.
+A minor with no difference is a minor of the normalized matrix, and one with three differences is zero, since they sum to zero. The identity columns from $X$ show that all
+smaller minors have magnitude at most one as well.
+\end{proof}
+
+\subsection{The binary decomposition}
+
+\begin{lemma}[Binary decomposition]\label{lem:binarytree}
+Given $T$ as in \cref{thm:tree}, the three stages construct a tree
+with $O(N)$ nodes and element occurrences in polynomial time.
+Each piece has a TU representation and admits no further separation
+of the indicated kinds. Its binary kernel projects onto all
+assignments to any one marker set. The binary solutions agreeing
+on both copies of every marker set project exactly to the binary
+kernel of $T$.
+\end{lemma}
+\begin{proof}
+Use \cref{lem:cutsearch,lem:signedcut} at each separation. The
+extension and projection arguments in \cref{sec:factor} give
+the assertions about the kernels by induction. We must verify
+that a later separation cannot undo a completed stage.
+
+For $D\subseteq X$, the connectivity of $D$ in the $X$ piece
+agrees with its old connectivity, since
+\[
+ \langle D\rangle\cap(\langle X\setminus D\rangle+\langle Y\rangle)
+   =\langle D\rangle\cap(\langle X\setminus D\rangle+U).
+\]
+The rank opposite $D$ in the parent is at least as large as
+in the piece. Hence a separation cannot disconnect a connected
+piece: a cut of connectivity zero splits no circuit, so it keeps the new
+marker set intact and lifts to the parent. Likewise, suppose a
+piece has a cut of connectivity one with both ranks at least two.
+If the cut divides the new marked triangle, move its lone element
+to join the other two, as at the end of the proof of
+\cref{lem:cutsearch}. The receiving rank stays the same, and the
+other rank cannot drop, since the piece is connected. The cut then
+has the triangle on one side, so it lifts to a cut of connectivity
+one with both ranks at least two in the parent, contradicting the
+completed stage $k=1$.
+
+There are at most $N$ components. Within each positive stage
+$k$, the weight $r(E)-k$ is additive across separations and positive
+on both new pieces. The total rank of the pieces is at most $N$ after stage $0$ and grows
+by $k$ per separation, so it is $O(N)$ at the start of each stage.
+Thus each stage takes $O(N)$ separations and
+adds $O(N)$ column occurrences. Each search requires at most
+$O(N^6)$ submodular minimizations, and all other
+operations are polynomial in the dimensions of the input.
+\end{proof}

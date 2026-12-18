@@ -1,0 +1,280 @@
+\section{The splitting property and optimization without the label constraint}\label{sec:ports}
+
+This section defines the splitting property (\cref{gra:splitdef}),
+proves that it lets changes of tables be split and regrouped
+(\cref{gra:split,lem:pairing}), and solves the flow and potential
+problems without the label constraint (\cref{gra:uncolored}).
+\Cref{sec:assembly,sec:cographic,sec:graphic} use these results.
+
+In \cref{ex:table}, we can send two units by sending one along
+each route. Both changes have the same trace $(1,-1,0)$, but
+their labels differ. Their costs sum to $1+3=4$, the cost of
+sending both units together. We need a related inequality that
+also applies when we group the changes in different ways. The
+flow algorithm splits a change of flow into cycles and must regroup
+the changes at each table in the same way, cycle by cycle.
+
+\subsection{Splitting a change into unit transfers}
+
+A \emph{unit transfer} $e_i-e_k$ increases coordinate $i$ by one
+and decreases coordinate $k$ by one, for distinct $i,k\in\{1,2,3\}$.
+The corresponding change in a table entry is $(e_i-e_k,h)$,
+where $h$ is the change of label. We allow changes of the form
+$(0,h)$ as well, since the internal variables can change the
+label while preserving the trace.
+
+\statementspace
+\begin{definition}[Splitting property]\label{gra:splitdef}
+A table $C$ has the \emph{splitting property} if, for every two finite entries $(q,h)$ and $(q',h')$, there is a
+finite list of increments in $W\times G$, a \emph{splitting list}, summing to $(q'-q,h'-h)$, as follows.
+Their trace parts are zero or unit transfers conformal to $q'-q$.
+Partition this same list in any way into $n_b\ge1$ blocks, allowing
+empty blocks, and let $d_\nu$ be the sum in block $\nu$. We require
+\begin{equation}\label{gra:partition}
+  \sum_{\nu=1}^{n_b} C((q,h)+d_\nu)
+      \ \le\ C(q',h')+(n_b-1)C(q,h).
+\end{equation}
+In particular all the entries on the left are finite.
+\end{definition}
+
+Subtracting $n_bC(q,h)$ shows that the sum of the individual cost
+changes from $(q,h)$ is at most $C(q',h')-C(q,h)$. Since one list works
+for all partitions, we can choose the blocks later, for instance
+by collecting increments whose labels sum to zero. The lists
+serve only in the analysis of unknown optima.
+
+\statementspace[4]
+\begin{lemma}[Splitting and interpolation]\label{gra:split}
+Every TU-realizable table has the splitting property. For any table
+with this property and any two finite entries $(q,h),(q',h')$, the
+following hold.
+\begin{enumerate}[label=\textup{(\roman*)}]
+\item In any splitting list for these two entries, and in any list of
+      unit transfers conformal to $q'-q$ with sum $q'-q$, the multiset of
+      nonzero trace increments is determined by $q'-q$.
+            They are all of the form $e_i-e_k$ with the same $i$, or all with the same $k$.
+\item For every $q''\in W$ coordinatewise between $q$ and $q'$ there
+      exist $h_1,h_2\in G$ with $h_1+h_2=h+h'$ and
+      \begin{equation}\label{gra:exchange}
+        C(q'',h_1)+C(q+q'-q'',h_2)
+            \ \le\ C(q,h)+C(q',h').
+            \end{equation}
+\item Splitting persists under restriction of the trace to a coordinate box meeting $\Omega$,
+      translation of the trace in $W$, and addition of affine functions
+      of the trace to the cost and the label, respectively. Here an
+      affine label function is a homomorphism $W\to G$ plus a constant.
+\end{enumerate}
+\end{lemma}
+
+\begin{proof}
+For a TU realization choose minimizing lifts $(z,q),(z',q')$
+of $(q,h)$ and $(q',h')$. By \cref{lem:circuit} their difference
+is a conformal sum of circuits, counted with multiplicity.
+For each circuit $(v,t)$ record the increment $(t,\tilde\gamma^\top v)$.
+The condition on the kernel in \cref{def:realization}
+gives $t\in W$, and its entries belong to $\{0,\pm1\}$. Thus $t$
+is either zero or a unit transfer.
+
+For any partition, let $v_\nu$ denote the sum of the internal components
+in block $\nu$. Adding just the circuits in that block to $(z,q)$
+stays in the box by conformality and realizes $(q,h)+d_\nu$. Hence
+\[
+     C((q,h)+d_\nu)-C(q,h)\le \tilde c^\top v_\nu .
+\]
+Summing over the blocks gives \eqref{gra:partition} since
+$\sum_\nu v_\nu=z'-z$.
+
+Now assume only the splitting property. A nonzero vector of $W$
+has either just one positive coordinate or just one negative
+coordinate. If, for instance, $q'-q$ has a unique positive coordinate
+$i$, every nonzero trace increment is $e_i-e_k$ for some $k\ne i$.
+There must be exactly $q_k-q'_k$ such transfers for each $k$.
+This proves (i), with the other case obtained by reversing signs.
+
+To reach $q''$, take just $q_k-q''_k$ of these transfers for each
+$k\ne i$. The common coordinate then has the required value since
+the sum is zero. Use the same rule with signs reversed in the other
+case, or the empty selection if $q=q'$. Apply \eqref{gra:partition}
+to the selected increments and their complement. This proves (ii),
+including the sum of the labels.
+
+For (iii), all partial traces lie between the two original traces, proving the
+restriction claim. Under affine changes, translate the starting entry
+and apply the linear part of the change to each increment. The affine
+cost terms added on the two sides of \eqref{gra:partition} agree.
+\end{proof}
+
+\begin{definition}[Moves]\label{def:moves}
+In either problem of \cref{sec:bags}, with tables satisfying the
+splitting property, let $X$ and $X'$ be feasible assignments without the label
+constraint, with a finite entry at each table.
+Suppose the change from $X$ to $X'$ in arc values, potentials, and
+traces is a conformal sum of vectors with entries in $\{0,\pm1\}$
+that satisfy the homogeneous equations, including $q_1+q_2+q_3=0$ for
+each trace. Fix at each table a splitting list from its entry in $X$ to its entry in $X'$. By \cref{gra:split}(i), the summands' nonzero trace changes at the table are unit
+transfers with the same multiset as the splitting list's nonzero trace increments.
+Match the two bijectively by equal trace. Call each summand together with its matched
+increments a \emph{move}, and each increment of zero trace a move on
+its own; a move changes the label by the arc labels of its summand plus
+the labels of its increments.
+Equal summands or increments give distinct moves. Applying a set $\mathcal M$ of moves to $X$ adds the summands in $\mathcal M$ to the
+arc values and potentials and the increments in $\mathcal M$ to the table
+entries.
+\end{definition}
+
+\begin{lemma}[Pairing transfers with table increments]\label{lem:pairing}
+Let $X,X'$ and the moves be as in \cref{def:moves}.
+Then for every set $\mathcal M$ of moves, applying $\mathcal M$
+to $X$ and applying the other moves to $X$ give two assignments
+whose costs sum to at most $\operatorname{cost}(X)+\operatorname{cost}(X')$.
+In particular, if $X$ is optimal without the label constraint,
+applying any set of moves to $X$ costs at most $\operatorname{cost}(X')$.
+\end{lemma}
+\begin{proof}
+Applying $\mathcal M$ and its
+complement separately to $X$ gives two assignments, since conformality
+preserves the bounds and the two blocks at each table supply the
+required entries. Apply \eqref{gra:partition} at each table with the
+two blocks $\mathcal M$ and its complement; with linearity on the arcs, the two
+costs sum to at most $\operatorname{cost}(X)+\operatorname{cost}(X')$.
+If $X$ is optimal without the label constraint, the complement costs
+at least as much as $X$, so $\mathcal M$ costs at most $\operatorname{cost}(X')$.
+\end{proof}
+
+\subsection{Describing feasible and optimal traces by intervals}
+
+The interpolation in \eqref{gra:exchange} lets us describe
+all feasible traces by three intervals. Recall that $f(q)=\min_h C(q,h)$.
+
+\statementspace[4]
+\begin{lemma}[Trace boxes]\label{gra:hull}
+For a nonempty finite set $S\subset W$ put
+\[
+   \operatorname{box}_W(S)
+   =\{q\in W:\min_{u\in S}u_i\le q_i\le\max_{u\in S}u_i
+                    \text{ for }i=1,2,3\}.
+\]
+If $C$ satisfies the splitting property, then
+$\Omega=\operatorname{box}_W(\Omega)$ and each coordinate has
+width at most $|\Omega|-1$. For every affine function $\vartheta$,
+the minimizers of $f-\vartheta$ also fill their box in $W$.
+\end{lemma}
+
+\begin{proof}
+Both sets $S$ under consideration contain every trace lying
+coordinatewise between two members. For $\Omega$ this follows
+directly from \eqref{gra:exchange}. For minimizers, apply that
+inequality after subtracting $\vartheta$. Both outputs must
+then be minimizers. The width bound follows since partial sums
+in a splitting list between extremizers visit every intermediate
+integer in the given coordinate.
+
+Translate a point of the box to zero. We must show $0\in S$.
+We can find $x\in S$ with $x_1=0$ by following a splitting
+list between first-coordinate extremizers. All partial traces
+stay between these two, hence in $S$. If $x=0$ we are done. By symmetry we may
+assume $x_2>0>x_3$. Choose $a,b\in S$ with $a_2\le0\le b_3$.
+If zero lies between $x$ and either of them we are done.
+Otherwise $a_3<0<b_2$, so $a_1>0>b_1$ by the zero sums.
+Thus zero lies between $a$ and $b$.
+\end{proof}
+
+\subsection{Solving the two problems without the label constraint}
+
+\begin{lemma}[Optimization without a label constraint]\label{gra:uncolored}
+Consider either problem of \cref{sec:bags} with tables satisfying
+the splitting property. We allow additional integral intervals on
+the trace coordinates. In the potential problem we also allow integral
+bounds on the potentials.
+There is a deterministic strongly polynomial algorithm for
+either problem without the label constraint. In the feasible case it
+returns an optimal integral assignment, the optimal cost, and optimal
+dual multipliers $\pi$ of the linking equations of its LP
+relaxation: flow conservation, or the identification of the traces
+with triples of potential differences. At the traces of this
+assignment any choice of minimizing labels is optimal.
+
+\end{lemma}
+
+We first solve a linear relaxation. Its dual multipliers give
+intervals that contain every optimum, and a second LP recovers
+an integral assignment in these intervals.
+
+Restrict each table to its trace intervals and reject any empty domain; the restricted tables keep the splitting property by \cref{gra:split}\textup{(iii)}. Write
+$y\in P$ for the interval constraints on the flows or anchored
+potentials, including bounds on potential differences in the latter case.
+The remaining equations have the form
+\[
+                Dy+\sum_j D_jq_j=b,
+\]
+where $D=\partial$ and $D_j=\partial_j$ in the flow problem. In the
+potential problem these equations identify the traces with the
+triples of potential differences.
+
+For real $y\in P$, allow a probability distribution $\varrho_j$
+on each $\Omega_j$. In the linking equations replace $q_j$ by
+its mean $\bar q_j$ and minimize
+\[
+             c^\top y+\sum_j\sum_{q\in\Omega_j}\varrho_{j,q} f_j(q),
+\]
+where $c$ is indexed like $y$ and $c^\top y$ is the total arc cost, written as a linear function of the potentials in the potential problem. Choosing a reference
+trace $q_j^0$ and moving it to the right-hand side leaves only
+coefficients from the differences $q-q_j^0$ in the mean
+$\bar q_j=q_j^0+\sum_q\varrho_{j,q}(q-q_j^0)$.
+By \cref{gra:hull} each difference has magnitude at most
+$|\Omega_j|-1$ per coordinate. Thus \cref{lem:lp} applies,
+and the bounds on $y$ and the probability vectors ensure a
+finite optimum unless infeasibility is detected.
+
+\begin{stepclaim}[Intervals from the dual]\label{claim:dualintervals}
+Given an optimal primal-dual pair for this LP, we can tighten
+the intervals defining $P$ and those on the traces so that $y$ and the mean
+traces of the primal optimum satisfy the new bounds. For integral
+$y\in P$ and $q_j\in\Omega_j$ satisfying the linking equations,
+the cost $c^\top y+\sum_j f_j(q_j)$ equals the LP value exactly
+when the tightened intervals hold.
+\end{stepclaim}
+\begin{proof}
+Choose optimal dual multipliers, $\pi$ for the linking equations and others for the interval constraints defining $P$,
+with sign so that we add $\pi^\top(b-Dy-\sum_jD_j\bar q_j)$
+to the objective. The resulting minimization separates over $P$
+and the simplices, and strong duality makes its minimum the
+original LP value. Thus a feasible LP point is optimal exactly when
+\begin{equation}\label{gra:tilt}
+\begin{aligned}
+  y &\in \operatorname*{arg\,min}_{z\in P} (c^\top-\pi^\top D)z,\\
+  \operatorname{supp}\varrho_j &\subseteq
+              \Omega_j^*:=\operatorname*{arg\,min}_{q\in\Omega_j} \bigl(f_j(q)-\pi^\top D_jq\bigr)
+          \quad\text{for all }j .
+\end{aligned}
+\end{equation}
+By complementary slackness the first condition amounts to fixing
+every interval end, on a coordinate or on a potential difference,
+with nonzero multiplier; those multipliers are dual optimal for the minimization over $P$. For the second,
+\cref{gra:hull} gives $\Omega_j^*=\operatorname{box}_W(\Omega_j^*)$, so we
+retain just the coordinate intervals of these trace boxes.
+The means satisfy those intervals. For integral traces the
+intervals and the zero sums are equivalent to membership in
+$\Omega_j^*$, so taking the point masses at the chosen traces proves
+both directions of the claim.
+\end{proof}
+
+\begin{proof}[Proof of \cref{gra:uncolored}]
+Solve the relaxation, reporting infeasibility if it has no solution.
+Otherwise apply \cref{claim:dualintervals}. In the flow problem
+the resulting constraints describe a network flow. For each
+table, send the trace coordinates along arcs from the terminals
+to a new vertex of balance zero. In the potential problem substituting $q_j=Q_j(\phi)$ satisfies the
+zero-sum equations identically, leaving bounds on potentials
+and on their differences. Both matrices
+are TU since an incidence matrix and its transpose are TU, and
+repeating, negating, or inserting zero rows and imposing coordinate bounds preserve
+this property. 
+
+An optimal vertex of this bounded feasibility problem, obtained
+by \cref{lem:lp} with zero objective, is therefore integral. Its traces lie in $\Omega_j^*\subseteq\Omega_j$ by the zero-sum equations and the trace intervals. By \cref{claim:dualintervals} it attains the
+LP value, and the same claim now characterizes all integer optima.
+Choose any minimizing label at each trace. Both LPs have matrices of polynomial size, and the
+remaining operations are scans and comparisons on the given
+tables and polynomial-length LP solutions.
+\end{proof}

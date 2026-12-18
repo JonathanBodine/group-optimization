@@ -1,0 +1,94 @@
+\section{Model of computation and formal verification}\label{sec:verification}
+
+This appendix states the model of computation and lists in \cref{tab:lean} the formal statements of our results.
+
+\paragraph{Model of computation.}
+The formal statements use the model of computation of the companion
+paper \cite[Appendix~D]{Companion}, with division with remainder added. A value is a bit, a natural number used as an
+index, an exact rational register, a pair of values, or a finite
+vector of values. On rational registers the operations are addition,
+subtraction, multiplication, division by a nonzero register, and
+comparison. Division with remainder takes an integer register and a
+positive integer register and returns the quotient rounded down and
+the remainder. On indices the operations are addition, subtraction
+truncated at zero, multiplication, and comparison; on bits they are
+the Boolean operations. Finally one can form pairs, select either component of a pair, read the length
+of a vector, and read an entry by index. Programs combine operations by composition,
+branching, loops whose number of iterations is a computed index, and
+tabulation, which builds a vector of computed length by running one
+program on each index. \Cref{thm:column} is stated relative to a solver for \eqref{eq:ip}; each of its applications, in the proofs of \cref{cor:poly-columns,prop:rankone,thm:rankalphabet}, supplies that solver by an algorithm of this paper.
+
+A bit or a rational register occupies one word, an index $i$
+occupies $i+1$ words, a pair occupies the words of its entries plus
+one, and a vector occupies the words of its entries plus its length
+plus one. An operation costs the square of one plus the number of
+words it reads and writes. A loop or a tabulation costs the sum of the
+costs of its body runs plus the square of one plus its number of
+iterations. Combining two runs costs the sum of their costs plus one. So arithmetic on a register,
+including division with remainder, costs the same for every bit
+length. The size of a rational in lowest terms with positive
+denominator is one plus the binary lengths of the absolute value of
+its numerator and of its denominator. An algorithm is strongly
+polynomial if its cost is bounded by a polynomial in the input
+dimensions, counting the entries of explicit tables, and every
+register it holds has size polynomial in these dimensions and the
+largest size of an input register.
+
+\paragraph{Formal statements.}
+\Cref{tab:lean} lists, for each theorem, proposition, and corollary, the Lean~4 declaration that states it and the file
+containing the statement. The declarations are
+in the namespace
+\[
+  \texttt{GroupOptimization.GroupConstrainedIP},
+\]
+and the files are in the folder
+\texttt{lean/Challenges/GroupConstrainedIP/} of \url{https://github.com/JonathanBodine/group-optimization}. The file \texttt{STATEMENTS.md} in this folder gives the Lean declaration of every numbered statement of this paper, and the lemmas and claims are stated in its subfolder \texttt{Lemmas/}. All of these statements are verified in Lean.
+
+\begin{table}[h]
+\caption{Formalized results and their Lean statements.}\label{tab:lean}
+\smallskip
+
+\centering\footnotesize
+\begin{tabular}{@{}l@{\hspace{1.5em}}l@{\hspace{1em}}l@{}}
+\toprule
+Result & Declaration & Statement file\\
+\midrule
+\multicolumn{3}{@{}l}{\emph{Theorems}}\\
+\ref{thm:tu} & \texttt{tuOptimization} & \texttt{TotalUnimodularity.lean}\\
+\ref{thm:subgroup} & \texttt{confiningPackingGains} & \texttt{ConfiningPackingGains.lean}\\
+\ref{thm:strict} & \texttt{strictModularity} & \texttt{StrictModularity.lean}\\
+\ref{thm:regular} & \texttt{regularRows} & \texttt{RegularRows.lean}\\
+\ref{thm:regform} & \texttt{boundedRankError} & \texttt{BoundedRankError.lean}\\
+\ref{thm:dilation} & \texttt{dilation} & \texttt{Dilation.lean}\\
+\ref{thm:tree} & \texttt{signedDecomposition} & \texttt{SignedDecomposition.lean}\\
+\ref{thm:cographic} & \texttt{optimizationOverPotentials} & \texttt{OptimizationOverPotentials.lean}\\
+\ref{wall:cut} & \texttt{linkagesWithCycles} & \texttt{LinkagesWithCycles.lean}\\
+\ref{wall:sets} & \texttt{cycleOfWellLinkedSets} & \texttt{CycleOfWellLinkedSets.lean}\\
+\ref{gra:toll} & \texttt{vertexLengths} & \texttt{VertexLengths.lean}\\
+\ref{thm:graphic} & \texttt{optimizationOverFlows} & \texttt{OptimizationOverFlows.lean}\\
+\ref{thm:prefix} & \texttt{orderedEquations} & \texttt{OrderedEquations.lean}\\
+\ref{thm:near} & \texttt{regularityWithUnitRows} & \texttt{RegularityWithUnitRows.lean}\\
+\ref{thm:column} & \texttt{adjoiningColumn} & \texttt{AdjoiningColumn.lean}\\
+\ref{thm:alphabet} & \texttt{allMinorsRestriction} & \texttt{AllMinorsRestriction.lean}\\
+\ref{thm:rankalphabet} & \texttt{rankOrderMinorsRestriction} & \texttt{RankOrderMinorsRestriction.lean}\\
+\addlinespace
+\multicolumn{3}{@{}l}{\emph{Propositions}}\\
+\ref{cor:poly-columns} & \texttt{deletedColumns} & \texttt{DeletedColumns.lean}\\
+\ref{prop:rankone} & \texttt{rankOneChange} & \texttt{RankOneChange.lean}\\
+\ref{prop:recognize} & \texttt{testingRankOrderPromises} & \texttt{TestingRankOrderPromises.lean}\\
+\addlinespace
+\multicolumn{3}{@{}l}{\emph{Corollaries}}\\
+\ref{cor:activity} & \texttt{constraintsBoundedOnCircuits} & \texttt{ConstraintsBoundedOnCircuits.lean}\\
+\ref{cor:deletions} & \texttt{deletions} & \texttt{Deletions.lean}\\
+\ref{cor:center} & \texttt{boundedDisplacements} & \texttt{BoundedDisplacements.lean}\\
+\ref{cor:ineq} & \texttt{inequalitiesAndCoordinateBounds} & \texttt{InequalitiesAndCoordinateBounds.lean}\\
+\ref{cor:gra:flows} & \texttt{flowsCyclePackingsAndMatchings} & \texttt{FlowsCyclePackingsAndMatchings.lean}\\
+\ref{cor:readings} & \texttt{constraintsBoundedOnCircuitDirections} & \texttt{ConstraintsBoundedOnCircuitDirections.lean}\\
+\ref{cor:alphabetbox} & \texttt{equationsWithVariableBounds} & \texttt{EquationsWithVariableBounds.lean}\\
+\ref{cor:tutest} & \texttt{testingTotalUnimodularity} & \texttt{TestingTotalUnimodularity.lean}\\
+\ref{cor:finite} & \texttt{finiteIntervals} & \texttt{FiniteIntervals.lean}\\
+\bottomrule
+\end{tabular}
+\end{table}
+
+\FloatBarrier

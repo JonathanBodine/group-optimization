@@ -1,0 +1,12 @@
+{
+  "challenge_module": "Challenges.CongruencySubmodular.Lemmas.MinimizationOverRestriction",
+  "solution_module": "GroupOptimization.CongruencySubmodular.Lemmas.MinimizationOverRestriction",
+  "theorem_names": [
+    "GroupOptimization.CongruencySubmodular.minimizationOverRestriction"
+  ],
+  "permitted_axioms": [
+    "propext",
+    "Quot.sound",
+    "Classical.choice"
+  ]
+}

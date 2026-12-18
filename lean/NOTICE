@@ -1,0 +1,37 @@
+Group optimization in Lean
+==========================
+
+Formalization accompanying work by Jonathan Bodine and Phillip Kerger.
+Distributed under the Apache License, Version 2.0.
+The license text is in LICENSE.
+
+This distribution includes portions of the following Apache-2.0 projects.
+SOURCES.md gives the exact revisions, original paths and modifications.
+Copyright and author notices in the original files are retained.
+
+OpenAI math, including the proof of strongly polynomial linear programming
+  https://github.com/openai/math
+
+Hex libraries from the Lean community
+  Copyright (c) 2026 Lean FRO, LLC and individual contributors.
+  https://github.com/leanprover/hex-arith
+  https://github.com/leanprover/hex-bareiss
+  https://github.com/leanprover/hex-bareiss-mathlib
+  https://github.com/leanprover/hex-basic
+  https://github.com/leanprover/hex-determinant
+  https://github.com/leanprover/hex-determinant-mathlib
+  https://github.com/leanprover/hex-gram-schmidt
+  https://github.com/leanprover/hex-gram-schmidt-mathlib
+  https://github.com/leanprover/hex-lll
+  https://github.com/leanprover/hex-lll-theory
+  https://github.com/leanprover/hex-matrix
+  https://github.com/leanprover/hex-matrix-mathlib
+  https://github.com/leanprover/hex-row-reduce
+  https://github.com/leanprover/hex-row-reduce-mathlib
+
+CSLib Frontier contributors
+  https://github.com/cslib-community/cslib-frontier
+
+Kneser's addition theorem and the multiplicative stabilizer
+  Copyright (c) 2023 Mantas Bakšys, Yaël Dillies. All rights reserved.
+  https://github.com/YaelDillies/misc-yd

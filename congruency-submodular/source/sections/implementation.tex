@@ -1,0 +1,136 @@
+\section{Model of computation and minimization over $\pin{P}{Q}$}\label{sec:implementation}
+
+We implement the minimization oracle of \cref{sec:oracle} with a
+value oracle and an explicit ring family, in the following model of computation.
+
+A value is a bit, a natural number used as an index, an exact
+rational register, a pair of values, or a finite vector of values.
+The operations are addition, subtraction, multiplication, division by
+a nonzero register, and comparison on rational registers; addition,
+subtraction truncated at zero, multiplication, and comparison on
+indices; the Boolean operations on bits; and forming pairs, selecting
+either component of a pair, reading the length of a vector, and reading
+an entry by index. Programs
+combine operations by composition, branching, loops whose number of
+iterations is a computed index, and tabulation, which builds a vector
+of computed length by running one program on each index. A query takes the incidence vector
+of a member of $\cL$ and returns its value in one rational register. An element of the fixed group $G$ is an index below $m$, and sums in $G$ are read from a fixed addition table.
+
+A bit or a rational register occupies one word, an index $i$
+occupies $i+1$ words, a pair occupies the words of its entries plus
+one, and a vector occupies the words of its entries plus its length
+plus one. An operation or a query costs the square of one plus the
+number of words it reads and writes. A loop or a tabulation costs the
+sum of the costs of its body runs plus the square of one plus its number of iterations.
+Combining two runs costs the sum of their costs plus one. The
+size of a rational in lowest terms with positive denominator is one
+plus the binary lengths of the absolute value of its numerator and of
+its denominator. An algorithm is strongly polynomial
+if its cost is bounded by a polynomial in the number of input
+entries and every register it holds has size polynomial in that
+number and the largest size of an input register or oracle answer.
+
+Only the reduction of integer input data into $G$ (as in
+\cref{cor:weighted}) uses one further operation: division with
+remainder of an integer $\xi$ by an integer $q>0$, returning
+$\lfloor \xi/q\rfloor$ and $\xi-q\lfloor \xi/q\rfloor$, charged like the
+other operations. For fixed moduli, the tuple of remainders of the coefficients $\xi_{1v},\dots,\xi_{kv}$ of an element $v$ is turned into the index of an element of $G$ by comparing it with the fixed list of residue tuples of the elements of $G$.
+
+\paragraph{Explicit descriptions.}
+On a nonempty ground set, the empty family is described by requiring and excluding the same element. Every nonempty ring family $\cL$ has an explicit description as in
+\cref{sec:intro}. Let $X_0$ be its least member and $\operatorname{cl}(v)$ the
+least member containing $v$, when one exists. Every member $X$ is the
+union of $X_0$ and the sets $\operatorname{cl}(v)$ for $v\in X$. So we can require $X_0$,
+exclude elements that never occur, and let each other element $v$ imply
+$\operatorname{cl}(v)$. Conversely, a set $X$ with these properties contains $\operatorname{cl}(v)$ for
+every $v\in X$, so $X=X_0\cup\bigcup_{v\in X}\operatorname{cl}(v)$ is a union of members
+and lies in $\cL$.
+
+\begin{lemma}[Minimization over $\pin{P}{Q}$]\label{lem:implementation}
+Under the assumptions of \cref{thm:main}, for any sets $P,Q\subseteq V$ of required and excluded elements
+one can return a minimizer of $f$ over
+$\pin{P}{Q}$ and its value, or report that $\pin{P}{Q}$ is empty, in strongly polynomial
+time, querying $f$ only on members of $\pin{P}{Q}$.
+\end{lemma}
+\begin{proof}
+Close $P$ and the required elements under the
+implications. If the closure meets $Q$ or an excluded element,
+the family is empty. Otherwise the closure is the least member $X_0$ of $\pin{P}{Q}$, and from now on $X_0$ and $\operatorname{cl}(v)$ are taken in $\pin{P}{Q}$.
+Closing $X_0\cup\{v\}$ for each $v$ gives the least members
+containing individual elements, or establishes that none exists.
+This takes at most $n+1$ graph searches, where $n=|V|$.
+
+The closures supply the input to Schrijver's strongly polynomial
+algorithm on ring families
+\cite[Sections~3--6, especially (23)--(27)]{Schrijver}.
+This algorithm queries $f$
+only on members of $\pin{P}{Q}$.
+
+Schrijver bounds the number of arithmetic operations and oracle calls. To account for register sizes as well, we show that every number stored by the algorithm has bit length polynomial in $n$ and the largest answer length. Following~\cite[Section~6]{Schrijver},
+replace each member $X$ by $X\setminus X_0$, drop the elements that
+lie in no member, and merge
+elements with the same least member into atoms. The members then
+correspond to the downsets of the partial order on the atoms in which $u$ lies below $v$ if every member containing $v$ contains $u$, and we
+identify each member with its downset. For a downset $X$ of atoms we
+write $f_0(X)=f(X_0\cup X)$, reading $X$ as the union of its atoms.
+
+For an atom $u$ let $N_u$ be the largest member avoiding $u$, and put
+$\tilde c(u)=\max\{0,f_0(N_u)-f_0(N_u\cup\{u\})\}$, extended additively
+to sets of atoms. For a set $X$ of atoms let $\operatorname{cl}(X)$ be the least
+member containing it. Schrijver \cite[(23), (26), and the end of Section~6]{Schrijver}
+minimizes
+\[
+  \tilde f(X)=f_0(\operatorname{cl}(X))-f_0(\emptyset)+\tilde c(\operatorname{cl}(X)\setminus X)
+\]
+over all sets $X$ of atoms, so that $\tilde f(\emptyset)=0$. This
+function is submodular \cite[(24)--(27)]{Schrijver}. If $X$ minimizes $\tilde f$, then $\operatorname{cl}(X)$ minimizes $f_0$ over the members, since $\tilde f(X)\ge f_0(\operatorname{cl}(X))-f_0(\emptyset)$ with equality on members. We return $X_0\cup\operatorname{cl}(X)$ and obtain its value with one query of $f$.
+
+A greedy
+vector lists, for each atom, the increment of $\tilde f$ when that
+atom is added along a linear order of all atoms. The algorithm starts from one greedy vector of weight $1$ and maintains the current point as a convex combination $\omega=\sum_i\alpha_i\omega_i$ of greedy vectors. Thus $\omega$ and
+the $\omega_i$ are indexed by atoms; we write $\omega(v)$ for the
+entry of $\omega$ at atom $v$. Each value of $\tilde f$ is a
+difference of two oracle answers plus at most $n$ values of $\tilde c$.
+Each value of $\tilde c$ is zero or a difference of two oracle answers,
+since every atom strictly below $u$ lies in $N_u$, so $N_u\cup\{u\}$ is a member.
+Hence the entries of greedy vectors have polynomial bit length.
+
+An iteration has three steps.
+\begin{enumerate}[label=\textup{(\arabic*)}]
+\item Choose atoms $u,v$ with $\omega(v)<0$ and a term, say
+$\omega_1$, as in~\cite[Section~4]{Schrijver}. The construction in~\cite[Section~3, proof of~(12)]{Schrijver} writes $\omega_1+\gamma(\ind_{\{v\}}-\ind_{\{u\}})$, for some $\gamma\ge0$, as a convex combination of greedy vectors of modified orders. If a diagonal entry of its triangular linear system is zero, then $\gamma=0$ and one such vector suffices; otherwise the system is solved.
+\item Move from $\omega$ toward
+$\omega+\alpha_1\gamma(\ind_{\{v\}}-\ind_{\{u\}})$, stopping
+early if coordinate $v$ reaches zero \cite[Section~4]{Schrijver}.
+The new point is a convex combination of the $\omega_i$ and the new
+greedy vectors. If the move stopped early, the new greedy vectors receive total weight
+$-\omega(v)/\gamma$ and $\omega_1$ keeps the rest of $\alpha_1$;
+otherwise $\omega_1$ is dropped. If $\gamma=0$, the point does not
+move and $\omega_1$ is replaced by the new combination.
+\item Remove terms one at a time along affine dependences of the
+greedy vectors, each time subtracting the multiple of a dependence
+that keeps all weights nonnegative and makes one of them zero.
+\end{enumerate}
+
+From the greedy vectors alone, exact Gaussian elimination finds the affine dependences and, when no diagonal entry is zero, solves the triangular system, which gives $\gamma$. The intermediate entries of the elimination are ratios of
+minors; after clearing denominators, Hadamard's inequality bounds their
+bit lengths polynomially. Fix the choices in step (1), the outcome of the test
+in step (2), and the term removed at each step of (3). Then steps
+(1) and (2) and each removal in step (3) map the current weights
+linearly to the new ones. Indeed $\omega(v)=\sum_i\alpha_i\omega_i(v)$
+is linear in the current weights, and each multiple in step (3) is the removed term's weight divided by its coefficient in the dependence. The
+coefficients of this map have polynomial bit length independently of
+the old weights. A common denominator of the weights can grow by a
+factor of at most the product of the denominators of these coefficients at
+each such step.
+
+Step (3) leaves between one and $n+1$ affinely independent greedy vectors,
+and step (1) adds at most $n$ greedy vectors. Hence each iteration has at most $2n$ removals. Schrijver's algorithm makes at most $n^6$ iterations \cite[Section~5]{Schrijver}. Together these bound the bit length of the common denominator
+polynomially, and the numerators satisfy the same bound since
+$0\le\alpha_i\le1$. The algorithm performs polynomially many
+arithmetic operations and comparisons in $n$, each on numbers of polynomial
+bit length. The $n+1$ graph searches above also take polynomially many
+steps in $|V|+|E|$. Since indices and vector lengths are polynomial in
+$|V|+|E|$, each operation reads and writes polynomially many words,
+and the whole procedure has polynomial cost in the model above.
+\end{proof}

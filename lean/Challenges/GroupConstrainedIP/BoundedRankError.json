@@ -1,0 +1,12 @@
+{
+  "challenge_module": "Challenges.GroupConstrainedIP.BoundedRankError",
+  "solution_module": "GroupOptimization.GroupConstrainedIP.BoundedRankError",
+  "theorem_names": [
+    "GroupOptimization.GroupConstrainedIP.boundedRankError"
+  ],
+  "permitted_axioms": [
+    "propext",
+    "Quot.sound",
+    "Classical.choice"
+  ]
+}

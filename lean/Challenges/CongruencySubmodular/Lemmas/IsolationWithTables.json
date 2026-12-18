@@ -1,0 +1,12 @@
+{
+  "challenge_module": "Challenges.CongruencySubmodular.Lemmas.IsolationWithTables",
+  "solution_module": "GroupOptimization.CongruencySubmodular.Lemmas.IsolationWithTables",
+  "theorem_names": [
+    "GroupOptimization.CongruencySubmodular.isolationWithTables"
+  ],
+  "permitted_axioms": [
+    "propext",
+    "Quot.sound",
+    "Classical.choice"
+  ]
+}

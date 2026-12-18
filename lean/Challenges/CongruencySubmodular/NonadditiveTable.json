@@ -1,0 +1,12 @@
+{
+  "challenge_module": "Challenges.CongruencySubmodular.NonadditiveTable",
+  "solution_module": "GroupOptimization.CongruencySubmodular.NonadditiveTable",
+  "theorem_names": [
+    "GroupOptimization.CongruencySubmodular.nonadditiveTable"
+  ],
+  "permitted_axioms": [
+    "propext",
+    "Quot.sound",
+    "Classical.choice"
+  ]
+}

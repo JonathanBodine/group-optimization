@@ -1,0 +1,78 @@
+\section{Regularity with unit rows after deletions of bounded rank}\label{sec:near}
+
+This section proves \cref{thm:near} and \cref{cor:deletions}, which \cref{sec:affine} extends.
+
+\statementspace
+\begin{theorem}[Regularity with unit rows after deletions of bounded rank]\label{thm:near}
+Fix integers $\Delta\ge1$ and $h,k\ge0$ and a finite abelian group
+$G$. Let $A\in\Z^{p\times n}$ have all square minors of magnitude
+at most $\Delta$, let $c\in\Q^n$, $\gamma\in G^n$, $r\in G$, and let
+$\ell\le x\le u$ and $\ell'\le Ax\le u'$ be integral intervals with
+infinite ends allowed. Suppose there are column indices $J$ and row
+indices $R$, with complements $\bar J$ and $\bar R$, such that $\operatorname{rank} A_{\cdot,J}\le h$,
+$\operatorname{rank} A_{R,\bar J}\le k$, and the matrix
+\begin{equation}\label{eq:near}
+                                                  \binom{I_{\bar J}}{A_{\bar R,\bar J}},
+\end{equation}
+with $I_{\bar J}$ the identity on the columns $\bar J$,
+has a regular row matroid, as it does if $A_{\bar R,\bar J}$ is TU.
+Then
+\[
+ \min\{c^\top x:\ \ell\le x\le u,\ \ell'\le Ax\le u',\
+        x\in\Z^n,\ \gamma^\top x=r\}
+\]
+has a deterministic strongly polynomial algorithm with the outputs
+of \cref{thm:tu}. The sets $J,R$ need not be given.
+\end{theorem}
+
+\Cref{cor:deletions} follows by taking each rank bound equal
+to the bound on the number of deletions and using the intervals
+$(-\infty,b_i]$ on the rows of $A$.
+
+\paragraph{Sketch of the proof.}
+We apply the argument of \cref{sec:regular} to $\binom IA$, which
+carries the bounds on $x$ as unit rows; the deleted columns get
+their own identity block. We first find
+the deleted rows and columns (\cref{clm:findnear}). A TU matrix $T_0$
+then agrees with $\binom IA$ up to an error of bounded rank. We enumerate the values of a row basis of the error on a box given by
+proximity, as in \cref{sec:regular}; they determine the error's product with $x$.
+
+\begin{stepclaim}[Recognition]\label{clm:findnear}
+Under the hypotheses of \cref{thm:near} we can find $J,R$
+satisfying the rank bounds and the regularity condition
+\eqref{eq:near} in strongly polynomial time.
+\end{stepclaim}
+
+We try each possible basis of the deleted columns, including
+in $J$ every column it spans. We then repeat the procedure for
+the deleted rows restricted to the remaining columns.
+The unit rows in \eqref{eq:near} ensure that this enlargement
+preserves regularity, as proved in \cref{app:recognition}.
+
+\begin{proof}[Proof of \cref{thm:near}]
+Find $J,R$ as above and take $M=\binom{I_n}{A}$ with basis $I_n$.
+By unit expansion its maximal minors are bounded by $\Delta$, so $\mu(\operatorname{col}M)\le\Delta$.
+With the given cost and labels on $x$ and zero on $Ax$, apply \cref{cor:finite}
+to $\operatorname{col}M=\{(x,Ax)\}$, stopping if it reports infeasibility, to obtain a box of polynomial width on $x$.
+
+On $\bar J$ keep the matrix that \cref{thm:regform} gives for
+\eqref{eq:near} with the identity basis; by \cref{clm:blocks} it
+consists of disjoint rectangular blocks, each identity row kept with
+its column. On $J$ keep just its own identity block. Set everything
+else to zero. These blocks have disjoint rows and columns, so the
+result $T_0$ is TU, contains the entire identity, and has the block
+form that \cref{lem:native} requires. In $M-T_0$
+the part on $J$ has rank at most $h$, the part on $R,\bar J$
+has rank at most $k$, and the remainder has rank at most
+$\Delta-1$ by \cref{thm:regform} and unit expansion.
+
+Put $E=M-T_0$. \Cref{lem:native} gives $\norm{Ev}_\infty\le\Delta+1$
+for every circuit direction $v$ of $T_0$. The entries of $E$ are entries of $A$ or zero, so they have
+magnitude at most $\Delta$. Since also $\operatorname{rank}E\le
+h+k+\Delta-1$, a row basis $E'$ of $E$ chosen among its rows has at most $h+k+\Delta-1$ rows. Enumerate the values $\tau$ of $E'x$
+on the box. For each $\tau$ the vector $Ex$ is determined; skip $\tau$ if this vector is not integral. Intersect the variable intervals with the box, shift the
+intervals on $Mx$ by $-Ex$, and solve for $T_0x$ under the working
+objective with $E'x=\tau$, $x\in\Z^n$, and $\gamma^\top x=r$ by
+\cref{cor:readings}. Return the best successful trial together with the $x$-part of any saved improving
+direction, or report infeasibility if all trials fail.
+\end{proof}

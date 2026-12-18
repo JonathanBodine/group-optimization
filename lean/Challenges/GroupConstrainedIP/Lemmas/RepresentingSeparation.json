@@ -1,0 +1,12 @@
+{
+  "challenge_module": "Challenges.GroupConstrainedIP.Lemmas.BinaryTreeConstruction",
+  "solution_module": "GroupOptimization.GroupConstrainedIP.Lemmas.BinaryTreeConstruction",
+  "theorem_names": [
+    "GroupOptimization.GroupConstrainedIP.representingSeparation"
+  ],
+  "permitted_axioms": [
+    "propext",
+    "Quot.sound",
+    "Classical.choice"
+  ]
+}

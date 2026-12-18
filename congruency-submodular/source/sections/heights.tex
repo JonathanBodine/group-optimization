@@ -1,0 +1,47 @@
+\section{Integer potentials (proof of Proposition~\ref*{prop:heights})}\label{sec:heights}
+
+Recall that potentials vanish at the fixed vertex $o$. For $X\in\cL$ let $\ind_X$ be
+its incidence vector. The \emph{layer} $\ind^o_X$ of $X$ is $\ind_X$, with cost $f(X)$, if $o\notin X$,
+and $\ind_X-\ind_V$, with cost $f(X)-f(V)$, if $o\in X$.
+
+\statementspace[6]
+N\"agele, Santiago, and Zenklusen~\cite[Section~4.2]{NSZtu} use uncrossing to obtain a chain of cuts for transposed network matrices. Here we uncross the sets along a walk in $G$ to obtain the level sets of a potential, using submodularity to bound its cost.
+
+\begin{lemma}[Walks and potentials]\label{lem:range}
+In the setting of \cref{prop:heights}, for each $X\in\cL$ and every $a\in G$ allow a step from $a$ to
+$a+\sum_v(\ind^o_X)_v\lambda_v$ at the cost of the layer $\ind^o_X$.
+For any feasible $\varphi$, the level sets $X_j(\varphi)$ with $\min_v\varphi_v<j\le\max_v\varphi_v$ give a walk from $0$ to $r$ of
+cost $\widehat f(\varphi)$. Conversely, the sum $\varphi$ of the layers
+of any walk from $0$ to $r$ is feasible and $\widehat f(\varphi)$ is at most the
+cost of the walk.
+\end{lemma}
+\begin{proof}
+Since $\varphi_o=0$, the vertex $o$ lies in $X_j(\varphi)$ exactly when $j\le0$. So the layers of the level sets $X_j(\varphi)$ with $\min_v\varphi_v<j\le\max_v\varphi_v$ sum to $\varphi$, their steps sum to $\sum_v\varphi_v\lambda_v=r$, and by \eqref{eq:extension} their costs sum to $\widehat f(\varphi)$.
+For the converse, the sum $\varphi$ of the layers of a walk from $0$ to $r$ is feasible, since each layer vanishes at $o$ and satisfies the implications, and the steps sum to $r$. Replace any two incomparable sets by their union
+and intersection. This preserves the sum of the layers and
+does not increase their total cost by submodularity, since
+the correction at $o$ is modular. Repeating this ends in a nested list, since the sum of the squared sizes strictly increases at each step. After
+discarding $\emptyset,V$, both of cost and layer zero, the sum
+$\varphi$ of the layers is, at each $v$, the number of entries of the list
+containing $v$ minus the number containing $o$.
+Thus, if $\iota$ entries contain $o$, the $i$th largest is
+$X_{i-\iota}(\varphi)$. If the list is empty, then $\varphi=0$. Otherwise its largest set is not $V$ and its smallest is not empty, so $\min_v\varphi_v=-\iota$ and $\max_v\varphi_v$ is the number of entries minus $\iota$. Hence the list consists of the level sets $X_j(\varphi)$
+with $\min_v\varphi_v<j\le\max_v\varphi_v$, one for each such $j$ (equal sets may repeat). Its total
+cost is therefore exactly $\widehat f(\varphi)$.
+\end{proof}
+
+\begin{proof}[Proof of \cref{prop:heights}]
+Let $\lambda'$ be $\lambda$ with $\lambda_o$ replaced by $\lambda_o-\lambda(V)$.
+The layer of $X\in\cL$ has label $\lambda'(X)$ and cost $f(X)-f(V)\ind_{o\in X}$, submodular on $\cL$. After one query
+of $f(V)$, one use of \cref{thm:main} gives a cheapest layer of each attainable label; the walks use only these.
+
+Starting from $0$, in round $i=1,\ldots,m-1$ use the preceding
+round to compute cheapest walks of at most $i$ steps, storing
+predecessors. Deleting cycles from a walk leaves a walk of at most $m-1$ steps between the same elements. If $r$ is unreachable, no feasible potential exists by \cref{lem:range}, and we report infeasibility.
+
+Otherwise, if some layer has negative cost, append its step repeatedly in blocks of $m$ to a walk reaching $r$. Each block returns to $r$ and decreases the cost by a fixed amount, so the problem is unbounded by \cref{lem:range}.
+
+In the remaining case cycles have nonnegative cost, so by \cref{lem:range} the sum $\varphi$ of the layers of a
+cheapest walk of at most $m-1$ steps is an optimal potential. Each layer takes values in $\{0,1\}$ or in $\{-1,0\}$, so $\max_v\varphi_v-\min_v\varphi_v\le m-1$. All stored walk costs use at most
+$m-1$ terms and no further oracle queries are needed.
+\end{proof}

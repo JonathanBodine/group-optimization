@@ -1,0 +1,12 @@
+{
+  "challenge_module": "Challenges.GroupConstrainedIP.Lemmas.Dilations",
+  "solution_module": "GroupOptimization.GroupConstrainedIP.Lemmas.Dilations",
+  "theorem_names": [
+    "GroupOptimization.GroupConstrainedIP.numberOfCircuits"
+  ],
+  "permitted_axioms": [
+    "propext",
+    "Quot.sound",
+    "Classical.choice"
+  ]
+}

@@ -1,0 +1,12 @@
+{
+  "challenge_module": "Challenges.GroupConstrainedIP.RegularityWithUnitRows",
+  "solution_module": "GroupOptimization.GroupConstrainedIP.RegularityWithUnitRows",
+  "theorem_names": [
+    "GroupOptimization.GroupConstrainedIP.regularityWithUnitRows"
+  ],
+  "permitted_axioms": [
+    "propext",
+    "Quot.sound",
+    "Classical.choice"
+  ]
+}

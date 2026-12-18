@@ -1,0 +1,12 @@
+{
+  "challenge_module": "Challenges.CongruencySubmodular.Minimization",
+  "solution_module": "GroupOptimization.CongruencySubmodular.Minimization",
+  "theorem_names": [
+    "GroupOptimization.CongruencySubmodular.minimization"
+  ],
+  "permitted_axioms": [
+    "propext",
+    "Quot.sound",
+    "Classical.choice"
+  ]
+}

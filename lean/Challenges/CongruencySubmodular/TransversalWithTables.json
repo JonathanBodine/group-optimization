@@ -1,0 +1,12 @@
+{
+  "challenge_module": "Challenges.CongruencySubmodular.TransversalWithTables",
+  "solution_module": "GroupOptimization.CongruencySubmodular.TransversalWithTables",
+  "theorem_names": [
+    "GroupOptimization.CongruencySubmodular.transversalWithTables"
+  ],
+  "permitted_axioms": [
+    "propext",
+    "Quot.sound",
+    "Classical.choice"
+  ]
+}

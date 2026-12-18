@@ -1,0 +1,89 @@
+\section{A lower bound on the depth of enumeration}\label{sec:depth}
+
+The bound $m-1$ on the depth, which suffices for prime powers, fails
+for modulus six (\cref{prop:six}), even for undirected cuts
+(\cref{prop:sixcut}).
+
+\subsection{A lower bound from the Witt design}
+
+\begin{proposition}[Lower bound from the Witt design]\label{prop:six}
+There is an integer-valued supermodular function on $2^{[23]}$ vanishing at
+$\emptyset$ and strictly negative at every nonempty set of size divisible
+by six. Its positive sets have transversal number six. In particular,
+the enumeration $\En(5)$ of \cref{sec:oracle} can fail to list an
+optimum for a single cardinality congruence modulo six.
+\end{proposition}
+\begin{proof}
+Start with the Witt design $S(5,8,24)$ \cite{Witt}. Its blocks
+are eight-element sets on $24$ points, and each five-set lies in
+exactly one block. Gow and McGuire~\cite[Lemma~23]{GowMcGuire}
+give a construction of this design. Delete one point from the ground set and from
+each block containing it. This gives blocks $\mathcal B$ of
+sizes $7$ and $8$ on $V=[23]$, still covering every five-set
+exactly once. Put $\bar B=V\setminus B$ and define
+\[
+              F(X)=-|X|+17\sum_{B\in\mathcal B}\ind_{\bar B\subseteq X}.
+\]
+This function is supermodular since containment indicators are.
+Since $|\bar B|$ is $15$ or $16$, the sum vanishes on sets of
+size $6$ or $12$. For a set of size $18$ exactly one summand
+is nonzero, since the complement of that set lies in a unique
+block, so $F(X)=-1$. Hence $F(X)<0$ for every
+nonempty $X$ of size divisible by six.
+
+Each $\bar B$ is positive, since $F(\bar B)\ge17-|\bar B|\ge1$,
+and every positive set contains some $\bar B$, since $F(X)=-|X|\le0$
+otherwise. Every five-set is disjoint from some positive $\bar B$, so five
+elements do not meet all positive sets. Extending
+a five-set by one element outside its unique block gives a
+six-set contained in no block, so it meets every $\bar B$ and hence
+every positive set.
+
+The unique minimizer of $-F$ among sets whose size is divisible by
+six is the empty set.
+A candidate of the enumeration equal to $\emptyset$ is the least minimizer
+on some $\pin{P}{Q}$ with $P=\emptyset$ and $|Q|\le5$. But five or fewer
+exclusions leave some $\bar B$ with $-F(\bar B)<0$, so the
+minimum of $-F$ without the congruence is not attained at $\emptyset$.
+\end{proof}
+
+\subsection{Realization by an undirected cut}
+
+\begin{proposition}[Lower bound for undirected cuts]\label{prop:sixcut}
+There is an undirected $s$--$t$ cut instance on $4579$ vertices with
+nonnegative integer capacities for which $\En(5)$ fails to find a
+minimum cut with source side of size one modulo six.
+\end{proposition}
+\begin{proof}
+Give each of the $23$ original vertices of \cref{prop:six} weight $-1$, and add distinct terminals $s,t$ of weight zero, with $s$ required and $t$ excluded. We maximize weight over closures containing $s$ and avoiding $t$. For each block $B$ add six vertices, forced by mutual implications to be selected together, so that they do not change the size modulo six.
+Give one of the six weight $17$ and the others zero weight.
+Selecting them forces every vertex of $\bar B$.
+
+Counting five-sets in the design before deletion gives
+$\binom{24}5/\binom85=759$ blocks and hence $23+2+6\cdot759=4579$
+vertices in the cut instance.
+
+For fixed $X$ on the original vertices it is optimal to select
+exactly the auxiliary groups with $\bar B\subseteq X$. The resulting
+closure has weight $F(X)$ and size congruent
+to $|X|+1$ modulo six (counting $s$). Thus $\{s\}$ is the unique optimal closure of size one modulo six.
+
+Any candidate equal to $\{s\}$ comes from a pair $(P,Q)$ with
+$|P|,|Q|\le5$ that requires no other vertex
+on the source side. For each excluded auxiliary vertex mark an
+arbitrary original vertex it implies, and mark every excluded
+original vertex. There are at most five marks, so some $\bar B$
+avoids them all. Adding $\bar B$ and its six auxiliary vertices to $\{s\}$
+respects the exclusions and gives weight $17-|\bar B|\ge1$, strictly greater
+than the weight zero of $\{s\}$.
+
+Encode this closure by the directed cut construction in the proof of
+\cref{clm:cut}, using $s$ and $t$ as the source and sink. A violated implication costs more than every valid
+cut, so the optimum and the argument about exclusions are unchanged.
+Finally, for an arc $uv$ write
+$2\ind_{u\in X}(1-\ind_{v\in X})
+=|\ind_{u\in X}-\ind_{v\in X}|+\ind_{u\in X}-\ind_{v\in X}$. After doubling costs this turns every directed
+arc into an undirected edge and two modular terms. Realize the summed
+modular terms up to a constant by edges to the terminals, exactly as
+in the proof of \cref{clm:cut}. No new vertices are needed.
+\end{proof}

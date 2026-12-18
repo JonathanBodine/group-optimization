@@ -1,0 +1,12 @@
+{
+  "challenge_module": "Challenges.GroupConstrainedIP.CycleOfWellLinkedSets",
+  "solution_module": "GroupOptimization.GroupConstrainedIP.CycleOfWellLinkedSets",
+  "theorem_names": [
+    "GroupOptimization.GroupConstrainedIP.cycleOfWellLinkedSets"
+  ],
+  "permitted_axioms": [
+    "propext",
+    "Quot.sound",
+    "Classical.choice"
+  ]
+}

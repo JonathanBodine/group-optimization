@@ -1,0 +1,304 @@
+\section{Proofs and implementation for the flow algorithm}\label{gra:proofs}
+
+This appendix proves \cref{gra:round,gra:cover}, \cref{gra:normalize}, and the complexity bound of \cref{thm:graphic}.
+
+\subsection{Rounding cycles of bounded cost}\label{gra:roundproof}
+
+We prove \cref{gra:round}, keeping the scale $a$ and
+the quotient group $\Gamma$ from \cref{sec:gra:packing}. In
+the lift, deleting $\kappa$ original vertices removes at most
+$m\kappa$ vertices, so among $J=m\kappa+1$ disjoint paths
+one survives. We will use $J'$ as a threshold on the mass
+needed to construct such paths. The constants in the lemma are
+\begin{equation}\label{gra:constants}
+\begin{aligned}
+   J&=m\kappa+1,             & J'&=J^2+1,\\
+   \Xi_1&=1+2J(\kappa+1),        & \Xi_2&=(\kappa+1)^2J(J'+1).
+\end{aligned}
+\end{equation}
+
+\paragraph{Finding a reference cycle.}
+Take a maximal vertex-disjoint sublist greedily. We need the
+following construction only if it has at most $\kappa$ members.
+In that case assign each listed cycle to one vertex it shares
+with a member of this sublist. Since the total mass assigned
+to at most $\kappa$ members is at least $\Xi_2$, some member $R$
+receives more than $(\kappa+1)J(J'+1)$, with at most one unit
+at each vertex. We will use $R$ to close walks constructed from
+the cycles assigned to its vertices.
+
+List the vertices of $R$ in directed order from a fixed starting
+vertex. Write $g_R(v)\in\Gamma$ for the gain of the prefix to
+$v$ in this order. Starting at the beginning of the list, end each interval
+as soon as its assigned mass reaches $J'$ and begin the next at
+the following vertex. Each interval takes at most $J'+1$ mass,
+so we can form $(\kappa+1)J$ consecutive intervals. Group them
+into $\kappa+1$ disjoint batches of $J$ consecutive intervals
+each. After at most $\kappa$ vertex deletions, some whole batch
+of $R$ is still available for closing walks.
+
+\paragraph{Lifting the paths.}
+In the lift defined after \cref{gra:round}, follow each cycle assigned to $v$ from $(v,g_R(v))$, adding the label $\bar\gamma_e$ at each arc $e$. This gives a path ending at $(v,b)$ with $b\ne g_R(v)$.
+The path is simple because the original cycle was simple and the
+two copies of $v$ differ. The mass through every lifted vertex is at
+most one, including at the two endpoint copies.
+
+\statementspace[5]
+\begin{stepclaim}[Disjoint paths for a batch]\label{gra:batch}
+For each batch we can find $J$ vertex-disjoint paths in the lift
+of total cost at most $2Ja$ in strongly polynomial time. Each path
+goes from $(u,g_R(u))$ to $(v,b)$ with $b\ne g_R(v)$, where $v$
+is at or before $u$ in the batch.
+\end{stepclaim}
+
+The order of $u,v$ lets us close the projection of each path
+within its batch. The projection has gain $b-g_R(u)$. Following $R$ from $v$ to $u$ adds $g_R(u)-g_R(v)$,
+so the resulting closed walk has nonzero gain. A path lifted
+directly from a cycle assigned to the batch already has this form, with $u=v$.
+
+\begin{proof}
+Within the current batch, pair mass on intersecting lifted paths assigned to different intervals.
+Process each such pair once. When both paths have positive
+remaining mass, match as much as possible, exhausting at least
+one of them.
+If every interval has a path with mass left, take one in each.
+Any intersecting pair would already have exhausted one of
+them, so they are disjoint and together cost at most $Ja$.
+
+Otherwise an interval is exhausted, so the total matched mass
+is at least $J'$, since each pair uses at most one path from it.
+Group pairs by their earlier interval. Some group has mass at least $J$
+since $J'>J^2$. Keep exactly $J$ units in this group, reducing
+the last weight if needed. For each retained pair choose one
+common lifted vertex and splice there from the later start to
+the earlier end
+(\cref{fig:gra:splice}), then delete closed subwalks until the path is simple. This sends $J$ units
+from starts in later intervals to ends in one earlier interval
+at cost at most $2Ja$. The mass through each vertex remains at most one,
+as each original path contributes at most its mass.
+
+Minimize cost between these sets at value $J$, splitting every
+lifted vertex by a unit-capacity arc and using a common source
+and sink. New arcs are free and other capacities are $J$.
+By \cref{lem:lp} and total unimodularity we can take an integral
+vertex optimum. Drop cycles to obtain the paths. The pairing takes
+one scan of the intersecting pairs and all residual masses
+are multiples of the inverse of a common denominator of the
+given masses, so the algorithm is strongly polynomial.
+\end{proof}
+
+\begin{proof}[Proof of \cref{gra:round}]
+If the greedy sublist has at least $\kappa+1$ members, return
+the union of $\kappa+1$ of them. Otherwise keep $R$ and the
+projections of the paths from \cref{gra:batch} for all batches. The
+cost is at most $(1+2J(\kappa+1))a$, even counting repeated arcs.
+Deleting at most $\kappa$ vertices leaves an entire batch of $R$ intact.
+The deletions remove at most $m\kappa<J$ vertices in the lift.
+Thus one of that batch's paths survives on projection. Close it
+\begin{figure}[b]
+\centering
+\begin{tikzpicture}[x=1cm,y=1cm,>=Stealth,
+     every node/.style={font=\small},pt/.style={circle,fill=ink,inner sep=1.6pt}]
+  \draw[ink!55,line width=1pt] (0,0)--(10.9,0);
+  \draw[->,ink,line width=1pt] (2.2,0)--(5.45,0);
+  \draw[->,ink,line width=1pt] (5.45,0)--(8.7,0);
+  \node[pt,label=above:$v$] (v) at (2.2,0) {};
+  \node[pt,label=above:$u$] (u) at (8.7,0) {};
+  \node[above,ink] at (5.45,.03) {$R[v,u]$};
+  \node[pt,label=below:{$(v,g_R(v))$}] (vl) at (.95,-2.45) {};
+  \node[pt,label=below:{$(v,b)$}] (vr) at (3.45,-2.45) {};
+  \node[pt,label=below:{$(u,g_R(u))$}] (ul) at (7.45,-2.45) {};
+  \node[pt,label=below:{$(u,b')$}] (ur) at (9.95,-2.45) {};
+  \node[pt,label=above:{$(z,g)$}] (z) at (5.45,-1.32) {};
+  \draw[ink!45,densely dotted] (vl)--(v)--(vr) (ul)--(u)--(ur);
+  \draw[ink!55,->,dashed] (vl) to[out=90,in=170] (z);
+  \draw[ink!55,->,dashed] (z) to[out=10,in=90] (ur);
+  \draw[accent,line width=1.25pt,->] (ul) to[out=155,in=-25] (z);
+  \draw[accent,line width=1.25pt,->] (z) to[out=-155,in=25] (vr);
+\end{tikzpicture}
+\caption{Splicing at a common lifted vertex. The solid two-part path
+projects from the later contact $u$ back to $v$ with gain $b-g_R(u)$.
+Closing along $R[v,u]$ adds $g_R(u)-g_R(v)$, leaving
+$b-g_R(v)\ne0$. The dashed parts are discarded.}
+\label{fig:gra:splice}
+\end{figure}
+as described, using the empty segment when $v=u$. Since the closed walk has
+nonzero gain, splitting it at repeated vertices yields a simple
+cycle of nonzero gain.
+\end{proof}
+
+\FloatBarrier
+\subsection{Covering short cycles}\label{gra:coverproof}
+
+Take $\Xi_3=\lceil \Theta/\delta\rceil$, $\Xi_4=2m(\Xi_3+m)$, and $\Xi_5=\Xi_3+\Xi_4$.
+Open each cycle at any vertex. Read the arcs in order, dropping
+an arc and starting a new piece after it whenever including it
+would make the current piece longer than $\delta$. At most $\Xi_3$
+arcs are dropped, since each together with its preceding piece
+uses more than $\delta$ of the total length. This also drops
+all extra arcs. We have at most $\Xi_3+m$ pieces.
+
+\begin{stepclaim}[Covering one piece]\label{gra:piece}
+On each piece, at most $2m$ pairs satisfying \cref{gra:cover}(i)
+cover all but at most $2m$ arc occurrences as in (ii), even with
+both radii equal to $\delta$.
+\end{stepclaim}
+\begin{proof}
+From the current start take the first prefix whose endpoints
+fail (i). Drop its last arc, retain the endpoints of the preceding
+part as a pair if that part has any arcs, and restart.
+A zero-arc prefix $(p,p)$ always has $d(p,p)=0\le5\delta$. If no prefix fails,
+retain the endpoints of the remainder and finish. Each retained
+pair covers its subpath at minimum radii.
+
+At a failing prefix $(p,q)$ we have
+$d(q,p)>5\delta$ and $S(p,q)\in\mathcal I$. The sets at alternate failing prefixes are disjoint. Indeed an intersection gives a route from
+the later start to the earlier end of length at most $4\delta$.
+Together with parts of the piece of combined length at most
+$\delta$, this gives a return across an intervening failing prefix of
+length at most $5\delta$ (\cref{fig:gra:return}), a contradiction. Since each set $S(p,q)$ at a failing prefix contains
+its endpoints, $2m$ failing prefixes would give $m$ disjoint nonempty
+members of $\mathcal I$. Hence there are at most $2m-1$ failing prefixes, dropping at most $2m-1$ arcs and retaining at most $2m$ pairs, including the final remainder.
+\end{proof}
+
+\begin{proof}[Proof of \cref{gra:cover}]
+Apply \cref{gra:piece} to the at most $\Xi_3+m$ pieces. Including
+the at most $\Xi_3$ occurrences set aside initially gives (i) and
+(ii) with the stated $\Xi_4,\Xi_5$. It remains to choose radii that
+limit the number of crossings and to enumerate candidate lists.
+
+For a forward ball with center $u$, take a radius $t$ uniformly
+in $[\delta,2\delta]$. An arc $xy$ of $D$ leaves the ball only if
+\[
+             d(u,x)\le t<d(u,y)\le d(u,x)+\ell(xy),
+\]
+where $\ell(xy)$ denotes its length. The probability of an
+\begin{figure}[t]
+\centering
+\begin{tikzpicture}[x=1cm,y=1cm,>=Stealth,
+ every node/.style={font=\small},pt/.style={circle,fill=ink,inner sep=1.6pt}]
+  \foreach \x/\name/\lab in
+     {0/a/u_i,1.7/b/v_i,3.8/p/p,6.7/q/q,8.8/c/u_j,10.5/d/v_j}
+    \node[pt,label=below:$\lab$] (\name) at (\x,0) {};
+  \draw[ink,->] (a)--(b);
+  \draw[ink,->] (c)--(d);
+  \draw[rust,->,line width=1.25pt] (p)--node[above]{failing prefix} (q);
+  \draw[accent,->,line width=1.25pt] (b)--(p);
+  \draw[accent,->,line width=1.25pt] (q)--(c);
+  \node[pt,label=above:$x$] (x) at (5.25,1.45) {};
+  \draw[accent,->,line width=1.25pt] (c) to[out=145,in=0]
+      node[midway,above right] {$\le 2\delta$} (x);
+  \draw[accent,->,line width=1.25pt] (x) to[out=180,in=35]
+      node[midway,above left] {$\le 2\delta$} (b);
+\end{tikzpicture}
+\caption{Two failing prefixes $i,j$ separated by a third, from $p$ to $q$.
+If $x\in S(u_i,v_i)\cap S(u_j,v_j)$, then following the arrows
+from $q$ through $u_j,x,v_i$ to $p$ closes the intervening failing prefix. The two
+horizontal parts of this return have combined length at most $\delta$.}
+\label{fig:gra:return}
+\end{figure}
+outgoing crossing is at most $\ell(xy)/\delta$, which also
+holds for extra arcs of length one. Thus some radius has at
+most $\Xi_3$ outgoing crossings. Balance gives as many incoming
+ones. Reverse the argument for a backward ball. The radii can be chosen
+independently since the coverage already holds at minimum radii.
+
+The enumeration is deterministic. Try lists of at most $\Xi_4$ vertex
+pairs at distance at most $\delta$. For each ball try its lower
+radius and the distance breakpoints in the allowed interval. Since
+the balls are closed, these realize every possible membership
+pattern. All distances, including those for the return test,
+use the original arcs of $D$. Shortest paths can be taken simple,
+so their lengths have polynomial bit length. The list lengths
+are bounded in terms of $m$ and $\Theta$ alone.
+\end{proof}
+
+\FloatBarrier
+\subsection{The residual problem}\label{gra:normalproof}
+
+\begin{proof}[Proof of \cref{gra:normalize}]
+To give the tables disjoint triples of distinct terminals, move
+each terminal $i$ of table $j$ from its vertex $v$ to a new
+zero-balance vertex $v'$ and add an arc $vv'$ of cost and label
+zero. Bound its flow by the extremes of coordinate $i$ over
+$\Omega_j$. The new balance $-x_{vv'}+q_{ji}=0$ preserves the
+contribution at $v$, even for repeated terminals.
+
+\paragraph{Reduced costs.}
+Apply \cref{gra:uncolored} without the label constraint, stopping
+if infeasible. Subtract the total label of the resulting optimum
+$x^0,(q_j^0,h_j^0)_j$ from the target and its cost from the
+objective. With the balance multiplier $\pi$ from \eqref{gra:tilt},
+assign the translated entry $(q-q_j^0,h-h_j^0)$ the reduced cost
+\[
+ C_j(q,h)-C_j(q_j^0,h_j^0)-\pi^\top \partial_j(q-q_j^0).
+\]
+For each arc $e=(s,t)$ use forward and reverse residual arcs
+with capacities $u_e-x^0_e$ and $x^0_e-\ell_e$, lower bounds zero,
+and costs $c_e-\pi_s+\pi_t$ and its negative. Keep the original
+label in the forward direction and negate it in reverse.
+
+The new balances are zero and every table has an entry $(0,0)$
+of cost zero. By \eqref{gra:tilt} all reduced costs are nonnegative
+once we remove arcs of capacity zero. Every original solution
+can be represented by its deviations from the starting optimum,
+and adding the net changes back recovers a solution of the
+original problem. The $\pi$ terms cancel by balance, while opposing
+flows cancel in both cost and label. Splitting persists by
+\cref{gra:split}. We reuse $C_j,c_e,\gamma_e,r$ for the residual
+problem. If $r=0$, the starting optimum already suffices.
+
+\paragraph{Distinguishing arc counts.}
+Clear the reduced-cost denominators and apply \eqref{eq:digits}
+to the total cost, using the residual arc counts as
+digits. We multiply all table costs by the same
+factor $b_0^n$ as the arc costs, where $n$ counts the
+residual arcs. This common scaling preserves splitting. Every residual arc acquires
+a positive cost, and equality of two total costs forces all
+arc counts to agree. In particular the net change on each private
+terminal arc is fixed, so balance at that terminal determines the
+translated trace coordinate. At fixed counts and traces,
+minimizing without the label constraint simply means
+choosing a cheapest label independently at each table.
+
+At cost zero every arc count and hence every trace vanishes.
+Test this case by processing the tables in order, keeping the
+label sums obtainable from zero-cost entries at trace zero and
+a predecessor for each sum. Return a solution if $r$ is reached.
+Otherwise every feasible assignment has positive cost.
+Undoing the residual transformation maps any optimum back to
+an optimum for the original costs.
+\end{proof}
+
+\subsection{Complexity of the flow algorithm}\label{gra:timeproof}
+
+Write $N=2+|V|+|E|+\sum_j|\Omega_j|$ at the start of a call.
+Creating private terminals and taking residual arcs increases the size
+by at most a constant factor. There are $O_m(N\log N)$ estimates $\hat z$, generated
+by successive doubling for an index range determined by $N$. Each
+list uses at most $\Xi_4$ vertex pairs and two radii per pair, with
+$O_m(N)$ choices per radius. Both $\Xi_4$ and the bound in
+\eqref{gra:budget} depend only on $m$. Each arc or table has at most
+$Z$ possible values by \cref{gra:sparse}, giving
+polynomially many branches for fixed $m$. Each branch has
+at most $2^{2\Xi_4}$ cells and at most $m$ recursive calls per cell.
+Each new instance has
+size $O_m(N)$, including isolated vertices for coordinates fixed at zero,
+and strictly smaller group order, giving the polynomial operation bound.
+
+LP matrices satisfy \cref{lem:lp} by the reference shifts in
+\cref{gra:uncolored}. No cost search depends on the
+ratio of input costs. Outside the LPs and \cref{gra:toll} we compare
+costs, apply affine changes, form scales, and divide costs by them.
+We also sum path lengths and costs of actual assignments. Computing
+linear combinations of labels uses integer remainders.
+
+At one level, all sums have polynomially many terms. We obtain
+explicit fractions for the balance multipliers by solving tight
+equations as in \cref{app:lp}. The bit length of any product
+clearing denominators, such as those of the reduced costs, is at most the sum of
+their bit lengths. Apart from these products, \eqref{eq:digits}, and the doublings,
+all other products have bounded depth. Evaluate
+the cost of each decoded assignment afresh from its entries.
+Thus the bit bounds compose through the bounded recursion depth.
+Indices and predecessor records have polynomial total bit cost.

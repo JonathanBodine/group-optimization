@@ -1,0 +1,12 @@
+{
+  "challenge_module": "Challenges.GroupConstrainedIP.Lemmas.EquationAlgorithmAndTrials",
+  "solution_module": "GroupOptimization.GroupConstrainedIP.Lemmas.EquationAlgorithmAndTrials",
+  "theorem_names": [
+    "GroupOptimization.GroupConstrainedIP.earlierStages"
+  ],
+  "permitted_axioms": [
+    "propext",
+    "Quot.sound",
+    "Classical.choice"
+  ]
+}

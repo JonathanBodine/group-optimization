@@ -1,0 +1,12 @@
+{
+  "challenge_module": "Challenges.GroupConstrainedIP.TotalUnimodularity",
+  "solution_module": "GroupOptimization.GroupConstrainedIP.TotalUnimodularity",
+  "theorem_names": [
+    "GroupOptimization.GroupConstrainedIP.tuOptimization"
+  ],
+  "permitted_axioms": [
+    "propext",
+    "Quot.sound",
+    "Classical.choice"
+  ]
+}

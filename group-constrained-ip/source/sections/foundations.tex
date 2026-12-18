@@ -1,0 +1,149 @@
+\section{Reduction to a bounded TU problem}\label{sec:foundation}
+
+This section gives the arithmetic model, the LP subroutine, and the
+conformal decomposition used throughout the paper. It then puts
+\eqref{eq:tu} in a simple form, which \cref{sec:assembly} solves. The right-hand side will be zero, the origin will minimize
+the cost before we impose the label, and each variable will have
+absolute value at most $|G|-1$.
+
+\subsection{Arithmetic model and linear programming subroutine}
+
+We use the model of computation of the companion paper
+\cite[Appendix~D]{Companion}, augmented with division with remainder. Numbers are held in rational \emph{registers} or, as dimensions and loop counts, in natural-number \emph{indices}. An index $i$ occupies $i+1$ words. Exact rational arithmetic, integer division with
+remainder, and register comparisons each have a constant cost, whatever the bit length
+of the operands. \Cref{sec:verification} states the model precisely.
+All algorithms are deterministic.
+
+We use integral bounds, allowing infinite ends, and write
+$+\infty$ for the minimum over an empty set. With no variables, we test feasibility by substitution. Rational inputs are given by
+integer numerators and positive integer denominators. Multiplying by the product
+of the denominators makes the costs integral in linearly many
+operations, increasing the bit length by at most the sum of the
+denominator lengths. Consequently a rational linear objective
+bounded below on a nonempty set of integer points attains its minimum.
+
+Write $m=|G|$. Since $mg=0$ for every $g\in G$, multiplication of
+a group element by an input integer takes one remainder and bounded
+table work. The algorithms work uniformly given the addition table,
+using enumeration for subgroups and quotients. Every list of $m$ group elements has a nonempty
+zero-sum sublist, obtained by taking the terms between two equal
+partial sums, including the initial sum zero.
+
+For rank, determinants, and linear solves, Gaussian elimination
+meets both complexity bounds by clearing denominators and expressing
+pivoted entries as ratios of minors. Whenever a floor is needed
+we retain an integer numerator and denominator, recovering these
+for LP vertices from independent tight equations by Cramer's rule.
+Extracting an encoding of a scalar or computing an arbitrary greatest common divisor (gcd)
+is not a unit-cost operation in this model.
+
+Tardos's theorem~\cite{Tardos} gives a strongly polynomial LP algorithm when the matrix entries have bit lengths polynomial in the dimensions, even for arbitrary rational right-hand sides and objectives.
+
+\begin{lemma}[Linear programming]\label{lem:lp}
+Let $A$ be integral and $b,c$ rational. Given an index $L$ bounding the bit lengths of the entries of $A$, we can solve $\min\{c^\top x:Ax\le b\}$ using a number of operations polynomial in the dimensions and $L$. We obtain primal and dual optima (with an optimal primal vertex if one exists), a Farkas certificate of infeasibility, or a feasible point and an improving direction. Bit lengths are polynomial in the full input length. For explicit rational inputs we return numerator--denominator pairs.
+\end{lemma}
+
+\Cref{app:lp} gives the implementation because the extension to one arbitrary column uses comparisons of affine functions of the corresponding variable.
+
+\paragraph{Distinguishing optimal vectors.}
+Several algorithms work in a finite box $\ell\le x\le u$ in $\Z^n$ and
+need to distinguish different integer vectors of the same cost.
+Once the cost $c(x)$ is integral, put $b_0=2+\sum_j(u_j-\ell_j)$
+and replace $c(x)$ by
+\begin{equation}\label{eq:digits}
+        b_0^n c(x)+\sum_{j=1}^nb_0^{j-1}(x_j-\ell_j).
+\end{equation}
+The second term is in $[0,b_0^n)$ and records $x-\ell$ in
+base $b_0$. Thus strict comparisons are preserved, and distinct vectors get distinct costs.
+We can drop the constant term. The powers require $n$
+multiplications and $O(1+n\log b_0)$ bits.
+
+\subsection{Decomposing a displacement into circuits}
+
+We want to move from one feasible point toward another without
+leaving their coordinate intervals. A vector $w$ \emph{conforms}
+to $z$ if $w_i=0$ whenever $z_i=0$, and $w_iz_i\ge0$ for every $i$.
+A sum is \emph{conformal} if all summands conform to the sum.
+In particular, if $z=y-x$ is such a sum and $d$ is any subsum,
+both $x+d$ and $y-d$ lie coordinatewise between $x$ and $y$.
+
+A \emph{circuit} of a rational subspace $U\subseteq\R^N$ is a
+primitive integral vector of $U$ with inclusion-minimal nonempty
+support. Here primitive means that the entries have gcd one, and
+both signs are allowed. The line spanned by a circuit is a \emph{circuit line}.
+
+\begin{lemma}[Conformal decomposition]\label{lem:circuit}
+Let $U$ be a rational subspace. Every $z\in U$ is a conformal sum of positive multiples of at
+most $\dim U$ circuits. If $U$ is the kernel of a TU matrix,
+the circuits have entries in $\{0,\pm1\}$ and the multiplicities
+can be taken integral for integral $z$.
+\end{lemma}
+\begin{proof}
+Given $z\ne0$, choose a conforming nonzero vector in $U$ of
+smallest support. An independent direction supported there
+would allow a perturbation until some coordinate vanishes
+without any sign reversal. Thus this vector spans a circuit line.
+Take its primitive generator conforming to $z$, subtract the largest multiple that leaves a vector conforming to $z$,
+and repeat on the remainder. Each step sets a new coordinate to zero, so the
+subspace supported on the remaining coordinates loses at least
+one dimension.
+
+In a TU kernel a circuit gives a minimal dependence of columns.
+Express any one of them in terms of the others, extending the
+others to a column basis. Cramer's rule on independent rows
+gives coefficients in $\{0,\pm1\}$. Thus every nonzero circuit
+entry is a unit, and at each step on an integral vector the
+largest multiple is integral.
+\end{proof}
+
+\subsection{Prescribing the label within $m-1$ circuits}
+
+The following is a label version of the proximity argument of Cook,
+Gerards, Schrijver, and Tardos \cite[Theorem~1 and its proof]{CGST}. The bound for a single congruence is due to N\"agele, Santiago, and Zenklusen~\cite[Theorem~5]{NSZ}. We give the circuit argument for finite abelian groups indicated in~\cite[Lemma~19 and the discussion preceding Lemma~35]{NNSZ}.
+
+\statementspace[4]
+\begin{lemma}[Proximity in a TU system]\label{lem:local}
+Consider an instance of \eqref{eq:tu}. Let $x^0$ be an integral optimum without the label
+constraint, and suppose some feasible integer point has label $r$.
+Then for some optimum $x$ of label $r$, the difference $x-x^0$ is a conformal sum of at most
+$m-1$ circuits of $\ker T$, counted with multiplicity.
+In particular, $\norm{x-x^0}_\infty\le m-1$.
+\end{lemma}
+\begin{proof}
+Optima of label $r$ exist since the cost is bounded below by $c^\top x^0$. Choose such an optimum $x$ closest to $x^0$ in
+one-norm. Expand $x-x^0$ by \cref{lem:circuit}, writing each
+integral multiple of a circuit as repeated summands. If there are
+at least $m$ summands, some nonempty sublist has total label
+zero. Write $d$ for its sum. By conformality $x^0+d$ and $x-d$
+lie between $x^0$ and $x$ and satisfy the original equations
+and bounds. Thus $c^\top d\ge0$ by optimality of $x^0$, and
+$x-d$ has the required label at no greater cost than $x$.
+Since $d\ne0$, this contradicts the choice of $x$.
+\end{proof}
+
+\paragraph{Working objective.}
+Whenever we solve a real relaxation, we drop both integrality and
+the label constraint. If the relaxation is infeasible we stop and report infeasibility. If its optimum is finite we keep the given cost;
+if it is unbounded we use the zero cost to find a feasible point and record an improving direction (\cref{app:status}). We call this
+cost the \emph{working objective}.
+
+\begin{corollary}[Reduction to bounded displacements]\label{cor:center}
+For fixed $G$ it suffices to solve \eqref{eq:tu} with $b=0$,
+\[
+        -(m-1)\le\ell_j\le0\le u_j\le m-1
+                    \quad\text{for every }j,
+\]
+with the cost replaced by the working objective of the original instance, and with zero optimal for it before the label
+is imposed. The reduction
+is strongly polynomial and recovers all outputs of \cref{thm:tu}.
+\end{corollary}
+\begin{proof}
+\Cref{app:status} gives the LP preprocessing that supplies an integral
+optimum $x^0$ for the working objective. Substitute $y=x-x^0$ and replace the
+target by $r-\gamma^\top x^0$. Intersect the translated intervals with
+$[-(m-1),m-1]$. By \cref{lem:local} this preserves feasibility
+and an optimum whenever one exists. Add $x^0$ back to the answer. In
+the unbounded case we return an improving direction only after
+finding a point of the prescribed label.
+\end{proof}
+

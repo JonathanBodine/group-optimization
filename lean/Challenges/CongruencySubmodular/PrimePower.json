@@ -1,0 +1,12 @@
+{
+  "challenge_module": "Challenges.CongruencySubmodular.PrimePower",
+  "solution_module": "GroupOptimization.CongruencySubmodular.PrimePower",
+  "theorem_names": [
+    "GroupOptimization.CongruencySubmodular.primePower"
+  ],
+  "permitted_axioms": [
+    "propext",
+    "Quot.sound",
+    "Classical.choice"
+  ]
+}

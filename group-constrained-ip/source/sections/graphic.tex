@@ -1,0 +1,537 @@
+\section{Minimum-cost flows with three-terminal tables}\label{sec:graphic}
+
+We prove \cref{thm:graphic}, which solves the circulation nodes of
+\cref{sec:assembly}. Recall the flow problem of \cref{sec:bags}. We minimize the
+total cost of the flow and of one entry per table, subject
+to prescribed balances and a total label. Each table contributes
+a triple of net outflows, its trace, at its three terminals.
+When several
+cycles use the same table, its cost and label must come from a
+single entry for their combined trace.
+
+\statementspace
+\begin{theorem}[Optimization over flows]\label{thm:graphic}
+For every fixed finite abelian group $G$, the flow problem
+\eqref{eq:bag} with rational costs and explicit tables satisfying
+\cref{gra:splitdef} admits a deterministic strongly polynomial algorithm.
+It returns a minimum-cost integral flow and the corresponding
+trace and label at each table, or reports infeasibility.
+\end{theorem}
+
+\paragraph{Sketch of the proof.}
+We induct on the group order. Starting from an optimum without
+the label constraint, we show that if an optimum of label $r$ exists,
+we can reach one by changing the flow and traces along at most
+$|G|-1$ cycles and adjusting the table labels. Each
+cycle can affect many tables, but at most $|G|-1$ tables change
+label without changing trace.
+
+\Cref{gra:center} reduces to a residual problem and shows that
+fewer than $|G|$ disjoint parts of the graph can each hold a local
+improvement, a cheaper change that ignores the label. The algorithm
+tries polynomially many estimates of the optimum of this problem, one
+of them between that optimum and twice it. For each estimate, the packing test of
+\cref{gra:toll} either shows that the estimate is too large or gives a
+proper subgroup $L$ and vertex lengths. In these lengths every closed walk of
+length less than one in the graph of the test has gain in $L$ (\cref{gra:estimate}). For an estimate between that optimum and twice it,
+the cycles of an optimal change then
+have bounded total length, counting each transfer absent from that graph as length one.
+
+Boundedly many pairs of balls cover all but boundedly many arc
+occurrences of these cycles (\cref{gra:cover}), and membership in the balls
+partitions the vertices into cells. The algorithm fixes by enumeration boundedly many
+arcs and tables, among them all those by which the optimal change passes
+between cells. In cells that no pair covers, it sets the remaining
+arc counts to zero and uses entry $(0,0)$ at each remaining table. On
+the branch that \cref{gra:partitionstep} guarantees, a covered cell with
+no short return path in its pairs holds no local improvement and is
+solved without the label constraint, keeping all cheapest table labels.
+Any other covered cell is solved over $L$, by induction on the group
+order (\cref{gra:cellstep}).
+
+\subsection{Reduction to a residual flow}\label{gra:center}
+
+Write $m$ for the original group order; in a nontrivial call
+$2\le|G|\le m$.
+
+\statementspace[6]
+\begin{stepclaim}[Residual problem]\label{gra:normalize}
+In strongly polynomial time we can solve the instance or
+reduce it to a flow problem with zero balances
+and disjoint triples of distinct terminals. Arcs have
+zero lower bounds and positive costs. Table costs are nonnegative,
+with $C_j(0,0)=0$. The costs include the digit encoding
+\eqref{eq:digits}, so equal total costs force identical arc counts,
+which determine all traces. Every assignment attaining the target
+has positive cost. The reduction preserves feasibility and allows
+us to recover an original optimum from a residual optimum.
+\end{stepclaim}
+
+Give each terminal its own vertex, so balance there determines
+its trace coordinate. Measure changes from an optimum without
+the label constraint. The balance multipliers in
+\eqref{gra:tilt} make all residual costs nonnegative by subtracting
+the value of each change in net outflow. These adjustments sum
+to zero by balance. We then encode the arc counts in the
+objective by \eqref{eq:digits} and handle cost zero separately.
+\Cref{gra:normalproof} gives the details, including recovery.
+
+From now on $C_j,c_e,\gamma_e,r$ refer to the residual problem.
+In the analysis, choose an optimum $X$, if one exists, with as
+few nonzero labels at trace zero as possible. Write $z$ for its cost. No subroutine needs to minimize this count.
+
+\begin{lemma}[Cycles of the chosen optimum]\label{gra:sparse}
+For each table of $X$ take a splitting list from $(0,0)$ to the
+chosen entry. Assign each increment $(t,h)$ the cost $C_j(t,h)$
+at its table $j$. If $t$ is a unit transfer $e_i-e_k$, represent
+it by an arc from terminal $i$ to terminal $k$ with label $h$.
+Then the following hold.
+\begin{enumerate}[label=\textup{(\roman*)}]
+\item At each table the costs of the increments sum to at most the cost
+      of the chosen entry. The transfers and the arc units split into at most
+      $|G|-1$ simple cycles, each using a given table at most once.
+\item At most $|G|-1$ tables choose a nonzero label at trace zero.
+\end{enumerate}
+Consequently we may impose the upper bound $m-1$ on arc counts and restrict every trace coordinate to $[1-m,m-1]$.
+\end{lemma}
+
+\begin{proof}
+The partition into singletons gives the cost bound because
+$C_j(0,0)=0$. Ignoring the zero-trace increments leaves a balanced
+multigraph, since the transfers contribute precisely the net
+outflows of the chosen traces. Repeatedly following arcs up to the first
+repeated vertex and removing the resulting cycle gives a decomposition.
+Each cycle uses at most one transfer per table, since all
+transfers at that table share a tail or a head by \cref{gra:split}. As terminal triples are
+disjoint, each cycle also uses an arc of the graph.
+
+The cycles are conformal vectors in the arc counts
+and traces, with entries in $\{0,\pm1\}$. Apply \cref{lem:pairing} at the zero assignment, using
+the given increments on the cycles.
+At each table with zero trace and nonzero label collect
+all its increments into one move. Keep all other zero-trace
+increments outside this count. If there were at least $|G|$ cycles and collected moves in total,
+some nonempty sublist would have total label zero. Delete it,
+keeping all other increments. The retained and deleted assignments
+together cost at most $z$. The deleted assignment has strictly
+positive cost if it contains a cycle, so this is impossible.
+Otherwise we have reduced the number of nonzero labels at zero
+trace without increasing cost, again impossible.
+
+Since each cycle uses at most one unit per arc and
+changes each trace coordinate by at most one,
+the stated bounds preserve $X$. The splitting property also
+persists by \cref{gra:split}.
+\end{proof}
+
+Under these bounds, a \emph{local improvement on
+$S\subseteq V$} is a change of $X$ that strictly lowers the
+cost when we drop the label constraint. It may change only arcs internal to $S$ and tables
+with at least two terminals there. At each changed table, both its trace in $X$ and its new trace
+must vanish outside $S$. All other constraints remain.
+
+\statementspace
+\begin{lemma}[Disjoint improvements]\label{gra:disjoint}
+No $|G|$ pairwise disjoint sets all admit local improvements.
+\end{lemma}
+
+\begin{proof}
+Disjoint sets allow changes to disjoint collections of arcs
+and tables, since a changed table needs two of three terminals.
+Thus balances are preserved simultaneously and costs and label
+changes add. Among $|G|$ improvements some nonempty sublist would
+preserve the total label while reducing the cost of $X$.
+\end{proof}
+
+\subsection{Finding a subgroup and vertex lengths}
+
+We need the costs of the cycles of $X$ to translate into bounded
+lengths, so we first estimate $z$.
+
+\paragraph{Estimating the cost.}
+Let $n_a,n_t$ count the residual arcs and the tables.
+We try
+\begin{equation}\label{gra:scales}
+    \hat z=2^i c_*,\qquad
+    0\le i\le\lceil\log_2(1+mn_a+n_t)\rceil,
+\end{equation}
+where $c_*$ ranges over the positive finite costs of arc units and table entries.
+Take $c_*$ to be the largest among the unit costs of arcs used
+by $X$ and the costs of its selected table entries. Then
+$c_*\le z\le((m-1)n_a+n_t)c_*$ by \cref{gra:sparse}.
+Thus some estimate $\hat z$ satisfies $z\le \hat z\le2z$.
+
+With $\Xi_1,\Xi_2$ from \cref{gra:toll} and $\delta=1/16$, choose the scale $a$
+and a threshold $\tau$ on the cost of a table entry by
+\begin{equation}\label{gra:prices}
+ \begin{aligned}
+     \alpha&=4(2^m \Xi_1+3m+1), & a&=\hat z/\alpha,\\
+     Z&=m(2m-1)^3, & \tau&=\delta a/2^{Z+1}.
+ \end{aligned}
+\end{equation}
+This leaves room below $\hat z/2$ for both the packing and its label
+correction. The smaller scale $\tau$ will let us restrict table
+costs while preserving splitting, using the bound $Z$ on the
+number of possible trace and label pairs per table.
+
+\paragraph{Correcting the gain.}
+A packing may contain several transfers at a table, but the
+solution must choose a single entry for their combined trace.
+We will preserve that trace and adjust the total label using
+other tables whose trace remains zero. At each table let
+\[
+    Y_j=\{h:C_j(0,h)<3a\},\qquad
+    Y=\sum_j Y_j,\qquad H=\stab(Y)=\{h:Y+h=Y\}.
+\]
+All $Y_j$ contain zero. As in the greedy selection of summands of
+the companion paper \cite[Lemma~3.5]{Companion}, we reserve at most $m-1$ tables
+whose sets still sum to $Y$. Starting at $\{0\}$, reserve a
+table precisely when its addition enlarges the current sumset.
+At every other table $Y_j\subseteq H$, since translations
+preserving an intermediate sumset preserve all later sums.
+Conversely the reserved tables realize any correction in
+$H\subseteq Y$ at trace zero for less than $3ma$.
+
+Form a graph $D$ on the vertices of the residual problem using
+all residual arcs of positive capacity. For each
+unreserved table and each entry of cost less than $a$ with trace
+$e_i-e_k$, add an arc from terminal $i$ to terminal $k$ carrying
+its cost and label.
+
+\begin{lemma}[Decoding a packing]\label{gra:decode}
+If $D$ contains a packing whose gain lies in $r+H$, the residual problem has a feasible solution of label
+$r$ whose cost exceeds that of the packing by at most $3ma$.
+\end{lemma}
+
+\begin{proof}
+One unit on each packed arc respects capacity. Since a
+packing uses each tail at most once, a table contributes at most
+three arcs. Any two share a terminal and hence are consecutive
+on the same cycle, while three must form a triangle.
+
+For consecutive transfers $e_i-e_k,e_k-e_l$, trace zero lies
+coordinatewise between them. Thus \eqref{gra:exchange} gives one
+entry at zero and one at $e_i-e_l$, preserving the label sum
+without increasing the cost. For a digon this leaves two
+zero traces, and for a triangle a second exchange of opposite
+transfers leaves three.
+
+The arcs at this table have total cost less than $3a$, so by
+nonnegativity each zero-trace output costs less than $3a$ and
+has label in $H$. Discard these outputs, using $(0,0)$ if no
+nonzero trace remains. This preserves the net outflows and the
+label modulo $H$. Use the reserved tables to correct the label
+and take $(0,0)$ at all unused tables.
+\end{proof}
+
+\statementspace[5]
+\begin{stepclaim}[Testing a cost estimate]\label{gra:estimate}
+For each $\hat z$ in \eqref{gra:scales}, we can discard the estimate
+or find a proper subgroup $L$ containing $H$ and vertex lengths
+$y_v\ge0$ of sum at most $\Xi_2$ such that every closed walk in $D$
+of gain outside $L$ has length at least one in \eqref{gra:length}.
+No estimate $\hat z$ with $z\le \hat z\le2z$ is discarded.
+\end{stepclaim}
+\begin{proof}
+Apply \cref{gra:toll} to $D,H,a$. In case (i) there exists
+a packing of cost at most $2^m\Xi_1a$ whose gain lies in $r+H$. By
+\cref{gra:decode} this implies
+\[
+                     z\le (2^m\Xi_1+3m)a<\hat z/2 .
+\]
+Discard this estimate, including the case $H=G$ when the empty
+packing suffices. Case (ii) gives the desired lengths.
+\end{proof}
+
+We now bound the length of the cycles. For an estimate $\hat z$ with $z\le \hat z\le2z$,
+use the arcs of $D$ for arc units and all transfers present
+in $D$, giving any missing transfer an extra arc of length one.
+Outside the reserve a missing transfer costs at least $a$, so its
+length is covered by its cost divided by $a$. The total cost of arc units and transfers is at most $z\le\alpha a$. Each simple cycle
+pays at most $\Xi_2$ in vertex lengths and uses at most one transfer
+per reserved table. Hence the total length is at most
+\[
+                                    \Theta=\alpha+m\Xi_2+m^2.
+\]
+For the analysis in \cref{gra:fix}, mark the reserved tables and
+those at which $X$ pays more than $\tau$ or has nonzero label
+at trace zero. There are at most $R=2m+\hat z/\tau$ of them by
+\cref{gra:sparse} and $z\le \hat z$.
+Both $R$ and $\Theta$ depend only on $m$ by \eqref{gra:prices}.
+
+For each surviving estimate use the lengths \eqref{gra:length}
+in \cref{gra:cover} with this $\Theta$. 
+
+\subsection{Covering short cycles by pairs of balls}\label{gra:cover-sec}
+
+A short path from $v$ back to $u$ lets us close two walks by the same suffix
+and compare their gains. We will arrange that on the parts of
+the graph where we cannot do this, dropping the label constraint
+does not improve the answer.
+
+For a directed multigraph $D$ with nonnegative rational lengths, let
+$d(u,v)$ denote directed distance, possibly infinite. Use the closed balls
+\[
+  B^+(u,t)=\{x:d(u,x)\le t\},\qquad
+  B^-(v,t)=\{x:d(x,v)\le t\}.
+\]
+For a pair $(u,v)$ with $d(u,v)\le\delta$, put
+\[
+          S(u,v)= B^+(u,2\delta)\cap B^-(v,2\delta).
+\]
+
+\begin{lemma}[Cover by pairs of balls]\label{gra:cover}
+Let $\delta=1/16$, let $m\ge1$ be an integer and $\Theta\ge0$ rational, and let $D$ be a finite directed multigraph with nonnegative rational arc lengths.
+Let $\mathcal I$ be a family of subsets of $V(D)$ containing no $m$
+pairwise disjoint nonempty sets. Consider a collection of at most $m$
+directed simple cycles of total length at most $\Theta$, possibly sharing
+arcs and vertices. They may also use extra arcs of length one on the
+same vertex set, ignored in the distances.
+For effectively computable integers $\Xi_3,\Xi_4,\Xi_5$ depending only
+on $m,\Theta$, there is a list of at most $\Xi_4$ pairs $(u,v)$ with
+$d(u,v)\le\delta$, each equipped with two radii
+$t^+,t^-\in[\delta,2\delta]$, satisfying the following properties.
+\begin{enumerate}[label=\textup{(\roman*)}]
+\item Each pair satisfies $d(v,u)\le5\delta$ or $S(u,v)\notin\mathcal I$.
+\item Apart from at most $\Xi_5$ arc occurrences, every occurrence in
+      the cycles has length at most $\delta$ and both ends in
+      $B^+(u,t^+)\cap B^-(v,t^-)$ for some pair.
+\item Each individual ball has at most $2\Xi_3$ arc occurrences in the cycles with
+      exactly one end in it.
+\end{enumerate}
+Given only $D$, $m$, and $\Theta$, one can enumerate candidate lists, one
+of which has these guarantees, in strongly polynomial time for fixed
+$m,\Theta$.
+\end{lemma}
+
+The proof is in \cref{gra:coverproof}.
+
+\subsection{Enumerating partitions and boundary values}\label{gra:fix}
+
+Each candidate list of \cref{gra:cover} partitions the vertices
+into \emph{cells} by identical membership in all individual balls.
+A pair \emph{covers} a cell when both of its balls contain it.
+
+\statementspace[5]
+\begin{stepclaim}[Partition subroutine]\label{gra:partitionstep}
+For a surviving estimate we can enumerate partitions and fix
+boundary values so that the remaining cells interact only through
+the total label. If $z\le \hat z\le2z$, at least one branch
+has the following properties.
+\begin{enumerate}[label=\textup{(\alph*)}]
+\item It preserves $X$. In uncovered cells the remaining arcs
+      and tables use only zero counts and entries $(0,0)$ in $X$.
+\item Each remaining table costs at most $\tau$ at its entry in $X$.
+\item If a pair $(u,v)$ with $d(v,u)>5\delta$ covers a cell,
+      $X$ admits no local improvement on $S(u,v)$.
+\end{enumerate}
+\end{stepclaim}
+
+\begin{proof}
+The algorithm enumerates branches, and the analysis then chooses one with properties (a)--(c).
+
+\paragraph{Enumerating branches.}
+With $R$ and $\Theta$ as defined after \cref{gra:estimate}, enumerate the lists of \cref{gra:cover} for this $\Theta$.
+For each list form the cells and enumerate sets of
+\begin{equation}\label{gra:budget}
+             \text{at most } R+4\Xi_3\Xi_4+\Xi_5 \text{ arcs and tables in total},
+\end{equation}
+including all reserved tables. Try all possible counts and table
+entries there. These steps require neither the cycles of $X$
+nor the marked set.
+
+Record the costs and labels of the fixed arcs and tables and
+subtract their net outflows from the zero balances. On the
+remaining arcs and tables proceed as follows.
+\begin{itemize}
+\item Retain an arc only if it has positive capacity,
+both ends in the same cell, and cost at most $\delta a$. Set other remaining counts to zero.
+\item Give each table to the unique cell containing at least two
+of its terminals, fixing coordinates outside that cell to zero.
+If no such cell exists, use $(0,0)$.
+\end{itemize}
+These rules give separate balance equations in each cell,
+since all outside trace coordinates have been fixed to zero.
+
+\paragraph{Choosing the branch in the analysis.}
+For an estimate with $z\le \hat z\le2z$ apply \cref{gra:cover} to the cycles
+of $X$, with $\mathcal I$ the sets allowing local improvements.
+This is possible by \cref{gra:disjoint}. Property (i) of
+\cref{gra:cover} gives (c). Each occurrence between distinct
+cells crosses at least one ball boundary. As each of the at most $2\Xi_4$ balls has at most
+$2\Xi_3$ crossings, there are at most $4\Xi_3\Xi_4$ such occurrences.
+Fix at their values in $X$ the marked tables and every arc or table used by a crossing
+occurrence or by an occurrence excepted in \cref{gra:cover}(ii). This is within \eqref{gra:budget}, and the marking rule
+gives (b).
+
+Every remaining arc used by $X$ has length at most $\delta$,
+hence cost at most $\delta a$, and stays inside one cell.
+Any two transfers at one table share a terminal, so in the
+absence of crossings they also lie in one cell. By conformality
+their ends are precisely the nonzero coordinates. Entries of
+nonzero label at trace zero were already marked.
+
+Thus every remaining arc or table with a nonzero count or trace
+in $X$ has a cycle occurrence internal to its cell. By \cref{gra:cover}(ii) both
+ends belong to the two balls of some pair, which therefore covers
+the whole cell. Thus uncovered cells use only the choices
+specified in (a). The algorithm need not recognize such a branch.
+\end{proof}
+
+\subsection{Solving a cell over a smaller group}\label{gra:cells}
+
+Write $b'$ for the required balance in a cell after accounting
+for the fixed arcs and tables. Move each outside terminal of a table assigned
+to this cell to a fresh isolated vertex of balance zero, since its
+coordinate is fixed at zero. This restriction preserves splitting by
+\cref{gra:split}.
+
+\statementspace[6]
+\begin{stepclaim}[Cell subroutine]\label{gra:cellstep}
+Assume \cref{thm:graphic} for smaller groups. For each cell we
+can produce a set of at most $|G|$ feasible local assignments,
+with labels in $G$ and costs. On a branch satisfying \cref{gra:partitionstep}(a)--(c) the set
+contains an assignment with the same local label as $X$ at no
+higher cost. The subroutine uses either at most one optimization without
+a label constraint or at most $|L|$ optimizations over $L$.
+\end{stepclaim}
+\begin{proof}
+In an uncovered cell use zero counts and entries $(0,0)$,
+returning the empty set if the balances fail. This suffices by
+\cref{gra:partitionstep}(a). Now let $V_0$ be a covered cell. The
+subroutine compares $d(v,u)$ with $5\delta$ for the pairs
+$(u,v)$ covering $V_0$.
+
+\paragraph{Case 1: every pair $(u,v)$ covering $V_0$ has $d(v,u)>5\delta$.}
+Use \cref{gra:uncolored} once with balances $b'$ and the current
+costs, dropping the label constraint. Return the empty
+set if infeasible. At the resulting traces keep all cheapest
+labels for each table. Starting from the arcs' total
+label, add these sets one at a time, keeping a predecessor for
+each attainable sum. Return one assignment per final sum.
+
+On a branch satisfying \cref{gra:partitionstep}(a)--(c), the
+restriction of $X$ is optimal without the label constraint. Otherwise we could improve $X$ locally on
+$S(u,v)$ for a covering pair, contrary to \cref{gra:partitionstep}(c).
+Indeed, each changed table has at least two terminals in $V_0$ and its old and new traces
+vanish elsewhere. Substituting the returned optimum into $X$
+therefore preserves the total cost, so by
+\cref{gra:normalize} the counts and traces are unchanged. Thus $X$ uses only cheapest labels at these
+traces and our set realizes its local label at the same cost.
+
+\paragraph{Case 2: some pair $(u,v)$ covering $V_0$ has $d(v,u)\le5\delta$.}
+Fix one such pair. For $w\in V_0$ take $\phi(w)$ to be the gain of a shortest
+$u$-to-$w$ path. Every arc $ww'$ of $D$ internal to $V_0$ with
+$w\ne w'$ and $c_{ww'}\le\delta a$ satisfies
+\begin{equation}\label{gra:switch}
+          \gamma(ww')+\phi(w)-\phi(w')\in L .
+\end{equation}
+First bound the vertex length $y_{w'}$ paid for entering $w'$. By
+\eqref{gra:length} it suffices to find a nonempty path ending
+at $w'$ of length at most $5\delta$. If $w'\ne u$, use a shortest
+path from $u$, of length at most $2\delta$. If $w'=u\ne v$, use
+a shortest path from $v$, of length at most $5\delta$. Finally, if $w'=u=v$, a shortest
+path from $w$ to $v$ has length at most $2\delta$ and $w\ne w'$.
+Thus $\ell(ww')=c_{ww'}/a+y_{w'}\le6\delta$.
+Follow a shortest $u$-to-$w$ path and then $ww'$, or a
+shortest $u$-to-$w'$ path. Close both by the same shortest paths from $w'$
+to $v$ and from $v$ to $u$. Both closed walks have length at
+most $(2+6+2+5)\delta<1$. Their gains lie in $L$ by
+\cref{gra:estimate}, giving \eqref{gra:switch} by subtraction.
+
+To bound the costs of table entries while preserving splitting, for each
+remaining table $j$ in $V_0$ choose
+\[
+  s_j=2^i\tau,\quad 0\le i\le Z,\qquad
+  \text{with no entry cost in }(s_j,2s_j].
+\]
+There are $Z+1$ disjoint intervals and at most $Z$ finite entries.
+Keeping entries of cost at most $s_j$ preserves $(0,0)$ and,
+on a branch satisfying \cref{gra:partitionstep}(a)--(c), the entry of $X$ by \cref{gra:partitionstep}(b). For any two retained endpoints use their
+old splitting list. Applying \eqref{gra:partition} to a block
+and its complement bounds the sum of their costs by $2s_j$.
+Since both costs are nonnegative and neither lies in
+$(s_j,2s_j]$, both are at most $s_j$. Thus every block survives
+and the same list works for every partition.
+
+Extend $\phi$ by zero on the isolated outside terminals and switch
+by $\phi$ as in \cref{sec:walls}. On arcs this gives
+\eqref{gra:switch}, and at a table it adds $\phi^\top \partial_jq$ to $h$. To see that all retained labels
+now lie in $L$, split any retained entry from $(0,0)$. By the
+singleton partition the cost of each increment is at most
+\[
+                    s_j\le 2^Z\tau=\delta a/2.
+\]
+For a zero-trace increment this bound is less than $3a$. The table is unreserved, since every branch fixes the reserved tables, so the increment's
+label lies in $Y_j\subseteq H\subseteq L$.
+Each unit transfer is an arc of $D$ of cost at most $\delta a$.
+Both terminals lie in $V_0$ by conformality and are distinct by
+\cref{gra:normalize}. Thus \eqref{gra:switch} applies.
+Summing the switched increments proves the assertion.
+
+By \cref{gra:split} the affine switch preserves splitting.
+To see that it does so over $L$ itself, consider a splitting
+list between retained entries. Each switched label increment
+is the difference between two labels in $L$, the one at its
+singleton block and the one at the starting entry.
+
+This leaves a flow problem on the proper subgroup $L$.
+For each $h\in L$ apply the inductive algorithm with switched
+target $h$ and undo the switches on the returned entries. A
+successful answer gives an assignment with original label $h-\phi^\top b'$
+at precisely the returned cost. Write $\partial e$ for the net outflows of one unit on $e$. Summing over the arcs and tables
+of this cell gives
+\[
+ \sum_e x_e\bigl(\gamma_e+\phi^\top\partial e\bigr)
+       +\sum_j(h_j+\phi^\top \partial_jq_j)
+ =\gamma^\top x+\sum_j h_j+\phi^\top b'.
+\]
+On a branch satisfying \cref{gra:partitionstep}(a)--(c), the restriction of $X$ survived the
+cost cutoff, so the call for its switched label gives the guarantee.
+\end{proof}
+
+\subsection{Proof of Theorem~\ref*{thm:graphic} and consequences}
+
+For $|G|=1$ apply \cref{gra:uncolored}. Otherwise use
+\cref{gra:normalize}, impose the bounds of \cref{gra:sparse}, and test the estimates in \eqref{gra:scales}
+by \cref{gra:estimate}. For each surviving estimate enumerate
+the branches of \cref{gra:partitionstep} and compute the sets
+of \cref{gra:cellstep}. Discard a branch if any set is empty.
+
+\paragraph{Combining the local assignments.}
+Every cell has a different membership vector of at most $2\Xi_4$
+bits, so there are at most $2^{2\Xi_4}$ cells. Try all tuples of
+one assignment per cell, at most $|G|^{2^{2\Xi_4}}$ possibilities.
+Together with the fixed choices, retain those with label $r$,
+undo the residual transformation, and verify feasibility and
+cost against the input of this call.
+
+If the residual problem is feasible, an estimate with $z\le \hat z\le2z$ survives and has a branch satisfying \cref{gra:partitionstep}(a)--(c). Its sets realize
+all the local labels of $X$ simultaneously at no higher cost,
+so the cheapest verified solution over all branches is optimal.
+Absence of any such solution certifies infeasibility.
+
+\Cref{gra:timeproof} bounds the running time and the bit sizes.\qed
+
+\statementspace
+\begin{corollary}[Flows, cycle packings, and matchings]\label{cor:gra:flows}
+For every fixed finite abelian group $G$ one can solve each of the following minimum-cost
+problems, with arbitrary rational costs and a prescribed sum of labels in $G$, by a deterministic strongly polynomial algorithm.
+\begin{itemize}
+\item Integral flows with prescribed balances and finite integral bounds.
+\item Directed cycle packings.
+\item Bipartite perfect matchings.
+\end{itemize}
+\end{corollary}
+
+\begin{proof}
+Omit the tables for the flow result. Subdividing a loop into a digon
+through a private zero-balance vertex, with its cost and label on one
+arc and its bounds on both, handles loops. For packings split each vertex $v$ by a zero-cost,
+zero-label arc $v^-\to v^+$ and replace each arc $uv$ by
+$u^+\to v^-$ with its original cost and label. With zero balances
+and bounds $[0,1]$, integral flows are precisely packings. For perfect matchings orient edges from left to
+right and use unit capacities and zero lower bounds. Give the
+left vertices balance one and the right vertices balance minus one.
+\end{proof}
+

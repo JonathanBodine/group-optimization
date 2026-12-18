@@ -1,0 +1,12 @@
+{
+  "challenge_module": "Challenges.GroupConstrainedIP.VertexLengths",
+  "solution_module": "GroupOptimization.GroupConstrainedIP.VertexLengths",
+  "theorem_names": [
+    "GroupOptimization.GroupConstrainedIP.vertexLengths"
+  ],
+  "permitted_axioms": [
+    "propext",
+    "Quot.sound",
+    "Classical.choice"
+  ]
+}

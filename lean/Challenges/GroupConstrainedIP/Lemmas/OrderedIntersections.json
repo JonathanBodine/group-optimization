@@ -1,0 +1,12 @@
+{
+  "challenge_module": "Challenges.GroupConstrainedIP.Lemmas.ObtainingACycleOfWellLinkedSets",
+  "solution_module": "GroupOptimization.GroupConstrainedIP.Lemmas.ObtainingACycleOfWellLinkedSets",
+  "theorem_names": [
+    "GroupOptimization.GroupConstrainedIP.orderedIntersections"
+  ],
+  "permitted_axioms": [
+    "propext",
+    "Quot.sound",
+    "Classical.choice"
+  ]
+}

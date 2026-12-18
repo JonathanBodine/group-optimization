@@ -1,0 +1,12 @@
+{
+  "challenge_module": "Challenges.GroupConstrainedIP.Dilation",
+  "solution_module": "GroupOptimization.GroupConstrainedIP.Dilation",
+  "theorem_names": [
+    "GroupOptimization.GroupConstrainedIP.dilation"
+  ],
+  "permitted_axioms": [
+    "propext",
+    "Quot.sound",
+    "Classical.choice"
+  ]
+}

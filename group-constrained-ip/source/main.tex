@@ -1,0 +1,83 @@
+\documentclass[11pt]{article}
+\usepackage[backend=biber,bibencoding=utf8,texencoding=ascii,style=alphabetic,sorting=nyt,maxbibnames=99,
+  maxalphanames=4,minalphanames=3,doi=false,url=false,eprint=false,isbn=false]{biblatex}
+\DeclareLabelalphaTemplate{%
+  \labelelement{%
+    \field[final]{shorthand}
+    \field[strwidth=3,strside=left,ifnames=1]{labelname}
+    \field[strwidth=1,strside=left]{labelname}}
+  \labelelement{\field{year}}}
+\renewcommand*{\bibfont}{\small\raggedright}
+\addbibresource{references.bib}
+\addbibresource{walls.bib}
+\addbibresource{graphic.bib}
+\input{preamble}
+\renewcommand{\shorttitle}{Integer programming beyond total unimodularity}
+\hypersetup{pdftitle={Strongly Polynomial Algorithms for Integer Programming beyond Total Unimodularity}}
+\title{Strongly Polynomial Algorithms for\\Integer Programming beyond Total Unimodularity}
+\author{%
+  \begin{tabular}[t]{c}Jonathan Bodine\\ \normalsize\texttt{jonathan.m.bodine@berkeley.edu}\end{tabular}
+  \qquad
+  \begin{tabular}[t]{c}Phillip Kerger\\ \normalsize\texttt{kerger@berkeley.edu}\end{tabular}
+  \\[0.8em]
+  \normalsize Department of Industrial Engineering and Operations Research\\
+  \normalsize University of California, Berkeley}
+\hypersetup{pdfauthor={ Jonathan Bodine, Phillip Kerger}}
+\DeclareMathOperator{\stab}{Stab}
+
+\begin{document}
+\maketitle
+\vspace{-.75em}
+\begin{abstract}
+Integer programs $\min \{c^Tx: Ax\leq b, x \in \mathbb{Z}^n\}$ whose constraint matrix $A$ has maximal subdeterminants bounded in absolute value by a fixed $\Delta$ have long been conjectured to be solvable in polynomial time. Artmann, Weismantel, and Zenklusen resolved the bimodular case ($\Delta = 2$), and subsequent work developed randomized algorithms for the feasibility problem of the \textit{strictly $\Delta$}-modular case, where the maximal subdeterminants are required to be exactly in $\{-\Delta, 0, \Delta\}$, for $\Delta = 3$ and $4$. In this paper, we provide a \textit{deterministic} strongly polynomial time algorithm for the strictly $\Delta$-modular case for \textit{every} fixed $\Delta$, resolving a conjecture of N\"agele, N\"obel, Santiago, and Zenklusen. More generally, we obtain a deterministic strongly polynomial algorithm for \(\Delta\)-modular integer programs whose constraint matrix has a regular row matroid, even if regularity holds only after deleting a set of rows of bounded rank.
+
+Our main algorithmic result is a deterministic strongly polynomial algorithm for integer programs with a totally unimodular constraint matrix and one additional constraint expressed in a fixed finite abelian group. Each variable is assigned a group element, and we prescribe the sum of these elements weighted by the corresponding variables. This captures any fixed number of simultaneous linear congruences modulo arbitrary fixed integers.
+
+We also obtain a deterministic strongly polynomial algorithm for integer programs whose constraint matrix has bounded subdeterminants of all orders and can be made totally unimodular by deleting a bounded number of rows and columns.
+
+\titlekeywords{integer programming, total unimodularity, group
+constraints, $\Delta$-modular matrices, strongly polynomial algorithms,
+matroid decomposition}{90C10 (primary); 90C27, 05B35, 68Q25 (secondary)}
+\end{abstract}
+
+\articlecontents
+\input{sections/introduction}
+\input{sections/foundations}
+\input{sections/bags}
+\input{sections/graphic-ports}
+\input{sections/assembly}
+\input{sections/cographic}
+\input{sections/walls}
+\input{sections/graphic-packing}
+\input{sections/graphic}
+\input{sections/equations}
+\input{sections/readings}
+\input{sections/regular}
+\input{sections/near}
+\input{sections/dilation}
+\input{sections/affine}
+
+\appendix
+\addtocontents{toc}{\protect\addvspace{.45em}}
+\input{sections/decomposition}
+\input{sections/stars}
+\input{sections/walls-appendix}
+\input{sections/wall-arguments}
+\input{sections/arithmetic}
+\input{sections/preprocessing}
+\input{sections/flow-proofs}
+\input{sections/equation-extensions}
+\input{sections/quotient}
+\input{sections/alphabet-proofs}
+\input{sections/verification}
+
+\section*{Use of AI}
+The results and proofs in this paper were derived with the help of AI agents, which also assisted in drafting the manuscript.
+The authors directed the work and take full responsibility for its content and all statements therein. All numbered results are formally verified
+in Lean 4; see \url{https://github.com/JonathanBodine/group-optimization}.
+
+\begingroup
+\small\raggedright
+\printbibliography
+\endgroup
+\end{document}

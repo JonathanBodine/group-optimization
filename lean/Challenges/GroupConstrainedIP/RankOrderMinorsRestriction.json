@@ -1,0 +1,12 @@
+{
+  "challenge_module": "Challenges.GroupConstrainedIP.RankOrderMinorsRestriction",
+  "solution_module": "GroupOptimization.GroupConstrainedIP.RankOrderMinorsRestriction",
+  "theorem_names": [
+    "GroupOptimization.GroupConstrainedIP.rankOrderMinorsRestriction"
+  ],
+  "permitted_axioms": [
+    "propext",
+    "Quot.sound",
+    "Classical.choice"
+  ]
+}
