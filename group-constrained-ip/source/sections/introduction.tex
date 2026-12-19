@@ -295,10 +295,10 @@ deterministic strongly polynomial algorithm for
 for every integer $t\ge2$, with $t$ part of the input.
 \end{theorem}
 
-\Cref{tab:integer} compares the hypotheses of the integer
-programming results.
+\Cref{tab:integer} summarizes the hypotheses of our integer programming
+results, and \cref{tab:prior} compares our algorithms with earlier work.
 
-\begin{table}[b]
+\begin{table}[!p]
 \caption{Integer programming applications. The determinant and
 deletion bounds are fixed. The first
 three results allow a simultaneous constraint in any fixed finite
@@ -324,17 +324,7 @@ $b$ integral, $t\ge2$ integral & \cref{sec:dilation}\\
 \end{tabular}
 \end{table}
 
-\paragraph{Comparison with previous work.}
-For parity constraints ($|G|=2$) the bimodular algorithm of Artmann,
-Weismantel, and Zenklusen optimizes over a TU system
-\cite[Lemma~2.2 and Theorem~1.1]{AWZ}. For larger groups, earlier
-algorithms for a general TU system with a label constraint decide
-feasibility when at most three labels are excluded, while prescribing a single label excludes $|G|-1$ labels.
-One call of \cref{thm:tu} per permitted label gives deterministic
-optimization for every set of permitted labels. \Cref{tab:prior} compares
-our results with earlier work.
-
-\begin{table}[htbp]
+\begin{table}[!p]
 \caption{Comparison with previous results, where $G$ is a fixed finite abelian group.}\label{tab:prior}
 \medskip
 \centering\small
@@ -364,6 +354,64 @@ Bounded minors of all orders and boundedly many row and column deletions
 \bottomrule
 \end{tabular}
 \end{table}
+
+\FloatBarrier
+\paragraph{Comparison with previous work.}
+For parity constraints ($|G|=2$) the bimodular algorithm of Artmann,
+Weismantel, and Zenklusen optimizes over a TU system
+\cite[Lemma~2.2 and Theorem~1.1]{AWZ}. For larger groups, earlier
+algorithms for a general TU system with a label constraint decide
+feasibility when at most three labels are excluded, while prescribing a single label excludes $|G|-1$ labels.
+One call of \cref{thm:tu} per permitted label gives deterministic
+optimization for every set of permitted labels.
+
+\subsection{Limitations and related NP-hard problems}\label{sec:limitations}
+
+Two familiar problems illustrate how large the minors of a constraint
+matrix can be even when all its entries are in $\{0,\pm1\}$. In both
+formulations we include the bounds on the binary variables as rows of
+the matrix.
+
+\paragraph{Vertex cover.}
+The standard formulation of minimum vertex cover minimizes $\sum_v x_v$
+over binary variables subject to $x_u+x_v\ge 1$ for each edge $uv$.
+The problem is NP-hard even on graphs of maximum degree
+three~\cite[Theorem~2.6]{GJS}.
+Although each edge constraint has just two nonzero coefficients, the
+constraint matrix need not be bimodular. For example, the unsigned
+edge-vertex incidence matrix of a triangle has determinant of absolute
+value two. If the graph contains $k$ vertex-disjoint triangles, take
+their $3k$ edge rows and the upper bound $x_v\le 1$ for each remaining
+vertex. Up to row and column permutations, these rows form a block
+diagonal matrix with $k$ triangle blocks and an identity block.
+Thus the formulation has a maximal minor of absolute value $2^k$.
+
+\paragraph{Balanced cut.}
+Consider a minimum $s$--$t$ cut in an undirected graph on an even number
+$n$ of vertices. Give each vertex a binary variable $x_v$ and each
+orientation $uv$ of each edge a separate binary variable $y_{uv}$.
+We minimize $\sum_{uv} y_{uv}$ subject to $x_s=1$, $x_t=0$, and
+$x_u-x_v\le y_{uv}$ for every arc $uv$. For fixed $x$, each edge
+crossing the cut contributes exactly one to the minimum.
+On the vertex columns, the arc rows form the transpose of a directed
+incidence matrix. Appending the columns for $y$, which form $-I$, and
+the signed unit rows for the remaining constraints preserves total
+unimodularity.
+
+By \cref{thm:tu}, we can prescribe the size of the side containing $s$
+modulo any fixed positive integer. If we require the two sides to have
+equal size by adding the single equation $\sum_v x_v=n/2$, we obtain the NP-hard
+balanced $s$--$t$ cut problem~\cite[Theorem~1.3]{GJS}.
+
+Deleting the balance row restores total unimodularity, but
+\cref{cor:deletions} bounds the minors of the original matrix.
+To see how large these can be, suppose the graph is connected.
+Restrict the balance row and the arc rows of an arbitrarily oriented
+spanning tree to the $n$ vertex columns. Adding all other columns to
+the first leaves a single nonzero entry in that column, namely $n$ in
+the balance row. Its cofactor is $\pm1$ since deleting that row and
+column leaves a reduced incidence matrix of a tree. Thus this minor
+has absolute value $n$.
 
 \subsection{Proof strategy and organization of the paper}\label{sec:introstrategy}
 

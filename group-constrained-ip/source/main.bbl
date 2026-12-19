@@ -669,6 +669,47 @@
       \verb 10.1145/3695985
       \endverb
     \endentry
+    \entry{GJS}{article}{}
+      \name{author}{3}{}{%
+        {{hash=50556c80ab8b9d3acdb773d66b18a466}{%
+           family={Garey},
+           familyi={G\bibinitperiod},
+           given={M.\bibnamedelimi R.},
+           giveni={M\bibinitperiod\bibinitdelim R\bibinitperiod}}}%
+        {{hash=21d5b87b854f14113dbb3442620163df}{%
+           family={Johnson},
+           familyi={J\bibinitperiod},
+           given={D.\bibnamedelimi S.},
+           giveni={D\bibinitperiod\bibinitdelim S\bibinitperiod}}}%
+        {{hash=3ac2c751e8ab5fb61918650ab92974dc}{%
+           family={Stockmeyer},
+           familyi={S\bibinitperiod},
+           given={L.},
+           giveni={L\bibinitperiod}}}%
+      }
+      \strng{namehash}{4ef36d8cb777b861c4392980e13da6f7}
+      \strng{fullhash}{4ef36d8cb777b861c4392980e13da6f7}
+      \strng{bibnamehash}{4ef36d8cb777b861c4392980e13da6f7}
+      \strng{authorbibnamehash}{4ef36d8cb777b861c4392980e13da6f7}
+      \strng{authornamehash}{4ef36d8cb777b861c4392980e13da6f7}
+      \strng{authorfullhash}{4ef36d8cb777b861c4392980e13da6f7}
+      \field{labelalpha}{GJS1976}
+      \field{sortinit}{G}
+      \field{sortinithash}{32d67eca0634bf53703493fb1090a2e8}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{journaltitle}{Theoretical Computer Science}
+      \field{note}{\href{https://doi.org/10.1016/0304-3975(76)90059-1}{doi:10.1016/0304-3975(76)90059-1}}
+      \field{number}{3}
+      \field{title}{Some simplified {NP}-complete graph problems}
+      \field{volume}{1}
+      \field{year}{1976}
+      \field{pages}{237\bibrangedash 267}
+      \range{pages}{31}
+      \verb{doi}
+      \verb 10.1016/0304-3975(76)90059-1
+      \endverb
+    \endentry
     \entry{GSW}{article}{}
       \name{author}{3}{}{%
         {{hash=37e3c3216dcbfaa25ba68780373f96da}{%
