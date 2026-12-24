@@ -1,0 +1,399 @@
+\section{Introduction}\label{sec:intro}
+
+Consider the integer linear program
+\begin{equation}\label{eq:ip}
+  \max\{c^\top x : Ax \le b,\ x \in \Z^n\}
+\end{equation}
+with integral constraints $A \in \Z^{m \times n}$ and $b \in \Z^m$, and
+rational objective $c \in \Q^n$. When $A$ has rank $s$, we call its $s \times s$
+subdeterminants its \emph{rank-order minors} (or \emph{maximal minors} when
+$A$ has full column rank), and we write $\Delta(A)$ as the largest
+absolute value of a rank-order minor of $A$. 
+When $\Delta(A) \le 1$, the unimodular case, Cramer's rule implies that every minimal face of the
+LP relaxation
+$\{x \in \R^n : Ax \le b\}$ contains an integer point, and so \eqref{eq:ip}
+reduces to linear programming.
+
+A longstanding open question asks whether \eqref{eq:ip} remains solvable in
+polynomial time whenever $\Delta(A)$ is fixed \cite{Shevchenko}; 
+Artmann, Weismantel, and Zenklusen~\cite{AWZ} settled the first case beyond
+unimodularity by giving a strongly polynomial algorithm for the
+\emph{bimodular} case $\Delta(A) \le 2$. In this paper we settle the
+next case, $\Delta(A) \le 3$, which we call \emph{trimodular} integer
+programming.
+
+To see where the difficulty lies, let $v$ be an optimal vertex of the LP
+relaxation of \eqref{eq:ip}. If $v$ is fractional, the least common denominator $p$ of its entries is $2$ or $3$, and divides the determinant of every row basis
+of the submatrix $T$ of inequalities tight at $v$. Since $\Delta(A) \le 3$,
+every nonzero maximal minor of $T$ has absolute value $p$. A matrix of full
+column rank whose nonzero maximal minors all share the same absolute value
+$\Delta$ is called \emph{strictly $\Delta$-modular}. Choosing a row basis $B$
+of $T$ and changing variables to $z = Bx$ transforms $T$ into $TB^{-1}$,
+which is \emph{totally unimodular} (TU), meaning that every minor (of any order) lies
+in $\{0, 1, -1\}$. Indeed, completing any square submatrix of $TB^{-1}$ with
+rows of $BB^{-1} = I_n$ expresses its determinant as the ratio of two maximal
+minors of $T$. In the $z$-coordinates, integrality of $x = B^{-1}z$ amounts
+to $z \in B\Z^n$, a single linear congruence modulo the prime $p$.
+
+The obstacle in the general trimodular problem is restoring the inequalities
+that are slack at $v$. Even in two variables, an integer optimum of the tight
+system can violate a slack inequality. For example, consider
+\begin{equation}\label{eq:example}
+  \max\{x + y : 0 \le x,\ 3x \le 2,\ y \le 0,\ y - 2x \le -1,\ x,y \in \Z\}.
+\end{equation}
+Here $\Delta(A) = 3$ and the unique LP optimum is $v = (2/3, 0)$. The
+inequalities tight at $v$ are $3x \le 2$ and $y \le 0$, whose unique integer
+optimum is $(0, 0)$. That point violates $y - 2x \le -1$, which had slack
+$1/3$ at $v$, and the true integer optimum of \eqref{eq:example} is $(0, -1)$.
+
+The size of the slacks matters. For a polyhedron $P = \{x : Ax \le b\}$ and an
+integer $t \ge 1$, the dilation $tP$ multiplies every slack at $v$ by $t$.
+Our companion paper \cite[Theorem~1.8]{Companion} gives a deterministic
+strongly polynomial algorithm for trimodular integer programming over $tP$ for
+every integer $t \ge 2$, because slacks of size at least $2/3$ allow one to
+choose an integer optimum of the tight system that automatically satisfies all
+omitted inequalities. Example~\eqref{eq:example} illustrates the breakdown at
+$t = 1$, the case left open in \cite[Section~1.3]{Companion}.
+
+\subsection{Main results}\label{sub:contributions}
+
+We resolve the trimodular case in full generality.
+
+\statementspace[6]
+\begin{theorem}[Trimodular integer programming]\label{thm:main}
+Let $A \in \Z^{m \times n}$ have all rank-order minors of absolute value at
+most $3$, and let $b \in \Z^m$ and $c \in \Q^n$. There is a deterministic
+strongly polynomial algorithm for \eqref{eq:ip}. It reports infeasibility,
+returns an optimal integer solution if the optimum is finite, or returns a
+feasible integer point together with an integral direction $d \in \Z^n$
+satisfying $Ad \le 0$ and $c^\top d > 0$ if the problem is unbounded.
+\end{theorem}
+
+The algorithm is uniform in $m$ and $n$ and operates in the arithmetic model
+of \cite[Section~2.1 and Appendix~J]{Companion}: exact rational arithmetic,
+comparisons, and integer division with remainder by a positive integer have
+unit cost, while operations on indices and explicit bit strings are charged at
+bit cost. The number of operations is bounded by a polynomial in $m$ and $n$,
+and every intermediate number has binary encoding length polynomial in the
+encoding length of the input. The degree of the polynomial running time
+depends on an absolute constant that we do not evaluate explicitly; the
+algorithm discovers a valid parameter ``on the fly" by successive doubling and
+verifies its output directly.
+
+\paragraph{Comparison with prior work.}
+N\"agele, Santiago, and Zenklusen \cite[Theorem~1]{NSZ} gave a randomized
+strongly polynomial algorithm for deciding \emph{feasibility} of a TU system
+with a single congruence modulo $3$, which by the basis change above decides
+feasibility of strictly $3$-modular integer programs. Our companion paper
+\cite[Theorems~1.1 and~1.4]{Companion} gives deterministic strongly polynomial
+\emph{optimization} for TU systems with a constraint in any fixed finite
+abelian group, and consequently for strictly $\Delta$-modular integer programs
+for every fixed $\Delta$. In this paper we invoke that deterministic
+optimization subroutine only for the cyclic groups $\Z/2\Z$ and $\Z/3\Z$.
+Polynomial-time algorithms for general fixed $\Delta$ are also known under
+structural assumptions on the constraint matrix, such as two nonzeros per row
+(Fiorini, Joret, Weltge, and Yuditsky~\cite{FJWY}) or cographic/regular
+matroid structure (Aprile et al.~\cite{Aprile}; \cite[Theorem~1.5]{Companion}).
+\Cref{tab:prior} summarizes the deterministic strongly polynomial optimization
+results in this line of work. Unlike \cite[Theorem~1.5]{Companion},
+\cref{thm:main} imposes no condition on the row matroid of $A$, and the
+determinant bound applies only to rank-order minors; for instance, the matrix
+with rows $(1, N)$ and $(0, 3)$ is trimodular for every integer $N$.
+
+\begin{table}[!tb]
+\caption{Deterministic strongly polynomial optimization for \eqref{eq:ip},
+suppressing optional group constraints. The middle column lists the allowed
+absolute values of nonzero rank-order minors of $A$ (with full column rank
+required in the first two rows).}
+\label{tab:prior}
+\medskip
+\centering\small
+\renewcommand{\arraystretch}{1.17}
+\begin{tabular}{@{}>{\raggedright\arraybackslash}p{.405\linewidth}
+                   >{\raggedright\arraybackslash}p{.155\linewidth}
+                   >{\raggedright\arraybackslash}p{.365\linewidth}@{}}
+\toprule
+Result & Magnitudes & Further hypothesis\\
+\midrule
+Artmann, Weismantel, and Zenklusen~\cite{AWZ} & $1, 2$ & None\\
+Companion paper \cite[Theorem~1.4]{Companion} & $\Delta$ & Fixed $\Delta$\\
+Companion paper \cite[Theorem~1.5]{Companion} & $1, \dots, \Delta$ &
+  Fixed $\Delta$ and regular row matroid after deleting rows of bounded rank\\
+Companion paper \cite[Theorem~1.8]{Companion} & $1, 2, 3$ &
+  $b = tb'$ for integral $b'$ and integer $t \ge 2$\\
+\Cref{thm:main} & $1, 2, 3$ & None\\
+\bottomrule
+\end{tabular}
+\end{table}
+
+\paragraph{Enumeration on a modularly dependent row set.}
+As a first step, we reduce \eqref{eq:ip} in strongly polynomial time to a
+short-data problem inside a unit box
+\[
+  0 \le a + Qx \le \mathbf{1}, \qquad x \in \Z^d,
+\]
+where $Q$ still has full column rank and $\Delta(Q) \le 3$, and specified row
+values may be fixed to $0$. At every integer point, each row value
+$s_i(x) = a_i + Q_i x$ is a bit in $\{0, 1\}$.
+
+Suppose $J$ is a set of linearly independent rows of $Q$ that are linearly
+dependent modulo $p$, for $p \in \{2, 3\}$. Every row basis of $Q$ containing
+$J$ has determinant divisible by $p$, and hence of absolute value $p$. Once we
+fix the binary values of $s_i(x)$ for $i \in J$ in a way consistent with the
+modular dependence, every vertex of the resulting LP face is integral, so we
+can optimize over that face by linear programming.
+
+A set $J$ can be arbitrarily large, so enumerating all binary patterns on $J$
+is infeasible. Instead, given a fractional point $u$ of the LP relaxation
+satisfying an objective threshold, we search for a modularly dependent set $J$
+whose row values $s_i = s_i(u)$ are close to binary in total:
+\begin{equation}\label{eq:distance}
+  \sum_{i \in J} \min\{s_i, 1 - s_i\} \le K_*,
+\end{equation}
+where $K_*$ is an absolute integer constant. Rounding each $s_i$ ($i \in J$)
+to its nearest bit and enumerating all bit patterns on $J$ that differ from
+this rounded vector in at most $K_*$ coordinates requires only $O(|J|^{K_*})$
+branches. If none of the resulting integral-vertex LPs produces a qualifying
+integer point, then every qualifying integer point must differ from the
+rounded vector in at least $K_* + 1$ entries of $J$. Because the $\ell_1$
+distance to a fixed binary vector is an affine function on $[0, 1]^J$, this
+gives a valid separating inequality violated at $u$ by at least $1$.
+
+\paragraph{Two structural theorems.}
+Finding the row set $J$ in \eqref{eq:distance} rests on two structural results
+that are of independent interest.
+
+The first result converts a fractional cover of charged circuits in a TU
+kernel into an integral representative of the congruence with bounded weighted
+$\ell_1$-norm. Recall that a \emph{circuit} of a rational linear subspace
+$V \subseteq \R^N$ is a nonzero integral vector $q \in V \cap \Z^N$ whose
+entries have greatest common divisor $1$ and whose support is
+inclusion-minimal among nonzero vectors of $V$; both $q$ and $-q$ are
+circuits. When $V$ is the kernel of a TU matrix, every circuit has entries in
+$\{0, 1, -1\}$. Given a prime $p$ and an integral row $h \in \Z^{1 \times N}$,
+we call a circuit $q$ \emph{charged} if $hq \not\equiv 0 \pmod p$, and
+\emph{neutral} otherwise.
+
+\statementspace[8]
+\begin{theorem}[Representing a congruence on a TU kernel]\label{thm:rep}
+Let $p \in \{2, 3\}$, let $V \subseteq \R^N$ be the kernel of a TU matrix,
+and let $h \in \Z^{1 \times N}$ be an integral row satisfying $|hq| \le 3$ for
+every circuit $q$ of $V$. Let $x \in V$ be a nonnegative vector. If a
+nonnegative row $c \in \R_{\ge 0}^{1 \times N}$ satisfies $cq \ge 1$ for every
+nonnegative charged circuit $q$ of $V$, then there exists an integral row
+$a \in \Z^{1 \times N}$ such that
+\[
+  ay \equiv hy \pmod p \quad \text{for all } y \in V \cap \Z^N,
+  \qquad \sum_{i=1}^N |a_i| x_i \le 1170\, cx.
+\]
+Given the TU matrix, $p$, $h$, and rational $x$ and $c$, such a row $a$ can
+be computed in polynomial binary time.
+\end{theorem}
+
+Conversely, the entrywise absolute values of any integral representative $a$
+pay at least $1$ on every nonnegative charged circuit, so \cref{thm:rep}
+bounds the integrality gap between fractional covers and integral
+representatives of the congruence, tested against any nonnegative vector in
+$V$. In our algorithm, the entries of $x$ are the displacements of tight rows
+at a fractional vertex; once \cref{thm:rep} returns a representative $a$ of
+bounded cost, eliminating linear dependences yields a row set $J$ satisfying
+\eqref{eq:distance}.
+
+The second structural theorem supplies the low-cost fractional cover needed to
+invoke \cref{thm:rep}. At a fractional vertex $v$ of denominator $3$ of the
+unit box, complement the tight rows so they start at $0$ and the remaining
+(loose) rows so they start at $1/3$. Passing to tight-basis displacement
+coordinates $y = B(x - v)$ produces a TU matrix $D$ containing $I_n$ and a
+loose matrix $F$ such that $3F$ is integral and every row of $3F$ reduces to
+the same nonzero row $\gamma$ modulo $3$. Every vector $y$ in the pointed cone
+$K = \{y : Dy \ge 0\}$ decomposes as a nonnegative combination of primitive
+integral generators of extreme rays of $K$, which we simply call \emph{rays}
+of $K$. A ray $r$ is \emph{charged} if $\gamma r \not\equiv 0 \pmod 3$, and
+\emph{neutral} otherwise. By LP duality, a fractional cover of charged rays
+with cost at most $R$ on $Dz$ exists if and only if every nonnegative
+decomposition of $z$ into rays of $K$ puts total weight at most $R$ on the
+charged rays.
+
+\statementspace[8]
+\begin{theorem}[Weight of charged circuits]\label{thm:mass}
+There exists an absolute integer constant $R \ge 2$ with the following
+property. Let $D$ be an integral matrix with $n$ columns containing all rows
+of $I_n$, and let $F$ be a matrix with $n$ columns and at least one row.
+Suppose that every minor (of any order) of $\binom{D}{F}$ has absolute value at most
+$1$, and that every row of $3F$ is integral and has the same nonzero reduction
+$\gamma \in (\Z/3\Z)^{1 \times n}$ modulo $3$. Set
+\[
+  K = \{y \in \R^n : Dy \ge 0\}, \qquad
+  Q_3 = \{y \in \R^n : 0 \le Dy \le \mathbf{1},\ -\tfrac13\mathbf{1} \le Fy
+        \le \tfrac23\mathbf{1}\}.
+\]
+Let $L \in \R^{1 \times n}$ be a linear form that is nonnegative on $K$, and
+let $z \in Q_3$ satisfy $Lz \le 2$. If there is no integral vector
+$y \in Q_3 \cap \Z^n$ with $\gamma y \equiv 2 \pmod 3$ and $Ly \le 1$, then in
+every representation of $z$ as a nonnegative combination of primitive integral
+extreme rays of $K$, the sum of the coefficients on charged rays is at most
+$R$.
+\end{theorem}
+
+The factor of $2$ between the allowed loss $Lz \le 2$ at the real point $z$
+and the target loss $Ly \le 1$ at an integral point $y$ gives the headroom
+needed when the LP optimum has denominator $2$ and the algorithm shifts to an
+adjacent vertex of denominator $3$.
+
+\subsection{Overview of the proof and organization}\label{sub:overview}
+
+\Cref{fig:plan} displays the logical dependencies among the sections of the
+paper.
+
+\begin{figure}[!tb]
+\centering
+\begin{tikzpicture}[
+  font=\small,
+  block/.style={draw=ink,rounded corners=2pt,fill=ink!3,align=center,
+          minimum height=1.04cm,text width=4.15cm,inner sep=3pt},
+  part/.style={block,draw=accent,fill=accent!5},
+  link/.style={draw=ink,semithick,-{Stealth[length=2mm]}}]
+  \node[block] (rep) at (0,0) {Congruence\\representatives\\\cref{sec:rep} (\cref{thm:rep})};
+  \node[block] (sites) at (5.15,0) {Sites and linkage\\\cref{sec:sites,sec:linkage}};
+  \node[block] (caps) at (10.3,0) {Caps and integral bound\\\cref{sec:caps} (\cref{thm:integral})};
+  \node[part] (round) at (5.15,-1.95) {Rounding and dyadic batching\\\cref{sec:round}};
+  \node[part] (neg) at (5.15,-3.85) {Reduction to one sign\\\cref{sec:negative}};
+  \node[part] (pos) at (5.15,-5.75) {Positive gains and weight\\\cref{sec:positive} (\cref{thm:mass})};
+  \node[block] (unit) at (10.3,-5.75) {Reduction to a unit box\\\cref{sec:reduction}};
+  \node[block,draw=rust,fill=rust!5,text width=5.5cm] (main) at (5.15,-7.65)
+          {Trimodular integer programming\\\cref{sec:decision} (\cref{thm:main})};
+  \draw[link] (sites) -- (caps);
+  \draw[link] (caps) |- (round.east);
+  \draw[link] (rep) |- (round.west);
+  \draw[link] (round) -- (neg);
+  \draw[link] (rep.south) |- (neg.west);
+  \draw[link] (neg) -- (pos);
+  \draw[link] (sites.south east) -- ++(.45,-.35) |- (pos.east);
+  \draw[link] (pos) -- (main);
+  \draw[link] (unit) |- (main.east);
+  \draw[link] (rep.west) -- ++(-.4,0) |- (main.west);
+\end{tikzpicture}
+\caption{Dependencies in the proof of \cref{thm:main}. Arrows point from a
+result to a section that uses it. \Cref{sec:reduction} invokes lineality
+removal and column-space proximity \cite[Lemmas~11.2 and~H.1]{Companion}, and
+\cref{sec:decision} invokes TU optimization with a single congruence modulo
+$2$ or $3$ \cite[Corollary~5.4]{Companion}.}
+\label{fig:plan}
+\end{figure}
+
+\paragraph{Reduction and algorithm (\cref{sec:reduction,sec:decision}).}
+\Cref{sec:reduction} collects our notation, external subroutines, and basic
+TU-kernel properties, and reduces \eqref{eq:ip} to a short-data unit-box
+problem (\cref{prop:unit}). After clearing objective denominators and removing
+lineality via \cite[Lemma~H.1]{Companion}, an integral lattice change of
+variables makes all matrix entries small, column-space proximity and LP
+preprocessing from \cite[Lemma~11.2]{Companion} restrict the search to short
+row intervals around an optimal LP vertex, a single application of the weight
+reduction of Frank and Tardos~\cite{FT} compresses the objective, and splitting
+each row interval into bits preserves $\Delta \le 3$.
+
+\Cref{sec:decision} proves \cref{thm:main} assuming \cref{thm:rep,thm:mass}.
+To test an objective threshold $\ell x \ge t$, we run an elementary
+fixed-margin separation search (\cref{lem:distance}) over the row values of
+the thresholded LP relaxation. At a query $u$, if the LP optimum $v_0$ has
+denominator $2$, we compute a minimum-loss odd ray $r$ in the tight box via
+\cite[Corollary~5.4]{Companion}; either $v_0 + B^{-1}r$ is already feasible, or
+the LP dual prices directly separate $u$ through \cref{thm:rep}, or shifting
+by $B^{-1}r/3$ reaches a denominator-$3$ vertex $v$ with at most half the
+budget spent. At a denominator-$3$ vertex $v$, we run a nested separation
+search for a low-cost fractional cover of charged rays, testing candidate
+prices with \cite[Corollary~5.4]{Companion}. Finding a cover feeds
+\cref{thm:rep} and enumerates nearby bit patterns (\cref{lem:bit}); certifying
+that no cover exists implies feasibility by \cref{thm:mass}. Finally, running
+the decision procedure with a trial constant $\widehat R \ge 2$ preserves
+every negative certificate, so binary search and bit-by-bit self-reduction
+recover a verified optimum by doubling $\widehat R$ whenever verification
+fails.
+
+\paragraph{Congruence representatives (\cref{sec:rep}).}
+To prove \cref{thm:rep}, we solve an auxiliary LP that splits the support of
+$x$ into two internal pieces on which the dual bounds are tight, and an
+exterior piece whose total price is at most $30\,cx$. The congruence descends
+to the exterior projection while preserving a lower bound on the price of
+charged exterior circuits. Representing the congruence on the remaining
+internal coordinates and coloring them in $p$ colors produces $p$ integral
+congruence representatives on the exterior space. Reversing two colors on a
+connected component of the bipartite graph formed by $p$-element internal
+circuits flips the sign of an associated linear form. A local obstruction
+analysis (\cref{lem:cancel}) and a signed-cycle argument
+(\cref{lem:consistent}) show that the sign flips required to make two color
+forms agree on all cheap circuits are consistent. Each update strictly enlarges
+the linear span of circuits annihilated by all $p$ color forms, yielding a
+polynomial bound on the number of steps.
+
+\paragraph{The integral decomposition bound (\cref{sec:sites,sec:linkage,sec:caps}).}
+The proof of \cref{thm:mass} begins with the special case of an integral
+vector $v \in K \cap \Z^n$ with bounded row values whose support face contains
+no integral point of $Q_3$ of residue $2$ (\cref{thm:integral}, proved across
+\cref{sec:sites,sec:linkage,sec:caps}). To bound the number of charged rays in
+any integral decomposition of $v$, we represent $\gamma$ by a sum
+$H = \sum_{i \in I} X_i$ of tight rows, called \emph{sites}, minimizing its
+value at a common interior point across all vertices of denominator $3$. If
+this minimum diverges, projecting the slab polytope onto the site coordinates
+excludes every two-site indicator, so every pair of sites must share either a
+projected inequality of right-hand side $1/3$ (a \emph{hit set}) or one of
+right-hand side $1$ (a \emph{unit cover}). \Cref{sec:sites} builds the TU
+selection, projection, and anchor-vertex machinery. \Cref{sec:linkage} develops the local
+geometry of unit lifts, bordered minors, and crossings to prove that all
+unit covers through unlinked pairs have bounded size and hence every pair of
+sites is eventually linked in a hit set (\cref{thm:linked}). \Cref{sec:caps}
+then studies \emph{caps}---sets of sites in which every pair, but no triple,
+lies in a hit set. Every cap has at most seven sites, yet complete linkage
+forces a cap of size at least five; after shifting the vertex to remove marked
+triples, labeling all sites by a maximum cap and averaging over its triples
+contradicts global minimality (\cref{thm:cap}).
+
+\paragraph{From integral decompositions to real packings (\cref{sec:round,sec:negative,sec:positive}).}
+\Cref{sec:round} derives a rounding lemma (\cref{lem:round}) that turns
+\cref{thm:integral} into an upper bound on any bounded-coefficient linear form
+evaluated on a real packing, a finite-form position-deletion lemma
+(\cref{lem:delete}), a color-class selection lemma (\cref{lem:color-select})
+built from the coloring machinery of \cref{sec:rep} and an
+independence-number bound for graphs with bipartite neighborhoods, and a single
+qualitative dyadic batching lemma (\cref{lem:dyadic}).
+\Cref{sec:negative} treats a fixed row $h = 3F_1$, on which charged rays of
+residue $1$ have gain either $-2$ or $1$. When $h \le 0$ on the support face,
+combining \cref{lem:color-select,lem:delete} with \cref{lem:dyadic} bounds
+gain-$-2$ packings (\cref{thm:negative}); a primal-dual induction and the
+projection step of \cref{sec:rep} then reduce general charged packings to
+gain-$1$ packings on faces where $h \ge 0$ (\cref{lem:onesign}). Finally,
+\cref{sec:positive} settles the nonnegative-gain case (\cref{thm:positive}) by
+applying \cref{lem:color-select,lem:delete,lem:dyadic} again to exclude
+inexpensive vertices of height $1$ (\cref{lem:heightone}), then sampling small
+tuples of sites, shifting to inexpensive vertices of denominator $2$ and $3$,
+and invoking the local obstruction results of \cref{sec:sites,sec:linkage} to
+reach a contradiction, completing \cref{thm:mass}.
+
+Self-contained technical proofs are collected in three appendices: TU-kernel
+and combinatorial proofs (\cref{lem:tu-basics,lem:tu-round,lem:clique,lem:neighbors})
+in \cref{app:tu}, sign-ratio proofs for \cref{sec:rep} (\cref{lem:k4,lem:cancel})
+in \cref{app:rep}, and local determinant and vertex-shifting proofs for
+\cref{sec:linkage,sec:caps} (\cref{lem:border,lem:adjacent,lem:same,clm:stars,clm:remove})
+in \cref{app:geom}. \Cref{app:lean} describes the Lean formalization.
+
+\subsection{Open questions}\label{sub:open}
+
+\paragraph{Larger subdeterminants.}
+Does a fixed bound on $\Delta(A)$ suffice for polynomial-time integer
+programming when $\Delta(A) \ge 4$? Although there was hope that resolving the
+trimodular case $\Delta(A) \le 3$ would extend to arbitrary fixed $\Delta$, the
+methods developed in this paper do not directly generalize beyond
+$\Delta(A) \le 3$.
+
+\paragraph{The weight bound and practical algorithms.}
+What is the smallest valid constant $R$ in \cref{thm:mass}? Because $R$ enters
+the enumeration budget (up to $\widehat K = 2340\widehat R < 4680 R$ after
+doubling), it governs the exponent of our running time. Our proof of
+\cref{thm:integral} proceeds by contradiction and Ramsey arguments, yielding no
+explicit upper bound on $R$. Consequently, in its current form our algorithm is
+a complexity result rather than a practical method, as both the constants and
+the polynomial exponents are large. Obtaining a direct quantitative proof of
+\cref{thm:mass} with an explicit bound on $R$, and developing a practical
+polynomial-time algorithm for trimodular integer programming, remain worthwhile
+directions for future work.
+\FloatBarrier

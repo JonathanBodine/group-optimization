@@ -1,0 +1,45 @@
+File	SHA	Name	Label	Verdict	Scope
+TrimodularIP/RecoveryCode/Access.lean	F7CB9D45F9695955	GroupOptimization.TrimodularIP.UnitBox.Recovery.Tester	thm:decision	HELPER	Deterministic Boolean threshold function
+TrimodularIP/RecoveryCode/Access.lean	F7CB9D45F9695955	GroupOptimization.TrimodularIP.UnitBox.Recovery.asks	thm:decision	HELPER	Input with seed, encoded instance, integer threshold and trial index
+TrimodularIP/RecoveryCode/Access.lean	F7CB9D45F9695955	GroupOptimization.TrimodularIP.UnitBox.Recovery.Access	thm:decision	HELPER	Global semantic test with machine required on bounded trials only
+TrimodularIP/RecoveryCode/Access.lean	F7CB9D45F9695955	GroupOptimization.TrimodularIP.UnitBox.Recovery.getAccess	thm:decision	HELPER	Choose threshold results from TimedTests
+TrimodularIP/RecoveryCode/Access.lean	F7CB9D45F9695955	GroupOptimization.TrimodularIP.UnitBox.Recovery.invoke	thm:decision	HELPER	Binary composition for admissible trials in range
+TrimodularIP/RecoveryCode/Budget.lean	DF6D838528EF4075	GroupOptimization.TrimodularIP.UnitBox.Recovery.sumCode	thm:decision	HELPER	Compute compressed mass
+TrimodularIP/RecoveryCode/Budget.lean	DF6D838528EF4075	GroupOptimization.TrimodularIP.UnitBox.Recovery.boundsCode	thm:decision	HELPER	Compute interval endpoints
+TrimodularIP/RecoveryCode/Budget.lean	DF6D838528EF4075	GroupOptimization.TrimodularIP.UnitBox.Recovery.countCode	thm:decision	HELPER	Dimension-based iteration count
+TrimodularIP/RecoveryCode/Budget.lean	DF6D838528EF4075	GroupOptimization.TrimodularIP.UnitBox.Recovery.weightedCode	thm:decision	HELPER	Replace objective in encoded instance
+TrimodularIP/RecoveryCode/Budget.lean	DF6D838528EF4075	GroupOptimization.TrimodularIP.UnitBox.Recovery.compress	thm:decision	HELPER	Positive dimension compression conditional on TimedCompression, preserving short-difference order
+TrimodularIP/RecoveryCode/Halve.lean	902AC1311A715DBA	GroupOptimization.TrimodularIP.UnitBox.Recovery.mid	thm:decision	HELPER	Integer floor midpoint
+TrimodularIP/RecoveryCode/Halve.lean	902AC1311A715DBA	GroupOptimization.TrimodularIP.UnitBox.Recovery.advance	thm:decision	HELPER	Unit intervals stay fixed, otherwise update by one answer
+TrimodularIP/RecoveryCode/Halve.lean	902AC1311A715DBA	GroupOptimization.TrimodularIP.UnitBox.Recovery.interval	thm:decision	HELPER	Iterated interval
+TrimodularIP/RecoveryCode/Halve.lean	902AC1311A715DBA	GroupOptimization.TrimodularIP.UnitBox.Recovery.nested	thm:decision	HELPER	Preserve strict nested intervals
+TrimodularIP/RecoveryCode/Halve.lean	902AC1311A715DBA	GroupOptimization.TrimodularIP.UnitBox.Recovery.bracket	thm:decision	HELPER	Accepted lower end and impossible upper end survive arbitrary provisional positives
+TrimodularIP/RecoveryCode/Halve.lean	902AC1311A715DBA	GroupOptimization.TrimodularIP.UnitBox.Recovery.reaches	thm:decision	PARTIAL	Threshold upper bounds every feasible objective under one-sided soundness, no witness guarantee
+TrimodularIP/RecoveryCode/WeightCode.lean	597ADF3415CB8DC1	GroupOptimization.TrimodularIP.UnitBox.Recovery.orderCode	thm:decision	HELPER	Select independent row order
+TrimodularIP/RecoveryCode/WeightCode.lean	597ADF3415CB8DC1	GroupOptimization.TrimodularIP.UnitBox.Recovery.basisCode	thm:decision	HELPER	Compute square basis
+TrimodularIP/RecoveryCode/WeightCode.lean	597ADF3415CB8DC1	GroupOptimization.TrimodularIP.UnitBox.Recovery.offsetCode	thm:decision	HELPER	Select offset entries
+TrimodularIP/RecoveryCode/WeightCode.lean	597ADF3415CB8DC1	GroupOptimization.TrimodularIP.UnitBox.Recovery.determinantCode	thm:decision	HELPER	Compute nonzero determinant
+TrimodularIP/RecoveryCode/WeightCode.lean	597ADF3415CB8DC1	GroupOptimization.TrimodularIP.UnitBox.Recovery.rowProduct	thm:decision	HELPER	Integer row by matrix product
+TrimodularIP/RecoveryCode/WeightCode.lean	597ADF3415CB8DC1	GroupOptimization.TrimodularIP.UnitBox.Recovery.pricesCode	thm:decision	HELPER	Determinant-scaled objective in slack coordinates
+TrimodularIP/RecoveryCode/Weights.lean	C54D328D6368DA4C	GroupOptimization.TrimodularIP.UnitBox.Recovery.block	thm:decision	HELPER	Selected square block
+TrimodularIP/RecoveryCode/Weights.lean	C54D328D6368DA4C	GroupOptimization.TrimodularIP.UnitBox.Recovery.block_det	thm:decision	HELPER	Full column rank gives nonzero determinant
+TrimodularIP/RecoveryCode/Weights.lean	C54D328D6368DA4C	GroupOptimization.TrimodularIP.UnitBox.Recovery.rank	thm:decision	HELPER	Expose rational rank
+TrimodularIP/RecoveryCode/Weights.lean	C54D328D6368DA4C	GroupOptimization.TrimodularIP.UnitBox.Recovery.order	thm:decision	HELPER	Greedy row choice
+TrimodularIP/RecoveryCode/Weights.lean	C54D328D6368DA4C	GroupOptimization.TrimodularIP.UnitBox.Recovery.basis	thm:decision	HELPER	Selected basis
+TrimodularIP/RecoveryCode/Weights.lean	C54D328D6368DA4C	GroupOptimization.TrimodularIP.UnitBox.Recovery.offset	thm:decision	HELPER	Offsets on basis
+TrimodularIP/RecoveryCode/Weights.lean	C54D328D6368DA4C	GroupOptimization.TrimodularIP.UnitBox.Recovery.prices	thm:decision	HELPER	Adjugate and determinant rescaling
+TrimodularIP/RecoveryCode/Weights.lean	C54D328D6368DA4C	GroupOptimization.TrimodularIP.UnitBox.Recovery.reward	thm:decision	HELPER	Compressed objective pulled back
+TrimodularIP/RecoveryCode/Weights.lean	C54D328D6368DA4C	GroupOptimization.TrimodularIP.UnitBox.Recovery.slacks	thm:decision	HELPER	Affine basis slacks
+TrimodularIP/RecoveryCode/Weights.lean	C54D328D6368DA4C	GroupOptimization.TrimodularIP.UnitBox.Recovery.slack_bit	thm:decision	HELPER	Integer feasible slacks are bits
+TrimodularIP/RecoveryCode/Weights.lean	C54D328D6368DA4C	GroupOptimization.TrimodularIP.UnitBox.Recovery.prices_eval	thm:decision	HELPER	Prices recover determinant-squared reward
+TrimodularIP/RecoveryCode/Weights.lean	C54D328D6368DA4C	GroupOptimization.TrimodularIP.UnitBox.Recovery.short_difference	thm:decision	HELPER	Differences meet compression cutoff
+TrimodularIP/RecoveryCode/Weights.lean	C54D328D6368DA4C	GroupOptimization.TrimodularIP.UnitBox.Recovery.order_iff	thm:decision	HELPER	Compressed comparisons preserve original order
+TrimodularIP/RecoveryCode/Weights.lean	C54D328D6368DA4C	GroupOptimization.TrimodularIP.UnitBox.Recovery.restore	thm:decision	HELPER	Compressed optimum solves original problem
+TrimodularIP/RecoveryCode/Window.lean	529124B0819C4AC5	GroupOptimization.TrimodularIP.UnitBox.Recovery.mass	thm:decision	HELPER	L1 mass of compressed prices
+TrimodularIP/RecoveryCode/Window.lean	529124B0819C4AC5	GroupOptimization.TrimodularIP.UnitBox.Recovery.lower	thm:decision	HELPER	Lower price bound with offset
+TrimodularIP/RecoveryCode/Window.lean	529124B0819C4AC5	GroupOptimization.TrimodularIP.UnitBox.Recovery.upper	thm:decision	HELPER	Strict upper price bound with offset
+TrimodularIP/RecoveryCode/Window.lean	529124B0819C4AC5	GroupOptimization.TrimodularIP.UnitBox.Recovery.count	thm:decision	HELPER	Polynomial iteration count using compression exponent
+TrimodularIP/RecoveryCode/Window.lean	529124B0819C4AC5	GroupOptimization.TrimodularIP.UnitBox.Recovery.objective_interval	thm:decision	HELPER	Feasible objective in half-open interval
+TrimodularIP/RecoveryCode/Window.lean	529124B0819C4AC5	GroupOptimization.TrimodularIP.UnitBox.Recovery.interval_length	thm:decision	HELPER	Window length at most two to iteration count
+TrimodularIP/RecoveryCode/Window.lean	529124B0819C4AC5	GroupOptimization.TrimodularIP.UnitBox.Recovery.Window	thm:decision	HELPER	Strict window with length and coverage
+TrimodularIP/RecoveryCode/Window.lean	529124B0819C4AC5	GroupOptimization.TrimodularIP.UnitBox.Recovery.window	thm:decision	HELPER	Construct compressed window in place of factorial estimate

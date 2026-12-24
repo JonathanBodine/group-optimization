@@ -1,0 +1,4 @@
+File	SHA	Name	Label	Verdict	Scope
+TrimodularIP/Rounding/Multiplier.lean	3F518E3D81A4A5CB	GroupOptimization.TrimodularIP.Marked.adjusted	lem:rainbow	HELPER	The linear price c + (λX − s)/10⁶ sums over every mark index, counting repeated coordinates separately. The definition itself imposes no feasibility constraint.
+TrimodularIP/Rounding/Multiplier.lean	3F518E3D81A4A5CB	GroupOptimization.TrimodularIP.Marked.adjusted_apply	lem:rainbow	HELPER	Evaluation at an arbitrary real vector subtracts the sum of (1 − λᵢ)/10⁶ times each marked reading, agreeing with the sign and scale of the adjustment at rounding.tex lines 206–210.
+TrimodularIP/Rounding/Multiplier.lean	3F518E3D81A4A5CB	GroupOptimization.TrimodularIP.Marked.adjusted_one	lem:rainbow	HELPER	All multipliers equal to one recover the original linear form on the whole ambient space, so every initial price yields a feasible multiplier even for an empty mark set.

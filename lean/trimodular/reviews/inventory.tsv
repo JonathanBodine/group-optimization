@@ -1,0 +1,73 @@
+Number	Kind	Label	Title	Section	Line	SHA	Check
+1.1	theorem	thm:main	Trimodular integer programming	introduction	66	4111BD66B5D9235E	One uniform deterministic program, m+n time parameter, polynomial width, rank minors ≤3 only, all three maximization outcomes including integral point and improving ray.
+1.2	theorem	thm:rep	Representing a congruence on a TU kernel	introduction	181	4111BD66B5D9235E	p=2,3. Bound every signed circuit, cover positive charged ones. Congruence on whole lattice, real weighted cost ≤1170 cx, binary algorithm for rational inputs.
+1.3	theorem	thm:mass	Weight of charged circuits	introduction	221	4111BD66B5D9235E	Absolute integer R≥2, D includes identity, nonempty F, all stacked minors ≤1, common nonzero mod 3, L≥0 on K, Lz≤2, exclude low-loss residue 2. Every decomposition.
+2.1	lemma	lem:tu-basics	TU-kernel toolkit	reduction	85	BF94E327E554B214	(a)–(e) including sign constraints, lattice sections, rational decomposition algorithm, both signed lifts and connected splitting.
+2.2	lemma	lem:tu-round	TU mark rounding and exact splitting	reduction	136	BF94E327E554B214	Domination on cone for λ in [0,1], exact p=2,3 split on whole kernel, binary construction.
+2.3	proposition	prop:unit	Reduction to a short unit box	reduction	159	BF94E327E554B214	Strongly polynomial reduction with ≤1 binary call, short data O(mn) dimensions, full column rank, fixed zero rows, rank minors ≤3.
+3.1	lemma	lem:distance	Separation with a fixed margin	algorithm	26	407F2D89FC832868	Arbitrary unknown subset, rational queries, bounded separator with margin 1/2, halt or certify empty in binary polynomial time.
+3.2	lemma	lem:chart	Coordinates at a fractional vertex	algorithm	109	407F2D89FC832868	All tight rows oriented inward, arbitrary basis. Denominator, minors, lattice congruence, complemented loose rows, primitive rays and integral decompositions.
+3.3	lemma	lem:bit	Enumerating nearby bit assignments	algorithm	201	407F2D89FC832868	Fixed K≥1, rational threshold witness, real independence and modular dependence, margin 1 or solution. Include (b) construction from representative.
+3.4	lemma	lem:denom3-test	Inner price search at a denominator-$3$ vertex	algorithm	299	407F2D89FC832868	Assume both structural results. Three outcomes at trial R≥2, third implies existence only when R reaches true bound.
+3.5	lemma	lem:threshold-test	Testing a threshold with a trial parameter	algorithm	377	407F2D89FC832868	Short instance, fixed trial R≥2. No always sound, exact at sufficiently large R.
+3.6	theorem	thm:decision	Optimization in a unit box	algorithm	519	407F2D89FC832868	Conditional on both structural results, polynomial binary optimization with witness.
+4.1	proposition	prop:rep-from-split	Representative from a signed support decomposition	representatives	39	7BBD97A35D20BAA6	Signed supports may intersect. Exterior cost bound via W₀, congruence and polynomial construction.
+4.2	lemma	lem:exterior	Descending to the exterior projection	representatives	108	7BBD97A35D20BAA6	4.1 hypotheses, character descent through exterior projection and lower bound 18.
+4.3	lemma	lem:color-exist	Existence of a valid coloring and exchange forms	representatives	212	7BBD97A35D20BAA6	C1–C2 only. Algorithm, all valid colorings, pair exchanges and appended TU bounds with parity.
+4.4	lemma	lem:k4	Opposite sign ratios in a TU kernel	representatives	349	7BBD97A35D20BAA6	Opposite ratios, zero restriction, dimension 3, four required signed forms all occur.
+4.5	lemma	lem:cancel	Unambiguous sign ratio on a balanced set	representatives	365	7BBD97A35D20BAA6	C1–C3, balanced ordinary subset of working component, both signs of base circuits.
+4.6	lemma	lem:consistent	Consistent signs across working components	representatives	379	7BBD97A35D20BAA6	C1–C4, one signing across components for arbitrary cheap family seeing exactly two forms, algorithm.
+4.7	proposition	prop:coloring-switch	Eliminating color-form errors on cheap circuits	representatives	529	7BBD97A35D20BAA6	C1–C4. All forms when r=0, last form bound and recoloring count for algorithm.
+5.1	theorem	thm:integral	Integral decompositions	sites	18	B80E93644E49563A	Matrix hypotheses, integral v, norm ≤13, support-face exclusion. Uniform count with multiplicity.
+5.2	lemma	lem:support	Restriction to the support face	sites	57	B80E93644E49563A	Face restriction, discard zero rows, bounds on DY and FY, ray conclusion conditional on nonzero character.
+5.3	lemma	lem:sites	A minimizing sum of positions	sites	89	B80E93644E49563A	Minimizer, no residue-2 ray, positive bounded DY. All five conclusions including divergence.
+5.4	lemma	lem:clique	Four mutually adjacent marks	sites	164	B80E93644E49563A	Exact pair support on marks, forbid one and four marks on primitive rays, clique ≤3.
+5.5	lemma	lem:tu-select	TU mark selection	sites	184	B80E93644E49563A	Signed bound, positive residues and exclusion of gain 1 on marked circuits. Both upgrades and full quantitative selection.
+5.6	corollary	lem:thin	Positions used by a nearly minimizing form	sites	363	B80E93644E49563A	Near-minimality, fixed positive η and no height 1, weaker site variant, single-position consequence.
+5.7	lemma	lem:projection	Inequalities of the site projection	sites	566	B80E93644E49563A	H1 for minimal cancellations including singletons. H2 additionally for forbidden indicators and pair coverage.
+5.A	stepclaim	clm:fibers	Cone fibers over small indicator vectors	sites	622	B80E93644E49563A	H1 for vertices, no two-site ray additionally for pair or unmarked triple Minkowski formula.
+5.8	lemma	lem:anchor	Unit covers through fixed anchors	sites	748	B80E93644E49563A	H2, both anchor cases, projected vertex, omitted coefficient, maximal cover signs and hit extension.
+5.B	stepclaim	clm:unhit	Large jointly covered subsets of unhit sites	sites	848	B80E93644E49563A	H2, every unhit anchor, cube-root quantitative bound on jointly covered unhit sites.
+5.9	lemma	lem:partners	Unlinked partners and cover weight bound	sites	916	B80E93644E49563A	H2 for hit anchor extension, H3 for weight ≤(W*+1)/3.
+5.10	lemma	lem:local	Projection without multisite rays	sites	969	B80E93644E49563A	H1, no multisite ray supported in U, no single-row certificate. Original projection and unit minima.
+5.C	stepclaim	clm:six	Six hit sets suffice for all linked partners	sites	1008	B80E93644E49563A	H1 only, six hit sets through each hit site cover linked partners.
+6.1	lemma	lem:border	Bordered minors	linkage	49	31E715CB495D4DB1	H1, generic cost, tested and additional lifts, deletion optimality, alternative conditions. All subset inequalities and both joint-column cases.
+6.2	lemma	lem:multi	Every multisite ray contains a marked triple	linkage	89	31E715CB495D4DB1	H2, every multisite ray contains a marked triple.
+6.3	lemma	lem:avoid	Disjoint supports and recession faces	linkage	125	31E715CB495D4DB1	H1, disjointness including minimizing faces, exposed edge and two-face conclusions.
+6.A	stepclaim	clm:freevalue	Fiber minimum of a free centered row	linkage	178	31E715CB495D4DB1	H2, free centered row, every nonnegative site vector, maximize over triple-free subsets.
+6.B	stepclaim	clm:five	Five sites universally hit by one centered row	linkage	205	31E715CB495D4DB1	H2, one universal centered row, forbid complete five and force fourth triple.
+6.4	lemma	lem:masks	Masks at a minimum of a triple-sum certificate	linkage	276	31E715CB495D4DB1	H1 and no two-site ray, no single-row certificate on certified pair. All positive pairs, size-two masks and both decreasing directions.
+6.C	stepclaim	clm:gap	Strict gap on a marked triple	linkage	364	31E715CB495D4DB1	H1 and no two-site ray, three allowed types, strict gap and restrictions at every minimizing selection.
+6.5	lemma	lem:triple	Propagation of universal hits on a marked triple	linkage	422	31E715CB495D4DB1	H1 and no two-site ray, three types forward including prescribed row, any certificate in converse.
+6.6	lemma	lem:adjacent	Adjacent directions for a triple-sum certificate	linkage	492	31E715CB495D4DB1	H2, positive and empty sites, all-free exclusion and simultaneous minimizer incidence.
+6.7	lemma	lem:cross	Crossings and matches	linkage	525	31E715CB495D4DB1	H2, decreasing common ray, crossing from negative lift, converse forces match.
+6.D	stepclaim	clm:shift	Origin shift along a recession ray	linkage	583	31E715CB495D4DB1	H2, positive evaluation on ray, d/3 vertex, full chart transitions, projection and minima preserved, H3 if applicable.
+6.8	lemma	lem:same	The same difference at two vertices	linkage	615	31E715CB495D4DB1	H2, maximal unit cover with unlinked pair, match and positive row on ray, exact minima and triple exclusion.
+6.9	lemma	lem:two	Two unit covers suffice at a crossing	linkage	633	31E715CB495D4DB1	H2, crossing restricted to U, either sufficient condition, two covers and asymptotic H3 exclusion.
+6.10	lemma	lem:large	Unit covers through unlinked pairs are bounded	linkage	721	31E715CB495D4DB1	H3 with diverging W*, uniform cardinality bound.
+6.11	lemma	lem:finite	A local finite obstruction	linkage	781	31E715CB495D4DB1	H2 only, pairwise unlinked hit sites with no jointly covered triple, absolute bound.
+6.12	theorem	thm:linked	Complete linkage	linkage	857	31E715CB495D4DB1	Every globally minimizing sequence with W* diverging, eventual complete linkage.
+7.1	theorem	thm:cap	Exclusion of complete linkage	caps	8	A8A95DC3173B96B1	Exclude completely linked globally minimizing sequences with W* diverging.
+7.A	stepclaim	clm:capbound	Cap size bound and the four-site rule	caps	42	A8A95DC3173B96B1	Cap size ≤7 and four-site rule on arbitrary four sites.
+7.B	stepclaim	clm:simultaneous	Simultaneous minimization of intersecting free rows	caps	74	A8A95DC3173B96B1	Pairwise intersecting universal-hit sets, simultaneous minimizers on all fibers, prescribed lift at common site.
+7.C	stepclaim	clm:spokes	The spoke bound	caps	112	A8A95DC3173B96B1	Three private leaves, unmarked triple, simultaneous selection, all full rows bounded by 3/2.
+7.D	stepclaim	clm:stars	Graphs of pair traces	caps	150	A8A95DC3173B96B1	Joint columns with extra site and pair traces. Separate k=4 extra-row and k≥5 no-isolate conclusions.
+7.E	stepclaim	clm:remove	Removing a marked triple	caps	222	A8A95DC3173B96B1	Marked triple with fourth site and private traces, origin shift preserving hit sets and specified free rows.
+7.F	stepclaim	clm:fourleaves	Four private leaves	caps	236	A8A95DC3173B96B1	Four private leaves, empty or star, cap if empty, universal choice of lifts in ordinary size-five cap.
+7.2	lemma	lem:three	Three free rows universally hitting all sites	caps	329	A8A95DC3173B96B1	5.3 and FY bound, constant depends only on B. Repetition counted and private-site consequences.
+7.G	stepclaim	clm:existcap	Existence of a five-site cap	caps	395	A8A95DC3173B96B1	Completely linked globally minimizing sequence with W* diverging, eventual five-site cap.
+7.H	stepclaim	clm:nomarks	Absence of marked triples	caps	675	A8A95DC3173B96B1	Ordinary maximum cap and specific witnesses from preceding construction. No triple anywhere marked.
+8.1	lemma	lem:random-round	Six-fold random rounding	rounding	27	809FE56C853C61BD	Matrix hypotheses only, finite distribution on support face, mean 6u, almost sure deviation ≤6.
+8.2	lemma	lem:round	Bounding a linear form on a real packing	rounding	60	809FE56C853C61BD	Generalized z in K with norm ≤2, Ds≤Dz, face conditions on form and exact 100/6 bound.
+8.3	lemma	lem:delete	Finite-form position deletion	rounding	126	809FE56C853C61BD	V need only satisfy old rows, delete only old rows, face nonnegativity and budget.
+8.4	lemma	lem:rainbow	Rainbow coloring of marked coordinates	rounding	191	809FE56C853C61BD	p=2,3, signed mark bound, charged price threshold 1, rainbow cheap p-mark circuits below 10^-7.
+8.5	lemma	lem:neighbors	No triple of neighbors of one mark	rounding	274	809FE56C853C61BD	No one-mark circuit, adjacency via exact positive pair, exclude three neighbors as exact triple.
+8.6	corollary	cor:neighbors	Bipartite neighborhoods	rounding	287	809FE56C853C61BD	One-mark price ≥10^30, strict pair threshold 10^17, all neighborhoods bipartite.
+8.7	lemma	lem:count	Independent sets in locally bipartite graphs	rounding	316	809FE56C853C61BD	Uniform Ω(sqrt(m log(2m))) for all finite locally bipartite graphs.
+8.8	lemma	lem:color-select	Color-class selection for marked circuits	rounding	337	809FE56C853C61BD	Strict one-mark cost >1, repeated entries allowed, nonempty asymptotic selection and both price thresholds.
+8.9	lemma	lem:dyadic	Dyadic batched rounding	rounding	405	809FE56C853C61BD	Both signs with distinct heights, arbitrary nonempty multiset extraction, uniform dependence only on stated constants.
+9.1	theorem	thm:negative	Negative gains	negative	19	BFD3DA1274463E08	Mass hypotheses, gain −2 and h≤0 on support face, residue-2 rays permitted.
+9.2	lemma	lem:onesign	Reduction to nonnegative gains	negative	106	BFD3DA1274463E08	Uniform gain-1 bound on nonnegative faces implies uniform bound for every charged packing.
+10.1	theorem	thm:positive	Positive gains	positive	8	9FC37B3F53F1CA14	Mass hypotheses, gain 1 and h≥0 on support face, absolute weight bound.
+10.2	corollary	lem:tangent	Rounding prices at a new vertex	positive	95	9FC37B3F53F1CA14	Fractional vertex of current face, tight-lattice integrality, global old-zero deletion preserving divergence.
+10.3	lemma	lem:heightone	Excluding a cheap vertex of height one	positive	138	9FC37B3F53F1CA14	Denominator 3, height 1, Lv<1/12, tangent nonnegativity incompatible with diverging listed leaf weight.

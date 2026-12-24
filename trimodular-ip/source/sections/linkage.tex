@@ -1,0 +1,888 @@
+\section{Lift geometry, certificates, and complete linkage}\label{sec:linkage}
+
+In this section we develop the local geometry of lifts, bordered minors,
+triple-sum masks, marked triples, and crossings, and apply it to prove that
+along any sequence of globally minimizing systems with $W_* \to \infty$, every
+pair of sites is eventually linked (\cref{thm:linked}). As in \cref{sec:sites},
+we state the exact hypothesis level (H1)--(H3) for each lemma so that the
+local statements remain ready for reuse in \cref{sec:positive}.
+
+\subsection{Lift selections, bordered minors, and disjoint supports}\label{sub:border}
+
+Under~(H1), fix a cost form $c$ that is strictly positive on
+$E \setminus \{0\}$. We say $c$ is \emph{generic} if it avoids the finitely
+many tie hyperplanes and proper linear spans required by our construction;
+a \emph{lift selection} for $c$ chooses the unique $c$-minimizing lift $u_i$
+on each unit fiber $\{y \in K : Xy = e_i\}$. Any single prescribed lift at a
+site can be selected by first exposing it via its zero positions and then
+perturbing generically; similarly, any objective already constant on a
+minimizing face can be refined by a sufficiently small generic perturbation.
+
+Recall that two generic costs $c_0, c_1$ strictly positive on $E \setminus \{0\}$
+can be joined by a two-segment piecewise-linear path in the open convex cone
+$\{c : cy > 0 \text{ on } E \setminus \{0\}\}$ that crosses at most one
+lift-tie hyperplane at a time (by choosing the intermediate breakpoint off the
+finitely many pairwise intersections of tie hyperplanes spanned with $c_0$ or
+$c_1$). Across each single tie crossing, all lifts that change move along
+parallel bounded edges in the same orientation, with unit step size by
+binarity of position readings.
+
+We call a collection of vectors \emph{joint columns} if they occur together
+(up to signs) as distinct columns of the inverse of a single row basis of $D$.
+When a set of sites $S$ supports no multisite ray, the cone fiber over
+$\mathbf{1}_S$ is the sum of the separate unit-lift hulls plus $E$, so every
+lift selection sum $V = \sum_{i \in S} u_i$ is a vertex of that fiber, and
+the lifts $\{u_i : i \in S\}$ are joint columns (take linearly independent
+positions zero at $V$ together with the sites $X_i$, $i \in S$, to form a
+basis). Any primitive incident edge direction $d$ at $V$ is likewise joint
+with $\{u_i : i \in S\}$ (choose $n - |S| - 1$ linearly independent zero
+positions at $V$ that vanish on $d$, one active zero position reading $\pm 1$
+on $d$, and the sites $X_i$). Similarly, two primitive directions spanning a
+$2$-face at $V$ are joint with $\{u_i : i \in S\}$ (by incomparability of
+their supports on active zero positions, each has an active zero position
+missing the other). Because $M_0 = \binom{D}{F}$ has all minors of
+magnitude at most $1$ and any row basis $B$ of $D$ has $|\det B| = 1$, every
+square submatrix formed by rows of $M_0$ evaluated on joint columns has
+determinant of absolute value at most $1$.
+
+\statementspace[8]
+\begin{lemma}[Bordered minors]\label{lem:border}
+Assume \textup{(H1)}. Let $u_1, \dots, u_k$ be the lifts chosen by a generic
+cost $c$ on $k \ge 3$ sites (possibly alongside additional unmodified lifts
+$u_{k+1}, \dots, u_r$ forming a full list of $r \ge k$ sites), and set
+$V = \sum_{i=1}^r u_i$. Suppose that $V$ is not optimal for $c$ on the cone
+fiber over the indicator of all $r$ sites, whereas for every tested site
+$i \in \{1, \dots, k\}$ the single-deletion sum $V - u_i$ is uniquely optimal
+on its own cone fiber. Let $L_0$ be the kernel of all $r$ sites and all
+positions vanishing at $V$, and call a position \emph{exclusive to $i$} if it
+reads $1$ on $u_i$ and $0$ on every other lift in the full list. Assume that
+at least one of the following holds:
+\begin{enumerate}[label=\textup{(\roman*)}]
+\item $L_0 = \{0\}$;
+\item two tested lifts share a centered hit; or
+\item two tested lifts share a position, and either $k \ge 4$ or some third
+  tested lift misses that position.
+\end{enumerate}
+Then there exists an integral vector $d \in \ker X$ with $cd > 0$ and
+$V - d \in K$ such that for every row $f$ of the full system $M_0$ and every
+subset $J \subseteq \{1, \dots, k\}$,
+\begin{equation}\label{eq:border}
+  \Bigl|f d - \sum_{i \in J} f u_i\Bigr| \le 1.
+\end{equation}
+Moreover, every tested site $t \in \{1, \dots, k\}$ admits a $t$-exclusive
+position reading $1$ on $d$. When $L_0 = \{0\}$, all lifts $u_1, \dots, u_r$
+and $d$ are joint columns; when $L_0 \ne \{0\}$, we have $\dim L_0 = 1$, and
+for every choice of omitted tested site $i \in \{1, \dots, k\}$ avoiding the
+shared centered hit in~\textup{(ii)} or missed by the shared position
+in~\textup{(iii)}, the vectors $\{u_t : t \ne i\} \cup \{u_i - d, d\}$ are
+joint columns.
+\end{lemma}
+
+The proof of \cref{lem:border} is deferred to \cref{app:border}. Observe two immediate consequences of \eqref{eq:border} on $k \ge 3$ tested
+sites: (1) no position can hit three tested lifts (taking a $3$-element $J$
+gives $|fd - 3| \le 1$, contradicting $|fd| \le 1$); and (2) on $k = 3$ tested
+sites, no centered row can hit exactly two of the three lifts (taking $J$ to
+be the two hits gives $|fd - 4/3| \le 1 \implies fd = 1$, while taking $J$ to
+be the single miss gives $|fd + 1/3| \le 1$, impossible for $fd = 1$).
+
+\statementspace[6]
+\begin{lemma}[Every multisite ray contains a marked triple]\label{lem:multi}
+Assume \textup{(H1)} and \textup{(H2)}. Every ray of $K$ meeting at least two
+sites contains a marked triple in its site support.
+\end{lemma}
+
+\begin{proof}
+Suppose a multisite ray contains no marked triple, and take a counterexample
+ray $r^*$ whose site support $S$ is inclusion-minimal. Since no two-site ray
+exists under~(H2) and $S$ is not a marked triple, $k = |S| \ge 4$. Expose
+$r^*$ on the cone fiber over $\mathbf{1}_S$ and perturb generically to a cost
+$c$ strictly positive on $E \setminus \{0\}$. By minimality of $S$, every
+proper subset of $S$ supports no multisite ray, so every single deletion of
+the lift selection $u_1, \dots, u_k$ for $c$ is uniquely optimal on its fiber,
+while $V = \sum_{i \in S} u_i$ is not optimal (since $cr^* < cV$).
+
+If some two lifts share a centered hit, \cref{lem:border}(ii) applies to
+that centered row $P$ and gives $Pd = 1$ (from the two hits), forcing $P$ to
+hit every lift in $S$ (since any miss gives $|1 + 1/3| > 1$ in
+\eqref{eq:border}). Taking $J = S$ then gives $|1 - 2k/3| \le 1$, impossible
+for $k \ge 4$.
+
+Otherwise no two lifts share a centered hit. By \cref{lem:projection}(b),
+every pair in $S$ has a certificate, and since no two lifts share a centered
+hit, every pair must have a position certificate (a single-row, difference, or
+triple-sum certificate requires a common centered hit on the two lifts). Since
+$k \ge 4$, \cref{lem:border}(iii) applies directly, and its joint-column
+conclusion yields three tested lifts $u_1, u_2, u_3$ that are joint columns
+(avoiding the single omitted site when $L_0 \ne \{0\}$); let
+$d_{12}, d_{23}, d_{31}$ be position certificates for
+their three pairs. Each $d_{ij}$ misses the third lift (by the three-lift
+exclusion above), so the $3 \times 3$ matrix of rows $d_{12}, d_{23}, d_{31}$ on the joint columns $u_1, u_2, u_3$ has $0$ on the
+diagonal and $1$ off the diagonal, with determinant $2$, contradicting total
+unimodularity of $D$.
+\end{proof}
+
+\statementspace[6]
+\begin{lemma}[Disjoint supports and recession faces]\label{lem:avoid}
+Assume \textup{(H1)}.
+\begin{enumerate}[label=\textup{(\alph*)}]
+\item If a centered row $P$ universally hits a site $i$ and a ray $a \in E$
+  satisfies $Pa = -1$, then the position support of $a$ is disjoint from the
+  position support of every lift at $i$. The same holds within any minimizing
+  face of the unit fiber at $i$ when $P$ hits every lift of that face and $a$
+  lies in its recession cone.
+\item On any cone fiber (or minimizing face thereof) that is the Minkowski sum
+  of its recession cone and the convex hulls of the lifts at its sites, if
+  every contributing lift avoids the position support of a ray $a$ in the
+  recession cone, then adding $\R_+ a$ to a vertex gives an exposed edge, and
+  adding $\R_+ a$ to a bounded edge gives an exposed $2$-face.
+\end{enumerate}
+\end{lemma}
+
+\begin{proof}
+For~(a), let $u$ be a lift in the (minimizing) unit fiber at $i$, and
+decompose $a$ into incident extreme directions at $u$. Because $P$ hits every
+lift of the face, no bounded incident edge can decrease $P$; hence some
+unbounded incident ray $b$ in the recession cone satisfies $Pb = -1$. If a
+position $d$ satisfied $du = 1$ and $db = 1$, then evaluating the rows $P, d$
+on the joint columns $u, b$ would give
+\[
+  \det \begin{pmatrix} 2/3 & -1 \\ 1 & 1 \end{pmatrix} = \frac{5}{3} > 1,
+\]
+a contradiction. Thus $b$ is disjoint from $u$ in position support. Since
+$b \in E$ is nonnegative on all zero positions of $u$ and vanishes on all
+positive positions of $u$, its position support is contained in that of $a$;
+extremality of $a$ forces $b = a$, so $a$ avoids $u$.
+
+For~(b), it suffices to show that $F_0 + \R_+ a$ is a face of the polyhedral
+fiber (every face of a polyhedron is exposed). Let $c_0$ be an exposing cost
+for $F_0$, vanishing on $F_0$ and strictly positive on all other vertices of
+the fiber and on $E_{\mathrm{face}} \setminus \{0\}$, where $E_{\mathrm{face}}$
+is the recession cone of the fiber. Suppose
+$q_0 + \theta a = \frac12(q_1 + r_1) + \frac12(q_2 + r_2)$ with $q_0 \in F_0$,
+$\theta \ge 0$, $q_1, q_2$ in the convex hull of the contributing lifts, and
+$r_1, r_2 \in E_{\mathrm{face}}$. Because every contributing lift vanishes on
+$S_a = \supp(Da)$ and $da = 1$ for every $d \in S_a$, evaluating each
+$d \in S_a$ gives $d\bigl(\frac12(r_1 + r_2)\bigr) = \theta = d(\theta a)$.
+Meanwhile, for every position $d \notin S_a$ we have $da = 0 \le
+d\bigl(\frac12(r_1 + r_2)\bigr)$. Thus $r' = \frac12(r_1 + r_2) - \theta a$
+is nonnegative on every position and hence belongs to $E_{\mathrm{face}}$,
+with $\frac12(q_1 + q_2) + r' = q_0 \in F_0$. Evaluating $c_0$ yields
+$0 = c_0(q_0) = \frac12 c_0(q_1) + \frac12 c_0(q_2) + c_0(r')$, forcing
+$q_1, q_2 \in F_0$ and $r' = 0$. Therefore $\frac12(r_1 + r_2) = \theta a$,
+and extremality of $a$ in $E_{\mathrm{face}}$ forces $r_1, r_2 \in \R_+ a$,
+so $q_1 + r_1, q_2 + r_2 \in F_0 + \R_+ a$. Hence $F_0 + \R_+ a$ is an exposed
+face of dimension $\dim F_0 + 1$.
+\end{proof}
+
+\statementspace[6]
+\begin{stepclaim}[Fiber minimum of a free centered row]\label{clm:freevalue}
+Assume \textup{(H1)} and \textup{(H2)}. Let $P$ be a free centered row, and
+write $A(P) \subseteq I$ for the set of sites universally hit by $P$. Then for
+every nonnegative site vector $x \in \R_{\ge 0}^I$,
+\begin{equation}\label{eq:freevalue}
+  \min\{Py : y \in K,\ Xy = x\}
+  = \max_{\substack{W \subseteq A(P)\\ W\ \text{triple-free}}}
+    \sum_{r \in W} x_r - \frac13 \sum_{r \in I} x_r.
+\end{equation}
+\end{stepclaim}
+
+\begin{proof}
+Set $k = P + H/3$, so $k \ge 0$ on $E$, $k = 1$ on lifts of sites in $A(P)$,
+and $k = 0$ on missed lifts. By the TU basis-duality calculation of
+\cref{sub:projection}, $\min\{ky : y \in K,\ Xy = x\}$ is attained by a form
+$\sum_{r \in W} x_r$ where $W \subseteq I$ satisfies $k \ge X(W)$ on $K$
+(each dual coefficient $\alpha_r$ lies in $\{0, 1\}$, as $P \in \{-1/3, 2/3\}$
+on inverse columns and $k \ge 0$ on $K$). Evaluating on unit lifts forces
+$W \subseteq A(P)$, and evaluating on height-$3$ rays (where $P \le 1$, hence
+$k \le 2 < 3$) forces $W$ to be triple-free. Conversely, on the indicator
+$\mathbf{1}_W$ of any triple-free subset $W \subseteq A(P)$, \cref{lem:multi}
+implies that every vertex of the cone fiber is a sum of unit lifts, so the
+minimum of $k$ is $|W|$, forcing $k \ge X(W)$ on all of $K$. Subtracting
+$H/3 = \frac13 \sum_{r \in I} X_r$ yields \eqref{eq:freevalue}.
+\end{proof}
+
+\statementspace[6]
+\begin{stepclaim}[Five sites universally hit by one centered row]\label{clm:five}
+Assume \textup{(H1)} and \textup{(H2)}. Let $S \subseteq I$ be a set of sites
+all universally hit by a single centered row $P$. Then no $5$-subset of $S$
+has all $10$ triples marked, and on any $4$-subset of $S$, if three triples
+are marked then the fourth is also marked.
+\end{stepclaim}
+
+\begin{proof}
+Fix all sites outside $S$ to zero, and discard all centered rows other than
+$P$. We first reduce to the case where $P$ is free ($P \ge 0$ on $E$). Suppose
+a ray $e \in E$ satisfies $Pe = -1$. By \cref{lem:avoid}(a), every lift of
+every site in $S$ vanishes on $\supp(De)$. Project the cone $K$ along $\R e$
+by retaining only the positions that vanish on $e$. Because any point can be
+made nonnegative on the discarded positions by adding a large multiple of $e$,
+the retained positions cut out the projected cone; completing a row basis of
+the retained positions by one position reading $1$ on $e$ and setting that
+coordinate to zero gives a coordinate realization preserving total
+unimodularity, the minor bound on $P$, and $3P \equiv -H$. Every projected ray
+lifts to an original ray with the same site values (by TU generation and
+binarity). In particular, every unit lift $u'$ of the projected cone
+corresponds to an original unit lift $u$ with the same projection modulo
+$\R e$ (expressing $u' + Me$ as an integral sum of original rays, one summand
+is a unit lift $u$ and the rest lie in $E$; projecting modulo $\R e$ and using
+extremality of $u'$ shows $u'$ equals the image of $u$), so every projected
+unit lift still has $Pu = 2/3$ (as $u$ avoids $e$). Every marked triple
+persists: if a height-$3$ ray $r$ became non-primitive in the projection, it
+would split with a unit-lift summand $u$, and since $u$ vanishes on the
+discarded positions, $r - u$ would stay nonnegative on all original positions,
+contradicting extremality of $r$. Repeating this projection eliminates all
+rays of $E$ with $Pe = -1$, making $P$ free.
+
+Now set $k = P + H/3$. Since $A(P) = S$, \cref{clm:freevalue} gives
+$\min\{ky : y \in K,\ Xy = x\} = \max\{\sum_{i \in W} x_i : W \subseteq S\ \text{triple-free}\}$
+for every $x \in \Z_{\ge 0}^S$. Consequently, on every ray $r$ of $K$, $kr = 1$
+if $r$ is a lift, $kr \ge 2$ if $r$ is a multisite ray (as every pair is
+triple-free), and $kr \ge 3$ if the site support of $r$ contains an unmarked
+triple.
+
+If $5$ sites in $S$ had all $10$ triples marked, then at $x = \mathbf{1}_5$
+every triple-free subset has size at most $2$, so $\min k \le 2$. Yet in an
+integral ray decomposition of an optimizer, no $5$-site ray exists (height
+$5 \equiv 2 \pmod 3$), so any decomposition uses either at least two multisite
+rays or at least one lift plus a $3$- or $4$-site ray (or five lifts),
+giving cost at least $3$, a contradiction. Similarly, if $4$ sites in $S$ had
+exactly $3$ marked triples, assign weight $2$ to the unique site belonging to
+all $3$ marked triples and weight $1$ to the other three sites (so total
+weight $5$). Every triple-free subset has weight at most $3$ (if it contains
+the weight-$2$ site, it can hold at most one other site; if it omits the
+weight-$2$ site, it can hold all three others, which form the unmarked triple
+and still have weight $3$). Yet in an integral ray decomposition of an
+optimizer over $(2, 1, 1, 1)$, the total site weight is $5$, and the only
+single rays of height $\ge 3$ have height $3$ (leaving weight $2$, cost
+$\ge 2 + 2 = 4$) or height $4$ (which contains the unmarked triple and costs
+$\ge 3$, leaving weight $1$, cost $\ge 3 + 1 = 4$), forcing $\min k \ge 4$, a
+contradiction.
+\end{proof}
+
+\subsection{Masks, marked triples, and adjacent directions}\label{sub:masks}
+
+For a triple-sum certificate $\Phi = P_1 + P_2 + P_3$ (allowing repetitions
+among the centered rows $P_1, P_2, P_3$), the \emph{mask} of a lift $u$ is
+the multiset of indices $t \in \{1, 2, 3\}$ such that $P_t u = 2/3$. Thus
+$\Phi(u) = |\text{mask}(u)| - 1 \in \{-1, 0, 1, 2\}$. We call a site
+\emph{$\Phi$-positive} if its unit minimum under $\Phi$ is at least $1$, and
+\emph{$\Phi$-empty} if its unit minimum is $-1$.
+
+A \emph{$\Phi$-minimizing lift selection} means a lift selection chosen by a
+generic refinement of $\Phi$ (giving a vertex of the Minkowski-sum pair fiber
+by \cref{clm:fibers}).
+
+\statementspace[6]
+\begin{lemma}[Masks at a minimum of a triple-sum certificate]\label{lem:masks}
+Assume \textup{(H1)} and that no ray of $K$ meets exactly two sites. Suppose
+a triple-sum certificate $\Phi = P_1 + P_2 + P_3$ certifies a pair $\{i, j\}$
+that has no single-row certificate. Then:
+\begin{enumerate}[label=\textup{(\alph*)}]
+\item at every $\Phi$-minimizing lift selection on $\{i, j\}$, the two lifts
+  have identical masks of size $2$ (so $\Phi$ has unit minimum $1$ at both $i$
+  and $j$);
+\item within the $\Phi$-minimizing face of the unit fiber at $i$ (and at $j$),
+  either of the two currently hitting summands of $\Phi$ can decrease along
+  some extreme direction (bounded edge or recession ray) of that face; and
+\item more generally, conclusions~\textup{(a)} and~\textup{(b)} hold for any
+  two $\Phi$-positive sites (not just $\{i, j\}$).
+\end{enumerate}
+\end{lemma}
+
+\begin{proof}
+By \cref{clm:fibers}, minimizing $\Phi$ on the pair indicator fiber amounts to
+minimizing $\Phi$ on the two unit fibers separately. On any $\Phi$-minimizing
+lift selection $(u_i, u_j)$, both masks have size at least $2$, so they share
+at least one summand $P_1$.
+
+Suppose first that the two masks differ, or that one has size $3$. Then $P_1$
+shares a lift with $P_2$ (on one of $u_i, u_j$) and also shares a lift with
+$P_3$ (on one of $u_i, u_j$). We claim that $P_1$ cannot decrease along any
+extreme direction $d$ of the $\Phi$-minimizing pair face: since $\Phi d = 0$
+and $P_1 d = -1$, some other summand $P_t$ ($t \in \{2, 3\}$) must satisfy
+$P_t d = +1$, yet $P_1$ and $P_t$ share a lift $u \in \{u_i, u_j\}$, producing
+on rows $P_1, P_t$ and joint columns $u, d$ the determinant
+\[
+  \det \begin{pmatrix} 2/3 & -1 \\ 2/3 & 1 \end{pmatrix} = \frac{4}{3} > 1,
+\]
+a contradiction. Thus $P_1$ hits every $\Phi$-minimizing lift at both $i$ and
+$j$ and is nonnegative on every recession ray preserving $\Phi$. Every lift
+missing $P_1$ at $i$ or $j$ would have mask size at most $2$, hence
+$\Phi \le 1$, and would therefore minimize $\Phi$---impossible since $P_1$
+hits all minimizing lifts. Hence $P_1$ universally hits both $i$ and $j$.
+Could $P_1$ be negative on some recession ray $r \in E$? If so, decomposing
+$r$ at a minimizing lift gives an unbounded ray $d \in E$ with $P_1 d = -1$,
+which must strictly increase $\Phi$ (as $P_1 \ge 0$ on $\Phi$-preserving
+recession rays). Thus $P_2 d = P_3 d = +1$, contradicting the same
+$4/3$-determinant with whichever of $P_2, P_3$ hits that lift. Therefore $P_1$
+is free and gives a single-row certificate for $\{i, j\}$, a contradiction.
+
+Thus the masks of $u_i$ and $u_j$ coincide and have size $2$, say
+$\{P_1, P_2\}$. Next, if $P_1$ could not decrease along any extreme direction
+of the $\Phi$-minimizing unit face at $i$, then $P_1$ would hit every
+minimizing lift at $i$ and be nonnegative on $\Phi$-preserving recession rays.
+By mask equality, $P_1$ would also hit every minimizing lift at $j$, and the
+exact same argument as above would make $P_1$ a single-row certificate for
+$\{i, j\}$. This proves~(a) and~(b).
+
+For~(c), let $k$ be any $\Phi$-positive site, and consider a $\Phi$-minimizing
+lift selection $(u_i, u_k)$ on $\{i, k\}$, where $u_i$ has mask $\{P_1, P_2\}$.
+By~(b), the $\Phi$-minimizing unit face at $i$ has extreme directions
+decreasing $P_1$ and $P_2$, respectively. Viewing these inside the
+$\Phi$-minimizing tangent cone of the pair fiber at the vertex $u_i + u_k$
+(which is the Minkowski sum of the two unit minimizing faces plus the
+$\Phi$-preserving recession cone) and decomposing them into extreme rays of
+that pair tangent cone yields extreme directions (joint with $u_i$ and $u_k$)
+whose derivative triples on $(P_1, P_2, P_3)$ are
+\begin{equation}\label{eq:patterns}
+  (-1, 0, 1) \qquad \text{and} \qquad (0, -1, 1)
+\end{equation}
+(since the sum of derivatives is $0$, and any summand increasing on a
+direction that decreases $P_1$ cannot share the hit $u_i$ with $P_1$). Because
+$u_k$ has mask size at least $2$, $u_k$ hits at least one of $P_1, P_2$, so by
+the $4/3$-determinant with the corresponding direction in \eqref{eq:patterns},
+$u_k$ cannot hit $P_3$. Hence $u_k$ also has mask $\{P_1, P_2\}$. Finally,
+if the direction of the first kind in \eqref{eq:patterns} at $u_i + u_k$ is a
+bounded edge, crossing the tie hyperplane to the adjacent $\Phi$-minimizing
+lift selection changes the mask of $u_i$ to $\{P_2, P_3\}$ and therefore by
+mask equality must change $u_k$ to mask $\{P_2, P_3\}$ as well, yielding a
+bounded decreasing direction for $P_1$ in the $\Phi$-minimizing unit face at
+$k$; if it is an unbounded ray in $E$, it directly lies in the recession cone
+of the $\Phi$-minimizing unit face at $k$ (and decomposing it into extreme
+rays there yields an extreme ray decreasing $P_1$). Thus~(b) holds at $k$ as
+well.
+\end{proof}
+
+For a marked triple $T \subseteq I$ and a cost $c$, define the gap between
+three separate lifts and a triple ray:
+\[
+  \phi_T(c) = \sum_{i \in T} \min\{cu : u \text{ a lift at } i\}
+              - \min\{cr : r \text{ a ray with site support } T\}.
+\]
+
+\statementspace[6]
+\begin{stepclaim}[Strict gap on a marked triple]\label{clm:gap}
+Assume \textup{(H1)} and that no ray of $K$ meets exactly two sites. If $g$ is
+a single-row, difference, or triple-sum certificate for a pair inside a marked
+triple $T$, then $\phi_T(g) \ge 1$. Moreover, at any lift selection on $T$
+minimizing $g$ separately on the three unit fibers, no centered row hits
+exactly two of the three lifts and no position hits all three.
+\end{stepclaim}
+
+\begin{proof}
+Because $T$ is a marked triple, exposing a height-$3$ ray on $T$ and
+perturbing produces a generic cost $c$ strictly positive on
+$E \setminus \{0\}$ with $\phi_T(c) > 0$. For any generic cost $c'$ with
+$\phi_T(c') > 0$, the lift-selection sum $V$ on $T$ is not optimal on the
+$\mathbf{1}_T$ cone fiber, while every single-deletion sum is uniquely optimal
+by \cref{clm:fibers}. Because $g$ certifies a pair in $T$ (and any single-row,
+difference, or triple-sum certificate forces the two lifts of that pair to
+share a centered hit), \cref{lem:border}(ii) produces $d \in \ker X$ with
+$c' d > 0$ and $V - d$ in the $\mathbf{1}_T$ cone fiber. Every vertex of that
+fiber is either a sum of three lifts or a height-$3$ ray, so the minimum is
+attained at a height-$3$ ray and $\phi_T(c') \ge c' d$.
+
+We claim that $g d \ge 1$. By the two remarks following \cref{lem:border}, any
+centered row hitting two lifts of $V$ hits all three and reads $1$ on $d$; any
+centered row hitting exactly one lift reads $0$ on $d$ (using \eqref{eq:border}
+on the hit and on the two misses: $|fd - 2/3| \le 1$ and $|fd + 2/3| \le 1$
+force $fd = 0$); and any centered row missing all three lifts reads at most
+$0$ on $d$ (using $J = T$: $|fd + 1| \le 1 \implies fd \le 0$). Therefore:
+\begin{itemize}
+\item if $g = P$ (single-row), $P$ hits the certified pair, hence $gd = Pd = 1$;
+\item if $g = P - Q$ (difference), $P$ hits the pair ($Pd = 1$) while $Q$
+  misses the pair ($Qd \le 0$), so $gd \ge 1$;
+\item if $g = P_1 + P_2 + P_3$ (triple-sum), either two summands hit both
+  endpoints of the pair (each reading $1$ on $d$, while the third reads at
+  least $-1$, giving $gd \ge 1$), or one summand hits both endpoints (reading
+  $1$) and the other two each hit one endpoint (reading $0$ each, giving
+  $gd = 1$).
+\end{itemize}
+
+Now trace the ray of costs $c(s) = c + s g$ for $s \ge 0$, where $c$ is chosen
+generic enough that $c(s)$ fails genericity at only finitely many $s \ge 0$.
+Suppose $\phi_T(c(s))$ vanished at some first parameter $s_0 > 0$. Approaching
+$s_0$ from below through generic parameters and passing to a subsequence with
+a single recurring direction $d$ (by finiteness of row bases of $D$), we have
+$\phi_T(c(s)) \ge c(s) d = cd + s(gd)$. Because $cd + s_1(gd) > 0$ at the
+first generic $s_1 < s_0$ in the subsequence and $gd \ge 1$, the lower bound
+is strictly increasing, contradicting $\phi_T(c(s_0)) = 0$. Hence
+$\phi_T(c(s)) > 0$ for all $s \ge 0$. Letting $s \to \infty$ along a
+subsequence with fixed $d$, dividing $\phi_T(c + sg) \ge cd + s(gd)$ by $s$,
+and using continuity and positive homogeneity of $\phi_T$ yields
+$\phi_T(g) \ge gd \ge 1$.
+
+Finally, any lift selection minimizing $g$ on the three unit fibers can be
+selected by a small generic perturbation of $g$, on which $\phi_T > 0$ still
+holds; hence \cref{lem:border}(ii) applies and excludes both a centered row
+hitting exactly two lifts and a position hitting all three.
+\end{proof}
+
+\statementspace[6]
+\begin{lemma}[Propagation of universal hits on a marked triple]\label{lem:triple}
+Assume \textup{(H1)} and that no ray of $K$ meets exactly two sites. Let
+$T = \{i, j, k\}$ be a marked triple.
+\begin{enumerate}[label=\textup{(\alph*)}]
+\item If $\{i, j\}$ has a single-row, difference, or triple-sum certificate,
+  then some centered row universally hits $i$, $j$, and every third site $k$
+  forming a marked triple with $\{i, j\}$. For a single-row certificate $P$,
+  this row can be taken to be $P$; for a difference $P - Q$, it can be taken
+  to be $P$.
+\item Conversely, if a centered row $P$ universally hits $i$ and $j$, and the
+  pair $\{i, k\}$ admits \emph{any} certificate (including a position
+  certificate), then $P$ also universally hits $k$.
+\end{enumerate}
+\end{lemma}
+
+\begin{proof}
+For~(a), let $g$ be the certificate for $\{i, j\}$. By \cref{clm:gap}, at any
+$g$-minimizing lift selection on $T$, no centered row hits exactly two of the
+three lifts.
+\begin{itemize}
+\item If $g = P$ (single-row), $P$ hits all lifts of $i$ and $j$; if $P$
+  missed some lift $u_k$ at $k$, then $u_k$ would minimize $P$ at $k$, giving
+  a $P$-minimizing selection where $P$ hits only $u_i$ and $u_j$, impossible.
+\item If $g = P - Q$ (difference), $P$ hits all lifts of $i$ and $j$. At $k$,
+  any lift missing $P$ has $P - Q \le 0$ whereas any lift hitting $P$ has
+  $P - Q \ge 0$, so if $P$ missed any lift at $k$, some $g$-minimizing lift
+  at $k$ would miss $P$, again impossible.
+\item If $g = \Phi = P_1 + P_2 + P_3$ (triple-sum), either $\{i, j\}$ already
+  has a single-row certificate (handled above), or \cref{lem:masks} applies.
+  At a $\Phi$-minimizing lift selection on $T$, \cref{lem:masks}(a) gives $u_i$
+  and $u_j$ the same size-$2$ mask, say $\{P_1, P_2\}$. By \cref{clm:gap},
+  both $P_1$ and $P_2$ must also hit $u_k$, so $k$ is $\Phi$-positive and
+  \cref{lem:masks}(c) forces all three lifts to have the exact same size-$2$
+  mask. Along any path of $\Phi$-minimizing lift selections on $T$, this
+  common mask cannot change: at a crossing where the mask changed, all three
+  lifts would move together in parallel, so any position changing along that
+  parallel direction would be common to all three lifts either before or after
+  the crossing, contradicting \cref{clm:gap}. Since every $\Phi$-minimizing
+  lift at $i, j, k$ can be prescribed, and every non-minimizing lift has mask
+  size $3$ (hitting all of $P_1, P_2, P_3$), both $P_1$ and $P_2$ universally
+  hit $i$, $j$, and every completion $k$.
+\end{itemize}
+
+For~(b), let $g$ be the certificate for $\{i, k\}$. We first observe that $g$
+may be taken constant on the unit lifts of $k$: this holds automatically if
+$g$ is a position ($1$ on all lifts of $k$), single-row ($2/3$ on all lifts of
+$k$), or difference ($1$ on all lifts of $k$). If $g = \Phi = P_1 + P_2 + P_3$
+is a triple-sum without a single-row certificate, let $P_1, P_2$ be the two
+rows universally hitting $i$ and $k$ from~(a). If neither $P_1$ nor $P_2$ is
+negative on $E$, then $P_1$ is already a single-row certificate for $\{i, k\}$.
+Otherwise, say $P_1 a = -1$ for a ray $a \in E$. By \cref{lem:avoid}, every
+lift of $i$ and $k$ avoids $a$ and $u_k + \R_+ a$ is an exposed edge of the
+unit fiber at $k$, so $u_k$ and $a$ are joint columns. Since $\Phi a \ge 0$,
+some summand---necessarily $P_3$, since $P_1, P_2$ hit $u_k$---satisfies
+$P_3 a = +1$, and by the $4/3$-determinant with $P_1$ on $u_k, a$, $P_3$ must
+miss every lift of $k$ (and $i$). Hence $\Phi = 1$ on every lift of $k$.
+
+Now fix any lift $u_k$ at $k$, and choose a lift selection on $T$ refining
+$g$ that prescribes $u_k$. If $g$ is a single-row, difference, or triple-sum
+certificate, \cref{clm:gap} immediately forbids $P$ from hitting only $u_i$
+and $u_j$, so $P$ hits $u_k$. If $g = d$ is a position certificate for
+$\{i, k\}$, then $d$ has value $1$ on $u_i$ and $u_k$, and on any height-$3$
+ray $r$ we have $dr \le 1$, so $d(u_i + u_j + u_k) \ge 2 > 1 \ge dr$; hence
+$V = u_i + u_j + u_k$ is not $d$-optimal on the $\mathbf{1}_T$ fiber, while
+every pair deletion is optimal for a generic refinement of $d$. Because $P$
+hits $u_i$ and $u_j$, \cref{lem:border}(ii) applies and forces $P$ to hit
+$u_k$ as well.
+\end{proof}
+
+\statementspace[6]
+\begin{lemma}[Adjacent directions for a triple-sum certificate]\label{lem:adjacent}
+Assume \textup{(H1)} and \textup{(H2)}. Let $\Phi = P_1 + P_2 + P_3$ be a
+triple-sum certificate for a pair that has no single-row certificate, and let
+$p$ be a $\Phi$-positive site and $z$ a $\Phi$-empty site.
+\begin{enumerate}[label=\textup{(\alph*)}]
+\item If all three summands $P_1, P_2, P_3$ are free, then $\{p, z\}$ has no
+  certificate of any kind.
+\item Suppose a second triple-sum certificate $\Psi$ certifies $\{p, z\}$
+  without a single-row certificate, and let $p, y, z$ be an unmarked triple
+  admitting a lift selection that simultaneously minimizes both $\Phi$ and
+  $\Psi$ on the three unit fibers, with $y$ being $\Phi$-positive and
+  $\Psi$-empty. Then at this lift selection on $\{y, z\}$, some incident ray
+  $a \in E$ decreases both a centered row hitting only $u_y$ and a centered
+  row hitting only $u_z$.
+\end{enumerate}
+\end{lemma}
+
+The proof of \cref{lem:adjacent} (via adjacent extreme directions of the
+$\Phi$-preserving face cone and small determinant exclusions) is given in
+\cref{app:adjacent}.
+
+\subsection{Crossings and two-vertex differences}\label{sub:crossings}
+
+A \emph{crossing} along a primitive ray $a \in E$ between two sites $i$ and
+$j$ is a pair lift selection $(u_i, u_j)$ at which $u_i + u_j + \R_+ a$ is an
+exposed edge of the cone fiber (or of a minimizing face thereof) and there
+exist two centered rows $P, Q$ with $Pa = Qa = -1$ such that $P$ hits $u_i$
+and misses $u_j$ while $Q$ hits $u_j$ and misses $u_i$. Write
+$\mathcal{F}_a = \{R : Ra = -1\}$ for the set of centered rows negative on $a$,
+and call a difference $R_1 - R_2$ with $R_1, R_2 \in \mathcal{F}_a$ a
+\emph{match} on $a$.
+
+\statementspace[6]
+\begin{lemma}[Crossings and matches]\label{lem:cross}
+Assume \textup{(H1)} and \textup{(H2)}.
+\begin{enumerate}[label=\textup{(\alph*)}]
+\item Let $g = P - Q$ be a difference certificate for a pair without a
+  single-row certificate. Then $Pa = Qa = -1$ for some ray $a \in E$. If $g$
+  is negative on some lift of a site $z$, then each such ray $a$ gives a
+  crossing between $z$ and every site of $g$-unit minimum $1$.
+\item Conversely, at any crossing along $a \in E$ between two sites, the only
+  possible certificates for that pair are matches on $a$.
+\end{enumerate}
+\end{lemma}
+
+\begin{proof}
+For~(a), if $P$ were free it would be a single-row certificate; hence $Pa = -1$
+for some ray $a \in E$, and since $g = P - Q \ge 0$ on $E$, we must have
+$Qa = -1$ as well. Now let $i$ have $g$-unit minimum $1$ and $z$ have $g$-unit
+minimum $-1$. Minimize $g$ on $\{i, z\}$: in the $g$-minimizing unit face at
+$i$, every lift satisfies $P = 2/3, Q = -1/3$, while in the $g$-minimizing
+unit face at $z$, every lift satisfies $Q = 2/3, P = -1/3$. By
+\cref{lem:avoid}(a), every lift in both minimizing faces avoids $a$, so
+\cref{lem:avoid}(b) shows that adding $\R_+ a$ to a minimizing pair vertex
+gives an exposed edge, forming a crossing along $a$ witnessed by $P$ and $Q$.
+
+For~(b), let $(u_i, u_j)$ be a crossing along $a$ witnessed by $P_0, Q_0 \in
+\mathcal{F}_a$ (so $u_i, u_j, a$ are joint columns, $P_0$ hits $u_i$ and
+misses $u_j$, $Q_0$ hits $u_j$ and misses $u_i$). Any centered row $R$ hitting
+both $u_i$ and $u_j$ must satisfy $Ra = -1$: if $Ra = 1$, then $R$ and $P_0$
+give determinant $4/3$ on $u_i, a$; if $Ra = 0$, then $P_0, Q_0, R$ give
+\[
+  \det \begin{pmatrix}
+    2/3 & -1/3 & -1\\
+    -1/3 & 2/3 & -1\\
+    2/3 & 2/3 & 0
+  \end{pmatrix} = \frac{4}{3} > 1
+\]
+on $u_i, u_j, a$. This rules out single-row certificates (which need $Ra \ge 0$).
+Any position $d$ hitting both $u_i$ and $u_j$ must satisfy $da = 0$ (since
+$da = 1$ gives determinant $5/3$ with $P_0$ on $u_i, a$, and $da \ge 0$),
+which then yields
+\[
+  \det \begin{pmatrix}
+    2/3 & -1/3 & -1\\
+    -1/3 & 2/3 & -1\\
+    1 & 1 & 0
+  \end{pmatrix} = 2 > 1
+\]
+on $P_0, Q_0, d$ and $u_i, u_j, a$, ruling out position certificates. In a
+triple-sum certificate $\Phi = R_1 + R_2 + R_3$, the masks at $u_i$ and $u_j$
+have size at least $2$ and hence share a common hit (which has derivative $-1$
+on $a$). Since $\Phi a \ge 0$, some summand $R_3$ must satisfy $R_3 a = +1$;
+by the $4/3$-determinant with the common hit, $R_3$ must miss both $u_i$ and
+$u_j$, leaving two common hits with total derivative $-2$ on $a$, contradicting
+$\Phi a \ge 0$. Thus the only possible certificate is a difference $R_1 - R_2$,
+where $R_1$ hits both $u_i$ and $u_j$ (so $R_1 a = -1$) and $R_1 - R_2 \ge 0$
+on $E$ forces $R_2 a = -1$; hence $R_1 - R_2$ is a match on $a$.
+\end{proof}
+
+\statementspace[6]
+\begin{stepclaim}[Origin shift along a recession ray]\label{clm:shift}
+Assume \textup{(H1)} and \textup{(H2)}. Let $d \in E$ be a ray such that some
+centered row $R_0$ satisfies $R_0 d = 1$. Then $d/3$ is a vertex of $Q_3$ on
+the face $H = 0$, and its chart again satisfies \textup{(H1)} and \textup{(H2)}
+with the same sites $I$, site projection $\Pi$ (including all hit sets), and
+global minimum $W_*$ (when \textup{(H3)} holds). In the shifted chart at $d/3$,
+the positions vanishing on $d$ remain positions, every position $b$ with
+$bd = 1$ becomes a centered row $-b$, and every old centered row $R$ with
+$Rd = 1, -1, 0$ becomes respectively a tight position $-R$, a centered row
+$-R$, or an unchanged centered row $R$. Moreover, the old and new cones have
+the same image modulo $\R d$: any linear form $g$ with $gd = 0$ retains the
+same unit minima at all sites, and every free centered row $R$ with $Rd = 0$
+remains free.
+\end{stepclaim}
+
+\begin{proof}
+Because $d \in E$ is a ray with binary position readings, centered readings in
+$\{-1, 0, 1\}$, and $R_0 d = 1$ (making $R_0$ newly tight at $d/3$), $d/3$ is
+an adjacent vertex of $Q_3$ on the face $H = 0$, with the stated roles of old
+positions and centered rows. By \cref{lem:chart}, its chart again satisfies
+(H1) and (H2) with unchanged sites, $\Pi$, and $W_*$. Adding a sufficiently
+large positive multiple of $d$ carries any vector of the new cone
+$K_{\mathrm{new}}$ into $K$ (since every discarded position has $bd = 1$), and
+subtracting a large multiple of $d$ carries any vector of $K$ into
+$K_{\mathrm{new}}$ (since every new position $-R$ has $(-R)(-d) = 1$). Because
+$Xd = 0$, both cones have the same image modulo $\R d$ over every site vector
+$x$; hence any form $g$ with $gd = 0$ has the same fiber minimum (and in
+particular the same unit minima) in both charts, and any free centered row $R$
+with $Rd = 0$ remains nonnegative on $E_{\mathrm{new}} \subseteq K_{\mathrm{new}}$.
+\end{proof}
+
+\statementspace[6]
+\begin{lemma}[The same difference at two vertices]\label{lem:same}
+Assume \textup{(H1)} and \textup{(H2)}. Suppose an inclusion-maximal unit
+cover containing an unlinked pair has positive set $A$ and positive-bound form
+a match $g = P - Q$ on a ray $a \in E$, and suppose some centered row $T_0$
+satisfies $T_0 a = +1$. Then the unit minima of $g$ are $1$ on every site in
+$A$ and $-1$ on every site outside $A$, and no marked triple contains two
+sites of $A$.
+\end{lemma}
+
+The proof of \cref{lem:same} (by shifting to $a/3$ via \cref{clm:shift} and
+projecting along $\R a$) is given in \cref{app:same}.
+
+\subsection{Eliminating unlinked pairs}\label{sub:linkage}
+
+We now apply the geometric tools above to rule out crossings and large unit
+covers through unlinked pairs, culminating in \cref{thm:linked}.
+
+\statementspace[6]
+\begin{lemma}[Two unit covers suffice at a crossing]\label{lem:two}
+Assume \textup{(H1)} and \textup{(H2)}, and fix all sites outside a subset
+$U \subseteq I$ to zero. If a crossing along $a \in E$ occurs on $U$, then two
+unit covers containing unlinked pairs suffice to cover all of $U$, provided
+that either:
+\begin{enumerate}[label=\textup{(\roman*)}]
+\item $U$ is triple-free, or
+\item some centered row $T_0$ satisfies $T_0 a = +1$.
+\end{enumerate}
+In particular, under \textup{(H3)} (a global minimum with $W_* \to \infty$),
+neither type of crossing can occur on the full site set $I$ for sufficiently
+large indices.
+\end{lemma}
+
+\begin{proof}
+Work with the projected inequalities restricted to $U$ (setting sites outside
+$U$ to zero does not change lifts on $U$, $E$, or free-column cancellations).
+Call an unlinked pair in $U$ \emph{forced} if its only certificates are
+matches on $a$; by \cref{lem:cross}(b), the crossing pair is forced. For each
+forced pair, pick an inclusion-maximal unit cover in $U$ containing it, with
+positive-bound match $R - Q$ on $a$. Its unit minima on $U$ are $1$ on its
+positive set and $-1$ on the complement in $U$: under~(ii) this is
+\cref{lem:same}, and under~(i) it follows from \cref{lem:multi,lem:local} and
+\cref{lem:anchor}(c). Thus the positive set of each chosen cover is precisely
+the set of sites in $U$ universally hit by $R$.
+
+Suppose for contradiction that no two chosen covers suffice to cover $U$. Then
+every chosen positive set $A$ has an omitted site $z \in U \setminus A$, and
+every pair separated by $A$ crosses along $a$ by \cref{lem:cross}(a) and is
+therefore forced. Consequently, every site of $U$ lies in some chosen cover,
+and every pair in $U$ does as well (either some chosen cover separates the
+pair, making it forced, or both sites belong to the exact same chosen covers).
+In case~(ii), the last conclusion of \cref{lem:same} now implies that $U$ is
+triple-free as well.
+
+Moreover, every ray $b \in E$ that is negative on any listed first row $R$ is
+also negative on its partner $Q$ (since $R - Q \ge 0$ on $E$). Repeating the
+separated-pair test with $b$ in place of $a$ shows that every site of $U$ is
+universally hit by some centered row negative on $b$ (the first row of a match
+at the resulting crossing). By \cref{lem:avoid}(a), every lift of every site
+in $U$ avoids $b$. In particular, every lift in $U$ avoids $a$.
+
+\paragraph{Simultaneous minimization.}
+Because $U$ is triple-free, \cref{lem:multi} implies that the vertices of the
+cone fiber over $\mathbf{1}_U$ are precisely the lift-selection sums on $U$.
+Choose a vertex $V = \sum_{i \in U} u_i$ minimizing the sum $\sum R$ of all
+listed first rows $R$. By \cref{lem:avoid}(b), every bounded edge incident to
+$V$ is joint with $a$. Because every listed first row $R$ satisfies $Ra = -1$,
+all derivatives $R d$ along a bounded incident edge $d$ must share the same
+weak sign (otherwise two rows $R_1, R_2$ with opposite derivatives $\pm 1$ on
+$d$ and both $-1$ on $a$ would yield determinant $2$ on $d, a$). If some
+listed first row $R_0$ did not attain its minimum on some $u_i$, decomposing
+the displacement from $V$ to a better lift at $i$ into incident directions at
+$V$ would give a decreasing extreme direction $d$ for $R_0$. If $d$ is a
+bounded edge, all listed first rows are nonincreasing on $d$, contradicting
+minimality of $\sum R$ at $V$. If $d \in E$ is an unbounded ray with
+$R_0 d = -1$, then by the preceding paragraph $d$ avoids all lifts of $U$
+(both old and new), so all other summands in the decomposition are nonnegative
+on $\supp(Dd)$ while their sum with $d$ vanishes on $\supp(Dd)$, impossible.
+Hence at the single lift selection $V$, every listed first row $R$ attains its
+exact cover trace ($2/3$ on its positive set, $-1/3$ outside).
+
+Fix one chosen positive set $A$. Since two chosen covers do not suffice,
+$U \setminus A$ is not contained in any single chosen cover; let $S_0 \subseteq
+U \setminus A$ be an inclusion-minimal uncovered subset (so $|S_0| \ge 3$).
+Pick three distinct sites $x_1, x_2, x_3 \in S_0$. By minimality, for each
+$t \in \{1, 2, 3\}$ there is a listed first row $R_t$ hitting the two sites of
+$\{x_1, x_2, x_3\} \setminus \{x_t\}$ and missing $x_t$, while the first row
+$R_A$ of $A$ misses all three. On the four joint columns $u_{x_1}, u_{x_2},
+u_{x_3}, a$, the four rows $R_1, R_2, R_3, R_A$ form the matrix
+\[
+  \begin{pmatrix}
+    -1/3 & 2/3 & 2/3 & -1\\
+    2/3 & -1/3 & 2/3 & -1\\
+    2/3 & 2/3 & -1/3 & -1\\
+    -1/3 & -1/3 & -1/3 & -1
+  \end{pmatrix}.
+\]
+Subtracting the last row from each of the first three leaves a $3 \times 3$
+block with $0$ on the diagonal and $1$ off the diagonal (determinant $2$) and
+$-1$ in the corner, giving determinant $\pm 2$, a contradiction.
+
+Finally, under~(H3), if two unit covers containing unlinked pairs covered $I$,
+then \cref{lem:partners}(b) yields $W_* = \mu(I) \le 2(W_* + 1)/3$, which is
+impossible once $W_* > 2$.
+\end{proof}
+
+\statementspace[6]
+\begin{lemma}[Unit covers through unlinked pairs are bounded]\label{lem:large}
+Assume \textup{(H3)} (a global minimum with $W_* \to \infty$). The positive
+sets of all unit covers containing an unlinked pair have uniformly bounded
+size.
+\end{lemma}
+
+\begin{proof}
+Suppose for contradiction that along a subsequence there are inclusion-maximal
+unit covers containing unlinked pairs whose positive sets $A$ satisfy
+$|A| \to \infty$. By \cref{lem:partners}(b), $A \ne I$ for large indices. The
+physical slack sum defining the unit cover has value $1$ identically on the
+face $H = 0$. At every vertex $v$ of the face $H = 0$, the sites, the global
+minimum, and the projection $\Pi$ persist (\cref{sub:origin}), and every
+physical slack takes values in $\frac13\Z$.
+
+We classify how the constant $1$ splits into positive physical slacks at a
+vertex $v$ of $H = 0$:
+\begin{itemize}
+\item A single slack of value $1$ yields a position universally hitting $A$,
+  contradicting \cref{lem:thin} as $|A| \to \infty$.
+\item A split $1/3 + 2/3$ yields a difference certificate $g = P - Q$
+  certifying $A$. Since $A$ contains an unlinked pair, \cref{lem:cross}(a)
+  gives a ray $a \in E$ with $Pa = Qa = -1$. If some centered row is positive
+  on $a$, then \cref{lem:same} gives a negative lift at an omitted site
+  $z \notin A$, producing a crossing along $a$ by \cref{lem:cross}(a) and
+  contradicting \cref{lem:two}. If \emph{no} centered row is positive on $a$,
+  then $2a/3$ is a vertex of the same face $H = 0$ (all position changes are
+  $0$ or $2/3$, all centered changes are $0$ or $-2/3$, and the opposite
+  $P$-slack becomes tight at $2a/3$); at $2a/3$ the entire slack sum of $1$
+  sits on the single old $P$-upper (now a position), again contradicting
+  \cref{lem:thin}.
+\end{itemize}
+Consequently, at \emph{every} vertex of the face $H = 0$, the unit cover
+splits as three centered slacks of value $1/3$. Returning to our chart, write
+its triple-sum certificate as $\Phi = P_1 + P_2 + P_3$. Because each summand
+has physical slack at most $1/3$ at every vertex of $H = 0$, each $P_t$ is
+nonnegative on $E$, so all three summands $P_1, P_2, P_3$ are free.
+
+By \cref{lem:adjacent}(a) and the existence of certificates for every pair, no
+site of $I$ can be $\Phi$-empty. Moreover, no marked triple $T$ can contain
+two $\Phi$-positive sites: \cref{lem:masks}(c) gives all $\Phi$-positive sites
+equal size-$2$ masks and the decrease property \eqref{eq:patterns}; on a
+marked triple $T$ containing two $\Phi$-positive sites, \cref{clm:gap} rules
+out a centered row hitting exactly two lifts or a position common to all three,
+so the constant-mask argument in the proof of \cref{lem:triple}(a) forces both
+current hits to persist on all $\Phi$-minimizing lifts, while freeness forbids
+either hit from decreasing on recession, contradicting \cref{lem:masks}(b).
+
+Therefore, for any omitted site $z \notin A$, the set $A \cup \{z\}$ is
+triple-free (every site of $A$ is $\Phi$-positive), hence supports no
+multisite ray by \cref{lem:multi}. Because $z$ is not $\Phi$-empty, its
+$\Phi$-unit minimum is at least $0$. Applying \cref{lem:local} to
+$U = A \cup \{z\}$ yields a unit cover retaining $A$ with coefficient at least
+$0$ at $z$, contradicting either maximality of $A$ or \cref{lem:anchor}(c).
+\end{proof}
+
+The next result is purely local (requiring no global minimum) and will also
+supply the final contradiction in \cref{sec:positive}.
+
+\statementspace[6]
+\begin{lemma}[A local finite obstruction]\label{lem:finite}
+Assume \textup{(H1)} and \textup{(H2)} (no global minimum is required). There
+is an absolute upper bound on the number of pairwise unlinked hit sites no
+three of which lie in a single unit cover.
+\end{lemma}
+
+\begin{proof}
+By finite Ramsey's theorem, it suffices to derive a contradiction from five
+pairwise unlinked hit sites $S_5$ that have either all $10$ triples marked or
+no triple marked.
+
+First observe that for any three distinct sites $p, y, z \in S_5$, the
+midpoint $m_{p;yz} = e_p + \frac12 e_y + \frac12 e_z$ belongs to $\Pi$:
+every hit inequality meets at most one site of $S_5$ (giving at most
+$\frac23(1) - \frac13(\frac12 + \frac12) = \frac13$); every unit cover
+containing two of $\{p, y, z\}$ omits the third and therefore has coefficient
+$-1$ at the omitted site by \cref{lem:anchor}(b) (giving at most
+$1 + \frac12 - \frac12 = 1$ or $\frac12 + \frac12 - 1 = 0$); and every other
+minimal projected inequality passes by the coefficient bounds and congruences
+of \cref{lem:projection}(a).
+
+\emph{Case 1: All $10$ triples of $S_5$ are marked.} By \cref{lem:triple}(a)
+and \cref{clm:five}, no pair in $S_5$ can have a single-row, difference, or
+triple-sum certificate (any such certificate would yield a centered row
+universally hitting all $5$ sites, contradicting \cref{clm:five}). Hence every
+pair in $S_5$ has a position certificate.
+
+Fix $p \in S_5$. Since $p$ is hit, it belongs to a hit inequality whose
+positive-bound centered row $P$ satisfies
+$P = X_p - \frac13 H + \sum_{d \in D_p} d$ on $S_5$ for a set $D_p$ of lower
+positions. In the \emph{position box} $\{y : 0 \le Dy \le \mathbf{1}\}$, fix
+all sites outside $S_5$ to zero, fix $X_p = 1$, and fix every $d \in D_p$ to
+zero. Every $p$-lift satisfies these equations (as $P = 2/3$ on $p$-lifts), and
+so does every slab lift of every midpoint $m_{p;yz}$ (since $P \le 1/3$ on
+$Q_3$, while $X_p - \frac13 H = 1 - \frac23 = 1/3$ at $m_{p;yz}$, forcing
+$\sum_{d \in D_p} d = 0$). Take the tangent cone of this face at a $p$-lift,
+marking the four leaves $S_5 \setminus \{p\}$. Because all positions are
+binary at a $p$-lift, this is a nonnegative TU kernel whose primitive rays
+take feasible unit steps inside the position box. No primitive ray can meet
+$1$ leaf $j$ (its endpoint would lie in the cone fiber over $e_p + e_j$, hence
+split into lifts at $p, j$ plus recession, evaluating to at least $2$ on the
+position certificate for $\{p, j\}$, contradicting the position box) or $4$
+leaves (since $X_p$ and $D_p$ stay fixed, changing $4$ leaves would change $P$
+by $-4/3$, impossible for a primitive ray). Yet every pair $\{y, z\}$ of leaves
+is realized by the direction from the $p$-lift to a slab lift of $m_{p;yz}$.
+This contradicts \cref{lem:clique}.
+
+\emph{Case 2: $S_5$ is triple-free.} By \cref{lem:multi}, $S_5$ supports no
+multisite ray. Because no three sites of $S_5$ are jointly covered, every
+certificate of right-hand side $1$ for a pair in $S_5$ has unit minimum $-1$
+at the other three sites (by \cref{lem:local} and \cref{lem:anchor}(b)). This
+immediately rules out position certificates (which are nonnegative). It also
+rules out difference certificates: by \cref{lem:cross}(a), a difference
+certificate gives a crossing along some ray $a \in E$, contradicting
+\cref{lem:two}(i) because two unit covers can cover at most $4$ sites of $S_5$.
+
+Thus every pair in $S_5$ is certified by a triple-sum certificate. Pick three
+distinct sites $p, y, z \in S_5$, and let $\Phi$ and $\Psi$ be triple-sum
+certificates for $\{p, y\}$ and $\{p, z\}$, respectively (so $y$ is
+$\Phi$-positive and $\Psi$-empty, while $z$ is $\Psi$-positive and
+$\Phi$-empty). At a slab lift $w$ of the midpoint $m_{p;yz}$, both $\Phi$ and
+$\Psi$ equal $1$ (their projected inequalities on $\{p, y, z\}$ are
+$x_p + x_y - x_z \le 1$ and $x_p + x_z - x_y \le 1$, both tight at $m_{p;yz}$).
+Decomposing $w$ into unit lifts (with weights $1$ at $p$ and $1/2$ at $y, z$)
+plus recession, both $\Phi$ and $\Psi$ are bounded below by their unit minima
+on every summand; hence every contributing lift attains the unit minimum of
+both $\Phi$ and $\Psi$ simultaneously. Minimizing $\Phi + \Psi$ on the three
+unit fibers therefore yields a simultaneous minimizing lift selection on
+$\{p, y, z\}$. By \cref{lem:adjacent}(b), this produces a crossing between $y$
+and $z$, again contradicting \cref{lem:two}(i).
+\end{proof}
+
+We now assemble the results of \cref{sec:sites,sec:linkage} to establish
+complete linkage.
+
+\statementspace[6]
+\begin{theorem}[Complete linkage]\label{thm:linked}
+Along any sequence of globally minimizing systems with $W_* \to \infty$, all
+pairs of sites are linked for all sufficiently large indices.
+\end{theorem}
+
+\begin{proof}
+First, every endpoint $p$ of an unlinked pair has only boundedly many linked
+partners: this is immediate if $p$ is unhit; if $p$ is hit and unlinked to
+$j$, then by \cref{lem:anchor}(d) every hit set through $p$ extends with $j$
+to a unit cover through the unlinked pair $\{p, j\}$, hence has bounded size
+by \cref{lem:large}, and by \cref{clm:six} at most six such hit sets cover all
+sites linked to $p$.
+
+Second, the set $U_0$ of unhit sites has bounded size: otherwise
+\cref{clm:unhit} produces growing subsets of $U_0$ each contained in a single
+unit cover (which necessarily contains an unlinked pair), contradicting
+\cref{lem:large}.
+
+Now suppose an unlinked pair persists along a subsequence. Every site linked
+to all other sites must be linked to both endpoints of that unlinked pair, so
+by the first paragraph only boundedly many such sites exist. Since
+$|I| \ge W_* \to \infty$ (as $X_i(\mu) \le 1$ for every site $i$), removing
+$U_0$ and greedily selecting hit sites (at each step deleting the bounded set of partners linked to the chosen
+site) produces arbitrarily large sets of pairwise unlinked hit sites. Apply
+finite Ramsey's theorem to whether each triple of sites in these growing sets
+is jointly covered by a single unit cover. If arbitrarily large subsets have
+all triples jointly covered, fix one site $p$ in such a subset and apply
+\cref{lem:partners}(a) to conclude that the entire subset lies in one unit
+cover, contradicting \cref{lem:large}. Otherwise we obtain arbitrarily large
+sets of pairwise unlinked hit sites with no three jointly covered,
+contradicting \cref{lem:finite}.
+\end{proof}

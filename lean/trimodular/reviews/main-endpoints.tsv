@@ -1,0 +1,4 @@
+File	SHA	Name	Label	Verdict	Scope
+TrimodularIP/Main.lean	64AA849AE3AFC39C	GroupOptimization.TrimodularIP.UnitBox.timedTests	lem:threshold-test	MATCH	Closed procedure on full-column boxes for any fixed trial ceiling with standard unit registers, explicit trial and threshold, no false negative and exactness once the charged-weight bound is met.
+TrimodularIP/Main.lean	64AA849AE3AFC39C	GroupOptimization.TrimodularIP.UnitBox.binarySolver	thm:decision	MATCH	One closed binary-time solver taking only the original box, fixed mask and integral objective, returning infeasibility or an optimal witness.
+TrimodularIP/Main.lean	64AA849AE3AFC39C	GroupOptimization.TrimodularIP.trimodular	thm:main	MATCH	One unseeded deterministic integer program and fixed exponents before all instances with only the rank-order minor promise, dimension-only time, polynomial register width and all maximization outcomes.

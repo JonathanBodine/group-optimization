@@ -1,0 +1,2 @@
+File	SHA	Name	Label	Verdict	Scope
+TrimodularIP/TestsReduction.lean	6792946CFC474145	GroupOptimization.TrimodularIP.trimodular_of_tests	thm:main	PARTIAL	Main theorem assuming timed threshold tests, composing binary unit-box optimization with reduction to arbitrary rank

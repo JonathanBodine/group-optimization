@@ -1,0 +1,10 @@
+{
+  "challenge_module": "TrimodularExpected",
+  "solution_module": "TrimodularIP.All",
+  "theorem_names": [
+    "GroupOptimization.TrimodularIP.trimodular",
+    "GroupOptimization.TrimodularIP.representingCongruence",
+    "GroupOptimization.TrimodularIP.chargedRayWeight"
+  ],
+  "permitted_axioms": ["propext", "Quot.sound", "Classical.choice"]
+}

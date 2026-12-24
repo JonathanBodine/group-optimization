@@ -1,0 +1,108 @@
+% Shared typesetting only. Each article has its own references and numbering.
+\usepackage[T1]{fontenc}
+\usepackage{lmodern}
+\usepackage[letterpaper,top=1.02in,bottom=1.07in,left=1.16in,right=1.16in,
+            headheight=15pt,headsep=14pt,footskip=28pt]{geometry}
+\usepackage{amsmath,amsthm,amssymb,mathtools}
+\usepackage{microtype,enumitem,array,booktabs,graphicx,placeins}
+\usepackage{xcolor,tikz}
+\usetikzlibrary{arrows.meta,calc,positioning,decorations.pathreplacing}
+\definecolor{ink}{HTML}{143553}
+\definecolor{accent}{HTML}{086C68}
+\definecolor{rust}{HTML}{9B462B}
+\usepackage[unicode,bookmarksnumbered=true,bookmarksdepth=3,colorlinks=true,linkcolor=ink,
+            citecolor=accent,urlcolor=accent,pdfdisplaydoctitle=true]{hyperref}
+\usepackage[capitalize,noabbrev,nameinlink]{cleveref}
+\newcommand{\creflastconjunction}{, and\nobreakspace}
+\usepackage{fancyhdr}
+\newcommand{\shorttitle}{}
+\pagestyle{fancy}
+\fancyhf{}
+\fancyhead[L]{\sffamily\small\color{ink}\shorttitle}
+\fancyhead[R]{\sffamily\small\color{ink}\thepage}
+\renewcommand{\headrulewidth}{.35pt}
+\newtheorem{theorem}{Theorem}[section]
+\newtheorem{lemma}[theorem]{Lemma}
+\newtheorem{corollary}[theorem]{Corollary}
+\newtheorem{proposition}[theorem]{Proposition}
+\newtheorem{claim}[theorem]{Claim}
+% Intermediate claims have their own sequence within each section.
+\newtheorem{stepclaim}{Claim}[section]
+\renewcommand{\thestepclaim}{\thesection.\Alph{stepclaim}}
+\crefname{stepclaim}{Claim}{Claims}
+\Crefname{stepclaim}{Claim}{Claims}
+\newtheorem{observation}[theorem]{Observation}
+\theoremstyle{definition}
+\newtheorem{definition}[theorem]{Definition}
+\newtheorem{example}[theorem]{Example}
+\theoremstyle{remark}
+\newtheorem{remark}[theorem]{Remark}
+\crefname{observation}{Observation}{Observations}
+\crefname{claim}{Claim}{Claims}
+\crefname{example}{Example}{Examples}
+\crefname{definition}{Definition}{Definitions}
+\crefname{remark}{Remark}{Remarks}
+% Move a near-bottom hyperlink anchor onto the page of its statement.
+% When \pagetotal exceeds \pagegoal, a page break is already pending and the text lands on a fresh page.
+% Title-page lines after the abstract: keywords and MSC 2020 codes (STYLE.md "Title page").
+\newcommand{\titlekeywords}[2]{%
+  \par\medskip\noindent\textbf{Keywords:} #1\par
+  \noindent\textbf{MSC 2020:} #2\par}
+
+\newcommand{\statementspace}[1][2.7]{%
+  \par
+  \ifdim\pagegoal<\maxdimen
+    \ifdim\pagetotal<\pagegoal
+      \ifdim\dimexpr\pagegoal-\pagetotal\relax<#1\baselineskip
+        \newpage
+      \fi
+    \fi
+  \fi}
+\numberwithin{equation}{section}
+\newcommand{\Z}{\mathbb{Z}}
+\newcommand{\Q}{\mathbb{Q}}
+\newcommand{\R}{\mathbb{R}}
+\newcommand{\N}{\mathbb{N}}
+\newcommand{\F}{\mathbb{F}}
+\newcommand{\eps}{\varepsilon}
+\DeclareMathOperator{\supp}{supp}
+\DeclareMathOperator{\sign}{sign}
+\DeclareMathOperator{\rank}{rank}
+\DeclarePairedDelimiter{\abs}{\lvert}{\rvert}
+\DeclarePairedDelimiter{\norm}{\lVert}{\rVert}
+\DeclarePairedDelimiter{\set}{\lbrace}{\rbrace}
+\setlist[enumerate]{leftmargin=*}
+\setlist[itemize]{leftmargin=*}
+\setlist{topsep=4pt,partopsep=0pt,itemsep=3pt,parsep=1pt}
+\setcounter{tocdepth}{2}
+\setcounter{secnumdepth}{3}
+\setlength{\emergencystretch}{1.8em}
+\urlstyle{same}
+\allowdisplaybreaks[1]
+\clubpenalty=7500
+\widowpenalty=7500
+\displaywidowpenalty=7500
+\raggedbottom
+\date{}
+\author{}
+
+% Keep the title compact while authorship is unset.
+\makeatletter
+\renewcommand{\@maketitle}{%
+  \newpage\null\vskip .7em%
+  \begin{center}%
+    {\LARGE\color{ink}\@title\par}%
+    \ifx\@author\@empty\else
+      \vskip 1em{\large\begin{tabular}[t]{c}\@author\end{tabular}\par}%
+    \fi
+    \ifx\@date\@empty\else\vskip .75em{\large\@date\par}\fi
+  \end{center}\par\vskip .55em}
+\newcommand{\articlecontents}{%
+  \begingroup
+    \setcounter{tocdepth}{1}%
+    \small
+    \renewcommand*\l@section[2]{%
+      \@dottedtocline{1}{0em}{2em}{##1}{##2}}%
+    \tableofcontents
+  \endgroup}
+\makeatother

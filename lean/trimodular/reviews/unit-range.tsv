@@ -1,0 +1,2 @@
+File	SHA	Name	Label	Verdict	Scope
+TrimodularIP/Sites/UnitRange.lean	F8BA388036A98A0D	GroupOptimization.TrimodularIP.Sites.Projection.unit_range	clm:simultaneous	HELPER	PK-agent:astra_reps checked the correction to the full-fiber constancy inference preceding Claim 7.A and in Claim 7.B. Under H1 every lift at a universally hit site attains the free form's minimum 2/3. The entire unit fiber has constant value precisely when the form vanishes on E. A positive recession slope gives every value at least 2/3.

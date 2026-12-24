@@ -1,0 +1,10 @@
+File	SHA	Name	Label	Verdict	Scope
+TrimodularIP/BitCode/Collect.lean	C6B0EF0ABFDC42D5	GroupOptimization.TrimodularIP.Nearby.Node.pack	lem:bit	HELPER	Pack tagged children
+TrimodularIP/BitCode/Collect.lean	C6B0EF0ABFDC42D5	GroupOptimization.TrimodularIP.Nearby.Node.anyCode	lem:bit	HELPER	Detect a successful child
+TrimodularIP/BitCode/Collect.lean	C6B0EF0ABFDC42D5	GroupOptimization.TrimodularIP.Nearby.Node.pickCode	lem:bit	HELPER	Select one successful child
+TrimodularIP/BitCode/Collect.lean	C6B0EF0ABFDC42D5	GroupOptimization.TrimodularIP.Nearby.Node.shape	lem:bit	HELPER	Child reply shape and implications
+TrimodularIP/BitCode/Collect.lean	C6B0EF0ABFDC42D5	GroupOptimization.TrimodularIP.Nearby.Node.collect	lem:bit	HELPER	Collect bounded recursive replies
+TrimodularIP/BitCode/TreeCode.lean	40C64647C9C32F93	GroupOptimization.TrimodularIP.Nearby.Node.childCode	lem:bit	HELPER	Compute child node from index
+TrimodularIP/BitCode/TreeCode.lean	40C64647C9C32F93	GroupOptimization.TrimodularIP.Nearby.Node.buildChildren	lem:bit	HELPER	Build dependent child input family
+TrimodularIP/BitCode/TreeCode.lean	40C64647C9C32F93	GroupOptimization.TrimodularIP.Nearby.Node.countCode	lem:bit	HELPER	Compute branching count
+TrimodularIP/BitCode/TreeCode.lean	40C64647C9C32F93	GroupOptimization.TrimodularIP.Nearby.Node.tree	lem:bit	HELPER	Depth-bounded procedure for all nodes

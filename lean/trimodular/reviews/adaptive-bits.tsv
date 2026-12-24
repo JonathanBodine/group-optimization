@@ -1,0 +1,151 @@
+File	SHA	Name	Label	Verdict	Scope
+TrimodularIP/BitCode/Batch.lean	736EA971B6DEE0FE	GroupOptimization.TrimodularIP.Nearby.Node.total	lem:bit	HELPER	Number of leaves equals the radix raised to the job depth.
+TrimodularIP/BitCode/Batch.lean	736EA971B6DEE0FE	GroupOptimization.TrimodularIP.Nearby.Node.padded	lem:bit	HELPER	Branch data include depth and leaf count.
+TrimodularIP/BitCode/Batch.lean	736EA971B6DEE0FE	GroupOptimization.TrimodularIP.Nearby.Node.leafAt	lem:bit	HELPER	Read low digits first for exactly the job depth.
+TrimodularIP/BitCode/Batch.lean	736EA971B6DEE0FE	GroupOptimization.TrimodularIP.Nearby.Node.argPadded	lem:bit	HELPER	Identity on padded inputs.
+TrimodularIP/BitCode/Batch.lean	736EA971B6DEE0FE	GroupOptimization.TrimodularIP.Nearby.Node.seedPadded	lem:bit	HELPER	Read arithmetic units without inspecting the quota.
+TrimodularIP/BitCode/Batch.lean	736EA971B6DEE0FE	GroupOptimization.TrimodularIP.Nearby.Node.access	lem:bit	HELPER	Binary access to each indexed leaf using the supplied depth.
+TrimodularIP/BitCode/Batch.lean	736EA971B6DEE0FE	GroupOptimization.TrimodularIP.Nearby.Node.liftFound	lem:bit	HELPER	A leaf success certifies a point for the same original job.
+TrimodularIP/BitCode/Batch.lean	736EA971B6DEE0FE	GroupOptimization.TrimodularIP.Nearby.Node.batch	lem:bit	HELPER	Search all leaf replies for a successful tag or propagate complete failure.
+TrimodularIP/BitCode/Batch.lean	736EA971B6DEE0FE	GroupOptimization.TrimodularIP.Nearby.Node.dynamic	lem:bit	PARTIAL	Same code across variable depths with polynomial cost in the explicit leaf count.
+TrimodularIP/BitCode/CoeffCode.lean	413644028FD0F371	GroupOptimization.TrimodularIP.Nearby.Job.orderCode	lem:bit	HELPER	Compute the basis order with marked rows first.
+TrimodularIP/BitCode/CoeffCode.lean	413644028FD0F371	GroupOptimization.TrimodularIP.Nearby.Job.modulusCode	lem:bit	HELPER	Turn the positive modulus index into a rational.
+TrimodularIP/BitCode/CoeffCode.lean	413644028FD0F371	GroupOptimization.TrimodularIP.Nearby.Job.tableCode	lem:bit	HELPER	Compute residues using integer instructions under the silent oracle.
+TrimodularIP/BitCode/CoeffCode.lean	413644028FD0F371	GroupOptimization.TrimodularIP.Nearby.Job.localCode	lem:bit	HELPER	Compute the pivot-normalized annihilator.
+TrimodularIP/BitCode/CoeffCode.lean	413644028FD0F371	GroupOptimization.TrimodularIP.Nearby.Job.incidenceCode	lem:bit	HELPER	Read an entry via the incidence sum.
+TrimodularIP/BitCode/CoeffCode.lean	413644028FD0F371	GroupOptimization.TrimodularIP.Nearby.Job.scatterCode	lem:bit	HELPER	Scatter a basis row to physical indices.
+TrimodularIP/BitCode/CoeffCode.lean	413644028FD0F371	GroupOptimization.TrimodularIP.Nearby.Job.coefficientCode	lem:bit	HELPER	Compute a dependence internally from the original rows and modulus.
+TrimodularIP/BitCode/Coefficients.lean	AF580ABB56E3DC90	GroupOptimization.TrimodularIP.Nearby.Job.coeff	lem:bit	HELPER	Aggregate by original row index.
+TrimodularIP/BitCode/Coefficients.lean	AF580ABB56E3DC90	GroupOptimization.TrimodularIP.Nearby.Job.coeff_at	lem:bit	HELPER	Injectivity recovers each chosen coordinate.
+TrimodularIP/BitCode/Coefficients.lean	AF580ABB56E3DC90	GroupOptimization.TrimodularIP.Nearby.Job.coeff_other	lem:bit	HELPER	Nonbasis coordinates are zero.
+TrimodularIP/BitCode/Coefficients.lean	AF580ABB56E3DC90	GroupOptimization.TrimodularIP.Nearby.Job.computed_dependence	lem:bit	HELPER	Computed row has nonzero reduction and correct support and annihilation.
+TrimodularIP/BitCode/Coefficients.lean	AF580ABB56E3DC90	GroupOptimization.TrimodularIP.Nearby.Job.close_computed	lem:bit	HELPER	Replacing the dependence preserves K and J.
+TrimodularIP/BitCode/Collect.lean	0AD03099E0162969	GroupOptimization.TrimodularIP.Nearby.Node.pack	lem:bit	HELPER	Tag each entry independently.
+TrimodularIP/BitCode/Collect.lean	0AD03099E0162969	GroupOptimization.TrimodularIP.Nearby.Node.anyCode	lem:bit	HELPER	Test existence of an affirmative tag.
+TrimodularIP/BitCode/Collect.lean	0AD03099E0162969	GroupOptimization.TrimodularIP.Nearby.Node.pickCode	lem:bit	HELPER	Select an affirmative entry when available.
+TrimodularIP/BitCode/Collect.lean	0AD03099E0162969	GroupOptimization.TrimodularIP.Nearby.Node.shape	lem:bit	HELPER	A miss excludes all candidates reachable from the node.
+TrimodularIP/BitCode/Collect.lean	0AD03099E0162969	GroupOptimization.TrimodularIP.Nearby.Node.collect	lem:bit	HELPER	Combine results of all immediate successors without any agreement promise.
+TrimodularIP/BitCode/Composition.lean	35B8A0451614BC80	GroupOptimization.TrimodularIP.Nearby.timedDynamic	lem:bit	PARTIAL	Variable K with the budget computed outside and charged to the input. The representative selects J and a single program reads the exact budget.
+TrimodularIP/BitCode/Composition.lean	35B8A0451614BC80	GroupOptimization.TrimodularIP.Nearby.timedNearby	lem:bit	PARTIAL	For fixed K compute the mask from padded chart and representative then solve on the original box. The dependence is not advice.
+TrimodularIP/BitCode/Dependence.lean	07269E8D39F16CE9	GroupOptimization.TrimodularIP.Nearby.Job.kernel	lem:bit	HELPER	Restrict the promised dependence to the extended basis.
+TrimodularIP/BitCode/Dependence.lean	07269E8D39F16CE9	GroupOptimization.TrimodularIP.Nearby.Job.magnitude	lem:bit	HELPER	Index of the selected basis equals p by the minor bound.
+TrimodularIP/BitCode/Dependence.lean	07269E8D39F16CE9	GroupOptimization.TrimodularIP.Nearby.Job.table	lem:bit	HELPER	Residues of the adjugate table.
+TrimodularIP/BitCode/Dependence.lean	07269E8D39F16CE9	GroupOptimization.TrimodularIP.Nearby.Job.entry	lem:bit	HELPER	A nonzero entry permits normalization.
+TrimodularIP/BitCode/Dependence.lean	07269E8D39F16CE9	GroupOptimization.TrimodularIP.Nearby.Job.localRow	lem:bit	HELPER	Pick the normalized annihilator.
+TrimodularIP/BitCode/Dependence.lean	07269E8D39F16CE9	GroupOptimization.TrimodularIP.Nearby.Job.local_spec	lem:bit	HELPER	Unit pivot and bounded residues with annihilation on all integer images.
+TrimodularIP/BitCode/Dependence.lean	07269E8D39F16CE9	GroupOptimization.TrimodularIP.Nearby.Job.vanishes	lem:bit	HELPER	The computed row vanishes on indices added during basis completion.
+TrimodularIP/BitCode/Digits.lean	A855A0AB50236F6F	GroupOptimization.TrimodularIP.Nearby.Node.count_pos	lem:bit	HELPER	Radix stays positive even for no rows.
+TrimodularIP/BitCode/Digits.lean	A855A0AB50236F6F	GroupOptimization.TrimodularIP.Nearby.Node.next	lem:bit	HELPER	Read a child digit and retain the quotient.
+TrimodularIP/BitCode/Digits.lean	A855A0AB50236F6F	GroupOptimization.TrimodularIP.Nearby.Node.walk	lem:bit	HELPER	Iterate from the supplied index and node.
+TrimodularIP/BitCode/Digits.lean	A855A0AB50236F6F	GroupOptimization.TrimodularIP.Nearby.Node.walk_zero	lem:bit	HELPER	Zero depth preserves both fields.
+TrimodularIP/BitCode/Digits.lean	A855A0AB50236F6F	GroupOptimization.TrimodularIP.Nearby.Node.walk_step	lem:bit	HELPER	One further step processes the next digit.
+TrimodularIP/BitCode/Digits.lean	A855A0AB50236F6F	GroupOptimization.TrimodularIP.Nearby.Node.same	lem:bit	HELPER	The original job remains identical at every depth.
+TrimodularIP/BitCode/Digits.lean	A855A0AB50236F6F	GroupOptimization.TrimodularIP.Nearby.Node.smaller	lem:bit	HELPER	The index never exceeds its initial value.
+TrimodularIP/BitCode/Digits.lean	A855A0AB50236F6F	GroupOptimization.TrimodularIP.Nearby.Node.leading	lem:bit	HELPER	Prefixing a digit gives the corresponding child traversal.
+TrimodularIP/BitCode/Digits.lean	A855A0AB50236F6F	GroupOptimization.TrimodularIP.Nearby.Node.every	lem:bit	HELPER	Failure on the whole finite index range suffices for failure of the root including depth zero.
+TrimodularIP/BitCode/Digits.lean	A855A0AB50236F6F	GroupOptimization.TrimodularIP.Nearby.Node.register	lem:bit	HELPER	Encode the remaining unary index and node.
+TrimodularIP/BitCode/Digits.lean	A855A0AB50236F6F	GroupOptimization.TrimodularIP.Nearby.Node.size_source	lem:bit	HELPER	Size is independent of mask contents.
+TrimodularIP/BitCode/Digits.lean	A855A0AB50236F6F	GroupOptimization.TrimodularIP.Nearby.Node.storage	lem:bit	HELPER	The full register size cannot grow during the walk.
+TrimodularIP/BitCode/DigitsCode.lean	3DC43F5C89EDFA2C	GroupOptimization.TrimodularIP.Nearby.Node.nextCode	lem:bit	HELPER	One timed quotient and child transition.
+TrimodularIP/BitCode/DigitsCode.lean	3DC43F5C89EDFA2C	GroupOptimization.TrimodularIP.Nearby.Node.walkCode	lem:bit	HELPER	Counted traversal at input depth with bounded register size.
+TrimodularIP/BitCode/Guards.lean	CE88F90F146C812F	GroupOptimization.TrimodularIP.Nearby.Job.fixedCode	lem:bit	HELPER	Enforce prescribed zero bits on marked fixed positions.
+TrimodularIP/BitCode/Guards.lean	CE88F90F146C812F	GroupOptimization.TrimodularIP.Nearby.Job.scalarCode	lem:bit	HELPER	Compute the dependence applied to the pattern minus offsets.
+TrimodularIP/BitCode/Guards.lean	CE88F90F146C812F	GroupOptimization.TrimodularIP.Nearby.Job.compatibleCode	lem:bit	HELPER	Combine divisibility with every relevant fixed constraint.
+TrimodularIP/BitCode/Interface.lean	8F3FA6460C0D18C5	GroupOptimization.TrimodularIP.Nearby.payload	lem:bit	HELPER	Encode original box with objective threshold and slacks.
+TrimodularIP/BitCode/Interface.lean	8F3FA6460C0D18C5	GroupOptimization.TrimodularIP.Nearby.answer	lem:bit	HELPER	Point or ternary unit-margin cut on the original qualifying set.
+TrimodularIP/BitCode/Interface.lean	8F3FA6460C0D18C5	GroupOptimization.TrimodularIP.Nearby.rowsInput	lem:bit	HELPER	Encode J and p without the dependence.
+TrimodularIP/BitCode/Interface.lean	8F3FA6460C0D18C5	GroupOptimization.TrimodularIP.Nearby.queryInput	lem:bit	HELPER	Encode padded tight matrix and representative data.
+TrimodularIP/BitCode/Interface.lean	8F3FA6460C0D18C5	GroupOptimization.TrimodularIP.Nearby.FromRepresentative	lem:bit	HELPER	Fixed K interface retains the full image congruence and weighted bound.
+TrimodularIP/BitCode/Interface.lean	8F3FA6460C0D18C5	GroupOptimization.TrimodularIP.Nearby.budget	lem:bit	HELPER	Encode depth and exact leaf count as unary indices.
+TrimodularIP/BitCode/Interface.lean	8F3FA6460C0D18C5	GroupOptimization.TrimodularIP.Nearby.DynamicRepresentative	lem:bit	HELPER	One procedure on arbitrary mixed budgets charged against padded inputs with no R ceiling.
+TrimodularIP/BitCode/Job.lean	18D849E1D71F486C	GroupOptimization.TrimodularIP.Nearby.Job	lem:bit	HELPER	Variable K is a job field and a dependence need only exist.
+TrimodularIP/BitCode/Job.lean	18D849E1D71F486C	GroupOptimization.TrimodularIP.Nearby.Job.src	lem:bit	HELPER	Internal input contains neither dependence nor K.
+TrimodularIP/BitCode/Job.lean	18D849E1D71F486C	GroupOptimization.TrimodularIP.Nearby.Job.ok	lem:bit	HELPER	Reply concerns original box and threshold.
+TrimodularIP/BitCode/Job.lean	18D849E1D71F486C	GroupOptimization.TrimodularIP.Nearby.Job.prime	lem:bit	HELPER	Only moduli 2 and 3 occur.
+TrimodularIP/BitCode/Job.lean	18D849E1D71F486C	GroupOptimization.TrimodularIP.Nearby.Job.rank	lem:bit	HELPER	Full rank over rationals.
+TrimodularIP/BitCode/Job.lean	18D849E1D71F486C	GroupOptimization.TrimodularIP.Nearby.Job.indep	lem:bit	HELPER	Marked rows remain independent over rationals.
+TrimodularIP/BitCode/Job.lean	18D849E1D71F486C	GroupOptimization.TrimodularIP.Nearby.Job.order	lem:bit	HELPER	Greedy order extends the marked set.
+TrimodularIP/BitCode/Job.lean	18D849E1D71F486C	GroupOptimization.TrimodularIP.Nearby.Job.injective	lem:bit	HELPER	No duplicate indices in that basis.
+TrimodularIP/BitCode/Job.lean	18D849E1D71F486C	GroupOptimization.TrimodularIP.Nearby.Job.covers	lem:bit	HELPER	All marked rows appear.
+TrimodularIP/BitCode/Job.lean	18D849E1D71F486C	GroupOptimization.TrimodularIP.Nearby.Job.block	lem:bit	HELPER	The selected square matrix.
+TrimodularIP/BitCode/Job.lean	18D849E1D71F486C	GroupOptimization.TrimodularIP.Nearby.Job.nonzero	lem:bit	HELPER	Determinant nonzero for that matrix.
+TrimodularIP/BitCode/Leaf.lean	ACB4FB98435C18FE	GroupOptimization.TrimodularIP.Nearby.Node.choices	lem:bit	HELPER	Proposed bits at the current mask.
+TrimodularIP/BitCode/Leaf.lean	ACB4FB98435C18FE	GroupOptimization.TrimodularIP.Nearby.Node.compatible	lem:bit	HELPER	Guard using the recomputed dependence.
+TrimodularIP/BitCode/Leaf.lean	ACB4FB98435C18FE	GroupOptimization.TrimodularIP.Nearby.Node.incompatible	lem:bit	HELPER	An incompatible mask cannot lose a reachable solution.
+TrimodularIP/BitCode/Leaf.lean	ACB4FB98435C18FE	GroupOptimization.TrimodularIP.Nearby.Node.comparison	lem:bit	HELPER	Check threshold after optimization.
+TrimodularIP/BitCode/Leaf.lean	ACB4FB98435C18FE	GroupOptimization.TrimodularIP.Nearby.Node.compare_correct	lem:bit	HELPER	The integral face optimum determines the reply.
+TrimodularIP/BitCode/Leaf.lean	ACB4FB98435C18FE	GroupOptimization.TrimodularIP.Nearby.Node.solve	lem:bit	HELPER	LP for the exact face without threshold.
+TrimodularIP/BitCode/Leaf.lean	ACB4FB98435C18FE	GroupOptimization.TrimodularIP.Nearby.Node.positive	lem:bit	HELPER	The LP primal represents an integer point.
+TrimodularIP/BitCode/Leaf.lean	ACB4FB98435C18FE	GroupOptimization.TrimodularIP.Nearby.Node.evaluate	lem:bit	HELPER	Compatibility ensures integral vertex or a sound miss.
+TrimodularIP/BitCode/LeafCode.lean	A2526AEFAF5DC8C1	GroupOptimization.TrimodularIP.Nearby.Node.solveCode	lem:bit	HELPER	Timed LP on the specified face.
+TrimodularIP/BitCode/LeafCode.lean	A2526AEFAF5DC8C1	GroupOptimization.TrimodularIP.Nearby.Node.compatibleCode	lem:bit	HELPER	Compute the full guard with integer operations.
+TrimodularIP/BitCode/LeafCode.lean	A2526AEFAF5DC8C1	GroupOptimization.TrimodularIP.Nearby.Node.comparisonCode	lem:bit	HELPER	Timed threshold comparison.
+TrimodularIP/BitCode/LeafCode.lean	A2526AEFAF5DC8C1	GroupOptimization.TrimodularIP.Nearby.Node.seed	lem:bit	HELPER	Read units from the node.
+TrimodularIP/BitCode/LeafCode.lean	A2526AEFAF5DC8C1	GroupOptimization.TrimodularIP.Nearby.Node.arg	lem:bit	HELPER	Access complete node data.
+TrimodularIP/BitCode/LeafCode.lean	A2526AEFAF5DC8C1	GroupOptimization.TrimodularIP.Nearby.Node.missCode	lem:bit	HELPER	Emit negative tag.
+TrimodularIP/BitCode/LeafCode.lean	A2526AEFAF5DC8C1	GroupOptimization.TrimodularIP.Nearby.Node.positiveProgram	lem:bit	HELPER	Handle integral LP optimum.
+TrimodularIP/BitCode/LeafCode.lean	A2526AEFAF5DC8C1	GroupOptimization.TrimodularIP.Nearby.Node.active	lem:bit	HELPER	Interpret both LP outcomes on compatible masks.
+TrimodularIP/BitCode/LeafCode.lean	A2526AEFAF5DC8C1	GroupOptimization.TrimodularIP.Nearby.Node.leaf	lem:bit	HELPER	Uniform leaf test with failure or integer witness.
+TrimodularIP/BitCode/Reference.lean	4E8930B994E7DAFD	GroupOptimization.TrimodularIP.Nearby.Reference	lem:bit	HELPER	Original query needs only existence of an admissible prime and dependence.
+TrimodularIP/BitCode/Reference.lean	4E8930B994E7DAFD	GroupOptimization.TrimodularIP.Nearby.Reference.source	lem:bit	HELPER	No modular advice in original data.
+TrimodularIP/BitCode/Reference.lean	4E8930B994E7DAFD	GroupOptimization.TrimodularIP.Nearby.Reference.ok	lem:bit	HELPER	Output uses the same rational comparison point.
+TrimodularIP/BitCode/Reference.lean	4E8930B994E7DAFD	GroupOptimization.TrimodularIP.Nearby.Reference.job	lem:bit	HELPER	Compute the internal job with unchanged K.
+TrimodularIP/BitCode/Reference.lean	4E8930B994E7DAFD	GroupOptimization.TrimodularIP.Nearby.Reference.positive	lem:bit	HELPER	Dependence forces a positive column count.
+TrimodularIP/BitCode/Reference.lean	4E8930B994E7DAFD	GroupOptimization.TrimodularIP.Nearby.Reference.arg	lem:bit	HELPER	Direct access to raw data.
+TrimodularIP/BitCode/Reference.lean	4E8930B994E7DAFD	GroupOptimization.TrimodularIP.Nearby.Reference.seed	lem:bit	HELPER	Construct the units from a nonzero matrix entry.
+TrimodularIP/BitCode/Reference.lean	4E8930B994E7DAFD	GroupOptimization.TrimodularIP.Nearby.Reference.readPrime	lem:bit	HELPER	Determine p by extending the marked rows.
+TrimodularIP/BitCode/Reference.lean	4E8930B994E7DAFD	GroupOptimization.TrimodularIP.Nearby.Reference.prepare	lem:bit	HELPER	Derive slacks and modulus from the original encoding.
+TrimodularIP/BitCode/Reference.lean	4E8930B994E7DAFD	GroupOptimization.TrimodularIP.Nearby.Reference.timed	lem:bit	PARTIAL	Part (a) for fixed K including internally recovered modulus. Cost includes the threshold encoding.
+TrimodularIP/BitCode/Rows.lean	1C1F7D38BA9DD000	GroupOptimization.TrimodularIP.Nearby.Job.start	lem:bit	HELPER	Empty initial mask.
+TrimodularIP/BitCode/Rows.lean	1C1F7D38BA9DD000	GroupOptimization.TrimodularIP.Nearby.Job.cut	lem:bit	HELPER	Negative output is the signed cut.
+TrimodularIP/BitCode/Rows.lean	1C1F7D38BA9DD000	GroupOptimization.TrimodularIP.Nearby.Job.cut_correct	lem:bit	HELPER	Exhaustion implies unit margin.
+TrimodularIP/BitCode/Rows.lean	1C1F7D38BA9DD000	GroupOptimization.TrimodularIP.Nearby.Job.done	lem:bit	HELPER	Handle both root tags.
+TrimodularIP/BitCode/Rows.lean	1C1F7D38BA9DD000	GroupOptimization.TrimodularIP.Nearby.Job.arg	lem:bit	HELPER	Direct job access.
+TrimodularIP/BitCode/Rows.lean	1C1F7D38BA9DD000	GroupOptimization.TrimodularIP.Nearby.Job.seed	lem:bit	HELPER	Extract the two units.
+TrimodularIP/BitCode/Rows.lean	1C1F7D38BA9DD000	GroupOptimization.TrimodularIP.Nearby.Job.startCode	lem:bit	HELPER	Include the empty mask.
+TrimodularIP/BitCode/Rows.lean	1C1F7D38BA9DD000	GroupOptimization.TrimodularIP.Nearby.Job.produceCut	lem:bit	HELPER	Compute the cut payload.
+TrimodularIP/BitCode/Rows.lean	1C1F7D38BA9DD000	GroupOptimization.TrimodularIP.Nearby.Job.finish	lem:bit	HELPER	A variable-depth root procedure suffices to return the point or cut.
+TrimodularIP/BitCode/Rows.lean	1C1F7D38BA9DD000	GroupOptimization.TrimodularIP.Nearby.Job.fromRows	lem:bit	PARTIAL	Fixed K on the internal input with no dependence witness.
+TrimodularIP/BitCode/Slacks.lean	9CCE40B4B3F77717	GroupOptimization.TrimodularIP.Nearby.Job.smallCode	lem:bit	HELPER	Test slack at most one half.
+TrimodularIP/BitCode/Slacks.lean	9CCE40B4B3F77717	GroupOptimization.TrimodularIP.Nearby.Job.nearCode	lem:bit	HELPER	Compute nearest bits with ties down.
+TrimodularIP/BitCode/Slacks.lean	9CCE40B4B3F77717	GroupOptimization.TrimodularIP.Nearby.Job.cutCode	lem:bit	HELPER	Return signed cut supported on J.
+TrimodularIP/BitCode/Slacks.lean	9CCE40B4B3F77717	GroupOptimization.TrimodularIP.Nearby.Job.flippedCode	lem:bit	HELPER	Apply precisely the mask flips.
+TrimodularIP/BitCode/Tree.lean	47D490C46C276064	GroupOptimization.TrimodularIP.Nearby.Node	lem:bit	HELPER	Job and accumulated mask.
+TrimodularIP/BitCode/Tree.lean	47D490C46C276064	GroupOptimization.TrimodularIP.Nearby.Node.source	lem:bit	HELPER	Add the exception mask to physical data.
+TrimodularIP/BitCode/Tree.lean	47D490C46C276064	GroupOptimization.TrimodularIP.Nearby.Node.count	lem:bit	HELPER	Use one padding digit besides m row choices.
+TrimodularIP/BitCode/Tree.lean	47D490C46C276064	GroupOptimization.TrimodularIP.Nearby.Node.extend	lem:bit	HELPER	Insert selected row if in range.
+TrimodularIP/BitCode/Tree.lean	47D490C46C276064	GroupOptimization.TrimodularIP.Nearby.Node.child	lem:bit	HELPER	Preserve job under insertion.
+TrimodularIP/BitCode/Tree.lean	47D490C46C276064	GroupOptimization.TrimodularIP.Nearby.Node.last	lem:bit	HELPER	Padding digit has no effect.
+TrimodularIP/BitCode/Tree.lean	47D490C46C276064	GroupOptimization.TrimodularIP.Nearby.Node.newRow	lem:bit	HELPER	Any row can be added.
+TrimodularIP/BitCode/Tree.lean	47D490C46C276064	GroupOptimization.TrimodularIP.Nearby.Node.descend	lem:bit	HELPER	Each reachable candidate remains reachable in some child.
+TrimodularIP/BitCode/Tree.lean	47D490C46C276064	GroupOptimization.TrimodularIP.Nearby.Node.reply	lem:bit	HELPER	Reachability uses remaining depth.
+TrimodularIP/BitCode/Tree.lean	47D490C46C276064	GroupOptimization.TrimodularIP.Nearby.Node.miss_all	lem:bit	HELPER	Failure propagates through all branches.
+TrimodularIP/BitCode/TreeCode.lean	65D934EC9335A158	GroupOptimization.TrimodularIP.Nearby.Node.childCode	lem:bit	HELPER	Compute the successor mask.
+TrimodularIP/BitCode/TreeCode.lean	65D934EC9335A158	GroupOptimization.TrimodularIP.Nearby.Node.buildChildren	lem:bit	HELPER	Tabulate physical inputs for all successors.
+TrimodularIP/BitCode/TreeCode.lean	65D934EC9335A158	GroupOptimization.TrimodularIP.Nearby.Node.countCode	lem:bit	HELPER	Recover radix from mask length.
+TrimodularIP/BitCode/TreeCode.lean	65D934EC9335A158	GroupOptimization.TrimodularIP.Nearby.Node.tree	lem:bit	HELPER	Fixed-depth recursion on jobs with any K.
+TrimodularIP/BitCode/Trial.lean	C66CD67413718CDC	GroupOptimization.TrimodularIP.Nearby.Job.flipped	lem:bit	HELPER	Flip exactly masked entries.
+TrimodularIP/BitCode/Trial.lean	C66CD67413718CDC	GroupOptimization.TrimodularIP.Nearby.Job.pattern	lem:bit	HELPER	Choices remain binary.
+TrimodularIP/BitCode/Trial.lean	C66CD67413718CDC	GroupOptimization.TrimodularIP.Nearby.Job.changes	lem:bit	HELPER	Exceptional positions relative to nearest bits.
+TrimodularIP/BitCode/Trial.lean	C66CD67413718CDC	GroupOptimization.TrimodularIP.Nearby.Job.reaches	lem:bit	HELPER	All selected changes are required and remaining changes are bounded.
+TrimodularIP/BitCode/Trial.lean	C66CD67413718CDC	GroupOptimization.TrimodularIP.Nearby.Job.found	lem:bit	HELPER	A success must qualify at the original threshold.
+TrimodularIP/BitCode/Trial.lean	C66CD67413718CDC	GroupOptimization.TrimodularIP.Nearby.Job.miss	lem:bit	HELPER	Distinct negative tag.
+TrimodularIP/BitCode/Trial.lean	C66CD67413718CDC	GroupOptimization.TrimodularIP.Nearby.Job.result	lem:bit	HELPER	A miss rules out all reachable qualifying points.
+TrimodularIP/BitCode/Trial.lean	C66CD67413718CDC	GroupOptimization.TrimodularIP.Nearby.Job.matched	lem:bit	HELPER	No residual changes forces exact matching.
+TrimodularIP/BitCode/Trial.lean	C66CD67413718CDC	GroupOptimization.TrimodularIP.Nearby.Job.onFace	lem:bit	HELPER	Matched candidates are compatible and lie on the fixed face.
+TrimodularIP/BitCode/Trial.lean	C66CD67413718CDC	GroupOptimization.TrimodularIP.Nearby.Job.separated	lem:bit	HELPER	Exhausting budget K gives unit separation.
+TrimodularIP/Adaptive/Token.lean	E83354AE0897C4B4	GroupOptimization.TrimodularIP.UnitBox.quota	lem:threshold-test	HELPER	Leaf quota uses exponent 2340 times the current trial.
+TrimodularIP/Adaptive/Token.lean	E83354AE0897C4B4	GroupOptimization.TrimodularIP.UnitBox.token	lem:threshold-test	HELPER	Token contains trial and quota with no upper bound.
+TrimodularIP/Adaptive/Token.lean	E83354AE0897C4B4	GroupOptimization.TrimodularIP.UnitBox.paddedTestInput	lem:threshold-test	HELPER	Internal threshold data include the token and units.
+TrimodularIP/Adaptive/Token.lean	E83354AE0897C4B4	GroupOptimization.TrimodularIP.UnitBox.PaddedTests	lem:threshold-test	HELPER	One program and exponents precede all trials and dimensions. Cost includes the exact padded data.
+TrimodularIP/Adaptive/TokenCode.lean	2E959234BDE5508E	GroupOptimization.TrimodularIP.UnitBox.tokenFixed	lem:threshold-test	HELPER	Compute the quota for a fixed trial.
+TrimodularIP/Adaptive/TokenCode.lean	2E959234BDE5508E	GroupOptimization.TrimodularIP.UnitBox.tokenTwo	lem:threshold-test	HELPER	Initialize at two from row count alone.
+TrimodularIP/Adaptive/TokenCode.lean	2E959234BDE5508E	GroupOptimization.TrimodularIP.UnitBox.tokenDouble	lem:threshold-test	HELPER	Doubling the trial squares its existing quota.
+TrimodularIP/Adaptive/TokenCode.lean	2E959234BDE5508E	GroupOptimization.TrimodularIP.UnitBox.tokenBudget	lem:threshold-test	HELPER	Convert to depth 2340 T without changing the count.
+TrimodularIP/Adaptive/TokenCode.lean	2E959234BDE5508E	GroupOptimization.TrimodularIP.UnitBox.budgetFixed	lem:threshold-test	HELPER	Build fixed-depth budget from m.
+TrimodularIP/Adaptive/TokenCode.lean	2E959234BDE5508E	GroupOptimization.TrimodularIP.UnitBox.tokenBounded	lem:threshold-test	HELPER	Bounded interface uses an external ceiling only to construct tokens for small trials.
+TrimodularIP/BitCode/Blocks.lean	78335D23040576F0	GroupOptimization.TrimodularIP.Nearby.Job.packed	lem:bit	HELPER	Append the job depth and exact number of leaves to the internal data.
+TrimodularIP/BitCode/Blocks.lean	78335D23040576F0	GroupOptimization.TrimodularIP.Nearby.Job.dynamic	lem:bit	PARTIAL	Part (a) for all K with explicit padding including the empty initial exception mask.
+TrimodularIP/Main.lean	F87ED6D87C89B3FA	GroupOptimization.TrimodularIP.UnitBox.timedTests	lem:threshold-test	MATCH	Fixed-trial binary procedure derived by generating the quota within each bounded family. No false negatives and exact at either sufficient bound.
+TrimodularIP/Main.lean	F87ED6D87C89B3FA	GroupOptimization.TrimodularIP.UnitBox.binarySolver	thm:decision	MATCH	One uniform program on all admissible unit boxes with the original objective and without any trial advice.
+TrimodularIP/Main.lean	F87ED6D87C89B3FA	GroupOptimization.TrimodularIP.trimodular	thm:main	MATCH	Uniform zero-oracle-call maximizer over every dimension and rank, with dimension-only time and input-dependent width.

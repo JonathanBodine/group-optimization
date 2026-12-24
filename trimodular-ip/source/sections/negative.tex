@@ -1,0 +1,283 @@
+\section{Negative gains and reduction to one sign}\label{sec:negative}
+
+Fix $h = 3F_1$ as in \cref{sec:round}. Recall that every ray $r$ of residue
+$2$ lies in $Q_3$ and hence satisfies $Lr > 1$; consequently, in any packing
+below $z$, the total weight on rays of residue $2$ is at most $2$ (since
+$Lz \le 2$). The remaining charged rays have residue $1$, hence gain either
+$-2$ or $1$.
+
+In this section we first bound packings of gain-$-2$ rays when $h \le 0$ on
+their support face by combining \cref{lem:color-select,lem:delete} with the
+dyadic batching of \cref{lem:dyadic} (\cref{thm:negative}). We then combine
+\cref{thm:negative}, \cref{lem:rainbow}, and \cref{prop:rep-from-split} to
+reduce bounding general charged packings to bounding gain-$1$ packings on
+faces where $h \ge 0$ (\cref{lem:onesign}).
+
+\subsection{Negative gains via dyadic batching}\label{sub:negative}
+
+\statementspace[6]
+\begin{theorem}[Negative gains]\label{thm:negative}
+Under the hypotheses of \cref{thm:mass}, let $Y$ be a packing below $z$ in
+which every ray has gain $-2$ under $h = 3F_1$, and suppose that $h \le 0$ on
+the support face of $Y$. Then the weight of $Y$ is bounded by an absolute
+constant. (Rays of residue $2$ are permitted on the support face of $Y$.)
+\end{theorem}
+
+\begin{proof}
+Let $K_0$ be the support face of $Y$, and set $h' = -h = -3 F_1 \ge 0$ on
+$K_0$. Eliminating positions that vanish identically on $K_0$ (via a row basis
+of $D$ as in \cref{lem:support}) identifies $K_0$ with a pointed cone
+$\{y \in \R^{n'} : D' y \ge 0\}$ where $D'$ is TU and contains $I_{n'}$.
+Because $s = h'$ is integral and nonnegative on $K_0$, Farkas' lemma and total
+unimodularity represent $s$ as a nonnegative integral combination of rows of
+$D'$. Repeating each row by its multiplicity gives a set of marked positions
+summing to $s$ on the TU kernel $V = \operatorname{col}(D')$ (with duplicated
+mark coordinates), obeying $|sq| = |3 F_1 q| \le 3$ on every signed circuit
+$q$ of $V$. Every $1$-mark positive circuit $q$ has gain $-1$ (residue $2$),
+hence lies in $Q_3$ and satisfies $Lq > 1$.
+
+Set $\eps_0 = 10^{-24}$ and $\eta = 10^{-20}$. By \cref{lem:dyadic} (with
+$q_0 = 2$), it suffices to extract from every nonempty multiset $\mathcal{L}$
+of $m$ rays $r$ of $K_0$ with $sr = 2$ and $Lr \le \eps_0$ a good batch
+$\mathcal{B} \subseteq \mathcal{L}$ of size $\Omega\bigl(\sqrt{m \log(2m)}\bigr)$
+whose support face inside $K$ contains only rays with $sr \in \{0, 2\}$.
+
+Designate one of the two marks of each entry $r \in \mathcal{L}$ as its
+distinguished mark, and apply \cref{lem:color-select} on $(V, V_{\ge 0})$ with
+price $c = L$. This extracts a sublist $\mathcal{A} \subseteq \mathcal{L}$ of
+size $a = |\mathcal{A}| = \Omega\bigl(\sqrt{m \log(2m)}\bigr)$ and a mark set
+$J$ such that no $2$-mark positive circuit with $Lq < 10^{-13}$ has both marks
+in $J$, and every positive circuit with nonempty mark support contained in $J$
+satisfies $Lq \ge \eta$.
+
+Restore all outside marks on the fixed face $K_0$, set $u = X(J)$ (a
+nonnegative integral combination of rows of $D'$), and let
+$V_{\mathcal{A}} = \sum_{r \in \mathcal{A}} r \in K_0$ be the unweighted sum
+of the retained entries. Every $r \in \mathcal{A}$ has $sr = 2$ and
+$Lr \le \eps_0 < 10^{-13}$, so its two marks cannot both lie in $J$; since its
+distinguished mark lies in $J$, we have $ur = 1$ for every $r \in \mathcal{A}$,
+and thus $u V_{\mathcal{A}} = a$ and $L V_{\mathcal{A}} \le a \eps_0$.
+
+We claim that every ray $r$ of $K_0$ satisfies
+\[
+  sr + \frac{3}{2\eta} Lr \ge \frac{3}{2} ur.
+\]
+Indeed, this is trivial if $ur = 0$. If $ur > 0$ and $r$ uses at least one
+mark outside $J$, then $1 \le ur \le sr - 1$ with $sr \le 3$, which forces
+$ur \le \frac23 sr$ and hence $sr \ge \frac32 ur$. If $ur > 0$ and all marks
+of $r$ lie in $J$, then $Lr \ge \eta$ and $ur = sr \le 3$, so
+$\frac32 ur - sr = \frac12 sr \le \frac32 \le \frac{3}{2\eta} Lr$.
+
+Rewriting this inequality on $K_0$ as
+\[
+  (s - 2u) + \Bigl(\frac12 u + \frac{3}{2\eta} L\Bigr) \ge 0,
+\]
+apply \cref{lem:delete} on $K_0$ with all rows of $D'$ in $Z_{\mathrm{old}}$,
+test vector $V_{\mathcal{A}}$, integral form $\varphi = s - 2u$, and
+$\psi = \frac12 u + \frac{3}{2\eta} L$. We obtain a set $S_{\mathrm{del}}$ of
+positions of $K_0$ such that $s - 2u \ge 0$ on
+$K'_0 = K_0 \cap \{y : D'_i y = 0 \text{ for all } i \in S_{\mathrm{del}}\}$
+and
+\[
+  \sum_{i \in S_{\mathrm{del}}} D'_i V_{\mathcal{A}}
+  \le \frac12 u V_{\mathcal{A}} + \frac{3}{2\eta} L V_{\mathcal{A}}
+  \le \Bigl(\frac12 + \frac{3 \eps_0}{2\eta}\Bigr) a
+  = \bigl(0.5 + 1.5 \cdot 10^{-4}\bigr) a
+  < \frac35 a.
+\]
+Let $\mathcal{B} \subseteq \mathcal{A}$ consist of the surviving entries
+satisfying $D'_i r = 0$ for all $i \in S_{\mathrm{del}}$. Because every
+eliminated entry uses at least one row of $S_{\mathrm{del}}$, we lose at most
+$\sum_{i \in S_{\mathrm{del}}} D'_i V_{\mathcal{A}} < \frac35 a$ entries, so
+$|\mathcal{B}| > \frac25 a = \Omega\bigl(\sqrt{m \log(2m)}\bigr)$.
+
+Every surviving entry $r \in \mathcal{B}$ satisfies $(s - 2u) r = 2 - 2 = 0$,
+while $s - 2u \ge 0$ holds throughout $K'_0$. Hence $s - 2u$ vanishes
+identically on the support face of $\mathcal{B}$ inside $K$ (which is
+contained in $K'_0$). Every ray $r$ on that support face therefore obeys
+$sr = 2 ur$; since $0 \le sr \le 3$ and $ur \in \Z_{\ge 0}$, this forces
+$sr \in \{0, 2\}$, excluding heights $1$ and $3$. Thus $\mathcal{B}$ is a good
+batch, and \cref{lem:dyadic} bounds the weight of $Y$ by an absolute constant.
+\end{proof}
+
+\subsection{Reducing general charged packings to nonnegative gains}\label{sub:onesign}
+
+\statementspace[6]
+\begin{lemma}[Reduction to nonnegative gains]\label{lem:onesign}
+Assume the hypotheses of \cref{thm:mass} and fix $h = 3F_1$. Suppose there is
+an absolute constant bounding the weight of every gain-$1$ packing below $z$
+whose support face satisfies $h \ge 0$. Then the weight of \emph{every}
+charged packing below $z$ is bounded by an absolute constant.
+\end{lemma}
+
+\begin{proof}
+Restrict to the support face of $z$ (discarding positions vanishing on $z$),
+and work in position coordinates $V = \operatorname{col}(D)$ with $x = Dz > 0$
+and $C = V_{\ge 0}$. Because rays of residue $2$ have $L > 1$, their total
+weight in any packing below $z$ is at most $2$. By \cref{thm:negative} and our
+hypothesis, both gain-$-2$ packings on faces where $h \le 0$ and gain-$1$
+packings on faces where $h \ge 0$ have uniformly bounded weight (uniformly
+over all position faces of $K$). By LP duality, whenever a class of positive
+circuits has uniformly bounded packing weight below $x$, there exists a
+nonnegative price on $C$ paying at least $1$ on every member of that class
+with total cost on $x$ uniformly bounded.
+
+\paragraph{Step 1: Bounding packings with bounded smaller position count.}
+Let $h = P - Q$ be \emph{any} representation of $h$ on $V$ as the difference
+of two nonnegative integral combinations $P, Q$ of positions (equivalently,
+two disjoint sums of position copies). We prove by induction on $k \ge 0$ that
+the weight of any charged packing below $z$ all of whose rays $r$ satisfy
+$\min(Pr, Qr) \le k$ is bounded by a constant $C_k$ depending only on $k$ (and
+uniform over all representations $h = P - Q$).
+
+For $k = 0$, discard rays of residue $2$ (losing weight at most $2$). Every
+remaining ray has either $Qr = 0$ (so it lies in the face $Q = 0$, where
+$h = P \ge 0$ and it has gain $1$) or $Pr = 0$ (so it lies in the face $P = 0$,
+where $h = -Q \le 0$ and it has gain $-2$). Applying the positive-gain
+hypothesis on $Q = 0$ and \cref{thm:negative} on $P = 0$ bounds both parts,
+settling $k = 0$.
+
+For the inductive step $k \ge 1$, discard rays of residue $2$ and split the
+packing into two sub-packings according to whether $hr = 1$ or $hr = -2$;
+further split by the exact value of $\min(Pr, Qr) \in \{0, \dots, k\}$. We may
+therefore assume that every ray $r$ in the packing has $\min(Pr, Qr) = k$ and
+the same fixed gain $g \in \{1, -2\}$, hence fixed values $Pr = m_P$ and
+$Qr = m_Q$ with $m_P - m_Q = g \not\equiv 0 \pmod 3$. At least one of
+$m_P, m_Q$ is nonzero modulo $3$; without loss of generality, suppose
+$m = m_P \not\equiv 0 \pmod 3$ (the case $m_Q \not\equiv 0 \pmod 3$ is
+symmetric, swapping $P$ and $Q$ and reversing the sign of $h$).
+
+On the pure face $Q = 0$, we have $h = P \ge 0$, so dualizing the packing LP
+$\max\{\sum \lambda_r : \sum \lambda_r r \le x,\ \lambda \ge 0\}$ over charged
+rays $r$ lying in $Q = 0$ yields a nonnegative coordinate price
+$c_P \in \R_{\ge 0}^{1 \times N}$ on all of $C$ paying at least $1$ on every
+charged ray on $Q = 0$ (every positive circuit with $Qr = 0$ and
+$Pr \not\equiv 0 \pmod 3$) at bounded cost $c_P x \le B_0$. Because $P$ is a sum of marked positions with
+$|Pq| = |hq| \le 3$ on the face $Q = 0$, \cref{lem:rainbow} with $p = 3$ and
+price $c_P$ colors the marks of $P$ appearing on $Q = 0$ with $3$ colors so
+that every $3$-mark positive circuit on $Q = 0$ with $c_P q < \delta = 10^{-7}$
+uses all $3$ colors; color all remaining marks of $P$ arbitrarily. For every ray $r$
+in our packing, $Pr = m$, so the average count of the $3$ colors on $r$ is
+$m/3$, and hence at least one color occurs at most $\lfloor m/3 \rfloor$ times
+on $r$. Passing to the heaviest of the three color classes retains at least
+one third of the packing weight, yielding a sub-packing $Y_1$ of total weight
+$M$ on which one fixed color $I_1$ of $P$-marks occurs at most
+$\lfloor m/3 \rfloor$ times per ray.
+
+Now solve the LP
+\[
+  \max\bigl\{h v : v, u \in C,\ v + u = Y_1\bigr\},
+\]
+let $(v, u)$ be an optimal pair, and set $\Delta' = P u + Q v \ge 0$.
+Decompose $v$ into positive circuits of $C$:
+\begin{itemize}
+\item Every summand ray $r$ of $v$ with $Qr \ge 1$ has $Pr = Qr + hr \le
+  Qr + 3 \le 4 Qr$, contributing at most $4 Qr$ to $Pv$.
+\item Every summand ray $r$ of $v$ with $Qr = 0$ lies in the face $Q = 0$.
+  Among these, charged rays and $3$-mark rays with $c_P r \ge \delta$ together
+  contribute at most $(3/\delta)\, c_P v \le (3/\delta)\, c_P x = O(1)$ to
+  $Pv$. Every remaining $3$-mark ray on $Q = 0$ has $c_P r < \delta$, hence
+  uses the fixed color $I_1$ once, so its $P$-value is $3 X(I_1) r$. Summing
+  over all such rays gives at most $3 X(I_1) v \le 3 X(I_1) Y_1 \le
+  3 \lfloor m/3 \rfloor M$.
+\end{itemize}
+Adding $Pu$ to $Pv$ and using $\Delta' = Pu + Qv$ gives
+\[
+  m M = P Y_1 = P u + P v \le P u + 4 Q v + 3 \lfloor m/3 \rfloor M + O(1)
+  \le 4 \Delta' + 3 \lfloor m/3 \rfloor M + O(1).
+\]
+Because $m \not\equiv 0 \pmod 3$, we have $m - 3\lfloor m/3 \rfloor \ge 1$, so
+$M \le 4 \Delta' + O(1)$. (If instead $m_Q \not\equiv 0 \pmod 3$, decompose
+$u$ and use $Qu \le 4Pu + 3\lfloor m_Q/3 \rfloor M + O(1)$ in the exact same
+way.)
+
+Finally, rewrite the maximization above as a box LP: setting
+$w = 2v - Y_1 = v - u \in V$ gives $|w| \le Y_1$ and
+\[
+  hw = h(v - u) = (P - Q)(v - u) = (P + Q) Y_1 - 2(Pu + Qv) = (P + Q) Y_1 - 2\Delta'.
+\]
+By \eqref{eq:box-dual} and \cref{lem:tu-basics}(a), there is an integral row
+$a' = P' - Q'$ (with $P', Q'$ disjoint nonnegative integral combinations of
+positions) representing $h$ on $V$ such that
+$(P' + Q') Y_1 = |a'| Y_1 = hw = (P + Q) Y_1 - 2\Delta'$.
+Because $P' - Q' = P - Q = h$ on $V$, we also have
+$(P' - Q') Y_1 = (P - Q) Y_1$; adding and subtracting yields
+\[
+  P' Y_1 = P Y_1 - \Delta' \qquad \text{and} \qquad Q' Y_1 = Q Y_1 - \Delta'.
+\]
+Both position counts on $Y_1$ decrease by $\Delta'$. In particular, writing
+$Y_1 = \sum \lambda_r r$, let $S_< = \{r : \min(P' r, Q' r) < k\}$. For every
+ray $r \notin S_<$, we have $\min(P' r, Q' r) \ge k = \min(Pr, Qr)$; since
+$P' r - Q' r = Pr - Qr$, both $P' r \ge Pr$ and $Q' r \ge Qr$ hold for
+$r \notin S_<$, while for $r \in S_<$ we have $Pr - P' r \le k$ (if
+$Pr = k$) or $Qr - Q' r \le k$ (if $Qr = k$). Therefore
+\[
+  \Delta' = \min(P Y_1 - P' Y_1,\ Q Y_1 - Q' Y_1) \le k \sum_{r \in S_<} \lambda_r.
+\]
+By the inductive hypothesis applied to the new representation $h = P' - Q'$,
+$\sum_{r \in S_<} \lambda_r \le C_{k-1}$. Hence $\Delta' \le k C_{k-1}$,
+which gives $M \le 4 k C_{k-1} + O(1)$, completing the induction.
+
+\paragraph{Step 2: Passing to \cref{prop:rep-from-split}.}
+Consider the auxiliary LP
+\[
+  \max\Biggl\{h(y - u) + 30 \sum_q \lambda_q : y, u \in C,\ \lambda_q \ge 0,\
+              y + u + \sum_q \lambda_q q = x\Biggr\},
+\]
+where $q$ ranges over all charged positive circuits of $V$. The feasible
+region is nonempty ($y = x, u = 0, \lambda = 0$) and compact, so an optimal
+solution $(y, u, \lambda)$ exists. Its dual minimizes $b_0 x$ over
+unrestricted rows $b_0 \in \R^{1 \times N}$ satisfying $b_0 q \ge 30$ on all
+charged positive circuits $q$ and $b_0 \ge \pm h$ on $C$. Representing
+$b_0 - h$ and $b_0 + h$ on $C$ by nonnegative coordinate rows $\alpha, \beta$
+and setting
+\[
+  b = \frac{\alpha + \beta}{2} \in \R_{\ge 0}^{1 \times N}, \qquad
+  a = \frac{\beta - \alpha}{2} \in \R^{1 \times N},
+\]
+we obtain $|a| \le b$ entrywise, $b|_V = b_0|_V$ (so $bq \ge 30$ on every
+charged positive circuit), and $a|_V = h|_V$. By complementary slackness at
+the optimal $(y, u, \lambda)$,
+\[
+  a_i = b_i \ \text{on } \supp(y), \qquad
+  a_i = -b_i \ \text{on } \supp(u), \qquad
+  bq = 30 \ \text{whenever } \lambda_q > 0.
+\]
+Let $M = \sum_q \lambda_q$. We claim that $M$ is bounded by an absolute
+constant. Consider the polyhedron $P_a$ of all rows $r \in \R^{1 \times N}$
+representing $h$ on $V$ whose coordinates weakly match the signs of $a$
+($r_i = 0$ if $a_i = 0$, $r_i \ge 0$ if $a_i > 0$, $r_i \le 0$ if $a_i < 0$).
+Because $P_a$ lies in a single orthant, it is pointed; by the Minkowski--Weyl
+theorem, $a = \sum_t p_t r^{(t)} + d$ for a convex combination of vertices
+$r^{(t)}$ of $P_a$ and a recession vector $d$ sharing the weak signs of $a$.
+Every vertex $r^{(t)}$ has linearly independent support on $V$ and is therefore
+integral by \cref{lem:tu-basics}(a). Defining a random integral row $r$ equal
+to $r^{(t)}$ with probability $p_t$, the common weak signs yield
+$\mathbb{E}[|r|] = \sum_t p_t |r^{(t)}| = |a| - |d| \le |a| \le b$
+coordinatewise.
+
+For every charged ray $q$ with $\lambda_q > 0$,
+$\mathbb{E}[|r| q] \le bq = 30$. By linearity of expectation and Markov's
+inequality,
+\[
+  \mathbb{E}\Biggl[\sum_{q:\, |r|q > 60} \lambda_q\Biggr]
+  \le \frac{1}{60}\, \mathbb{E}\Biggl[\sum_q \lambda_q |r| q\Biggr]
+  \le \frac{30 M}{60} = \frac{M}{2}.
+\]
+Hence there exists a deterministic integral row $r = P - Q$ representing $h$
+on $V$ for which the sub-packing of rays $q$ with $(P + Q)q = |r|q \le 60$
+(in particular, $\min(Pq, Qq) \le 30$) has total weight at least $M/2$. By
+Step~1 with $k = 30$, $M/2 \le C_{30}$, so $M \le 2 C_{30}$ is bounded by an
+absolute constant.
+
+Finally, on the exterior set $E = (\supp(y) \cup \supp(u))^c$, we have
+\[
+  b_E x_E \le b(x - y - u) = b\Bigl(\sum_q \lambda_q q\Bigr) = 30 M.
+\]
+All hypotheses of \cref{prop:rep-from-split} hold with $z_{\text{split}} = u$
+and $W_0 = M$, yielding an integral row $a^* \in \Z^{1 \times N}$ congruent
+to $h \bmod 3$ on $V \cap \Z^N$ with $|a^*| x \le 1170 M$. Because every
+charged positive circuit $q$ satisfies $a^* q \not\equiv 0 \pmod 3$, it
+satisfies $|a^*| q \ge 1$. Therefore the weight of \emph{every} charged
+packing below $z$ is at most $|a^*| x \le 1170 M \le 2340 C_{30}$.
+\end{proof}

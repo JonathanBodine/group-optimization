@@ -1,0 +1,14 @@
+# Statement reviews and replay evidence fingerprint the checked bytes.
+# Keep those files byte-identical in Windows and Unix checkouts.
+*.lean -text whitespace=cr-at-eol
+*.tsv -text whitespace=cr-at-eol
+*.py text eol=lf
+*.json text eol=lf
+*.jsonl text eol=lf
+*.toml text eol=lf
+# Empty context lines in a unified diff begin with one space.
+*.patch -text whitespace=-blank-at-eol
+*.md text eol=lf
+lean-toolchain text eol=lf
+.gitignore text eol=lf
+.gitattributes text eol=lf

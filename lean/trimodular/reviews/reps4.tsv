@@ -1,0 +1,67 @@
+File	SHA	Name	Label	Verdict	Scope
+TrimodularIP/Representatives/Consistency.lean	6464AA7014C94F28	GroupOptimization.TrimodularIP.Representatives.ExchangeControl.max_marks	lem:consistent	HELPER	Circuit sees at most three exchange forms.
+TrimodularIP/Representatives/Consistency.lean	6464AA7014C94F28	GroupOptimization.TrimodularIP.Representatives.SeparatedMarks.count	lem:consistent	HELPER	Disjoint sets of marks bound number of seen blocks.
+TrimodularIP/Representatives/Consistency.lean	6464AA7014C94F28	GroupOptimization.TrimodularIP.Representatives.noFour	lem:consistent	HELPER	Four isolated blocks contradict minimal imbalance.
+TrimodularIP/Representatives/Consistency.lean	6464AA7014C94F28	GroupOptimization.TrimodularIP.Representatives.gamma_consistent	lem:consistent	HELPER	Signs for the auxiliary constraints.
+TrimodularIP/Representatives/Consistency.lean	6464AA7014C94F28	GroupOptimization.TrimodularIP.Representatives.markedPair	lem:consistent	HELPER	Locate the two nonzero marks.
+TrimodularIP/Representatives/Consistency.lean	6464AA7014C94F28	GroupOptimization.TrimodularIP.Representatives.consistentSigns	lem:consistent	PARTIAL	Common sign choice over all cheap two-mark circuits under abstract working and price hypotheses. Polynomial propagation remains outside the statement.
+TrimodularIP/Representatives/Copies.lean	0265920A9476E7FA	GroupOptimization.TrimodularIP.Representatives.Copies	thm:rep	HELPER	Signed unit coordinate forms or zero rows.
+TrimodularIP/Representatives/Copies.lean	0265920A9476E7FA	GroupOptimization.TrimodularIP.Representatives.Copies.circuit	thm:rep	HELPER	Copy graph projects each circuit to a circuit.
+TrimodularIP/Representatives/Copies.lean	0265920A9476E7FA	GroupOptimization.TrimodularIP.Representatives.Copies.unit	thm:rep	HELPER	Adjoining copies preserves unit circuits.
+TrimodularIP/Representatives/Copies.lean	0265920A9476E7FA	GroupOptimization.TrimodularIP.Representatives.internal	thm:rep	HELPER	New internal positions on right summand.
+TrimodularIP/Representatives/Copies.lean	0265920A9476E7FA	GroupOptimization.TrimodularIP.Representatives.internal_left	thm:rep	HELPER	Original coordinates outside internal copies.
+TrimodularIP/Representatives/Copies.lean	0265920A9476E7FA	GroupOptimization.TrimodularIP.Representatives.internal_right	thm:rep	HELPER	Every added position internal.
+TrimodularIP/Representatives/Copies.lean	0265920A9476E7FA	GroupOptimization.TrimodularIP.Representatives.expanded	thm:rep	HELPER	Graph projected away from deleted original positions.
+TrimodularIP/Representatives/Copies.lean	0265920A9476E7FA	GroupOptimization.TrimodularIP.Representatives.expandVec	thm:rep	HELPER	Expand a vector by appending forms and hiding deleted positions.
+TrimodularIP/Representatives/Copies.lean	0265920A9476E7FA	GroupOptimization.TrimodularIP.Representatives.expanded_left	thm:rep	HELPER	Visible originals unchanged.
+TrimodularIP/Representatives/Copies.lean	0265920A9476E7FA	GroupOptimization.TrimodularIP.Representatives.expanded_right	thm:rep	HELPER	Appended coordinates retain their values.
+TrimodularIP/Representatives/Copies.lean	0265920A9476E7FA	GroupOptimization.TrimodularIP.Representatives.expand_mem	thm:rep	HELPER	Expansion maps the lattice into the expanded space.
+TrimodularIP/Representatives/Copies.lean	0265920A9476E7FA	GroupOptimization.TrimodularIP.Representatives.hide_expand	thm:rep	HELPER	Hiding internal copies leaves padded exterior vector.
+TrimodularIP/Representatives/Copies.lean	0265920A9476E7FA	GroupOptimization.TrimodularIP.Representatives.expanded_project	thm:rep	HELPER	Exterior of expanded space equals zero-padded original projection.
+TrimodularIP/Representatives/Expansion.lean	2668FAB315896867	GroupOptimization.TrimodularIP.Representatives.pad	thm:rep	HELPER	Extend vector by zeros.
+TrimodularIP/Representatives/Expansion.lean	2668FAB315896867	GroupOptimization.TrimodularIP.Representatives.graph_zero	thm:rep	HELPER	Zero graph equals padding.
+TrimodularIP/Representatives/Expansion.lean	2668FAB315896867	GroupOptimization.TrimodularIP.Representatives.cast_pad	thm:rep	HELPER	Padding commutes with real cast.
+TrimodularIP/Representatives/Expansion.lean	2668FAB315896867	GroupOptimization.TrimodularIP.Representatives.dot_pad	thm:rep	HELPER	Padding preserves dot product.
+TrimodularIP/Representatives/Expansion.lean	2668FAB315896867	GroupOptimization.TrimodularIP.Representatives.Expansion	thm:rep	HELPER	Assumptions on signed copies, descent, bounds, positive witness and evaluation.
+TrimodularIP/Representatives/Expansion.lean	2668FAB315896867	GroupOptimization.TrimodularIP.Representatives.Expansion.value	thm:rep	HELPER	Gain evaluates to original form.
+TrimodularIP/Representatives/Expansion.lean	2668FAB315896867	GroupOptimization.TrimodularIP.Representatives.Expansion.character'	thm:rep	HELPER	Character descends after expansion.
+TrimodularIP/Representatives/Expansion.lean	2668FAB315896867	GroupOptimization.TrimodularIP.Representatives.Expansion.setup	thm:rep	HELPER	Expanded problem satisfies coloring setup.
+TrimodularIP/Representatives/RankSwitch.lean	947AEE1EADD2C7D2	GroupOptimization.TrimodularIP.Representatives.Change	prop:coloring-switch	HELPER	Valid simultaneous exchanges between two colors.
+TrimodularIP/Representatives/RankSwitch.lean	947AEE1EADD2C7D2	GroupOptimization.TrimodularIP.Representatives.Recolors	prop:coloring-switch	HELPER	Number of successive recolorings.
+TrimodularIP/Representatives/RankSwitch.lean	947AEE1EADD2C7D2	GroupOptimization.TrimodularIP.Representatives.FixedColors	prop:coloring-switch	HELPER	Vanishing of every form.
+TrimodularIP/Representatives/RankSwitch.lean	947AEE1EADD2C7D2	GroupOptimization.TrimodularIP.Representatives.correctedSpan	prop:coloring-switch	HELPER	Span of already corrected cheap circuits.
+TrimodularIP/Representatives/RankSwitch.lean	947AEE1EADD2C7D2	GroupOptimization.TrimodularIP.Representatives.corrected_le	prop:coloring-switch	HELPER	Corrected span stays in ordinary space.
+TrimodularIP/Representatives/RankSwitch.lean	947AEE1EADD2C7D2	GroupOptimization.TrimodularIP.Representatives.corrected_zero	prop:coloring-switch	HELPER	Forms vanish on corrected span.
+TrimodularIP/Representatives/RankSwitch.lean	947AEE1EADD2C7D2	GroupOptimization.TrimodularIP.Representatives.rank_growth	prop:coloring-switch	HELPER	Correcting a new circuit with previous ones retained increases rank.
+TrimodularIP/Representatives/RankSwitch.lean	947AEE1EADD2C7D2	GroupOptimization.TrimodularIP.Representatives.ColoringProblem.switch_pair	prop:coloring-switch	HELPER	One switch corrects circuits with remaining color zero.
+TrimodularIP/Representatives/RankSwitch.lean	947AEE1EADD2C7D2	GroupOptimization.TrimodularIP.Representatives.ColoringProblem.advance	prop:coloring-switch	HELPER	A correction step increases rank.
+TrimodularIP/Representatives/RankSwitch.lean	947AEE1EADD2C7D2	GroupOptimization.TrimodularIP.Representatives.ColoringProblem.finish	prop:coloring-switch	PARTIAL	At most the missing rank in valid recolorings. No polynomial implementation given.
+TrimodularIP/Representatives/RankSwitch.lean	947AEE1EADD2C7D2	GroupOptimization.TrimodularIP.Representatives.ColoringProblem.switches	prop:coloring-switch	PARTIAL	All forms vanish on cheap circuits in the ordinary working restriction.
+TrimodularIP/Representatives/SwitchBound.lean	E86AF29A28420F6C	GroupOptimization.TrimodularIP.Representatives.majorant	prop:coloring-switch	HELPER	Positive linear majorant with coefficients 3 and 3/δ.
+TrimodularIP/Representatives/SwitchBound.lean	E86AF29A28420F6C	GroupOptimization.TrimodularIP.Representatives.majorant_eval	prop:coloring-switch	HELPER	Majorant expressed as complement cost and price.
+TrimodularIP/Representatives/SwitchBound.lean	E86AF29A28420F6C	GroupOptimization.TrimodularIP.Representatives.box_of_majorant	prop:coloring-switch	HELPER	Positive circuit domination implies symmetric box bound.
+TrimodularIP/Representatives/SwitchBound.lean	E86AF29A28420F6C	GroupOptimization.TrimodularIP.Representatives.ColoringProblem.majorizes	prop:coloring-switch	HELPER	Majorant for all color forms on nonnegative circuits.
+TrimodularIP/Representatives/SwitchBound.lean	E86AF29A28420F6C	GroupOptimization.TrimodularIP.Representatives.ColoringProblem.box	prop:coloring-switch	PARTIAL	All color forms satisfy desired box estimate under working hypotheses. No runtime statement.
+TrimodularIP/Representatives/Trivial.lean	B7C30CAF00C0998E	GroupOptimization.TrimodularIP.Representatives.trivialPositions	prop:coloring-switch	HELPER	Active coordinates on balanced pieces.
+TrimodularIP/Representatives/Trivial.lean	B7C30CAF00C0998E	GroupOptimization.TrimodularIP.Representatives.trivial_closed	prop:coloring-switch	HELPER	Triviality inherited through a piece.
+TrimodularIP/Representatives/Trivial.lean	B7C30CAF00C0998E	GroupOptimization.TrimodularIP.Representatives.trivial_balanced	prop:coloring-switch	HELPER	Union of trivial pieces balanced.
+TrimodularIP/Representatives/Trivial.lean	B7C30CAF00C0998E	GroupOptimization.TrimodularIP.Representatives.hide_eq_self	prop:coloring-switch	HELPER	Hiding disjoint positions does nothing.
+TrimodularIP/Representatives/Trivial.lean	B7C30CAF00C0998E	GroupOptimization.TrimodularIP.Representatives.project_comm	prop:coloring-switch	HELPER	Commuting coordinate projections.
+TrimodularIP/Representatives/Trivial.lean	B7C30CAF00C0998E	GroupOptimization.TrimodularIP.Representatives.project_trivial	prop:coloring-switch	HELPER	Projecting trivial components equals restriction on remaining ordinary space.
+TrimodularIP/Representatives/Trivial.lean	B7C30CAF00C0998E	GroupOptimization.TrimodularIP.Representatives.working_after_drop	prop:coloring-switch	HELPER	Descent makes remaining components working.
+TrimodularIP/Representatives/Trivial.lean	B7C30CAF00C0998E	GroupOptimization.TrimodularIP.Representatives.ColoringSetup.reduce	prop:coloring-switch	HELPER	Drop trivial pieces to obtain a working instance.
+TrimodularIP/Representatives/Working.lean	3F688E060E27FD97	GroupOptimization.TrimodularIP.Representatives.ColoringProblem	prop:coloring-switch	HELPER	Coloring problem restricted to working pieces and zero residual on ordinary part.
+TrimodularIP/Representatives/Working.lean	3F688E060E27FD97	GroupOptimization.TrimodularIP.Representatives.ColoringProblem.same	prop:coloring-switch	HELPER	Each descended form represents character.
+TrimodularIP/Representatives/Working.lean	3F688E060E27FD97	GroupOptimization.TrimodularIP.Representatives.ColoringProblem.working_color	prop:coloring-switch	HELPER	Working condition preserved by choice of color form.
+TrimodularIP/Representatives/Working.lean	3F688E060E27FD97	GroupOptimization.TrimodularIP.Representatives.ColoringProblem.color_prices	prop:coloring-switch	HELPER	Price assumptions persist for every color.
+TrimodularIP/Representatives/Working.lean	3F688E060E27FD97	GroupOptimization.TrimodularIP.Representatives.ColoringProblem.sum_zero	prop:coloring-switch	HELPER	Sum of forms vanishes on ordinary space.
+TrimodularIP/Representatives/Working.lean	3F688E060E27FD97	GroupOptimization.TrimodularIP.Representatives.ColoringProblem.choose_pair	prop:coloring-switch	HELPER	A pair with the remaining ternary color zero.
+TrimodularIP/Representatives/Working.lean	3F688E060E27FD97	GroupOptimization.TrimodularIP.Representatives.ColoringProblem.corrected	prop:coloring-switch	HELPER	Pair equality suffices when other color zero.
+TrimodularIP/Representatives/Working.lean	3F688E060E27FD97	GroupOptimization.TrimodularIP.Representatives.ExchangeControl.cancel	prop:coloring-switch	HELPER	Signing for cheap circuits with zero third form.
+TrimodularIP/Representatives/Marked.lean	62DDCD0BB8AC0B99	GroupOptimization.TrimodularIP.Representatives.hide_le	lem:rainbow	HELPER	Hiding entries only reduces a nonnegative vector.
+TrimodularIP/Representatives/Marked.lean	62DDCD0BB8AC0B99	GroupOptimization.TrimodularIP.Representatives.pad_nn	lem:rainbow	HELPER	Zero padding preserves nonnegativity.
+TrimodularIP/Representatives/Marked.lean	62DDCD0BB8AC0B99	GroupOptimization.TrimodularIP.Representatives.subprice	lem:rainbow	HELPER	Coordinatewise monotonicity for nonnegative prices.
+TrimodularIP/Representatives/Marked.lean	62DDCD0BB8AC0B99	GroupOptimization.TrimodularIP.Representatives.cheap_vanish	lem:rainbow	HELPER	Cheap positive lattice vectors inherit vanishing from cheap circuits.
+TrimodularIP/Representatives/Marked.lean	62DDCD0BB8AC0B99	GroupOptimization.TrimodularIP.Representatives.Expansion.problem	lem:rainbow	HELPER	Expansion plus projections gives the working instance.
+TrimodularIP/Representatives/Marked.lean	62DDCD0BB8AC0B99	GroupOptimization.TrimodularIP.Representatives.Expansion.rainbow	lem:rainbow	HELPER	Zero residual yields equal totals for each color under the expansion assumptions.
+TrimodularIP/Representatives/Marked.lean	62DDCD0BB8AC0B99	GroupOptimization.TrimodularIP.Representatives.coloringSwitchMarks	lem:rainbow	HELPER	Equal color totals on all cheap nonnegative lattice vectors with repeated marks, assuming the neutral face and zero price there. Requires the face reduction before use in Lemma 8.4.

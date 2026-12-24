@@ -1,0 +1,40 @@
+File	SHA	Name	Label	Verdict	Scope
+TrimodularIP/FallbackCode/Charge.lean	41DCBA70E0ABB563	GroupOptimization.TrimodularIP.FallbackCode.IdentityAt	lem:denom3-test	HELPER	Identity row test
+TrimodularIP/FallbackCode/Charge.lean	41DCBA70E0ABB563	GroupOptimization.TrimodularIP.FallbackCode.exists_row	lem:denom3-test	HELPER	Find row witnessing each coordinate
+TrimodularIP/FallbackCode/Charge.lean	41DCBA70E0ABB563	GroupOptimization.TrimodularIP.FallbackCode.row	lem:denom3-test	HELPER	Deterministic identity row choice
+TrimodularIP/FallbackCode/Charge.lean	41DCBA70E0ABB563	GroupOptimization.TrimodularIP.FallbackCode.row_at	lem:denom3-test	HELPER	Recover coordinate from position vector
+TrimodularIP/FallbackCode/Charge.lean	41DCBA70E0ABB563	GroupOptimization.TrimodularIP.FallbackCode.functional	lem:denom3-test	HELPER	Extend coefficient functional to positions
+TrimodularIP/FallbackCode/Charge.lean	41DCBA70E0ABB563	GroupOptimization.TrimodularIP.FallbackCode.functional_eval	lem:denom3-test	HELPER	Preserve evaluations on all integral directions
+TrimodularIP/FallbackCode/Charge.lean	41DCBA70E0ABB563	GroupOptimization.TrimodularIP.FallbackCode.rowCode	lem:denom3-test	HELPER	Find identity row in program
+TrimodularIP/FallbackCode/Charge.lean	41DCBA70E0ABB563	GroupOptimization.TrimodularIP.FallbackCode.functionalCode	lem:denom3-test	HELPER	Compute position functional
+TrimodularIP/FallbackCode/Fallback.lean	2B2DA93B73BE90C7	GroupOptimization.TrimodularIP.FallbackCode.fallback	lem:denom3-test	PARTIAL	Expensive-probe fallback given priced search procedure
+TrimodularIP/FallbackCode/Padded.lean	D7873E3D3D1E93E9	GroupOptimization.TrimodularIP.FallbackCode.positions_at	lem:denom3-test	HELPER	Rational chart positions restrict on tight rows
+TrimodularIP/FallbackCode/Padded.lean	D7873E3D3D1E93E9	GroupOptimization.TrimodularIP.FallbackCode.positions_nn	lem:denom3-test	HELPER	Nonnegative padded positions
+TrimodularIP/FallbackCode/Padded.lean	D7873E3D3D1E93E9	GroupOptimization.TrimodularIP.FallbackCode.prices_at	lem:denom3-test	HELPER	Absolute price unchanged on nonnegative tight entries
+TrimodularIP/FallbackCode/Padded.lean	D7873E3D3D1E93E9	GroupOptimization.TrimodularIP.FallbackCode.functional_bound	lem:denom3-test	HELPER	Transfer gain bound to padded circuits
+TrimodularIP/FallbackCode/Padded.lean	D7873E3D3D1E93E9	GroupOptimization.TrimodularIP.FallbackCode.functional_cover	lem:denom3-test	HELPER	Transfer charge payment to padded column space
+TrimodularIP/FallbackCode/Padded.lean	D7873E3D3D1E93E9	GroupOptimization.TrimodularIP.FallbackCode.tight_congr	lem:denom3-test	HELPER	Restrict representative congruence to original positions
+TrimodularIP/FallbackCode/Padded.lean	D7873E3D3D1E93E9	GroupOptimization.TrimodularIP.FallbackCode.tight_cost	lem:denom3-test	HELPER	Restrict representative cost at budget K
+TrimodularIP/FallbackCode/Payment.lean	8EF485D1D13AADEE	GroupOptimization.TrimodularIP.FallbackCode.payment	lem:denom3-test	HELPER	Double expensive prices to pay for nonzero residues
+TrimodularIP/FallbackCode/Payment.lean	8EF485D1D13AADEE	GroupOptimization.TrimodularIP.FallbackCode.budget	lem:denom3-test	HELPER	Transform parameter bound into 2340 times trial bound
+TrimodularIP/FallbackCode/Payment.lean	8EF485D1D13AADEE	GroupOptimization.TrimodularIP.FallbackCode.nonneg	lem:denom3-test	HELPER	Doubled prices nonnegative on tight coordinates
+TrimodularIP/FallbackCode/Payment.lean	8EF485D1D13AADEE	GroupOptimization.TrimodularIP.FallbackCode.Index	lem:denom3-test	HELPER	Allowed expensive price query family
+TrimodularIP/FallbackCode/Priced.lean	375714631919F0C7	GroupOptimization.TrimodularIP.FallbackCode.priced	lem:denom3-test	PARTIAL	Priced search via timed representative and nearby solver, both parameterized
+TrimodularIP/FallbackCode/Prices.lean	51939FE4CCD69D72	GroupOptimization.TrimodularIP.FallbackCode.positive	lem:denom3-test	HELPER	Absolute fraction numerator
+TrimodularIP/FallbackCode/Prices.lean	51939FE4CCD69D72	GroupOptimization.TrimodularIP.FallbackCode.double	lem:denom3-test	HELPER	Double numerator without changing denominator
+TrimodularIP/FallbackCode/Prices.lean	51939FE4CCD69D72	GroupOptimization.TrimodularIP.FallbackCode.positive_val	lem:denom3-test	HELPER	Value of absolute prices
+TrimodularIP/FallbackCode/Prices.lean	51939FE4CCD69D72	GroupOptimization.TrimodularIP.FallbackCode.positive_nn	lem:denom3-test	HELPER	Nonnegative absolute price
+TrimodularIP/FallbackCode/Prices.lean	51939FE4CCD69D72	GroupOptimization.TrimodularIP.FallbackCode.double_val	lem:denom3-test	HELPER	Doubled real value
+TrimodularIP/FallbackCode/Prices.lean	51939FE4CCD69D72	GroupOptimization.TrimodularIP.FallbackCode.positiveCode	lem:denom3-test	HELPER	Compute absolute prices
+TrimodularIP/FallbackCode/Prices.lean	51939FE4CCD69D72	GroupOptimization.TrimodularIP.FallbackCode.doubleCode	lem:denom3-test	HELPER	Compute doubled prices
+TrimodularIP/FallbackCode/Prices.lean	51939FE4CCD69D72	GroupOptimization.TrimodularIP.FallbackCode.mapped	lem:denom3-test	HELPER	Lift rational result predicate to binary execution
+TrimodularIP/FallbackCode/Transport.lean	1116D13C4D5C9CE8	GroupOptimization.TrimodularIP.FallbackCode.extra_zero	lem:denom3-test	HELPER	Padded loose rows vanish
+TrimodularIP/FallbackCode/Transport.lean	1116D13C4D5C9CE8	GroupOptimization.TrimodularIP.FallbackCode.padded_subset	lem:denom3-test	HELPER	Support containment under padding
+TrimodularIP/FallbackCode/Transport.lean	1116D13C4D5C9CE8	GroupOptimization.TrimodularIP.FallbackCode.padded_nonzero	lem:denom3-test	HELPER	Padding preserves nonvanishing
+TrimodularIP/FallbackCode/Transport.lean	1116D13C4D5C9CE8	GroupOptimization.TrimodularIP.FallbackCode.padded_elementary	lem:denom3-test	HELPER	Elementary vectors correspond
+TrimodularIP/FallbackCode/Transport.lean	1116D13C4D5C9CE8	GroupOptimization.TrimodularIP.FallbackCode.padded_circuit	lem:denom3-test	HELPER	Primitive circuits correspond
+TrimodularIP/FallbackCode/Transport.lean	1116D13C4D5C9CE8	GroupOptimization.TrimodularIP.FallbackCode.tight_real	lem:denom3-test	HELPER	Real position evaluations preserved
+TrimodularIP/FallbackCode/Transport.lean	1116D13C4D5C9CE8	GroupOptimization.TrimodularIP.FallbackCode.tight_at	lem:denom3-test	HELPER	Retained integer positions agree
+TrimodularIP/FallbackCode/Transport.lean	1116D13C4D5C9CE8	GroupOptimization.TrimodularIP.FallbackCode.loose_at	lem:denom3-test	HELPER	Padded integer rows vanish
+TrimodularIP/FallbackCode/Transport.lean	1116D13C4D5C9CE8	GroupOptimization.TrimodularIP.FallbackCode.padded_ray	lem:denom3-test	HELPER	Positive rays under padding
+TrimodularIP/FallbackCode/Transport.lean	1116D13C4D5C9CE8	GroupOptimization.TrimodularIP.FallbackCode.tight_dot	lem:denom3-test	HELPER	Integral evaluation under padding

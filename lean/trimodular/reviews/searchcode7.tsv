@@ -1,0 +1,27 @@
+File	SHA	Name	Label	Verdict	Scope
+TrimodularIP/SearchCode/Inner.lean	149BA0E798D8AED8	GroupOptimization.TrimodularIP.UnitBox.InnerInput.expensive	lem:denom3-test	HELPER	Instantiate expensive fallback using padded chart and bound T
+TrimodularIP/SearchCode/Inner.lean	149BA0E798D8AED8	GroupOptimization.TrimodularIP.UnitBox.InnerInput.reply	lem:denom3-test	HELPER	Translate all three outcomes to the original variables
+TrimodularIP/SearchCode/Inner.lean	149BA0E798D8AED8	GroupOptimization.TrimodularIP.UnitBox.timedInnerPriceSearch	lem:denom3-test	MATCH	One binary procedure per fixed trial, producing a point, a margin-one cut or infeasibility of the original prices. Only the latter implication to existence needs the weight bound.
+TrimodularIP/SearchCode/InnerCode.lean	0B74F0A03C477B9D	GroupOptimization.TrimodularIP.UnitBox.Chart.slackFractions	lem:denom3-test	HELPER	Common denominator for all slack coordinates
+TrimodularIP/SearchCode/InnerCode.lean	0B74F0A03C477B9D	GroupOptimization.TrimodularIP.UnitBox.Chart.slack_values	lem:denom3-test	HELPER	Encoded slack fractions have the right values
+TrimodularIP/SearchCode/InnerCode.lean	0B74F0A03C477B9D	GroupOptimization.TrimodularIP.UnitBox.Chart.slackFractionCode	lem:denom3-test	HELPER	Compute fractions from query and box
+TrimodularIP/SearchCode/InnerCode.lean	0B74F0A03C477B9D	GroupOptimization.TrimodularIP.UnitBox.InnerInput.s	lem:denom3-test	HELPER	Rational slack data
+TrimodularIP/SearchCode/InnerCode.lean	0B74F0A03C477B9D	GroupOptimization.TrimodularIP.UnitBox.InnerInput.x	lem:denom3-test	HELPER	Position fractions
+TrimodularIP/SearchCode/InnerCode.lean	0B74F0A03C477B9D	GroupOptimization.TrimodularIP.UnitBox.InnerInput.slack	lem:denom3-test	HELPER	Real slack identity
+TrimodularIP/SearchCode/InnerCode.lean	0B74F0A03C477B9D	GroupOptimization.TrimodularIP.UnitBox.InnerInput.position	lem:denom3-test	HELPER	Chart position identity
+TrimodularIP/SearchCode/InnerCode.lean	0B74F0A03C477B9D	GroupOptimization.TrimodularIP.UnitBox.InnerInput.pos	lem:denom3-test	HELPER	Nonempty loose row ensures positive row count
+TrimodularIP/SearchCode/InnerCode.lean	0B74F0A03C477B9D	GroupOptimization.TrimodularIP.UnitBox.InnerInput.positive_dim	lem:denom3-test	HELPER	Positive dimension follows from chart denominator
+TrimodularIP/SearchCode/InnerCode.lean	0B74F0A03C477B9D	GroupOptimization.TrimodularIP.UnitBox.InnerInput.job	lem:denom3-test	HELPER	Form inner price problem
+TrimodularIP/SearchCode/InnerCode.lean	0B74F0A03C477B9D	GroupOptimization.TrimodularIP.UnitBox.InnerInput.source	lem:denom3-test	HELPER	Original machine input without real loss or its witnesses
+TrimodularIP/SearchCode/InnerCode.lean	0B74F0A03C477B9D	GroupOptimization.TrimodularIP.UnitBox.InnerInput.prepare	lem:denom3-test	HELPER	Compute all auxiliary registers from rational data
+TrimodularIP/SearchCode/PriceCertificate.lean	CC691D9FBCAFAE89	GroupOptimization.TrimodularIP.UnitBox.same_charge	lem:denom3-test	HELPER	Same charged directions for two valid slab gains
+TrimodularIP/SearchCode/PriceCertificate.lean	CC691D9FBCAFAE89	GroupOptimization.TrimodularIP.UnitBox.prices_extend	lem:denom3-test	HELPER	Extend admissible prices by zeros on loose coordinates
+TrimodularIP/SearchCode/PriceCertificate.lean	CC691D9FBCAFAE89	GroupOptimization.TrimodularIP.UnitBox.InnerInput	lem:denom3-test	HELPER	Chart, LP query, cone and target promises of Lemma 3.4
+TrimodularIP/SearchCode/PriceCertificate.lean	CC691D9FBCAFAE89	GroupOptimization.TrimodularIP.UnitBox.InnerInput.frame	lem:denom3-test	HELPER	Recover full frame properties
+TrimodularIP/SearchCode/PriceCertificate.lean	CC691D9FBCAFAE89	GroupOptimization.TrimodularIP.UnitBox.InnerInput.loose	lem:denom3-test	HELPER	Extract loose position existence
+TrimodularIP/SearchCode/PriceCertificate.lean	CC691D9FBCAFAE89	GroupOptimization.TrimodularIP.UnitBox.InnerInput.charge	lem:denom3-test	HELPER	Choose computable chart gain
+TrimodularIP/SearchCode/PriceCertificate.lean	CC691D9FBCAFAE89	GroupOptimization.TrimodularIP.UnitBox.InnerInput.test	lem:denom3-test	HELPER	Chosen gain defines the congruence
+TrimodularIP/SearchCode/PriceCertificate.lean	CC691D9FBCAFAE89	GroupOptimization.TrimodularIP.UnitBox.InnerInput.mass	lem:denom3-test	HELPER	Chosen gain satisfies mass assumptions
+TrimodularIP/SearchCode/PriceCertificate.lean	CC691D9FBCAFAE89	GroupOptimization.TrimodularIP.UnitBox.InnerInput.encode	lem:denom3-test	HELPER	Encode the three alternatives
+TrimodularIP/SearchCode/PriceCertificate.lean	CC691D9FBCAFAE89	GroupOptimization.TrimodularIP.UnitBox.InnerInput.answer	lem:denom3-test	HELPER	Require original price infeasibility in third alternative
+TrimodularIP/SearchCode/PriceCertificate.lean	CC691D9FBCAFAE89	GroupOptimization.TrimodularIP.UnitBox.InnerInput.certificate	lem:denom3-test	HELPER	Proof of original infeasibility and conditional existence from empty price set

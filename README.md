@@ -1,18 +1,31 @@
 # Strongly polynomial algorithms for group-constrained submodular minimization and Δ-modular integer programming
 
-Two papers by Jonathan Bodine and Phillip Kerger, with a Lean 4 formalization of their results.
+Three papers by Jonathan Bodine and Phillip Kerger, with a Lean 4 formalization of their results.
 
 | Paper | PDF | Formal statements |
 |---|---|---|
 | Paper I: Submodular Minimization under Congruence Constraints for Every Fixed Modulus | [PDF](congruency-submodular/congruency-submodular.pdf) | [scope](congruency-submodular/SCOPE.md) |
 | Paper II: Strongly Polynomial Algorithms for Integer Programming beyond Total Unimodularity | [PDF](group-constrained-ip/group-constrained-ip.pdf) | [scope](group-constrained-ip/SCOPE.md) |
+| Paper III: A Strongly Polynomial Algorithm for Trimodular Integer Programming | [PDF](trimodular-ip/trimodular-ip.pdf) | [scope](trimodular-ip/SCOPE.md) |
 
 Each paper's folder holds its PDF, its LaTeX sources (`source/`), a README with its abstract and citation, and
 `SCOPE.md`, which says what the Lean proves. `lean/` holds the formalization.
 
 ## Verifying the Lean proofs
 
-`lean/` is one Lake project (Lean 4, Mathlib). [`lean/MODEL.md`](lean/MODEL.md) explains the model of computation
+### Paper III
+
+The [trimodular project](lean/trimodular) uses the definitions and proofs from Papers I and II.
+Start with the [main statement](lean/trimodular/challenge-trimodular.lean), its [proof](lean/trimodular/TrimodularIP/Main.lean), or the [index of all 72 results](trimodular-ip/SCOPE.md).
+
+From the repository root, run `./verify-trimodular.sh` with Git and Python 3.10 or later to check the archived reports, the pinned inputs and the result index.
+For a fresh proof check on Linux with Elan and Bubblewrap, run `./verify-trimodular.sh --replay`.
+This uses the [low-memory build](lean/trimodular/README.md#optional-low-memory-check) described in Appendix D.
+The [verification record](lean/trimodular/verification) gives the scope of each check.
+
+### Papers I and II
+
+`lean/` is the original Lake project for these two papers (Lean 4, Mathlib). [`lean/MODEL.md`](lean/MODEL.md) explains the model of computation
 behind every "strongly polynomial" claim; its formal definition is `lean/Challenges/Model.lean`, which every
 statement imports. `lean/Challenges/` holds, for each theorem, proposition and corollary, a statement-only file
 and a comparator configuration; the lemmas and claims have theirs in the `Lemmas` folders. The `STATEMENTS.md` in

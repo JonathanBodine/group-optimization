@@ -1,0 +1,69 @@
+File	SHA	Name	Label	Verdict	Scope
+TrimodularIP/Caps/Common.lean	0D35ED50F03ABBA0	GroupOptimization.TrimodularIP.Caps.liftFiber	clm:simultaneous	HELPER	Lift belongs to its fiber.
+TrimodularIP/Caps/Common.lean	0D35ED50F03ABBA0	GroupOptimization.TrimodularIP.Caps.universalLift	clm:simultaneous	HELPER	Universal value on a lift.
+TrimodularIP/Caps/Common.lean	0D35ED50F03ABBA0	GroupOptimization.TrimodularIP.Caps.edgeDisagreement	clm:simultaneous	HELPER	Common universal site forbids opposite edge changes.
+TrimodularIP/Caps/Common.lean	0D35ED50F03ABBA0	GroupOptimization.TrimodularIP.Caps.lowerOpt	clm:simultaneous	HELPER	Lower bound gives optimality.
+TrimodularIP/Caps/Common.lean	0D35ED50F03ABBA0	GroupOptimization.TrimodularIP.Caps.Intersecting	clm:simultaneous	HELPER	Free rows with pairwise intersecting universal sites.
+TrimodularIP/Caps/Common.lean	0D35ED50F03ABBA0	GroupOptimization.TrimodularIP.Caps.total	clm:simultaneous	HELPER	Sum objective on family.
+TrimodularIP/Caps/Common.lean	0D35ED50F03ABBA0	GroupOptimization.TrimodularIP.Caps.Intersecting.totalFree	clm:simultaneous	HELPER	Sum is free.
+TrimodularIP/Caps/Common.lean	0D35ED50F03ABBA0	GroupOptimization.TrimodularIP.Caps.Intersecting.simultaneousAt	clm:simultaneous	HELPER	Any lift minimizing the sum minimizes each member under H2.
+TrimodularIP/Caps/Det.lean	D6A1E0C76503316E	GroupOptimization.TrimodularIP.Caps.stacked_center	clm:stars	HELPER	Centered reading sign.
+TrimodularIP/Caps/Det.lean	D6A1E0C76503316E	GroupOptimization.TrimodularIP.Caps.centeredMinor	clm:stars	HELPER	Joint columns bound centered minors.
+TrimodularIP/Caps/Det.lean	D6A1E0C76503316E	GroupOptimization.TrimodularIP.Caps.det4	clm:stars	HELPER	Four-dimensional determinant expansion.
+TrimodularIP/Caps/Det.lean	D6A1E0C76503316E	GroupOptimization.TrimodularIP.Caps.det5	clm:stars	HELPER	Five-dimensional determinant expansion.
+TrimodularIP/Caps/Expose.lean	676A917B88471F69	GroupOptimization.TrimodularIP.Caps.pivotEdge	clm:simultaneous	HELPER	Joint pivots on an edge after exchanges.
+TrimodularIP/Caps/Expose.lean	676A917B88471F69	GroupOptimization.TrimodularIP.Caps.optMiddle	clm:simultaneous	HELPER	Optimality at an edge midpoint.
+TrimodularIP/Caps/Expose.lean	676A917B88471F69	GroupOptimization.TrimodularIP.Caps.tiedLine	clm:simultaneous	HELPER	A tied line gives an edge over other selected lifts.
+TrimodularIP/Caps/Expose.lean	676A917B88471F69	GroupOptimization.TrimodularIP.Caps.exposeEdge	clm:simultaneous	HELPER	Expose an incident direction jointly with selected lifts when no multisite ray.
+TrimodularIP/Caps/Quota.lean	A3CA138283607235	GroupOptimization.TrimodularIP.Caps.meets	lem:three	HELPER	Intersects distinguished set.
+TrimodularIP/Caps/Quota.lean	A3CA138283607235	GroupOptimization.TrimodularIP.Caps.quota	lem:three	HELPER	Quota with floor correction.
+TrimodularIP/Caps/Quota.lean	A3CA138283607235	GroupOptimization.TrimodularIP.Caps.splitQuota	lem:three	HELPER	Quota subadditive over partition.
+TrimodularIP/Caps/Quota.lean	A3CA138283607235	GroupOptimization.TrimodularIP.Caps.eraseQuota	lem:three	HELPER	Erase a site at positive multiple of three.
+TrimodularIP/Caps/Quota.lean	A3CA138283607235	GroupOptimization.TrimodularIP.Caps.fiberBound	lem:three	HELPER	Fiber lower bound from ray quotas and signed unit-column bound.
+TrimodularIP/Caps/Round.lean	DA7647E2AC4FA149	GroupOptimization.TrimodularIP.Caps.roundFiber	lem:three	HELPER	Round within fiber without increasing objective.
+TrimodularIP/Caps/Round.lean	DA7647E2AC4FA149	GroupOptimization.TrimodularIP.Caps.peelFiber	lem:three	HELPER	Peel an integral ray of prescribed site.
+TrimodularIP/Caps/Round.lean	DA7647E2AC4FA149	GroupOptimization.TrimodularIP.Caps.columnLower	lem:three	HELPER	Lower bound on a signed unit column.
+TrimodularIP/Caps/Round.lean	DA7647E2AC4FA149	GroupOptimization.TrimodularIP.Caps.restoreSite	lem:three	HELPER	Removing a site at cost at most one.
+TrimodularIP/Caps/Simultaneous.lean	9C0B91144DDDD5A8	GroupOptimization.TrimodularIP.Caps.lexicographic	clm:simultaneous	HELPER	Lexicographic refinement by free cost.
+TrimodularIP/Caps/Simultaneous.lean	9C0B91144DDDD5A8	GroupOptimization.TrimodularIP.Caps.prescribeLift	clm:simultaneous	HELPER	Generic refinement keeping a prescribed minimizing lift.
+TrimodularIP/Caps/Simultaneous.lean	9C0B91144DDDD5A8	GroupOptimization.TrimodularIP.Caps.Simultaneous	clm:simultaneous	HELPER	One generic cost selecting simultaneous minima.
+TrimodularIP/Caps/Simultaneous.lean	9C0B91144DDDD5A8	GroupOptimization.TrimodularIP.Caps.simultaneous	clm:simultaneous	PARTIAL	Common lift selection including all sites by subtype index, prescription separate.
+TrimodularIP/Caps/Simultaneous.lean	9C0B91144DDDD5A8	GroupOptimization.TrimodularIP.Caps.simultaneousPrescribed	clm:simultaneous	MATCH	Prescribed lift at any common site, combined with simultaneous for the case of no common site.
+TrimodularIP/Caps/Simultaneous.lean	9C0B91144DDDD5A8	GroupOptimization.TrimodularIP.Caps.missedAtMinimum	clm:simultaneous	HELPER	Minimum misses exactly when no universal hit.
+TrimodularIP/Caps/Spokes.lean	9F161656A3BB9912	GroupOptimization.TrimodularIP.Caps.vertexJoint	clm:spokes	HELPER	Joint columns from unit readings and vertex.
+TrimodularIP/Caps/Spokes.lean	9F161656A3BB9912	GroupOptimization.TrimodularIP.Caps.optimalVertex	clm:spokes	HELPER	Generic optimal lift sum is vertex.
+TrimodularIP/Caps/Spokes.lean	9F161656A3BB9912	GroupOptimization.TrimodularIP.Caps.selectedJoint	clm:spokes	HELPER	Joint columns on triple-free selections.
+TrimodularIP/Caps/Spokes.lean	9F161656A3BB9912	GroupOptimization.TrimodularIP.Caps.PrivateTrace	clm:spokes	HELPER	Private leaf values on chosen lifts.
+TrimodularIP/Caps/Spokes.lean	9F161656A3BB9912	GroupOptimization.TrimodularIP.Caps.spokeMinor	clm:spokes	HELPER	Full row bound from joint columns and private values.
+TrimodularIP/Caps/Spokes.lean	9F161656A3BB9912	GroupOptimization.TrimodularIP.Caps.spokeExclusion	clm:spokes	HELPER	Third centered hit impossible.
+TrimodularIP/Caps/Spokes.lean	9F161656A3BB9912	GroupOptimization.TrimodularIP.Caps.spokeBound	clm:spokes	PARTIAL	Both conclusions on triple-free selected family with private readings supplied, full statement also needs to infer these hypotheses from private leaves and unmarked triple.
+TrimodularIP/Caps/Stars.lean	BC0B045354F925E0	GroupOptimization.TrimodularIP.Caps.Hub	clm:stars	HELPER	Hub condition off diagonal.
+TrimodularIP/Caps/Stars.lean	BC0B045354F925E0	GroupOptimization.TrimodularIP.Caps.Star	clm:stars	HELPER	Full star.
+TrimodularIP/Caps/Stars.lean	BC0B045354F925E0	GroupOptimization.TrimodularIP.Caps.DoubleStar	clm:stars	HELPER	Double star.
+TrimodularIP/Caps/Stars.lean	BC0B045354F925E0	GroupOptimization.TrimodularIP.Caps.Edgeless	clm:stars	HELPER	Empty graph.
+TrimodularIP/Caps/Stars.lean	BC0B045354F925E0	GroupOptimization.TrimodularIP.Caps.PairTrace.hubOfEdge	clm:stars	HELPER	Every edge has a hub endpoint.
+TrimodularIP/Caps/Stars.lean	BC0B045354F925E0	GroupOptimization.TrimodularIP.Caps.PairTrace.starOfUnique	clm:stars	HELPER	Unique hub gives a full star.
+TrimodularIP/Caps/Stars.lean	BC0B045354F925E0	GroupOptimization.TrimodularIP.Caps.PairTrace.starsFour	clm:stars	PARTIAL	First alternative under extra spoke traces even for more than four sites.
+TrimodularIP/Caps/Stars.lean	BC0B045354F925E0	GroupOptimization.TrimodularIP.Caps.PairTrace.starsLarge	clm:stars	PARTIAL	Second alternative for at least five vertices with no isolate.
+TrimodularIP/Caps/ThreeRay.lean	96DF20632EDAD636	GroupOptimization.TrimodularIP.Caps.Through	lem:three	HELPER	Universal row at site.
+TrimodularIP/Caps/ThreeRay.lean	96DF20632EDAD636	GroupOptimization.TrimodularIP.Caps.ThreeCover	lem:three	HELPER	Three free rows covering sites, repetitions allowed.
+TrimodularIP/Caps/ThreeRay.lean	96DF20632EDAD636	GroupOptimization.TrimodularIP.Caps.doubleSites	lem:three	HELPER	Multiplicity-aware double sites.
+TrimodularIP/Caps/ThreeRay.lean	96DF20632EDAD636	GroupOptimization.TrimodularIP.Caps.phi	lem:three	HELPER	Triple objective.
+TrimodularIP/Caps/ThreeRay.lean	96DF20632EDAD636	GroupOptimization.TrimodularIP.Caps.ThreeCover.phiFree	lem:three	HELPER	Objective is free.
+TrimodularIP/Caps/ThreeRay.lean	96DF20632EDAD636	GroupOptimization.TrimodularIP.Caps.unitQuota	lem:three	HELPER	Quota at one lift.
+TrimodularIP/Caps/ThreeRay.lean	96DF20632EDAD636	GroupOptimization.TrimodularIP.Caps.pairDominant	lem:three	HELPER	Pair dual lower bound.
+TrimodularIP/Caps/ThreeRay.lean	96DF20632EDAD636	GroupOptimization.TrimodularIP.Caps.rayLower	lem:three	HELPER	Lower bound at residue-one ray.
+TrimodularIP/Caps/ThreeRay.lean	96DF20632EDAD636	GroupOptimization.TrimodularIP.Caps.heightFour	lem:three	HELPER	Nonnegativity at height four.
+TrimodularIP/Caps/ThreeRay.lean	96DF20632EDAD636	GroupOptimization.TrimodularIP.Caps.noHeightTwo	lem:three	HELPER	Excluding footprint size two modulo three.
+TrimodularIP/Caps/ThreeRay.lean	96DF20632EDAD636	GroupOptimization.TrimodularIP.Caps.phiBound	lem:three	HELPER	Quota lower bound on all indicator fibers without residue-two rays.
+TrimodularIP/Caps/Tie.lean	2ABB51234223A1FE	GroupOptimization.TrimodularIP.Caps.RelativeGeneric	clm:simultaneous	HELPER	Genericity relative to a pinned subspace.
+TrimodularIP/Caps/Tie.lean	2ABB51234223A1FE	GroupOptimization.TrimodularIP.Caps.perturbWithin	clm:simultaneous	HELPER	Perturbation vanishing on pinned subspace.
+TrimodularIP/Caps/Tie.lean	2ABB51234223A1FE	GroupOptimization.TrimodularIP.Caps.refineCost	clm:simultaneous	HELPER	Generic refinement preserving chosen positive values and pinned values.
+TrimodularIP/Caps/Tie.lean	2ABB51234223A1FE	GroupOptimization.TrimodularIP.Caps.refineLifts	clm:simultaneous	HELPER	Relative refinement preserving lift minimization.
+TrimodularIP/Caps/Tie.lean	2ABB51234223A1FE	GroupOptimization.TrimodularIP.Caps.genericLifts	clm:simultaneous	HELPER	Generic free refinement preserving lift minimization.
+TrimodularIP/Caps/Traces.lean	542C82A9B39D0834	GroupOptimization.TrimodularIP.Caps.PairTrace	clm:stars	HELPER	Pair readings and edge through extra column.
+TrimodularIP/Caps/Traces.lean	542C82A9B39D0834	GroupOptimization.TrimodularIP.Caps.SpokeTrace	clm:stars	HELPER	Spoke readings through extra column.
+TrimodularIP/Caps/Traces.lean	542C82A9B39D0834	GroupOptimization.TrimodularIP.Caps.NoIsolate	clm:stars	HELPER	No isolated vertex.
+TrimodularIP/Caps/Traces.lean	542C82A9B39D0834	GroupOptimization.TrimodularIP.Caps.PairTrace.noSingle	clm:stars	HELPER	Forbidden one-edge triangle.
+TrimodularIP/Caps/Traces.lean	542C82A9B39D0834	GroupOptimization.TrimodularIP.Caps.PairTrace.noTwoParts	clm:stars	HELPER	Forbidden four-point edge pattern.
+TrimodularIP/Caps/Traces.lean	542C82A9B39D0834	GroupOptimization.TrimodularIP.Caps.PairTrace.noTriangle	clm:stars	HELPER	Triangle obstruction given a missing row with hit at extra column.

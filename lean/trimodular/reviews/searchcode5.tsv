@@ -1,0 +1,56 @@
+File	SHA	Name	Label	Verdict	Scope
+TrimodularIP/SearchCode/Gap.lean	8C8CCBF8FCD78589	GroupOptimization.TrimodularIP.UnitBox.Chart.gapQ	lem:threshold-test	HELPER	Rational objective minus threshold
+TrimodularIP/SearchCode/Gap.lean	8C8CCBF8FCD78589	GroupOptimization.TrimodularIP.UnitBox.Chart.costQ	lem:threshold-test	HELPER	Weighted activity of integral direction
+TrimodularIP/SearchCode/Gap.lean	8C8CCBF8FCD78589	GroupOptimization.TrimodularIP.UnitBox.Chart.gap_val	lem:threshold-test	HELPER	Gap agrees after real cast
+TrimodularIP/SearchCode/Gap.lean	8C8CCBF8FCD78589	GroupOptimization.TrimodularIP.UnitBox.Chart.cost_val	lem:threshold-test	HELPER	Ignore padded zeros in weighted charge
+TrimodularIP/SearchCode/Gap.lean	8C8CCBF8FCD78589	GroupOptimization.TrimodularIP.UnitBox.Chart.gapCode	lem:threshold-test	HELPER	Compute objective gap
+TrimodularIP/SearchCode/Gap.lean	8C8CCBF8FCD78589	GroupOptimization.TrimodularIP.UnitBox.Chart.costCode	lem:threshold-test	HELPER	Compute cost from matrix and fractions
+TrimodularIP/SearchCode/Gap.lean	8C8CCBF8FCD78589	GroupOptimization.TrimodularIP.UnitBox.Chart.underCode	lem:threshold-test	HELPER	Compute UnderGap test for optional optimizer
+TrimodularIP/SearchCode/Gap.lean	8C8CCBF8FCD78589	GroupOptimization.TrimodularIP.UnitBox.Chart.smallCode	lem:threshold-test	HELPER	Positive charge and gap at most twice charge test
+TrimodularIP/SearchCode/LooseJob.lean	8770803843EBF365	GroupOptimization.TrimodularIP.UnitBox.LooseJob	lem:threshold-test	HELPER	Parameterized chart for loose vertex
+TrimodularIP/SearchCode/LooseJob.lean	8770803843EBF365	GroupOptimization.TrimodularIP.UnitBox.LooseJob.pos	lem:threshold-test	HELPER	Positive row count
+TrimodularIP/SearchCode/LooseJob.lean	8770803843EBF365	GroupOptimization.TrimodularIP.UnitBox.LooseJob.outer	lem:threshold-test	HELPER	Build outer instance with auxiliary data
+TrimodularIP/SearchCode/LooseJob.lean	8770803843EBF365	GroupOptimization.TrimodularIP.UnitBox.LooseJob.Near	lem:threshold-test	HELPER	Rational slack queries admissible for relaxation
+TrimodularIP/SearchCode/LooseJob.lean	8770803843EBF365	GroupOptimization.TrimodularIP.UnitBox.LooseJob.u	lem:threshold-test	HELPER	Underlying point used for correctness
+TrimodularIP/SearchCode/LooseJob.lean	8770803843EBF365	GroupOptimization.TrimodularIP.UnitBox.LooseJob.query	lem:threshold-test	HELPER	Chosen point meets LP conditions
+TrimodularIP/SearchCode/LooseJob.lean	8770803843EBF365	GroupOptimization.TrimodularIP.UnitBox.LooseJob.slack	lem:threshold-test	HELPER	Rational slack identity
+TrimodularIP/SearchCode/LooseJob.lean	8770803843EBF365	GroupOptimization.TrimodularIP.UnitBox.LooseJob.positions	lem:threshold-test	HELPER	Padded chart positions
+TrimodularIP/SearchCode/LooseJob.lean	8770803843EBF365	GroupOptimization.TrimodularIP.UnitBox.LooseJob.positions_val	lem:threshold-test	HELPER	Translate selected query into chart point
+TrimodularIP/SearchCode/LooseJob.lean	8770803843EBF365	GroupOptimization.TrimodularIP.UnitBox.LooseJob.pointInput	lem:threshold-test	HELPER	Augmented outer input
+TrimodularIP/SearchCode/LooseJob.lean	8770803843EBF365	GroupOptimization.TrimodularIP.UnitBox.LooseJob.prepare	lem:threshold-test	HELPER	Compute outer search data
+TrimodularIP/SearchCode/LooseJob.lean	8770803843EBF365	GroupOptimization.TrimodularIP.UnitBox.LooseJob.source	lem:threshold-test	HELPER	Source of loose point queries
+TrimodularIP/SearchCode/LooseJob.lean	8770803843EBF365	GroupOptimization.TrimodularIP.UnitBox.LooseJob.arg	lem:threshold-test	HELPER	Identity machine on source
+TrimodularIP/SearchCode/LooseJob.lean	8770803843EBF365	GroupOptimization.TrimodularIP.UnitBox.LooseJob.location	lem:threshold-test	HELPER	Read encoded positions
+TrimodularIP/SearchCode/LooseJob.lean	8770803843EBF365	GroupOptimization.TrimodularIP.UnitBox.LooseJob.payload	lem:threshold-test	HELPER	Read nearby assignment payload
+TrimodularIP/SearchCode/LooseJob.lean	8770803843EBF365	GroupOptimization.TrimodularIP.UnitBox.LooseJob.Requests	lem:threshold-test	HELPER	Uniform dependent query family
+TrimodularIP/SearchCode/LooseJob.lean	8770803843EBF365	GroupOptimization.TrimodularIP.UnitBox.LooseJob.threshold	lem:threshold-test	PARTIAL	Threshold routine conditional on procedure for all nearby query replies
+TrimodularIP/SearchCode/OddCode.lean	99C2A38B5F07B677	GroupOptimization.TrimodularIP.UnitBox.Chart.scaled	lem:threshold-test	HELPER	Integral charge after clearing denominators
+TrimodularIP/SearchCode/OddCode.lean	99C2A38B5F07B677	GroupOptimization.TrimodularIP.UnitBox.Chart.clear_real	lem:threshold-test	HELPER	Clearance equality
+TrimodularIP/SearchCode/OddCode.lean	99C2A38B5F07B677	GroupOptimization.TrimodularIP.UnitBox.Chart.scaled_val	lem:threshold-test	HELPER	Scale factor for tight price
+TrimodularIP/SearchCode/OddCode.lean	99C2A38B5F07B677	GroupOptimization.TrimodularIP.UnitBox.Chart.scaled_pos	lem:threshold-test	HELPER	Positivity of integer denominator
+TrimodularIP/SearchCode/OddCode.lean	99C2A38B5F07B677	GroupOptimization.TrimodularIP.UnitBox.Chart.bill	lem:threshold-test	HELPER	Adjust scaled prices for fixed rows
+TrimodularIP/SearchCode/OddCode.lean	99C2A38B5F07B677	GroupOptimization.TrimodularIP.UnitBox.Chart.bill_val	lem:threshold-test	HELPER	Agreement with normalized odd prices
+TrimodularIP/SearchCode/OddCode.lean	99C2A38B5F07B677	GroupOptimization.TrimodularIP.UnitBox.Chart.scaledCode	lem:threshold-test	HELPER	Compute scaled objective
+TrimodularIP/SearchCode/OddCode.lean	99C2A38B5F07B677	GroupOptimization.TrimodularIP.UnitBox.Chart.billCode	lem:threshold-test	HELPER	Compute odd price fractions
+TrimodularIP/SearchCode/PadMass.lean	1039BA08D41DEF0D	GroupOptimization.TrimodularIP.UnitBox.Chart.pad_mass	lem:threshold-test	HELPER	Preserve mass assumptions
+TrimodularIP/SearchCode/PadMass.lean	1039BA08D41DEF0D	GroupOptimization.TrimodularIP.UnitBox.Chart.pad_price	lem:threshold-test	HELPER	Preserve cone price
+TrimodularIP/SearchCode/PadMass.lean	1039BA08D41DEF0D	GroupOptimization.TrimodularIP.UnitBox.Chart.pad_box	lem:threshold-test	HELPER	Same slab and unit box feasibility after padding
+TrimodularIP/SearchCode/Positions.lean	5866850CA927B722	GroupOptimization.TrimodularIP.UnitBox.Chart.locate	lem:threshold-test	HELPER	Slack or complement at tight indices
+TrimodularIP/SearchCode/Positions.lean	5866850CA927B722	GroupOptimization.TrimodularIP.UnitBox.Chart.locate_val	lem:threshold-test	HELPER	Computed coordinates agree on chart
+TrimodularIP/SearchCode/Positions.lean	5866850CA927B722	GroupOptimization.TrimodularIP.UnitBox.Chart.locateCode	lem:threshold-test	HELPER	Program for rational positions
+TrimodularIP/SearchCode/Reply.lean	C23E10733D0D86A5	GroupOptimization.TrimodularIP.UnitBox.OuterJob.Tagged	lem:threshold-test	HELPER	Success or separating row
+TrimodularIP/SearchCode/Reply.lean	C23E10733D0D86A5	GroupOptimization.TrimodularIP.UnitBox.OuterJob.yes	lem:threshold-test	HELPER	Canonical positive reply
+TrimodularIP/SearchCode/Reply.lean	C23E10733D0D86A5	GroupOptimization.TrimodularIP.UnitBox.OuterJob.fixTag	lem:threshold-test	HELPER	Normalize successful output
+TrimodularIP/SearchCode/Reply.lean	C23E10733D0D86A5	GroupOptimization.TrimodularIP.UnitBox.OuterJob.unbox	lem:threshold-test	HELPER	Read payload on success
+TrimodularIP/SearchCode/Reply.lean	C23E10733D0D86A5	GroupOptimization.TrimodularIP.UnitBox.OuterJob.tagged	lem:threshold-test	HELPER	Convert accepted reply to tagged logical result
+TrimodularIP/SearchCode/Reply.lean	C23E10733D0D86A5	GroupOptimization.TrimodularIP.UnitBox.OuterJob.correct	lem:threshold-test	HELPER	Tag normalization preserves meaning
+TrimodularIP/SearchCode/Reply.lean	C23E10733D0D86A5	GroupOptimization.TrimodularIP.UnitBox.OuterJob.finishTagged	lem:threshold-test	HELPER	Program returning outer margin replies
+TrimodularIP/SearchCode/Reply.lean	C23E10733D0D86A5	GroupOptimization.TrimodularIP.UnitBox.OuterJob.unboxCode	lem:threshold-test	HELPER	Read successful price result payload
+TrimodularIP/SearchCode/Steps.lean	168A42C73905F216	GroupOptimization.TrimodularIP.UnitBox.Chart.step	lem:threshold-test	HELPER	Rational chart step
+TrimodularIP/SearchCode/Steps.lean	168A42C73905F216	GroupOptimization.TrimodularIP.UnitBox.Chart.step_val	lem:threshold-test	HELPER	Agreement with point in inverse chart
+TrimodularIP/SearchCode/Steps.lean	168A42C73905F216	GroupOptimization.TrimodularIP.UnitBox.Chart.fullStep	lem:threshold-test	HELPER	Unit step
+TrimodularIP/SearchCode/Steps.lean	168A42C73905F216	GroupOptimization.TrimodularIP.UnitBox.Chart.thirdStep	lem:threshold-test	HELPER	One-third step
+TrimodularIP/SearchCode/Steps.lean	168A42C73905F216	GroupOptimization.TrimodularIP.UnitBox.Chart.stepCode	lem:threshold-test	HELPER	Compute arbitrary step
+TrimodularIP/SearchCode/Steps.lean	168A42C73905F216	GroupOptimization.TrimodularIP.UnitBox.Chart.feasibleCode	lem:threshold-test	HELPER	Check all unit box bounds and fixed rows
+TrimodularIP/SearchCode/Steps.lean	168A42C73905F216	GroupOptimization.TrimodularIP.UnitBox.Chart.fullCode	lem:threshold-test	HELPER	Check full step feasibility
+TrimodularIP/SearchCode/Steps.lean	168A42C73905F216	GroupOptimization.TrimodularIP.UnitBox.Chart.thirdCode	lem:threshold-test	HELPER	Generate third-step candidate

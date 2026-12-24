@@ -1,0 +1,31 @@
+File	SHA	Name	Label	Verdict	Scope
+TrimodularIP/Caps/Bound.lean	1DAE41074C057641	GroupOptimization.TrimodularIP.Caps.Complete	clm:capbound	HELPER	Every distinct pair linked.
+TrimodularIP/Caps/Bound.lean	1DAE41074C057641	GroupOptimization.TrimodularIP.Caps.Cap	clm:capbound	HELPER	Linked pairs and no jointly hit triple.
+TrimodularIP/Caps/Bound.lean	1DAE41074C057641	GroupOptimization.TrimodularIP.Caps.Ordinary	clm:capbound	HELPER	Cap without marked triple.
+TrimodularIP/Caps/Bound.lean	1DAE41074C057641	GroupOptimization.TrimodularIP.Caps.Cap.subset	clm:capbound	HELPER	Cap property inherited by subsets.
+TrimodularIP/Caps/Bound.lean	1DAE41074C057641	GroupOptimization.TrimodularIP.Caps.capBound	clm:capbound	PARTIAL	Cap size at most seven under H1 alone.
+TrimodularIP/Caps/Bound.lean	1DAE41074C057641	GroupOptimization.TrimodularIP.Caps.threeDot	clm:capbound	HELPER	Indicator evaluation on a triple.
+TrimodularIP/Caps/Bound.lean	1DAE41074C057641	GroupOptimization.TrimodularIP.Caps.admitsThree	clm:capbound	HELPER	Three nonhits give an admitted direction at half site.
+TrimodularIP/Caps/Bound.lean	1DAE41074C057641	GroupOptimization.TrimodularIP.Caps.pairTight	clm:capbound	HELPER	Pair tight inequality distinguishing two misses.
+TrimodularIP/Caps/Bound.lean	1DAE41074C057641	GroupOptimization.TrimodularIP.Caps.fourSum	clm:capbound	HELPER	Four-coordinate dot product.
+TrimodularIP/Caps/Bound.lean	1DAE41074C057641	GroupOptimization.TrimodularIP.Caps.fourSite	clm:capbound	PARTIAL	Four-site rule with linkage required only at common site, hence applies to all four-site choices under complete linkage.
+TrimodularIP/Caps/Three.lean	7384448C1176CA8A	GroupOptimization.TrimodularIP.Caps.overlapBound	lem:three	HELPER	Uniform integer bound from thinness.
+TrimodularIP/Caps/Three.lean	7384448C1176CA8A	GroupOptimization.TrimodularIP.Caps.phiIntegral	lem:three	HELPER	Integral triple objective.
+TrimodularIP/Caps/Three.lean	7384448C1176CA8A	GroupOptimization.TrimodularIP.Caps.phiHeight	lem:three	HELPER	Ray estimate charging every double site met.
+TrimodularIP/Caps/Three.lean	7384448C1176CA8A	GroupOptimization.TrimodularIP.Caps.phiAdmissible	lem:three	HELPER	Admissible form after triple correction.
+TrimodularIP/Caps/Three.lean	7384448C1176CA8A	GroupOptimization.TrimodularIP.Caps.overlap	lem:three	PARTIAL	Bound on overlap counted with repetition.
+TrimodularIP/Caps/Three.lean	7384448C1176CA8A	GroupOptimization.TrimodularIP.Caps.PrivateSite	lem:three	HELPER	A site private to a chosen occurrence.
+TrimodularIP/Caps/Three.lean	7384448C1176CA8A	GroupOptimization.TrimodularIP.Caps.NoTwoCover	lem:three	HELPER	Two rows cannot cover all sites.
+TrimodularIP/Caps/Three.lean	7384448C1176CA8A	GroupOptimization.TrimodularIP.Caps.noTwoCover	lem:three	HELPER	Duplicate occurrences turn overlap bound into noncoverage.
+TrimodularIP/Caps/Three.lean	7384448C1176CA8A	GroupOptimization.TrimodularIP.Caps.privateSites	lem:three	HELPER	Private site for each member.
+TrimodularIP/Caps/Three.lean	7384448C1176CA8A	GroupOptimization.TrimodularIP.Caps.three	lem:three	MATCH	Bound in terms only of B, repetitions allowed, no two-cover and private sites beyond twice the bound.
+TrimodularIP/Linkage/MarkedCost.lean	5064E2228747656F	GroupOptimization.TrimodularIP.Linkage.Certified	clm:gap	HELPER	Three shapes on every pair of lifts with free cost.
+TrimodularIP/Linkage/MarkedCost.lean	5064E2228747656F	GroupOptimization.TrimodularIP.Linkage.certified_single	clm:gap	HELPER	Single row gives certification.
+TrimodularIP/Linkage/MarkedCost.lean	5064E2228747656F	GroupOptimization.TrimodularIP.Linkage.certified_diff	clm:gap	HELPER	Difference bound gives certification.
+TrimodularIP/Linkage/MarkedCost.lean	5064E2228747656F	GroupOptimization.TrimodularIP.Linkage.certified_sum	clm:gap	HELPER	Triple lower bounds give certification.
+TrimodularIP/Linkage/MarkedCost.lean	5064E2228747656F	GroupOptimization.TrimodularIP.Linkage.markedCost	clm:gap	PARTIAL	Strict improvement on marked triple for certified cost, gap of at least one still separate.
+TrimodularIP/Linkage/MarkedCost.lean	5064E2228747656F	GroupOptimization.TrimodularIP.Linkage.Selected.refined	clm:gap	HELPER	Simultaneously selected family remains selected after perturbation.
+TrimodularIP/Linkage/MarkedCost.lean	5064E2228747656F	GroupOptimization.TrimodularIP.Linkage.selection_witness	clm:gap	HELPER	Generic witness for a marked-size selection sharing a hit.
+TrimodularIP/Linkage/MarkedCost.lean	5064E2228747656F	GroupOptimization.TrimodularIP.Linkage.NoSplit	clm:gap	HELPER	No centered pair-only hit or position triple.
+TrimodularIP/Linkage/MarkedCost.lean	5064E2228747656F	GroupOptimization.TrimodularIP.Linkage.gap_selection	clm:gap	PARTIAL	Both restrictions on every minimizing lift selection, quantitative gap separate.
+TrimodularIP/Linkage/StrictRay.lean	71300917A2AD54BA	GroupOptimization.TrimodularIP.Linkage.strictRay	clm:gap	HELPER	Strict improvement attained on a full-support ray of the triple.

@@ -1,0 +1,76 @@
+File	SHA	Name	Label	Verdict	Scope
+TrimodularIP/RepresentativeCode/Box.lean	B290026479148750	GroupOptimization.TrimodularIP.RepresentativeCode.conform_step	prop:coloring-switch	HELPER	Conformal step preserves symmetric box.
+TrimodularIP/RepresentativeCode/Box.lean	B290026479148750	GroupOptimization.TrimodularIP.RepresentativeCode.box_real	prop:coloring-switch	HELPER	Integer optimizer bounds real competitors.
+TrimodularIP/RepresentativeCode/Box.lean	B290026479148750	GroupOptimization.TrimodularIP.RepresentativeCode.box_feasible	prop:coloring-switch	HELPER	Zero feasible.
+TrimodularIP/RepresentativeCode/Box.lean	B290026479148750	GroupOptimization.TrimodularIP.RepresentativeCode.optimize	prop:coloring-switch	HELPER	Box optimizer.
+TrimodularIP/RepresentativeCode/Box.lean	B290026479148750	GroupOptimization.TrimodularIP.RepresentativeCode.optimize_spec	prop:coloring-switch	HELPER	Optimizer specification.
+TrimodularIP/RepresentativeCode/Box.lean	B290026479148750	GroupOptimization.TrimodularIP.RepresentativeCode.optimizeCode	prop:coloring-switch	HELPER	Timed box optimizer.
+TrimodularIP/RepresentativeCode/Certificate.lean	035EA9225F0A64A3	GroupOptimization.TrimodularIP.RepresentativeCode.Offends	prop:coloring-switch	HELPER	Offending cheap reading.
+TrimodularIP/RepresentativeCode/Certificate.lean	035EA9225F0A64A3	GroupOptimization.TrimodularIP.RepresentativeCode.majorizesTerm	prop:coloring-switch	HELPER	Nonoffending circuit bound.
+TrimodularIP/RepresentativeCode/Certificate.lean	035EA9225F0A64A3	GroupOptimization.TrimodularIP.RepresentativeCode.positive_direction	prop:coloring-switch	HELPER	Nonnegative or zero directions.
+TrimodularIP/RepresentativeCode/Certificate.lean	035EA9225F0A64A3	GroupOptimization.TrimodularIP.RepresentativeCode.price_bound	prop:coloring-switch	HELPER	Price bound with no offense.
+TrimodularIP/RepresentativeCode/Certificate.lean	035EA9225F0A64A3	GroupOptimization.TrimodularIP.RepresentativeCode.no_offense	prop:coloring-switch	HELPER	Real symmetric box bound in absence of an offending direction at either endpoint.
+TrimodularIP/RepresentativeCode/Equations.lean	FC37B29FF6A64F7B	GroupOptimization.TrimodularIP.RepresentativeCode.dual_image	lem:color-exist	HELPER	Unit dual from projection.
+TrimodularIP/RepresentativeCode/Equations.lean	FC37B29FF6A64F7B	GroupOptimization.TrimodularIP.RepresentativeCode.equations	lem:color-exist	HELPER	Equation matrix.
+TrimodularIP/RepresentativeCode/Equations.lean	FC37B29FF6A64F7B	GroupOptimization.TrimodularIP.RepresentativeCode.equationsTU	lem:color-exist	HELPER	TU equations.
+TrimodularIP/RepresentativeCode/Equations.lean	FC37B29FF6A64F7B	GroupOptimization.TrimodularIP.RepresentativeCode.equationsNull	lem:color-exist	HELPER	Equation kernel.
+TrimodularIP/RepresentativeCode/Equations.lean	FC37B29FF6A64F7B	GroupOptimization.TrimodularIP.RepresentativeCode.inverseCode	lem:color-exist	HELPER	Timed inverse.
+TrimodularIP/RepresentativeCode/Equations.lean	FC37B29FF6A64F7B	GroupOptimization.TrimodularIP.RepresentativeCode.integralCode	lem:color-exist	HELPER	Timed integer columns.
+TrimodularIP/RepresentativeCode/Equations.lean	FC37B29FF6A64F7B	GroupOptimization.TrimodularIP.RepresentativeCode.equationsCode	lem:color-exist	HELPER	Timed equations.
+TrimodularIP/RepresentativeCode/Erase.lean	5F67E4491A7A747F	GroupOptimization.TrimodularIP.RepresentativeCode.erased	lem:color-exist	HELPER	Erase rows.
+TrimodularIP/RepresentativeCode/Erase.lean	5F67E4491A7A747F	GroupOptimization.TrimodularIP.RepresentativeCode.erased_eq	lem:color-exist	HELPER	Action of erasure.
+TrimodularIP/RepresentativeCode/Erase.lean	5F67E4491A7A747F	GroupOptimization.TrimodularIP.RepresentativeCode.image_erased	lem:color-exist	HELPER	Projected image.
+TrimodularIP/RepresentativeCode/Erase.lean	5F67E4491A7A747F	GroupOptimization.TrimodularIP.RepresentativeCode.restricted	lem:color-exist	HELPER	Restriction matrix.
+TrimodularIP/RepresentativeCode/Erase.lean	5F67E4491A7A747F	GroupOptimization.TrimodularIP.RepresentativeCode.image_restricted	lem:color-exist	HELPER	Restricted image.
+TrimodularIP/RepresentativeCode/Erase.lean	5F67E4491A7A747F	GroupOptimization.TrimodularIP.RepresentativeCode.describes_kernel	lem:color-exist	HELPER	Rational kernel tests.
+TrimodularIP/RepresentativeCode/Erase.lean	5F67E4491A7A747F	GroupOptimization.TrimodularIP.RepresentativeCode.orthRows	lem:color-exist	HELPER	Orthogonal test matrix.
+TrimodularIP/RepresentativeCode/Erase.lean	5F67E4491A7A747F	GroupOptimization.TrimodularIP.RepresentativeCode.describes_image	lem:color-exist	HELPER	Rational image tests.
+TrimodularIP/RepresentativeCode/Erase.lean	5F67E4491A7A747F	GroupOptimization.TrimodularIP.RepresentativeCode.eraseCode	lem:color-exist	HELPER	Timed erasure.
+TrimodularIP/RepresentativeCode/Erase.lean	5F67E4491A7A747F	GroupOptimization.TrimodularIP.RepresentativeCode.restrictCode	lem:color-exist	HELPER	Timed restriction.
+TrimodularIP/RepresentativeCode/Erase.lean	5F67E4491A7A747F	GroupOptimization.TrimodularIP.RepresentativeCode.orthRowsCode	lem:color-exist	HELPER	Timed orthogonal tests.
+TrimodularIP/RepresentativeCode/Image.lean	B803C7C81DD63B45	GroupOptimization.TrimodularIP.RepresentativeCode.extend	lem:color-exist	HELPER	Cast a rational matrix to reals.
+TrimodularIP/RepresentativeCode/Image.lean	B803C7C81DD63B45	GroupOptimization.TrimodularIP.RepresentativeCode.image	lem:color-exist	HELPER	Real image.
+TrimodularIP/RepresentativeCode/Image.lean	B803C7C81DD63B45	GroupOptimization.TrimodularIP.RepresentativeCode.kernel	lem:color-exist	HELPER	Real kernel.
+TrimodularIP/RepresentativeCode/Image.lean	B803C7C81DD63B45	GroupOptimization.TrimodularIP.RepresentativeCode.image_iff	lem:color-exist	HELPER	Image membership.
+TrimodularIP/RepresentativeCode/Image.lean	B803C7C81DD63B45	GroupOptimization.TrimodularIP.RepresentativeCode.kernel_iff	lem:color-exist	HELPER	Kernel membership.
+TrimodularIP/RepresentativeCode/Image.lean	B803C7C81DD63B45	GroupOptimization.TrimodularIP.RepresentativeCode.extend_mul	lem:color-exist	HELPER	Scalar extension preserves products.
+TrimodularIP/RepresentativeCode/Image.lean	B803C7C81DD63B45	GroupOptimization.TrimodularIP.RepresentativeCode.zero_product	lem:color-exist	HELPER	Projection maps to the kernel.
+TrimodularIP/RepresentativeCode/Image.lean	B803C7C81DD63B45	GroupOptimization.TrimodularIP.RepresentativeCode.image_project	lem:color-exist	HELPER	Projected real image equals real kernel.
+TrimodularIP/RepresentativeCode/Image.lean	B803C7C81DD63B45	GroupOptimization.TrimodularIP.RepresentativeCode.orth_image	lem:color-exist	HELPER	Orthogonal complement of image as transpose kernel.
+TrimodularIP/RepresentativeCode/Image.lean	B803C7C81DD63B45	GroupOptimization.TrimodularIP.RepresentativeCode.project_image	lem:color-exist	HELPER	Delete coordinates by zeroing rows.
+TrimodularIP/RepresentativeCode/Inverse.lean	D9E0E15956269E7B	GroupOptimization.TrimodularIP.RepresentativeCode.pivot	lem:color-exist	HELPER	Greedy pivots.
+TrimodularIP/RepresentativeCode/Inverse.lean	D9E0E15956269E7B	GroupOptimization.TrimodularIP.RepresentativeCode.pivot_inj	lem:color-exist	HELPER	Distinct pivots.
+TrimodularIP/RepresentativeCode/Inverse.lean	D9E0E15956269E7B	GroupOptimization.TrimodularIP.RepresentativeCode.inverseColumns	lem:color-exist	HELPER	Rational inverse.
+TrimodularIP/RepresentativeCode/Inverse.lean	D9E0E15956269E7B	GroupOptimization.TrimodularIP.RepresentativeCode.inverseRows	lem:color-exist	HELPER	Identity on pivots.
+TrimodularIP/RepresentativeCode/Inverse.lean	D9E0E15956269E7B	GroupOptimization.TrimodularIP.RepresentativeCode.inverseProduct	lem:color-exist	HELPER	Reduced factorization.
+TrimodularIP/RepresentativeCode/Inverse.lean	D9E0E15956269E7B	GroupOptimization.TrimodularIP.RepresentativeCode.rebuild	lem:color-exist	HELPER	Image reconstruction.
+TrimodularIP/RepresentativeCode/Inverse.lean	D9E0E15956269E7B	GroupOptimization.TrimodularIP.RepresentativeCode.pivotSeps	lem:color-exist	HELPER	Pivots separate.
+TrimodularIP/RepresentativeCode/Inverse.lean	D9E0E15956269E7B	GroupOptimization.TrimodularIP.RepresentativeCode.inverseMem	lem:color-exist	HELPER	Inverse columns in image.
+TrimodularIP/RepresentativeCode/Inverse.lean	D9E0E15956269E7B	GroupOptimization.TrimodularIP.RepresentativeCode.inverseValue	lem:color-exist	HELPER	Real pivot identity.
+TrimodularIP/RepresentativeCode/Inverse.lean	D9E0E15956269E7B	GroupOptimization.TrimodularIP.RepresentativeCode.pivotBasis	lem:color-exist	HELPER	Pivot basis.
+TrimodularIP/RepresentativeCode/Inverse.lean	D9E0E15956269E7B	GroupOptimization.TrimodularIP.RepresentativeCode.integralColumns	lem:color-exist	HELPER	Integer inverse.
+TrimodularIP/RepresentativeCode/Inverse.lean	D9E0E15956269E7B	GroupOptimization.TrimodularIP.RepresentativeCode.integralTU	lem:color-exist	HELPER	TU inverse.
+TrimodularIP/RepresentativeCode/Inverse.lean	D9E0E15956269E7B	GroupOptimization.TrimodularIP.RepresentativeCode.atPivot	lem:color-exist	HELPER	Pivot identity.
+TrimodularIP/RepresentativeCode/Inverse.lean	D9E0E15956269E7B	GroupOptimization.TrimodularIP.RepresentativeCode.integralEq	lem:color-exist	HELPER	Real identification.
+TrimodularIP/RepresentativeCode/Inverse.lean	D9E0E15956269E7B	GroupOptimization.TrimodularIP.RepresentativeCode.integralQ	lem:color-exist	HELPER	Rational identification.
+TrimodularIP/RepresentativeCode/Inverse.lean	D9E0E15956269E7B	GroupOptimization.TrimodularIP.RepresentativeCode.integralRange	lem:color-exist	HELPER	Integer matrix image.
+TrimodularIP/RepresentativeCode/Section.lean	A614829D16D7D3A7	GroupOptimization.TrimodularIP.RepresentativeCode.selector	prop:rep-from-split	HELPER	Pivot selector.
+TrimodularIP/RepresentativeCode/Section.lean	A614829D16D7D3A7	GroupOptimization.TrimodularIP.RepresentativeCode.selector_apply	prop:rep-from-split	HELPER	Selector action.
+TrimodularIP/RepresentativeCode/Section.lean	A614829D16D7D3A7	GroupOptimization.TrimodularIP.RepresentativeCode.coeff	prop:rep-from-split	HELPER	Gram coefficient matrix.
+TrimodularIP/RepresentativeCode/Section.lean	A614829D16D7D3A7	GroupOptimization.TrimodularIP.RepresentativeCode.coeff_any	prop:rep-from-split	HELPER	Pivot reconstruction.
+TrimodularIP/RepresentativeCode/Section.lean	A614829D16D7D3A7	GroupOptimization.TrimodularIP.RepresentativeCode.raw	prop:rep-from-split	HELPER	Initial lift.
+TrimodularIP/RepresentativeCode/Section.lean	A614829D16D7D3A7	GroupOptimization.TrimodularIP.RepresentativeCode.sectionMatrix	prop:rep-from-split	HELPER	Normalized section.
+TrimodularIP/RepresentativeCode/Section.lean	A614829D16D7D3A7	GroupOptimization.TrimodularIP.RepresentativeCode.section_apply	prop:rep-from-split	HELPER	Section action.
+TrimodularIP/RepresentativeCode/Section.lean	A614829D16D7D3A7	GroupOptimization.TrimodularIP.RepresentativeCode.interior_unit	prop:rep-from-split	HELPER	Internal space unit.
+TrimodularIP/RepresentativeCode/Section.lean	A614829D16D7D3A7	GroupOptimization.TrimodularIP.RepresentativeCode.internalBasis	prop:rep-from-split	HELPER	Internal basis.
+TrimodularIP/RepresentativeCode/Section.lean	A614829D16D7D3A7	GroupOptimization.TrimodularIP.RepresentativeCode.normal_any	prop:rep-from-split	HELPER	Normalization after reconstruction.
+TrimodularIP/RepresentativeCode/Section.lean	A614829D16D7D3A7	GroupOptimization.TrimodularIP.RepresentativeCode.normal	prop:rep-from-split	HELPER	Normalization on projected points.
+TrimodularIP/RepresentativeCode/Section.lean	A614829D16D7D3A7	GroupOptimization.TrimodularIP.RepresentativeCode.exteriorUnit	prop:rep-from-split	HELPER	Projected unit space.
+TrimodularIP/RepresentativeCode/Section.lean	A614829D16D7D3A7	GroupOptimization.TrimodularIP.RepresentativeCode.sectionIntegral	prop:rep-from-split	HELPER	Integral lifts.
+TrimodularIP/RepresentativeCode/Section.lean	A614829D16D7D3A7	GroupOptimization.TrimodularIP.RepresentativeCode.liftMatrix	prop:rep-from-split	HELPER	Integer lift matrix.
+TrimodularIP/RepresentativeCode/Section.lean	A614829D16D7D3A7	GroupOptimization.TrimodularIP.RepresentativeCode.liftReal	prop:rep-from-split	HELPER	Real identification.
+TrimodularIP/RepresentativeCode/Section.lean	A614829D16D7D3A7	GroupOptimization.TrimodularIP.RepresentativeCode.liftQ	prop:rep-from-split	HELPER	Rational identification.
+TrimodularIP/RepresentativeCode/Section.lean	A614829D16D7D3A7	GroupOptimization.TrimodularIP.RepresentativeCode.liftCircuit	prop:rep-from-split	HELPER	Circuit lifts with projection identity.
+TrimodularIP/RepresentativeCode/SectionCode.lean	EE3C0EF4C0925380	GroupOptimization.TrimodularIP.RepresentativeCode.coeffCode	prop:rep-from-split	HELPER	Timed Gram coefficients.
+TrimodularIP/RepresentativeCode/SectionCode.lean	EE3C0EF4C0925380	GroupOptimization.TrimodularIP.RepresentativeCode.sectionCode	prop:rep-from-split	HELPER	Timed section matrix.
+TrimodularIP/RepresentativeCode/SectionCode.lean	EE3C0EF4C0925380	GroupOptimization.TrimodularIP.RepresentativeCode.liftCode	prop:rep-from-split	HELPER	Timed integral lift.

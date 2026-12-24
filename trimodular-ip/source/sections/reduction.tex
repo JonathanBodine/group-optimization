@@ -1,0 +1,317 @@
+\section{Preliminaries and reduction to a unit box}\label{sec:reduction}
+
+This section fixes our notation and external subroutines, records the standard
+properties of TU kernels used throughout the paper, and reduces \eqref{eq:ip}
+in strongly polynomial time to a unit-box integer program with data of
+dimension-polynomial binary length (\cref{prop:unit}).
+
+\subsection{Notation, computation model, and TU-kernel foundations}\label{sub:prelim}
+
+Throughout the paper, vectors in $\R^n$ are columns and linear forms are rows;
+except in the standard formulation \eqref{eq:ip}, we write linear-form
+evaluations without transposes, as $hx$, $Ly$, or $cx$. Inequalities between
+vectors are componentwise. We write $\mathbf{1}$ for the all-ones vector and
+$\mathbf{J}$ (or $\mathbf{J}_r$ for size $r \times r$) for the all-ones matrix
+of conformable dimension, $\mathbf{1}_S$ for the indicator vector of a set $S$,
+$e_i$ for the $i$-th standard basis vector, and $\supp(v) = \{i : v_i \ne 0\}$
+for the support of $v$. For a vector $a$, $|a|$ denotes the vector of
+entrywise absolute values, so $|a|x = \sum_i |a_i| x_i$. Given a matrix $M$,
+$\|M\|_{\max}$ denotes the maximum absolute value of an entry of $M$. When a
+matrix $M$ is partitioned into blocks of rows, we write $M_i$ for its $i$-th
+row and $M_J$ for the submatrix of rows indexed by $J$.
+
+\paragraph{Computation model and external subroutines.}
+We work in the arithmetic model of \cite[Section~2.1 and Appendix~J]{Companion}:
+exact rational arithmetic, register comparisons, and integer division with
+remainder by a positive integer have unit cost, while index operations and
+explicit bit strings are charged at bit cost. For rank, determinants, and
+linear solves, exact Gaussian elimination meets both strongly polynomial and
+polynomial bit-length bounds by clearing denominators and expressing pivoted
+entries as ratios of minors \cite[Section~2.1]{Companion}. We call data
+\emph{short} if their total binary encoding length is bounded by a polynomial
+in the original dimensions $m$ and $n$. On short data, any ordinary
+polynomial-time algorithm (charging bit operations in full) runs in strongly
+polynomial time with respect to the original input.
+
+We invoke three external algorithms as black boxes (in addition to the
+preprocessing reductions of \cite[Lemmas~11.2 and~H.1]{Companion} used in
+\cref{prop:unit}):
+\begin{enumerate}
+\item \emph{Exact rational linear programming}
+  \cite[Theorem~6.6.3]{GLS}: given a rational LP, decide feasibility and
+  boundedness in polynomial binary time. If the optimum is finite, return
+  an optimal solution, choosing a vertex when the feasible region is pointed.
+  We solve dual LPs explicitly whenever dual multipliers are needed.
+\item \emph{Weight reduction} (Frank and Tardos \cite[Theorem~3.3]{FT}):
+  given $w \in \Q^k$ and an integer $N \ge 1$, compute an integral vector
+  $\bar w \in \Z^k$ satisfying
+  \[
+    \|\bar w\|_\infty \le 2^{4k^3} N^{k(k+2)}, \qquad
+    \sign(\bar w d) = \sign(w d)
+    \quad \text{for all } d \in \Z^k \text{ with } \|d\|_1 < N,
+  \]
+  using a number of arithmetic operations polynomial in $k$ and $\log N$, with
+  all intermediate bit lengths polynomial in the input length. Here
+  $\sign(0) = 0$, so equality is preserved as well.
+\item \emph{TU optimization with a congruence constraint}
+  \cite[Corollary~5.4]{Companion}: for $p \in \{2, 3\}$, given an explicit TU
+  matrix $D \in \Z^{r \times n}$, a rational cost row $w \in \Q^{1 \times n}$,
+  finite integral inequality and equality bounds on $Dy$ (such as
+  $0 \le Dy \le \mathbf{1}$ with specified rows fixed to $0$), residue labels
+  $\alpha_j \in \Z/p\Z$, and a target $r_0 \in \Z/p\Z$, solve
+  \begin{equation}\label{eq:tu-label}
+    \min\Bigl\{wy : 0 \le Dy \le \mathbf{1},\ (Dy)_{I_{\mathrm{fix}}} = 0,\
+                y \in \Z^n,\ \sum_{j=1}^n \alpha_j y_j \equiv r_0 \pmod p\Bigr\}
+  \end{equation}
+  (or report infeasibility or unboundedness) in deterministic strongly
+  polynomial time. In our applications all inputs to \eqref{eq:tu-label}
+  are short.
+\end{enumerate}
+
+\paragraph{Elementary properties of TU kernels.}
+A \emph{TU kernel} is a subspace $V = \ker(T) \subseteq \R^N$ for a TU matrix
+$T$. Its coordinates are called \emph{positions}. A circuit of $V$ is
+\emph{positive} if it is nonnegative. We say that a vector $q \in V$
+\emph{sees} a linear form $f$ if $fq \ne 0$. Given a list of linear forms
+$f_1, \dots, f_k$ on $V$, their \emph{appended graph} is the subspace
+$\{(v, f_1 v, \dots, f_k v) : v \in V\} \subseteq \R^{N+k}$.
+
+We summarize the structural properties of TU kernels needed in
+\cref{sec:rep,sec:sites,sec:round}. Most follow directly from standard TU and
+matroid theory~\cite{Oxley,Rockafellar,Schrijver} and
+\cite[Lemma~2.2]{Companion}; \cref{app:tu} records the references and supplies
+proofs for the remaining statements (\cref{app:tu-basics,app:tu-round}).
+
+\statementspace[8]
+\begin{lemma}[TU-kernel toolkit]\label{lem:tu-basics}
+Let $V = \ker(T) \subseteq \R^N$ be a TU kernel.
+\begin{enumerate}[label=\textup{(\alph*)}]
+\item \emph{Bases and circuits.} Parametrizing $V$ by any coordinate basis of
+  $V$ yields a TU matrix $D$ containing the identity rows on that basis. Every
+  circuit of $V$ is, up to sign, a column of the parametrization $D$
+  associated with some coordinate basis of $V$, and therefore has entries in
+  $\{0, 1, -1\}$. For any nonnegative weight vector $x \in \R_{\ge 0}^N$, every
+  linear form that is integral on $V \cap \Z^N$ admits an integral coordinate
+  representation of minimum weighted $\ell_1$-norm supported on linearly
+  independent positions (and the same holds when weak sign constraints
+  matching an existing representation are imposed).
+\item \emph{Restrictions, projections, and sections.} Setting any subset of
+  coordinates to zero, or projecting $V$ onto any subset of coordinates,
+  produces another TU kernel. Fixing a coordinate basis of the kernel of a
+  coordinate projection to zero defines a linear right-inverse
+  (\emph{section}) that maps lattice points to lattice points and circuits to
+  circuits.
+\item \emph{Conformal and positive decompositions.} Every vector $v \in V$ is a
+  nonnegative combination of circuits of $V$ conformal to $v$ (each summand
+  has the same weak sign as $v$ in every coordinate), and if $v \in V \cap \Z^N$
+  the coefficients can be taken to be positive integers. Given $T$ and
+  rational $v \in V$, such a decomposition can be computed in polynomial
+  binary time. In particular, if a set of positions is the support of a
+  nonnegative vector in $V$, then the sublattice of $V \cap \Z^N$ supported on
+  those positions is generated by positive circuits.
+\item \emph{Signed lifts.} Suppose a set $U$ of positions is the support of a
+  nonnegative vector in $V$, and let $q$ be a circuit of the coordinate
+  projection of $V$ away from $U$. Then $q$ lifts to a circuit $q^+$ of $V$
+  with $q^+_U \ge 0$ and to a circuit $q^-$ of $V$ with $q^-_U \le 0$.
+\item \emph{Components, paths, and splitting.} Assume no coordinate vanishes
+  identically on $V$. Choose a column basis $B_T$ of $T$, and form the
+  bipartite graph joining each nonbasis column index $e$ to the indices of
+  basis columns appearing in the fundamental circuit of $e$. The connected
+  components of this graph decompose $V$ as a direct sum of TU kernels. Within
+  a single component, any two positions lie in a common circuit, and any two
+  linear forms that do not vanish identically on the component are both seen
+  by a single circuit. Moreover, if $f$ is any nonzero linear form on a
+  connected TU kernel, then every circuit missing $f$ is the sum of two
+  circuits seeing $f$; hence circuits seeing $f$ generate the component's
+  integral lattice.
+\end{enumerate}
+\end{lemma}
+
+For a subset $S \subseteq \{1, \dots, N\}$ of positions of a TU kernel
+$V \subseteq \R^N$, write $X(S) = \sum_{i \in S} e_i^\top$ for their
+coordinate sum. We record two elementary rounding tools on the nonnegative cone
+$C = V \cap \R_{\ge 0}^N$; their proofs (via transposed TU integrality) are
+given in \cref{app:tu-round}.
+
+\statementspace[6]
+\begin{lemma}[TU mark rounding and exact splitting]\label{lem:tu-round}
+Let $V \subseteq \R^N$ be a TU kernel with nonnegative cone
+$C = V \cap \R_{\ge 0}^N$, and let $S \subseteq \{1, \dots, N\}$.
+\begin{enumerate}[label=\textup{(\alph*)}]
+\item \emph{Domination rounding.} If a linear form $a$ is integral on
+  $V \cap \Z^N$ and satisfies $a \ge \lambda X(S)$ on $C$ for some
+  $0 \le \lambda \le 1$, then there exists $S' \subseteq S$ with
+  $|S'| \ge \lambda |S|$ and $a \ge X(S')$ on $C$.
+\item \emph{Exact $p$-way split.} For $p \in \{2, 3\}$, if $X(S)/p$ is integral
+  on $V \cap \Z^N$, then $S$ partitions into $p$ disjoint sets
+  $S_1 \sqcup \dots \sqcup S_p$ such that
+  $X(S_1) = \dots = X(S_p) = X(S)/p$ as linear forms on $V$. Given a TU
+  equation matrix for $V$, $S$, and $p$, such a partition can be computed in
+  polynomial binary time.
+\end{enumerate}
+\end{lemma}
+
+\subsection{Reduction to short data in a unit box}\label{sub:unit-box}
+
+We now reduce \eqref{eq:ip} to optimizing over an integral unit box whose
+matrix still has maximal minors bounded by $3$.
+
+\statementspace[6]
+\begin{proposition}[Reduction to a short unit box]\label{prop:unit}
+The integer program \eqref{eq:ip} with $A \in \Z^{m \times n}$ having all
+rank-order minors of absolute value at most $3$, $b \in \Z^m$, and $c \in \Q^n$
+can be solved in strongly polynomial time using at most one call to a
+polynomial binary-time algorithm for optimizing an integral linear objective
+over a unit box
+\begin{equation}\label{eq:unit}
+  0 \le a + Qx \le \mathbf{1}, \qquad x \in \Z^d,
+\end{equation}
+where $a \in \Z^{m'}$ and $Q \in \Z^{m' \times d}$ are integral, $Q$ has full
+column rank and $\Delta(Q) \le 3$, specified row values $a_i + Q_i x$ may be
+fixed to $0$, and all data in the single call are short (with $m', d = O(mn)$).
+\end{proposition}
+
+\begin{proof}
+Multiplying $c$ by the product of its denominators makes the objective integral
+in $O(n)$ operations with polynomial bit-length growth
+\cite[Section~2.1]{Companion}. Applying \cite[Lemma~H.1]{Companion} (with
+$\Delta = 3$ and trivial label group) reduces \eqref{eq:ip} in deterministic
+strongly polynomial time to the case where $A$ has full column rank and
+$\Delta(A) \le 3$, lifting every outcome (infeasibility, an optimal solution,
+or a feasible point with an improving direction) back to the original
+variables. If $n = 0$, we check $0 \le b$ directly. Assume henceforth that
+$n \ge 1$, $A$ has full column rank with $\Delta(A) \le 3$, and $c \in \Z^n$.
+
+\paragraph{Step 1: Making the constraint matrix small.}
+Select a row basis $B$ of $A$ and set $p = |\det B| \in \{1, 2, 3\}$. For each
+row $A_i$ of $A$, Cramer's rule expresses every entry of $A_i B^{-1}$ as the
+ratio of a maximal minor of $A$ to $\det B$, so every entry of $pAB^{-1}$ is
+an integer of absolute value at most $3$.
+
+We construct a unimodular change of variables $U \in \mathrm{GL}_n(\Z)$ such
+that $M = AU$ has entries in $\{-3, \dots, 3\}$. If $p = 1$, take $W = I_n$.
+Otherwise $p \in \{2, 3\}$ is prime. Because $\det B = \pm p$, the integral
+matrix $pB^{-1}$ cannot be divisible by $p$ (otherwise $B^{-1}$ would be
+integral and $|\det B| = 1$). On the other hand, $(pB^{-1})B = pI_n \equiv 0
+\pmod p$, while $\operatorname{rank}_{\F_p}(B) = n - 1$ (since $p$ divides
+$\det B$ to the first power). Thus the rows of $pB^{-1}$ modulo $p$ span a
+one-dimensional space over $\F_p$. Fix any row $h$ of $pB^{-1}$ that is
+nonzero modulo $p$. For $u \in \Z^n$, we have $B^{-1}u \in \Z^n$ if and only
+if $pB^{-1}u \equiv 0 \pmod p$, which holds if and only if
+\[
+  B\Z^n = \{u \in \Z^n : hu \equiv 0 \pmod p\}.
+\]
+Permute the rows of $B$ so that $h_1 \not\equiv 0 \pmod p$, and multiply $h$
+by an inverse of $h_1$ modulo $p$ so that $h_1 \equiv 1 \pmod p$ and
+$h_j \in \{0, \dots, p-1\}$ for $j = 2, \dots, n$. Let $W \in \Z^{n \times n}$
+be the matrix with columns $p e_1$ and $e_j - h_j e_1$ for $j = 2, \dots, n$.
+Eliminating coordinates $j \ge 2$ shows that the columns of $W$ form a lattice
+basis of $B\Z^n$, so $U = B^{-1}W$ is integral with $|\det U| = 1$.
+
+Substitute $x = Uq$ and set $M = AU = (AB^{-1})W$ and $w = c^\top U$. Since
+$U$ is unimodular, $M$ has full column rank and the same maximal minor
+magnitudes as $A$. Moreover, every entry of $AB^{-1}$ has magnitude at most
+$3/p$, while each column of $W$ has $\ell_1$-norm at most $p$ (namely $p$ for
+the first column, and $1 + h_j \le p$ for column $j \ge 2$). Hence
+$\|M\|_{\max} \le 3$.
+
+\paragraph{Step 2: Column-space proximity and objective compression.}
+Apply \cite[Lemma~11.2]{Companion} (a column-space proximity theorem in the
+spirit of Cook, Gerards, Schrijver, and Tardos~\cite{CGST}, with $\Delta = 3$
+and trivial group $|G| = 1$) to $\min\{-wq : Mq \le b,\ q \in \Z^n\}$. In deterministic strongly
+polynomial time, this performs the LP preprocessing of
+\cite[Appendix~E.3]{Companion}:
+\begin{itemize}
+\item if the LP relaxation is infeasible, halt and report infeasibility;
+\item if the LP relaxation is unbounded, it records an integral improving
+  direction $d_0 \in \Z^n$ of polynomial bit length ($M d_0 \le 0$ and
+  $w d_0 > 0$; save $d = U d_0$) and replaces $w$ by the zero working
+  objective $w_0 = 0$;
+\item if the LP optimum is finite, it keeps the working objective $w_0 = w$.
+\end{itemize}
+In both feasible cases, \cite[Lemma~11.2 and Appendix~E.5]{Companion} return
+an optimal vertex $v$ for $w_0$, together with explicit rational fractions of
+polynomial bit length for $v$ and $Mv$, such that whenever $Mq \le b$ has an
+integer solution, some integer optimum $z$ for $w_0$ satisfies
+\begin{equation}\label{eq:proximity}
+  \|M(z - v)\|_\infty \le 3n.
+\end{equation}
+
+Set $s = \lfloor v \rfloor$ coordinatewise and translate $q = s + y$. Using
+one integer division with remainder per coordinate and per row on the explicit
+fractions for $v$ and $Mv$, form $M_i(v - s) = (Mv)_i - M_i s$. Because
+$v - s \in [0, 1)^n$ and $\|M\|_{\max} \le 3$, each offset $M_i(v - s)$ has
+magnitude at most $3n$. For each row $i$, define the integral interval
+\[
+  [l_i, u_i] = \bigl[\lceil M_i(v - s) - 3n \rceil,\
+               \min\bigl(\lfloor M_i(v - s) + 3n \rfloor,\ b_i - M_i s\bigr)\bigr].
+\]
+Because $M_i v \le b_i$ and $b_i - M_i s \in \Z$, we have
+$b_i - M_i s \ge \lceil M_i(v - s) \rceil \ge l_i$ and
+$\lfloor M_i(v - s) + 3n \rfloor \ge l_i$ (as $n \ge 1$), so every $[l_i, u_i]$
+is a nonempty integral interval of width $k_i = u_i - l_i \le 6n$ with
+endpoints satisfying $|l_i|, |u_i| \le 6n$. By \eqref{eq:proximity}, these
+short bounds retain an optimal integer solution for $w_0$ whenever
+\eqref{eq:ip} is feasible.
+
+Any two integer points $y, y'$ satisfying $l \le My \le u$ have difference
+$d' = y - y'$ satisfying $\|M d'\|_\infty \le 6n$. Because $W = BU$ is a submatrix of $M$, we have $\|W d'\|_\infty \le 6n$;
+from the definition of $W$, $|d'_j| \le 6n$ for $j \ge 2$ and
+$p|d'_1| \le 6n + 6n(p - 1)(n - 1) \le 6p n^2$, so $|d'_1| \le 6n^2$ and hence
+$\|d'\|_1 \le 6n^2 + 6n(n - 1) < 12n^2$. In the bounded case ($w_0 = w$), apply the
+Frank--Tardos weight reduction \cite[Theorem~3.3]{FT} once to $w$ with cutoff
+$N = 12n^2$ ($\log N = O(\log n)$) to obtain a short integral objective
+$\bar w_0 \in \Z^{1 \times n}$ preserving the sign of $w(y - y')$ for all
+feasible $y, y'$; in the unbounded case set $\bar w_0 = 0$.
+
+\paragraph{Step 3: Binary splitting.}
+Rewrite each interval constraint $l_i \le M_i y \le l_i + k_i$ as unit-box
+constraints. If $k_i = 0$, keep the single row value $M_i y - l_i$ and fix it
+to $0$. If $k_i \ge 1$, introduce $k_i - 1$ private variables
+$t_{i,1}, \dots, t_{i,k_i-1}$ of objective coefficient $0$, and replace row
+$i$ by the $k_i$ row values
+\[
+  t_{i,1},\ \dots,\ t_{i,k_i-1},\quad
+  M_i y - l_i - \sum_{j=1}^{k_i-1} t_{i,j},
+\]
+each constrained to $[0, 1]$. For integral $y$, there exist binary
+$t_{i,1}, \dots, t_{i,k_i-1}$ making all $k_i$ row values binary if and only
+if $M_i y - l_i \in \{0, 1, \dots, k_i\}$.
+
+Let $Q$ be the resulting constraint matrix, with $d = n + \sum_{k_i \ge 1}(k_i - 1)
+= O(mn)$ columns and $m' = O(mn)$ rows. To verify full column rank and
+$\Delta(Q) \le 3$, consider any nonsingular $d \times d$ submatrix $S$ of $Q$.
+For each block $i$ with $k_i \ge 1$, $S$ must select at least $k_i - 1$ rows
+from block $i$, otherwise the $k_i - 1$ private columns of block $i$ would
+have fewer than $k_i - 1$ nonzero rows in $S$.
+\begin{itemize}
+\item If $S$ selects all $k_i$ rows of block $i$, add its first $k_i - 1$ rows
+  to its last row; the last row becomes $(M_i, 0)$, and Laplace expansion
+  along the $k_i - 1$ unit rows removes the private columns of block $i$ with
+  factor $\pm 1$ while leaving row $M_i$.
+\item If $S$ selects exactly $k_i - 1$ rows of block $i$, either they are the
+  $k_i - 1$ unit rows (which expand with factor $\pm 1$ and leave no row of
+  $M$), or (when $k_i \ge 2$) they consist of the last row together with
+  $k_i - 2$ unit rows. In the latter case, the omitted private column has a
+  single nonzero entry ($-1$, in the last row of block $i$), so Laplace
+  expansion first along that column and then along the $k_i - 2$ unit rows
+  removes all $k_i - 1$ private columns and all $k_i - 1$ rows of block $i$
+  with factor $\pm 1$, again leaving no row of $M$.
+\end{itemize}
+Hence $|\det S|$ equals the absolute value of a maximal minor of $M$, so
+$\Delta(Q) \le 3$. Conversely, any row basis of $M$ extends to a row basis of
+$Q$ by taking all rows of each basis block (the single row if $k_i = 0$, or
+all $k_i$ rows if $k_i \ge 1$) and the $k_i - 1$ unit rows of every other
+block, proving full column rank.
+
+All entries of $Q$, the offsets $-l_i$ (of magnitude at most $6n$), and the
+compressed objective $\bar w_0$ are short and can be written in binary by
+repeated division by $2$ in time polynomial in $m$ and $n$. Calling the
+unit-box optimizer once on this short instance either proves infeasibility or
+returns an optimal $(y^*, t^*)$. Setting $x^* = U(s + y^*)$ solves
+\eqref{eq:ip} in the bounded case, and returning $(x^*, d)$ certifies
+unboundedness in the unbounded case (with infeasibility taking precedence if
+no integer point exists). By \cite[Section~2.1, Lemma~11.2, and
+Appendix~E.5]{Companion} and \cite[Theorem~3.3]{FT}, every arithmetic step runs
+in strongly polynomial time with polynomial intermediate bit lengths.
+\end{proof}

@@ -1,0 +1,109 @@
+File	SHA	Name	Label	Verdict	Scope
+TrimodularIP/Compression/Words.lean	0E597EA3C6FD5497	GroupOptimization.TrimodularIP.PriceReduction.bits	prop:unit	HELPER	Word representation by ordered list of Boolean registers.
+TrimodularIP/Compression/Words.lean	0E597EA3C6FD5497	GroupOptimization.TrimodularIP.PriceReduction.bitCode	prop:unit	HELPER	Fixed Boolean output program.
+TrimodularIP/Compression/Words.lean	0E597EA3C6FD5497	GroupOptimization.TrimodularIP.PriceReduction.emptyCode	prop:unit	HELPER	Empty stack in the bit representation.
+TrimodularIP/Compression/Words.lean	0E597EA3C6FD5497	GroupOptimization.TrimodularIP.PriceReduction.consCode	prop:unit	HELPER	Put one bit on top of a stack.
+TrimodularIP/Compression/Words.lean	0E597EA3C6FD5497	GroupOptimization.TrimodularIP.PriceReduction.constantCode	prop:unit	HELPER	Fixed finite word, uniform in the input.
+TrimodularIP/Compression/Words.lean	0E597EA3C6FD5497	GroupOptimization.TrimodularIP.PriceReduction.tailCode	prop:unit	HELPER	Pop including the empty-stack case.
+TrimodularIP/Compression/Words.lean	0E597EA3C6FD5497	GroupOptimization.TrimodularIP.PriceReduction.reverseCode	prop:unit	HELPER	Reverse the partial output for transmission.
+TrimodularIP/Compression/Words.lean	0E597EA3C6FD5497	GroupOptimization.TrimodularIP.PriceReduction.mark	prop:unit	HELPER	Distinct labels for absent, zero and one.
+TrimodularIP/Compression/Words.lean	0E597EA3C6FD5497	GroupOptimization.TrimodularIP.PriceReduction.mark_inj	prop:unit	HELPER	Three head states can be distinguished.
+TrimodularIP/Compression/Words.lean	0E597EA3C6FD5497	GroupOptimization.TrimodularIP.PriceReduction.headCode	prop:unit	HELPER	Machine test for top bit or no bit.
+TrimodularIP/Compression/Table.lean	2E0567F12F0FFB23	GroupOptimization.TrimodularIP.PriceReduction.lookup	prop:unit	HELPER	Compile a fixed finite case analysis from an injective index encoding.
+TrimodularIP/Compression/Table.lean	2E0567F12F0FFB23	GroupOptimization.TrimodularIP.PriceReduction.pcName	prop:unit	HELPER	Distinct program-counter indices, halt included.
+TrimodularIP/Compression/Table.lean	2E0567F12F0FFB23	GroupOptimization.TrimodularIP.PriceReduction.bank	prop:unit	HELPER	Fixed-length array of current stacks.
+TrimodularIP/Compression/Table.lean	2E0567F12F0FFB23	GroupOptimization.TrimodularIP.PriceReduction.view	prop:unit	HELPER	Encode live state only. History-free oracle restriction is needed for dropping the transcript.
+TrimodularIP/Compression/Table.lean	2E0567F12F0FFB23	GroupOptimization.TrimodularIP.PriceReduction.pc_inj	prop:unit	HELPER	Program counters distinguish running and halted states.
+TrimodularIP/Compression/Table.lean	2E0567F12F0FFB23	GroupOptimization.TrimodularIP.PriceReduction.tableStacks	prop:unit	HELPER	Construct the fixed stack bank by a uniform program.
+TrimodularIP/Compression/Table.lean	2E0567F12F0FFB23	GroupOptimization.TrimodularIP.PriceReduction.stackAt	prop:unit	HELPER	Extract a specified machine stack.
+TrimodularIP/Compression/Table.lean	2E0567F12F0FFB23	GroupOptimization.TrimodularIP.PriceReduction.replaceStack	prop:unit	HELPER	Change exactly one entry.
+TrimodularIP/Compression/Table.lean	2E0567F12F0FFB23	GroupOptimization.TrimodularIP.PriceReduction.initialCode	prop:unit	HELPER	Construct initial live state from encoded word.
+TrimodularIP/Compression/Instruction.lean	05D653630F70019C	GroupOptimization.TrimodularIP.PriceReduction.Instruction	prop:unit	HELPER	Fixed bounded alphabets for state and stack indices.
+TrimodularIP/Compression/Instruction.lean	05D653630F70019C	GroupOptimization.TrimodularIP.PriceReduction.act	prop:unit	HELPER	Single instruction updates stacks, output or program counter and appends the transmitted packet on a query.
+TrimodularIP/Compression/Instruction.lean	05D653630F70019C	GroupOptimization.TrimodularIP.PriceReduction.execute	prop:unit	HELPER	Dispatch on scanned head, preserving already halted state.
+TrimodularIP/Compression/Instruction.lean	05D653630F70019C	GroupOptimization.TrimodularIP.PriceReduction.advance	prop:unit	HELPER	One step using the actual program counter.
+TrimodularIP/Compression/Instruction.lean	05D653630F70019C	GroupOptimization.TrimodularIP.PriceReduction.advance_tick	prop:unit	HELPER	Successful bit tick consumes positive cost and agrees with the simplified transition under a stateless service.
+TrimodularIP/Compression/Instruction.lean	05D653630F70019C	GroupOptimization.TrimodularIP.PriceReduction.instructionCode	prop:unit	HELPER	Compiled instruction on the live view given a uniform reply routine.
+TrimodularIP/Compression/Instruction.lean	05D653630F70019C	GroupOptimization.TrimodularIP.PriceReduction.advanceCode	prop:unit	HELPER	Compiled full transition selected by control and scan.
+TrimodularIP/Compression/Orbit.lean	B7FFCC9870E2EA19	GroupOptimization.TrimodularIP.PriceReduction.orbit	prop:unit	HELPER	Natural-number iteration from an arbitrary state.
+TrimodularIP/Compression/Orbit.lean	B7FFCC9870E2EA19	GroupOptimization.TrimodularIP.PriceReduction.tick_first	prop:unit	HELPER	First transition can be taken before the remaining iterations.
+TrimodularIP/Compression/Orbit.lean	B7FFCC9870E2EA19	GroupOptimization.TrimodularIP.PriceReduction.padded	prop:unit	HELPER	Terminal run of cost at most t reaches the same terminal state after t iterations.
+TrimodularIP/Compression/Orbit.lean	B7FFCC9870E2EA19	GroupOptimization.TrimodularIP.PriceReduction.Fits	prop:unit	HELPER	Simultaneous length bound on buffer and each stack.
+TrimodularIP/Compression/Orbit.lean	B7FFCC9870E2EA19	GroupOptimization.TrimodularIP.PriceReduction.update_bound	prop:unit	HELPER	Updating by a word of length at most b+1 preserves the enlarged bound.
+TrimodularIP/Compression/Orbit.lean	B7FFCC9870E2EA19	GroupOptimization.TrimodularIP.PriceReduction.fits_step	prop:unit	HELPER	One-step length growth using replies of at most two bits and a positive baseline.
+TrimodularIP/Compression/Orbit.lean	B7FFCC9870E2EA19	GroupOptimization.TrimodularIP.PriceReduction.fits_start	prop:unit	HELPER	Storage at round j bounded by input length plus one plus j.
+TrimodularIP/Compression/Storage.lean	ADA365888E556761	GroupOptimization.TrimodularIP.PriceReduction.footprint	prop:unit	HELPER	Word budget for the fixed counter, stack bank and buffer.
+TrimodularIP/Compression/Storage.lean	ADA365888E556761	GroupOptimization.TrimodularIP.PriceReduction.words_bits	prop:unit	HELPER	Word bound for a list of at most b bits.
+TrimodularIP/Compression/Storage.lean	ADA365888E556761	GroupOptimization.TrimodularIP.PriceReduction.bounded	prop:unit	HELPER	Complete live view fits the proposed word budget.
+TrimodularIP/Compression/Storage.lean	ADA365888E556761	GroupOptimization.TrimodularIP.PriceReduction.width_zero	prop:unit	HELPER	No rational registers in the view.
+TrimodularIP/Compression/Simulation.lean	68BBE44EF39C9D16	GroupOptimization.TrimodularIP.PriceReduction.live	prop:unit	HELPER	Encoded state of a bit computation at a given tick.
+TrimodularIP/Compression/Simulation.lean	68BBE44EF39C9D16	GroupOptimization.TrimodularIP.PriceReduction.stored	prop:unit	HELPER	Uniform storage bound under polynomial count and input length, with short stateless replies.
+TrimodularIP/Compression/Simulation.lean	68BBE44EF39C9D16	GroupOptimization.TrimodularIP.PriceReduction.Service	prop:unit	HELPER	Computable reply routine required for every supplied encoded packet in each lifted environment.
+TrimodularIP/Compression/Simulation.lean	68BBE44EF39C9D16	GroupOptimization.TrimodularIP.PriceReduction.simulate	prop:unit	HELPER	Arithmetic program simulation of a fixed bit computation with explicit clock, short service and final answer contract.
+TrimodularIP/Compression/Wire.lean	5900CA9E35988BCC	GroupOptimization.TrimodularIP.PriceReduction.serialize	prop:unit	HELPER	Wire encoding for the LP library round action, including final answer.
+TrimodularIP/Compression/Wire.lean	5900CA9E35988BCC	GroupOptimization.TrimodularIP.PriceReduction.input_encoding	prop:unit	HELPER	Dispatch serialization agrees with the word-dialogue input and carry layout.
+TrimodularIP/Compression/Wire.lean	5900CA9E35988BCC	GroupOptimization.TrimodularIP.PriceReduction.procedure	prop:unit	HELPER	LP driver for the actual kernels packaged as a word dialogue.
+TrimodularIP/Compression/Wire.lean	5900CA9E35988BCC	GroupOptimization.TrimodularIP.PriceReduction.machine	prop:unit	HELPER	Fixed bit machine compiled from this dialogue.
+TrimodularIP/Compression/Wire.lean	5900CA9E35988BCC	GroupOptimization.TrimodularIP.PriceReduction.input	prop:unit	HELPER	Dimension and cutoff data encoded for the sign driver.
+TrimodularIP/Compression/Digit.lean	7721C67EDA6FEF35	GroupOptimization.TrimodularIP.PriceReduction.halfCode	prop:unit	HELPER	Integer halving on an index register.
+TrimodularIP/Compression/Digit.lean	7721C67EDA6FEF35	GroupOptimization.TrimodularIP.PriceReduction.lowCode	prop:unit	HELPER	Extract parity of an index.
+TrimodularIP/Compression/Digit.lean	7721C67EDA6FEF35	GroupOptimization.TrimodularIP.PriceReduction.next_digit	prop:unit	HELPER	Leading digit and remainder for positive naturals, excluding zero.
+TrimodularIP/Compression/Digit.lean	7721C67EDA6FEF35	GroupOptimization.TrimodularIP.PriceReduction.digitStep	prop:unit	HELPER	Append least significant bit and halve with halted zero state preserved.
+TrimodularIP/Compression/Digit.lean	7721C67EDA6FEF35	GroupOptimization.TrimodularIP.PriceReduction.digitState	prop:unit	HELPER	Start with empty output and iterate this transition.
+TrimodularIP/Compression/Digit.lean	7721C67EDA6FEF35	GroupOptimization.TrimodularIP.PriceReduction.digits	prop:unit	HELPER	At every stage the concatenated suffix recovers the bits and the remaining index is at most truncated m−t.
+TrimodularIP/Compression/Digit.lean	7721C67EDA6FEF35	GroupOptimization.TrimodularIP.PriceReduction.digit_done	prop:unit	HELPER	At m iterations all bits have been written, including the empty zero word.
+TrimodularIP/Compression/Input.lean	EBB5ADB58A939542	GroupOptimization.TrimodularIP.PriceReduction.digitView	prop:unit	HELPER	Encode remaining index and existing output prefix.
+TrimodularIP/Compression/Input.lean	EBB5ADB58A939542	GroupOptimization.TrimodularIP.PriceReduction.digitCode	prop:unit	HELPER	Single bit emission in costed arithmetic.
+TrimodularIP/Compression/Input.lean	EBB5ADB58A939542	GroupOptimization.TrimodularIP.PriceReduction.digitStored	prop:unit	HELPER	Uniform word and width budget for binary serialization of small indices.
+TrimodularIP/Compression/Input.lean	EBB5ADB58A939542	GroupOptimization.TrimodularIP.PriceReduction.binaryCode	prop:unit	HELPER	Write Nat.bits from an index with its ordinary size charged.
+TrimodularIP/Compression/Input.lean	EBB5ADB58A939542	GroupOptimization.TrimodularIP.PriceReduction.onesFrame	prop:unit	HELPER	Framed unary block doubles in length then terminates with zero.
+TrimodularIP/Compression/Input.lean	EBB5ADB58A939542	GroupOptimization.TrimodularIP.PriceReduction.onesCode	prop:unit	HELPER	Physical all-ones unary input from its index.
+TrimodularIP/Compression/Input.lean	EBB5ADB58A939542	GroupOptimization.TrimodularIP.PriceReduction.inputCode	prop:unit	HELPER	Encode dimension and cutoff as required by the LP sign driver.
+TrimodularIP/Compression/Reader.lean	E94DC61EB2A5C739	GroupOptimization.TrimodularIP.PriceReduction.Reader	prop:unit	HELPER	Cursor, signed scale, phase and target row for sequential decoding.
+TrimodularIP/Compression/Reader.lean	E94DC61EB2A5C739	GroupOptimization.TrimodularIP.PriceReduction.initial	prop:unit	HELPER	Start at coordinate zero with no field in progress.
+TrimodularIP/Compression/Reader.lean	E94DC61EB2A5C739	GroupOptimization.TrimodularIP.PriceReduction.charge	prop:unit	HELPER	Add a signed amount only at the current position, ignoring out-of-range offsets.
+TrimodularIP/Compression/Reader.lean	E94DC61EB2A5C739	GroupOptimization.TrimodularIP.PriceReduction.consume	prop:unit	HELPER	Sign handling, framed-bit control, positional doubling and advancement.
+TrimodularIP/Compression/Reader.lean	E94DC61EB2A5C739	GroupOptimization.TrimodularIP.PriceReduction.read	prop:unit	HELPER	Total decoding of arbitrary packets including incomplete final fields.
+TrimodularIP/Compression/Reader.lean	E94DC61EB2A5C739	GroupOptimization.TrimodularIP.PriceReduction.magnitude	prop:unit	HELPER	Canonical magnitude advances one coordinate and adds its scaled value.
+TrimodularIP/Compression/Reader.lean	E94DC61EB2A5C739	GroupOptimization.TrimodularIP.PriceReduction.signed	prop:unit	HELPER	Sign flag followed by natural magnitude code.
+TrimodularIP/Compression/Reader.lean	E94DC61EB2A5C739	GroupOptimization.TrimodularIP.PriceReduction.read_signed	prop:unit	HELPER	Signed field decodes including zero and negative integers.
+TrimodularIP/Compression/Parse.lean	0FD3BF97F06B6CC9	GroupOptimization.TrimodularIP.PriceReduction.done	prop:unit	HELPER	Apply a complete signed row to an existing target at arbitrary offset.
+TrimodularIP/Compression/Parse.lean	0FD3BF97F06B6CC9	GroupOptimization.TrimodularIP.PriceReduction.done_succ	prop:unit	HELPER	Consume first coordinate and shift the cursor before processing the tail.
+TrimodularIP/Compression/Parse.lean	0FD3BF97F06B6CC9	GroupOptimization.TrimodularIP.PriceReduction.earlier	prop:unit	HELPER	Previously written coordinates survive later packets.
+TrimodularIP/Compression/Parse.lean	0FD3BF97F06B6CC9	GroupOptimization.TrimodularIP.PriceReduction.applied	prop:unit	HELPER	Each in-range field is added at its intended offset.
+TrimodularIP/Compression/Parse.lean	0FD3BF97F06B6CC9	GroupOptimization.TrimodularIP.PriceReduction.read_recovers	prop:unit	HELPER	Exact left inverse for the library signed-row encoder in every dimension.
+TrimodularIP/Compression/Growth.lean	F15C6363B54419C0	GroupOptimization.TrimodularIP.PriceReduction.ShortReader	prop:unit	HELPER	Polynomial cursor and binary lengths for signed scale and accumulated coefficients.
+TrimodularIP/Compression/Growth.lean	F15C6363B54419C0	GroupOptimization.TrimodularIP.PriceReduction.small_consume	prop:unit	HELPER	Increment all reader bounds after one arbitrary bit.
+TrimodularIP/Compression/Growth.lean	F15C6363B54419C0	GroupOptimization.TrimodularIP.PriceReduction.small_read	prop:unit	HELPER	Whole packet satisfies the reader bounds at its length.
+TrimodularIP/Compression/Growth.lean	F15C6363B54419C0	GroupOptimization.TrimodularIP.PriceReduction.snapshot	prop:unit	HELPER	Register layout for the complete parser state.
+TrimodularIP/Compression/Growth.lean	F15C6363B54419C0	GroupOptimization.TrimodularIP.PriceReduction.snapshot_bounds	prop:unit	HELPER	Explicit word and rational width limits for a short reader.
+TrimodularIP/Compression/Allowance.lean	964C447AD53F0872	GroupOptimization.TrimodularIP.PriceReduction.rounds	prop:unit	HELPER	Upper bound for dialogue rounds from dimension and search precision.
+TrimodularIP/Compression/Allowance.lean	964C447AD53F0872	GroupOptimization.TrimodularIP.PriceReduction.allowance	prop:unit	HELPER	Machine budget includes all packet transfers independently of the cost width.
+TrimodularIP/Compression/Allowance.lean	964C447AD53F0872	GroupOptimization.TrimodularIP.PriceReduction.evalCode	prop:unit	HELPER	Evaluate a fixed natural polynomial from an index in strongly polynomial code.
+TrimodularIP/Compression/Allowance.lean	964C447AD53F0872	GroupOptimization.TrimodularIP.PriceReduction.allowanceCode	prop:unit	HELPER	Budget computed from dimension and cutoff only.
+TrimodularIP/Compression/Allowance.lean	964C447AD53F0872	GroupOptimization.TrimodularIP.PriceReduction.radixTime	prop:unit	HELPER	Polynomial bound on total signed-digit exponent when dimension and cutoff have polynomial value.
+TrimodularIP/Compression/Decode.lean	D822F929C76FE71F	GroupOptimization.TrimodularIP.PriceReduction.stamp	prop:unit	HELPER	Stored parser state after the first j bits.
+TrimodularIP/Compression/Decode.lean	D822F929C76FE71F	GroupOptimization.TrimodularIP.PriceReduction.readStorage	prop:unit	HELPER	Polynomial storage over every prefix given bounds on dimension and word length.
+TrimodularIP/Compression/Decode.lean	D822F929C76FE71F	GroupOptimization.TrimodularIP.PriceReduction.readCode	prop:unit	HELPER	Executable decoder from bits and dimension, including malformed words.
+TrimodularIP/Compression/ReaderCode.lean	98B80F875795C492	GroupOptimization.TrimodularIP.PriceReduction.storeZero	prop:unit	HELPER	Strongly polynomial initialization for the decoder.
+TrimodularIP/Compression/ReaderCode.lean	98B80F875795C492	GroupOptimization.TrimodularIP.PriceReduction.chargeCode	prop:unit	HELPER	Add scale at cursor to the output vector.
+TrimodularIP/Compression/ReaderCode.lean	98B80F875795C492	GroupOptimization.TrimodularIP.PriceReduction.consumeCode	prop:unit	HELPER	Single-bit update on all reader states.
+TrimodularIP/Compression/Service.lean	1BA3686EFC43182A	GroupOptimization.TrimodularIP.PriceReduction.comparison	prop:unit	HELPER	Exact rational evaluation of integer scalar product.
+TrimodularIP/Compression/Service.lean	1BA3686EFC43182A	GroupOptimization.TrimodularIP.PriceReduction.ask	prop:unit	HELPER	Map a decoded query to one of three sign replies including equality.
+TrimodularIP/Compression/Service.lean	1BA3686EFC43182A	GroupOptimization.TrimodularIP.PriceReduction.askSize	prop:unit	HELPER	Constant length bound even on malformed packets.
+TrimodularIP/Compression/Service.lean	1BA3686EFC43182A	GroupOptimization.TrimodularIP.PriceReduction.compare_value	prop:unit	HELPER	Integer scalar product transported to rational registers.
+TrimodularIP/Compression/Service.lean	1BA3686EFC43182A	GroupOptimization.TrimodularIP.PriceReduction.real_value	prop:unit	HELPER	Integer scalar product transported to real specification.
+TrimodularIP/Compression/Service.lean	1BA3686EFC43182A	GroupOptimization.TrimodularIP.PriceReduction.signOf	prop:unit	HELPER	Three-way sign on real lifts.
+TrimodularIP/Compression/Service.lean	1BA3686EFC43182A	GroupOptimization.TrimodularIP.PriceReduction.ask_wire	prop:unit	HELPER	The implemented oracle matches every signed row, including ties.
+TrimodularIP/Compression/Service.lean	1BA3686EFC43182A	GroupOptimization.TrimodularIP.PriceReduction.service	prop:unit	HELPER	Strongly polynomial implementation from the original price vector register.
+TrimodularIP/Compression/Dialogue.lean	00CC1AE16AEF6BE6	GroupOptimization.TrimodularIP.PriceReduction.rounded	prop:unit	HELPER	Concrete integer rounding under exact nonnegative queries.
+TrimodularIP/Compression/Dialogue.lean	00CC1AE16AEF6BE6	GroupOptimization.TrimodularIP.PriceReduction.completes	prop:unit	HELPER	Timed transcript yields the encoded rounded vector for positive dimension and cutoff.
+TrimodularIP/Compression/Dialogue.lean	00CC1AE16AEF6BE6	GroupOptimization.TrimodularIP.PriceReduction.rounded_spec	prop:unit	HELPER	Simultaneous component bound and sign preservation through the cutoff.
+TrimodularIP/Compression/Dialogue.lean	00CC1AE16AEF6BE6	GroupOptimization.TrimodularIP.PriceReduction.roundCode	prop:unit	HELPER	Strongly polynomial rounding from vector and positive index, no additional oracle.
+TrimodularIP/Compression/Timed.lean	D9B3D3B8A8C13EFC	GroupOptimization.TrimodularIP.compressedWidth	prop:unit	HELPER	Single exponent bounds the total output exponent with cutoff 12 n squared.
+TrimodularIP/Compression/Timed.lean	D9B3D3B8A8C13EFC	GroupOptimization.TrimodularIP.CompressionRequest	prop:unit	HELPER	Positive-dimensional price family of arbitrary magnitude.
+TrimodularIP/Compression/Timed.lean	D9B3D3B8A8C13EFC	GroupOptimization.TrimodularIP.CompressionRequest.source	prop:unit	HELPER	Both seed units and signed prices.
+TrimodularIP/Compression/Timed.lean	D9B3D3B8A8C13EFC	GroupOptimization.TrimodularIP.CompressionRequest.sourceWords	prop:unit	HELPER	Polynomial word count independent of input bit width.
+TrimodularIP/Compression/Timed.lean	D9B3D3B8A8C13EFC	GroupOptimization.TrimodularIP.CompressionRequest.positive_cutoff	prop:unit	HELPER	Positivity for each allowed dimension.
+TrimodularIP/Compression/Timed.lean	D9B3D3B8A8C13EFC	GroupOptimization.TrimodularIP.timedCompression	prop:unit	HELPER	Uniform strongly polynomial sign compression with output exponent independent of input width.
+TrimodularIP/UnitReduction.lean	308165E2DBFA3965	GroupOptimization.TrimodularIP.trimodular_of_unitBox	thm:main	PARTIAL	All reduction stages including compression composed conditional on the timed unit-box solver.

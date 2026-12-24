@@ -1,0 +1,3 @@
+File	SHA	Name	Label	Verdict	Scope
+TrimodularChallenges/Finite.lean	098E38A705218957	GroupOptimization.TrimodularIP.LocalFiniteObstruction	lem:finite	MATCH	An absolute natural bound precedes all site systems, under just H1 and H2. Each selected site is hit, no distinct pair shares a hit set, and every distinct triple fails to lie together in a unit cover. There is no global minimality or fixed ambient dimension.
+TrimodularIP/Linkage/FiniteContract.lean	F931F6A655496386	GroupOptimization.TrimodularIP.localFiniteObstruction	lem:finite	MATCH	Reuses the single Ramsey bound from the finite obstruction theorem. Both the singleton and pair hit conditions and the triple unit-cover condition are transported by exact equivalences on the same site subset.

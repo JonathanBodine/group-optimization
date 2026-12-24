@@ -1,0 +1,50 @@
+File	SHA	Name	Label	Verdict	Scope
+TrimodularIP/SupportCode/Code.lean	71D59BE1C2476E3C	GroupOptimization.TrimodularIP.UnitBox.SupportCode.keepCode	lem:bit	HELPER	Compute masked matrix
+TrimodularIP/SupportCode/Code.lean	71D59BE1C2476E3C	GroupOptimization.TrimodularIP.UnitBox.SupportCode.targetCode	lem:bit	HELPER	Compute integral target in rationals
+TrimodularIP/SupportCode/Code.lean	71D59BE1C2476E3C	GroupOptimization.TrimodularIP.UnitBox.SupportCode.runCode	lem:bit	HELPER	Uniform bounded-support test LP
+TrimodularIP/SupportCode/Code.lean	71D59BE1C2476E3C	GroupOptimization.TrimodularIP.UnitBox.SupportCode.trimCode	lem:bit	HELPER	One greedy support deletion
+TrimodularIP/SupportCode/Code.lean	71D59BE1C2476E3C	GroupOptimization.TrimodularIP.UnitBox.SupportCode.chosenCode	lem:bit	HELPER	Uniform scan of row mask
+TrimodularIP/SupportCode/Dual.lean	84EFA137C859F10C	GroupOptimization.TrimodularIP.UnitBox.SupportCode.combine	lem:bit	HELPER	Difference of paired multipliers restricted to mask
+TrimodularIP/SupportCode/Dual.lean	84EFA137C859F10C	GroupOptimization.TrimodularIP.UnitBox.SupportCode.combine_support	lem:bit	HELPER	Vanishing outside selected rows
+TrimodularIP/SupportCode/Dual.lean	84EFA137C859F10C	GroupOptimization.TrimodularIP.UnitBox.SupportCode.combine_eval	lem:bit	HELPER	Evaluate masked linear functional
+TrimodularIP/SupportCode/Dual.lean	84EFA137C859F10C	GroupOptimization.TrimodularIP.UnitBox.SupportCode.combine_cost	lem:bit	HELPER	Bound absolute weighted cost by dual objective
+TrimodularIP/SupportCode/Dual.lean	84EFA137C859F10C	GroupOptimization.TrimodularIP.UnitBox.SupportCode.dual_row	lem:bit	HELPER	A feasible dual vector gives an admissible row
+TrimodularIP/SupportCode/Masked.lean	CC8E54C31B4131FD	GroupOptimization.TrimodularIP.UnitBox.SupportCode.Agrees	lem:bit	HELPER	Equality on column space
+TrimodularIP/SupportCode/Masked.lean	CC8E54C31B4131FD	GroupOptimization.TrimodularIP.UnitBox.SupportCode.Admits	lem:bit	HELPER	Costed row supported in mask
+TrimodularIP/SupportCode/Masked.lean	CC8E54C31B4131FD	GroupOptimization.TrimodularIP.UnitBox.SupportCode.keep	lem:bit	HELPER	Mask unselected rows by zero
+TrimodularIP/SupportCode/Masked.lean	CC8E54C31B4131FD	GroupOptimization.TrimodularIP.UnitBox.SupportCode.system	lem:bit	HELPER	Both signs of masked rows
+TrimodularIP/SupportCode/Masked.lean	CC8E54C31B4131FD	GroupOptimization.TrimodularIP.UnitBox.SupportCode.target	lem:bit	HELPER	Original linear functional on coefficient variables
+TrimodularIP/SupportCode/Masked.lean	CC8E54C31B4131FD	GroupOptimization.TrimodularIP.UnitBox.SupportCode.bounds	lem:bit	HELPER	Paired radii
+TrimodularIP/SupportCode/Masked.lean	CC8E54C31B4131FD	GroupOptimization.TrimodularIP.UnitBox.SupportCode.run	lem:bit	HELPER	LP with two signs of each retained bound
+TrimodularIP/SupportCode/Masked.lean	CC8E54C31B4131FD	GroupOptimization.TrimodularIP.UnitBox.SupportCode.target_eq	lem:bit	HELPER	Target evaluation commutes with real lift
+TrimodularIP/SupportCode/Masked.lean	CC8E54C31B4131FD	GroupOptimization.TrimodularIP.UnitBox.SupportCode.keep_apply	lem:bit	HELPER	Coordinatewise action of retained rows
+TrimodularIP/SupportCode/Masked.lean	CC8E54C31B4131FD	GroupOptimization.TrimodularIP.UnitBox.SupportCode.keep_dot	lem:bit	HELPER	Evaluation unchanged for supported row
+TrimodularIP/SupportCode/Masked.lean	CC8E54C31B4131FD	GroupOptimization.TrimodularIP.UnitBox.SupportCode.system_apply	lem:bit	HELPER	Action of doubled signed matrix
+TrimodularIP/SupportCode/Masked.lean	CC8E54C31B4131FD	GroupOptimization.TrimodularIP.UnitBox.SupportCode.box_iff	lem:bit	HELPER	Equivalence to symmetric masked box
+TrimodularIP/SupportCode/Masked.lean	CC8E54C31B4131FD	GroupOptimization.TrimodularIP.UnitBox.SupportCode.bounds_nonneg	lem:bit	HELPER	Nonnegative doubled bound
+TrimodularIP/SupportCode/Masked.lean	CC8E54C31B4131FD	GroupOptimization.TrimodularIP.UnitBox.SupportCode.run_valid	lem:bit	HELPER	Solver certificate including unbounded masks
+TrimodularIP/SupportCode/Minimal.lean	46119C886F9AD46E	GroupOptimization.TrimodularIP.UnitBox.SupportCode.trim	lem:bit	HELPER	Single deletion when affordable
+TrimodularIP/SupportCode/Minimal.lean	46119C886F9AD46E	GroupOptimization.TrimodularIP.UnitBox.SupportCode.scan	lem:bit	HELPER	Scan through indices
+TrimodularIP/SupportCode/Minimal.lean	46119C886F9AD46E	GroupOptimization.TrimodularIP.UnitBox.SupportCode.scan_step	lem:bit	HELPER	One-step recurrence
+TrimodularIP/SupportCode/Minimal.lean	46119C886F9AD46E	GroupOptimization.TrimodularIP.UnitBox.SupportCode.scan_spec	lem:bit	HELPER	Affordability and irredundancy on processed rows
+TrimodularIP/SupportCode/Minimal.lean	46119C886F9AD46E	GroupOptimization.TrimodularIP.UnitBox.SupportCode.chosen	lem:bit	HELPER	Full mask scan at unrestricted optimum
+TrimodularIP/SupportCode/Minimal.lean	46119C886F9AD46E	GroupOptimization.TrimodularIP.UnitBox.SupportCode.minimal	lem:bit	HELPER	Inclusion-minimal optimum support
+TrimodularIP/SupportCode/Rows.lean	C4FBF5DB80440696	GroupOptimization.TrimodularIP.UnitBox.SupportCode.clamp	lem:bit	HELPER	Nonnegative replacement outside valid coordinates
+TrimodularIP/SupportCode/Rows.lean	C4FBF5DB80440696	GroupOptimization.TrimodularIP.UnitBox.SupportCode.clampCode	lem:bit	HELPER	Compute clamp
+TrimodularIP/SupportCode/Rows.lean	C4FBF5DB80440696	GroupOptimization.TrimodularIP.UnitBox.SupportCode.chosenAllCode	lem:bit	HELPER	Choose support including empty dimensions
+TrimodularIP/SupportCode/Rows.lean	C4FBF5DB80440696	GroupOptimization.TrimodularIP.UnitBox.closeRowsCode	lem:bit	PARTIAL	Timed close-row set from a supplied congruent bounded-cost representative and padded chart
+TrimodularIP/SupportCode/Test.lean	EF0364C65BDF0343	GroupOptimization.TrimodularIP.UnitBox.SupportCode.Accept	lem:bit	HELPER	Optimal tag and value test
+TrimodularIP/SupportCode/Test.lean	EF0364C65BDF0343	GroupOptimization.TrimodularIP.UnitBox.SupportCode.Admits.mono	lem:bit	HELPER	Enlarging support preserves admissibility
+TrimodularIP/SupportCode/Test.lean	EF0364C65BDF0343	GroupOptimization.TrimodularIP.UnitBox.SupportCode.Admits.bounded	lem:bit	HELPER	Row gives primal bound
+TrimodularIP/SupportCode/Test.lean	EF0364C65BDF0343	GroupOptimization.TrimodularIP.UnitBox.SupportCode.Admits.ray	lem:bit	HELPER	No improving ray if admissible
+TrimodularIP/SupportCode/Test.lean	EF0364C65BDF0343	GroupOptimization.TrimodularIP.UnitBox.SupportCode.accepts_iff	lem:bit	HELPER	LP test iff affordable support
+TrimodularIP/SupportCode/Test.lean	EF0364C65BDF0343	GroupOptimization.TrimodularIP.UnitBox.SupportCode.optimum	lem:bit	HELPER	Value at full mask
+TrimodularIP/SupportCode/Test.lean	EF0364C65BDF0343	GroupOptimization.TrimodularIP.UnitBox.SupportCode.initial	lem:bit	HELPER	Unrestricted minimum weighted row cost
+TrimodularIP/SupportCode/Tight.lean	E0FDABEAE5D23982	GroupOptimization.TrimodularIP.UnitBox.SupportCode.pad	lem:bit	HELPER	Zero-pad tight row
+TrimodularIP/SupportCode/Tight.lean	E0FDABEAE5D23982	GroupOptimization.TrimodularIP.UnitBox.SupportCode.pad_at	lem:bit	HELPER	Recover value on tight positions
+TrimodularIP/SupportCode/Tight.lean	E0FDABEAE5D23982	GroupOptimization.TrimodularIP.UnitBox.SupportCode.padded_eval	lem:bit	HELPER	Restrict coefficient vector against padded matrix
+TrimodularIP/SupportCode/Tight.lean	E0FDABEAE5D23982	GroupOptimization.TrimodularIP.UnitBox.SupportCode.pad_eval	lem:bit	HELPER	Evaluation of padded row
+TrimodularIP/SupportCode/Tight.lean	E0FDABEAE5D23982	GroupOptimization.TrimodularIP.UnitBox.SupportCode.pad_cost	lem:bit	HELPER	Cost unchanged by zero padding
+TrimodularIP/SupportCode/Tight.lean	E0FDABEAE5D23982	GroupOptimization.TrimodularIP.UnitBox.SupportCode.restrict_cost	lem:bit	HELPER	Restriction cannot increase cost
+TrimodularIP/SupportCode/Tight.lean	E0FDABEAE5D23982	GroupOptimization.TrimodularIP.UnitBox.SupportCode.pad_support	lem:bit	HELPER	Padded support stays in selected coordinates
+TrimodularIP/SupportCode/Transfer.lean	D3EB8C3816AF8EE3	GroupOptimization.TrimodularIP.UnitBox.SupportCode.selected_close	lem:bit	HELPER	Convert minimal support to independent close rows with chart congruence

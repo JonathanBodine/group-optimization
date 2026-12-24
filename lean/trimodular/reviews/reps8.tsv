@@ -1,0 +1,89 @@
+File	SHA	Name	Label	Verdict	Scope
+TrimodularIP/Linkage/Aligned.lean	BCEF1858DD9D3A2D	GroupOptimization.TrimodularIP.Linkage.triple.swap	lem:masks	HELPER	Permute first two summands.
+TrimodularIP/Linkage/Aligned.lean	BCEF1858DD9D3A2D	GroupOptimization.TrimodularIP.Linkage.triple.last	lem:masks	HELPER	Permute last two summands.
+TrimodularIP/Linkage/Aligned.lean	BCEF1858DD9D3A2D	GroupOptimization.TrimodularIP.Linkage.Pair.strong	lem:masks	HELPER	Shared hit with distinct companion hits is strong.
+TrimodularIP/Linkage/Aligned.lean	BCEF1858DD9D3A2D	GroupOptimization.TrimodularIP.Linkage.Aligned	lem:masks	HELPER	Forbidden combination of shared and companion hits.
+TrimodularIP/Linkage/Aligned.lean	BCEF1858DD9D3A2D	GroupOptimization.TrimodularIP.Linkage.Aligned.swap	lem:masks	HELPER	Symmetry of alignment.
+TrimodularIP/Linkage/Aligned.lean	BCEF1858DD9D3A2D	GroupOptimization.TrimodularIP.Linkage.lift_value	lem:masks	HELPER	Two centered values on a lift.
+TrimodularIP/Linkage/Aligned.lean	BCEF1858DD9D3A2D	GroupOptimization.TrimodularIP.Linkage.hits_two	lem:masks	HELPER	At most one miss for positive lifts.
+TrimodularIP/Linkage/Aligned.lean	BCEF1858DD9D3A2D	GroupOptimization.TrimodularIP.Linkage.Aligned.transfer	lem:masks	HELPER	Shared hitting mask under alignment.
+TrimodularIP/Linkage/Aligned.lean	BCEF1858DD9D3A2D	GroupOptimization.TrimodularIP.Linkage.Aligned.one	lem:masks	HELPER	Triple value exactly one.
+TrimodularIP/Linkage/Continuation.lean	88152E74158804DC	GroupOptimization.TrimodularIP.Linkage.Generic.neg	clm:gap	HELPER	Genericity invariant under sign.
+TrimodularIP/Linkage/Continuation.lean	88152E74158804DC	GroupOptimization.TrimodularIP.Linkage.perturb_sub	clm:gap	HELPER	Reverse perturbation identity.
+TrimodularIP/Linkage/Continuation.lean	88152E74158804DC	GroupOptimization.TrimodularIP.Linkage.perturb_add	clm:gap	HELPER	Split perturbation identity.
+TrimodularIP/Linkage/Continuation.lean	88152E74158804DC	GroupOptimization.TrimodularIP.Linkage.Active	clm:gap	HELPER	Generic strict gap parameters.
+TrimodularIP/Linkage/Continuation.lean	88152E74158804DC	GroupOptimization.TrimodularIP.Linkage.earlier	clm:gap	HELPER	Strict gap persists at a smaller generic parameter.
+TrimodularIP/Linkage/Continuation.lean	88152E74158804DC	GroupOptimization.TrimodularIP.Linkage.active_nonempty	clm:gap	HELPER	A generic strict gap persists at sufficiently large scale.
+TrimodularIP/Linkage/Continuation.lean	88152E74158804DC	GroupOptimization.TrimodularIP.Linkage.Selected.under	clm:gap	HELPER	Improvement of a selection yields strict gap.
+TrimodularIP/Linkage/Continuation.lean	88152E74158804DC	GroupOptimization.TrimodularIP.Linkage.combine_free	clm:gap	HELPER	Nonnegative perturbation preserves freeness.
+TrimodularIP/Linkage/Continuation.lean	88152E74158804DC	GroupOptimization.TrimodularIP.Linkage.continuation	clm:gap	HELPER	Continuation of strict gap under a uniform improvement step for the limiting form.
+TrimodularIP/Linkage/Corner.lean	CF046A4BC7EEC47C	GroupOptimization.TrimodularIP.Linkage.Corner	lem:masks	HELPER	Fiber corner by support.
+TrimodularIP/Linkage/Corner.lean	CF046A4BC7EEC47C	GroupOptimization.TrimodularIP.Linkage.Optimal.corner	lem:masks	HELPER	Generic optimum is a corner.
+TrimodularIP/Linkage/Corner.lean	CF046A4BC7EEC47C	GroupOptimization.TrimodularIP.Linkage.Best.optimal	lem:masks	HELPER	Best lift minimizes on unit fiber.
+TrimodularIP/Linkage/Corner.lean	CF046A4BC7EEC47C	GroupOptimization.TrimodularIP.Linkage.Best.pair	lem:masks	HELPER	Pair optimality from no two-site ray.
+TrimodularIP/Linkage/Corner.lean	CF046A4BC7EEC47C	GroupOptimization.TrimodularIP.Linkage.Pair	lem:masks	HELPER	Pair selection with minimizing lifts and vertex sum.
+TrimodularIP/Linkage/Corner.lean	CF046A4BC7EEC47C	GroupOptimization.TrimodularIP.Linkage.Pair.swap	lem:masks	HELPER	Symmetry of pair selection.
+TrimodularIP/Linkage/Corner.lean	CF046A4BC7EEC47C	GroupOptimization.TrimodularIP.Linkage.choosePair	lem:masks	HELPER	Extension of prescribed minimizing lift to a pair.
+TrimodularIP/Linkage/Dominant.lean	FDCE9F7914150DE6	GroupOptimization.TrimodularIP.Linkage.Admissible	clm:freevalue	HELPER	Triple-free subsets of universally hit sites.
+TrimodularIP/Linkage/Dominant.lean	FDCE9F7914150DE6	GroupOptimization.TrimodularIP.Linkage.score_bit	clm:freevalue	HELPER	Score at indicator.
+TrimodularIP/Linkage/Dominant.lean	FDCE9F7914150DE6	GroupOptimization.TrimodularIP.Linkage.dominant	clm:freevalue	HELPER	Attainment with a dominant set.
+TrimodularIP/Linkage/Dominant.lean	FDCE9F7914150DE6	GroupOptimization.TrimodularIP.Linkage.Dominant.admissible	clm:freevalue	HELPER	Dominant set is admissible.
+TrimodularIP/Linkage/Dominant.lean	FDCE9F7914150DE6	GroupOptimization.TrimodularIP.Linkage.Admissible.noMulti	clm:freevalue	HELPER	Admissible set supports no multisite ray under H2.
+TrimodularIP/Linkage/Dominant.lean	FDCE9F7914150DE6	GroupOptimization.TrimodularIP.Linkage.Admissible.dominant	clm:freevalue	HELPER	Every admissible set gives a lower bound.
+TrimodularIP/Linkage/Dominant.lean	FDCE9F7914150DE6	GroupOptimization.TrimodularIP.Linkage.freeValue	clm:freevalue	MATCH	For every nonnegative site vector, attained minimum equals attained maximum over triple-free subsets of the universally hit sites.
+TrimodularIP/Linkage/Drop.lean	8403F88F2E95FDB2	GroupOptimization.TrimodularIP.Linkage.triple	lem:masks	HELPER	Triple sum of centered rows.
+TrimodularIP/Linkage/Drop.lean	8403F88F2E95FDB2	GroupOptimization.TrimodularIP.Linkage.Strong	lem:masks	HELPER	Free and universal on one site.
+TrimodularIP/Linkage/Drop.lean	8403F88F2E95FDB2	GroupOptimization.TrimodularIP.Linkage.Down	lem:masks	HELPER	Tangent decrease in site kernel.
+TrimodularIP/Linkage/Drop.lean	8403F88F2E95FDB2	GroupOptimization.TrimodularIP.Linkage.down_of_not_strong	lem:masks	HELPER	Decrease from a nonstrong hit.
+TrimodularIP/Linkage/Drop.lean	8403F88F2E95FDB2	GroupOptimization.TrimodularIP.Linkage.Down.at_turn	lem:masks	HELPER	Extreme direction realizing decrease.
+TrimodularIP/Linkage/Drop.lean	8403F88F2E95FDB2	GroupOptimization.TrimodularIP.Linkage.below_add	lem:masks	HELPER	Support inclusion into sum.
+TrimodularIP/Linkage/Drop.lean	8403F88F2E95FDB2	GroupOptimization.TrimodularIP.Linkage.Down.up	lem:masks	HELPER	Monotonicity of decrease with support.
+TrimodularIP/Linkage/Drop.lean	8403F88F2E95FDB2	GroupOptimization.TrimodularIP.Linkage.Best.corner	lem:masks	HELPER	Minimizing lift is a corner.
+TrimodularIP/Linkage/Drop.lean	8403F88F2E95FDB2	GroupOptimization.TrimodularIP.Linkage.Turn.rise	lem:masks	HELPER	Forced changes on a decreasing direction of a hit.
+TrimodularIP/Linkage/Masks.lean	0822615262082E39	GroupOptimization.TrimodularIP.Linkage.Obstruction	lem:masks	HELPER	Prescribed pair obstruction with no single-row certificate and no two-site ray.
+TrimodularIP/Linkage/Masks.lean	0822615262082E39	GroupOptimization.TrimodularIP.Linkage.Obstruction.weak	lem:masks	HELPER	Weakness on any positive site.
+TrimodularIP/Linkage/Masks.lean	0822615262082E39	GroupOptimization.TrimodularIP.Linkage.WeakAt.decrease	lem:masks	HELPER	Extreme direction decreasing a specified hit inside minimizing face.
+TrimodularIP/Linkage/Masks.lean	0822615262082E39	GroupOptimization.TrimodularIP.Linkage.masks	lem:masks	MATCH	Common mask, value one and extreme decreases at both lifts for every positive pair, with Pair encoding the optimal corner supplied by a common generic selection and summands permutable.
+TrimodularIP/Linkage/Masks.lean	0822615262082E39	GroupOptimization.TrimodularIP.Linkage.masks_min	lem:masks	PARTIAL	Unit minimum exactly one for any positive site in a distinct positive pair.
+TrimodularIP/Linkage/Refine.lean	5EE9D8B97683C77F	GroupOptimization.TrimodularIP.Linkage.Best	lem:masks	HELPER	Minimizing lift.
+TrimodularIP/Linkage/Refine.lean	5EE9D8B97683C77F	GroupOptimization.TrimodularIP.Linkage.Best.mem	lem:masks	HELPER	Best lift lies in unit fiber.
+TrimodularIP/Linkage/Refine.lean	5EE9D8B97683C77F	GroupOptimization.TrimodularIP.Linkage.best_exists	lem:masks	HELPER	Minimizing lift exists for free form.
+TrimodularIP/Linkage/Refine.lean	5EE9D8B97683C77F	GroupOptimization.TrimodularIP.Linkage.Generic.change	lem:masks	HELPER	Genericity under perturbation.
+TrimodularIP/Linkage/Refine.lean	5EE9D8B97683C77F	GroupOptimization.TrimodularIP.Linkage.small_refine	lem:masks	HELPER	Preservation of minimizing lifts.
+TrimodularIP/Linkage/Refine.lean	5EE9D8B97683C77F	GroupOptimization.TrimodularIP.Linkage.exposeLift	lem:masks	HELPER	Generic exposure of prescribed lift.
+TrimodularIP/Linkage/Refine.lean	5EE9D8B97683C77F	GroupOptimization.TrimodularIP.Linkage.refineLift	lem:masks	HELPER	Refinement keeping a chosen minimizing lift.
+TrimodularIP/Linkage/Score.lean	FC2DF1DA0FFFF847	GroupOptimization.TrimodularIP.Linkage.score	clm:freevalue	HELPER	Subset score including total correction.
+TrimodularIP/Linkage/Score.lean	FC2DF1DA0FFFF847	GroupOptimization.TrimodularIP.Linkage.Dominant	clm:freevalue	HELPER	Dominating inequality on entire position cone.
+TrimodularIP/Linkage/Score.lean	FC2DF1DA0FFFF847	GroupOptimization.TrimodularIP.Linkage.score_over	clm:freevalue	HELPER	Evaluate score in a fiber.
+TrimodularIP/Linkage/Score.lean	FC2DF1DA0FFFF847	GroupOptimization.TrimodularIP.Linkage.sum_over	clm:freevalue	HELPER	Lift combination reads prescribed values.
+TrimodularIP/Linkage/Score.lean	FC2DF1DA0FFFF847	GroupOptimization.TrimodularIP.Linkage.over_exists	clm:freevalue	HELPER	Existence over nonnegative data.
+TrimodularIP/Linkage/Score.lean	FC2DF1DA0FFFF847	GroupOptimization.TrimodularIP.Linkage.SiteBasis.split	clm:freevalue	HELPER	Split into nonnegative basis prices and subset score.
+TrimodularIP/Linkage/Turn.lean	AFBC391142D678B6	GroupOptimization.TrimodularIP.Linkage.Turn	lem:masks	HELPER	Extreme direction in the site kernel.
+TrimodularIP/Linkage/Turn.lean	AFBC391142D678B6	GroupOptimization.TrimodularIP.Linkage.Corner.turn	lem:masks	HELPER	Extreme descent at a corner.
+TrimodularIP/Linkage/Turn.lean	AFBC391142D678B6	GroupOptimization.TrimodularIP.Linkage.Moves.flat	lem:masks	HELPER	Preservation of zero cost by conforming motion.
+TrimodularIP/Linkage/Turn.lean	AFBC391142D678B6	GroupOptimization.TrimodularIP.Linkage.Turn.incident	lem:masks	HELPER	Incidence at a contained lift.
+TrimodularIP/Linkage/Turn.lean	AFBC391142D678B6	GroupOptimization.TrimodularIP.Linkage.Turn.joint	lem:masks	HELPER	Joint columns with a contained lift.
+TrimodularIP/Linkage/Turn.lean	AFBC391142D678B6	GroupOptimization.TrimodularIP.Linkage.Turn.not_opposite	lem:masks	HELPER	Opposite changes impossible at two shared hits.
+TrimodularIP/Linkage/Turn.lean	AFBC391142D678B6	GroupOptimization.TrimodularIP.Linkage.Turn.ternary	lem:masks	HELPER	Ternary centered values on incident direction.
+TrimodularIP/Linkage/Under.lean	474BC1EAF88C2387	GroupOptimization.TrimodularIP.Linkage.Under	clm:gap	HELPER	Strict gap measured against all lift sums.
+TrimodularIP/Linkage/Under.lean	474BC1EAF88C2387	GroupOptimization.TrimodularIP.Linkage.Under.change	clm:gap	HELPER	Gap persists under small perturbation.
+TrimodularIP/Linkage/Under.lean	474BC1EAF88C2387	GroupOptimization.TrimodularIP.Linkage.Under.scale	clm:gap	HELPER	Positive rescaling.
+TrimodularIP/Linkage/Under.lean	474BC1EAF88C2387	GroupOptimization.TrimodularIP.Linkage.Under.improves	clm:gap	HELPER	Gap excludes optimal lift sum.
+TrimodularIP/Linkage/Under.lean	474BC1EAF88C2387	GroupOptimization.TrimodularIP.Linkage.Selected.cheaper	clm:gap	HELPER	Selection cheaper than every lift family.
+TrimodularIP/Linkage/Weak.lean	8691540AE344C860	GroupOptimization.TrimodularIP.Linkage.WeakAt	lem:masks	HELPER	No strong summand.
+TrimodularIP/Linkage/Weak.lean	8691540AE344C860	GroupOptimization.TrimodularIP.Linkage.Agree	lem:masks	HELPER	All selected pairs aligned.
+TrimodularIP/Linkage/Weak.lean	8691540AE344C860	GroupOptimization.TrimodularIP.Linkage.WeakAt.agree	lem:masks	HELPER	Weakness implies agreement.
+TrimodularIP/Linkage/Weak.lean	8691540AE344C860	GroupOptimization.TrimodularIP.Linkage.Agree.swap	lem:masks	HELPER	Agreement symmetric.
+TrimodularIP/Linkage/Weak.lean	8691540AE344C860	GroupOptimization.TrimodularIP.Linkage.missing_best	lem:masks	HELPER	A lift missing a summand minimizes.
+TrimodularIP/Linkage/Weak.lean	8691540AE344C860	GroupOptimization.TrimodularIP.Linkage.Agree.strong	lem:masks	HELPER	Strong hits propagate under agreement.
+TrimodularIP/Linkage/Weak.lean	8691540AE344C860	GroupOptimization.TrimodularIP.Linkage.single	lem:masks	HELPER	Two strong hits give a single certificate.
+TrimodularIP/Linkage/Weak.lean	8691540AE344C860	GroupOptimization.TrimodularIP.Linkage.no_single	lem:masks	HELPER	Weakness on an obstructed pair.
+TrimodularIP/Linkage/Weak.lean	8691540AE344C860	GroupOptimization.TrimodularIP.Linkage.WeakAt.propagate	lem:masks	HELPER	Weakness extends to every positive site.
+TrimodularIP/Linkage/Slope.lean	F8C98EAFCD640314	GroupOptimization.TrimodularIP.Linkage.PairCost	clm:gap	HELPER	Three permitted cost shapes with prescribed pair readings.
+TrimodularIP/Linkage/Slope.lean	F8C98EAFCD640314	GroupOptimization.TrimodularIP.Linkage.diff_value	clm:gap	HELPER	Difference certifier forces hit and miss.
+TrimodularIP/Linkage/Slope.lean	F8C98EAFCD640314	GroupOptimization.TrimodularIP.Linkage.apart	clm:gap	HELPER	Bound when hit not shared.
+TrimodularIP/Linkage/Slope.lean	F8C98EAFCD640314	GroupOptimization.TrimodularIP.Linkage.PairCost.shared	clm:gap	HELPER	A cost of any of the three types implies a shared hit.
+TrimodularIP/Linkage/Slope.lean	F8C98EAFCD640314	GroupOptimization.TrimodularIP.Linkage.Witness.interval	clm:gap	HELPER	Two-sided change bound from pair readings on witness.
+TrimodularIP/Linkage/Slope.lean	F8C98EAFCD640314	GroupOptimization.TrimodularIP.Linkage.Witness.slope	clm:gap	HELPER	Certified cost rises by at least one on witness.
+TrimodularIP/Linkage/Slope.lean	F8C98EAFCD640314	GroupOptimization.TrimodularIP.Linkage.Selected.tests	clm:gap	HELPER	Three-site generic selection yields deletion tests under no two-site ray.
+TrimodularIP/Linkage/Slope.lean	F8C98EAFCD640314	GroupOptimization.TrimodularIP.Linkage.Selected.witness	clm:gap	HELPER	Gap witness for a selected pair with a cost of the three types.

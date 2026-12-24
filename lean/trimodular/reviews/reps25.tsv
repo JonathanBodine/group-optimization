@@ -1,0 +1,74 @@
+File	SHA	Name	Label	Verdict	Scope
+TrimodularIP/RepresentativeCode/Input.lean	2AB360697E5B7479	GroupOptimization.TrimodularIP.RepresentativeCode.SwitchInput	prop:coloring-switch	HELPER	Rational encoding data consistent with a switching job.
+TrimodularIP/RepresentativeCode/Input.lean	2AB360697E5B7479	GroupOptimization.TrimodularIP.RepresentativeCode.SwitchInput.input	prop:coloring-switch	HELPER	Raw machine input with no switching witnesses.
+TrimodularIP/RepresentativeCode/Input.lean	2AB360697E5B7479	GroupOptimization.TrimodularIP.RepresentativeCode.SwitchInput.point	prop:coloring-switch	HELPER	Original rational point.
+TrimodularIP/RepresentativeCode/Input.lean	2AB360697E5B7479	GroupOptimization.TrimodularIP.RepresentativeCode.SwitchInput.omitted	prop:coloring-switch	HELPER	Complement of allowed support.
+TrimodularIP/RepresentativeCode/Input.lean	2AB360697E5B7479	GroupOptimization.TrimodularIP.RepresentativeCode.SwitchInput.Returns	prop:coloring-switch	HELPER	Required valid coloring, bounded recoloring count, and real price guarantee.
+TrimodularIP/RepresentativeCode/Input.lean	2AB360697E5B7479	GroupOptimization.TrimodularIP.RepresentativeCode.SwitchInput.returns	prop:coloring-switch	HELPER	Undo clearing of the box.
+TrimodularIP/RepresentativeCode/Input.lean	2AB360697E5B7479	GroupOptimization.TrimodularIP.RepresentativeCode.availableInput	prop:coloring-switch	HELPER	Extract the available registers.
+TrimodularIP/RepresentativeCode/Input.lean	2AB360697E5B7479	GroupOptimization.TrimodularIP.RepresentativeCode.switchSP	prop:coloring-switch	HELPER	Construct and return a valid corrected coloring.
+TrimodularIP/RepresentativeCode/Input.lean	2AB360697E5B7479	GroupOptimization.TrimodularIP.RepresentativeCode.switchAct	prop:coloring-switch	HELPER	Literal-free integer action.
+TrimodularIP/RepresentativeCode/Input.lean	2AB360697E5B7479	GroupOptimization.TrimodularIP.RepresentativeCode.timedSwitch	prop:coloring-switch	PARTIAL	Full algorithm in part (b) with rationally encoded data and a chosen target color, no character or reference coloring supplied.
+TrimodularIP/RepresentativeCode/Loop.lean	3CB9A019CC16DA39	GroupOptimization.TrimodularIP.RepresentativeCode.encodingWords	prop:coloring-switch	HELPER	State word count.
+TrimodularIP/RepresentativeCode/Loop.lean	3CB9A019CC16DA39	GroupOptimization.TrimodularIP.RepresentativeCode.encodingWidth	prop:coloring-switch	HELPER	State register width.
+TrimodularIP/RepresentativeCode/Loop.lean	3CB9A019CC16DA39	GroupOptimization.TrimodularIP.RepresentativeCode.loopCode	prop:coloring-switch	HELPER	Timed switching loop.
+TrimodularIP/RepresentativeCode/Loop.lean	3CB9A019CC16DA39	GroupOptimization.TrimodularIP.RepresentativeCode.recolor	prop:coloring-switch	HELPER	Return a valid coloring and its chosen form with the box bound and bounded recoloring count.
+TrimodularIP/RepresentativeCode/State.lean	7DC61ED5BD5C0D17	GroupOptimization.TrimodularIP.RepresentativeCode.snoc	prop:coloring-switch	HELPER	Append one recoloring.
+TrimodularIP/RepresentativeCode/State.lean	7DC61ED5BD5C0D17	GroupOptimization.TrimodularIP.RepresentativeCode.Job.Rows	prop:coloring-switch	HELPER	Padded square list.
+TrimodularIP/RepresentativeCode/State.lean	7DC61ED5BD5C0D17	GroupOptimization.TrimodularIP.RepresentativeCode.Job.span	prop:coloring-switch	HELPER	Span of projections.
+TrimodularIP/RepresentativeCode/State.lean	7DC61ED5BD5C0D17	GroupOptimization.TrimodularIP.RepresentativeCode.Job.rank	prop:coloring-switch	HELPER	Rank of recorded list.
+TrimodularIP/RepresentativeCode/State.lean	7DC61ED5BD5C0D17	GroupOptimization.TrimodularIP.RepresentativeCode.Job.State	prop:coloring-switch	HELPER	Validity, padding, growth, correction and recoloring invariant.
+TrimodularIP/RepresentativeCode/State.lean	7DC61ED5BD5C0D17	GroupOptimization.TrimodularIP.RepresentativeCode.Job.initial	prop:coloring-switch	HELPER	Initial state with a valid coloring.
+TrimodularIP/RepresentativeCode/State.lean	7DC61ED5BD5C0D17	GroupOptimization.TrimodularIP.RepresentativeCode.Job.State.rank_bound	prop:coloring-switch	HELPER	Rank bounded by working dimension.
+TrimodularIP/RepresentativeCode/State.lean	7DC61ED5BD5C0D17	GroupOptimization.TrimodularIP.RepresentativeCode.Job.State.outside	prop:coloring-switch	HELPER	New violation outside the span.
+TrimodularIP/RepresentativeCode/State.lean	7DC61ED5BD5C0D17	GroupOptimization.TrimodularIP.RepresentativeCode.Job.State.finish	prop:coloring-switch	HELPER	Termination at ambient dimension.
+TrimodularIP/RepresentativeCode/State.lean	7DC61ED5BD5C0D17	GroupOptimization.TrimodularIP.RepresentativeCode.Job.State.added	prop:coloring-switch	HELPER	Replacement at current position.
+TrimodularIP/RepresentativeCode/State.lean	7DC61ED5BD5C0D17	GroupOptimization.TrimodularIP.RepresentativeCode.Job.State.self	prop:coloring-switch	HELPER	New record at index.
+TrimodularIP/RepresentativeCode/State.lean	7DC61ED5BD5C0D17	GroupOptimization.TrimodularIP.RepresentativeCode.Job.State.others	prop:coloring-switch	HELPER	Other rows unchanged.
+TrimodularIP/RepresentativeCode/State.lean	7DC61ED5BD5C0D17	GroupOptimization.TrimodularIP.RepresentativeCode.Job.State.list	prop:coloring-switch	HELPER	Admissible updated list.
+TrimodularIP/RepresentativeCode/State.lean	7DC61ED5BD5C0D17	GroupOptimization.TrimodularIP.RepresentativeCode.Job.State.third	prop:coloring-switch	HELPER	Compatible third color.
+TrimodularIP/RepresentativeCode/State.lean	7DC61ED5BD5C0D17	GroupOptimization.TrimodularIP.RepresentativeCode.Job.State.growth	prop:coloring-switch	HELPER	Rank growth for a nonzero witness.
+TrimodularIP/RepresentativeCode/State.lean	7DC61ED5BD5C0D17	GroupOptimization.TrimodularIP.RepresentativeCode.Job.State.advance	prop:coloring-switch	HELPER	Apply a correction or stay put.
+TrimodularIP/RepresentativeCode/Read.lean	6BD36C12348E17FA	GroupOptimization.TrimodularIP.RepresentativeCode.Available	prop:coloring-switch	HELPER	Required numerical registers.
+TrimodularIP/RepresentativeCode/Read.lean	6BD36C12348E17FA	GroupOptimization.TrimodularIP.RepresentativeCode.Available.pull	prop:coloring-switch	HELPER	Read through a lifted environment.
+TrimodularIP/RepresentativeCode/Read.lean	6BD36C12348E17FA	GroupOptimization.TrimodularIP.RepresentativeCode.Available.T	prop:coloring-switch	HELPER	Read working equations.
+TrimodularIP/RepresentativeCode/Read.lean	6BD36C12348E17FA	GroupOptimization.TrimodularIP.RepresentativeCode.Available.L	prop:coloring-switch	HELPER	Read lift.
+TrimodularIP/RepresentativeCode/Read.lean	6BD36C12348E17FA	GroupOptimization.TrimodularIP.RepresentativeCode.Available.color	prop:coloring-switch	HELPER	Read target form.
+TrimodularIP/RepresentativeCode/Read.lean	6BD36C12348E17FA	GroupOptimization.TrimodularIP.RepresentativeCode.Available.witness	prop:coloring-switch	HELPER	Read witness.
+TrimodularIP/RepresentativeCode/Read.lean	6BD36C12348E17FA	GroupOptimization.TrimodularIP.RepresentativeCode.Available.fresh	prop:coloring-switch	HELPER	Read lifted witness.
+TrimodularIP/RepresentativeCode/Read.lean	6BD36C12348E17FA	GroupOptimization.TrimodularIP.RepresentativeCode.encode	prop:coloring-switch	HELPER	State encoding.
+TrimodularIP/RepresentativeCode/Read.lean	6BD36C12348E17FA	GroupOptimization.TrimodularIP.RepresentativeCode.addedCode	prop:coloring-switch	HELPER	Compute updated recorded list.
+TrimodularIP/RepresentativeCode/Read.lean	6BD36C12348E17FA	GroupOptimization.TrimodularIP.RepresentativeCode.advanceCode	prop:coloring-switch	HELPER	One timed correction.
+TrimodularIP/RepresentativeCode/MinSpec.lean	4DA124E30F1AF2D3	GroupOptimization.TrimodularIP.RepresentativeCode.Minimum.plus	thm:rep	HELPER	Positive sign mask.
+TrimodularIP/RepresentativeCode/MinSpec.lean	4DA124E30F1AF2D3	GroupOptimization.TrimodularIP.RepresentativeCode.Minimum.negative	thm:rep	HELPER	Negative sign mask.
+TrimodularIP/RepresentativeCode/MinSpec.lean	4DA124E30F1AF2D3	GroupOptimization.TrimodularIP.RepresentativeCode.Minimum.permits_iff	thm:rep	HELPER	Sign masks exactly impose conformity.
+TrimodularIP/RepresentativeCode/MinSpec.lean	4DA124E30F1AF2D3	GroupOptimization.TrimodularIP.RepresentativeCode.Minimum.signed_exists	thm:rep	HELPER	Existence of a bounded conforming representative.
+TrimodularIP/RepresentativeCode/MinSpec.lean	4DA124E30F1AF2D3	GroupOptimization.TrimodularIP.RepresentativeCode.Minimum.magnitude	thm:rep	HELPER	Sum of absolute entries.
+TrimodularIP/RepresentativeCode/MinSpec.lean	4DA124E30F1AF2D3	GroupOptimization.TrimodularIP.RepresentativeCode.Minimum.magnitude_nonneg	thm:rep	HELPER	Nonnegative magnitude.
+TrimodularIP/RepresentativeCode/MinSpec.lean	4DA124E30F1AF2D3	GroupOptimization.TrimodularIP.RepresentativeCode.Minimum.absolute	thm:rep	HELPER	Absolute minimizer with matching box certificate.
+TrimodularIP/RepresentativeCode/Twice.lean	4B4EA7E2ACDF2A12	GroupOptimization.TrimodularIP.RepresentativeCode.Minimum.twice	thm:rep	HELPER	Doubled signed coefficients.
+TrimodularIP/RepresentativeCode/Twice.lean	4B4EA7E2ACDF2A12	GroupOptimization.TrimodularIP.RepresentativeCode.Minimum.twiceTU	thm:rep	HELPER	TU doubled matrix.
+TrimodularIP/RepresentativeCode/Twice.lean	4B4EA7E2ACDF2A12	GroupOptimization.TrimodularIP.RepresentativeCode.Minimum.combine	thm:rep	HELPER	Take signed difference.
+TrimodularIP/RepresentativeCode/Twice.lean	4B4EA7E2ACDF2A12	GroupOptimization.TrimodularIP.RepresentativeCode.Minimum.separate	thm:rep	HELPER	Split positive and negative coordinates.
+TrimodularIP/RepresentativeCode/Twice.lean	4B4EA7E2ACDF2A12	GroupOptimization.TrimodularIP.RepresentativeCode.Minimum.combine_sep	thm:rep	HELPER	Recover from split.
+TrimodularIP/RepresentativeCode/Twice.lean	4B4EA7E2ACDF2A12	GroupOptimization.TrimodularIP.RepresentativeCode.Minimum.apply_twice	thm:rep	HELPER	Action of doubled matrix.
+TrimodularIP/RepresentativeCode/Twice.lean	4B4EA7E2ACDF2A12	GroupOptimization.TrimodularIP.RepresentativeCode.Minimum.limit	thm:rep	HELPER	Single support cap.
+TrimodularIP/RepresentativeCode/Twice.lean	4B4EA7E2ACDF2A12	GroupOptimization.TrimodularIP.RepresentativeCode.Minimum.caps	thm:rep	HELPER	Positive and negative caps.
+TrimodularIP/RepresentativeCode/Twice.lean	4B4EA7E2ACDF2A12	GroupOptimization.TrimodularIP.RepresentativeCode.Minimum.permits	thm:rep	HELPER	Sign permissions.
+TrimodularIP/RepresentativeCode/Twice.lean	4B4EA7E2ACDF2A12	GroupOptimization.TrimodularIP.RepresentativeCode.Minimum.Fits	thm:rep	HELPER	Permitted bounded realization.
+TrimodularIP/RepresentativeCode/Twice.lean	4B4EA7E2ACDF2A12	GroupOptimization.TrimodularIP.RepresentativeCode.Minimum.separate_mem	thm:rep	HELPER	Splitting gives a feasible point.
+TrimodularIP/RepresentativeCode/Twice.lean	4B4EA7E2ACDF2A12	GroupOptimization.TrimodularIP.RepresentativeCode.Minimum.combine_mem	thm:rep	HELPER	Combining gives a fitting row.
+TrimodularIP/RepresentativeCode/RowCode.lean	C2A8D6294688B062	GroupOptimization.TrimodularIP.RepresentativeCode.Minimum.limitCode	thm:rep	HELPER	Compute support caps.
+TrimodularIP/RepresentativeCode/RowCode.lean	C2A8D6294688B062	GroupOptimization.TrimodularIP.RepresentativeCode.Minimum.transposeCode	thm:rep	HELPER	Compute integral transpose.
+TrimodularIP/RepresentativeCode/RowCode.lean	C2A8D6294688B062	GroupOptimization.TrimodularIP.RepresentativeCode.Minimum.productCode	thm:rep	HELPER	Compute integral product.
+TrimodularIP/RepresentativeCode/RowCode.lean	C2A8D6294688B062	GroupOptimization.TrimodularIP.RepresentativeCode.Minimum.solveCode	thm:rep	HELPER	Timed bounded row optimization given existence.
+TrimodularIP/RepresentativeCode/RowMinimum.lean	8A18FAC0E3F66E0B	GroupOptimization.TrimodularIP.RepresentativeCode.Minimum.score	thm:rep	HELPER	Doubled LP score.
+TrimodularIP/RepresentativeCode/RowMinimum.lean	8A18FAC0E3F66E0B	GroupOptimization.TrimodularIP.RepresentativeCode.Minimum.icost	thm:rep	HELPER	Integer weighted cost.
+TrimodularIP/RepresentativeCode/RowMinimum.lean	8A18FAC0E3F66E0B	GroupOptimization.TrimodularIP.RepresentativeCode.Minimum.real_cost	thm:rep	HELPER	Real cost agrees.
+TrimodularIP/RepresentativeCode/RowMinimum.lean	8A18FAC0E3F66E0B	GroupOptimization.TrimodularIP.RepresentativeCode.Minimum.score_eq	thm:rep	HELPER	Score by sums of split coefficients.
+TrimodularIP/RepresentativeCode/RowMinimum.lean	8A18FAC0E3F66E0B	GroupOptimization.TrimodularIP.RepresentativeCode.Minimum.sep_score	thm:rep	HELPER	Score of separate parts.
+TrimodularIP/RepresentativeCode/RowMinimum.lean	8A18FAC0E3F66E0B	GroupOptimization.TrimodularIP.RepresentativeCode.Minimum.combined_score	thm:rep	HELPER	Combined weighted cost bounded by negative score.
+TrimodularIP/RepresentativeCode/RowMinimum.lean	8A18FAC0E3F66E0B	GroupOptimization.TrimodularIP.RepresentativeCode.Minimum.feasible	thm:rep	HELPER	Doubled LP feasible.
+TrimodularIP/RepresentativeCode/RowMinimum.lean	8A18FAC0E3F66E0B	GroupOptimization.TrimodularIP.RepresentativeCode.Minimum.solve	thm:rep	HELPER	Row optimizer.
+TrimodularIP/RepresentativeCode/RowMinimum.lean	8A18FAC0E3F66E0B	GroupOptimization.TrimodularIP.RepresentativeCode.Minimum.solve_spec	thm:rep	HELPER	Least cost over permitted bounded rows.
+TrimodularIP/RepresentativeCode/RowMinimum.lean	8A18FAC0E3F66E0B	GroupOptimization.TrimodularIP.RepresentativeCode.Minimum.rep_iff	thm:rep	HELPER	Test row equality on all columns.

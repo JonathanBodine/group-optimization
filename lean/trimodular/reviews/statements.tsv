@@ -1,0 +1,211 @@
+File	SHA	Name	Label	Verdict	Scope
+TrimodularIP/Program.lean	B4F2057EAE5B217D	GroupOptimization.TrimodularIP.Program.Computes	thm:main	HELPER	Computable output family satisfying the postcondition.
+TrimodularIP/Program.lean	B4F2057EAE5B217D	GroupOptimization.TrimodularIP.Program.subroutine	thm:main	HELPER	Invoke a fixed solver on computed inputs of polynomially bounded dimensions.
+TrimodularIP/Program.lean	B4F2057EAE5B217D	GroupOptimization.TrimodularIP.Program.wordBound	thm:main	HELPER	Polynomial bound on computed word count.
+TrimodularIP/Program.lean	B4F2057EAE5B217D	GroupOptimization.TrimodularIP.Program.indexBound	thm:main	HELPER	Computed index values have polynomial magnitude.
+TrimodularIP/Program.lean	B4F2057EAE5B217D	GroupOptimization.TrimodularIP.Program.actCongr	thm:main	HELPER	Pointwise equality preserves computability.
+TrimodularIP/Program.lean	B4F2057EAE5B217D	GroupOptimization.TrimodularIP.Program.actOn	thm:main	HELPER	Restrict a computation to a subfamily.
+TrimodularIP/Program.lean	B4F2057EAE5B217D	GroupOptimization.TrimodularIP.Program.branchAct	thm:main	HELPER	Combine both outcomes of a computed Boolean test.
+TrimodularIP/Program.lean	B4F2057EAE5B217D	GroupOptimization.TrimodularIP.Program.computeAct	thm:main	HELPER	Compose with a silent integer continuation given a seed.
+TrimodularIP/Program.lean	B4F2057EAE5B217D	GroupOptimization.TrimodularIP.Program.mapAct	thm:main	HELPER	Lift rational postprocessing with a seed.
+TrimodularIP/Program.lean	B4F2057EAE5B217D	GroupOptimization.TrimodularIP.Program.seedOfFractions	thm:main	HELPER	Produce the seed from nonempty fraction arrays.
+TrimodularIP/Program.lean	B4F2057EAE5B217D	GroupOptimization.TrimodularIP.Program.inputWords	thm:main	HELPER	Input word count polynomial in m+n.
+TrimodularIP/Algorithm/Margin.lean	34723C3184424975	GroupOptimization.TrimodularIP.Margin.Query	lem:distance	HELPER	Rational k-vector.
+TrimodularIP/Algorithm/Margin.lean	34723C3184424975	GroupOptimization.TrimodularIP.Margin.Point	lem:distance	HELPER	Real k-vector.
+TrimodularIP/Algorithm/Margin.lean	34723C3184424975	GroupOptimization.TrimodularIP.Margin.cube	lem:distance	HELPER	Closed unit cube.
+TrimodularIP/Algorithm/Margin.lean	34723C3184424975	GroupOptimization.TrimodularIP.Margin.unitCut	lem:distance	HELPER	Rational separator with coordinates bounded by one.
+TrimodularIP/Algorithm/Margin.lean	34723C3184424975	GroupOptimization.TrimodularIP.Margin.product	lem:distance	HELPER	Separator on target minus query.
+TrimodularIP/Algorithm/Margin.lean	34723C3184424975	GroupOptimization.TrimodularIP.Margin.distSq	lem:distance	HELPER	Squared Euclidean potential.
+TrimodularIP/Algorithm/Margin.lean	34723C3184424975	GroupOptimization.TrimodularIP.Margin.mesh	lem:distance	HELPER	Denominator 64k⁴.
+TrimodularIP/Algorithm/Margin.lean	34723C3184424975	GroupOptimization.TrimodularIP.Margin.eps	lem:distance	HELPER	Grid margin 1/(4k).
+TrimodularIP/Algorithm/Margin.lean	34723C3184424975	GroupOptimization.TrimodularIP.Margin.eta	lem:distance	HELPER	Step size 1/(4k²).
+TrimodularIP/Algorithm/Margin.lean	34723C3184424975	GroupOptimization.TrimodularIP.Margin.clip	lem:distance	HELPER	Coordinate clipping.
+TrimodularIP/Algorithm/Margin.lean	34723C3184424975	GroupOptimization.TrimodularIP.Margin.down	lem:distance	HELPER	Floor rounding to mesh.
+TrimodularIP/Algorithm/Margin.lean	34723C3184424975	GroupOptimization.TrimodularIP.Margin.step	lem:distance	HELPER	Clipped rounded update.
+TrimodularIP/Algorithm/Margin.lean	34723C3184424975	GroupOptimization.TrimodularIP.Margin.OnGrid	lem:distance	HELPER	Grid numerator and denominator bounds.
+TrimodularIP/Algorithm/Margin.lean	34723C3184424975	GroupOptimization.TrimodularIP.Margin.clip_bounds	lem:distance	HELPER	Clipping stays in unit interval.
+TrimodularIP/Algorithm/Margin.lean	34723C3184424975	GroupOptimization.TrimodularIP.Margin.mesh_pos	lem:distance	HELPER	Positive mesh for k positive.
+TrimodularIP/Algorithm/Margin.lean	34723C3184424975	GroupOptimization.TrimodularIP.Margin.down_bounds	lem:distance	HELPER	One mesh unit downward error.
+TrimodularIP/Algorithm/Margin.lean	34723C3184424975	GroupOptimization.TrimodularIP.Margin.step_grid	lem:distance	HELPER	Updates land on grid.
+TrimodularIP/Algorithm/Margin.lean	34723C3184424975	GroupOptimization.TrimodularIP.Margin.grid_cube	lem:distance	HELPER	Grid lies in cube for k positive.
+TrimodularIP/Algorithm/Margin.lean	34723C3184424975	GroupOptimization.TrimodularIP.Margin.clip_sq	lem:distance	HELPER	Clipping cannot increase squared error.
+TrimodularIP/Algorithm/Margin.lean	34723C3184424975	GroupOptimization.TrimodularIP.Margin.down_sq	lem:distance	HELPER	Rounding nonnegative input increases error by at most two mesh units.
+TrimodularIP/Algorithm/Margin.lean	34723C3184424975	GroupOptimization.TrimodularIP.Margin.one_coord	lem:distance	HELPER	One-coordinate potential estimate.
+TrimodularIP/Algorithm/Margin.lean	34723C3184424975	GroupOptimization.TrimodularIP.Margin.decrease	lem:distance	HELPER	Potential drops by at least 1/(32k³) at a valid grid cut.
+TrimodularIP/Algorithm/Margin.lean	34723C3184424975	GroupOptimization.TrimodularIP.Margin.Reply	lem:distance	HELPER	Answer or rational cut.
+TrimodularIP/Algorithm/Margin.lean	34723C3184424975	GroupOptimization.TrimodularIP.Margin.Valid	lem:distance	HELPER	Accepted answer or bounded cut at specified margin for every target.
+TrimodularIP/Algorithm/Margin.lean	34723C3184424975	GroupOptimization.TrimodularIP.Margin.walk	lem:distance	HELPER	Fuel-limited walk.
+TrimodularIP/Algorithm/Margin.lean	34723C3184424975	GroupOptimization.TrimodularIP.Margin.walk_spec	lem:distance	HELPER	Accepted answer or cumulative potential bound.
+TrimodularIP/Algorithm/Margin.lean	34723C3184424975	GroupOptimization.TrimodularIP.Margin.fixedMarginSearch	lem:distance	HELPER	At most 32k⁴+1 steps with a valid grid oracle, k positive.
+TrimodularIP/Algorithm/Margin.lean	34723C3184424975	GroupOptimization.TrimodularIP.Margin.liftQ	lem:distance	HELPER	Rational embedding.
+TrimodularIP/Algorithm/Margin.lean	34723C3184424975	GroupOptimization.TrimodularIP.Margin.shift_near	lem:distance	HELPER	Half-margin cut retains grid margin at nearby point.
+TrimodularIP/Algorithm/Margin.lean	34723C3184424975	GroupOptimization.TrimodularIP.Margin.Projection	lem:distance	HELPER	Near point or far cut.
+TrimodularIP/Algorithm/Margin.lean	34723C3184424975	GroupOptimization.TrimodularIP.Margin.Projection.ValidFor	lem:distance	HELPER	Near feasible point or strict grid-margin separator of X.
+TrimodularIP/Algorithm/Margin.lean	34723C3184424975	GroupOptimization.TrimodularIP.Margin.ask	lem:distance	HELPER	Use the supplied projection before querying.
+TrimodularIP/Algorithm/Margin.lean	34723C3184424975	GroupOptimization.TrimodularIP.Margin.ask_valid	lem:distance	HELPER	Lift the original oracle contract to grid queries.
+TrimodularIP/Algorithm/Margin.lean	34723C3184424975	GroupOptimization.TrimodularIP.Margin.zero_dimension	lem:distance	HELPER	Single query suffices when X nonempty in dimension zero.
+TrimodularIP/Algorithm/Margin.lean	34723C3184424975	GroupOptimization.TrimodularIP.Margin.projectedSearch	lem:distance	PARTIAL	Positive-dimensional search with a supplied near/far projection. Construction from explicit LP and binary running time remain outside the statement.
+TrimodularIP/Reduction/Lineality.lean	6CD9C2D959DB694F	GroupOptimization.TrimodularIP.Instance.MinCorrect	prop:unit	HELPER	Three minimization outcomes on unlabelled inequalities.
+TrimodularIP/Reduction/Lineality.lean	6CD9C2D959DB694F	GroupOptimization.TrimodularIP.FullColumnMin	prop:unit	HELPER	Uniform full-column-rank minimization solver under rank-minor promise.
+TrimodularIP/Reduction/Lineality.lean	6CD9C2D959DB694F	GroupOptimization.TrimodularIP.Lineality.unit	prop:unit	HELPER	Trivial group labels.
+TrimodularIP/Reduction/Lineality.lean	6CD9C2D959DB694F	GroupOptimization.TrimodularIP.Lineality.quotient	prop:unit	HELPER	Quotient of trivial labels stays trivial.
+TrimodularIP/Reduction/Lineality.lean	6CD9C2D959DB694F	GroupOptimization.TrimodularIP.Lineality.row	prop:unit	HELPER	Row intervals with trivial labels reduce to plain minimization.
+TrimodularIP/Reduction/Lineality.lean	6CD9C2D959DB694F	GroupOptimization.TrimodularIP.Lineality.result	prop:unit	HELPER	Encoded minimization outcome.
+TrimodularIP/Reduction/Lineality.lean	6CD9C2D959DB694F	GroupOptimization.TrimodularIP.Lineality.labels	prop:unit	HELPER	Construct trivial label input.
+TrimodularIP/Reduction/Lineality.lean	6CD9C2D959DB694F	GroupOptimization.TrimodularIP.Lineality.intervals	prop:unit	HELPER	Encode one-sided bounds with trivial labels.
+TrimodularIP/Reduction/Lineality.lean	6CD9C2D959DB694F	GroupOptimization.TrimodularIP.Lineality.reduce	prop:unit	HELPER	Reduction given computed factors, reduced rank promise and full-rank solver.
+TrimodularIP/Reduction/Lineality.lean	6CD9C2D959DB694F	GroupOptimization.TrimodularIP.Lineality.program	prop:unit	HELPER	Minimization from full-rank solver with seed and rank promise.
+TrimodularIP/Reduction/Lineality.lean	6CD9C2D959DB694F	GroupOptimization.TrimodularIP.Lineality.reverseCost	prop:unit	HELPER	Negate numerator array.
+TrimodularIP/Reduction/Lineality.lean	6CD9C2D959DB694F	GroupOptimization.TrimodularIP.Lineality.evaluate_reverse	prop:unit	HELPER	Reversed objective evaluates to negative value.
+TrimodularIP/Reduction/Lineality.lean	6CD9C2D959DB694F	GroupOptimization.TrimodularIP.Lineality.correct_reverse	prop:unit	HELPER	Minimizing the reversal matches all three original answers.
+TrimodularIP/Reduction/Lineality.lean	6CD9C2D959DB694F	GroupOptimization.TrimodularIP.Lineality.flipCost	prop:unit	HELPER	Compute cost reversal given seed.
+TrimodularIP/Reduction/Lineality.lean	6CD9C2D959DB694F	GroupOptimization.TrimodularIP.Lineality.allCases	prop:unit	HELPER	All input cases under full-column solver hypothesis.
+TrimodularIP/Reduction/Lineality.lean	6CD9C2D959DB694F	GroupOptimization.TrimodularIP.trimodular_of_fullColumnMin	prop:unit	PARTIAL	Uniform reduction to full-column minimization. No short unit-box reduction or unconditional solver.
+TrimodularIP/Representatives/Box.lean	304725301D67968C	GroupOptimization.TrimodularIP.Representatives.cost	eq:box-dual	HELPER	Weighted absolute row sum.
+TrimodularIP/Representatives/Box.lean	304725301D67968C	GroupOptimization.TrimodularIP.Representatives.row	eq:box-dual	HELPER	Coordinate functional.
+TrimodularIP/Representatives/Box.lean	304725301D67968C	GroupOptimization.TrimodularIP.Representatives.le_cost	eq:box-dual	HELPER	Any box value bounded by row cost.
+TrimodularIP/Representatives/Box.lean	304725301D67968C	GroupOptimization.TrimodularIP.Representatives.boxMap	eq:box-dual	HELPER	Both signs of coordinate inequalities.
+TrimodularIP/Representatives/Box.lean	304725301D67968C	GroupOptimization.TrimodularIP.Representatives.boxDuality	eq:box-dual	HELPER	Attained box maximum equals attained minimum over equivalent rows for any subspace and nonnegative weights.
+TrimodularIP/Representatives/Duality.lean	F6008F5743EFAA9C	GroupOptimization.TrimodularIP.finiteLPDuality	thm:rep	HELPER	Finite-dimensional LP over an ordered field. Primal feasibility and boundedness give primal and dual attainment, objective equality and coordinatewise complementary slackness. No runtime assertion.
+TrimodularIP/Representatives/Independent.lean	E3CB0F5F8FF470E7	GroupOptimization.TrimodularIP.Representatives.IndependentPositions	lem:tu-basics	HELPER	Independence via trivial supported annihilator.
+TrimodularIP/Representatives/Independent.lean	E3CB0F5F8FF470E7	GroupOptimization.TrimodularIP.Representatives.weight	lem:tu-basics	HELPER	Signed weight vector on fixed orthant.
+TrimodularIP/Representatives/Independent.lean	E3CB0F5F8FF470E7	GroupOptimization.TrimodularIP.Representatives.cost_on_face	lem:tu-basics	HELPER	Weighted norm is linear on conforming rows.
+TrimodularIP/Representatives/Independent.lean	E3CB0F5F8FF470E7	GroupOptimization.TrimodularIP.Representatives.cost_direction	lem:tu-basics	HELPER	Directional cost sign under support and product hypotheses.
+TrimodularIP/Representatives/Independent.lean	E3CB0F5F8FF470E7	GroupOptimization.TrimodularIP.Representatives.orient	lem:tu-basics	HELPER	Choose direction sign with overlap and nonnegative linearized cost.
+TrimodularIP/Representatives/Independent.lean	E3CB0F5F8FF470E7	GroupOptimization.TrimodularIP.Representatives.reduceSupport	lem:tu-basics	HELPER	Conforming equivalent independent row at no higher cost.
+TrimodularIP/Representatives/Independent.lean	E3CB0F5F8FF470E7	GroupOptimization.TrimodularIP.Representatives.IndependentPositions.isolate	lem:tu-basics	HELPER	Isolate one independent position in V.
+TrimodularIP/Representatives/Independent.lean	E3CB0F5F8FF470E7	GroupOptimization.TrimodularIP.Representatives.conformalAt	lem:tu-basics	HELPER	Conformal circuit covering a chosen nonzero coordinate.
+TrimodularIP/Representatives/Independent.lean	E3CB0F5F8FF470E7	GroupOptimization.TrimodularIP.Representatives.IndependentPositions.circuit	lem:tu-basics	HELPER	Circuit isolating one independent position in a stable space.
+TrimodularIP/Representatives/Integral.lean	7D8760E07EFBA19A	GroupOptimization.TrimodularIP.Representatives.IntegralOn	lem:tu-basics	HELPER	Integral evaluation on the entire lattice.
+TrimodularIP/Representatives/Integral.lean	7D8760E07EFBA19A	GroupOptimization.TrimodularIP.Representatives.realVec_dot	lem:tu-basics	HELPER	Dot product commutes with integer embedding.
+TrimodularIP/Representatives/Integral.lean	7D8760E07EFBA19A	GroupOptimization.TrimodularIP.Representatives.integral_row	lem:tu-basics	HELPER	Integral row is lattice integral.
+TrimodularIP/Representatives/Integral.lean	7D8760E07EFBA19A	GroupOptimization.TrimodularIP.Representatives.IndependentPositions.evaluate	lem:tu-basics	HELPER	Isolating circuit with unit reading recovers coefficient.
+TrimodularIP/Representatives/Integral.lean	7D8760E07EFBA19A	GroupOptimization.TrimodularIP.Representatives.IndependentPositions.integral	lem:tu-basics	HELPER	Lattice-integral row with independent support is integral in unit space.
+TrimodularIP/Representatives/Integral.lean	7D8760E07EFBA19A	GroupOptimization.TrimodularIP.Representatives.independent_bound	lem:tu-basics	HELPER	Transfer a signed circuit bound to every independent coefficient.
+TrimodularIP/Representatives/Integral.lean	7D8760E07EFBA19A	GroupOptimization.TrimodularIP.Representatives.signedMinimum	lem:tu-basics	HELPER	Constrained real minimum on independent support.
+TrimodularIP/Representatives/Integral.lean	7D8760E07EFBA19A	GroupOptimization.TrimodularIP.Representatives.integralSignedMinimum	lem:tu-basics	HELPER	Integral minimum in specified sign face.
+TrimodularIP/Representatives/Integral.lean	7D8760E07EFBA19A	GroupOptimization.TrimodularIP.Representatives.integralBoxDuality	lem:tu-basics	HELPER	Attain both optima of eq:box-dual with integral independent row for lattice-integral form in unit space.
+TrimodularIP/Representatives/Integral.lean	7D8760E07EFBA19A	GroupOptimization.TrimodularIP.Representatives.tuIntegralRepresentations	lem:tu-basics	PARTIAL	Clause (a) on minimum weighted representations, with and without conforming signs. Other toolkit assertions separate.
+TrimodularIP/Representatives/Projection.lean	29C0D00A597AC75D	GroupOptimization.TrimodularIP.Representatives.hide	lem:tu-basics	HELPER	Zero out omitted positions.
+TrimodularIP/Representatives/Projection.lean	29C0D00A597AC75D	GroupOptimization.TrimodularIP.Representatives.hide_of_mem	lem:tu-basics	HELPER	Hidden coordinate vanishes.
+TrimodularIP/Representatives/Projection.lean	29C0D00A597AC75D	GroupOptimization.TrimodularIP.Representatives.hide_of_notMem	lem:tu-basics	HELPER	Retained coordinate unchanged.
+TrimodularIP/Representatives/Projection.lean	29C0D00A597AC75D	GroupOptimization.TrimodularIP.Representatives.hide_hide	lem:tu-basics	HELPER	Successive omissions use union.
+TrimodularIP/Representatives/Projection.lean	29C0D00A597AC75D	GroupOptimization.TrimodularIP.Representatives.hide_realVec	lem:tu-basics	HELPER	Zero padding commutes with real embedding.
+TrimodularIP/Representatives/Projection.lean	29C0D00A597AC75D	GroupOptimization.TrimodularIP.Representatives.hide_neg	lem:tu-basics	HELPER	Zero padding commutes with negation.
+TrimodularIP/Representatives/Projection.lean	29C0D00A597AC75D	GroupOptimization.TrimodularIP.Representatives.hide_nonneg	lem:tu-basics	HELPER	Projection preserves nonnegativity.
+TrimodularIP/Representatives/Projection.lean	29C0D00A597AC75D	GroupOptimization.TrimodularIP.Representatives.hide_eq_zero	lem:tu-basics	HELPER	Kernel characterized by support.
+TrimodularIP/Representatives/Projection.lean	29C0D00A597AC75D	GroupOptimization.TrimodularIP.Representatives.forget	lem:tu-basics	HELPER	Linear map for omission.
+TrimodularIP/Representatives/Projection.lean	29C0D00A597AC75D	GroupOptimization.TrimodularIP.Representatives.project	lem:tu-basics	HELPER	Projected space with zero padding.
+TrimodularIP/Representatives/Projection.lean	29C0D00A597AC75D	GroupOptimization.TrimodularIP.Representatives.inside	lem:tu-basics	HELPER	Restriction supported inside specified set.
+TrimodularIP/Representatives/Projection.lean	29C0D00A597AC75D	GroupOptimization.TrimodularIP.Representatives.mem_inside	lem:tu-basics	HELPER	Restriction membership.
+TrimodularIP/Representatives/Projection.lean	29C0D00A597AC75D	GroupOptimization.TrimodularIP.Representatives.mem_project	lem:tu-basics	HELPER	Projection membership via lift.
+TrimodularIP/Representatives/Projection.lean	29C0D00A597AC75D	GroupOptimization.TrimodularIP.Representatives.hide_mem	lem:tu-basics	HELPER	Every image lies in projection.
+TrimodularIP/Representatives/Projection.lean	29C0D00A597AC75D	GroupOptimization.TrimodularIP.Representatives.project_zero	lem:tu-basics	HELPER	Omitted coordinates of image vanish.
+TrimodularIP/Representatives/Projection.lean	29C0D00A597AC75D	GroupOptimization.TrimodularIP.Representatives.project_project	lem:tu-basics	HELPER	Repeated projection by union.
+TrimodularIP/Representatives/Projection.lean	29C0D00A597AC75D	GroupOptimization.TrimodularIP.Representatives.circuit_inside	lem:tu-basics	HELPER	Restricted circuit remains a circuit.
+TrimodularIP/Representatives/Projection.lean	29C0D00A597AC75D	GroupOptimization.TrimodularIP.Representatives.unit_inside	lem:tu-basics	HELPER	Restriction preserves unit circuit property.
+TrimodularIP/Representatives/Projection.lean	29C0D00A597AC75D	GroupOptimization.TrimodularIP.Representatives.stable_project	lem:tu-basics	HELPER	Projection preserves stability.
+TrimodularIP/Representatives/Projection.lean	29C0D00A597AC75D	GroupOptimization.TrimodularIP.Representatives.conformalLift	lem:tu-basics	HELPER	Projected circuit lifts conformally to a given real lift.
+TrimodularIP/Representatives/Projection.lean	29C0D00A597AC75D	GroupOptimization.TrimodularIP.Representatives.project_lift	lem:tu-basics	HELPER	Existence of circuit lift.
+TrimodularIP/Representatives/Projection.lean	29C0D00A597AC75D	GroupOptimization.TrimodularIP.Representatives.unit_project	lem:tu-basics	HELPER	Projection preserves unit circuit property.
+TrimodularIP/Representatives/Projection.lean	29C0D00A597AC75D	GroupOptimization.TrimodularIP.Representatives.nonnegativeLift	lem:tu-basics	HELPER	Lift nonnegative on hidden support.
+TrimodularIP/Representatives/Projection.lean	29C0D00A597AC75D	GroupOptimization.TrimodularIP.Representatives.nonpositiveLift	lem:tu-basics	HELPER	Lift nonpositive on hidden support.
+TrimodularIP/Representatives/Projection.lean	29C0D00A597AC75D	GroupOptimization.TrimodularIP.Representatives.signedLifts	lem:tu-basics	PARTIAL	Full clause (d) for TU nullspace and support of nonnegative vector. Both signs, padded projection, no other toolkit clauses.
+TrimodularIP/Representatives/Projection.lean	29C0D00A597AC75D	GroupOptimization.TrimodularIP.Representatives.latticeLift	lem:tu-basics	HELPER	Individual lattice lifts exist. No common linear section asserted.
+TrimodularIP/Representatives/Split.lean	569B1D7850C59CD3	GroupOptimization.TrimodularIP.Representatives.exteriorCost	thm:rep	HELPER	Price on complement of both supports.
+TrimodularIP/Representatives/Split.lean	569B1D7850C59CD3	GroupOptimization.TrimodularIP.Representatives.SignedSplit	thm:rep	HELPER	Structural split conditions apart from circuit price and exterior budget.
+TrimodularIP/Representatives/Split.lean	569B1D7850C59CD3	GroupOptimization.TrimodularIP.Representatives.primalRows	thm:rep	HELPER	Primal inequalities for y+z and both lower bounds.
+TrimodularIP/Representatives/Split.lean	569B1D7850C59CD3	GroupOptimization.TrimodularIP.Representatives.primalObj	thm:rep	HELPER	Signed gain less 30 times combined price.
+TrimodularIP/Representatives/Split.lean	569B1D7850C59CD3	GroupOptimization.TrimodularIP.Representatives.signedSplitLP	thm:rep	HELPER	LP supplies split, domination of 30c on nonnegative kernel and exterior budget including zero cost. No integral representative or complexity conclusion.
+TrimodularIP/Rounding/Deletion.lean	9EEFAF1B7D98CBB7	GroupOptimization.TrimodularIP.roundTUEquation	lem:delete	HELPER	Round any feasible TU equality point within coordinate floor and ceiling while preserving or increasing objective.
+TrimodularIP/Rounding/Deletion.lean	9EEFAF1B7D98CBB7	GroupOptimization.TrimodularIP.Deletion.multipliers	lem:delete	HELPER	Nonnegative multipliers for the corrected form.
+TrimodularIP/Rounding/Deletion.lean	9EEFAF1B7D98CBB7	GroupOptimization.TrimodularIP.Deletion.signedMultipliers	lem:delete	HELPER	Integral signed representation with negative part supported on original prices and budget bounded.
+TrimodularIP/Rounding/Deletion.lean	9EEFAF1B7D98CBB7	GroupOptimization.TrimodularIP.finiteFormPositionDeletion	lem:delete	MATCH	Subset of old rows enforces nonnegativity on the restricted cone within budget. Only old rows need nonnegative readings and TU suffices without identity rows.
+TrimodularIP/Rounding/IndependentSet.lean	7638172C7313A450	GroupOptimization.TrimodularIP.LocallyBipartite	lem:count	HELPER	A separate two-coloring of each open neighborhood, unconstrained off it.
+TrimodularIP/Rounding/IndependentSet.lean	7638172C7313A450	GroupOptimization.TrimodularIP.LocalCounting.Independent	lem:count	HELPER	Pairwise nonadjacency of every two members. Includes empty sets since graphs are simple.
+TrimodularIP/Rounding/IndependentSet.lean	7638172C7313A450	GroupOptimization.TrimodularIP.LocalCounting.Independent.subset	lem:count	HELPER	Independence descends to subsets.
+TrimodularIP/Rounding/IndependentSet.lean	7638172C7313A450	GroupOptimization.TrimodularIP.LocalCounting.samples	lem:count	HELPER	All independent subsets of a given finite set.
+TrimodularIP/Rounding/IndependentSet.lean	7638172C7313A450	GroupOptimization.TrimodularIP.LocalCounting.mem_samples	lem:count	HELPER	Exact membership equivalence for independent subsets.
+TrimodularIP/Rounding/IndependentSet.lean	7638172C7313A450	GroupOptimization.TrimodularIP.LocalCounting.samples_pos	lem:count	HELPER	The independent subset count is positive even on the empty domain.
+TrimodularIP/Rounding/IndependentSet.lean	7638172C7313A450	GroupOptimization.TrimodularIP.LocalCounting.half_independent	lem:count	HELPER	Every subset of an open neighborhood has an independent subset of size at least half.
+TrimodularIP/Rounding/IndependentSet.lean	7638172C7313A450	GroupOptimization.TrimodularIP.LocalCounting.weighted_powerset	lem:count	HELPER	Binomial generating function over all subsets with arbitrary real weight.
+TrimodularIP/Rounding/IndependentSet.lean	7638172C7313A450	GroupOptimization.TrimodularIP.LocalCounting.weighted_samples	lem:count	HELPER	On a neighborhood subset, the independent-set weight sum at 1/8 is at most the square root of the count.
+TrimodularIP/Rounding/IndependentSet.lean	7638172C7313A450	GroupOptimization.TrimodularIP.LocalCounting.log_samples	lem:count	HELPER	For Z independent subsets in a neighborhood subset, their mean size is at least log Z divided by 2 log 8.
+TrimodularIP/Rounding/IndependentSet.lean	7638172C7313A450	GroupOptimization.TrimodularIP.LocalCounting.log_extensions	lem:count	HELPER	For X positive, the log X bound includes one extra extension and uses the unnormalized cardinality sum.
+TrimodularIP/Rounding/IndependentSet.lean	7638172C7313A450	GroupOptimization.TrimodularIP.LocalCounting.nbr	lem:count	HELPER	Open neighborhood.
+TrimodularIP/Rounding/IndependentSet.lean	7638172C7313A450	GroupOptimization.TrimodularIP.LocalCounting.mem_nbr	lem:count	HELPER	Membership equals adjacency.
+TrimodularIP/Rounding/IndependentSet.lean	7638172C7313A450	GroupOptimization.TrimodularIP.LocalCounting.exterior	lem:count	HELPER	Intersection outside closed neighborhood.
+TrimodularIP/Rounding/IndependentSet.lean	7638172C7313A450	GroupOptimization.TrimodularIP.LocalCounting.free	lem:count	HELPER	Neighbors compatible with fixed exterior.
+TrimodularIP/Rounding/IndependentSet.lean	7638172C7313A450	GroupOptimization.TrimodularIP.LocalCounting.mem_free	lem:count	HELPER	Exact free vertex test.
+TrimodularIP/Rounding/IndependentSet.lean	7638172C7313A450	GroupOptimization.TrimodularIP.LocalCounting.extensions	lem:count	HELPER	All independent extensions of an admissible fixed exterior.
+TrimodularIP/Rounding/IndependentSet.lean	7638172C7313A450	GroupOptimization.TrimodularIP.LocalCounting.score	lem:count	HELPER	Vertex score on independent sets.
+TrimodularIP/Rounding/IndependentSet.lean	7638172C7313A450	GroupOptimization.TrimodularIP.LocalCounting.fiber_score	lem:count	HELPER	Nonpositive total score per exterior.
+TrimodularIP/Rounding/IndependentSet.lean	7638172C7313A450	GroupOptimization.TrimodularIP.LocalCounting.expected_score	lem:count	HELPER	Nonpositive aggregate over independent sets.
+TrimodularIP/Rounding/IndependentSet.lean	7638172C7313A450	GroupOptimization.TrimodularIP.LocalCounting.count_neighbors	lem:count	HELPER	Double-count selected neighbors.
+TrimodularIP/Rounding/IndependentSet.lean	7638172C7313A450	GroupOptimization.TrimodularIP.LocalCounting.average_bound	lem:count	HELPER	Quadratic inequality for any upper bound on independent set sizes.
+TrimodularIP/Rounding/IndependentSet.lean	7638172C7313A450	GroupOptimization.TrimodularIP.LocalCounting.numeric_bound	lem:count	HELPER	Explicit factor 16 from quadratic inequality.
+TrimodularIP/Rounding/IndependentSet.lean	7638172C7313A450	GroupOptimization.TrimodularIP.independentSetOfLocallyBipartite	lem:count	MATCH	Every finite locally bipartite graph admits an independent set of size at least √(m log(2m))/16, nonempty for positive m.
+TrimodularIP/Rounding/Sixfold.lean	2888AC894DE4AE6E	GroupOptimization.TrimodularIP.ThirdRows	lem:random-round	HELPER	Common thirds rows allowing signs and integral rows.
+TrimodularIP/Rounding/Sixfold.lean	2888AC894DE4AE6E	GroupOptimization.TrimodularIP.Sixfold.det_of_integral	lem:random-round	HELPER	Integral entries give integral determinant.
+TrimodularIP/Rounding/Sixfold.lean	2888AC894DE4AE6E	GroupOptimization.TrimodularIP.Sixfold.tripleDet	lem:random-round	HELPER	Three times determinant integral.
+TrimodularIP/Rounding/Sixfold.lean	2888AC894DE4AE6E	GroupOptimization.TrimodularIP.Sixfold.replaceColumn	lem:random-round	HELPER	Integral column replacement retains thirds structure.
+TrimodularIP/Rounding/Sixfold.lean	2888AC894DE4AE6E	GroupOptimization.TrimodularIP.Sixfold.cramerSix	lem:random-round	HELPER	Sixfold integrality of nonsingular bounded determinant system.
+TrimodularIP/Rounding/Sixfold.lean	2888AC894DE4AE6E	GroupOptimization.TrimodularIP.Sixfold.boundedPolytope	lem:random-round	HELPER	Finite barycentric representation after dilation by six.
+TrimodularIP/Rounding/Sixfold.lean	2888AC894DE4AE6E	GroupOptimization.TrimodularIP.Sixfold.signedRows	lem:random-round	HELPER	Sign changes and row selection preserve needed promises.
+TrimodularIP/Rounding/Sixfold.lean	2888AC894DE4AE6E	GroupOptimization.TrimodularIP.Sixfold.InBox	lem:random-round	HELPER	Floor and ceiling on row readings.
+TrimodularIP/Rounding/Sixfold.lean	2888AC894DE4AE6E	GroupOptimization.TrimodularIP.Sixfold.boxBound	lem:random-round	HELPER	Identity rows bound every coordinate in box.
+TrimodularIP/Rounding/Sixfold.lean	2888AC894DE4AE6E	GroupOptimization.TrimodularIP.Sixfold.boxRounding	lem:random-round	HELPER	Finite distribution on integral points with sixfold mean and scaled box bounds.
+TrimodularIP/Rounding/Sixfold.lean	2888AC894DE4AE6E	GroupOptimization.TrimodularIP.RoundingRows	lem:random-round	HELPER	Sufficient promises using full-size minors, identity rows and common residue.
+TrimodularIP/Rounding/Sixfold.lean	2888AC894DE4AE6E	GroupOptimization.TrimodularIP.OnSupportFace	lem:random-round	HELPER	Cone with all originally zero positions fixed.
+TrimodularIP/Rounding/Sixfold.lean	2888AC894DE4AE6E	GroupOptimization.TrimodularIP.RoundingRows.thirds	lem:random-round	HELPER	Stacked matrix has common thirds form.
+TrimodularIP/Rounding/Sixfold.lean	2888AC894DE4AE6E	GroupOptimization.TrimodularIP.sixfoldRandomRounding	lem:random-round	MATCH	Finite probability weights, exact mean 6u, support face and uniform deviation ≤6 on all stacked rows. Weaker promises permit zero character and empty F.
+TrimodularIP/Rounding/Sixfold.lean	2888AC894DE4AE6E	GroupOptimization.TrimodularIP.roundingSmallLoss	lem:random-round	HELPER	One integral sample with controlled loss and deviation after arbitrary nonnegative scaling.
+TrimodularIP/Sites/Dual.lean	0EE614E5C851D439	GroupOptimization.TrimodularIP.Sites.round_row	lem:sites	HELPER	Round row preserving restriction to V and nondecreasing objective under dual unit-space promise.
+TrimodularIP/Sites/Dual.lean	0EE614E5C851D439	GroupOptimization.TrimodularIP.Sites.integral_nonneg_dual	lem:sites	HELPER	Integral nonnegative representative of a cone-nonnegative integral row under dual unit-space promise.
+TrimodularIP/Sites/Matrix.lean	8F065E219115EE29	GroupOptimization.TrimodularIP.Sites.mu_columns_le_one	lem:tu-basics	HELPER	Circuit magnitude bound in TU column space.
+TrimodularIP/Sites/Matrix.lean	8F065E219115EE29	GroupOptimization.TrimodularIP.Sites.orth_columns_eq_null	lem:tu-basics	HELPER	Orthogonal complement is transpose nullspace.
+TrimodularIP/Sites/Matrix.lean	8F065E219115EE29	GroupOptimization.TrimodularIP.Sites.mu_null_le_one	lem:tu-basics	HELPER	Circuit magnitude bound in TU nullspace.
+TrimodularIP/Sites/Matrix.lean	8F065E219115EE29	GroupOptimization.TrimodularIP.Sites.UnitSpace.of_mu	lem:tu-basics	HELPER	Stability and magnitude bound give unit space.
+TrimodularIP/Sites/Matrix.lean	8F065E219115EE29	GroupOptimization.TrimodularIP.Sites.UnitSpace.of_columns	lem:tu-basics	HELPER	TU columns give unit space.
+TrimodularIP/Sites/Matrix.lean	8F065E219115EE29	GroupOptimization.TrimodularIP.Sites.UnitSpace.of_null	lem:tu-basics	PARTIAL	Ternary circuit conclusion of (a) together with stability, no basis parametrization.
+TrimodularIP/Sites/Matrix.lean	8F065E219115EE29	GroupOptimization.TrimodularIP.Sites.UnitSpace.of_orth_null	lem:tu-basics	HELPER	Orthogonal space of TU nullspace is unit space.
+TrimodularIP/Sites/Minimum.lean	7C6D18107085F6FB	GroupOptimization.TrimodularIP.Sites.cone_nonneg	lem:sites	HELPER	Extend circuit nonnegativity to the cone.
+TrimodularIP/Sites/Minimum.lean	7C6D18107085F6FB	GroupOptimization.TrimodularIP.Sites.cannot_subtract_three	lem:sites	HELPER	Optimality forbids subtracting three times one position.
+TrimodularIP/Sites/Minimum.lean	7C6D18107085F6FB	GroupOptimization.TrimodularIP.Sites.height_one_lift	lem:sites	HELPER	Under domination and residue assumptions a unit-height lift exists.
+TrimodularIP/Sites/Minimum.lean	7C6D18107085F6FB	GroupOptimization.TrimodularIP.Sites.sites_and_lifts	lem:sites	HELPER	Distinct-site representation and individual lifts.
+TrimodularIP/Sites/Minimum.lean	7C6D18107085F6FB	GroupOptimization.TrimodularIP.Sites.sites_independent	lem:sites	HELPER	Isolating lifts imply independence.
+TrimodularIP/Sites/Minimum.lean	7C6D18107085F6FB	GroupOptimization.TrimodularIP.Sites.charged_count	lem:sites	HELPER	Charged count ≤ B times site count including repetitions.
+TrimodularIP/Sites/Minimum.lean	7C6D18107085F6FB	GroupOptimization.TrimodularIP.Sites.minimizing_sites	lem:sites	PARTIAL	All five conclusions in coordinate space, with quantitative divergence bound. Requires identification of physical lattice, rays, minimizing form and residue with column-space data.
+TrimodularIP/Sites/TU.lean	E38171FEDD6EC88F	GroupOptimization.TrimodularIP.Sites.UnitSpace	lem:tu-basics	HELPER	Stability and ternary primitive circuit entries.
+TrimodularIP/Sites/TU.lean	E38171FEDD6EC88F	GroupOptimization.TrimodularIP.Sites.nonneg_dual	lem:sites	HELPER	Nonnegative coordinate representation on a subspace cone.
+TrimodularIP/Sites/TU.lean	E38171FEDD6EC88F	GroupOptimization.TrimodularIP.Sites.UnitSpace.on_slice	lem:clique	HELPER	Unit-space property passes to zero slice.
+TrimodularIP/Sites/TU.lean	E38171FEDD6EC88F	GroupOptimization.TrimodularIP.Sites.UnitSpace.direction	lem:clique	HELPER	Nonnegative objective direction in a nontrivial unit space.
+TrimodularIP/Sites/TU.lean	E38171FEDD6EC88F	GroupOptimization.TrimodularIP.Sites.UnitSpace.hit_wall	lem:clique	HELPER	Feasible circuit step ending at an integral coordinate on its support.
+TrimodularIP/Sites/TU.lean	E38171FEDD6EC88F	GroupOptimization.TrimodularIP.Sites.UnitSpace.round_box	lem:clique	HELPER	Integral box rounding with nondecreasing objective.
+TrimodularIP/Sites/TU.lean	E38171FEDD6EC88F	GroupOptimization.TrimodularIP.Sites.UnitSpace.round	lem:clique	HELPER	Coordinate floor and ceiling rounding with nondecreasing objective, no clique conclusion.
+TrimodularChallenges/Main.lean	0A9B765F6CC018A0	GroupOptimization.TrimodularIP.Instance	thm:main	HELPER	Unrestricted natural dimensions, integral matrix and RHS, rational objective with positive denominators.
+TrimodularChallenges/Main.lean	0A9B765F6CC018A0	GroupOptimization.TrimodularIP.Instance.input	thm:main	HELPER	Only A, b and the two arrays of c. Row and numerator vector lengths retain both dimensions for empty inputs.
+TrimodularChallenges/Main.lean	0A9B765F6CC018A0	GroupOptimization.TrimodularIP.Instance.Correct	thm:main	HELPER	All three maximization outcomes, with universal optimality over integer competitors and integral feasible point plus strict improving integral direction in unbounded case.
+TrimodularChallenges/Main.lean	0A9B765F6CC018A0	GroupOptimization.TrimodularIP.Trimodular	thm:main	MATCH	Proposition only. Uniform ICode and degrees precede every instance. RankMinors over ℚ with bound 3 is the sole promise. Solves requires one run meeting both bounds, zero calls and a correct encoded answer.
+challenge-trimodular.lean	71DE044323618BB5	challengeTrimodular	thm:main	MATCH	Proposition only. Expands Solves and Runs with C=1, time depending only on dimensions and width polynomial in dimensions and input width. Same promise and answer semantics.
+challenge-trimodular.lean	71DE044323618BB5	example (challengeTrimodular equality)	thm:main	HELPER	Equality of the expanded contract and the named proposition. This alone gives no algorithm.
+TrimodularIP/Algorithm/Projection.lean	49E2E3B4A6023822	GroupOptimization.TrimodularIP.Margin.Shadow	lem:distance	HELPER	Rational inequalities and a coordinate map.
+TrimodularIP/Algorithm/Projection.lean	49E2E3B4A6023822	GroupOptimization.TrimodularIP.Margin.realMatrix	lem:distance	HELPER	Real scalar extension.
+TrimodularIP/Algorithm/Projection.lean	49E2E3B4A6023822	GroupOptimization.TrimodularIP.Margin.cast_product	lem:distance	HELPER	Rational dot product commutes with embedding.
+TrimodularIP/Algorithm/Projection.lean	49E2E3B4A6023822	GroupOptimization.TrimodularIP.Margin.rational_feasible	lem:distance	HELPER	Real feasibility yields a rational witness.
+TrimodularIP/Algorithm/Projection.lean	49E2E3B4A6023822	GroupOptimization.TrimodularIP.Margin.Shadow.points	lem:distance	HELPER	Coordinate projection of real feasible set.
+TrimodularIP/Algorithm/Projection.lean	49E2E3B4A6023822	GroupOptimization.TrimodularIP.Margin.Shadow.displayed	lem:distance	HELPER	Rational coordinate projection.
+TrimodularIP/Algorithm/Projection.lean	49E2E3B4A6023822	GroupOptimization.TrimodularIP.Margin.Shadow.rational_mem	lem:distance	HELPER	Rational feasible witnesses project into X.
+TrimodularIP/Algorithm/Projection.lean	49E2E3B4A6023822	GroupOptimization.TrimodularIP.Margin.Shadow.rational_iff	lem:distance	HELPER	Nonempty shadow iff rational feasibility.
+TrimodularIP/Algorithm/Projection.lean	49E2E3B4A6023822	GroupOptimization.TrimodularIP.Margin.Shadow.Rows	lem:distance	HELPER	LP rows plus both signs of displayed coordinates.
+TrimodularIP/Algorithm/Projection.lean	49E2E3B4A6023822	GroupOptimization.TrimodularIP.Margin.Shadow.Space	lem:distance	HELPER	Rational vector and distance variable.
+TrimodularIP/Algorithm/Projection.lean	49E2E3B4A6023822	GroupOptimization.TrimodularIP.Margin.Shadow.constraints	lem:distance	HELPER	Rows for distance in maximum norm.
+TrimodularIP/Algorithm/Projection.lean	49E2E3B4A6023822	GroupOptimization.TrimodularIP.Margin.Shadow.rhs	lem:distance	HELPER	Signed right-hand sides for distance LP.
+TrimodularIP/Algorithm/Projection.lean	49E2E3B4A6023822	GroupOptimization.TrimodularIP.Margin.Shadow.constraints_iff	lem:distance	HELPER	Feasibility equivalent to original inequalities and coordinatewise error bound.
+TrimodularIP/Representatives/Lattice.lean	621A7E6C21F671E4	GroupOptimization.TrimodularIP.Representatives.pivotWeights	lem:tu-basics	HELPER	Positive circuit weights with pivots in integral sum are integral.
+TrimodularIP/Representatives/Lattice.lean	621A7E6C21F671E4	GroupOptimization.TrimodularIP.Representatives.integralDecomposition	lem:tu-basics	PARTIAL	Clause (c) integral-weight conformal decomposition, no binary-time assertion.
+TrimodularIP/Representatives/Lattice.lean	621A7E6C21F671E4	GroupOptimization.TrimodularIP.Representatives.fromConformal	lem:tu-basics	HELPER	Subgroup containing all conformal circuits contains vector.
+TrimodularIP/Representatives/Lattice.lean	621A7E6C21F671E4	GroupOptimization.TrimodularIP.Representatives.nonneg_of_conforms	lem:tu-basics	HELPER	Conformal circuit inherits nonnegativity.
+TrimodularIP/Representatives/Lattice.lean	621A7E6C21F671E4	GroupOptimization.TrimodularIP.Representatives.fromPositive	lem:tu-basics	HELPER	Nonnegative lattice point generated by supported positive circuits.
+TrimodularIP/Representatives/Lattice.lean	621A7E6C21F671E4	GroupOptimization.TrimodularIP.Representatives.positiveDifference	lem:tu-basics	HELPER	Supported lattice vector splits as difference of supported nonnegative lattice vectors.
+TrimodularIP/Representatives/Lattice.lean	621A7E6C21F671E4	GroupOptimization.TrimodularIP.Representatives.fromSupportedPositive	lem:tu-basics	PARTIAL	Clause (c) positive circuits generate every supported lattice point, expressed via arbitrary containing subgroup.

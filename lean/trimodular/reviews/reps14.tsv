@@ -1,0 +1,13 @@
+File	SHA	Name	Label	Verdict	Scope
+TrimodularIP/Caps/Failure.lean	28BF66AE04AF0C98	GroupOptimization.TrimodularIP.Caps.enumerate	clm:existcap	HELPER	Choose any requested number of distinct members.
+TrimodularIP/Caps/Failure.lean	28BF66AE04AF0C98	GroupOptimization.TrimodularIP.Caps.failure	clm:existcap	HELPER	A minimal failure produces the deletion incidence pattern.
+TrimodularIP/Caps/Failure.lean	28BF66AE04AF0C98	GroupOptimization.TrimodularIP.Caps.fourDeletions	clm:existcap	HELPER	Four distinct deletion rows excluded.
+TrimodularIP/Caps/Failure.lean	28BF66AE04AF0C98	GroupOptimization.TrimodularIP.Caps.oneRow	clm:existcap	HELPER	Simultaneous universal hit follows from all restrictions of size at most three.
+TrimodularIP/Caps/Failure.lean	28BF66AE04AF0C98	GroupOptimization.TrimodularIP.Caps.oneThrough	clm:existcap	HELPER	Shared-site universal hit from pair restrictions with outside witness.
+TrimodularIP/Caps/Sparse.lean	27EE42A29D25B4A9	GroupOptimization.TrimodularIP.Caps.indegree	clm:existcap	HELPER	One indegree bounded by maximum outdegree.
+TrimodularIP/Caps/Sparse.lean	27EE42A29D25B4A9	GroupOptimization.TrimodularIP.Caps.sparse	clm:existcap	HELPER	Directed sparsity extracts a linearly large independent set.
+TrimodularIP/Linkage/AdjacentA.lean	827519787BDECDE7	GroupOptimization.TrimodularIP.Linkage.adjacent_a	lem:adjacent	PARTIAL	Part (a) all four certificates excluded on positive and empty pair under no two-site ray and free summands.
+TrimodularIP/Linkage/Common.lean	0FA0BD2E438AE8D4	GroupOptimization.TrimodularIP.Linkage.pair_family	lem:adjacent	HELPER	Pair of lifts as a Boolean family.
+TrimodularIP/Linkage/Common.lean	0FA0BD2E438AE8D4	GroupOptimization.TrimodularIP.Linkage.pair_small	lem:adjacent	HELPER	Pair excludes multisite rays.
+TrimodularIP/Linkage/Common.lean	0FA0BD2E438AE8D4	GroupOptimization.TrimodularIP.Linkage.Turn.not_free	lem:adjacent	HELPER	Negative derivative of a free form prevents recession.
+TrimodularIP/Linkage/Common.lean	0FA0BD2E438AE8D4	GroupOptimization.TrimodularIP.Linkage.PairPattern.common	lem:adjacent	HELPER	A common hit in the adjacent pattern permits a jump changing only the positive lift.

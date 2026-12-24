@@ -1,0 +1,13 @@
+File	SHA	Name	Label	Verdict	Scope
+TrimodularIP/Caps/Ramsey.lean	0F562CCFD0EDA1DD	GroupOptimization.TrimodularIP.Caps.largeColor	clm:existcap	HELPER	Large color class by counting.
+TrimodularIP/Caps/Ramsey.lean	0F562CCFD0EDA1DD	GroupOptimization.TrimodularIP.Caps.fanSize	clm:existcap	HELPER	Explicit threshold for ordered extraction.
+TrimodularIP/Caps/Ramsey.lean	0F562CCFD0EDA1DD	GroupOptimization.TrimodularIP.Caps.fan	clm:existcap	HELPER	Sequence with later colors fixed by first index.
+TrimodularIP/Caps/Ramsey.lean	0F562CCFD0EDA1DD	GroupOptimization.TrimodularIP.Caps.homogeneous	clm:existcap	HELPER	Homogeneous ordered list for a finite-valued pair coloring.
+TrimodularIP/Positive/ChangeBasis.lean	D71EC0C1F2E113B9	GroupOptimization.TrimodularIP.Positive.Restriction	thm:positive	HELPER	Support chart preserving local data in the §5 coordinates.
+TrimodularIP/Positive/ChangeBasis.lean	D71EC0C1F2E113B9	GroupOptimization.TrimodularIP.Positive.Local.restriction	thm:positive	HELPER	Restriction of nonempty local site system with the same labels.
+TrimodularIP/Positive/ChangeBasis.lean	D71EC0C1F2E113B9	GroupOptimization.TrimodularIP.Positive.Restriction.ray	thm:positive	HELPER	Rays transported in both directions.
+TrimodularIP/Positive/ChangeBasis.lean	D71EC0C1F2E113B9	GroupOptimization.TrimodularIP.Positive.Restriction.supported	thm:positive	HELPER	Lifted vectors vanish off the face.
+TrimodularIP/Positive/ChangeBasis.lean	D71EC0C1F2E113B9	GroupOptimization.TrimodularIP.Positive.Restriction.onto	thm:positive	HELPER	Lattice surjectivity on the chosen face.
+TrimodularIP/Positive/ChangeBasis.lean	D71EC0C1F2E113B9	GroupOptimization.TrimodularIP.Positive.Restriction.lift	thm:positive	HELPER	Equivalence of local lifts.
+TrimodularIP/Positive/ChangeBasis.lean	D71EC0C1F2E113B9	GroupOptimization.TrimodularIP.Positive.Restriction.count	thm:positive	HELPER	Site sum equals footprint size on rays.
+TrimodularIP/Positive/ChangeBasis.lean	D71EC0C1F2E113B9	GroupOptimization.TrimodularIP.Positive.Restriction.noTwo	thm:positive	HELPER	No-two condition inherited by chart.

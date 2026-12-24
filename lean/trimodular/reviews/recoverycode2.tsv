@@ -1,0 +1,30 @@
+File	SHA	Name	Label	Verdict	Scope
+TrimodularIP/RecoveryCode/Candidate.lean	638B4CADD6F9AC0F	GroupOptimization.TrimodularIP.UnitBox.Recovery.numerator	thm:decision	HELPER	Adjugate times negative offsets
+TrimodularIP/RecoveryCode/Candidate.lean	638B4CADD6F9AC0F	GroupOptimization.TrimodularIP.UnitBox.Recovery.candidate	thm:decision	HELPER	Integer quotient candidate verified separately
+TrimodularIP/RecoveryCode/Candidate.lean	638B4CADD6F9AC0F	GroupOptimization.TrimodularIP.UnitBox.Recovery.consistent	thm:decision	HELPER	All slacks zero and threshold met
+TrimodularIP/RecoveryCode/Candidate.lean	638B4CADD6F9AC0F	GroupOptimization.TrimodularIP.UnitBox.Recovery.candidate_eq	thm:decision	HELPER	All rows fixed implies exact recovery if feasible
+TrimodularIP/RecoveryCode/Candidate.lean	638B4CADD6F9AC0F	GroupOptimization.TrimodularIP.UnitBox.Recovery.consistent_qualifies	thm:decision	HELPER	Successful consistency implies original qualification
+TrimodularIP/RecoveryCode/Candidate.lean	638B4CADD6F9AC0F	GroupOptimization.TrimodularIP.UnitBox.Recovery.consistent_of_solution	thm:decision	HELPER	Qualification ensures consistency on fully fixed box
+TrimodularIP/RecoveryCode/CandidateCode.lean	471440ED78188949	GroupOptimization.TrimodularIP.UnitBox.Recovery.multiplyCode	thm:decision	HELPER	Matrix-vector arithmetic
+TrimodularIP/RecoveryCode/CandidateCode.lean	471440ED78188949	GroupOptimization.TrimodularIP.UnitBox.Recovery.numeratorCode	thm:decision	HELPER	Compute adjugate numerator
+TrimodularIP/RecoveryCode/CandidateCode.lean	471440ED78188949	GroupOptimization.TrimodularIP.UnitBox.Recovery.candidateCode	thm:decision	HELPER	Binary candidate by rounded division
+TrimodularIP/RecoveryCode/CandidateCode.lean	471440ED78188949	GroupOptimization.TrimodularIP.UnitBox.Recovery.consistentCode	thm:decision	HELPER	Test equality and threshold
+TrimodularIP/RecoveryCode/FixCode.lean	ED13967040C54C88	GroupOptimization.TrimodularIP.UnitBox.Recovery.fixCode	thm:decision	HELPER	Update encoded row and fixation bit
+TrimodularIP/RecoveryCode/FixCode.lean	ED13967040C54C88	GroupOptimization.TrimodularIP.UnitBox.Recovery.fixNextCode	thm:decision	HELPER	One binary threshold-based fixation
+TrimodularIP/RecoveryCode/HalvingLoop.lean	F1B635ACF92E4F6B	GroupOptimization.TrimodularIP.UnitBox.Recovery.searchCode	thm:decision	HELPER	Timed interval search with trial bounds
+TrimodularIP/RecoveryCode/Midpoint.lean	2DEAAD92E15D4DCA	GroupOptimization.TrimodularIP.UnitBox.Recovery.abs_width	thm:decision	HELPER	Absolute value controls register width
+TrimodularIP/RecoveryCode/Midpoint.lean	2DEAAD92E15D4DCA	GroupOptimization.TrimodularIP.UnitBox.Recovery.pair_width	thm:decision	HELPER	Endpoint width controls interval interior
+TrimodularIP/RecoveryCode/Midpoint.lean	2DEAAD92E15D4DCA	GroupOptimization.TrimodularIP.UnitBox.Recovery.pack	thm:decision	HELPER	Encode interval pair
+TrimodularIP/RecoveryCode/Midpoint.lean	2DEAAD92E15D4DCA	GroupOptimization.TrimodularIP.UnitBox.Recovery.interval_size	thm:decision	HELPER	Nested interval fits original storage
+TrimodularIP/RecoveryCode/Midpoint.lean	2DEAAD92E15D4DCA	GroupOptimization.TrimodularIP.UnitBox.Recovery.midCode	thm:decision	HELPER	Floor midpoint program
+TrimodularIP/RecoveryCode/Midpoint.lean	2DEAAD92E15D4DCA	GroupOptimization.TrimodularIP.UnitBox.Recovery.advanceCode	thm:decision	HELPER	Binary threshold update
+TrimodularIP/RecoveryCode/Prefix.lean	47B758E1FBC63B6B	GroupOptimization.TrimodularIP.UnitBox.Recovery.stage	thm:decision	HELPER	Ordered prefix stages
+TrimodularIP/RecoveryCode/Prefix.lean	47B758E1FBC63B6B	GroupOptimization.TrimodularIP.UnitBox.Recovery.stage_step	thm:decision	HELPER	Single fixation recurrence
+TrimodularIP/RecoveryCode/Prefix.lean	47B758E1FBC63B6B	GroupOptimization.TrimodularIP.UnitBox.Recovery.stage_correct	thm:decision	HELPER	Fixing invariant with all previous positions fixed
+TrimodularIP/RecoveryCode/Prefix.lean	47B758E1FBC63B6B	GroupOptimization.TrimodularIP.UnitBox.Recovery.Signed	thm:decision	HELPER	Entries either unchanged or complemented
+TrimodularIP/RecoveryCode/Prefix.lean	47B758E1FBC63B6B	GroupOptimization.TrimodularIP.UnitBox.Recovery.signed_fix	thm:decision	HELPER	One additional fixation preserves relation
+TrimodularIP/RecoveryCode/Prefix.lean	47B758E1FBC63B6B	GroupOptimization.TrimodularIP.UnitBox.Recovery.signed_stage	thm:decision	HELPER	All stages satisfy signed relation
+TrimodularIP/RecoveryCode/StageLoop.lean	52176CB25D31CB3F	GroupOptimization.TrimodularIP.UnitBox.Recovery.stageCode	thm:decision	HELPER	Timed iteration through every row
+TrimodularIP/RecoveryCode/Storage.lean	452F4463BEF09C9D	GroupOptimization.TrimodularIP.UnitBox.Recovery.encoded_words	thm:decision	HELPER	Exact encoded words
+TrimodularIP/RecoveryCode/Storage.lean	452F4463BEF09C9D	GroupOptimization.TrimodularIP.UnitBox.Recovery.signed_width	thm:decision	HELPER	Single uniform width bound for row complements
+TrimodularIP/RecoveryCode/Storage.lean	452F4463BEF09C9D	GroupOptimization.TrimodularIP.UnitBox.Recovery.signed_size	thm:decision	HELPER	Control binary size throughout row fixation

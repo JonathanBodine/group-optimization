@@ -1,0 +1,80 @@
+File	SHA	Name	Label	Verdict	Scope
+TrimodularIP/Obstruction/Agreement.lean	AB6666634DF3E97A	GroupOptimization.TrimodularIP.Obstruction.distinct_three	lem:finite	HELPER	Distinct labels give an injective three-site family
+TrimodularIP/Obstruction/Agreement.lean	AB6666634DF3E97A	GroupOptimization.TrimodularIP.Obstruction.inside_three	lem:finite	HELPER	Membership of the three labels
+TrimodularIP/Obstruction/Agreement.lean	AB6666634DF3E97A	GroupOptimization.TrimodularIP.Obstruction.agreement	lem:finite	HELPER	Simultaneous optimal lifts for two units with complementary traces at the feasible midpoint
+TrimodularIP/Obstruction/Box.lean	08386465FB96A86A	GroupOptimization.TrimodularIP.Obstruction.flips	lem:finite	HELPER	Sign positions at the reference lift
+TrimodularIP/Obstruction/Box.lean	08386465FB96A86A	GroupOptimization.TrimodularIP.Obstruction.Box	lem:finite	HELPER	Position-box predicate
+TrimodularIP/Obstruction/Box.lean	08386465FB96A86A	GroupOptimization.TrimodularIP.Obstruction.flips_eval	lem:finite	HELPER	Readings of the signed rows
+TrimodularIP/Obstruction/Box.lean	08386465FB96A86A	GroupOptimization.TrimodularIP.Obstruction.flips_zero	lem:finite	HELPER	Zero positions preserved
+TrimodularIP/Obstruction/Box.lean	08386465FB96A86A	GroupOptimization.TrimodularIP.Obstruction.flips_unit	lem:finite	HELPER	Signing preserves total unimodularity
+TrimodularIP/Obstruction/Box.lean	08386465FB96A86A	GroupOptimization.TrimodularIP.Obstruction.flips_step	lem:finite	HELPER	Box displacement lies in signed cone
+TrimodularIP/Obstruction/Box.lean	08386465FB96A86A	GroupOptimization.TrimodularIP.Obstruction.flips_end	lem:finite	HELPER	Nonnegative circuit ends inside the box
+TrimodularIP/Obstruction/Box.lean	08386465FB96A86A	GroupOptimization.TrimodularIP.Obstruction.flips_pivot	lem:finite	HELPER	Circuit direction with a positive unit pivot is a pivot column
+TrimodularIP/Obstruction/Crossed.lean	263DBE289EE36CA9	GroupOptimization.TrimodularIP.Obstruction.Crossed	lem:finite	HELPER	Existence of a crossing on the designated subset
+TrimodularIP/Obstruction/Crossed.lean	263DBE289EE36CA9	GroupOptimization.TrimodularIP.Obstruction.Isolated.force_triple	lem:finite	HELPER	Absent crossing on an isolated clear set forces a triple sum with an empty site
+TrimodularIP/Obstruction/Crossed.lean	263DBE289EE36CA9	GroupOptimization.TrimodularIP.Obstruction.Isolated.crossed	lem:finite	HELPER	Three distinct isolated clear sites force a crossing on their set
+TrimodularIP/Obstruction/Degree.lean	5EB9A4A294860BAD	GroupOptimization.TrimodularIP.Obstruction.CoverBound	thm:linked	HELPER	Uniform size assumption on unit covers with an unlinked pair
+TrimodularIP/Obstruction/Degree.lean	5EB9A4A294860BAD	GroupOptimization.TrimodularIP.Obstruction.linkedTo	thm:linked	HELPER	Linked partner predicate excluding self
+TrimodularIP/Obstruction/Degree.lean	5EB9A4A294860BAD	GroupOptimization.TrimodularIP.Obstruction.CoverBound.degree	thm:linked	HELPER	Sixfold partner bound at endpoints of unlinked pairs
+TrimodularIP/Obstruction/Degree.lean	5EB9A4A294860BAD	GroupOptimization.TrimodularIP.Obstruction.CoverBound.unhit	thm:linked	HELPER	Bound on the unhit part given bounded covers
+TrimodularIP/Obstruction/Empty.lean	A8A885A1A063CF41	GroupOptimization.TrimodularIP.Obstruction.Clear.noMulti	lem:finite	HELPER	Absence of multisite rays from triple exclusion
+TrimodularIP/Obstruction/Empty.lean	A8A885A1A063CF41	GroupOptimization.TrimodularIP.Obstruction.unit_lo	lem:finite	HELPER	All unit forms have lift reading at least minus one
+TrimodularIP/Obstruction/Empty.lean	A8A885A1A063CF41	GroupOptimization.TrimodularIP.Obstruction.unit_hi	lem:finite	HELPER	Unit forms are at most one in the physical polytope
+TrimodularIP/Obstruction/Empty.lean	A8A885A1A063CF41	GroupOptimization.TrimodularIP.Obstruction.Isolated.no_single	lem:finite	HELPER	Isolated pairs cannot have a free single-row certificate
+TrimodularIP/Obstruction/Empty.lean	A8A885A1A063CF41	GroupOptimization.TrimodularIP.Obstruction.Isolated.empty	lem:finite	HELPER	Any third site in the clear isolated set has negative unit minimum
+TrimodularIP/Obstruction/Family.lean	8DA45754C6C22D23	GroupOptimization.TrimodularIP.Obstruction.allThree_covered	thm:linked	HELPER	If all triples of independent hit sites are covered the whole family is
+TrimodularIP/Obstruction/Family.lean	8DA45754C6C22D23	GroupOptimization.TrimodularIP.Obstruction.CoverBound.family	thm:linked	HELPER	Ramsey bound on pairwise unlinked hit families given the uniform cover bound
+TrimodularIP/Obstruction/Finite.lean	875CEBBBDA8BD65E	GroupOptimization.TrimodularIP.Obstruction.Isolated.bound	lem:finite	MATCH	Explicit dimension-independent bound for every isolated subset under H1 and H2
+TrimodularIP/Obstruction/Finite.lean	875CEBBBDA8BD65E	GroupOptimization.TrimodularIP.Obstruction.finite	lem:finite	MATCH	Uniform existential bound in the form used in section 10
+TrimodularIP/Obstruction/Homogeneous.lean	0894EAC469964DEE	GroupOptimization.TrimodularIP.Obstruction.three_members	lem:finite	HELPER	Select three distinct sites
+TrimodularIP/Obstruction/Homogeneous.lean	0894EAC469964DEE	GroupOptimization.TrimodularIP.Obstruction.Isolated.cover_small	lem:finite	HELPER	At most two members of an isolated family can be covered together
+TrimodularIP/Obstruction/Homogeneous.lean	0894EAC469964DEE	GroupOptimization.TrimodularIP.Obstruction.Isolated.no_two_covers	lem:finite	HELPER	Two covers insufficient for five isolated sites
+TrimodularIP/Obstruction/Homogeneous.lean	0894EAC469964DEE	GroupOptimization.TrimodularIP.Obstruction.Isolated.force_crossing	lem:finite	HELPER	Large isolated family gives a five-site triple-free restriction with a crossing
+TrimodularIP/Obstruction/JointMinimum.lean	1D7B63A1AC83A9C6	GroupOptimization.TrimodularIP.Obstruction.cone_lower	lem:finite	HELPER	Sum of individual lower bounds on a supported fiber
+TrimodularIP/Obstruction/JointMinimum.lean	1D7B63A1AC83A9C6	GroupOptimization.TrimodularIP.Obstruction.mid_lower	lem:finite	HELPER	Midpoint specialization of the charge bound
+TrimodularIP/Obstruction/LeafStep.lean	537CC2B4985CCB09	GroupOptimization.TrimodularIP.Obstruction.PosPair	lem:finite	HELPER	One position certifies both sites
+TrimodularIP/Obstruction/LeafStep.lean	537CC2B4985CCB09	GroupOptimization.TrimodularIP.Obstruction.PosPair.excludes	lem:finite	HELPER	Position-certified pair cannot have a binary-site box point
+TrimodularIP/Obstruction/LeafStep.lean	537CC2B4985CCB09	GroupOptimization.TrimodularIP.Obstruction.LeafStep.touched	lem:finite	HELPER	Positive leaf sum for the tangent circuit gives a unit coordinate
+TrimodularIP/Obstruction/LeafStep.lean	537CC2B4985CCB09	GroupOptimization.TrimodularIP.Obstruction.LeafStep.four	lem:finite	HELPER	Four leaf entries excluded by the witness row
+TrimodularIP/Obstruction/LeafStep.lean	537CC2B4985CCB09	GroupOptimization.TrimodularIP.Obstruction.LeafStep.one	lem:finite	HELPER	One leaf entry excluded by the pair certificate
+TrimodularIP/Obstruction/Leaves.lean	887F70AD0EC25D34	GroupOptimization.TrimodularIP.Obstruction.Isolated.adjacent	lem:finite	HELPER	Midpoint induces a positive tangent vector with the prescribed two leaves
+TrimodularIP/Obstruction/Leaves.lean	887F70AD0EC25D34	GroupOptimization.TrimodularIP.Obstruction.LeafStep	lem:finite	HELPER	Circuit direction in the restricted signed position cone
+TrimodularIP/Obstruction/Leaves.lean	887F70AD0EC25D34	GroupOptimization.TrimodularIP.Obstruction.LeafStep.supported	lem:finite	HELPER	Nonzero readings confined to active positions
+TrimodularIP/Obstruction/Leaves.lean	887F70AD0EC25D34	GroupOptimization.TrimodularIP.Obstruction.LeafStep.site	lem:finite	HELPER	Unsigned site readings agree with the circuit on leaves
+TrimodularIP/Obstruction/Leaves.lean	887F70AD0EC25D34	GroupOptimization.TrimodularIP.Obstruction.LeafStep.sum	lem:finite	HELPER	Total site weight equals the sum of the leaf entries
+TrimodularIP/Obstruction/Leaves.lean	887F70AD0EC25D34	GroupOptimization.TrimodularIP.Obstruction.LeafStep.bound	lem:finite	HELPER	Unit leaf reading gives the pivot bounds
+TrimodularIP/Obstruction/Linked.lean	B9DDE98648E69730	GroupOptimization.TrimodularIP.Obstruction.linkageBound	thm:linked	HELPER	Absolute weight threshold
+TrimodularIP/Obstruction/Linked.lean	B9DDE98648E69730	GroupOptimization.TrimodularIP.Obstruction.linked	thm:linked	MATCH	Complete linkage above the fixed threshold on a single global system
+TrimodularIP/Obstruction/Linked.lean	B9DDE98648E69730	GroupOptimization.TrimodularIP.Obstruction.eventually_linked	thm:linked	MATCH	Eventual complete linkage as weights diverge with varying dimensions
+TrimodularIP/Obstruction/Marked.lean	630BF08AF0B38742	GroupOptimization.TrimodularIP.Obstruction.Complete	lem:finite	HELPER	Every triple is marked
+TrimodularIP/Obstruction/Marked.lean	630BF08AF0B38742	GroupOptimization.TrimodularIP.Obstruction.Complete.pos_pair	lem:finite	HELPER	An all-marked five-site family requires position certificates for each pair
+TrimodularIP/Obstruction/Marked.lean	630BF08AF0B38742	GroupOptimization.TrimodularIP.Obstruction.Isolated.marked	lem:finite	HELPER	All-marked isolated five-site family impossible
+TrimodularIP/Obstruction/MarkedFace.lean	F1A0519CAEE4FD3F	GroupOptimization.TrimodularIP.Obstruction.Witness	lem:finite	HELPER	Dual position witness for a hit site
+TrimodularIP/Obstruction/MarkedFace.lean	F1A0519CAEE4FD3F	GroupOptimization.TrimodularIP.Obstruction.witness	lem:finite	HELPER	Existence of a tight supporting price vector for a hit site
+TrimodularIP/Obstruction/MarkedFace.lean	F1A0519CAEE4FD3F	GroupOptimization.TrimodularIP.Obstruction.Witness.tight	lem:finite	HELPER	Every positive price forces a zero reading at equality
+TrimodularIP/Obstruction/MarkedFace.lean	F1A0519CAEE4FD3F	GroupOptimization.TrimodularIP.Obstruction.Witness.at_lift	lem:finite	HELPER	Tightness on all lifts
+TrimodularIP/Obstruction/MarkedFace.lean	F1A0519CAEE4FD3F	GroupOptimization.TrimodularIP.Obstruction.Witness.at_mid	lem:finite	HELPER	Tightness at the three-site midpoint
+TrimodularIP/Obstruction/MarkedFace.lean	F1A0519CAEE4FD3F	GroupOptimization.TrimodularIP.Obstruction.active	lem:finite	HELPER	Positions available for tangent displacements
+TrimodularIP/Obstruction/MarkedFace.lean	F1A0519CAEE4FD3F	GroupOptimization.TrimodularIP.Obstruction.tangentBox	lem:finite	HELPER	Restricted signed column space
+TrimodularIP/Obstruction/MarkedFace.lean	F1A0519CAEE4FD3F	GroupOptimization.TrimodularIP.Obstruction.tangentBox_unit	lem:finite	HELPER	Total unimodularity after restriction to active coordinates
+TrimodularIP/Obstruction/Midpoint.lean	E10743906E275BC6	GroupOptimization.TrimodularIP.Obstruction.Isolated	lem:finite	HELPER	Pairwise unlinked hit sites without a covered triple
+TrimodularIP/Obstruction/Midpoint.lean	E10743906E275BC6	GroupOptimization.TrimodularIP.Obstruction.mid	lem:finite	HELPER	Three-site vector with two half coordinates
+TrimodularIP/Obstruction/Midpoint.lean	E10743906E275BC6	GroupOptimization.TrimodularIP.Obstruction.mid_dot	lem:finite	HELPER	Midpoint dot product
+TrimodularIP/Obstruction/Midpoint.lean	E10743906E275BC6	GroupOptimization.TrimodularIP.Obstruction.mid_value	lem:finite	HELPER	Coordinate formula
+TrimodularIP/Obstruction/Midpoint.lean	E10743906E275BC6	GroupOptimization.TrimodularIP.Obstruction.Isolated.restrict	lem:finite	HELPER	Restriction of isolated families
+TrimodularIP/Obstruction/Midpoint.lean	E10743906E275BC6	GroupOptimization.TrimodularIP.Obstruction.Isolated.anchor	lem:finite	HELPER	Distinct sites as valid anchors
+TrimodularIP/Obstruction/Midpoint.lean	E10743906E275BC6	GroupOptimization.TrimodularIP.Obstruction.Isolated.failure	lem:finite	HELPER	Third site as an uncovered singleton relative to a pair
+TrimodularIP/Obstruction/Midpoint.lean	E10743906E275BC6	GroupOptimization.TrimodularIP.Obstruction.Isolated.omitted	lem:finite	HELPER	Negative coefficient on every omitted third site
+TrimodularIP/Obstruction/Midpoint.lean	E10743906E275BC6	GroupOptimization.TrimodularIP.Obstruction.Isolated.other_bound	lem:finite	HELPER	Coefficient bound for the remaining budgets
+TrimodularIP/Obstruction/Midpoint.lean	E10743906E275BC6	GroupOptimization.TrimodularIP.Obstruction.Isolated.midpoint	lem:finite	HELPER	Feasible projected midpoint for every ordered distinct triple
+TrimodularIP/Obstruction/Ramsey.lean	819C169E3B684F34	GroupOptimization.TrimodularIP.Obstruction.AllThree	lem:finite	HELPER	All triples have a chosen property
+TrimodularIP/Obstruction/Ramsey.lean	819C169E3B684F34	GroupOptimization.TrimodularIP.Obstruction.AllThree.insert	lem:finite	HELPER	Insertion preserving the property
+TrimodularIP/Obstruction/Ramsey.lean	819C169E3B684F34	GroupOptimization.TrimodularIP.Obstruction.tripleSize	lem:finite	HELPER	Finite threshold recursion
+TrimodularIP/Obstruction/Ramsey.lean	819C169E3B684F34	GroupOptimization.TrimodularIP.Obstruction.keep_tail	lem:finite	HELPER	Single site with constant pair color on a large tail
+TrimodularIP/Obstruction/Ramsey.lean	819C169E3B684F34	GroupOptimization.TrimodularIP.Obstruction.split_triples	lem:finite	HELPER	Two disjoint-color alternatives with large combined size
+TrimodularIP/Obstruction/Ramsey.lean	819C169E3B684F34	GroupOptimization.TrimodularIP.Obstruction.ramseyBound	lem:finite	HELPER	Threshold for fixed-size homogeneous triples
+TrimodularIP/Obstruction/Ramsey.lean	819C169E3B684F34	GroupOptimization.TrimodularIP.Obstruction.homogeneous	lem:finite	HELPER	Homogeneous fixed-size subset for an arbitrary triple predicate
+TrimodularIP/Obstruction/Threshold.lean	9471164F23852D97	GroupOptimization.TrimodularIP.Obstruction.partnerThreshold	thm:linked	HELPER	Ramsey and degree bound combined
+TrimodularIP/Obstruction/Threshold.lean	9471164F23852D97	GroupOptimization.TrimodularIP.Obstruction.linkageThreshold	thm:linked	HELPER	Cardinality cutoff for complete linkage
+TrimodularIP/Obstruction/Threshold.lean	9471164F23852D97	GroupOptimization.TrimodularIP.Obstruction.CoverBound.nonpartners	thm:linked	HELPER	Bound on hit nonpartners of a fixed site
+TrimodularIP/Obstruction/Threshold.lean	9471164F23852D97	GroupOptimization.TrimodularIP.Obstruction.CoverBound.complete	thm:linked	HELPER	All pairs linked above the cutoff under the uniform cover bound

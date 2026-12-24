@@ -1,0 +1,9 @@
+File	SHA	Name	Label	Verdict	Scope
+TrimodularIP/Linkage/AdjacentB.lean	B07DA660EDD0AAF3	GroupOptimization.TrimodularIP.Linkage.Pattern.step	lem:adjacent	HELPER	Pattern supplies one shared descent with a designated summand.
+TrimodularIP/Linkage/AdjacentB.lean	B07DA660EDD0AAF3	GroupOptimization.TrimodularIP.Linkage.empty_miss	lem:adjacent	HELPER	An empty lift misses each summand.
+TrimodularIP/Linkage/AdjacentB.lean	B07DA660EDD0AAF3	GroupOptimization.TrimodularIP.Linkage.force_ray	lem:adjacent	HELPER	Double decrease on a triple forces recession.
+TrimodularIP/Linkage/AdjacentB.lean	B07DA660EDD0AAF3	GroupOptimization.TrimodularIP.Linkage.adjacent_b	lem:adjacent	PARTIAL	Part (b) concludes the crossing at the selected pair, complementing adjacent_a.
+TrimodularIP/Linkage/Crossing.lean	3D40C41D814AA34F	GroupOptimization.TrimodularIP.Linkage.Crossing	lem:cross	HELPER	Pair selection with incident receding turn and the two opposing hit patterns.
+TrimodularIP/Linkage/Crossing.lean	3D40C41D814AA34F	GroupOptimization.TrimodularIP.Linkage.Turn.exposed	lem:cross	HELPER	Receding turn exposes its ray.
+TrimodularIP/Linkage/Crossing.lean	3D40C41D814AA34F	GroupOptimization.TrimodularIP.Linkage.Crossing.edge	lem:cross	HELPER	Crossing yields exposed edge and primitive zero-footprint ray.
+TrimodularIP/Linkage/Crossing.lean	3D40C41D814AA34F	GroupOptimization.TrimodularIP.Linkage.Turn.restrict	lem:cross	HELPER	Receding turn remains incident under support restriction.

@@ -1,0 +1,3 @@
+File	SHA	Name	Label	Verdict	Scope
+TrimodularIP/Timing/EmptyCost.lean	F8A6FE5BBB900899	GroupOptimization.TrimodularIP.Label.zeroDirect	eq:tu-label	PARTIAL	For a variable cost with n = 0 and integer target exactly zero, the unique empty variable vector satisfies the box, fixed rows and congruence. Its encoded optimal answer meets the direct objective contract for any number of rows.
+TrimodularIP/Timing/EmptyCost.lean	F8A6FE5BBB900899	GroupOptimization.TrimodularIP.Label.zeroPrice	eq:tu-label	PARTIAL	For prices on Dy with m = 0 and integer target exactly zero, the n-dimensional zero vector is feasible. The price and secondary weight are both empty sums for every feasible vector, so this encoded answer also meets the tie-break requirement.

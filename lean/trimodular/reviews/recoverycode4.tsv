@@ -1,0 +1,2 @@
+File	SHA	Name	Label	Verdict	Scope
+TrimodularIP/RecoveryCode/Decision.lean	4191444B1F5842BF	GroupOptimization.TrimodularIP.UnitBox.binarySolver_of_timedTests	thm:decision	PARTIAL	Timed solver for a unit box assumes timed tests with charged weight and compression already instantiated

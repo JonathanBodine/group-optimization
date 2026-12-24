@@ -1,0 +1,4 @@
+File	SHA	Name	Label	Verdict	Scope
+TrimodularIP/Rounding/LogFinal.lean	DD05A47747B47622	GroupOptimization.TrimodularIP.Batching.System.log_final_budget	lem:dyadic	HELPER	At scale 1/T for positive T the telescoping error allowance is exactly 18/(c√log(2T)).
+TrimodularIP/Rounding/LogFinal.lean	DD05A47747B47622	GroupOptimization.TrimodularIP.Batching.System.Stage.log_final	lem:dyadic	HELPER	The final allowance yields row error 216/(c√log(2T)) above one and deficit at most 1 + 2/ε + 648/(c√log(2T)). The credit inequality uses nonnegative retained loss. Total loss stays at most two.
+TrimodularIP/Rounding/LogFinal.lean	DD05A47747B47622	GroupOptimization.TrimodularIP.Batching.System.Stage.last_estimates	lem:dyadic	HELPER	For positive extraction constant and sufficiently large target, the explicit final estimates give row magnitudes at most two and at least T²/2 entries before the last extraction.

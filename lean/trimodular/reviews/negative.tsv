@@ -1,0 +1,71 @@
+File	SHA	Name	Label	Verdict	Scope
+TrimodularIP/Negative/Auxiliary.lean	C8433099BFEC50CB	GroupOptimization.TrimodularIP.Negative.split_rows	lem:onesign	HELPER	Pair of rows representing the signed gain and a dominating dual price.
+TrimodularIP/Negative/Auxiliary.lean	C8433099BFEC50CB	GroupOptimization.TrimodularIP.Negative.tight	lem:onesign	HELPER	Coordinate equality on positive support under a tight price comparison.
+TrimodularIP/Negative/Auxiliary.lean	C8433099BFEC50CB	GroupOptimization.TrimodularIP.Negative.reward	lem:onesign	HELPER	Charged reward thirty, otherwise absolute gain.
+TrimodularIP/Negative/Auxiliary.lean	C8433099BFEC50CB	GroupOptimization.TrimodularIP.Negative.up	lem:onesign	HELPER	Uncharged nonnegative-gain class.
+TrimodularIP/Negative/Auxiliary.lean	C8433099BFEC50CB	GroupOptimization.TrimodularIP.Negative.down	lem:onesign	HELPER	Uncharged negative-gain class.
+TrimodularIP/Negative/Auxiliary.lean	C8433099BFEC50CB	GroupOptimization.TrimodularIP.Negative.divide	lem:onesign	HELPER	Load and objective split into three classes.
+TrimodularIP/Negative/Auxiliary.lean	C8433099BFEC50CB	GroupOptimization.TrimodularIP.Negative.pay_charged	lem:onesign	HELPER	Cover at level thirty dominates thirty times charged weight.
+TrimodularIP/Negative/Auxiliary.lean	C8433099BFEC50CB	GroupOptimization.TrimodularIP.Negative.auxiliary	lem:onesign	HELPER	Auxiliary LP supplies a signed split, charged subpacking and exterior bound.
+TrimodularIP/Negative/Colors.lean	205BFE238C19CBEE	GroupOptimization.TrimodularIP.Negative.factor	lem:onesign	HELPER	Factor three times ten to the seventh.
+TrimodularIP/Negative/Colors.lean	205BFE238C19CBEE	GroupOptimization.TrimodularIP.Negative.factor_pos	lem:onesign	HELPER	Positive estimate coefficient.
+TrimodularIP/Negative/Colors.lean	205BFE238C19CBEE	GroupOptimization.TrimodularIP.Negative.zero_support	lem:onesign	HELPER	Nonnegative row vanishing forces support avoidance.
+TrimodularIP/Negative/Colors.lean	205BFE238C19CBEE	GroupOptimization.TrimodularIP.Negative.zero_dot	lem:onesign	HELPER	Avoiding the row support forces zero reading.
+TrimodularIP/Negative/Colors.lean	205BFE238C19CBEE	GroupOptimization.TrimodularIP.Negative.rainbow_rows	lem:onesign	HELPER	Conditional rainbow split of the positive row on the zero face.
+TrimodularIP/Negative/Colors.lean	205BFE238C19CBEE	GroupOptimization.TrimodularIP.Negative.color_estimate	lem:onesign	HELPER	Three row bounds and a deficient color conditional on the marking switch.
+TrimodularIP/Negative/Cover.lean	C74C3B8B652F8400	GroupOptimization.TrimodularIP.Negative.markov	lem:onesign	HELPER	Weight bound through the smaller-count cutoff thirty.
+TrimodularIP/Negative/Cover.lean	C74C3B8B652F8400	GroupOptimization.TrimodularIP.Negative.split_weight	lem:onesign	HELPER	Transfer signed split cost into a bound for the charged part.
+TrimodularIP/Negative/Cover.lean	C74C3B8B652F8400	GroupOptimization.TrimodularIP.Negative.cover	lem:onesign	HELPER	Conditional unit cover costs at most 2340 times the induction bound.
+TrimodularIP/Negative/Dual.lean	F03BE8AF088894CC	GroupOptimization.TrimodularIP.Negative.Fits.weight	lem:onesign	HELPER	Weight bounded by total available capacity.
+TrimodularIP/Negative/Dual.lean	F03BE8AF088894CC	GroupOptimization.TrimodularIP.Negative.dual	lem:onesign	HELPER	Reward LP optimum and nonnegative dual price.
+TrimodularIP/Negative/Dual.lean	F03BE8AF088894CC	GroupOptimization.TrimodularIP.Negative.Cap.price	lem:onesign	HELPER	Unit price of cost at most the packing bound.
+TrimodularIP/Negative/Induction.lean	52C28565B2870A8D	GroupOptimization.TrimodularIP.Negative.Small.drop	lem:onesign	HELPER	Representation change bounded by the preceding induction estimate.
+TrimodularIP/Negative/Induction.lean	52C28565B2870A8D	GroupOptimization.TrimodularIP.Negative.color_capacity	lem:onesign	HELPER	Capacity of one deficient color subclass.
+TrimodularIP/Negative/Induction.lean	52C28565B2870A8D	GroupOptimization.TrimodularIP.Negative.Pure.one_side	lem:onesign	HELPER	Capacity bound for live positive row conditional on the marking switch.
+TrimodularIP/Negative/Induction.lean	52C28565B2870A8D	GroupOptimization.TrimodularIP.Negative.limit	lem:onesign	HELPER	Explicit recurrence for the induction constants.
+TrimodularIP/Negative/Induction.lean	52C28565B2870A8D	GroupOptimization.TrimodularIP.Negative.Pure.induction	lem:onesign	HELPER	All smaller-count levels from the pure case conditional on the marking switch.
+TrimodularIP/Negative/OneSign.lean	34EB18D2F16D1E44	GroupOptimization.TrimodularIP.Packing.price_cover	lem:onesign	HELPER	A cover controls the entire packing including repeated rays.
+TrimodularIP/Negative/OneSign.lean	34EB18D2F16D1E44	GroupOptimization.TrimodularIP.reduction_of_negative	lem:onesign	PARTIAL	Exact uniform one-sign reduction given negative gains, the signed split result and the marked switch.
+TrimodularIP/Negative/OneSign.lean	34EB18D2F16D1E44	GroupOptimization.TrimodularIP.reductionToNonnegativeGains	lem:onesign	PARTIAL	Uniform gain-one hypothesis implies a uniform charged bound conditional on integral decomposition, signed split and marked switch.
+TrimodularIP/Negative/OneSign.lean	34EB18D2F16D1E44	GroupOptimization.TrimodularIP.weightOfChargedCircuits_of_positive	thm:mass	PARTIAL	Conditional mass conclusion also assumes the positive gain bound.
+TrimodularIP/Negative/Pack.lean	D87D13746BA8B378	GroupOptimization.TrimodularIP.Negative.Dir	lem:onesign	HELPER	Finite LP variable type of all positive primitive circuits.
+TrimodularIP/Negative/Pack.lean	D87D13746BA8B378	GroupOptimization.TrimodularIP.Negative.Dir.vec	lem:onesign	HELPER	Underlying integer circuit.
+TrimodularIP/Negative/Pack.lean	D87D13746BA8B378	GroupOptimization.TrimodularIP.Negative.Dir.circ	lem:onesign	HELPER	Circuit membership.
+TrimodularIP/Negative/Pack.lean	D87D13746BA8B378	GroupOptimization.TrimodularIP.Negative.Dir.nn	lem:onesign	HELPER	Nonnegative entries.
+TrimodularIP/Negative/Pack.lean	D87D13746BA8B378	GroupOptimization.TrimodularIP.Negative.Dir.mem	lem:onesign	HELPER	Real vector in the subspace.
+TrimodularIP/Negative/Pack.lean	D87D13746BA8B378	GroupOptimization.TrimodularIP.Negative.Dir.pos	lem:onesign	HELPER	Nonnegative real entries.
+TrimodularIP/Negative/Pack.lean	D87D13746BA8B378	GroupOptimization.TrimodularIP.Negative.Dir.finite	lem:onesign	HELPER	Finite LP variable type in a unit space.
+TrimodularIP/Negative/Pack.lean	D87D13746BA8B378	GroupOptimization.TrimodularIP.Negative.Dir.total_ge_one	lem:onesign	HELPER	Each direction has total reading at least one.
+TrimodularIP/Negative/Pack.lean	D87D13746BA8B378	GroupOptimization.TrimodularIP.Negative.live	lem:onesign	HELPER	Charged iff the reading is nonzero modulo three.
+TrimodularIP/Negative/Pack.lean	D87D13746BA8B378	GroupOptimization.TrimodularIP.Negative.load	lem:onesign	HELPER	Weighted sum of directions.
+TrimodularIP/Negative/Pack.lean	D87D13746BA8B378	GroupOptimization.TrimodularIP.Negative.loadMap	lem:onesign	HELPER	Linear form of the load map.
+TrimodularIP/Negative/Pack.lean	D87D13746BA8B378	GroupOptimization.TrimodularIP.Negative.load_mem	lem:onesign	HELPER	The load belongs to the space.
+TrimodularIP/Negative/Pack.lean	D87D13746BA8B378	GroupOptimization.TrimodularIP.Negative.load_le	lem:onesign	HELPER	Monotonicity of circuit loads.
+TrimodularIP/Negative/Pack.lean	D87D13746BA8B378	GroupOptimization.TrimodularIP.Negative.load_nn	lem:onesign	HELPER	Nonnegative load from nonnegative weights.
+TrimodularIP/Negative/Pack.lean	D87D13746BA8B378	GroupOptimization.TrimodularIP.Negative.load_eval	lem:onesign	HELPER	Linear evaluation on a load.
+TrimodularIP/Negative/Pack.lean	D87D13746BA8B378	GroupOptimization.TrimodularIP.Negative.load_dot	lem:onesign	HELPER	Row evaluation on a load.
+TrimodularIP/Negative/Pack.lean	D87D13746BA8B378	GroupOptimization.TrimodularIP.Negative.cut	lem:onesign	HELPER	Restrict weights to a predicate.
+TrimodularIP/Negative/Pack.lean	D87D13746BA8B378	GroupOptimization.TrimodularIP.Negative.cut_pos	lem:onesign	HELPER	Positive restricted weights characterize surviving terms.
+TrimodularIP/Negative/Pack.lean	D87D13746BA8B378	GroupOptimization.TrimodularIP.Negative.Fits	lem:onesign	HELPER	Feasibility for position capacities.
+TrimodularIP/Negative/Pack.lean	D87D13746BA8B378	GroupOptimization.TrimodularIP.Negative.Fits.cut	lem:onesign	HELPER	Sublists preserve feasibility.
+TrimodularIP/Negative/Pack.lean	D87D13746BA8B378	GroupOptimization.TrimodularIP.Negative.Cap	lem:onesign	HELPER	Uniform weight bound for all feasible weight vectors on a specified class.
+TrimodularIP/Negative/Pack.lean	D87D13746BA8B378	GroupOptimization.TrimodularIP.Negative.Cap.mono	lem:onesign	HELPER	Passing to a subclass preserves its cap.
+TrimodularIP/Negative/Pack.lean	D87D13746BA8B378	GroupOptimization.TrimodularIP.Negative.Cap.union	lem:onesign	HELPER	Two-class union bound.
+TrimodularIP/Negative/Pack.lean	D87D13746BA8B378	GroupOptimization.TrimodularIP.Negative.three	lem:onesign	HELPER	Three-class union bound with common cap.
+TrimodularIP/Negative/Pure.lean	000A9B490AE3B94F	GroupOptimization.TrimodularIP.Negative.residues	lem:onesign	HELPER	Charge and target residues transported through the position embedding.
+TrimodularIP/Negative/Pure.lean	000A9B490AE3B94F	GroupOptimization.TrimodularIP.Negative.chart_pack	lem:onesign	HELPER	Feasible position weights give a packing below z with the correct displacement.
+TrimodularIP/Negative/Pure.lean	000A9B490AE3B94F	GroupOptimization.TrimodularIP.Negative.target_cap	lem:onesign	HELPER	Target-residue directions have weight at most two.
+TrimodularIP/Negative/Pure.lean	000A9B490AE3B94F	GroupOptimization.TrimodularIP.Negative.SignedAt	lem:onesign	HELPER	One signed gain bound specialized to a chart and the circuit index type.
+TrimodularIP/Negative/Pure.lean	000A9B490AE3B94F	GroupOptimization.TrimodularIP.Negative.pure_cap	lem:onesign	HELPER	Both signed bounds imply a pure bound including target directions.
+TrimodularIP/Negative/Rep.lean	9E9C9F61254CF600	GroupOptimization.TrimodularIP.Negative.Rep	lem:onesign	HELPER	Either orientation of an integral difference representation.
+TrimodularIP/Negative/Rep.lean	9E9C9F61254CF600	GroupOptimization.TrimodularIP.Negative.Rep.swap	lem:onesign	HELPER	Exchange the two signs.
+TrimodularIP/Negative/Rep.lean	9E9C9F61254CF600	GroupOptimization.TrimodularIP.Negative.Rep.eq_abs	lem:onesign	HELPER	Absolute gain independent of orientation.
+TrimodularIP/Negative/Rep.lean	9E9C9F61254CF600	GroupOptimization.TrimodularIP.Negative.Rep.change	lem:onesign	HELPER	Replacing a difference by an equivalent difference preserves representation.
+TrimodularIP/Negative/Rep.lean	9E9C9F61254CF600	GroupOptimization.TrimodularIP.Negative.improve	lem:onesign	HELPER	Integral replacement and real split with exact saving identity.
+TrimodularIP/Negative/Rep.lean	9E9C9F61254CF600	GroupOptimization.TrimodularIP.Negative.Pure	lem:onesign	HELPER	Charged weight bound when the second count vanishes.
+TrimodularIP/Negative/Rep.lean	9E9C9F61254CF600	GroupOptimization.TrimodularIP.Negative.Small	lem:onesign	HELPER	Weight bound for a bounded smaller position count.
+TrimodularIP/Negative/Rep.lean	9E9C9F61254CF600	GroupOptimization.TrimodularIP.Negative.Pure.base	lem:onesign	HELPER	Smaller-count zero from both orientations.
+TrimodularIP/Negative/Theorem.lean	34C018C8F3775141	GroupOptimization.TrimodularIP.Packing.member	thm:negative	HELPER	A positive-weight term belongs to the support face.
+TrimodularIP/Negative/Theorem.lean	34C018C8F3775141	GroupOptimization.TrimodularIP.Negative.extract_face	thm:negative	HELPER	Conditional extraction estimate on the nonpositive-gain face.
+TrimodularIP/Negative/Theorem.lean	34C018C8F3775141	GroupOptimization.TrimodularIP.negativeGains_of_clique	thm:negative	PARTIAL	Negative gain bound conditional on integral decomposition, clique exclusion and marked switch.
+TrimodularIP/Negative/Theorem.lean	34C018C8F3775141	GroupOptimization.TrimodularIP.negativeGains	thm:negative	PARTIAL	All gain minus two packings with correct face sign and no residue exclusions, conditional on integral decomposition and marked switch.

@@ -1,0 +1,11 @@
+File	SHA	Name	Label	Verdict	Scope
+TrimodularIP/BitCode/Reference.lean	883AC415F3493D7A	GroupOptimization.TrimodularIP.Nearby.Reference	lem:bit	HELPER	Data with rational query and existential modular row dependence
+TrimodularIP/BitCode/Reference.lean	883AC415F3493D7A	GroupOptimization.TrimodularIP.Nearby.Reference.source	lem:bit	HELPER	Raw instance, threshold, rational point and row mask
+TrimodularIP/BitCode/Reference.lean	883AC415F3493D7A	GroupOptimization.TrimodularIP.Nearby.Reference.ok	lem:bit	HELPER	Accept qualifying integer point or margin-one separation
+TrimodularIP/BitCode/Reference.lean	883AC415F3493D7A	GroupOptimization.TrimodularIP.Nearby.Reference.job	lem:bit	HELPER	Pass reference slacks into row solver
+TrimodularIP/BitCode/Reference.lean	883AC415F3493D7A	GroupOptimization.TrimodularIP.Nearby.Reference.positive	lem:bit	HELPER	Nonempty dependent row witness forces positive dimension
+TrimodularIP/BitCode/Reference.lean	883AC415F3493D7A	GroupOptimization.TrimodularIP.Nearby.Reference.arg	lem:bit	HELPER	Read original source
+TrimodularIP/BitCode/Reference.lean	883AC415F3493D7A	GroupOptimization.TrimodularIP.Nearby.Reference.seed	lem:bit	HELPER	Compute seed from unit box
+TrimodularIP/BitCode/Reference.lean	883AC415F3493D7A	GroupOptimization.TrimodularIP.Nearby.Reference.readPrime	lem:bit	HELPER	Determine prime via determinant of basis containing marked rows
+TrimodularIP/BitCode/Reference.lean	883AC415F3493D7A	GroupOptimization.TrimodularIP.Nearby.Reference.prepare	lem:bit	HELPER	Build augmented input including computed prime and slacks
+TrimodularIP/BitCode/Reference.lean	883AC415F3493D7A	GroupOptimization.TrimodularIP.Nearby.Reference.timed	lem:bit	PARTIAL	Lemma 3.3(a) on original rational inputs for every fixed K. Construction of J in part (b) is separate

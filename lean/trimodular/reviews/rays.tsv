@@ -1,0 +1,119 @@
+File	SHA	Name	Label	Verdict	Scope
+TrimodularChallenges/Positions.lean	45F8EF6DCCA67692	GroupOptimization.TrimodularIP.HasIdentityRows	lem:chart	HELPER	Each coordinate occurs as a linear evaluation of a D row.
+TrimodularChallenges/Positions.lean	45F8EF6DCCA67692	GroupOptimization.TrimodularIP.PrimitiveExtremeRay	lem:chart	HELPER	Nonzero integral vector of content one in the cone, extreme under real cone splittings.
+TrimodularChallenges/Positions.lean	45F8EF6DCCA67692	GroupOptimization.TrimodularIP.ChartRays	lem:chart	PARTIAL	Encodes all of (d) with a bijection, binary readings, positive real sums and multiset integral sums. Requires the chart matrix conditions separately.
+TrimodularChallenges/Gains.lean	A96964D429E294D2	GroupOptimization.TrimodularIP.displacement	lem:onesign	HELPER	Finite weighted sum in displacement coordinates. Signs are imposed by Packing.
+TrimodularChallenges/Gains.lean	A96964D429E294D2	GroupOptimization.TrimodularIP.Packing	lem:onesign	HELPER	Only positive terms must be rays. Domination is on D readings.
+TrimodularChallenges/Gains.lean	A96964D429E294D2	GroupOptimization.TrimodularIP.gain	lem:onesign	HELPER	Three times a designated loose row evaluation, allowing row permutation.
+TrimodularChallenges/Gains.lean	A96964D429E294D2	GroupOptimization.TrimodularIP.SignedGainBound	lem:onesign	HELPER	Uniform bound parameterized by gain with the corresponding weak sign on the support face.
+TrimodularChallenges/Gains.lean	A96964D429E294D2	GroupOptimization.TrimodularIP.NegativeGains	thm:negative	MATCH	Gain −2 gives h ≤ 0 on the packing face with no residue restriction there.
+TrimodularChallenges/Gains.lean	A96964D429E294D2	GroupOptimization.TrimodularIP.PositiveGains	thm:positive	MATCH	Gain 1 gives h ≥ 0 on the packing face. Bound precedes all data and the designated row.
+TrimodularChallenges/Gains.lean	A96964D429E294D2	GroupOptimization.TrimodularIP.ChargedPackingBound	lem:onesign	HELPER	Uniform weight bound for every charged packing under the mass hypotheses.
+TrimodularChallenges/Gains.lean	A96964D429E294D2	GroupOptimization.TrimodularIP.ReductionToNonnegativeGains	lem:onesign	MATCH	The uniform gain-one bound implies a uniform bound for all charged packings.
+TrimodularChallenges/Mass.lean	AE7EBF4ADF2D14E2	GroupOptimization.TrimodularIP.RoundingRows	lem:random-round	HELPER	Identity, full minors and common integral residue only. Allows a zero character.
+TrimodularChallenges/Mass.lean	AE7EBF4ADF2D14E2	GroupOptimization.TrimodularIP.OnSupportFace	thm:mass	HELPER	Zero D readings of the reference vector remain zero in the cone.
+TrimodularChallenges/Mass.lean	AE7EBF4ADF2D14E2	GroupOptimization.TrimodularIP.InQ3	thm:mass	HELPER	Both closed slabs with the original signs of F.
+TrimodularChallenges/Mass.lean	AE7EBF4ADF2D14E2	GroupOptimization.TrimodularIP.TargetResidue	thm:mass	HELPER	Divisibility test for residue two.
+TrimodularChallenges/Mass.lean	AE7EBF4ADF2D14E2	GroupOptimization.TrimodularIP.Charged	thm:mass	HELPER	Nonzero residue on the integer vector.
+TrimodularChallenges/Mass.lean	AE7EBF4ADF2D14E2	GroupOptimization.TrimodularIP.stacked	thm:mass	HELPER	Vertical stack of real D and F.
+TrimodularChallenges/Mass.lean	AE7EBF4ADF2D14E2	GroupOptimization.TrimodularIP.ConePrice	thm:mass	HELPER	Nonnegative loss on the entire cone.
+TrimodularChallenges/Mass.lean	AE7EBF4ADF2D14E2	GroupOptimization.TrimodularIP.NoCheapTarget	thm:mass	HELPER	Every integral slab target has loss strictly above one.
+TrimodularChallenges/Mass.lean	AE7EBF4ADF2D14E2	GroupOptimization.TrimodularIP.PositionRay	thm:mass	HELPER	Nonnegative column circuit reading. Equivalent to a primitive extreme generator under the D hypotheses of 3.2(d).
+TrimodularChallenges/Mass.lean	AE7EBF4ADF2D14E2	GroupOptimization.TrimodularIP.IntegralWeightBound	thm:integral	HELPER	Multiset sum supplies integral v in K. Full norm bound and support-face exclusion apply to the sum.
+TrimodularChallenges/Mass.lean	AE7EBF4ADF2D14E2	GroupOptimization.TrimodularIP.MassRows	thm:mass	HELPER	All square minors, identity, nonempty F and integral 3F with one common nonzero reduction.
+TrimodularChallenges/Mass.lean	AE7EBF4ADF2D14E2	GroupOptimization.TrimodularIP.MassData	thm:mass	HELPER	Matrix conditions plus cone price, slab membership, loss at most two and strict exclusion.
+TrimodularChallenges/Mass.lean	AE7EBF4ADF2D14E2	GroupOptimization.TrimodularIP.IntegralDecompositions	thm:integral	MATCH	Absolute natural bound over every ray multiset with the required sum conditions, counting repetitions.
+TrimodularChallenges/Mass.lean	AE7EBF4ADF2D14E2	GroupOptimization.TrimodularIP.WeightOfChargedCircuits	thm:mass	MATCH	One integer R ≥ 2 for every instance and finite nonnegative decomposition. Zero coefficients need no ray condition.
+TrimodularIP/Structure/Extreme.lean	B9E36659D5DEAAC8	GroupOptimization.TrimodularIP.HasIdentityRows.integral	lem:chart	HELPER	Identity evaluations restrict to integral vectors.
+TrimodularIP/Structure/Extreme.lean	B9E36659D5DEAAC8	GroupOptimization.TrimodularIP.HasIdentityRows.int_injective	lem:chart	HELPER	The position map is injective over the integers.
+TrimodularIP/Structure/Extreme.lean	B9E36659D5DEAAC8	GroupOptimization.TrimodularIP.HasIdentityRows.empty	lem:chart	HELPER	TU with identity supplies rounding hypotheses for an empty loose block.
+TrimodularIP/Structure/Extreme.lean	B9E36659D5DEAAC8	GroupOptimization.TrimodularIP.HasIdentityRows.content	lem:chart	HELPER	Identity rows make the gcd of absolute entries invariant under D.
+TrimodularIP/Structure/Extreme.lean	B9E36659D5DEAAC8	GroupOptimization.TrimodularIP.positionRay_iff	lem:chart	HELPER	Under rounding hypotheses a nonnegative circuit reading is equivalent to a primitive extreme ray.
+TrimodularIP/Structure/Extreme.lean	B9E36659D5DEAAC8	GroupOptimization.TrimodularIP.decomposePositionReal	lem:chart	HELPER	Positive real ray decomposition with at most the column dimension many terms.
+TrimodularIP/Structure/Extreme.lean	B9E36659D5DEAAC8	GroupOptimization.TrimodularIP.chartRays	lem:chart	PARTIAL	All of (d) under identity and TU, independently of the derivation of those conditions in (a).
+TrimodularIP/Structure/RayBounds.lean	758D674A7F35947B	GroupOptimization.TrimodularIP.MassRows.rounding	thm:mass	HELPER	Specializes the all-orders bound to the full-column case.
+TrimodularIP/Structure/RayBounds.lean	758D674A7F35947B	GroupOptimization.TrimodularIP.MassRows.tu	thm:mass	HELPER	Integral position block is totally unimodular.
+TrimodularIP/Structure/RayBounds.lean	758D674A7F35947B	GroupOptimization.TrimodularIP.RoundingRows.full	thm:mass	HELPER	Identity rows give full column rank.
+TrimodularIP/Structure/RayBounds.lean	758D674A7F35947B	GroupOptimization.TrimodularIP.det_replace_single	thm:mass	HELPER	Replacing row j multiplies the determinant by the new row evaluated on inverse column j.
+TrimodularIP/Structure/RayBounds.lean	758D674A7F35947B	GroupOptimization.TrimodularIP.MassRows.loose_le	thm:mass	HELPER	Each loose row has absolute reading at most one on a ray.
+TrimodularIP/Structure/RayBounds.lean	758D674A7F35947B	GroupOptimization.TrimodularIP.MassRows.gain_eq	thm:mass	HELPER	Gain on any integral vector differs from its character evaluation by an integer multiple of three.
+TrimodularIP/Structure/RayBounds.lean	758D674A7F35947B	GroupOptimization.TrimodularIP.MassRows.target_in_box	lem:support	HELPER	Every residue-two ray belongs to the slab box before imposing the face exclusion.
+TrimodularIP/Structure/Packing.lean	3BB9BDCAF430CC70	GroupOptimization.TrimodularIP.ConePrice.mono	lem:onesign	HELPER	Loss is monotone under coordinatewise domination after applying D.
+TrimodularIP/Structure/Packing.lean	3BB9BDCAF430CC70	GroupOptimization.TrimodularIP.MassRows.other_gains	lem:onesign	HELPER	Charged rays outside the target class have gains 1 or −2 at any loose row.
+TrimodularIP/Structure/Packing.lean	3BB9BDCAF430CC70	GroupOptimization.TrimodularIP.price_displacement	lem:onesign	HELPER	Loss of the displacement is the weighted loss sum.
+TrimodularIP/Structure/Packing.lean	3BB9BDCAF430CC70	GroupOptimization.TrimodularIP.positions_displacement	lem:onesign	HELPER	Position readings commute with finite weighted sums.
+TrimodularIP/Structure/Packing.lean	3BB9BDCAF430CC70	GroupOptimization.TrimodularIP.Packing.le	lem:onesign	HELPER	Shrinking coefficients decreases every position reading weakly.
+TrimodularIP/Structure/Packing.lean	3BB9BDCAF430CC70	GroupOptimization.TrimodularIP.Packing.mono	lem:onesign	HELPER	Any nonnegative coefficientwise subpacking remains below z.
+TrimodularIP/Structure/Packing.lean	3BB9BDCAF430CC70	GroupOptimization.TrimodularIP.Packing.restrict	lem:onesign	HELPER	Zeroing all terms outside a predicate preserves packing.
+TrimodularIP/Structure/Packing.lean	3BB9BDCAF430CC70	GroupOptimization.TrimodularIP.Packing.in_cone	lem:onesign	HELPER	Packing displacements satisfy the position cone inequalities.
+TrimodularIP/Structure/Packing.lean	3BB9BDCAF430CC70	GroupOptimization.TrimodularIP.Packing.face	lem:onesign	HELPER	The displacement lies on the support face of z.
+TrimodularIP/Structure/Packing.lean	3BB9BDCAF430CC70	GroupOptimization.TrimodularIP.Packing.loss_bound	lem:onesign	HELPER	Total weighted loss is at most two.
+TrimodularIP/Structure/Packing.lean	3BB9BDCAF430CC70	GroupOptimization.TrimodularIP.Packing.heavy_bound	lem:onesign	HELPER	Selected weight times any common loss lower bound is at most two.
+TrimodularIP/Structure/Packing.lean	3BB9BDCAF430CC70	GroupOptimization.TrimodularIP.Packing.target_weight	lem:onesign	HELPER	The residue-two portion of any packing has weight at most two.
+TrimodularIP/Structure/Packing.lean	3BB9BDCAF430CC70	GroupOptimization.TrimodularIP.weightOfChargedCircuits_of_packing	thm:mass	PARTIAL	The entire mass conclusion follows conditionally from the uniform charged packing bound.
+TrimodularIP/Structure/Packing.lean	3BB9BDCAF430CC70	GroupOptimization.TrimodularIP.weightOfChargedCircuits_of_onesign	thm:mass	PARTIAL	The entire mass conclusion follows conditionally from 9.2 and 10.1.
+TrimodularIP/Structure/Minors.lean	F80D0D8DB8EDCF96	GroupOptimization.TrimodularIP.FullMinorBound	lem:chart	HELPER	Absolute determinant bound with all columns and arbitrary n row indices.
+TrimodularIP/Structure/Minors.lean	F80D0D8DB8EDCF96	GroupOptimization.TrimodularIP.SquareMinorBound	lem:chart	HELPER	Bound of every square order allowing repeated selectors.
+TrimodularIP/Structure/Minors.lean	F80D0D8DB8EDCF96	GroupOptimization.TrimodularIP.SignedRows	lem:chart	HELPER	Each selected row equals a source row up to sign.
+TrimodularIP/Structure/Minors.lean	F80D0D8DB8EDCF96	GroupOptimization.TrimodularIP.SignedRows.refl	lem:chart	HELPER	The original rows are a signed selection.
+TrimodularIP/Structure/Minors.lean	F80D0D8DB8EDCF96	GroupOptimization.TrimodularIP.SignedRows.trans	lem:chart	HELPER	Signed row selections compose.
+TrimodularIP/Structure/Minors.lean	F80D0D8DB8EDCF96	GroupOptimization.TrimodularIP.SignedRows.fromRows	lem:chart	HELPER	Stacking two selections preserves the common source.
+TrimodularIP/Structure/Minors.lean	F80D0D8DB8EDCF96	GroupOptimization.TrimodularIP.SignedRows.mul	lem:chart	HELPER	Right multiplication respects signed selection.
+TrimodularIP/Structure/Minors.lean	F80D0D8DB8EDCF96	GroupOptimization.TrimodularIP.SignedRows.minor	lem:chart	HELPER	Each selected minor has the absolute value of a source minor on the same columns.
+TrimodularIP/Structure/Minors.lean	F80D0D8DB8EDCF96	GroupOptimization.TrimodularIP.FullMinorBound.select	lem:chart	HELPER	Signed selections inherit the full-column bound.
+TrimodularIP/Structure/Minors.lean	F80D0D8DB8EDCF96	GroupOptimization.TrimodularIP.SquareMinorBound.select	lem:chart	HELPER	Signed selections inherit all square bounds.
+TrimodularIP/Structure/Minors.lean	F80D0D8DB8EDCF96	GroupOptimization.TrimodularIP.completeMinor	lem:chart	HELPER	Identity rows complete any injective column selection to a full determinant in a suitable row order.
+TrimodularIP/Structure/Minors.lean	F80D0D8DB8EDCF96	GroupOptimization.TrimodularIP.FullMinorBound.complete	lem:chart	HELPER	With identity rows and nonnegative bound, full minors control every square minor.
+TrimodularIP/Structure/Minors.lean	F80D0D8DB8EDCF96	GroupOptimization.TrimodularIP.SquareMinorBound.entry	lem:chart	HELPER	Order-one minors bound individual entries.
+TrimodularIP/Structure/Minors.lean	F80D0D8DB8EDCF96	GroupOptimization.TrimodularIP.fullMinorBound_of_rank	lem:chart	HELPER	Full rational column rank transfers the rank promise to the full real determinant bound.
+TrimodularIP/Structure/Minors.lean	F80D0D8DB8EDCF96	GroupOptimization.TrimodularIP.FullMinorBound.change_basis	lem:chart	HELPER	An invertible basis divides the full bound by its absolute determinant.
+TrimodularIP/Structure/Minors.lean	F80D0D8DB8EDCF96	GroupOptimization.TrimodularIP.FullMinorBound.tableau	lem:chart	PARTIAL	Gives the transformed square-minor estimate of (a) for signed basis rows and any transformed signed selection. Requires the basis and determinant data.
+TrimodularIP/Reduction/Lineality.lean	62BCC6C89CCC9D84	GroupOptimization.TrimodularIP.Instance.MinCorrect	prop:unit	HELPER	Minimization outcome for the original inequalities and homogeneous direction constraints.
+TrimodularIP/Reduction/Lineality.lean	62BCC6C89CCC9D84	GroupOptimization.TrimodularIP.FullColumnMin	prop:unit	HELPER	Fixed program and degrees for rank-minor bounded full-column instances with rational cost.
+TrimodularIP/Reduction/Lineality.lean	62BCC6C89CCC9D84	GroupOptimization.TrimodularIP.Lineality.unit	prop:unit	HELPER	Singleton group and trivial labels on all variables.
+TrimodularIP/Reduction/Lineality.lean	62BCC6C89CCC9D84	GroupOptimization.TrimodularIP.Lineality.quotient	prop:unit	HELPER	Quotient labelling still has a subsingleton group.
+TrimodularIP/Reduction/Lineality.lean	62BCC6C89CCC9D84	GroupOptimization.TrimodularIP.Lineality.row	prop:unit	HELPER	Upper bounds alone with trivial group give the ordinary minimization outcome.
+TrimodularIP/Reduction/Lineality.lean	62BCC6C89CCC9D84	GroupOptimization.TrimodularIP.Lineality.result	prop:unit	HELPER	Encodes an answer satisfying minimization with the specified objective.
+TrimodularIP/Reduction/Lineality.lean	62BCC6C89CCC9D84	GroupOptimization.TrimodularIP.Lineality.labels	prop:unit	HELPER	Constructs trivial labels from dimension and seed.
+TrimodularIP/Reduction/Lineality.lean	62BCC6C89CCC9D84	GroupOptimization.TrimodularIP.Lineality.intervals	prop:unit	HELPER	Builds labelled row input with only upper bounds.
+TrimodularIP/Reduction/Lineality.lean	62BCC6C89CCC9D84	GroupOptimization.TrimodularIP.Lineality.reduce	prop:unit	HELPER	Computes an answer given a full-column solver, computed splitting factors and reduced rank and minor bounds.
+TrimodularIP/Reduction/Lineality.lean	62BCC6C89CCC9D84	GroupOptimization.TrimodularIP.Lineality.program	prop:unit	HELPER	Computes minimization from original rank-minor promise, seed and full-column solver.
+TrimodularIP/Reduction/Lineality.lean	62BCC6C89CCC9D84	GroupOptimization.TrimodularIP.Lineality.reverseCost	prop:unit	HELPER	Negates the rational numerator vector retaining its positive denominators.
+TrimodularIP/Reduction/Lineality.lean	62BCC6C89CCC9D84	GroupOptimization.TrimodularIP.Lineality.evaluate_reverse	prop:unit	HELPER	The reversed cost evaluates to the negative of the original for every integral vector.
+TrimodularIP/Reduction/Lineality.lean	62BCC6C89CCC9D84	GroupOptimization.TrimodularIP.Lineality.correct_reverse	prop:unit	HELPER	Outcome equivalence carries optimality, infeasibility and improving directions to maximization.
+TrimodularIP/Reduction/Lineality.lean	62BCC6C89CCC9D84	GroupOptimization.TrimodularIP.Lineality.flipCost	prop:unit	HELPER	Implements the cost reversal on encoded fractions.
+TrimodularIP/Reduction/Lineality.lean	62BCC6C89CCC9D84	GroupOptimization.TrimodularIP.Lineality.allCases	prop:unit	HELPER	Handles general input dimensions under the rank promise and full-column solver assumption.
+TrimodularIP/Reduction/Lineality.lean	62BCC6C89CCC9D84	GroupOptimization.TrimodularIP.trimodular_of_fullColumnMin	prop:unit	PARTIAL	Removes lineality and reverses the objective conditionally on a uniform full-column solver. Short unit-box construction remains separate.
+TrimodularIP/Reduction/PrimeBasis.lean	365164A020C86F02	GroupOptimization.TrimodularIP.PrimeBasis.W	prop:unit	HELPER	Step 1 matrix W at an arbitrary pivot with normalization imposed separately.
+TrimodularIP/Reduction/PrimeBasis.lean	365164A020C86F02	GroupOptimization.TrimodularIP.PrimeBasis.det_W	prop:unit	HELPER	Determinant equals p for pivot value one.
+TrimodularIP/Reduction/PrimeBasis.lean	365164A020C86F02	GroupOptimization.TrimodularIP.PrimeBasis.action	prop:unit	HELPER	Explicit action differs from the identity only at the pivot.
+TrimodularIP/Reduction/PrimeBasis.lean	365164A020C86F02	GroupOptimization.TrimodularIP.PrimeBasis.image_W	prop:unit	HELPER	The integer image is the kernel of the normalized congruence.
+TrimodularIP/Reduction/PrimeBasis.lean	365164A020C86F02	GroupOptimization.TrimodularIP.PrimeBasis.normalize	prop:unit	HELPER	For p in {2,3}, reduces coefficients to the stated range preserving the kernel and making the pivot one.
+TrimodularIP/Reduction/PrimeBasis.lean	365164A020C86F02	GroupOptimization.TrimodularIP.PrimeBasis.factor	prop:unit	HELPER	The normalized annihilator gives B = WC with C unimodular.
+TrimodularIP/Reduction/PrimeBasis.lean	365164A020C86F02	GroupOptimization.TrimodularIP.PrimeBasis.lattice	prop:unit	HELPER	A nontrivial annihilator characterizes the entire integer image at prime index two or three.
+TrimodularIP/Reduction/PrimeBasis.lean	365164A020C86F02	GroupOptimization.TrimodularIP.PrimeBasis.adjugate_row	prop:unit	HELPER	An adjugate entry survives modulo p, allowing either determinant sign.
+TrimodularIP/Reduction/PrimeBasis.lean	365164A020C86F02	GroupOptimization.TrimodularIP.PrimeBasis.adjugate_kills	prop:unit	HELPER	Each adjugate row annihilates the integer image modulo p.
+TrimodularIP/Reduction/PrimeBasis.lean	365164A020C86F02	GroupOptimization.TrimodularIP.PrimeBasis.small_basis	prop:unit	PARTIAL	Constructs the existential unimodular basis change BU = W for prime index. No bound for AU or algorithm here.
+TrimodularIP/Reduction/PrimeBasis.lean	365164A020C86F02	GroupOptimization.TrimodularIP.PrimeBasis.detects	lem:chart	HELPER	A vector outside the image is detected by an annihilator, as needed for the nonzero offset in (b).
+TrimodularIP/Reduction/PrimeBasis.lean	365164A020C86F02	GroupOptimization.TrimodularIP.PrimeBasis.agree	lem:chart	HELPER	Annihilators normalized to one on a common vector agree everywhere modulo p, supporting (c).
+TrimodularIP/Algorithm/Projection.lean	D3E7C40128189F28	GroupOptimization.TrimodularIP.Margin.Shadow	lem:distance	HELPER	Rational LP data and coordinate selection with explicit dimensions.
+TrimodularIP/Algorithm/Projection.lean	D3E7C40128189F28	GroupOptimization.TrimodularIP.Margin.realMatrix	lem:distance	HELPER	Embeds the rational matrix into the reals.
+TrimodularIP/Algorithm/Projection.lean	D3E7C40128189F28	GroupOptimization.TrimodularIP.Margin.cast_product	lem:distance	HELPER	Dot products are preserved by the rational embedding.
+TrimodularIP/Algorithm/Projection.lean	D3E7C40128189F28	GroupOptimization.TrimodularIP.Margin.rational_feasible	lem:distance	HELPER	Nonempty real feasible region supplies a rational feasible point.
+TrimodularIP/Algorithm/Projection.lean	D3E7C40128189F28	GroupOptimization.TrimodularIP.Margin.Shadow.points	lem:distance	HELPER	The real shadow X is the image of all real feasible points.
+TrimodularIP/Algorithm/Projection.lean	D3E7C40128189F28	GroupOptimization.TrimodularIP.Margin.Shadow.displayed	lem:distance	HELPER	Rational projection uses the same coordinate selector.
+TrimodularIP/Algorithm/Projection.lean	D3E7C40128189F28	GroupOptimization.TrimodularIP.Margin.Shadow.rational_mem	lem:distance	HELPER	A projected rational feasible point belongs to X.
+TrimodularIP/Algorithm/Projection.lean	D3E7C40128189F28	GroupOptimization.TrimodularIP.Margin.Shadow.rational_iff	lem:distance	HELPER	Nonempty X is equivalent to rational feasibility of the original LP.
+TrimodularIP/Algorithm/Projection.lean	D3E7C40128189F28	GroupOptimization.TrimodularIP.Margin.Shadow.Rows	lem:distance	HELPER	Rows comprise original constraints plus both deviations per coordinate.
+TrimodularIP/Algorithm/Projection.lean	D3E7C40128189F28	GroupOptimization.TrimodularIP.Margin.Shadow.Space	lem:distance	HELPER	The free distance variable is paired with the rational LP vector.
+TrimodularIP/Algorithm/Projection.lean	D3E7C40128189F28	GroupOptimization.TrimodularIP.Margin.Shadow.constraints	lem:distance	HELPER	Original constraints and signed coordinate differences with coefficient −1 on t.
+TrimodularIP/Algorithm/Projection.lean	D3E7C40128189F28	GroupOptimization.TrimodularIP.Margin.Shadow.rhs	lem:distance	HELPER	Original right sides followed by y and −y.
+TrimodularIP/Algorithm/Projection.lean	D3E7C40128189F28	GroupOptimization.TrimodularIP.Margin.Shadow.constraints_iff	lem:distance	HELPER	Distance LP feasibility gives precisely the feasible lift and absolute deviations at most t in both directions.
+TrimodularIP/Algorithm/Projection.lean	D3E7C40128189F28	GroupOptimization.TrimodularIP.Margin.Shadow.real_identity	lem:distance	HELPER	Dual stationarity on rational inputs extends to real vectors.
+TrimodularIP/Algorithm/Projection.lean	D3E7C40128189F28	GroupOptimization.TrimodularIP.Margin.Shadow.Certificate	lem:distance	HELPER	Feasible rational primal and nonnegative dual witnesses, normalized multipliers and objective equality for maximizing −t.
+TrimodularIP/Algorithm/Projection.lean	D3E7C40128189F28	GroupOptimization.TrimodularIP.Margin.Shadow.certificate_exists	lem:distance	HELPER	For positive dimension and nonempty X every rational query admits a certificate. No running time asserted.
+TrimodularIP/Algorithm/Projection.lean	D3E7C40128189F28	GroupOptimization.TrimodularIP.Margin.Shadow.Certificate.reply	lem:distance	HELPER	Threshold t ≤ ε gives the projected point, otherwise the difference of dual multipliers.
+TrimodularIP/Algorithm/Projection.lean	D3E7C40128189F28	GroupOptimization.TrimodularIP.Margin.Shadow.Certificate.unit	lem:distance	HELPER	Dual difference has all coordinates in the unit interval in absolute value.
+TrimodularIP/Algorithm/Projection.lean	D3E7C40128189F28	GroupOptimization.TrimodularIP.Margin.Shadow.Certificate.separates	lem:distance	HELPER	Every real shadow point has product with the cut relative to y at least t.
+TrimodularIP/Algorithm/Projection.lean	D3E7C40128189F28	GroupOptimization.TrimodularIP.Margin.Shadow.Certificate.valid	lem:distance	HELPER	Both near and far branches satisfy the projection specification.
+TrimodularIP/Algorithm/Projection.lean	D3E7C40128189F28	GroupOptimization.TrimodularIP.Margin.Shadow.distance_search	lem:distance	PARTIAL	Correctness for positive dimension with a certificate solver and valid oracle after 32k⁴+1 iterations. Does not supply binary complexity, empty or zero-dimensional branches.

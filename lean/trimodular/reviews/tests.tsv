@@ -1,0 +1,14 @@
+File	SHA	Name	Label	Verdict	Scope
+TrimodularIP/TestCode/Cases.lean	908D4F50B00CC3B4	GroupOptimization.TrimodularIP.UnitBox.Test.fractional	lem:threshold-test	HELPER	Conditional trial procedure using the optimal vertex, dual, nonnegative gap and fractional-point guards.
+TrimodularIP/TestCode/Cases.lean	908D4F50B00CC3B4	GroupOptimization.TrimodularIP.UnitBox.Test.vertex	lem:threshold-test	HELPER	Vertex path comparing threshold before calling the fractional algorithm.
+TrimodularIP/TestCode/Cases.lean	908D4F50B00CC3B4	GroupOptimization.TrimodularIP.UnitBox.Test.first	lem:threshold-test	HELPER	Uniform procedure on all promised test instances at fixed upper bound conditional on the fractional routine.
+TrimodularIP/TestCode/Budget.lean	6C81DCA356F0A04B	GroupOptimization.TrimodularIP.UnitBox.Test.budget	lem:threshold-test	HELPER	Dimension sum and maximum bit widths of encoded data and threshold, with trial bounded externally.
+TrimodularIP/TestCode/Budget.lean	6C81DCA356F0A04B	GroupOptimization.TrimodularIP.UnitBox.Test.words	lem:threshold-test	HELPER	Encoded data word count polynomial in the budget.
+TrimodularIP/TestCode/Budget.lean	6C81DCA356F0A04B	GroupOptimization.TrimodularIP.UnitBox.Test.pair	lem:threshold-test	HELPER	Combining two bounded register trees preserves the total size bound.
+TrimodularIP/TestCode/Budget.lean	6C81DCA356F0A04B	GroupOptimization.TrimodularIP.UnitBox.Test.sized	lem:threshold-test	HELPER	Full input including the trial and units meets the same polynomial bound.
+TrimodularIP/TestCode/Point.lean	048D7DD74246A1B7	GroupOptimization.TrimodularIP.UnitBox.fromSlacks	lem:threshold-test	HELPER	Gram left inverse applied after subtracting offsets.
+TrimodularIP/TestCode/Point.lean	048D7DD74246A1B7	GroupOptimization.TrimodularIP.UnitBox.rational_injective	lem:threshold-test	HELPER	Full-column rank ensures uniqueness over the rationals.
+TrimodularIP/TestCode/Point.lean	048D7DD74246A1B7	GroupOptimization.TrimodularIP.UnitBox.fromSlacks_slacks	lem:threshold-test	HELPER	Left inverse for the original rational slack calculation.
+TrimodularIP/TestCode/Point.lean	048D7DD74246A1B7	GroupOptimization.TrimodularIP.UnitBox.fromSlacks_spec	lem:threshold-test	HELPER	Every real point producing a consistent rational slack value is recovered exactly.
+TrimodularIP/TestCode/Point.lean	048D7DD74246A1B7	GroupOptimization.TrimodularIP.UnitBox.fromSlacksCode	lem:threshold-test	HELPER	Strongly polynomial register calculation of the original point on consistent rational input.
+TrimodularIP/TestCode/Timed.lean	F5B55D1BFAFD72E3	GroupOptimization.TrimodularIP.UnitBox.timedTests_of_fractional	lem:threshold-test	PARTIAL	A single program at each fixed upper bound for every trial between two and that bound, conditional on the fractional branch.

@@ -1,0 +1,737 @@
+% $ biblatex auxiliary file $
+% $ biblatex bbl format version 3.3 $
+% Do not modify the above lines!
+%
+% This is an auxiliary file used by the 'biblatex' package.
+% This file may safely be deleted. It will be recreated by
+% biber as required.
+%
+\begingroup
+\makeatletter
+\@ifundefined{ver@biblatex.sty}
+  {\@latex@error
+     {Missing 'biblatex' package}
+     {The bibliography requires the 'biblatex' package.}
+      \aftergroup\endinput}
+  {}
+\endgroup
+
+
+\refsection{0}
+  \datalist[entry]{nyt/global//global/global/global}
+    \entry{Alon1996}{article}{}{}
+      \name{author}{1}{}{%
+        {{hash=f7a4a7818d41bcfdc8addc9e20cdcbd8}{%
+           family={Alon},
+           familyi={A\bibinitperiod},
+           given={Noga},
+           giveni={N\bibinitperiod}}}%
+      }
+      \strng{namehash}{f7a4a7818d41bcfdc8addc9e20cdcbd8}
+      \strng{fullhash}{f7a4a7818d41bcfdc8addc9e20cdcbd8}
+      \strng{fullhashraw}{f7a4a7818d41bcfdc8addc9e20cdcbd8}
+      \strng{bibnamehash}{f7a4a7818d41bcfdc8addc9e20cdcbd8}
+      \strng{authorbibnamehash}{f7a4a7818d41bcfdc8addc9e20cdcbd8}
+      \strng{authornamehash}{f7a4a7818d41bcfdc8addc9e20cdcbd8}
+      \strng{authorfullhash}{f7a4a7818d41bcfdc8addc9e20cdcbd8}
+      \strng{authorfullhashraw}{f7a4a7818d41bcfdc8addc9e20cdcbd8}
+      \field{labelalpha}{Alo1996}
+      \field{sortinit}{A}
+      \field{sortinithash}{2f401846e2029bad6b3ecc16d50031e2}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{journaltitle}{Random Structures \& Algorithms}
+      \field{note}{\href{https://doi.org/10.1002/(SICI)1098-2418(199610)9:3<271::AID-RSA1>3.0.CO;2-U}{doi:10.1002/(SICI)1098-2418(199610)9:3<271::AID-RSA1>3.0.CO;2-U}}
+      \field{number}{3}
+      \field{title}{Independence numbers of locally sparse graphs and a {R}amsey type problem}
+      \field{volume}{9}
+      \field{year}{1996}
+      \field{pages}{271\bibrangedash 278}
+      \range{pages}{8}
+      \verb{doi}
+      \verb 10.1002/(SICI)1098-2418(199610)9:3<271::AID-RSA1>3.0.CO;2-U
+      \endverb
+    \endentry
+    \entry{Aprile}{article}{}{}
+      \name{author}{7}{}{%
+        {{hash=5d6c10692f815bf0cb92df7fef440977}{%
+           family={Aprile},
+           familyi={A\bibinitperiod},
+           given={Manuel},
+           giveni={M\bibinitperiod}}}%
+        {{hash=9817054c08ed09dbb7cc5081bb690e68}{%
+           family={Fiorini},
+           familyi={F\bibinitperiod},
+           given={Samuel},
+           giveni={S\bibinitperiod}}}%
+        {{hash=7e450c21371bfba55eb307ca9347426d}{%
+           family={Joret},
+           familyi={J\bibinitperiod},
+           given={Gwena\"{e}l},
+           giveni={G\bibinitperiod}}}%
+        {{hash=4e6515fca962e8c3efeec1f204400fea}{%
+           family={Kober},
+           familyi={K\bibinitperiod},
+           given={Stefan},
+           giveni={S\bibinitperiod}}}%
+        {{hash=4b0c85f9518610de3791b833a4c0ca22}{%
+           family={Seweryn},
+           familyi={S\bibinitperiod},
+           given={Micha{\l{}}},
+           giveni={M\bibinitperiod}}}%
+        {{hash=e0bb1dda5fe4aa08cff07f930d8f4973}{%
+           family={Weltge},
+           familyi={W\bibinitperiod},
+           given={Stefan},
+           giveni={S\bibinitperiod}}}%
+        {{hash=f4a296b970573605cd8dc885ace25b5f}{%
+           family={Yuditsky},
+           familyi={Y\bibinitperiod},
+           given={Yelena},
+           giveni={Y\bibinitperiod}}}%
+      }
+      \strng{namehash}{2302d62d5cc92ea76e2782a93bf74612}
+      \strng{fullhash}{708a1b2853f54a816110e978938095d1}
+      \strng{fullhashraw}{708a1b2853f54a816110e978938095d1}
+      \strng{bibnamehash}{708a1b2853f54a816110e978938095d1}
+      \strng{authorbibnamehash}{708a1b2853f54a816110e978938095d1}
+      \strng{authornamehash}{2302d62d5cc92ea76e2782a93bf74612}
+      \strng{authorfullhash}{708a1b2853f54a816110e978938095d1}
+      \strng{authorfullhashraw}{708a1b2853f54a816110e978938095d1}
+      \field{labelalpha}{AFJ+2026}
+      \field{sortinit}{A}
+      \field{sortinithash}{2f401846e2029bad6b3ecc16d50031e2}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{journaltitle}{Mathematics of Operations Research}
+      \field{note}{\href{https://doi.org/10.1287/moor.2024.0830}{doi:10.1287/moor.2024.0830}}
+      \field{title}{Integer programs with nearly totally unimodular matrices: The cographic case}
+      \field{year}{2026}
+      \verb{doi}
+      \verb 10.1287/moor.2024.0830
+      \endverb
+    \endentry
+    \entry{AWZ}{inproceedings}{}{}
+      \name{author}{3}{}{%
+        {{hash=c551bed18b8fe0e268a0028bac562769}{%
+           family={Artmann},
+           familyi={A\bibinitperiod},
+           given={Stephan},
+           giveni={S\bibinitperiod}}}%
+        {{hash=d0a8d11de08414fe1e90fdf5624ec36c}{%
+           family={Weismantel},
+           familyi={W\bibinitperiod},
+           given={Robert},
+           giveni={R\bibinitperiod}}}%
+        {{hash=7f0b2ae3dd99df69edbbc6d59b95f7b5}{%
+           family={Zenklusen},
+           familyi={Z\bibinitperiod},
+           given={Rico},
+           giveni={R\bibinitperiod}}}%
+      }
+      \list{publisher}{1}{%
+        {ACM}%
+      }
+      \strng{namehash}{cc239ed9c0ef2040508301991125495a}
+      \strng{fullhash}{cc239ed9c0ef2040508301991125495a}
+      \strng{fullhashraw}{cc239ed9c0ef2040508301991125495a}
+      \strng{bibnamehash}{cc239ed9c0ef2040508301991125495a}
+      \strng{authorbibnamehash}{cc239ed9c0ef2040508301991125495a}
+      \strng{authornamehash}{cc239ed9c0ef2040508301991125495a}
+      \strng{authorfullhash}{cc239ed9c0ef2040508301991125495a}
+      \strng{authorfullhashraw}{cc239ed9c0ef2040508301991125495a}
+      \field{labelalpha}{AWZ2017}
+      \field{sortinit}{A}
+      \field{sortinithash}{2f401846e2029bad6b3ecc16d50031e2}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{booktitle}{Proceedings of the 49th Annual ACM SIGACT Symposium on Theory of Computing}
+      \field{note}{\href{https://doi.org/10.1145/3055399.3055473}{doi:10.1145/3055399.3055473}}
+      \field{title}{A strongly polynomial algorithm for bimodular integer linear programming}
+      \field{year}{2017}
+      \field{pages}{1206\bibrangedash 1219}
+      \range{pages}{14}
+      \verb{doi}
+      \verb 10.1145/3055399.3055473
+      \endverb
+    \endentry
+    \entry{BaumTrotter}{incollection}{}{}
+      \name{author}{2}{}{%
+        {{hash=b56b20431edcf9db38add373ceba8d36}{%
+           family={Baum},
+           familyi={B\bibinitperiod},
+           given={Steven\bibnamedelima P.},
+           giveni={S\bibinitperiod\bibinitdelim P\bibinitperiod}}}%
+        {{hash=34fee11192447e94499fb529284f1143}{%
+           family={Trotter},
+           familyi={T\bibinitperiod},
+           given={Leslie\bibnamedelima E.},
+           giveni={L\bibinitperiod\bibinitdelim E\bibinitperiod},
+           suffix={Jr.},
+           suffixi={J\bibinitperiod}}}%
+      }
+      \name{editor}{3}{}{%
+        {{hash=7240179f422571e14b8e781f88da3357}{%
+           family={Henn},
+           familyi={H\bibinitperiod},
+           given={Rudolf},
+           giveni={R\bibinitperiod}}}%
+        {{hash=54f9857605c0ba40b057d6545ee51cca}{%
+           family={Korte},
+           familyi={K\bibinitperiod},
+           given={Bernhard},
+           giveni={B\bibinitperiod}}}%
+        {{hash=5626dcbe03ba43d513376fad2f4d3cba}{%
+           family={Oettli},
+           familyi={O\bibinitperiod},
+           given={Werner},
+           giveni={W\bibinitperiod}}}%
+      }
+      \list{location}{1}{%
+        {Berlin}%
+      }
+      \list{publisher}{1}{%
+        {Springer}%
+      }
+      \strng{namehash}{5f9ae15119d126202fada5f735a7342e}
+      \strng{fullhash}{5f9ae15119d126202fada5f735a7342e}
+      \strng{fullhashraw}{5f9ae15119d126202fada5f735a7342e}
+      \strng{bibnamehash}{5f9ae15119d126202fada5f735a7342e}
+      \strng{authorbibnamehash}{5f9ae15119d126202fada5f735a7342e}
+      \strng{authornamehash}{5f9ae15119d126202fada5f735a7342e}
+      \strng{authorfullhash}{5f9ae15119d126202fada5f735a7342e}
+      \strng{authorfullhashraw}{5f9ae15119d126202fada5f735a7342e}
+      \strng{editorbibnamehash}{28f54bda1136156715d22b6c7ad4b323}
+      \strng{editornamehash}{28f54bda1136156715d22b6c7ad4b323}
+      \strng{editorfullhash}{28f54bda1136156715d22b6c7ad4b323}
+      \strng{editorfullhashraw}{28f54bda1136156715d22b6c7ad4b323}
+      \field{labelalpha}{BT1978}
+      \field{sortinit}{B}
+      \field{sortinithash}{d7095fff47cda75ca2589920aae98399}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{booktitle}{Optimization and Operations Research}
+      \field{note}{\href{https://doi.org/10.1007/978-3-642-95322-4_2}{doi:10.1007/978-3-642-95322-4\_2}}
+      \field{series}{Lecture Notes in Economics and Mathematical Systems}
+      \field{title}{Integer rounding and polyhedral decomposition for totally unimodular systems}
+      \field{volume}{157}
+      \field{year}{1978}
+      \field{pages}{15\bibrangedash 23}
+      \range{pages}{9}
+      \verb{doi}
+      \verb 10.1007/978-3-642-95322-4_2
+      \endverb
+    \endentry
+    \entry{Companion}{misc}{}{}
+      \name{author}{2}{}{%
+        {{hash=e91d131ab43c73e79bed465fc431bc72}{%
+           family={Bodine},
+           familyi={B\bibinitperiod},
+           given={Jonathan},
+           giveni={J\bibinitperiod}}}%
+        {{hash=afa6161036d3fd57d1266558c4b68c9e}{%
+           family={Kerger},
+           familyi={K\bibinitperiod},
+           given={Phillip},
+           giveni={P\bibinitperiod}}}%
+      }
+      \strng{namehash}{c1fe0df50b7b5891172eca72b63ea23c}
+      \strng{fullhash}{c1fe0df50b7b5891172eca72b63ea23c}
+      \strng{fullhashraw}{c1fe0df50b7b5891172eca72b63ea23c}
+      \strng{bibnamehash}{c1fe0df50b7b5891172eca72b63ea23c}
+      \strng{authorbibnamehash}{c1fe0df50b7b5891172eca72b63ea23c}
+      \strng{authornamehash}{c1fe0df50b7b5891172eca72b63ea23c}
+      \strng{authorfullhash}{c1fe0df50b7b5891172eca72b63ea23c}
+      \strng{authorfullhashraw}{c1fe0df50b7b5891172eca72b63ea23c}
+      \field{labelalpha}{BK2026}
+      \field{sortinit}{B}
+      \field{sortinithash}{d7095fff47cda75ca2589920aae98399}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{note}{Companion paper, \href{https://hexagonmath.org/2612.04119v1}{Hexagon 2612.04119v1}}
+      \field{title}{Strongly polynomial algorithms for integer programming beyond total unimodularity}
+      \field{year}{2026}
+    \endentry
+    \entry{Camion}{article}{}{}
+      \name{author}{1}{}{%
+        {{hash=a85c46625f51378e653ebc179ef50cfb}{%
+           family={Camion},
+           familyi={C\bibinitperiod},
+           given={Paul},
+           giveni={P\bibinitperiod}}}%
+      }
+      \strng{namehash}{a85c46625f51378e653ebc179ef50cfb}
+      \strng{fullhash}{a85c46625f51378e653ebc179ef50cfb}
+      \strng{fullhashraw}{a85c46625f51378e653ebc179ef50cfb}
+      \strng{bibnamehash}{a85c46625f51378e653ebc179ef50cfb}
+      \strng{authorbibnamehash}{a85c46625f51378e653ebc179ef50cfb}
+      \strng{authornamehash}{a85c46625f51378e653ebc179ef50cfb}
+      \strng{authorfullhash}{a85c46625f51378e653ebc179ef50cfb}
+      \strng{authorfullhashraw}{a85c46625f51378e653ebc179ef50cfb}
+      \field{labelalpha}{Cam1965}
+      \field{sortinit}{C}
+      \field{sortinithash}{4d103a86280481745c9c897c925753c0}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{journaltitle}{Proceedings of the American Mathematical Society}
+      \field{note}{\href{https://doi.org/10.1090/S0002-9939-1965-0180568-2}{doi:10.1090/S0002-9939-1965-0180568-2}}
+      \field{title}{Characterization of totally unimodular matrices}
+      \field{volume}{16}
+      \field{year}{1965}
+      \field{pages}{1068\bibrangedash 1073}
+      \range{pages}{6}
+      \verb{doi}
+      \verb 10.1090/S0002-9939-1965-0180568-2
+      \endverb
+    \endentry
+    \entry{CGST}{article}{}{}
+      \name{author}{4}{}{%
+        {{hash=48bc0a96e7a40c5d24f28caba64435ea}{%
+           family={Cook},
+           familyi={C\bibinitperiod},
+           given={William},
+           giveni={W\bibinitperiod}}}%
+        {{hash=a5050fcd6ff120456c2498a26d3d21cb}{%
+           family={Gerards},
+           familyi={G\bibinitperiod},
+           given={A.\bibnamedelimi M.\bibnamedelimi H.},
+           giveni={A\bibinitperiod\bibinitdelim M\bibinitperiod\bibinitdelim H\bibinitperiod}}}%
+        {{hash=25d5b8c6eeb2588f4cd646cfe8d0827b}{%
+           family={Schrijver},
+           familyi={S\bibinitperiod},
+           given={Alexander},
+           giveni={A\bibinitperiod}}}%
+        {{hash=3b65c0aec42ebdc08432a6ece3a86584}{%
+           family={Tardos},
+           familyi={T\bibinitperiod},
+           given={\'{E}va},
+           giveni={\'{E}\bibinitperiod}}}%
+      }
+      \strng{namehash}{e0adf6dc68e48624c4b38395997f7bba}
+      \strng{fullhash}{f0b481215f8bef2b89e1328d025e30f2}
+      \strng{fullhashraw}{f0b481215f8bef2b89e1328d025e30f2}
+      \strng{bibnamehash}{f0b481215f8bef2b89e1328d025e30f2}
+      \strng{authorbibnamehash}{f0b481215f8bef2b89e1328d025e30f2}
+      \strng{authornamehash}{e0adf6dc68e48624c4b38395997f7bba}
+      \strng{authorfullhash}{f0b481215f8bef2b89e1328d025e30f2}
+      \strng{authorfullhashraw}{f0b481215f8bef2b89e1328d025e30f2}
+      \field{labelalpha}{CGST1986}
+      \field{sortinit}{C}
+      \field{sortinithash}{4d103a86280481745c9c897c925753c0}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{journaltitle}{Mathematical Programming}
+      \field{note}{\href{https://doi.org/10.1007/BF01582230}{doi:10.1007/BF01582230}}
+      \field{number}{3}
+      \field{title}{Sensitivity theorems in integer linear programming}
+      \field{volume}{34}
+      \field{year}{1986}
+      \field{pages}{251\bibrangedash 264}
+      \range{pages}{14}
+      \verb{doi}
+      \verb 10.1007/BF01582230
+      \endverb
+    \endentry
+    \entry{FJWY}{article}{}{}
+      \name{author}{4}{}{%
+        {{hash=9817054c08ed09dbb7cc5081bb690e68}{%
+           family={Fiorini},
+           familyi={F\bibinitperiod},
+           given={Samuel},
+           giveni={S\bibinitperiod}}}%
+        {{hash=7e450c21371bfba55eb307ca9347426d}{%
+           family={Joret},
+           familyi={J\bibinitperiod},
+           given={Gwena\"{e}l},
+           giveni={G\bibinitperiod}}}%
+        {{hash=e0bb1dda5fe4aa08cff07f930d8f4973}{%
+           family={Weltge},
+           familyi={W\bibinitperiod},
+           given={Stefan},
+           giveni={S\bibinitperiod}}}%
+        {{hash=f4a296b970573605cd8dc885ace25b5f}{%
+           family={Yuditsky},
+           familyi={Y\bibinitperiod},
+           given={Yelena},
+           giveni={Y\bibinitperiod}}}%
+      }
+      \strng{namehash}{a600bd93c604b6f94c9aa7886d9f3076}
+      \strng{fullhash}{3221c8c9b5bb54b628da91cf2c624f65}
+      \strng{fullhashraw}{3221c8c9b5bb54b628da91cf2c624f65}
+      \strng{bibnamehash}{3221c8c9b5bb54b628da91cf2c624f65}
+      \strng{authorbibnamehash}{3221c8c9b5bb54b628da91cf2c624f65}
+      \strng{authornamehash}{a600bd93c604b6f94c9aa7886d9f3076}
+      \strng{authorfullhash}{3221c8c9b5bb54b628da91cf2c624f65}
+      \strng{authorfullhashraw}{3221c8c9b5bb54b628da91cf2c624f65}
+      \field{labelalpha}{FJWY2025}
+      \field{sortinit}{F}
+      \field{sortinithash}{2638baaa20439f1b5a8f80c6c08a13b4}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{journaltitle}{Journal of the ACM}
+      \field{note}{\href{https://doi.org/10.1145/3695985}{doi:10.1145/3695985}}
+      \field{number}{1}
+      \field{title}{Integer programs with bounded subdeterminants and two nonzeros per row}
+      \field{volume}{72}
+      \field{year}{2025}
+      \field{pages}{3:1\bibrangedash 3:50}
+      \range{pages}{-1}
+      \verb{doi}
+      \verb 10.1145/3695985
+      \endverb
+    \endentry
+    \entry{FT}{article}{}{}
+      \name{author}{2}{}{%
+        {{hash=bfe9cf49bd1b20ca2f91eacef01dc8ae}{%
+           family={Frank},
+           familyi={F\bibinitperiod},
+           given={Andr\'{a}s},
+           giveni={A\bibinitperiod}}}%
+        {{hash=3b65c0aec42ebdc08432a6ece3a86584}{%
+           family={Tardos},
+           familyi={T\bibinitperiod},
+           given={\'{E}va},
+           giveni={\'{E}\bibinitperiod}}}%
+      }
+      \strng{namehash}{0ddd44d18525f7ec7b3c87d07f3b5686}
+      \strng{fullhash}{0ddd44d18525f7ec7b3c87d07f3b5686}
+      \strng{fullhashraw}{0ddd44d18525f7ec7b3c87d07f3b5686}
+      \strng{bibnamehash}{0ddd44d18525f7ec7b3c87d07f3b5686}
+      \strng{authorbibnamehash}{0ddd44d18525f7ec7b3c87d07f3b5686}
+      \strng{authornamehash}{0ddd44d18525f7ec7b3c87d07f3b5686}
+      \strng{authorfullhash}{0ddd44d18525f7ec7b3c87d07f3b5686}
+      \strng{authorfullhashraw}{0ddd44d18525f7ec7b3c87d07f3b5686}
+      \field{labelalpha}{FT1987}
+      \field{sortinit}{F}
+      \field{sortinithash}{2638baaa20439f1b5a8f80c6c08a13b4}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{journaltitle}{Combinatorica}
+      \field{note}{\href{https://doi.org/10.1007/BF02579200}{doi:10.1007/BF02579200}}
+      \field{title}{An application of simultaneous {D}iophantine approximation in combinatorial optimization}
+      \field{volume}{7}
+      \field{year}{1987}
+      \field{pages}{49\bibrangedash 65}
+      \range{pages}{17}
+      \verb{doi}
+      \verb 10.1007/BF02579200
+      \endverb
+    \endentry
+    \entry{GLS}{book}{}{}
+      \name{author}{3}{}{%
+        {{hash=2f9f4c8328a06c29b5de1d80cd2be403}{%
+           family={Gr\"{o}tschel},
+           familyi={G\bibinitperiod},
+           given={Martin},
+           giveni={M\bibinitperiod}}}%
+        {{hash=0d1784a2f9a807b1da8d15d5b1029c08}{%
+           family={Lov\'{a}sz},
+           familyi={L\bibinitperiod},
+           given={L\'{a}szl\'{o}},
+           giveni={L\bibinitperiod}}}%
+        {{hash=25d5b8c6eeb2588f4cd646cfe8d0827b}{%
+           family={Schrijver},
+           familyi={S\bibinitperiod},
+           given={Alexander},
+           giveni={A\bibinitperiod}}}%
+      }
+      \list{location}{1}{%
+        {Berlin}%
+      }
+      \list{publisher}{1}{%
+        {Springer}%
+      }
+      \strng{namehash}{93bd8765ccfbe3cf429195d9ecbf729a}
+      \strng{fullhash}{93bd8765ccfbe3cf429195d9ecbf729a}
+      \strng{fullhashraw}{93bd8765ccfbe3cf429195d9ecbf729a}
+      \strng{bibnamehash}{93bd8765ccfbe3cf429195d9ecbf729a}
+      \strng{authorbibnamehash}{93bd8765ccfbe3cf429195d9ecbf729a}
+      \strng{authornamehash}{93bd8765ccfbe3cf429195d9ecbf729a}
+      \strng{authorfullhash}{93bd8765ccfbe3cf429195d9ecbf729a}
+      \strng{authorfullhashraw}{93bd8765ccfbe3cf429195d9ecbf729a}
+      \field{labelalpha}{GLS1993}
+      \field{sortinit}{G}
+      \field{sortinithash}{32d67eca0634bf53703493fb1090a2e8}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{edition}{Second corrected}
+      \field{note}{\href{https://doi.org/10.1007/978-3-642-78240-4}{doi:10.1007/978-3-642-78240-4}}
+      \field{series}{Algorithms and Combinatorics}
+      \field{title}{Geometric Algorithms and Combinatorial Optimization}
+      \field{volume}{2}
+      \field{year}{1993}
+      \verb{doi}
+      \verb 10.1007/978-3-642-78240-4
+      \endverb
+    \endentry
+    \entry{Heller}{article}{}{}
+      \name{author}{1}{}{%
+        {{hash=aeb2bd88966ecb2a925788d4340a7180}{%
+           family={Heller},
+           familyi={H\bibinitperiod},
+           given={Isidore},
+           giveni={I\bibinitperiod}}}%
+      }
+      \strng{namehash}{aeb2bd88966ecb2a925788d4340a7180}
+      \strng{fullhash}{aeb2bd88966ecb2a925788d4340a7180}
+      \strng{fullhashraw}{aeb2bd88966ecb2a925788d4340a7180}
+      \strng{bibnamehash}{aeb2bd88966ecb2a925788d4340a7180}
+      \strng{authorbibnamehash}{aeb2bd88966ecb2a925788d4340a7180}
+      \strng{authornamehash}{aeb2bd88966ecb2a925788d4340a7180}
+      \strng{authorfullhash}{aeb2bd88966ecb2a925788d4340a7180}
+      \strng{authorfullhashraw}{aeb2bd88966ecb2a925788d4340a7180}
+      \field{labelalpha}{Hel1957}
+      \field{sortinit}{H}
+      \field{sortinithash}{23a3aa7c24e56cfa16945d55545109b5}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{journaltitle}{Pacific Journal of Mathematics}
+      \field{note}{\href{https://doi.org/10.2140/pjm.1957.7.1351}{doi:10.2140/pjm.1957.7.1351}}
+      \field{number}{3}
+      \field{title}{On linear systems with integral valued solutions}
+      \field{volume}{7}
+      \field{year}{1957}
+      \field{pages}{1351\bibrangedash 1364}
+      \range{pages}{14}
+      \verb{doi}
+      \verb 10.2140/pjm.1957.7.1351
+      \endverb
+    \endentry
+    \entry{KPS}{article}{}{}
+      \name{author}{3}{}{%
+        {{hash=f96fe0a71fdb0f97c631bd8ee7ae3f4d}{%
+           family={Keijsper},
+           familyi={K\bibinitperiod},
+           given={Judith\bibnamedelimb C.\bibnamedelimi M.},
+           giveni={J\bibinitperiod\bibinitdelim C\bibinitperiod\bibinitdelim M\bibinitperiod}}}%
+        {{hash=9a1009a1681f4e6324d9ab5fa066b104}{%
+           family={Pendavingh},
+           familyi={P\bibinitperiod},
+           given={Rudi\bibnamedelima A.},
+           giveni={R\bibinitperiod\bibinitdelim A\bibinitperiod}}}%
+        {{hash=25d5b8c6eeb2588f4cd646cfe8d0827b}{%
+           family={Schrijver},
+           familyi={S\bibinitperiod},
+           given={Alexander},
+           giveni={A\bibinitperiod}}}%
+      }
+      \strng{namehash}{2ed4168cd5c011be0e1f95eb7f8c7096}
+      \strng{fullhash}{2ed4168cd5c011be0e1f95eb7f8c7096}
+      \strng{fullhashraw}{2ed4168cd5c011be0e1f95eb7f8c7096}
+      \strng{bibnamehash}{2ed4168cd5c011be0e1f95eb7f8c7096}
+      \strng{authorbibnamehash}{2ed4168cd5c011be0e1f95eb7f8c7096}
+      \strng{authornamehash}{2ed4168cd5c011be0e1f95eb7f8c7096}
+      \strng{authorfullhash}{2ed4168cd5c011be0e1f95eb7f8c7096}
+      \strng{authorfullhashraw}{2ed4168cd5c011be0e1f95eb7f8c7096}
+      \field{labelalpha}{KPS2000}
+      \field{sortinit}{K}
+      \field{sortinithash}{c02bf6bff1c488450c352b40f5d853ab}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{journaltitle}{European Journal of Combinatorics}
+      \field{note}{\href{https://doi.org/10.1006/eujc.1999.0355}{doi:10.1006/eujc.1999.0355}}
+      \field{number}{4}
+      \field{title}{Adjacency, inseparability, and base orderability in matroids}
+      \field{volume}{21}
+      \field{year}{2000}
+      \field{pages}{487\bibrangedash 502}
+      \range{pages}{16}
+      \verb{doi}
+      \verb 10.1006/eujc.1999.0355
+      \endverb
+    \endentry
+    \entry{NSZ}{article}{}{}
+      \name{author}{3}{}{%
+        {{hash=d27ec7e726e6c10c61b61bcac8949459}{%
+           family={N\"{a}gele},
+           familyi={N\bibinitperiod},
+           given={Martin},
+           giveni={M\bibinitperiod}}}%
+        {{hash=e4b172169c2a3efdb696af097d9935a3}{%
+           family={Santiago},
+           familyi={S\bibinitperiod},
+           given={Richard},
+           giveni={R\bibinitperiod}}}%
+        {{hash=7f0b2ae3dd99df69edbbc6d59b95f7b5}{%
+           family={Zenklusen},
+           familyi={Z\bibinitperiod},
+           given={Rico},
+           giveni={R\bibinitperiod}}}%
+      }
+      \strng{namehash}{34cabccbcbe686e5a1b54f5949a9f3e8}
+      \strng{fullhash}{34cabccbcbe686e5a1b54f5949a9f3e8}
+      \strng{fullhashraw}{34cabccbcbe686e5a1b54f5949a9f3e8}
+      \strng{bibnamehash}{34cabccbcbe686e5a1b54f5949a9f3e8}
+      \strng{authorbibnamehash}{34cabccbcbe686e5a1b54f5949a9f3e8}
+      \strng{authornamehash}{34cabccbcbe686e5a1b54f5949a9f3e8}
+      \strng{authorfullhash}{34cabccbcbe686e5a1b54f5949a9f3e8}
+      \strng{authorfullhashraw}{34cabccbcbe686e5a1b54f5949a9f3e8}
+      \field{labelalpha}{NSZ2024}
+      \field{sortinit}{N}
+      \field{sortinithash}{22369a73d5f88983a108b63f07f37084}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{journaltitle}{Mathematics of Operations Research}
+      \field{note}{\href{https://doi.org/10.1287/moor.2023.1381}{doi:10.1287/moor.2023.1381}}
+      \field{number}{3}
+      \field{title}{Congruency-constrained {TU} problems beyond the bimodular case}
+      \field{volume}{49}
+      \field{year}{2024}
+      \field{pages}{1303\bibrangedash 1348}
+      \range{pages}{46}
+      \verb{doi}
+      \verb 10.1287/moor.2023.1381
+      \endverb
+    \endentry
+    \entry{Oxley}{book}{}{}
+      \name{author}{1}{}{%
+        {{hash=e88910853f4074606d954b033c7bc131}{%
+           family={Oxley},
+           familyi={O\bibinitperiod},
+           given={James},
+           giveni={J\bibinitperiod}}}%
+      }
+      \list{location}{1}{%
+        {Oxford}%
+      }
+      \list{publisher}{1}{%
+        {Oxford University Press}%
+      }
+      \strng{namehash}{e88910853f4074606d954b033c7bc131}
+      \strng{fullhash}{e88910853f4074606d954b033c7bc131}
+      \strng{fullhashraw}{e88910853f4074606d954b033c7bc131}
+      \strng{bibnamehash}{e88910853f4074606d954b033c7bc131}
+      \strng{authorbibnamehash}{e88910853f4074606d954b033c7bc131}
+      \strng{authornamehash}{e88910853f4074606d954b033c7bc131}
+      \strng{authorfullhash}{e88910853f4074606d954b033c7bc131}
+      \strng{authorfullhashraw}{e88910853f4074606d954b033c7bc131}
+      \field{labelalpha}{Oxl2011}
+      \field{sortinit}{O}
+      \field{sortinithash}{2cd7140a07aea5341f9e2771efe90aae}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{edition}{Second}
+      \field{series}{Oxford Graduate Texts in Mathematics}
+      \field{title}{Matroid Theory}
+      \field{volume}{21}
+      \field{year}{2011}
+    \endentry
+    \entry{Rockafellar}{incollection}{}{}
+      \name{author}{1}{}{%
+        {{hash=18de24308c36b3348b1477a2f7aa442f}{%
+           family={Rockafellar},
+           familyi={R\bibinitperiod},
+           given={R.\bibnamedelimi Tyrrell},
+           giveni={R\bibinitperiod\bibinitdelim T\bibinitperiod}}}%
+      }
+      \name{editor}{2}{}{%
+        {{hash=2e851d14c7396eac374798ae54e009b6}{%
+           family={Bose},
+           familyi={B\bibinitperiod},
+           given={Raj\bibnamedelima C.},
+           giveni={R\bibinitperiod\bibinitdelim C\bibinitperiod}}}%
+        {{hash=10a073b085da40679ea53a6b10ca0e28}{%
+           family={Dowling},
+           familyi={D\bibinitperiod},
+           given={Thomas\bibnamedelima A.},
+           giveni={T\bibinitperiod\bibinitdelim A\bibinitperiod}}}%
+      }
+      \list{location}{1}{%
+        {Chapel Hill}%
+      }
+      \list{publisher}{1}{%
+        {University of North Carolina Press}%
+      }
+      \strng{namehash}{18de24308c36b3348b1477a2f7aa442f}
+      \strng{fullhash}{18de24308c36b3348b1477a2f7aa442f}
+      \strng{fullhashraw}{18de24308c36b3348b1477a2f7aa442f}
+      \strng{bibnamehash}{18de24308c36b3348b1477a2f7aa442f}
+      \strng{authorbibnamehash}{18de24308c36b3348b1477a2f7aa442f}
+      \strng{authornamehash}{18de24308c36b3348b1477a2f7aa442f}
+      \strng{authorfullhash}{18de24308c36b3348b1477a2f7aa442f}
+      \strng{authorfullhashraw}{18de24308c36b3348b1477a2f7aa442f}
+      \strng{editorbibnamehash}{b7813268e54e2e0e0d2cf3df4be1d658}
+      \strng{editornamehash}{b7813268e54e2e0e0d2cf3df4be1d658}
+      \strng{editorfullhash}{b7813268e54e2e0e0d2cf3df4be1d658}
+      \strng{editorfullhashraw}{b7813268e54e2e0e0d2cf3df4be1d658}
+      \field{labelalpha}{Roc1969}
+      \field{sortinit}{R}
+      \field{sortinithash}{5e1c39a9d46ffb6bebd8f801023a9486}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{booktitle}{Combinatorial Mathematics and its Applications}
+      \field{title}{The elementary vectors of a subspace of {$\mathbb{R}^N$}}
+      \field{year}{1969}
+      \field{pages}{104\bibrangedash 127}
+      \range{pages}{24}
+    \endentry
+    \entry{Schrijver}{book}{}{}
+      \name{author}{1}{}{%
+        {{hash=25d5b8c6eeb2588f4cd646cfe8d0827b}{%
+           family={Schrijver},
+           familyi={S\bibinitperiod},
+           given={Alexander},
+           giveni={A\bibinitperiod}}}%
+      }
+      \list{location}{1}{%
+        {Chichester}%
+      }
+      \list{publisher}{1}{%
+        {John Wiley \& Sons}%
+      }
+      \strng{namehash}{25d5b8c6eeb2588f4cd646cfe8d0827b}
+      \strng{fullhash}{25d5b8c6eeb2588f4cd646cfe8d0827b}
+      \strng{fullhashraw}{25d5b8c6eeb2588f4cd646cfe8d0827b}
+      \strng{bibnamehash}{25d5b8c6eeb2588f4cd646cfe8d0827b}
+      \strng{authorbibnamehash}{25d5b8c6eeb2588f4cd646cfe8d0827b}
+      \strng{authornamehash}{25d5b8c6eeb2588f4cd646cfe8d0827b}
+      \strng{authorfullhash}{25d5b8c6eeb2588f4cd646cfe8d0827b}
+      \strng{authorfullhashraw}{25d5b8c6eeb2588f4cd646cfe8d0827b}
+      \field{labelalpha}{Sch1986}
+      \field{sortinit}{S}
+      \field{sortinithash}{b164b07b29984b41daf1e85279fbc5ab}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{title}{Theory of Linear and Integer Programming}
+      \field{year}{1986}
+    \endentry
+    \entry{Shevchenko}{book}{}{}
+      \name{author}{1}{}{%
+        {{hash=5021616532aa4763f3293109320e6f1a}{%
+           family={Shevchenko},
+           familyi={S\bibinitperiod},
+           given={V.\bibnamedelimi N.},
+           giveni={V\bibinitperiod\bibinitdelim N\bibinitperiod}}}%
+      }
+      \list{location}{1}{%
+        {Providence, RI}%
+      }
+      \list{publisher}{1}{%
+        {American Mathematical Society}%
+      }
+      \strng{namehash}{5021616532aa4763f3293109320e6f1a}
+      \strng{fullhash}{5021616532aa4763f3293109320e6f1a}
+      \strng{fullhashraw}{5021616532aa4763f3293109320e6f1a}
+      \strng{bibnamehash}{5021616532aa4763f3293109320e6f1a}
+      \strng{authorbibnamehash}{5021616532aa4763f3293109320e6f1a}
+      \strng{authornamehash}{5021616532aa4763f3293109320e6f1a}
+      \strng{authorfullhash}{5021616532aa4763f3293109320e6f1a}
+      \strng{authorfullhashraw}{5021616532aa4763f3293109320e6f1a}
+      \field{labelalpha}{She1997}
+      \field{sortinit}{S}
+      \field{sortinithash}{b164b07b29984b41daf1e85279fbc5ab}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{note}{Translated from the Russian by H. H. McFaden. \href{https://doi.org/10.1090/mmono/156}{doi:10.1090/mmono/156}}
+      \field{series}{Translations of Mathematical Monographs}
+      \field{title}{Qualitative Topics in Integer Linear Programming}
+      \field{volume}{156}
+      \field{year}{1997}
+      \verb{doi}
+      \verb 10.1090/mmono/156
+      \endverb
+    \endentry
+  \enddatalist
+\endrefsection
+\endinput
+

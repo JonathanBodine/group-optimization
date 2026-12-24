@@ -1,0 +1,806 @@
+\section{Caps and the integral bound}\label{sec:caps}
+
+By \cref{thm:linked}, to complete the proof of \cref{thm:integral} it remains
+to exclude sequences of globally minimizing systems with $W_* \to \infty$ in
+which every pair of sites is linked.
+
+\statementspace[6]
+\begin{theorem}[Exclusion of complete linkage]\label{thm:cap}
+There is no sequence of globally minimizing systems with $W_* \to \infty$ in
+which every pair of sites is linked.
+\end{theorem}
+
+Throughout this section we assume for contradiction that such a sequence
+exists, so every pair of sites belongs to a hit set. By a \emph{witness} for
+a pair (or set) of sites we mean a free centered row universally hitting both
+(or all) of them, and we say a row is \emph{through $p$} if it universally
+hits $p$. All vertex changes in this section stay on the physical face $H = 0$, where
+the sites, the global minimum $W_*$, and the projection $\Pi$ persist
+(\cref{sub:origin}). At the global minimum $v_*$, we work with the scaled
+vector $Y_{\mathrm{new}} = 18C\, y(\mu)$ satisfying
+$\|M_0 Y_{\mathrm{new}}\|_\infty \le 18C$.
+
+We prove \cref{thm:cap} in four steps: we bound the size of a \emph{cap}
+(a set of sites with every pair, but no triple, in a hit set) from above by
+$7$; we show how to shift the vertex to remove marked triples; we prove that
+a cap of size $5$ exists; and we use a maximum ordinary cap to label all
+sites and average over its triples to contradict global minimality.
+
+\subsection{Caps, spokes, and graphs of pair traces}\label{sub:cap-basics}
+
+A \emph{cap} is a set of sites in which every pair belongs to some hit set,
+whereas no triple belongs to any hit set. A cap is \emph{ordinary} if it
+contains no marked triple. Recall from \cref{sub:projection} that a pair or
+an unmarked triple lies in a hit set if and only if some free centered row
+universally hits it. Moreover, by \cref{lem:triple}(a), every free witness of
+a pair inside a marked triple universally hits all three sites of the triple.
+Every lift selection on the triple therefore minimizes the witness on
+each unit fiber, so \cref{clm:gap} forbids any centered row from hitting
+exactly two of the three lifts.
+
+\statementspace[6]
+\begin{stepclaim}[Cap size bound and the four-site rule]\label{clm:capbound}
+Every cap has at most $7$ sites. Moreover, on any $4$ sites, if three of the
+four triples belong to no hit set, then the fourth triple belongs to no hit
+set either.
+\end{stepclaim}
+
+\begin{proof}
+Let $p$ be a site and let $J$ be a set of $m$ sites linked to $p$ such that
+no two members of $J$ lie in a hit set together with $p$. Restricting the
+tangent cone \eqref{eq:halftangent} at $\frac12 e_p$ to $\{p\} \cup J$ gives
+\[
+  u \ge 0, \qquad \frac{1}{3}\Bigl(\sum_{j \in J} u_j - 2a\Bigr) \ge \max_{j \in J} u_j.
+\]
+The vector $u = \mathbf{1}_J$, $a = (m - 3)/2$ satisfies every inequality with
+equality (except $u > 0$) and generates an extreme ray of this projected
+tangent cone. Lifting to a slab vertex over $\frac12 e_p$ (as in
+\cref{clm:six}), some primitive tangent ray projects onto this extreme ray.
+By binarity of the $J$-changes, all its $J$-entries must equal $1$, so its
+$p$-change is $a = (m - 3)/2$. By \cref{clm:six}, $|a| \le 3/2$, which gives
+$m \le 6$ and hence at most $7$ sites in any cap.
+
+When $m = 3$, we have $a = 0$, so the projected edge leaving $\frac12 e_p$ in
+direction $(0, \mathbf{1}_J)$ keeps the $p$-coordinate fixed at $1/2$. Its
+other endpoint lifts to a vertex of $Q_3$ of denominator at most $3$ that is
+even (since $X_p = 1/2$), hence of denominator $2$. Therefore the step length
+along this edge is at least $1/2$, placing $\frac12 e_p + \frac12 \mathbf{1}_J$
+in $\Pi$. Any hit inequality containing the three sites of $J$ would evaluate
+on this point to $3 \cdot \frac23 \cdot \frac12 - \frac13 \cdot \frac12 =
+\frac56 > \frac13$, so $J$ belongs to no hit set.
+\end{proof}
+
+\statementspace[6]
+\begin{stepclaim}[Simultaneous minimization of intersecting free rows]\label{clm:simultaneous}
+Any finite family of free centered rows whose sets of universally hit sites
+intersect pairwise can be minimized simultaneously on every unit fiber by a
+single lift selection. If all rows in the family universally hit a common site
+$p$, then any lift at $p$ may be prescribed.
+\end{stepclaim}
+
+\begin{proof}
+Minimize the sum $\Sigma$ of all rows in the family on each unit fiber,
+breaking ties generically. Suppose some row $P$ in the family fails to attain
+its unit minimum at the chosen lift $u_i$ of some site $i$. Because $P$ is
+free, some bounded edge $d$ incident to $u_i$ on the unit fiber decreases $P$
+($Pd = -1$), and by minimality of $\Sigma$ some other row $Q$ in the family
+must satisfy $Qd = +1$. Choose a site $j$ universally hit by both $P$ and $Q$.
+Expose the edge $d$ on the unit fiber at $i$ and perturb generically among
+costs annihilating $d$ to avoid non-parallel ties at $j$; on the pair fiber
+over $e_i + e_j$ (which is the sum of the two unit hulls plus $E$ by
+\cref{clm:fibers}), the minimizing face is still a bounded edge in direction
+$d$, so $d$ and the chosen lift $u_j$ at $j$ are joint columns. Evaluating
+$P$ and $Q$ on $u_j, d$ yields
+\[
+  \det \begin{pmatrix} 2/3 & -1 \\ 2/3 & 1 \end{pmatrix} = \frac{4}{3} > 1,
+\]
+a contradiction. Finally, if all rows in the family universally hit $p$, then
+every lift at $p$ minimizes $\Sigma$ on the unit fiber, so tie-breaking can
+prescribe any such lift.
+\end{proof}
+
+Given a family of free centered rows through a site $p$, call a site
+$i \ne p$ a \emph{private leaf} of $S_i$ if $S_i$ is the only row in the
+family universally hitting $i$. We call the rows $S_i$ \emph{spokes}.
+Whenever we choose several private leaves, we take them from distinct spokes.
+At the simultaneous minimizing lift selection of \cref{clm:simultaneous}, each
+spoke $S_i$ hits $p$ and its own private leaf $i$, and misses all other
+private leaves in the family. Moreover, for any two private leaves $i, j$, the
+triple $\{p, i, j\}$ cannot be marked (otherwise \cref{lem:triple}(a) would
+force $S_i$ to universally hit $j$).
+
+\statementspace[6]
+\begin{stepclaim}[The spoke bound]\label{clm:spokes}
+Let $i_1, i_2, i_3$ be three private leaves of spokes $S_1, S_2, S_3$ through
+$p$, and suppose $\{i_1, i_2, i_3\}$ is unmarked. At a simultaneous minimizing
+lift selection $(u_1, u_2, u_3, u_p)$ for $S_1, S_2, S_3$, every row $f$ of
+$M_0$ satisfies
+\[
+  \bigl|f(u_1 + u_2 + u_3)\bigr| \le \tfrac32.
+\]
+In particular, no centered row can hit all three of $u_1, u_2, u_3$.
+\end{stepclaim}
+
+\begin{proof}
+Because $\{p, i_1, i_2, i_3\}$ is triple-free, \cref{lem:multi} implies that
+$u_1, u_2, u_3, u_p$ are joint columns. Consider the $4 \times 4$ matrix of
+rows $S_1, S_2, S_3, f$ on columns $u_1, u_2, u_3, u_p$, and replace the
+first column by the sum $u_1 + u_2 + u_3$ (an elementary column operation
+preserving determinants):
+\[
+  \begin{pmatrix}
+    0 & -1/3 & -1/3 & 2/3\\
+    0 & 2/3 & -1/3 & 2/3\\
+    0 & -1/3 & 2/3 & 2/3\\
+    f(u_1 + u_2 + u_3) & f u_2 & f u_3 & f u_p
+  \end{pmatrix}.
+\]
+The first three entries of the first column vanish (each spoke hits one leaf
+and misses two, giving $2/3 - 1/3 - 1/3 = 0$). The complementary $3 \times 3$
+submatrix in the upper right has determinant $2/3$ (subtract row~1 from rows~2
+and~3 to get $I_2$ in the first two columns, then expand on column~3). Hence
+the full determinant has magnitude $\frac23 |f(u_1 + u_2 + u_3)| \le 1$,
+giving $|f(u_1 + u_2 + u_3)| \le 3/2$. A centered row hitting all three leaves
+would give sum $2 > 3/2$.
+\end{proof}
+
+We next record a determinant classification of how pair-hitting centered rows
+can behave on one additional joint column.
+
+\statementspace[6]
+\begin{stepclaim}[Graphs of pair traces]\label{clm:stars}
+Let $u_1, \dots, u_k$ ($k \ge 4$) and one additional column $u_x$ be joint
+columns (unit lifts at distinct sites). Suppose that for every unordered pair
+$\{i, j\} \subseteq \{1, \dots, k\}$ we have chosen a centered row $P_{ij}$
+that hits $u_i$ and $u_j$ and misses all other $u_\ell$ ($\ell \in \{1, \dots, k\}
+\setminus \{i, j\}$). Define a graph $G$ on $\{1, \dots, k\}$ by drawing edge
+$ij$ if $P_{ij}$ also hits $u_x$.
+\begin{itemize}
+\item If $k = 4$, and in addition there are four centered rows $S_1, \dots, S_4$
+  such that $S_i$ hits $u_i, u_x$ and misses the other three $u_\ell$, then
+  $G$ is either empty or a full star on all $4$ vertices.
+\item If $k \ge 5$ and $G$ has no isolated vertex, then $G$ consists either of
+  all edges incident to one vertex (a full star) or of all edges incident to
+  at least one of two fixed vertices (a \emph{double star}); see
+  \cref{fig:stars}.
+\end{itemize}
+\end{stepclaim}
+
+\begin{figure}[!tb]
+\centering
+\begin{tikzpicture}[
+  dot/.style={circle,fill=ink,inner sep=1.9pt},
+  hub/.style={circle,fill=rust,inner sep=2.6pt},
+  link/.style={draw=accent,thick},
+  font=\small]
+\foreach \i in {0,1,2,3}{
+  \begin{scope}[xshift=\i*3.45cm]
+  \ifnum\i<2
+    \foreach \j in {1,2,3,4}
+       \coordinate (v\i\j) at ({90+90*(\j-1)}:.84);
+    \ifnum\i=1
+       \foreach \j in {2,3,4} \draw[link] (v11) -- (v1\j);
+    \fi
+    \foreach \j in {1,2,3,4}\node[dot] at (v\i\j) {};
+    \ifnum\i=1 \node[hub] at (v11) {};\fi
+  \else
+    \foreach \j in {1,...,6}
+       \coordinate (v\i\j) at ({60+60*(\j-1)}:.95);
+    \foreach \j in {2,...,6} \draw[link] (v\i1) -- (v\i\j);
+    \ifnum\i=3
+       \foreach \j in {3,...,6} \draw[link] (v32) -- (v3\j);
+    \fi
+    \foreach \j in {1,...,6} \node[dot] at (v\i\j) {};
+    \node[hub] at (v\i1) {};
+    \ifnum\i=3 \node[hub] at (v32) {};\fi
+  \fi
+  \end{scope}
+}
+\node at (0,-1.22) {Empty};
+\node at (3.45,-1.22) {Full star};
+\node at (6.9,-1.22) {Full star};
+\node at (10.35,-1.22) {Double star};
+\draw[ink,thin] (-1.07,-1.58) -- (4.52,-1.58);
+\draw[ink,thin] (5.83,-1.58) -- (11.42,-1.58);
+\node at (1.725,-1.93) {$k = 4$ with four spokes};
+\node at (8.625,-1.93) {$k \ge 5$ without isolated vertices};
+\end{tikzpicture}
+\caption{The allowed graphs of pair traces in \cref{clm:stars}, illustrated
+for $k = 4$ (left) and $k = 6$ (right). An edge $ij$ indicates that the
+pair-hitting row $P_{ij}$ also hits the extra column $u_x$.}\label{fig:stars}
+\end{figure}
+
+The proof of \cref{clm:stars} excludes three small induced configurations via
+$4 \times 4$ and $5 \times 5$ determinant checks and is deferred to
+\cref{app:stars}.
+
+\subsection{Shifting the vertex to remove marked triples}\label{sub:remove-marks}
+
+We next show how to shift the origin on the face $H = 0$ to unmark a marked
+triple without disturbing the projection or unrelated free rows.
+
+\statementspace[6]
+\begin{stepclaim}[Removing a marked triple]\label{clm:remove}
+Suppose $T = \{1, 2, 3\}$ is a marked triple and a fourth site $p$ has three
+spokes $S_1, S_2, S_3$ to $T$ attaining their private traces at a lift
+selection $(u_1, u_2, u_3, u_p)$. Then we can shift the origin to another
+vertex on the face $H = 0$ so that $T$ becomes unmarked, all hit sets persist,
+and every free centered row not universally hitting all of $T$ remains free
+with the exact same set of universally hit sites.
+\end{stepclaim}
+
+The proof of \cref{clm:remove} (establishing support disjointness via
+\cref{lem:border} and shifting the origin via \cref{clm:shift}) is deferred to
+\cref{app:remove}.
+
+\statementspace[6]
+\begin{stepclaim}[Four private leaves]\label{clm:fourleaves}
+Let $1, 2, 3, 4$ be four private leaves of spokes through a site $p$, and let
+$H_p$ be the graph on $\{1, 2, 3, 4\}$ joining two leaves if they belong to a
+hit set together with $p$. Then $H_p$ is either empty or a full star. In the
+empty case, $\{p, 1, 2, 3, 4\}$ forms a cap. Moreover, in any ordinary cap of
+size $5$, every free witness of a pair hits those two sites and misses the
+other three on \emph{every} choice of lifts.
+\end{stepclaim}
+
+\begin{proof}
+First we remove all marked triples among the four leaves in at most two vertex
+shifts. If two leaf triples are marked, a free witness of their common pair
+universally hits all four leaves (\cref{lem:triple}(a)), so every leaf triple
+must be marked (by \cref{clm:spokes} on any unmarked triple). Applying
+\cref{clm:remove} to one marked triple leaves all four spokes intact with
+their exact sets of universally hit sites (each spoke misses at least two
+leaves of the removed triple), so afterward at most one leaf triple remains
+marked (by the same all-or-at-most-one dichotomy). If one leaf triple $T$ is
+marked (initially or after the first shift), apply \cref{clm:remove} to $T$:
+every free witness of a pair involving the fourth leaf cannot universally hit
+all of $T$ (by \cref{clm:spokes} on unmarked triples), so it persists with
+unchanged coverage, preventing any new marked triple from arising by
+\cref{lem:triple}(a). Thus after at most two shifts, all four leaf triples
+are unmarked, while $H_p$ (defined via hit sets) is unchanged.
+
+Work in this unmarked system. Prescribe any lift $u_p$ at $p$ and
+simultaneously minimize the four spokes (\cref{clm:simultaneous}). By
+\cref{clm:spokes}, every free witness $P_{ij}$ of a leaf pair $\{i, j\}$ hits
+$u_i, u_j$ and misses the other two leaf lifts. Choosing one free witness per
+leaf pair and applying \cref{clm:stars} ($k = 4$, extra column $u_p$) shows
+that the graph $G$ of pairs whose witness hits $u_p$ is either empty or a full
+star. Changing one witness at a time cannot switch between empty and a full
+star (which differ in $3$ edges), so $G$ is independent of the chosen
+witnesses. Note that $H_p \subseteq G$.
+
+We claim that if $ij \in H_p$, then for any third leaf $\ell$, at least one
+of $i\ell, j\ell$ lies in $H_p$. Otherwise both pairs $\{i, \ell\}$ and
+$\{j, \ell\}$ admit free witnesses that miss some lift at $p$. Because both
+witnesses universally hit $\ell$, \cref{clm:simultaneous} minimizes both
+simultaneously at $p$, producing a lift $u_p$ missed by both witnesses. At
+that $u_p$, $G$ contains $ij$ (since $ij \in H_p$) yet omits both $i\ell$ and
+$j\ell$, so $G$ cannot be a full star, a contradiction. Consequently, if
+$H_p$ is nonempty it contains two adjacent edges (determining the star center),
+and every third edge at that center must also lie in $H_p$ (otherwise a
+witness missing some $u_p$ would leave $G$ with $2$ edges, impossible). Thus
+$H_p$ is either empty or a full star.
+
+If $H_p$ is empty, then \cref{clm:capbound} (the four-site rule applied to $p$
+and each triple of leaves) shows that no triple of $\{p, 1, 2, 3, 4\}$ lies in
+a hit set, so $\{p, 1, 2, 3, 4\}$ is a cap (and ordinary in the shifted
+system). Moreover, minimizing three leaf-pair witnesses through leaf~$1$
+simultaneously at $p$ (all three universally hit leaf~$1$, so
+\cref{clm:simultaneous} applies) yields a lift $u_p$ missed by all three
+witnesses, forcing $G$ to be empty at that $u_p$.
+
+Finally, consider any ordinary cap $C$ of size $5$. Fix any site $p \in C$,
+and take one free witness $S_i$ for each pair $\{p, i\}$ ($i \in C \setminus \{p\}$);
+these are four spokes with private leaves $C \setminus \{p\}$ because no
+triple of $C$ lies in a hit set. By the preceding paragraph, there is a lift
+$u_p$ at $p$ where the leaf-pair hit graph $G(u_p)$ is empty. We show that
+$G(u_p)$ stays empty across every bounded edge $d$ of the unit fiber at $p$.
+Suppose instead that $G$ changes from empty at $u_p$ to a full star at
+$u'_p = u_p + d$. Minimize the sum of the four spokes $S_1, \dots, S_4$ first
+and then expose the edge $d$ on the $p$-fiber, perturbing generically to avoid
+non-parallel ties on the other four fibers (possible because the spokes are
+constant on the $p$-lifts and nonnegative on $E$). On the other four unit
+fibers, the four spokes achieve their private traces, so by \cref{clm:spokes}
+every leaf-pair witness hits only its pair among the four leaves. Because $C$
+is ordinary, the $5$-site cone fiber is the sum of the five lift hulls plus
+$E$, and its tied face is a bounded edge in direction $d$. Let $i_0$ be the
+center of the gained star at $u'_p$, and pick two other leaves $j, \ell$. On
+the three joint columns $u_j, u_\ell, d$, the three pair witnesses
+$P_{i_0 j}, P_{i_0 \ell}, P_{j\ell}$ have derivatives $(1, 1, 0)$ on $d$ and
+evaluations
+\[
+  \begin{pmatrix}
+    2/3 & -1/3 & 1\\
+    -1/3 & 2/3 & 1\\
+    2/3 & 2/3 & 0
+  \end{pmatrix},
+\]
+whose determinant has magnitude $4/3 > 1$, a contradiction. By connectivity of
+the $1$-skeleton of the unit fiber at $p$, $G(u_p)$ is empty at \emph{every}
+lift $u_p$. Since $p \in C$ was arbitrary, every free pair witness hits its
+two sites and misses the other three on every choice of lifts.
+\end{proof}
+
+\subsection{Existence of a cap of size five}\label{sub:exist-cap}
+
+We first record a consequence of \cref{lem:thin} bounding the overlaps among
+three free rows that together universally hit every site.
+
+\statementspace[6]
+\begin{lemma}[Three free rows universally hitting all sites]\label{lem:three}
+Assume the hypotheses of \cref{lem:sites} together with $\|FY\|_\infty \le B$.
+There is an integer constant $D_*$ depending only on $B$ such that whenever
+three free centered rows $P_1, P_2, P_3$ (allowing repetitions) together
+universally hit every site in $I$, at most $D_*$ sites of $I$ are universally
+hit by at least two of the three rows $P_1, P_2, P_3$ (counted with
+multiplicity). In particular, once $|I| > 2 D_*$, no two free centered rows
+can together universally hit all of $I$, so in any covering triple of free
+centered rows each row has a private site.
+\end{lemma}
+
+\begin{proof}
+Let $J_2 \subseteq I$ be the set of sites universally hit by at least two of
+$P_1, P_2, P_3$ (counting repeated rows with multiplicity), and set
+$\Phi = P_1 + P_2 + P_3$. On every lift $u$, at least one summand hits $u$ and
+the other two read at least $-1/3$, so $\Phi(u) \ge 0$; if $u$ is a lift at a
+site in $J_2$, then at least two summands hit $u$, so $\Phi(u) \ge 1$.
+Observe also that on any ray $r$ of height $4$ whose site support $S$ meets
+$J_2$, we have $\Phi(r) \ge 0$: by the pigeonhole principle, some summand
+$P_t$ universally hits at least two sites $a, b \in S$, so its dual lower
+bound from \cref{sub:projection} gives $P_t \ge X_a + X_b - H/3$ on $K$ and
+hence $P_t r \ge 2 - 4/3 = 2/3$, while the other two summands each read at
+least $-1/3$ (since $3 P_s r \equiv -4 \equiv -1 \pmod 3$ and $|P_s r| \le 1$).
+
+For any nonempty site set $S \subseteq I$, let $m(S) = 1$ if
+$S \cap J_2 \ne \varnothing$ and $m(S) = 0$ otherwise. We claim by induction
+on $|S|$ that on the cone fiber $\{y \in K : Xy = \mathbf{1}_S\}$,
+\[
+  \min \Phi(y) \ge m(S) - \lfloor |S|/3 \rfloor.
+\]
+The case $|S| = 1$ holds by the unit minima above (and $|S| = 0$ holds because
+$\Phi \ge 0$ on $E$). If $3 \mid |S|$, delete one site $i$ from $S$ while
+preserving $m(S)$, obtaining $S'$ of size $|S| - 1$. Expressing the minimum
+of $\Phi$ on the $S'$-fiber by a TU dual lower bound and adding back $i$
+decreases the lower bound by at most $1$: on the inverse column $u$ of site
+$i$, each $P_t$ satisfies $3 P_t u \equiv -1 \pmod 3$ and $|P_t u| \le 1$, so
+$P_t u \ge -1/3$ and $\Phi(u) \ge -1$. Thus
+$\min \Phi \ge m(S) - \lfloor (|S|-1)/3 \rfloor - 1 = m(S) - |S|/3$.
+If $3 \nmid |S|$, decompose an integral optimizer on the $S$-fiber into rays
+of $K$. If the decomposition has at least two terms, summing the inductive
+bound over the proper parts yields the desired bound (since
+$\lfloor a/3 \rfloor + \lfloor b/3 \rfloor \le \lfloor (a+b)/3 \rfloor$ and
+at least one part meets $J_2$ if $S$ does). If the optimizer is a single ray
+$r$, then $|S| \equiv 1 \pmod 3$ (hence $|S| \ge 4$ and each $P_t r \ge -1/3$,
+so $\Phi(r) \ge -1$): for $|S| \ge 7$ we have
+$\Phi(r) \ge -1 \ge m(S) - \lfloor |S|/3 \rfloor$, for $|S| = 4$ with
+$m(S) = 0$ we have $\Phi(r) \ge -1 = 0 - \lfloor 4/3 \rfloor$, and for
+$|S| = 4$ with $m(S) = 1$ the height-$4$ check above gives
+$\Phi(r) \ge 0 = 1 - \lfloor 4/3 \rfloor$.
+
+Set $f = H + 3\Phi$. Since $3\Phi \equiv -3H \equiv 0 \pmod 3$, $f$ is
+integral, congruent to $H \pmod 3$, and nonnegative on $K$ (on every ray $r$
+of height $h \ge 1$, $fr \ge h - 3\lfloor h/3 \rfloor \ge 0$). On every ray
+$r$ meeting $J_2$, we have $fr \ge h + 3(1 - \lfloor h/3 \rfloor) \ge 3$ (so
+$fr \ne 1$) and $fr \ge Hr - 9$ (since $\Phi(r) \ge -3$), which together yield
+$fr \ge \max(3, Hr - 9) \ge \frac14 Hr$. Moreover, $(f - H)Y = 3\Phi Y \le 9B$.
+Applying \cref{lem:thin} with $J = J_2$ and $M = 9B$ yields a uniform upper
+bound $|J_2| \le D_*$ depending only on $B$.
+
+Finally, if $|I| > 2 D_*$ and two free centered rows $P_1, P_2$ together
+universally hit all of $I$, repeating the row with larger hit set as $P_3$
+would yield a covering triple with at least $|I|/2 > D_*$ double-hit sites,
+a contradiction. Thus each row of a covering triple has a private site.
+\end{proof}
+
+\statementspace[6]
+\begin{stepclaim}[Existence of a five-site cap]\label{clm:existcap}
+Along any sequence of globally minimizing completely linked systems with
+$W_* \to \infty$, a cap of size $5$ exists for all sufficiently large indices.
+\end{stepclaim}
+
+\begin{proof}
+Suppose for contradiction that no cap of size $5$ exists along a subsequence.
+
+\paragraph{Step 1: Three free rows through each site universally hit all sites.}
+Fix any site $p$, and choose a minimum-cardinality family $\mathcal{R}_p$ of
+free centered rows through $p$ whose universally hit sets cover all of $I$.
+By minimality, every row in $\mathcal{R}_p$ has a private leaf. Because no
+$5$-cap exists, \cref{clm:fourleaves} implies that on any four private leaves
+of distinct rows in $\mathcal{R}_p$, the graph $H_p$ is a full star ($3$
+edges). There cannot be five rows in $\mathcal{R}_p$: on five private leaves, every
+$4$-subset would induce $3$ edges, so counting incidences between edges and
+$4$-subsets gives $3\binom{5}{4}/3 = 5$ edges in total, and each vertex has
+degree $5 - 3 = 2$. A $2$-regular graph on $5$ vertices is a $5$-cycle, whose
+$4$-subsets induce paths of length $3$ rather than stars.
+
+If $|\mathcal{R}_p| = 4$, let $1, 2, 3, 4$ be private leaves of the four rows
+with $H_p$ a full star centered at $1$. Replacing any single private leaf
+keeps the same star center (visible from the unchanged non-edges among the
+other three leaves). Pick two noncentral rows $R_a, R_b \in \mathcal{R}_p$ (with leaves $2, 3$),
+and let $U$ be the set of sites universally hit by neither $R_a$ nor $R_b$.
+Every pair $\{x, y\} \subseteq U$ lies in a hit set with $p$: either both are
+universally hit by one of the two remaining rows of $\mathcal{R}_p$, or they
+are private leaves of those two rows (rows $1$ and $4$), in which case
+completing them with leaves $2, 3$ forms a full star centered at $1$, which
+contains the edge $xy$. We claim a \emph{single} free row through $p$
+universally hits all of $U$ (reducing $|\mathcal{R}_p|$ to $3$, contradicting
+minimality). Otherwise, take an inclusion-minimal subset $U' \subseteq U$ not
+universally hit by any single row through $p$; then $|U'| \ge 3$. Pick three
+sites $x_1, x_2, x_3 \in U'$. By minimality, for each $t \in \{1, 2, 3\}$
+there is a free row $R_t$ through $p$ universally hitting
+$\{x_1, x_2, x_3\} \setminus \{x_t\}$ and missing $x_t$ (at some lift), while
+$R_a$ universally hits $p$ and misses all of $x_1, x_2, x_3$. No triple in
+$\{p, x_1, x_2, x_3\}$ can be marked (by \cref{lem:triple}(a), since every
+pair of $\{x_1, x_2, x_3\}$ has a witness missing the third, and $R_a$ hits
+$p$ while missing $x_1, x_2, x_3$). Simultaneously minimizing
+$R_1, R_2, R_3, R_a$ (\cref{clm:simultaneous}) on the four joint lifts
+$u_{x_1}, u_{x_2}, u_{x_3}, u_p$ yields the matrix
+\[
+  \begin{pmatrix}
+    -1/3 & 2/3 & 2/3 & 2/3\\
+    2/3 & -1/3 & 2/3 & 2/3\\
+    2/3 & 2/3 & -1/3 & 2/3\\
+    -1/3 & -1/3 & -1/3 & 2/3
+  \end{pmatrix}.
+\]
+Subtracting row~4 from the first three gives determinant magnitude
+$\frac23 \cdot 2 = \frac43 > 1$, a contradiction.
+
+Thus every site $p \in I$ admits three free rows through $p$ that together
+universally hit all of $I$.
+
+\paragraph{Step 2: Selecting homogeneous centers inside a hit set.}
+Throughout Steps~2 and~3, we identify each free centered row $R$ with its set
+of universally hit sites, writing $x \in R$ to mean that $R$ universally hits
+$x$. For each site $p \in I$, let $\mathcal{A}_p = \{R_{p,1}, R_{p,2}, R_{p,3}\}$
+be the covering triple of free rows through $p$ from Step~1. Let $D_*$ be the
+uniform double-hit bound of \cref{lem:three} (applied at the global minimum
+$v_*$ with $Y_{\mathrm{new}} = 18C\, y(\mu)$), and pass to large enough
+indices that $|I| > 2 D_*$, so that every row in every $\mathcal{A}_p$ has a
+private site.
+
+Fix any site $q \in I$. By complete linkage (\cref{thm:linked}) and
+\cref{clm:six}, at most six hit sets containing $q$ cover all of $I$. Choose
+one such hit set $S_0$ of largest size, so $|S_0| \ge |I|/6 \to \infty$, and
+let $P_0$ be its free centered row. Because $S_0$ is a hit set, it is
+triple-free (\cref{sub:projection}), and $P_0$ hits every lift at every site
+of $S_0$. Consequently, \cref{clm:spokes} yields a \emph{spoke exclusion}: for
+any site $x \in I$, no three distinct sites of $S_0$ can be private leaves of
+three free centered rows through $x$ (since $P_0$ would hit all three leaves
+at their simultaneous minimizing lifts).
+
+Form the directed graph on $S_0$ with an arc $p \to p'$ whenever $p' \ne p$ is
+universally hit by at least two rows of $\mathcal{A}_p$. By \cref{lem:three},
+every vertex has outdegree at most $D_*$, so every induced subgraph of the
+underlying undirected graph has average degree at most $2 D_*$. Greedily
+choosing a vertex of minimum total degree (at most $2 D_*$) and removing it
+together with its neighbors produces an independent set $S_1 \subseteq S_0$ of
+size at least $|S_0|/(2 D_* + 1) \to \infty$ such that for all distinct
+$p, p' \in S_1$, the site $p'$ belongs to \emph{exactly one} row of
+$\mathcal{A}_p$.
+
+Order $S_1$ arbitrarily, and color each ordered pair $(p, p')$ with $p < p'$
+by the pair of indices $(a, b) \in \{1, 2, 3\}^2$ such that $p' \in R_{p, a}$
+and $p \in R_{p', b}$. By finite Ramsey's theorem, for sufficiently large
+indices there exist $m = \max(D_* + 1, 10)$ centers $p_1 < \dots < p_m$ in
+$S_1$ and fixed indices $a, b \in \{1, 2, 3\}$ such that for all
+$1 \le i < j \le m$, $R_{p_i, a}$ is the unique row of $\mathcal{A}_{p_i}$
+hitting $p_j$, and $R_{p_j, b}$ is the unique row of $\mathcal{A}_{p_j}$
+hitting $p_i$.
+
+\paragraph{Step 3: Contradiction in the two index cases.}
+\emph{Case 1: $a = b$.} Set $U_i = R_{p_i, a}$ for each $i \in \{1, \dots, m\}$,
+so every $U_i$ hits all $m$ centers, whereas each unused row in
+$\mathcal{A}_{p_i} \setminus \{U_i\}$ hits $p_i$ and misses every other center
+$p_j$ ($j \ne i$). For each $i$, pick an unused row
+$B_i \in \mathcal{A}_{p_i} \setminus \{U_i\}$ and choose a private site $x_i$
+of $B_i$ in $\mathcal{A}_{p_i}$ (so $x_i \in B_i$ and $x_i \notin U_i$).
+
+For any fixed $i$, at most one other index $j \ne i$ can satisfy
+$x_i \notin U_j$: if two distinct indices $j, k \ne i$ had $U_j$ and $U_k$
+missing $x_i$, then some unused rows $F_j \in \mathcal{A}_{p_j} \setminus \{U_j\}$
+and $F_k \in \mathcal{A}_{p_k} \setminus \{U_k\}$ would hit $x_i$; together
+with $B_i$, the three rows $B_i, F_j, F_k$ would be free rows through $x_i$
+having $p_i, p_j, p_k \in S_0$ as private leaves, contradicting the spoke
+exclusion. Form the undirected exception graph on $\{1, \dots, m\}$ joining
+$i$ and $j$ if $x_i \notin U_j$ or $x_j \notin U_i$. Every induced subgraph
+has average degree at most $2$, so starting from $m \ge 10$ vertices and
+greedily deleting a minimum-degree vertex (at most $2$ neighbors, removing at
+most $3$ vertices per step) yields an independent set of $4$ indices, which we
+relabel $\{1, 2, 3, 4\}$.
+
+For all $i, j \in \{1, 2, 3, 4\}$, $U_i$ misses $x_i$ and hits $x_j$ whenever
+$j \ne i$. In particular, $x_1, x_2, x_3, x_4$ are distinct (if $x_i = x_j$
+with $i \ne j$, then $U_i$ would both miss and hit $x_i$), and no triple of
+$\{x_1, x_2, x_3, x_4\}$ is marked (by \cref{lem:triple}(a), since $U_i$ hits
+the other two sites and misses $x_i$). Because $U_1, U_2, U_3, U_4$ intersect
+pairwise at $p_1$, simultaneously minimizing them on the four joint lifts
+(\cref{clm:simultaneous,lem:multi}) yields the matrix
+$\mathbf{J}_4 - I_4 - \frac13 \mathbf{J}_4 = \frac23 \mathbf{J}_4 - I_4$,
+whose determinant is $(-1)^3(\frac83 - 1) = -5/3$, contradicting the minor
+bound.
+
+\emph{Case 2: $a \ne b$.} For each $i \in \{1, \dots, m\}$, relabel the rows
+of $\mathcal{A}_{p_i}$ as $(A_i, B_i, C_i)$, where $A_i = R_{p_i, b}$ hits
+$p_i$ and all earlier centers ($r < i$), $C_i = R_{p_i, a}$ hits $p_i$ and all
+later centers ($r > i$), and $B_i$ is the unused row (hitting $p_i$ and
+missing every other center). Fix any middle index $i \in \{2, \dots, m - 1\}$.
+Every one of the $m$ centers $p_1, \dots, p_m$ is universally hit by at least
+two of the three rows $A_i, C_i, C_1$: $p_1$ lies in $A_i \cap C_1$, every
+$p_r$ with $1 < r < i$ lies in $A_i \cap C_1$, $p_i$ lies in
+$A_i \cap C_i \cap C_1$, and every $p_r$ with $i < r \le m$ lies in
+$C_i \cap C_1$. Since $m > D_*$, \cref{lem:three} implies that
+$A_i, C_i, C_1$ cannot together universally hit all of $I$.
+
+Choose a site $x \in I$ missed by all three of $A_i, C_i, C_1$. Because $C_1$
+hits all $m$ centers, $x$ is distinct from $p_1, p_i, p_m$. Since
+$\mathcal{A}_{p_i}$ covers $I$ and $x \notin A_i \cup C_i$, we have
+$x \in B_i$. Since $\mathcal{A}_{p_1}$ covers $I$ and $x \notin C_1$, some
+row $R \in \{A_1, B_1\}$ hits $x$; note that $R$ hits $p_1$ and $x$ and misses
+$p_i$ and $p_m$ (as $C_1$ is the unique row of $\mathcal{A}_{p_1}$ hitting
+later centers). At the last center $p_m$, either $x \in A_m$, or else some row
+$R' \in \{B_m, C_m\}$ hits $x$ (and misses $p_1$ and $p_i$, as $A_m$ is the
+unique row of $\mathcal{A}_{p_m}$ hitting earlier centers):
+\begin{itemize}
+\item If $x \in A_m$, take the four rows $(R, A_i, A_m, B_i)$. They intersect
+  pairwise ($R, A_i, A_m$ meet at $p_1$; $B_i$ meets $R, A_m$ at $x$ and $A_i$
+  at $p_i$).
+\item If $x \notin A_m$, take the four rows $(R, C_1, R', B_i)$. They intersect
+  pairwise ($R, C_1$ meet at $p_1$; $C_1, B_i$ meet at $p_i$; $C_1, R'$ meet
+  at $p_m$; and $R, R', B_i$ meet at $x$).
+\end{itemize}
+In both subcases, the four sites $(p_1, p_i, p_m, x)$ are triple-free:
+$\{p_1, p_i, p_m\} \subseteq S_0$ is unmarked, and every triple containing $x$
+has one of our rows hitting two of its sites and missing the third (in the
+first subcase $A_i, R, B_i$ separate $\{p_1, p_i, x\}$, $\{p_1, p_m, x\}$, and
+$\{p_i, p_m, x\}$, respectively; in the second subcase $C_1$ hits every pair
+in $\{p_1, p_i, p_m\}$ and misses $x$), so \cref{lem:triple}(a) rules out all
+marked triples. Simultaneously minimizing the four chosen rows on the four
+joint lifts (\cref{clm:simultaneous,lem:multi}) gives the respective binary
+hit matrices
+\[
+  \begin{pmatrix}
+    1 & 0 & 0 & 1\\
+    1 & 1 & 0 & 0\\
+    1 & 1 & 1 & 1\\
+    0 & 1 & 0 & 1
+  \end{pmatrix}
+  \qquad\text{and}\qquad
+  \begin{pmatrix}
+    1 & 0 & 0 & 1\\
+    1 & 1 & 1 & 0\\
+    0 & 0 & 1 & 1\\
+    0 & 1 & 0 & 1
+  \end{pmatrix}.
+\]
+In both cases, subtracting $\frac13 \mathbf{J}_4$ yields a determinant of
+magnitude $4/3 > 1$, a contradiction.
+\end{proof}
+
+\subsection{Maximum ordinary caps, site labels, and averaging over triples}\label{sub:averaging}
+
+Choose a cap of maximum size $c$; by \cref{clm:capbound,clm:existcap},
+$5 \le c \le 7$. We first make this cap ordinary by repeated applications of
+\cref{clm:remove}. If the cap contains a marked triple $T$, choose a free
+witness $P$ of a pair in $T$ and let $B$ be the set of cap sites universally
+hit by $P$. Because no triple of the cap lies in a hit set, every triple of
+$B$ must be marked (\cref{sub:projection}), so $|B| \le 4$ by \cref{clm:five}.
+Any free witness of a pair in $B$ universally hits all of $B$ (by
+\cref{lem:triple}(a)) and cannot universally hit any cap site $p \notin B$
+(otherwise all triples of $p$ with two sites of $B$ would be marked, forcing
+$P$ to universally hit $p$ too). Thus any cap site $p \notin B$ has three free pair witnesses to $T$ that act
+as private spokes at simultaneous minima (no witness of $\{p, i\}$ with
+$i \in T$ can also universally hit $j \in T \setminus \{i\}$, since otherwise
+$\{p, i, j\}$ would be marked and \cref{lem:triple}(a) would force $P$ to
+universally hit $p$, contradicting $p \notin B$). Apply \cref{clm:remove} to unmark $T$. Every free witness of a pair not
+contained in $B$ does not universally hit all of $T$ and therefore persists
+with unchanged coverage; hence no new marked triple can arise outside $B$,
+while every triple inside $B$ was already marked and $T$ is now unmarked.
+Iterating reduces the number of marked triples strictly to zero, yielding an
+ordinary maximum cap $C_0$ of size $c \in \{5, 6, 7\}$.
+
+By \cref{clm:fourleaves} applied to $5$-site subsets of $C_0$, every free
+witness of a pair in $C_0$ hits its pair and misses all other sites of $C_0$
+on \emph{every} choice of lifts.
+
+\paragraph{Labeling all sites by $C_0$.}
+For every site $x \notin C_0$, let $H_x$ be the graph on $C_0$ whose edges are
+the pairs $\{i, j\} \subset C_0$ that belong to a hit set together with $x$.
+By maximality of $C_0$, $H_x$ is nonempty. By the four-site rule
+(\cref{clm:capbound}), no triple of $C_0$ induces a single edge of $H_x$, so
+$H_x$ is a complete multipartite graph without isolated vertices. Moreover,
+no triple $\{i, j, x\}$ with $i, j \in C_0$ is marked: otherwise, for every
+$k \in C_0 \setminus \{i, j\}$, any free witness of $\{i, k\}$ misses $j$ on
+all lifts and therefore misses $x$ (\cref{clm:gap}), while $\{i, j\}$ itself
+has no hit set with $x$ (since $\{i, j, x\}$ is marked), leaving $i$ isolated
+in $H_x$, a contradiction.
+
+Consequently, $C_0 \cup \{x\}$ is triple-free, so its lifts are joint at any
+lift selection. At any lift selection on $C_0 \cup \{x\}$, let $G_x$ be the
+graph on $C_0$ whose edges are the pairs $\{i, j\}$ for which some centered
+row with exact $C_0$-trace $\{i, j\}$ hits $u_x$. Since $H_x \subseteq G_x$,
+$G_x$ has no isolated vertices; applying \cref{clm:stars} ($k = c \ge 5$)
+shows that $G_x$ is either a full star or a double star. If $G_x$ is a double
+star, then \emph{every} free witness of an edge of $G_x$ must hit $u_x$
+(omitting even one edge of a double star leaves no isolates but a graph that is
+neither a full star nor a double star). If $H_x$ is not a full star, then
+the double star containing $H_x$ is unique (the $c - 2$ mutually nonadjacent
+vertices of a double star must form a full part of $H_x$, since a larger part
+would make $H_x$ a star); hence $G_x$ is the exact same double star at every
+lift selection, so every free witness of its edges universally hits $x$ and
+$H_x = G_x$.
+
+Therefore, for every $x \notin C_0$, $H_x$ is either a full star (centered at
+one vertex $i \in C_0$) or a double star (centered at two vertices
+$\{i, j\} \subset C_0$). Define the \emph{label} $\lambda(x) \subseteq C_0$
+of $x$ to be this set of one or two centers, and set $\lambda(i) = \{i\}$ for
+each $i \in C_0$.
+
+\paragraph{Joint witnesses for label pairs.}
+For each $i \in C_0$, let $I_i = \{x \in I : \lambda(x) = \{i\}\}$ be the set
+of sites with singleton label $\{i\}$ (including $i$). Replacing $i$ by any
+$x \in I_i$ produces another maximum ordinary cap
+$C'_0 = (C_0 \setminus \{i\}) \cup \{x\}$ (since $x$ lies in no hit set with
+any pair of $C_0 \setminus \{i\}$ and creates no marked triples with $C_0$).
+We claim that all other singleton labels persist in $C'_0$: for another
+$x' \in I_i$, every edge of $H_{x'}$ on $C'_0$ must use $x$ (as no pair of
+$C_0 \setminus \{i\}$ lies in a hit set with $x'$), forcing
+$\lambda'(x') = \{x\}$; for $y \in I_j$ ($j \ne i$), all edges $jk$
+($k \in C_0 \setminus \{i, j\}$) persist, so the only possible new center is
+$x$, which would require $xk$ to be an edge of $H_y$ for every
+$k \in C_0 \setminus \{i, j\}$---yet a free witness of $\{i, k, x\}$ must
+miss some lift of $y$ (since $ik \notin H_y$), contradicting the mandatory
+double-star edge $xk$.
+
+It follows immediately that for distinct $x, x' \in I_i$ and any $y \in I_j$
+($j \ne i$), the triple $\{x, x', y\}$ belongs to a hit set (replace $i$ by
+$x$ and $j$ by $y$; then $x'$ has singleton label $\{x\}$, so $xy$ is an edge
+of $H_{x'}$). Now fix distinct $i, j, k \in C_0$. Any free witness of
+$\{j, k\}$ misses every site in $I_i$ (as $jk \notin H_x$ for $x \in I_i$).
+Since every pair of $I_i$ lies in a hit set with $j$, the exact same minimal
+failure + $4 \times 4$ determinant argument used in Step~1 of
+\cref{clm:existcap} (using the $\{j, k\}$-witness in place of $R_a$) yields a
+single free row universally hitting $I_i \cup \{j\}$. Thus every triple of
+$I_i \cup I_j$ is universally hit by a free row. We claim that all of
+$I_i \cup I_j$ is universally hit by a single free row $P_{ij}$: otherwise an
+inclusion-minimal uncovered subset $S \subseteq I_i \cup I_j$ has size at
+least $4$; taking four sites of $S$, their four deletion witnesses intersect
+pairwise and have missing-singleton traces on the four joint lifts (no triple
+of the four is marked by \cref{lem:triple}(a)), giving the matrix
+$\frac23 \mathbf{J}_4 - I_4$ of determinant $-5/3$, a contradiction. By the definition
+of labels and the double-star property, $P_{ij}$ universally hits
+\emph{precisely} the set of sites $x \in I$ with $\lambda(x) \cap \{i, j\}
+\ne \varnothing$.
+
+\statementspace[6]
+\begin{stepclaim}[Absence of marked triples]\label{clm:nomarks}
+With the ordinary maximum cap $C_0$ and free witnesses $P_{ij}$ just
+constructed, no triple of sites in $I$ is marked.
+\end{stepclaim}
+
+\begin{proof}
+Suppose for contradiction that $T \subseteq I$ is a marked triple. For any
+core pair $\{i, j\} \subset C_0$ meeting two of the three labels of $T$, the
+free row $P_{ij}$ universally hits those two sites of $T$ and must therefore
+universally hit the third (\cref{lem:triple}(a)), so $\{i, j\}$ meets the
+third label as well. Thus all three pairwise intersections of the labels of
+$T$ equal their common intersection $L = \bigcap_{x \in T} \lambda(x)$, and
+at most one site of $T$ can have a label strictly larger than $L$ (if two
+sites had distinct elements $a, b \notin L$, then $\{a, b\}$ would meet those
+two labels and miss the third). Since all labels are nonempty,
+$L \ne \varnothing$ and $\bigl|\bigcup_{x \in T} \lambda(x)\bigr| \le 2$.
+Because $|C_0| \ge 5$, we can choose $i \in L$ and two distinct core sites
+$k, l \in C_0 \setminus \bigcup_{x \in T} \lambda(x)$. Then $P_{ik}$
+universally hits $T \cup \{k\}$, $P_{kl}$ universally hits $k$ and misses all
+of $T$, and no pair of $T$ is marked with $k$ (since $P_{il}$ universally hits
+$T$ and misses $k$).
+
+Now prescribe $X_r = 1$ for $r \in T$, $X_k = 4$, and all other sites $0$,
+and recall the fiber minimum formula \eqref{eq:freevalue} of
+\cref{clm:freevalue}. We claim that $P_{ik}$ and $P_{kl}$ can be minimized
+simultaneously on this cone fiber. Choose a vertex $V$ of the fiber minimizing $P_{ik} + P_{kl}$.
+Decomposing $V$ integrally into rays, at most three rays can use sites of $T$
+(since $\sum_{r \in T} X_r = 3$), so at least one summand must be a unit lift
+$u_k$ at $k$ (since $X_k = 4$). Because $u_k$ vanishes on all positions zero
+at $V$, any basis formed from linearly independent active zero positions at
+$V$ vanishing on an incident edge direction $d$, one active zero position
+reading $\pm 1$ on $d$, and the sites $T \cup \{k\}$ has $u_k$ as its
+$X_k$-column and $\pm d$ as another column; hence $u_k$ and $d$ are joint
+columns. If one of $P_{ik}, P_{kl}$ could decrease at $V$, some incident
+direction $d$ would give opposite unit derivatives $\pm 1$ on $P_{ik}, P_{kl}$;
+since both rows hit $u_k$, evaluating $P_{ik}, P_{kl}$ on $u_k, d$ yields
+determinant $4/3 > 1$, a contradiction.
+
+Restrict to the face $F_0$ of $K$ obtained by setting all sites outside
+$T \cup \{k\}$ to zero and requiring equality in \eqref{eq:freevalue} for
+both $P_{ik}$ and $P_{kl}$ at their maximizing triple-free sets on $T \cup \{k\}$:
+for $P_{ik}$ (which hits $T \cup \{k\}$ with $T$ marked and no pair of $T$
+marked with $k$), the maximizing subsets are $\{k\} \cup (T \setminus \{r\})$
+for all three $r \in T$; for $P_{kl}$ (which hits only $k$), the maximizing
+subset is $\{k\}$. Both the common minimizer $V$ and any $k$-lift lie in
+$F_0$. The three equalities for $P_{ik}$ force the three site coordinates in
+$T$ to be equal on $F_0$; denoting their common value by $\tau$, we obtain on
+$F_0$:
+\[
+  H = X_k + 3\tau, \qquad
+  P_{ik} = X_k + 2\tau - \frac{X_k + 3\tau}{3} = \frac23 X_k + \tau, \qquad
+  P_{kl} = X_k - \frac{X_k + 3\tau}{3} = \frac23 X_k - \tau.
+\]
+The points $(X_k, \tau) = (1, 0)$ (a $k$-lift) and $(4, 1)$ (the common
+minimizer $V$) show that $X_k$ and $\tau$ are linearly independent on $F_0$.
+Choose a maximal linearly independent set of positions vanishing identically
+on $F_0$ (which cuts out $\operatorname{span}(F_0)$), and extend it by $X_k$,
+one site of $T$ (equal to $\tau$ on $F_0$), and additional positions to form a
+row basis of $D$. Because the inverse columns corresponding to $X_k$ and that
+site of $T$ vanish on all positions zero on $F_0$, both lie in
+$\operatorname{span}(F_0)$, so the $2 \times 2$ submatrix of $P_{ik}, P_{kl}$
+on these two inverse columns is
+\[
+  \begin{pmatrix}
+    2/3 & 1\\
+    2/3 & -1
+  \end{pmatrix},
+\]
+which has determinant $-4/3$, contradicting the minor bound on $M_0$.
+\end{proof}
+
+\begin{proof}[Proof of \cref{thm:cap}]
+By \cref{clm:nomarks}, the entire universally hit set $A_{ij} = \{x \in I :
+\lambda(x) \cap \{i, j\} \ne \varnothing\}$ of each $P_{ij}$ is triple-free.
+By \eqref{eq:freevalue}, each $A_{ij}$ is a hit set, with physical slack
+\[
+  \sigma_{ij} = \frac{1 + H}{3} - X(A_{ij})
+\]
+equal to a nonnegative integral sum of physical slacks.
+
+Fix any triple $\{i, j, k\} \subseteq C_0$. Consider the site vector
+$x_0 = \frac13(e_i + e_j + e_k)$. Since $x_0$ has coordinate sum $1$ and no
+hit set contains all three of $i, j, k$ (as $C_0$ is a cap), every minimal
+projected inequality of \cref{lem:projection}(a) is satisfied at $x_0$, so
+$x_0 \in \Pi$. Moreover, the three hit inequalities for $A_{ij}, A_{jk}, A_{ki}$
+are tight at $x_0$ (each contains two of $\{i, j, k\}$, evaluating to
+$\frac23 \cdot \frac23 - \frac13 \cdot \frac13 = \frac13$), and adding their
+three equations forces $X_i + X_j + X_k = 1$; together with $X_r = 0$ for
+$r \notin \{i, j, k\}$, this forces $x = x_0$, so $x_0$ is a vertex of $\Pi$.
+
+Lift $x_0$ to a denominator-$3$ vertex $v$ of $Q_3$ (since $H(v) = 1$). For
+each site $x \in I$, let $m_x \in \{0, 2, 3\}$ be the number of hit sets among
+$A_{ij}, A_{jk}, A_{ki}$ that contain $x$, and let
+$M_{ijk} = \{x \in I : m_x \ge 2\} = \{x \in I : \lambda(x) \cap \{i, j, k\}
+\ne \varnothing\}$. Note that $m_i = m_j = m_k = 2$, so every site $x$ with
+$m_x \ne 2$ vanishes at $v$. Writing $[r]_3 \in \{0, 1, 2\}$ for the least
+nonnegative residue of $r$ modulo $3$, every term on the left-hand side of
+\[
+  \sigma_{ij} + \sigma_{jk} + \sigma_{ki} + \sum_{x \in I} [m_x - 2]_3 X_x
+  = 1 + 2H - 3X(M_{ijk})
+\]
+is a nonnegative integral sum of physical slacks tight at $v$. Indeed, at a
+site $x$ with $m_x = 0$ (so $x \notin M_{ijk}$), the coefficient of $X_x$ on
+the left is $1 + 1 = 2$; at $m_x = 2$ (so $x \in M_{ijk}$), it is
+$1 - 2 + 0 = -1 = 2 - 3$; and at $m_x = 3$ (so $x \in M_{ijk}$), it is
+$1 - 3 + 1 = -1 = 2 - 3$. On the physical lattice ($H \equiv 2 \pmod 3$), the
+right-hand side has residue $1 + 4 \equiv 2 \pmod 3$. By global minimality at
+$\mu$,
+\[
+  1 + 2W_* - 3\mu(M_{ijk}) \ge W_*, \qquad \text{so} \qquad
+  \mu(M_{ijk}) \le \frac{W_* + 1}{3}.
+\]
+Because every site $x \in I$ has $|\lambda(x)| \ge 1$, it belongs to
+$M_{ijk}$ for at least $\binom{c - 1}{2}$ of the $\binom{c}{3}$ triples of
+$C_0$, a fraction at least $3/c$. Averaging $\mu(M_{ijk}) \le (W_* + 1)/3$
+over all $\binom{c}{3}$ triples of $C_0$ gives
+\[
+  \frac{3}{c}\, W_* \le \frac{W_* + 1}{3}.
+\]
+Since $c \le 7$, we have $3/c \ge 3/7 > 1/3$, contradicting $W_* \to \infty$.
+\end{proof}
+
+\begin{proof}[Proof of \cref{thm:integral}]
+Suppose the number of charged summands is unbounded along a sequence of
+instances. Passing to support faces (\cref{lem:support}), choosing minimizing
+sites (\cref{lem:sites}), and passing to a global minimum at the common
+interior point $\mu$ (\cref{sub:origin}) yields a sequence of globally
+minimizing systems with $W_* \to \infty$. By \cref{thm:linked}, every pair of
+sites is linked for all sufficiently large indices, contradicting
+\cref{thm:cap}.
+\end{proof}

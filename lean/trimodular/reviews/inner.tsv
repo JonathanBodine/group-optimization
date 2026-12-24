@@ -1,0 +1,40 @@
+File	SHA	Name	Label	Verdict	Scope
+TrimodularIP/Algorithm/ChargedLabel.lean	01BEBFCC2BE322E9	GroupOptimization.TrimodularIP.charged_summand	lem:denom3-test	HELPER	Any charged nonnegative integral image dominates a charged ray, for general modulus.
+TrimodularIP/Algorithm/ChargedLabel.lean	01BEBFCC2BE322E9	GroupOptimization.TrimodularIP.Prices.pay	lem:denom3-test	HELPER	Admissible prices pay at least one on every nonnegative charged integral image.
+TrimodularIP/Algorithm/ChargedLabel.lean	01BEBFCC2BE322E9	GroupOptimization.TrimodularIP.innerLabel	lem:denom3-test	HELPER	Unfixed binary image problem modulo three with specified residue.
+TrimodularIP/Algorithm/ChargedLabel.lean	01BEBFCC2BE322E9	GroupOptimization.TrimodularIP.CheapBinary	lem:denom3-test	HELPER	Strictly below one half and charged, with integral binary image.
+TrimodularIP/Algorithm/ChargedLabel.lean	01BEBFCC2BE322E9	GroupOptimization.TrimodularIP.belowHalf	lem:denom3-test	HELPER	Retain exactly returned witnesses below the strict threshold.
+TrimodularIP/Algorithm/ChargedLabel.lean	01BEBFCC2BE322E9	GroupOptimization.TrimodularIP.belowHalf_spec	lem:denom3-test	HELPER	Each nonzero residue gives either a cheap witness or a lower bound for its whole class.
+TrimodularIP/Algorithm/ChargedLabel.lean	01BEBFCC2BE322E9	GroupOptimization.TrimodularIP.nonzeroSearch	lem:denom3-test	HELPER	Try both residue optima after filtering by cost.
+TrimodularIP/Algorithm/ChargedLabel.lean	01BEBFCC2BE322E9	GroupOptimization.TrimodularIP.nonzeroSearch_spec	lem:denom3-test	HELPER	Search detects a cheap charged image iff one exists under correct label answers.
+TrimodularIP/Algorithm/ChargedLabel.lean	01BEBFCC2BE322E9	GroupOptimization.TrimodularIP.CheapBinary.sound	lem:denom3-test	HELPER	The binary image separates the query from the full price system with margin one half.
+TrimodularIP/Algorithm/ChargedLabel.lean	01BEBFCC2BE322E9	GroupOptimization.TrimodularIP.cover_of_not_cheap	lem:denom3-test	HELPER	Absence of cheap binary images implies charged ray cover by doubled prices for TU D.
+TrimodularIP/Algorithm/PriceRows.lean	A82277304AEC7B35	GroupOptimization.TrimodularIP.UnitBox.Coordinates.test_of_thirds	lem:denom3-test	HELPER	Convert the residue-two integrality criterion to the full chart test.
+TrimodularIP/Algorithm/PriceRows.lean	A82277304AEC7B35	GroupOptimization.TrimodularIP.UnitBox.Coordinates.priced_rows	lem:denom3-test	HELPER	RepresentativeFromSplit and price budget scaled by 1170 yield close rows under a circuit-bounded position character.
+TrimodularIP/Algorithm/PriceRows.lean	A82277304AEC7B35	GroupOptimization.TrimodularIP.UnitBox.Coordinates.rows_three	lem:denom3-test	HELPER	Specialization to a mass chart at denominator three.
+TrimodularIP/Algorithm/PriceRows.lean	A82277304AEC7B35	GroupOptimization.TrimodularIP.UnitBox.CloseRows.search	lem:denom3-test	HELPER	Existence of qualifying point or ternary margin-one cut from close rows under the matrix hypotheses.
+TrimodularIP/Algorithm/Probe.lean	8557A80DA948C49E	GroupOptimization.TrimodularIP.UnitBox.Coordinates.expensive	lem:denom3-test	HELPER	No cheap binary witness and a bounded query yield point or cut assuming RepresentativeFromSplit.
+TrimodularIP/Algorithm/Probe.lean	8557A80DA948C49E	GroupOptimization.TrimodularIP.UnitBox.Outer	lem:denom3-test	HELPER	Either integral point or integral row cut.
+TrimodularIP/Algorithm/Probe.lean	8557A80DA948C49E	GroupOptimization.TrimodularIP.UnitBox.LabelCalls	lem:denom3-test	HELPER	Interface for residue optimization on a rational query.
+TrimodularIP/Algorithm/Probe.lean	8557A80DA948C49E	GroupOptimization.TrimodularIP.UnitBox.GoodCalls	lem:denom3-test	HELPER	Correctness required for every query and residue.
+TrimodularIP/Algorithm/Probe.lean	8557A80DA948C49E	GroupOptimization.TrimodularIP.UnitBox.calls_exist	lem:denom3-test	HELPER	Existence of label answers by identity rows, without execution bounds.
+TrimodularIP/Algorithm/Probe.lean	8557A80DA948C49E	GroupOptimization.TrimodularIP.UnitBox.probe	lem:denom3-test	HELPER	Two residue calls followed by either a binary separator or the fallback output.
+TrimodularIP/Algorithm/Probe.lean	8557A80DA948C49E	GroupOptimization.TrimodularIP.UnitBox.probe_spec	lem:denom3-test	HELPER	Query response soundness conditional on label and fallback correctness.
+TrimodularIP/Algorithm/Probe.lean	8557A80DA948C49E	GroupOptimization.TrimodularIP.UnitBox.probe_exists	lem:denom3-test	HELPER	Existence of universally sound query responses from the chart, rational positions and RepresentativeFromSplit.
+TrimodularIP/Algorithm/Inner.lean	2EB7AFCE087BA831	GroupOptimization.TrimodularIP.UnitBox.Coordinates.rational_positions	lem:denom3-test	HELPER	Rational trial point has rational tight positions.
+TrimodularIP/Algorithm/Inner.lean	2EB7AFCE087BA831	GroupOptimization.TrimodularIP.UnitBox.innerTrial	lem:denom3-test	HELPER	Run the displayed-polytope search with LP certificates, label calls and a fallback.
+TrimodularIP/Algorithm/Inner.lean	2EB7AFCE087BA831	GroupOptimization.TrimodularIP.UnitBox.innerTrial_spec	lem:denom3-test	HELPER	Three outcome guarantee under sound probes, including the WeightBoundAt conditional implication.
+TrimodularIP/Algorithm/Inner.lean	2EB7AFCE087BA831	GroupOptimization.TrimodularIP.UnitBox.innerPriceSearch	lem:denom3-test	PARTIAL	All three mathematical outcomes and conditional implication for arbitrary natural trial bound. Requires only existence of a qualifying point from cheap targets. No polynomial binary time guarantee.
+TrimodularIP/Algorithm/Tangent.lean	38F3587C3F50C92C	GroupOptimization.TrimodularIP.UnitBox.fixedAt	lem:threshold-test	HELPER	Fixed constraint indices among the tight rows.
+TrimodularIP/Algorithm/Tangent.lean	38F3587C3F50C92C	GroupOptimization.TrimodularIP.UnitBox.FixedOK	lem:threshold-test	HELPER	The fixed-row equations alone.
+TrimodularIP/Algorithm/Tangent.lean	38F3587C3F50C92C	GroupOptimization.TrimodularIP.UnitBox.changeAt	lem:threshold-test	HELPER	Inward displacement readings.
+TrimodularIP/Algorithm/Tangent.lean	38F3587C3F50C92C	GroupOptimization.TrimodularIP.UnitBox.changeAt_zero	lem:threshold-test	HELPER	Lower tight reading is the original displacement.
+TrimodularIP/Algorithm/Tangent.lean	38F3587C3F50C92C	GroupOptimization.TrimodularIP.UnitBox.changeAt_one	lem:threshold-test	HELPER	Upper tight reading is the negated displacement.
+TrimodularIP/Algorithm/Tangent.lean	38F3587C3F50C92C	GroupOptimization.TrimodularIP.UnitBox.changeAt_fixed	lem:threshold-test	HELPER	At a fixed row the displacement from a feasible base is the final slack.
+TrimodularIP/Algorithm/Tangent.lean	38F3587C3F50C92C	GroupOptimization.TrimodularIP.UnitBox.Tangent	lem:threshold-test	HELPER	Nonnegative inward changes with equality on fixed rows.
+TrimodularIP/Algorithm/Tangent.lean	38F3587C3F50C92C	GroupOptimization.TrimodularIP.UnitBox.Tangent.component	lem:threshold-test	HELPER	Each slab remains valid for sufficiently small positive steps.
+TrimodularIP/Algorithm/Tangent.lean	38F3587C3F50C92C	GroupOptimization.TrimodularIP.UnitBox.Tangent.step	lem:threshold-test	HELPER	Finite rows allow all constraints to hold for small positive steps.
+TrimodularIP/Algorithm/Tangent.lean	38F3587C3F50C92C	GroupOptimization.TrimodularIP.UnitBox.Tangent.nonpositive	lem:threshold-test	HELPER	No tangent direction can improve the objective at an LP optimum.
+TrimodularIP/Algorithm/OptimalPrices.lean	8430DADFEA7C0030	GroupOptimization.TrimodularIP.UnitBox.OptimalPrices	lem:threshold-test	HELPER	Nonnegative tight multipliers vanishing on fixed rows and representing objective loss on the fixed affine space.
+TrimodularIP/Algorithm/OptimalPrices.lean	8430DADFEA7C0030	GroupOptimization.TrimodularIP.UnitBox.optimalPrices_exist	lem:threshold-test	HELPER	Every LP optimum admits these multipliers.
+TrimodularIP/Algorithm/OptimalPrices.lean	8430DADFEA7C0030	GroupOptimization.TrimodularIP.UnitBox.OptimalPrices.coordinates	lem:threshold-test	HELPER	The objective loss identity holds in the selected chart for all points satisfying fixed equations.

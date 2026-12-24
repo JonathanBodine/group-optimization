@@ -9,6 +9,7 @@ body:
       options:
         - "Paper I: Submodular Minimization under Congruence Constraints for Every Fixed Modulus"
         - "Paper II: Strongly Polynomial Algorithms for Integer Programming beyond Total Unimodularity"
+        - "Paper III: A Strongly Polynomial Algorithm for Trimodular Integer Programming"
         - Lean formalization
         - Other file
     validations:

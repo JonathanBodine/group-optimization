@@ -1,0 +1,3 @@
+File	SHA	Name	Label	Verdict	Scope
+TrimodularIP/Contract/Promise.lean	0E4DBAF539FE7C39	GroupOptimization.TrimodularIP.rankMinors_iff	thm:main	HELPER	For any integer matrix and natural bound, the rational-rank promise is equivalent to bounding absolute determinants on distinct rows and columns of order equal to the real rank. Repeated indices give zero. At bound three this is exactly the matrix hypothesis, including rank-deficient inputs.
+TrimodularIP/Contract/Promise.lean	0E4DBAF539FE7C39	GroupOptimization.TrimodularIP.rankMinors_zero_iff	thm:main	HELPER	At rank zero the empty determinant equals one, so the promise holds exactly for bounds at least one. Thus bound three admits all rank-zero matrices, including those with zero rows or zero columns.

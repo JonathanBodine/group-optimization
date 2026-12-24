@@ -1,0 +1,49 @@
+File	SHA	Name	Label	Verdict	Scope
+TrimodularIP/Representatives/Bipartite.lean	8130837D5A16EC45	GroupOptimization.TrimodularIP.Representatives.paired	lem:color-exist	HELPER	Union of the two selected internal parts.
+TrimodularIP/Representatives/Bipartite.lean	8130837D5A16EC45	GroupOptimization.TrimodularIP.Representatives.colorEdge	lem:color-exist	HELPER	Opposite-color positions jointly used on a positive internal circuit.
+TrimodularIP/Representatives/Bipartite.lean	8130837D5A16EC45	GroupOptimization.TrimodularIP.Representatives.Labels	lem:color-exist	HELPER	Equality of component labels is the equivalence closure of the edge relation.
+TrimodularIP/Representatives/Bipartite.lean	8130837D5A16EC45	GroupOptimization.TrimodularIP.Representatives.label_exists	lem:color-exist	HELPER	Component labels in the original coordinate type exist.
+TrimodularIP/Representatives/Bipartite.lean	8130837D5A16EC45	GroupOptimization.TrimodularIP.Representatives.paired_mem	lem:color-exist	HELPER	Both selected classes are internal.
+TrimodularIP/Representatives/Bipartite.lean	8130837D5A16EC45	GroupOptimization.TrimodularIP.Representatives.parts_ne	lem:color-exist	HELPER	Positions from distinct classes differ.
+TrimodularIP/Representatives/Bipartite.lean	8130837D5A16EC45	GroupOptimization.TrimodularIP.Representatives.Labels.edge	lem:color-exist	HELPER	Every edge preserves its component label.
+TrimodularIP/Representatives/Bipartite.lean	8130837D5A16EC45	GroupOptimization.TrimodularIP.Representatives.Labels.both	lem:color-exist	HELPER	Each component meeting a chosen part meets both parts.
+TrimodularIP/Representatives/Bipartite.lean	8130837D5A16EC45	GroupOptimization.TrimodularIP.Representatives.side	lem:color-exist	HELPER	Signed coefficient on the two selected colors.
+TrimodularIP/Representatives/Bipartite.lean	8130837D5A16EC45	GroupOptimization.TrimodularIP.Representatives.Labels.transfer	lem:color-exist	HELPER	An integral internal vector effects the signed endpoint change within a component.
+TrimodularIP/Representatives/ColorForms.lean	CAC219BF28E79718	GroupOptimization.TrimodularIP.Representatives.colorRow	lem:color-exist	HELPER	Gain minus p times the class sum.
+TrimodularIP/Representatives/ColorForms.lean	CAC219BF28E79718	GroupOptimization.TrimodularIP.Representatives.color_eval	lem:color-exist	HELPER	Evaluation on any integral vector.
+TrimodularIP/Representatives/ColorForms.lean	CAC219BF28E79718	GroupOptimization.TrimodularIP.Representatives.Realizes	lem:color-exist	HELPER	Exterior representative agreeing on the real space.
+TrimodularIP/Representatives/ColorForms.lean	CAC219BF28E79718	GroupOptimization.TrimodularIP.Representatives.Realizes.eval	lem:color-exist	HELPER	Agreement persists under padded projection.
+TrimodularIP/Representatives/ColorForms.lean	CAC219BF28E79718	GroupOptimization.TrimodularIP.Representatives.sum_parts	lem:color-exist	HELPER	Class sums partition the internal sum.
+TrimodularIP/Representatives/ColorForms.lean	CAC219BF28E79718	GroupOptimization.TrimodularIP.Representatives.sum_color	lem:color-exist	HELPER	Total color reading equals p times exterior reading.
+TrimodularIP/Representatives/ColorForms.lean	CAC219BF28E79718	GroupOptimization.TrimodularIP.Representatives.Valid.hit	lem:color-exist	HELPER	No repeated use of a color on a positive internal circuit.
+TrimodularIP/Representatives/ColorForms.lean	CAC219BF28E79718	GroupOptimization.TrimodularIP.Representatives.Valid.unique	lem:color-exist	HELPER	Exactly one position per color on each positive internal circuit.
+TrimodularIP/Representatives/ColorForms.lean	CAC219BF28E79718	GroupOptimization.TrimodularIP.Representatives.ColoringSetup.vanish	lem:color-exist	HELPER	Positive internal circuits suffice to certify vanishing.
+TrimodularIP/Representatives/ColorForms.lean	CAC219BF28E79718	GroupOptimization.TrimodularIP.Representatives.ColoringSetup.descend	lem:color-exist	HELPER	Vanishing gives an integral exterior row.
+TrimodularIP/Representatives/ColorForms.lean	CAC219BF28E79718	GroupOptimization.TrimodularIP.Representatives.ColoringSetup.color_descent	lem:color-exist	HELPER	Descent of each color form for all valid colorings.
+TrimodularIP/Representatives/ColorForms.lean	CAC219BF28E79718	GroupOptimization.TrimodularIP.Representatives.ColoringSetup.clear_color	lem:color-exist	HELPER	Real lifts can avoid an entire specified color.
+TrimodularIP/Representatives/ColorForms.lean	CAC219BF28E79718	GroupOptimization.TrimodularIP.Representatives.ColoringSetup.color_bound	lem:color-exist	HELPER	Signed projected circuit bound three for each color.
+TrimodularIP/Representatives/ColorForms.lean	CAC219BF28E79718	GroupOptimization.TrimodularIP.Representatives.ColorForms	lem:color-exist	HELPER	Simultaneous exterior realizations of color rows.
+TrimodularIP/Representatives/ColorForms.lean	CAC219BF28E79718	GroupOptimization.TrimodularIP.Representatives.ColorForms.congr	lem:color-exist	HELPER	Each color form represents the original character.
+TrimodularIP/Representatives/ColorForms.lean	CAC219BF28E79718	GroupOptimization.TrimodularIP.Representatives.ColorForms.total	lem:color-exist	HELPER	Sum identity on the projected lattice.
+TrimodularIP/Representatives/ColorForms.lean	CAC219BF28E79718	GroupOptimization.TrimodularIP.Representatives.ColorForms.exterior_bound	lem:color-exist	HELPER	Exterior row obeys the same signed circuit bound.
+TrimodularIP/Representatives/ColorForms.lean	CAC219BF28E79718	GroupOptimization.TrimodularIP.Representatives.colorForms	lem:color-exist	PARTIAL	Part b for arbitrary valid colorings, including all signed bounds. Descent agrees on real vectors, and the sum identity is stated on the lattice.
+TrimodularIP/Representatives/Coloring.lean	0CF82D0FE7B12C31	GroupOptimization.TrimodularIP.Representatives.indicatorRow	lem:color-exist	HELPER	Integral indicator of a coordinate set.
+TrimodularIP/Representatives/Coloring.lean	0CF82D0FE7B12C31	GroupOptimization.TrimodularIP.Representatives.indicator_dot	lem:color-exist	HELPER	Evaluation gives the sum on the set.
+TrimodularIP/Representatives/Coloring.lean	0CF82D0FE7B12C31	GroupOptimization.TrimodularIP.Representatives.gain	lem:color-exist	HELPER	Internal sum plus exterior row.
+TrimodularIP/Representatives/Coloring.lean	0CF82D0FE7B12C31	GroupOptimization.TrimodularIP.Representatives.ColoringSetup	lem:color-exist	HELPER	Both moduli and exactly C1 and C2 with the exterior row padded by zeros.
+TrimodularIP/Representatives/Coloring.lean	0CF82D0FE7B12C31	GroupOptimization.TrimodularIP.Representatives.part	lem:color-exist	HELPER	Internal class of a chosen color.
+TrimodularIP/Representatives/Coloring.lean	0CF82D0FE7B12C31	GroupOptimization.TrimodularIP.Representatives.Valid	lem:color-exist	HELPER	Every class has unit reading on every positive internal circuit.
+TrimodularIP/Representatives/Coloring.lean	0CF82D0FE7B12C31	GroupOptimization.TrimodularIP.Representatives.ColoringSetup.pos	lem:color-exist	HELPER	Positive modulus.
+TrimodularIP/Representatives/Coloring.lean	0CF82D0FE7B12C31	GroupOptimization.TrimodularIP.Representatives.ColoringSetup.internal	lem:color-exist	HELPER	Gain on the internal lattice.
+TrimodularIP/Representatives/Coloring.lean	0CF82D0FE7B12C31	GroupOptimization.TrimodularIP.Representatives.ColoringSetup.size	lem:color-exist	HELPER	Positive internal circuits have size p.
+TrimodularIP/Representatives/Coloring.lean	0CF82D0FE7B12C31	GroupOptimization.TrimodularIP.Representatives.ColoringSetup.through	lem:color-exist	HELPER	Positive internal circuits cover every internal position.
+TrimodularIP/Representatives/Coloring.lean	0CF82D0FE7B12C31	GroupOptimization.TrimodularIP.Representatives.ColoringSetup.exists_valid	lem:color-exist	PARTIAL	Valid coloring exists as required in part a. Polynomial binary construction is outside this statement.
+TrimodularIP/Representatives/Exchanges.lean	D44E39F2B0FE20D2	GroupOptimization.TrimodularIP.Representatives.exchangeRow	lem:color-exist	HELPER	Signed class difference restricted to one component label.
+TrimodularIP/Representatives/Exchanges.lean	D44E39F2B0FE20D2	GroupOptimization.TrimodularIP.Representatives.ExchangeForms	lem:color-exist	HELPER	Exterior representatives for all component rows.
+TrimodularIP/Representatives/Exchanges.lean	D44E39F2B0FE20D2	GroupOptimization.TrimodularIP.Representatives.exchange_dot	lem:color-exist	HELPER	Evaluation on the paired support with a component filter.
+TrimodularIP/Representatives/Exchanges.lean	D44E39F2B0FE20D2	GroupOptimization.TrimodularIP.Representatives.exchange_diff	lem:color-exist	HELPER	Explicit difference of the two class sums within a component.
+TrimodularIP/Representatives/Exchanges.lean	D44E39F2B0FE20D2	GroupOptimization.TrimodularIP.Representatives.Labels.descend	lem:color-exist	PARTIAL	Part c descent for every pair of distinct colors and every valid labeling, including unused zero labels.
+TrimodularIP/Representatives/Exchanges.lean	D44E39F2B0FE20D2	GroupOptimization.TrimodularIP.Representatives.ExchangeForms.sum	lem:color-exist	HELPER	Sum on a projected lattice vector recovers the class difference on a lift.
+TrimodularIP/Representatives/Exchanges.lean	D44E39F2B0FE20D2	GroupOptimization.TrimodularIP.Representatives.ExchangeForms.difference	lem:color-exist	PARTIAL	Part c difference identity with correct orientation on the projected lattice. Swaps and appended-space claims are separate.
+TrimodularIP/Representatives/FromSplit.lean	AE00ACE85138BC38	GroupOptimization.TrimodularIP.Representatives.RepresentativeFromSplit	prop:rep-from-split	PARTIAL	Proposition statement for the existential part including overlapping supports and the exterior cost bound. No construction.
+TrimodularIP/Representatives/FromSplit.lean	AE00ACE85138BC38	GroupOptimization.TrimodularIP.Representatives.congruenceRepresentative	thm:rep	PARTIAL	Exact existential cost and congruence conditional on the signed split proposition. Binary algorithm absent.

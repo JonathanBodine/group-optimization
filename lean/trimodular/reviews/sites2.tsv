@@ -1,0 +1,84 @@
+File	SHA	Name	Label	Verdict	Scope
+TrimodularIP/Sites/Change.lean	EF36D93A9FB1526B	GroupOptimization.TrimodularIP.Sites.Projection.slack_bag	sub:origin	HELPER	Integral nonnegative slack multiplicities aggregate along any index map.
+TrimodularIP/Sites/Change.lean	EF36D93A9FB1526B	GroupOptimization.TrimodularIP.Sites.Projection.Change	sub:origin	HELPER	Affine linear equivalence with two-way matching of atomic physical slacks.
+TrimodularIP/Sites/Change.lean	EF36D93A9FB1526B	GroupOptimization.TrimodularIP.Sites.Projection.Change.point	sub:origin	HELPER	Translated chart coordinate map.
+TrimodularIP/Sites/Change.lean	EF36D93A9FB1526B	GroupOptimization.TrimodularIP.Sites.Projection.Change.origin	sub:origin	HELPER	The new origin maps to the chosen vertex.
+TrimodularIP/Sites/Change.lean	EF36D93A9FB1526B	GroupOptimization.TrimodularIP.Sites.Projection.Change.onto	sub:origin	HELPER	Surjectivity of the affine coordinate map.
+TrimodularIP/Sites/Change.lean	EF36D93A9FB1526B	GroupOptimization.TrimodularIP.Sites.Projection.Change.box	sub:origin	HELPER	Preservation of the physical box.
+TrimodularIP/Sites/Change.lean	EF36D93A9FB1526B	GroupOptimization.TrimodularIP.Sites.Projection.Change.grid	sub:origin	HELPER	Preservation of all denominator tests.
+TrimodularIP/Sites/Change.lean	EF36D93A9FB1526B	GroupOptimization.TrimodularIP.Sites.Projection.Change.transfer	sub:origin	HELPER	Both directions for target lattice membership.
+TrimodularIP/Sites/Change.lean	EF36D93A9FB1526B	GroupOptimization.TrimodularIP.Sites.Projection.Change.exclusion	sub:origin	HELPER	Absence of target lattice points passes to the new chart.
+TrimodularIP/Sites/Change.lean	EF36D93A9FB1526B	GroupOptimization.TrimodularIP.Sites.Projection.Change.vertex	sub:origin	HELPER	Maps slab vertices to vertices.
+TrimodularIP/Sites/Change.lean	EF36D93A9FB1526B	GroupOptimization.TrimodularIP.Sites.Projection.Change.push	sub:origin	HELPER	Transfers nonnegative integral slack sums to the old chart.
+TrimodularIP/Sites/Change.lean	EF36D93A9FB1526B	GroupOptimization.TrimodularIP.Sites.Projection.Change.pull	sub:origin	HELPER	Transfers nonnegative integral slack sums to the new chart.
+TrimodularIP/Sites/Change.lean	EF36D93A9FB1526B	GroupOptimization.TrimodularIP.Sites.Projection.Change.candidate	sub:origin	HELPER	Maps minimizing candidates with their exact slack values.
+TrimodularIP/Sites/CommonPoint.lean	BF2A2CA466327E74	GroupOptimization.TrimodularIP.Sites.Projection.CommonPoint	sub:origin	HELPER	Common-point constraints retain gap 1/78 and grid 234.
+TrimodularIP/Sites/CommonPoint.lean	BF2A2CA466327E74	GroupOptimization.TrimodularIP.Sites.Projection.CommonPoint.feasible	sub:origin	HELPER	Gap implies feasibility.
+TrimodularIP/Sites/CommonPoint.lean	BF2A2CA466327E74	GroupOptimization.TrimodularIP.Sites.Projection.CommonPoint.position	sub:origin	HELPER	Position part of the gap estimate.
+TrimodularIP/Sites/CommonPoint.lean	BF2A2CA466327E74	GroupOptimization.TrimodularIP.Sites.Projection.CommonPoint.change	sub:origin	HELPER	The same common point satisfies both bounds in the new chart.
+TrimodularIP/Sites/CommonPoint.lean	BF2A2CA466327E74	GroupOptimization.TrimodularIP.Sites.Projection.CommonPoint.scale	sub:origin	HELPER	Scaled integral representative and stacked norm bound.
+TrimodularIP/Sites/CommonPoint.lean	BF2A2CA466327E74	GroupOptimization.TrimodularIP.Sites.Projection.initial	sub:origin	HELPER	Initial coordinate scaling by 1/78.
+TrimodularIP/Sites/CommonPoint.lean	BF2A2CA466327E74	GroupOptimization.TrimodularIP.Sites.Projection.initial_common	sub:origin	HELPER	The initial C = 13 assumptions give the common-point bounds.
+TrimodularIP/Sites/CommonPoint.lean	BF2A2CA466327E74	GroupOptimization.TrimodularIP.Sites.Projection.Global.common	sub:origin	HELPER	Extracts both estimates from H3.
+TrimodularIP/Sites/CommonPoint.lean	BF2A2CA466327E74	GroupOptimization.TrimodularIP.Sites.Projection.Global.scaled	sub:origin	HELPER	Scaling in the minimizing chart also gives the local height minimum.
+TrimodularIP/Sites/Global.lean	93209B596442DD42	GroupOptimization.TrimodularIP.Sites.Projection.slack	sub:origin	HELPER	Slack as right hand side less evaluation.
+TrimodularIP/Sites/Global.lean	93209B596442DD42	GroupOptimization.TrimodularIP.Sites.Projection.Candidate	sub:origin	HELPER	Denominator-three vertex with a tight nonnegative integral sum and the target congruence.
+TrimodularIP/Sites/Global.lean	93209B596442DD42	GroupOptimization.TrimodularIP.Sites.Projection.Global	sub:origin	HELPER	H3 minimality on all candidates with H2 and the common-point estimates.
+TrimodularIP/Sites/Global.lean	93209B596442DD42	GroupOptimization.TrimodularIP.Sites.Projection.cover_slacks	lem:partners	HELPER	Constructs the slack sum equal to 1 + 2H - 3X(A).
+TrimodularIP/Sites/Global.lean	93209B596442DD42	GroupOptimization.TrimodularIP.Sites.Projection.cover_weight	lem:partners	PARTIAL	(b) H3 implies the required positive-set weight bound when the cover contains an unlinked pair.
+TrimodularIP/Sites/GlobalMinimum.lean	4AC4DE02B1E13316	GroupOptimization.TrimodularIP.Sites.Projection.best_candidate	sub:origin	HELPER	Existence of a minimizing pair by discreteness at the common point.
+TrimodularIP/Sites/GlobalMinimum.lean	4AC4DE02B1E13316	GroupOptimization.TrimodularIP.Sites.Projection.Change.at_origin	sub:origin	HELPER	Relocates a candidate to the new origin.
+TrimodularIP/Sites/GlobalMinimum.lean	4AC4DE02B1E13316	GroupOptimization.TrimodularIP.Sites.Projection.Change.global	sub:origin	HELPER	Transport of minimizing slack value and selection of local sites.
+TrimodularIP/Sites/GlobalMinimum.lean	4AC4DE02B1E13316	GroupOptimization.TrimodularIP.Sites.Projection.global_exists	sub:origin	PARTIAL	Constructs a minimizing chart from local data and a common point. Divergence along a sequence and persistence on H = 0 are separate.
+TrimodularIP/Sites/HalfBound.lean	CCD7EBB17BD9BBBF	GroupOptimization.TrimodularIP.Sites.Projection.sixForm	clm:six	HELPER	Auxiliary tangent objective twice remaining mass less four anchor readings and partner mass.
+TrimodularIP/Sites/HalfBound.lean	CCD7EBB17BD9BBBF	GroupOptimization.TrimodularIP.Sites.Projection.six_eval	clm:six	HELPER	Expansion of the auxiliary objective.
+TrimodularIP/Sites/HalfBound.lean	CCD7EBB17BD9BBBF	GroupOptimization.TrimodularIP.Sites.Projection.six_integral	clm:six	HELPER	Integral tangent readings in a denominator-two chart.
+TrimodularIP/Sites/HalfBound.lean	CCD7EBB17BD9BBBF	GroupOptimization.TrimodularIP.Sites.Projection.hit_estimate	clm:six	HELPER	A tight hit normal bounds the tangent sum for the remaining sites.
+TrimodularIP/Sites/HalfBound.lean	CCD7EBB17BD9BBBF	GroupOptimization.TrimodularIP.Sites.Projection.six_bound	clm:six	HELPER	Nonnegative auxiliary objective on primitive tangent rays.
+TrimodularIP/Sites/HalfSite.lean	0AFC8876DA3BDDBC	GroupOptimization.TrimodularIP.Sites.Projection.halfSite	clm:six	HELPER	Projected half-anchor vector.
+TrimodularIP/Sites/HalfSite.lean	0AFC8876DA3BDDBC	GroupOptimization.TrimodularIP.Sites.Projection.half_here	clm:six	HELPER	Anchor value.
+TrimodularIP/Sites/HalfSite.lean	0AFC8876DA3BDDBC	GroupOptimization.TrimodularIP.Sites.Projection.half_away	clm:six	HELPER	Other coordinates vanish.
+TrimodularIP/Sites/HalfSite.lean	0AFC8876DA3BDDBC	GroupOptimization.TrimodularIP.Sites.Projection.half_feasible	clm:six	HELPER	Feasibility using H1.
+TrimodularIP/Sites/HalfSite.lean	0AFC8876DA3BDDBC	GroupOptimization.TrimodularIP.Sites.Projection.half_tight	clm:six	HELPER	Every positive-cost cancellation tight there is a hit containing the anchor.
+TrimodularIP/Sites/HalfSite.lean	0AFC8876DA3BDDBC	GroupOptimization.TrimodularIP.Sites.Projection.half_projected	clm:six	HELPER	Extremality of the projected half-anchor under a hit.
+TrimodularIP/Sites/HalfSite.lean	0AFC8876DA3BDDBC	GroupOptimization.TrimodularIP.Sites.Projection.half_chart	clm:six	HELPER	Finds a denominator-two chart over this projected vertex.
+TrimodularIP/Sites/NewChart.lean	5ED0A31A9C0486F1	GroupOptimization.TrimodularIP.Sites.Projection.change_of_readings	sub:origin	HELPER	Matching both signs of physical readings suffices for chart change.
+TrimodularIP/Sites/NewChart.lean	5ED0A31A9C0486F1	GroupOptimization.TrimodularIP.Sites.Projection.NewChart.direction	sub:origin	HELPER	Linear equivalence from the two bases.
+TrimodularIP/Sites/NewChart.lean	5ED0A31A9C0486F1	GroupOptimization.TrimodularIP.Sites.Projection.NewChart.frame_change	sub:origin	HELPER	Frame at a feasible vertex implements the change of physical slacks.
+TrimodularIP/Sites/NewChart.lean	5ED0A31A9C0486F1	GroupOptimization.TrimodularIP.Sites.Projection.change_exists	sub:origin	HELPER	A denominator-three vertex under exclusion yields a new chart and preserves the physical inequalities.
+TrimodularIP/Sites/Origin.lean	4C55337D677D38C9	GroupOptimization.TrimodularIP.Sites.Projection.ray_exclusion	sub:origin	HELPER	Excludes target residue rays via the box.
+TrimodularIP/Sites/Origin.lean	4C55337D677D38C9	GroupOptimization.TrimodularIP.Sites.Projection.admissible_candidate	sub:origin	HELPER	Admissible heights give origin candidates.
+TrimodularIP/Sites/Origin.lean	4C55337D677D38C9	GroupOptimization.TrimodularIP.Sites.Projection.target_unique	sub:origin	HELPER	Target condition determines the full mod-three character.
+TrimodularIP/Sites/Origin.lean	4C55337D677D38C9	GroupOptimization.TrimodularIP.Sites.Projection.candidate_admissible	sub:origin	HELPER	Origin candidates give admissible heights.
+TrimodularIP/Sites/Origin.lean	4C55337D677D38C9	GroupOptimization.TrimodularIP.Sites.Projection.total	sub:origin	HELPER	Sum of site coefficient rows.
+TrimodularIP/Sites/Origin.lean	4C55337D677D38C9	GroupOptimization.TrimodularIP.Sites.Projection.total_eval	sub:origin	HELPER	Evaluation equals site mass.
+TrimodularIP/Sites/Origin.lean	4C55337D677D38C9	GroupOptimization.TrimodularIP.Sites.Projection.total_admissible	sub:origin	HELPER	The chosen site sum is admissible.
+TrimodularIP/Sites/Origin.lean	4C55337D677D38C9	GroupOptimization.TrimodularIP.Sites.Projection.Minimizes	sub:origin	HELPER	Minimum compared with every admissible height.
+TrimodularIP/Sites/Origin.lean	4C55337D677D38C9	GroupOptimization.TrimodularIP.Sites.Projection.site_minimum	lem:sites	HELPER	Existence of site data minimizing at a bounded positive integral vector.
+TrimodularIP/Sites/Patterns.lean	7A6525B20CC17A4D	GroupOptimization.TrimodularIP.Sites.Projection.tuple	sub:origin	HELPER	Four site readings from minus one to two.
+TrimodularIP/Sites/Patterns.lean	7A6525B20CC17A4D	GroupOptimization.TrimodularIP.Sites.Projection.tuple_bound	sub:origin	HELPER	Absolute tuple bound.
+TrimodularIP/Sites/Patterns.lean	7A6525B20CC17A4D	GroupOptimization.TrimodularIP.Sites.Projection.tuple_exists	sub:origin	HELPER	Existence of the tuple index for bounded integral readings.
+TrimodularIP/Sites/Patterns.lean	7A6525B20CC17A4D	GroupOptimization.TrimodularIP.Sites.Projection.normal_estimate	sub:origin	HELPER	Normal evaluation bounded by twice the number of sites.
+TrimodularIP/Sites/Patterns.lean	7A6525B20CC17A4D	GroupOptimization.TrimodularIP.Sites.Projection.tuple_test	sub:origin	HELPER	One bounded slack sum ruling out the target residue for each tuple.
+TrimodularIP/Sites/Patterns.lean	7A6525B20CC17A4D	GroupOptimization.TrimodularIP.Sites.Projection.family_tests	sub:origin	HELPER	Simultaneous tests over all tuples with per-test bound 4 times the number of sites.
+TrimodularIP/Sites/ResidueGrid.lean	3C4A972D7B730EAA	GroupOptimization.TrimodularIP.Sites.Projection.Grid	sub:origin	HELPER	Integral scaled physical slacks.
+TrimodularIP/Sites/ResidueGrid.lean	3C4A972D7B730EAA	GroupOptimization.TrimodularIP.Sites.Projection.grid_iff	sub:origin	HELPER	Both orientations reduce to one reading.
+TrimodularIP/Sites/ResidueGrid.lean	3C4A972D7B730EAA	GroupOptimization.TrimodularIP.Sites.Projection.physical_lattice	sub:origin	HELPER	Grid one equals the target coset.
+TrimodularIP/Sites/ResidueGrid.lean	3C4A972D7B730EAA	GroupOptimization.TrimodularIP.Sites.Projection.no_grid	sub:origin	HELPER	No grid-one point in the slab.
+TrimodularIP/Sites/ResidueGrid.lean	3C4A972D7B730EAA	GroupOptimization.TrimodularIP.Sites.Projection.chart_grid	sub:origin	HELPER	Chart denominator implies the corresponding grid.
+TrimodularIP/Sites/ResidueGrid.lean	3C4A972D7B730EAA	GroupOptimization.TrimodularIP.Sites.Projection.grid_three	sub:origin	HELPER	Grid-three vertex under exclusion has denominator three.
+TrimodularIP/Sites/ResidueGrid.lean	3C4A972D7B730EAA	GroupOptimization.TrimodularIP.Sites.Projection.grid_point	sub:origin	HELPER	Grid denominator clears the coordinates.
+TrimodularIP/Sites/ResidueGrid.lean	3C4A972D7B730EAA	GroupOptimization.TrimodularIP.Sites.Projection.grid_sum	sub:origin	HELPER	Integral sums inherit grid denominators.
+TrimodularIP/Sites/ResidueGrid.lean	3C4A972D7B730EAA	GroupOptimization.TrimodularIP.Sites.Projection.slab_atoms	sub:origin	HELPER	Both signs of individual slacks characterize slab feasibility.
+TrimodularIP/Sites/ResidueGrid.lean	3C4A972D7B730EAA	GroupOptimization.TrimodularIP.Sites.Projection.origin_vertex	sub:origin	HELPER	Origin extremality.
+TrimodularIP/Sites/ResidueGrid.lean	3C4A972D7B730EAA	GroupOptimization.TrimodularIP.Sites.Projection.origin_grid	sub:origin	HELPER	Origin lies on the third grid.
+TrimodularIP/Sites/Six.lean	F0811C8487FC8C63	GroupOptimization.TrimodularIP.Sites.Projection.pick_hits	clm:six	HELPER	Extraction of at most m tight hit sets and a coefficient bound off their union.
+TrimodularIP/Sites/Six.lean	F0811C8487FC8C63	GroupOptimization.TrimodularIP.Sites.Projection.six	clm:six	MATCH	At most six hit sets containing the chosen hit site cover all its distinct linked partners under H1.
+TrimodularIP/Sites/TightSlacks.lean	6DF5F660C4F73F40	GroupOptimization.TrimodularIP.Sites.Projection.slack_sum	sub:origin	HELPER	Linear sum of atomic slacks.
+TrimodularIP/Sites/TightSlacks.lean	6DF5F660C4F73F40	GroupOptimization.TrimodularIP.Sites.Projection.slack_nn	sub:origin	HELPER	Nonnegativity on the slab.
+TrimodularIP/Sites/TightSlacks.lean	6DF5F660C4F73F40	GroupOptimization.TrimodularIP.Sites.Projection.slack_atom	sub:origin	HELPER	Atomic orientation formula.
+TrimodularIP/Sites/TightSlacks.lean	6DF5F660C4F73F40	GroupOptimization.TrimodularIP.Sites.Projection.tightSum	sub:origin	HELPER	Activates only slacks tight at the vertex.
+TrimodularIP/Sites/TightSlacks.lean	6DF5F660C4F73F40	GroupOptimization.TrimodularIP.Sites.Projection.tightSum_nn	sub:origin	HELPER	Nonnegative multiplicities are retained.
+TrimodularIP/Sites/TightSlacks.lean	6DF5F660C4F73F40	GroupOptimization.TrimodularIP.Sites.Projection.tightSum_slack	sub:origin	HELPER	Value equals the tangent reading on displacement.
+TrimodularIP/Sites/TightSlacks.lean	6DF5F660C4F73F40	GroupOptimization.TrimodularIP.Sites.Projection.tangent_dual	sub:origin	HELPER	Integral nonnegative expansion from lattice integrality and nonnegative primitive ray values.
+TrimodularIP/Sites/TightSlacks.lean	6DF5F660C4F73F40	GroupOptimization.TrimodularIP.Sites.Projection.tangent_slacks	sub:origin	HELPER	Representation by tight slacks with the specified constant and linear part.

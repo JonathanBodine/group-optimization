@@ -1,0 +1,45 @@
+File	SHA	Name	Label	Verdict	Scope
+TrimodularIP/RepresentativeCode/Contract.lean	9F93FAEFB305F809	GroupOptimization.TrimodularIP.RepresentativeCode.TimedRepresentative	thm:rep	HELPER	Timed representative specification on TU column images with full integer-lattice congruence and 1170 bound for rational prices and positions.
+TrimodularIP/RepresentativeCode/SignedLP.lean	F4A99E46253E1873	GroupOptimization.TrimodularIP.RepresentativeCode.SignedLP.first	thm:rep	HELPER	First variable block.
+TrimodularIP/RepresentativeCode/SignedLP.lean	F4A99E46253E1873	GroupOptimization.TrimodularIP.RepresentativeCode.SignedLP.second	thm:rep	HELPER	Second variable block.
+TrimodularIP/RepresentativeCode/SignedLP.lean	F4A99E46253E1873	GroupOptimization.TrimodularIP.RepresentativeCode.SignedLP.system	thm:rep	HELPER	Packing and two lower bounds.
+TrimodularIP/RepresentativeCode/SignedLP.lean	F4A99E46253E1873	GroupOptimization.TrimodularIP.RepresentativeCode.SignedLP.rhs	thm:rep	HELPER	Position bound with padded zeros.
+TrimodularIP/RepresentativeCode/SignedLP.lean	F4A99E46253E1873	GroupOptimization.TrimodularIP.RepresentativeCode.SignedLP.scores	thm:rep	HELPER	Weights for price penalty and signed objective.
+TrimodularIP/RepresentativeCode/SignedLP.lean	F4A99E46253E1873	GroupOptimization.TrimodularIP.RepresentativeCode.SignedLP.target	thm:rep	HELPER	Coefficient vector of the LP.
+TrimodularIP/RepresentativeCode/SignedLP.lean	F4A99E46253E1873	GroupOptimization.TrimodularIP.RepresentativeCode.SignedLP.answer	thm:rep	HELPER	Explicit LP call.
+TrimodularIP/RepresentativeCode/SignedLP.lean	F4A99E46253E1873	GroupOptimization.TrimodularIP.RepresentativeCode.SignedLP.answer_valid	thm:rep	HELPER	Solver validity on the construction.
+TrimodularIP/RepresentativeCode/SignedLP.lean	F4A99E46253E1873	GroupOptimization.TrimodularIP.RepresentativeCode.SignedLP.head	thm:rep	HELPER	First half of vector.
+TrimodularIP/RepresentativeCode/SignedLP.lean	F4A99E46253E1873	GroupOptimization.TrimodularIP.RepresentativeCode.SignedLP.tail	thm:rep	HELPER	Second half of vector.
+TrimodularIP/RepresentativeCode/SignedLP.lean	F4A99E46253E1873	GroupOptimization.TrimodularIP.RepresentativeCode.SignedLP.top	thm:rep	HELPER	Top rows.
+TrimodularIP/RepresentativeCode/SignedLP.lean	F4A99E46253E1873	GroupOptimization.TrimodularIP.RepresentativeCode.SignedLP.mid	thm:rep	HELPER	Middle rows.
+TrimodularIP/RepresentativeCode/SignedLP.lean	F4A99E46253E1873	GroupOptimization.TrimodularIP.RepresentativeCode.SignedLP.bot	thm:rep	HELPER	Bottom rows.
+TrimodularIP/RepresentativeCode/SignedLP.lean	F4A99E46253E1873	GroupOptimization.TrimodularIP.RepresentativeCode.SignedLP.apply_first	thm:rep	HELPER	Action on first half.
+TrimodularIP/RepresentativeCode/SignedLP.lean	F4A99E46253E1873	GroupOptimization.TrimodularIP.RepresentativeCode.SignedLP.apply_second	thm:rep	HELPER	Action on second half.
+TrimodularIP/RepresentativeCode/SignedLP.lean	F4A99E46253E1873	GroupOptimization.TrimodularIP.RepresentativeCode.SignedLP.apply_system	thm:rep	HELPER	Stacked constraint evaluations.
+TrimodularIP/RepresentativeCode/SignedLP.lean	F4A99E46253E1873	GroupOptimization.TrimodularIP.RepresentativeCode.SignedLP.objective	thm:rep	HELPER	Real objective after casting.
+TrimodularIP/RepresentativeCode/SignedLP.lean	F4A99E46253E1873	GroupOptimization.TrimodularIP.RepresentativeCode.SignedLP.no_ray	thm:rep	HELPER	No improving recession direction.
+TrimodularIP/RepresentativeCode/Slots.lean	61EFE1EBC30E5977	GroupOptimization.TrimodularIP.RepresentativeCode.Slots.active	thm:rep	HELPER	Mask of up to three active slots per erased position.
+TrimodularIP/RepresentativeCode/Slots.lean	61EFE1EBC30E5977	GroupOptimization.TrimodularIP.RepresentativeCode.Slots.sign	thm:rep	HELPER	Chosen sign.
+TrimodularIP/RepresentativeCode/Slots.lean	61EFE1EBC30E5977	GroupOptimization.TrimodularIP.RepresentativeCode.Slots.rows	thm:rep	HELPER	Signed copies with inactive rows zero.
+TrimodularIP/RepresentativeCode/Slots.lean	61EFE1EBC30E5977	GroupOptimization.TrimodularIP.RepresentativeCode.Slots.rows_copy	thm:rep	HELPER	Copy structure.
+TrimodularIP/RepresentativeCode/Slots.lean	61EFE1EBC30E5977	GroupOptimization.TrimodularIP.RepresentativeCode.Slots.rows_pad	thm:rep	HELPER	Inactive slots vanish.
+TrimodularIP/RepresentativeCode/Slots.lean	61EFE1EBC30E5977	GroupOptimization.TrimodularIP.RepresentativeCode.Slots.rows_pos	thm:rep	HELPER	Strict positivity in active directions.
+TrimodularIP/RepresentativeCode/Slots.lean	61EFE1EBC30E5977	GroupOptimization.TrimodularIP.RepresentativeCode.Slots.rows_value	thm:rep	HELPER	Reconstruction with residual coordinates.
+TrimodularIP/RepresentativeCode/SlotsCode.lean	2A43BA0A372B5300	GroupOptimization.TrimodularIP.RepresentativeCode.Slots.activeCode	thm:rep	HELPER	Compute active copy mask.
+TrimodularIP/RepresentativeCode/SlotsCode.lean	2A43BA0A372B5300	GroupOptimization.TrimodularIP.RepresentativeCode.Slots.rowsCode	thm:rep	HELPER	Compute signed expansion rows.
+TrimodularIP/RepresentativeCode/SlotsCode.lean	2A43BA0A372B5300	GroupOptimization.TrimodularIP.RepresentativeCode.Slots.joinedCode	thm:rep	HELPER	Form joined matrix.
+TrimodularIP/RepresentativeCode/SlotsCode.lean	2A43BA0A372B5300	GroupOptimization.TrimodularIP.RepresentativeCode.Slots.marksCode	thm:rep	HELPER	Shift marks to copied positions.
+TrimodularIP/RepresentativeCode/SlotsCode.lean	2A43BA0A372B5300	GroupOptimization.TrimodularIP.RepresentativeCode.Slots.extractCode	thm:rep	HELPER	Extract external coefficients.
+TrimodularIP/RepresentativeCode/SlotsCode.lean	2A43BA0A372B5300	GroupOptimization.TrimodularIP.RepresentativeCode.Slots.extendCode	thm:rep	HELPER	Pad rational vectors with zeros.
+TrimodularIP/RepresentativeCode/SlotsCode.lean	2A43BA0A372B5300	GroupOptimization.TrimodularIP.RepresentativeCode.Slots.expansionCode	thm:rep	HELPER	Expansion algorithm with all lattice congruences and box inequality for arbitrary real vectors.
+TrimodularIP/RepresentativeCode/SplitData.lean	B5E1E08FBC85AD13	GroupOptimization.TrimodularIP.RepresentativeCode.image_columns	thm:rep	HELPER	Rational generator realizes integer columns.
+TrimodularIP/RepresentativeCode/SplitData.lean	B5E1E08FBC85AD13	GroupOptimization.TrimodularIP.RepresentativeCode.SplitData	thm:rep	HELPER	Split and residual price hypotheses.
+TrimodularIP/RepresentativeCode/SplitData.lean	B5E1E08FBC85AD13	GroupOptimization.TrimodularIP.RepresentativeCode.SplitData.D	thm:rep	HELPER	Union of the two split supports.
+TrimodularIP/RepresentativeCode/SplitData.lean	B5E1E08FBC85AD13	GroupOptimization.TrimodularIP.RepresentativeCode.SplitData.Result	thm:rep	HELPER	Required congruence and scaled 1170 bound.
+TrimodularIP/RepresentativeCode/SplitData.lean	B5E1E08FBC85AD13	GroupOptimization.TrimodularIP.RepresentativeCode.SplitData.member'	thm:rep	HELPER	Position belongs to rationally generated image.
+TrimodularIP/RepresentativeCode/SplitData.lean	B5E1E08FBC85AD13	GroupOptimization.TrimodularIP.RepresentativeCode.SplitData.nonneg	thm:rep	HELPER	Nonnegative residual prices.
+TrimodularIP/RepresentativeCode/SplitData.lean	B5E1E08FBC85AD13	GroupOptimization.TrimodularIP.RepresentativeCode.SplitData.bound_price	thm:rep	HELPER	Residual charge within budget.
+TrimodularIP/RepresentativeCode/SplitData.lean	B5E1E08FBC85AD13	GroupOptimization.TrimodularIP.RepresentativeCode.SplitData.data	thm:rep	HELPER	Marked copy and price hypotheses from conformal functional.
+TrimodularIP/RepresentativeCode/SplitData.lean	B5E1E08FBC85AD13	GroupOptimization.TrimodularIP.RepresentativeCode.SplitData.bound_row	thm:rep	HELPER	Cost bound for minimizing conformal row.
+TrimodularIP/RepresentativeCode/SplitProgram.lean	6BC55FC01E5E8854	GroupOptimization.TrimodularIP.RepresentativeCode.SplitAvailable	thm:rep	HELPER	Sufficient machine input for signed split output.
+TrimodularIP/RepresentativeCode/SplitProgram.lean	6BC55FC01E5E8854	GroupOptimization.TrimodularIP.RepresentativeCode.splitCode	thm:rep	HELPER	Timed representative after a signed split given price and sign data.

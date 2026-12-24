@@ -1,0 +1,1093 @@
+\clearpage
+\appendix
+\section{Deferred TU-kernel and combinatorial proofs}\label{app:tu}
+
+This appendix supplies the non-textbook parts of the TU-kernel toolkit
+(\cref{lem:tu-basics}, in \cref{app:tu-basics}), the TU mark-rounding and
+splitting tools (\cref{lem:tu-round}, in \cref{app:tu-round}), and the two
+combinatorial TU-cone exclusions (\cref{lem:clique,lem:neighbors}, in
+\cref{app:clique,app:neighbors}).
+
+\subsection{Proof of \texorpdfstring{\cref{lem:tu-basics}}{Lemma 2.1}}\label{app:tu-basics}
+
+\begin{proof}[Proof of \cref{lem:tu-basics}]
+Let $V = \ker(T) \subseteq \R^N$ where $T$ is a TU matrix.
+
+\emph{Part~(a).} Parametrizing $V$ by a coordinate basis $B_V$ produces a TU
+matrix $D$ containing $I_{B_V}$ (by pivoting on a maximal linearly independent
+set of rows of $T$, which preserves total unimodularity
+\cite[Chapter~19]{Schrijver}). Every circuit $q$ of $V$ has its zero
+coordinates cutting out the line $\R q$, so completing $\dim V - 1$ linearly
+independent zero coordinates by one nonzero coordinate $e_j^\top$ exhibits
+$\pm q$ as a column of the corresponding parametrization $D$, with entries in
+$\{0, 1, -1\}$ (see also \cite[Lemma~2.2]{Companion}). For any linear form $g$
+integral on $V \cap \Z^N$ and any $x \in \R_{\ge 0}^N$, write a coordinate
+representation as $a = a^+ - a^-$ with $a^+, a^- \in \R_{\ge 0}^N$ (fixing
+$a^-_i = 0$ where a prescribed representation $a^{(0)}$ has $a^{(0)}_i \ge 0$
+and $a^+_i = 0$ where $a^{(0)}_i \le 0$ when weak sign constraints are
+imposed). The LP minimizing $\sum_i (a^+_i + a^-_i) x_i$ over
+$(a^+ - a^-)|_V = g$ and $a^+, a^- \ge 0$ (plus any imposed zero constraints)
+is feasible, pointed, and bounded below by $0$, so it admits an optimal vertex
+$(a^+, a^-)$. Linear independence of the active columns on $V$ ensures
+$\supp(a^+) \cap \supp(a^-) = \varnothing$ (so the objective equals $|a|x$ for
+$a = a^+ - a^-$) and linear independence of $\supp(a)$ on $V$; extending
+$\supp(a)$ to a coordinate basis of $V$ and evaluating $g$ on its integral
+parametrization columns shows that $a$ is integral.
+
+\emph{Part~(b).} Closure of TU kernels under setting coordinates to zero
+(column deletion) and coordinate projection (contraction / pivoting) is
+standard \cite[Chapter~19]{Schrijver}. For a coordinate projection
+$V \to V|_E$, extend a coordinate basis $B_1 \subseteq E^c$ of the projection
+kernel $K_0 = \{v \in V : v_E = 0\}$ to a coordinate basis $B_1 \sqcup B_2$ of
+$V$ with $B_2 \subseteq E$, and let $D$ be the integral TU parametrization of
+$V$ on $B_1 \sqcup B_2$. Setting the $B_1$ coordinates to zero defines an
+integral linear section $\sigma : V|_E \to V$ ($v_{B_2} \mapsto D\binom{0}{v_{B_2}}$).
+For any circuit $q$ of $V|_E$, $\sigma(q)$ is nonzero and integral, and its
+zero coordinates include $B_1$ plus $\dim(V|_E) - 1$ linearly independent
+coordinates of $E$ cutting out $\R q$, which together cut out a line in $V$;
+hence $\sigma(q)$ is a circuit of $V$.
+
+\emph{Part~(c).} Existence of a conformal circuit decomposition (with positive
+integer coefficients when $v \in \Z^N$) is \cite[Lemma~2.2]{Companion} (see
+also Rockafellar~\cite{Rockafellar}). To compute one in polynomial binary time
+from $T$ and rational $v \in V$, negate coordinates where $v_i < 0$ so
+$v \in V_{\ge 0}$. While $v \ne 0$, solve an exact rational LP to compute a
+vertex $w^*$ of $\{w \in V_{\ge 0} : \supp(w) \subseteq \supp(v),\
+\mathbf{1}^\top w = 1\}$ (whose description depends only on $T$ and
+$\supp(v)$). Any vertex $w^*$ has inclusion-minimal support in $V_{\ge 0}$, so
+$q = \mathbf{1}_{\supp(w^*)} \in \{0, 1\}^N$ is a positive circuit of $V$;
+subtract $\lambda q$ where $\lambda = \min_{i \in \supp(q)} v_i > 0$. This
+terminates in at most $|\supp(v)| \le N$ iterations, and clearing a common
+denominator $D_0$ of the initial $v$ keeps every iterate in
+$\frac{1}{D_0}\Z_{\ge 0}^N$ with entries bounded by $\|v\|_\infty$, giving
+polynomial binary time. Finally, if $U = \supp(x)$ for $x \in V_{\ge 0}$, we
+may assume $x \in V_{\ge 0} \cap \Z^N$ (summing positive circuits covering
+$U$); for any $w \in V \cap \Z^N$ with $\supp(w) \subseteq U$, choosing an
+integer $M \ge 1$ with $w + Mx \ge 0$ and decomposing $w + Mx$ and $Mx$
+integrally expresses $w$ as an integer combination of positive circuits
+supported in $U$.
+
+\emph{Part~(d).} We induct on $|U|$. If $U = \varnothing$, then $V|_{U^c} = V$
+and we take $q^+ = q^- = q$. Otherwise $x \in V_{\ge 0}$ is nonzero, so by
+part~(c) there is a positive circuit $C_1$ of $V$ with
+$S_1 = \supp(C_1) \subseteq U$ (and $(C_1)_i = 1$ for all $i \in S_1$). Pass to
+$V' = V|_{S_1^c}$ with $U' = U \setminus S_1 \subsetneq U$ and
+$x' = x|_{S_1^c} \in V'_{\ge 0}$; by the induction hypothesis, $q$ lifts to
+circuits $q'^+, q'^-$ of $V'$ with $q'^+_{U'} \ge 0$ and $q'^-_{U'} \le 0$.
+Because $C_1$ is a circuit, the kernel of $V \to V|_{S_1^c}$ is the
+$1$-dimensional line $\R C_1$. Pick any $i_0 \in S_1$ and lift $q'^+$ via the
+section setting coordinate $i_0$ to zero (part~(b)) to a circuit $\tilde q^+$
+of $V$. Letting $m = \min_{i \in S_1} \tilde q^+_i \in \Z$ be attained at
+$i_+ \in S_1$, the translate $q^+ = \tilde q^+ - m C_1$ satisfies
+$q^+|_{S_1^c} = q'^+$, $q^+_U \ge 0$, and $q^+_{i_+} = 0$, so $q^+$ is the
+image of $q'^+$ under the section setting coordinate $i_+$ to zero and is
+therefore a circuit of $V$ by part~(b). Symmetrically, translating a lift
+$\tilde q^-$ of $q'^-$ by $M C_1$, where $M = \max_{i \in S_1} \tilde q^-_i$,
+produces a circuit $q^-$ lifting $q$ with $q^-_U \le 0$.
+
+\emph{Part~(e).} Because the column matroid of $T$ decomposes into connected
+components coinciding with the connected components of the fundamental-circuit
+bipartite graph $G_T$ \cite[Proposition~4.3.2]{Oxley}, $V = \ker(T)$ splits as
+the direct sum of the TU kernels on these components, and within each
+component any two positions lie in a common circuit
+\cite[Proposition~4.1.3]{Oxley}. If $f_1, f_2$ are nonzero linear forms on a
+connected component, then since the fundamental circuits $q^{(e)}$
+($e \in B_T^c$) span the component, the sets
+$S_i = \{e \in B_T^c : f_i(q^{(e)}) \ne 0\}$ ($i = 1, 2$) are nonempty. Take a
+shortest path $P$ in $G_T$ between $S_1$ and $S_2$; if $S_1 \cap S_2 \ne \varnothing$,
+a length-$0$ path already yields a fundamental circuit seeing both $f_1$ and
+$f_2$. Otherwise $P$ is chordless, its endpoints $e_1 \in S_1 \setminus S_2$
+and $e_2 \in S_2 \setminus S_1$ satisfy $f_2(q^{(e_1)}) = f_1(q^{(e_2)}) = 0$,
+and every interior nonbasis vertex annihilates both $f_1$ and $f_2$. Combining
+the fundamental circuits $q^{(e)}$ along $P$ with signs canceling every
+interior basis vertex yields a nonzero vector $q$ whose support inside
+$\bigcup_{e \in P \cap B_T^c} \supp(q^{(e)})$ is uniquely determined up to
+scaling by the vanishing of the interior basis vertices of $P$; hence $q$ is a
+circuit seeing both $f_1$ and $f_2$.
+
+Finally, let $f$ be a nonzero linear form on a connected TU kernel $V$, and
+let $C$ be a circuit with $f(C) = 0$. Pick $u \in \supp(C)$; by the preceding
+argument applied to $e_u^\top$ and $f$, some circuit $D$ meets $\supp(C)$ and
+satisfies $f(D) \ne 0$. Choose such a circuit $D$ minimizing
+$S_{\mathrm{out}} = \supp(D) \setminus \supp(C)$ under inclusion (note
+$S_{\mathrm{out}} \ne \varnothing$ since $f(C) = 0 \ne f(D)$). Set
+$W = \{w \in V : \supp(w) \subseteq \supp(C) \cup \supp(D)\}$. If
+$\dim W \ge 3$, then $W$ contains a vector $z$ with $f(z) = 0$ independent of
+$C$, so $\supp(z)$ meets $S_{\mathrm{out}}$; eliminating one coordinate of
+$S_{\mathrm{out}}$ from $D$ via $D' = D - \alpha z$ and decomposing $D'$
+conformally into circuits (part~(c)) produces a circuit $D_1$ with
+$f(D_1) \ne 0$, which must meet $\supp(C)$ (otherwise
+$\supp(D_1) \subsetneq \supp(D)$) yet has strictly smaller outside support
+than $D$, a contradiction. Thus $\dim W = 2$. Picking
+$i \in \supp(C) \cap \supp(D)$ and signing $C$ so that $C_i = D_i$, the vector
+$D^* = D - C$ lies in the $1$-dimensional space $\{w \in W : w_i = 0\}$ and
+agrees with $D$ on $S_{\mathrm{out}}$ (hence is primitive), so $D^*$ is a
+circuit with $f(D^*) = f(D) \ne 0$ and $C = D - D^*$. Applying this to every
+fundamental circuit shows that circuits seeing $f$ generate $V \cap \Z^N$.
+\end{proof}
+
+\subsection{TU mark rounding and exact splitting (Proof of \texorpdfstring{\cref{lem:tu-round}}{Lemma 2.2})}\label{app:tu-round}
+
+\begin{proof}[Proof of \cref{lem:tu-round}]
+Let $D \in \Z^{N \times r}$ be a TU parametrization of $V$
+(\cref{lem:tu-basics}(a), computed in polynomial time from a TU equation matrix
+by pivoting on a basis), and let $D_S$ be the submatrix of rows indexed by $S$.
+
+For~(a), integrality of $a$ on $V \cap \Z^N$ gives an integral vector
+$b_a = (aD)^\top \in \Z^r$. By Farkas' lemma, a weight vector
+$w \in [0, 1]^S$ satisfies $a \ge \sum_{i \in S} w_i e_i^\top$ on
+$C = \{Dy : Dy \ge 0\}$ if and only if there exists $u \in \R_{\ge 0}^N$ with
+$D^\top u + D_S^\top w = b_a$. Maximize $\sum_{i \in S} w_i$ over
+\[
+  \bigl\{(u, w) \in \R_{\ge 0}^N \times [0, 1]^S :
+         D^\top u + D_S^\top w = b_a\bigr\}.
+\]
+The hypothesis $a \ge \lambda X(S)$ shows that $w = \lambda \mathbf{1}_S$ is
+feasible (with objective value $\lambda |S|$), and the feasible polyhedron is
+pointed and has objective bounded above by $|S|$, so it attains its maximum at
+a vertex $(u^*, w^*)$. Because the constraint matrix $[D^\top\ D_S^\top]$ is
+obtained by duplicating columns of the TU matrix $D^\top$, it is TU, and the
+right-hand side $b_a$ and variable bounds are integral. By
+\cite[Theorem~19.1]{Schrijver}, $w^* \in \{0, 1\}^S$ is integral. Setting
+$S' = \supp(w^*)$ gives $|S'| \ge \lambda |S|$ and $a \ge X(S')$ on $C$.
+
+For~(b), the vector $b_0 = \frac{1}{p} D_S^\top \mathbf{1}_S$ is integral by
+hypothesis. The polytope $\{w \in [0, 1]^S : D_S^\top w = b_0\}$ contains
+$\frac{1}{p} \mathbf{1}_S$ and has TU constraint matrix $D_S^\top$, so every
+vertex is integral by \cite[Theorem~19.1]{Schrijver}; exact rational LP
+\cite[Theorem~6.6.3]{GLS} computes a binary vertex $w^{(1)} \in \{0, 1\}^S$ in
+polynomial binary time. Set $S_1 = \supp(w^{(1)})$ and $R = S \setminus S_1$.
+If $p = 2$, taking $S_2 = R$ finishes the partition. If $p = 3$, the polytope
+$\{w \in [0, 1]^R : D_R^\top w = b_0\}$ contains $\frac12 \mathbf{1}_R$ (since
+$D_S^\top \mathbf{1}_S = 3 b_0$ and $D_S^\top w^{(1)} = b_0$), so a second
+exact rational LP finds a binary vertex $w^{(2)} \in \{0, 1\}^R$. Taking
+$S_2 = \supp(w^{(2)})$ and $S_3 = R \setminus S_2$ yields
+$X(S_1) = X(S_2) = X(S_3) = X(S)/3$ on $V$.
+\end{proof}
+
+\subsection{Four mutually adjacent marks (Proof of \texorpdfstring{\cref{lem:clique}}{Lemma 5.4})}\label{app:clique}
+
+\begin{proof}[Proof of \cref{lem:clique}]
+Suppose for contradiction that four marks $1, 2, 3, 4$ are pairwise adjacent
+in the graph. Fix all other marks to zero. For each of the six pairs
+$\{i, j\} \subset \{1, 2, 3, 4\}$, decomposing a realizing vector in $C$ into
+rays (\cref{lem:tu-basics}(c)) shows that the pair is realized by a binary
+primitive ray (no $1$-mark ray exists). Restrict to an inclusion-minimal set
+of coordinates (setting unused coordinates to zero) on which all six pairs
+remain realized by rays of $C$; the absence of $1$-mark and $4$-mark rays
+persists on this coordinate face. By minimality, every surviving coordinate is
+\emph{mandatory} for at least one of the six pairs, meaning every ray
+realizing that pair uses that coordinate (otherwise, taking one avoiding ray
+for each pair and restricting to the union of their supports would drop that
+coordinate).
+
+Write $X_1, X_2, X_3, X_4$ for the four marked coordinates. Call a vector
+$w \in C \cap \Z^N$ a \emph{triangle vector} on $\{i, j, k\}$ if
+$X_i w = X_j w = X_k w = 1$ and the fourth mark vanishes.
+
+\paragraph{Step 1: Two-way and three-way TU roundings.}
+For any triple $\{i, j, k\}$, let $r_{ij}, r_{jk}, r_{ki}$ be rays realizing
+its three pairs, and set $S = r_{ij} + r_{jk} + r_{ki}$. By the integer
+decomposition property of TU cones \cite{BaumTrotter} (or
+\cite[Theorem~19.1]{Schrijver}), splitting $S = w_1 + w_2$ with
+$w_1, w_2 \in C \cap \Z^N$ lying between $\lfloor S/2 \rfloor$ and
+$\lceil S/2 \rceil$ produces \emph{two} triangle vectors on $\{i, j, k\}$.
+
+Similarly, given one triangle vector $t_r$ for each of the four triples
+$r \in \{1, 2, 3, 4\}$ (omitting mark $r$), set $S_4 = t_1 + t_2 + t_3 + t_4$,
+which has value $3$ on every mark. By the same TU box rounding applied to
+$S_4 / 3$ and then to $(S_4 - q_1)/2$, we write $S_4 = q_1 + q_2 + q_3$ as the
+sum of \emph{three} integral vectors in $C$, each having all four marks equal
+to $1$. Because no $1$-mark or $4$-mark ray exists, decomposing any such
+four-unit-mark vector integrally into rays expresses it as the sum of two
+disjoint pair rays (a perfect matching of $\{1, 2, 3, 4\}$) plus unmarked
+rays.
+
+An immediate consequence is that any linear form $\psi$ vanishing on all pair
+rays and all unmarked rays vanishes on \emph{every} triangle vector: summing
+$\psi$ over the three-way split $t_1 + t_2 + t_3 + t_4 = q_1 + q_2 + q_3$
+gives $\psi(t_1) + \psi(t_2) + \psi(t_3) + \psi(t_4) = 0$ for every choice of
+the four triangle vectors, so $\psi(t_r)$ depends only on $r$; then the
+two-way split $r_{ij} + r_{jk} + r_{ki} = w_1 + w_2$ gives
+$2\psi(t_r) = 0$, hence $\psi(t_r) = 0$.
+
+\paragraph{Step 2: Auxiliary $3$-colored graphs on $S_i$.}
+Fix $i \in \{1, 2, 3, 4\}$, and define
+\[
+  d_i = \sum_{j=1}^4 X_j - 2 X_i.
+\]
+Because no $1$-mark ray exists, $d_i \ge 0$ on $C$ (every ray using $X_i$ uses
+at least one other mark, giving $d_i \ge 0$). By duality and total
+unimodularity, express $d_i$ as a nonnegative integral combination of
+coordinates of $C$. Every coordinate used with positive coefficient vanishes
+on every pair ray containing $i$ (since $d_i = 0$ on such pairs), so by the
+mandatory property it must belong to some pair ray avoiding $i$. On any
+triangle vector $w_1$ through $i$ obtained from the two-way split of a pair
+ray avoiding $i$ together with two pair rays through $i$, we have
+$d_i(w_1) = 1$, while that coordinate appears at least once in $w_1 + w_2$
+and hence has value $1$ on at least one of $w_1, w_2$; thus its coefficient
+in $d_i$ must be $1$. Let $S_i$ be the set of coordinates appearing in this
+sum, so $d_i = \sum_{e \in S_i} e$.
+
+Form a $3$-colored multigraph $G_i$ with vertex set $S_i$ as follows: every
+pair ray on a pair $\{j, k\} \subset \{1, 2, 3, 4\} \setminus \{i\}$ has
+$d_i = 2$, hence uses \emph{exactly two} coordinates of $S_i$ (by binarity);
+join those two vertices in $G_i$ by an edge colored by the pair $\{j, k\}$
+(keeping parallel edges of different colors, or identifying duplicate edges of
+the same color). Note that each of the three colors appears in $G_i$.
+
+We establish two structural properties of $G_i$:
+\begin{enumerate}
+\item \emph{$G_i$ is not bipartite.} If $G_i$ had a bipartition $A \sqcup B$,
+  then the signed form $\psi = \sum_{e \in A} e - \sum_{e \in B} e$ would
+  vanish on every pair ray avoiding $i$ (each edge joins $A$ to $B$), on every
+  pair ray through $i$ (which vanishes on $S_i$), and on every unmarked ray
+  (which vanishes on $S_i$ since $d_i = 0$). By Step~1, $\psi$ would vanish on
+  every triangle vector through $i$, contradicting that on such a triangle
+  vector $d_i = 1$, so exactly one coordinate of $S_i$ equals $1$ and
+  $\psi = \pm 1$.
+\item \emph{The union of any two color classes in $G_i$ is bipartite.} Any two
+  pairs avoiding $i$ share a common mark $j \ne i$. Suppose those two colors
+  formed an odd cycle $e_1, \dots, e_{2k+1}$ in $G_i$. Sum one realizing pair
+  ray per edge of the cycle, obtaining $S_{\mathrm{cyc}} \in C \cap \Z^N$
+  whose value on every vertex of the cycle is $2$ and on every other vertex of
+  $S_i$ is $0$. Applying a two-way TU rounding to $S_{\mathrm{cyc}}/2$ yields
+  an integral vector $w \in C \cap \Z^N$ with $e(w) = 1$ on every vertex of
+  the odd cycle and $e(w) = 0$ on the rest of $S_i$, so $d_i(w) = 2k + 1$ is
+  odd. On the other hand, every contributing ray has $X_i = 0$ and uses $j$
+  (hence $d_j = 0$ on $S_{\mathrm{cyc}}$ and by nonnegativity $d_j(w) = 0$ as
+  well). Since $X_i(w) = 0$ and $d_j(w) = 0$, subtracting
+  $d_i - d_j = 2 X_j - 2 X_i$ gives $d_i(w) = 2 X_j(w)$, which is even, a
+  contradiction.
+\end{enumerate}
+
+\paragraph{Step 3: $G_i$ is a $3$-colored triangle, yielding a contradiction.}
+Choose a shortest odd cycle $C_{\mathrm{odd}}$ in $G_i$. By the mandatory
+property (and because no coordinate of $S_i$ is used on any pair through $i$),
+every vertex of $S_i$ can be assigned to a color $c \in \{1, 2, 3\}$ (one of
+the three pairs avoiding $i$) such that \emph{every} edge of color $c$ is
+incident to that vertex. By property~(2), all three colors must appear on
+$C_{\mathrm{odd}}$. Since every edge of color $c$ touches every vertex
+assigned to color $c$, all vertices of $S_i$ must lie on $C_{\mathrm{odd}}$
+(otherwise no edge of its assigned color could lie on $C_{\mathrm{odd}}$), and
+at most $2$ vertices can be assigned to any single color (an edge has only two
+endpoints). Thus $|S_i| = |C_{\mathrm{odd}}| \le 6$, so the odd cycle has
+length $3$ or $5$. Length $5$ is impossible: the assignment sizes across the
+three colors would have to be $(2, 2, 1)$, so each of the first two colors
+could contribute at most $1$ edge (the unique edge between its two assigned
+vertices) and the third color at most $2$ edges (incident to its single
+assigned vertex), giving at most $4$ edges on a $5$-cycle.
+
+Therefore $|S_i| = 3$, and $G_i$ is a triangle whose three edges each carry a
+unique color (by property~(2), no color can appear on two edges of the
+triangle). For each $j \in \{1, 2, 3, 4\} \setminus \{i\}$, let $Z_{ij} \in S_i$
+be the unique vertex incident to the two edges of $G_i$ whose colors contain
+$j$. Then on every pair ray $r$, $Z_{ij}(r) = 1$ if the pair contains $j$ and
+omits $i$, and $Z_{ij}(r) = 0$ otherwise. Consequently, on every four-unit-mark
+vector $q$ (which splits into a perfect matching of two pair rays plus
+unmarked rays), the matching pairs $i$ with $j$ if and only if neither pair
+contains $j$ while omitting $i$, which is symmetric in $i$ and $j$; hence
+$Z_{ij}(q) = Z_{ji}(q)$ on every four-unit-mark vector $q$.
+
+Applying the three-way split of Step~1 shows that $Z_{ij} - Z_{ji}$ is
+constant on triangle vectors for each fixed triangle. On any triangle
+containing both $i$ and $j$ (say $\{i, j, k\}$), take a two-way split
+$r_{ij} + r_{jk} + r_{ki} = w_1 + w_2$: here $Z_{ij}(r_{ij} + r_{jk} + r_{ki})
+= 0 + 1 + 0 = 1$ and $Z_{ji}(r_{ij} + r_{jk} + r_{ki}) = 0 + 0 + 1 = 1$, so
+$(Z_{ij} - Z_{ji})(w_1 + w_2) = 0$, forcing $Z_{ij}(w) = Z_{ji}(w)$ on every
+triangle vector $w$ supported on $\{i, j, k\}$.
+
+Finally, take any triangle vector $w$ supported on $\{1, 2, 3\}$ (obtained from
+a two-way split of $r_{12} + r_{23} + r_{31}$). For each $i \in \{1, 2, 3\}$,
+the coordinate $Z_{i4} \in S_i$ vanishes on all three rays
+$r_{12}, r_{23}, r_{31}$ and hence vanishes on $w$; since $d_i(w) = 1$, the
+remaining two coordinates of $S_i$ sum to $1$:
+\[
+  Z_{ij}(w) + Z_{ik}(w) = 1 \qquad (\{i, j, k\} = \{1, 2, 3\}).
+\]
+Because $Z_{ij}(w) = Z_{ji}(w) \in \{0, 1\}$ for all distinct
+$i, j \in \{1, 2, 3\}$, summing the three equations gives
+$2\bigl(Z_{12}(w) + Z_{23}(w) + Z_{31}(w)\bigr) = 3$, which is impossible for
+integers.
+\end{proof}
+
+\subsection{No triple of neighbors of one mark (Proof of \texorpdfstring{\cref{lem:neighbors}}{Lemma 8.5})}\label{app:neighbors}
+
+\begin{proof}[Proof of \cref{lem:neighbors}]
+Suppose for contradiction that a mark $i$ has three neighbors $a, b, c$ and
+a positive circuit $v$ has mark support $\{a, b, c\}$. Fix all marks outside
+$\{i, a, b, c\}$ to zero, and define
+\[
+  H = s - 2X_i = X_a + X_b + X_c - X_i.
+\]
+Because there is no $1$-mark positive circuit, $H \ge 0$ on $C = V_{\ge 0}$
+(on a ray with $X_i = 1$, $s \ge 2$ gives $H \ge 0$). The zero face
+$\{y \in C : Hy = 0\}$ is generated by $0$-mark rays and pair rays on
+$\{i, a\}, \{i, b\}, \{i, c\}$. Let $U$ be its coordinate support and project
+$V$ away from $U$ to $V_1 = V|_{U^c}$.
+
+We claim that $H$ descends to $V_1$ as a TU coordinate (meaning the appended
+graph of $H$ on $V_1$ is TU). First project away only the unmarked coordinates
+in $U$. In the remaining kernel of the projection onto $V_1$, the three
+witnessing pair rays on $\{i, a\}, \{i, b\}, \{i, c\}$ span the entire
+hyperplane $\{X_a + X_b + X_c - X_i = 0\}$ in the four mark coordinates.
+Setting any three of those four marks to zero therefore gives a section on
+which the fourth mark evaluates to $\pm H$, proving that appending $H$
+preserves total unimodularity.
+
+Every positive circuit $q_1$ of $V_1$ has $H(q_1) = 1$: lifting $q_1$ to a
+positive circuit $q$ of $V$ (\cref{lem:tu-basics}(d)) gives $H(q) \in \{1, 2, 3\}$,
+while the TU bound on $H$ as a single coordinate of the appended graph gives
+$|H(q_1)| \le 1$. By duality and TU, $H$ is a nonnegative integral combination
+of retained positions of $V_1$ (discarding forced zeros); since every positive
+circuit of $V_1$ has $H = 1$, every used position has coefficient $1$ and
+admits a unit lift in $V_1$. Call these used positions \emph{sites}.
+
+The projection of $v$ has $H(v) = 3$, so it uses $3$ distinct sites
+$S_1, S_2, S_3$. For each pair of these sites, say $\{S_1, S_2\}$, minimize
+$X_i$ on the original cone $C$ subject to $S_1 = S_2 = 1$ and all other sites
+$0$ (feasible by summing lifts of $S_1$ and $S_2$). By total unimodularity,
+the minimum is an integer $m \ge 0$. We claim $m \le 1$: expressing the
+minimum of $X_i$ by a TU dual lower bound in terms of the sites gives site
+coefficients in $\{-1, 0, 1\}$, and adding $S_3 = 1$ admits the feasible
+vector $v$ with $X_i v = 0$, so $m - 1 \le 0$.
+
+If $m = 1$, let $w$ be an integral optimizer on $C$ with $S_1 w = S_2 w = 1$,
+all other sites $0$, and $X_i w = 1$. Then $H(w) = 2$ and $X_i w = 1$, so
+$s(w) = H(w) + 2 X_i w = 4$. Decomposing $w$ into positive circuits of $C$
+(which have $s \in \{0, 2, 3\}$ since $1$-mark circuits are absent and
+$|s| \le 3$), the only way to sum to $4$ is two $2$-mark circuits plus
+unmarked circuits. Because $X_i w = 1$, one of those two $2$-mark circuits
+uses $i$ (hence has $H = 0$ and vanishes on all sites) and can be subtracted
+from $w$, leaving a vector with $S_1 = S_2 = 1$, all other sites $0$, and
+$X_i = 0$, contradicting $m = 1$.
+
+Therefore $m = 0$ for every pair of $\{S_1, S_2, S_3\}$: each pair is
+realized by a positive circuit $r_{12}, r_{23}, r_{31}$ with $X_i = 0$ and
+$s = H = 2$ (a pair circuit on $\{a, b, c\}$). By the integer decomposition
+property of TU cones \cite{BaumTrotter} (or \cite[Theorem~19.1]{Schrijver}),
+split $r_{12} + r_{23} + r_{31} = y + y'$ into two integral vectors
+$y, y' \in C$ lying between $\lfloor \cdot \rfloor$ and $\lceil \cdot \rceil$
+of $\frac12(r_{12} + r_{23} + r_{31})$ in every coordinate. Both $y$ and $y'$ have $S_1 = S_2 = S_3 = 1$, $X_i = 0$, and $s = 3$. Because
+$s(y) = 3$ and no $1$-mark positive circuit exists, any integral positive
+circuit decomposition of $y$ must consist of a single $3$-mark positive
+circuit (whose entries are binary by total unimodularity) plus $0$-mark
+circuits; the same holds for $y'$. Hence both $y$ and $y'$ have binary entries
+on $\{a, b, c\}$ summing to $3$, forcing both to have mark support
+$\{a, b, c\}$ and therefore forcing each of $a, b, c$ to occur twice across
+the three pair circuits $r_{12}, r_{23}, r_{31}$. Thus all three pairs
+$\{a, b\}, \{b, c\}, \{c, a\}$ are edges. Together with $i$, the four marks $\{i, a, b, c\}$ form a $K_4$ clique with no $1$-mark or
+$4$-mark ray (since $|s| \le 3$), contradicting \cref{lem:clique}.
+\end{proof}
+
+\section{Deferred sign-ratio proofs for \texorpdfstring{\cref{sec:rep}}{Section 4}}\label{app:rep}
+
+This appendix provides the coordinate-algebra proofs of \cref{lem:k4,lem:cancel}
+from \cref{sub:rep-signs}, using the standing setup and notation introduced
+there.
+
+\subsection{Opposite sign ratios in a TU kernel (Proof of \texorpdfstring{\cref{lem:k4}}{Lemma 4.4})}\label{app:k4}
+
+\begin{proof}[Proof of \cref{lem:k4}]
+Let $T$ be a TU equation matrix for $\widehat W = \ker(T)$, and let
+$\mathcal{M}$ be the regular oriented matroid of columns of $T$. Because
+$q^{(1)}$ and $q^{(2)}$ are signed circuits of $\mathcal{M}$ with opposite
+sign products on $\{a, b\}$, the elements $a$ and $b$ are not inseparable in
+$\mathcal{M}$. By Keijsper, Pendavingh, and Schrijver~\cite{KPS}, two
+elements of an oriented matroid are inseparable if and only if they are
+inseparable in every $M(K_4)$- or $U_{2,4}$-minor containing them. Since
+$\mathcal{M}$ is regular (hence binary, having no $U_{2,4}$-minor),
+$\mathcal{M}$ admits an $M(K_4)$-minor $\mathcal{M} \setminus D / C$ in which
+$a$ and $b$ are opposite edges (a matching of $K_4$). Replacing $C$ by a basis
+of $C$ in $\mathcal{M} \setminus D$ and moving the remaining elements of $C$
+into $D$ preserves the minor while making $C$ independent in
+$\mathcal{M} \setminus D$.
+
+Set all coordinates in $D$ to zero (without contracting $C$), obtaining the
+coordinate restriction $\widehat W' = \ker(T \setminus D)$. Because the
+columns of $C$ are linearly independent in $T \setminus D$, projecting
+$\widehat W'$ away from $C$ is a linear isomorphism onto
+$\ker((T \setminus D)/C)$, which has dimension $3$. Label the columns of $M(K_4)$ as $v_a, v_b, x, y, e_1, e_2$ so that
+$\{x, v_b, e_1\}$ and $\{y, v_b, e_2\}$ are triangles and $\{v_a, v_b, x, y\}$
+is a $4$-cycle. In the column basis $(x, y, v_b)$ of $(T \setminus D)/C$, total
+unimodularity gives $e_1 = \sigma_1 x + \tau_1 v_b$,
+$e_2 = \sigma_2 y + \tau_2 v_b$, and
+$v_a = \alpha_1 x + \alpha_2 y + \alpha_3 v_b$ with all coefficients in
+$\{\pm 1\}$. Negating columns $x, y, e_1, e_2$ (which only flips signs of
+coordinates outside $\{a, b\}$), arrange that $v_a = \epsilon(x + y + v_b)$ for
+$\epsilon \in \{\pm 1\}$ and $\sigma_1 = \sigma_2 = 1$. Evaluating the
+$3 \times 3$ determinants of $(e_1, y, v_a)$ and $(x, e_2, v_a)$ in basis
+$(x, y, v_b)$ gives $\epsilon(1 - \tau_1)$ and $\epsilon(1 - \tau_2)$, so total
+unimodularity forces $\tau_1 = \tau_2 = 1$. Writing $a, b, c, u_1, u_2, u_3$
+for the coordinates on columns $v_a, v_b, e_1, x, y, e_2$ in the quotient, the
+linear dependence
+$u_1 x + u_2 y + b v_b + c(x + v_b) + u_3(y + v_b) + \epsilon a(x + y + v_b) = 0$
+solves to $u_1 = -(c + \epsilon a)$, $u_3 = -(c + \epsilon a + b)$, and
+$u_2 = c + b$.
+Replacing $c$ by $c' = c - a$ (equal to $-u_1$) if $\epsilon = -1$ puts the
+four coordinates outside $\{a, b\}$ in the form
+$\pm c, \pm(c + a), \pm(c + b), \pm(c + a + b)$.
+
+Finally, in the coordinate basis $(a, b, c)$ of $\widehat W'$, the
+parametrization matrix is a rank-$3$ TU matrix (\cref{lem:tu-basics}(a)) that
+already contains six pairwise non-proportional rows ($a$, $b$, and the four
+corner forms). By Heller's theorem~\cite{Heller} (a rank-$r$ TU matrix has at
+most $\binom{r+1}{2}$ pairwise non-proportional nonzero rows; here
+$\binom{4}{2} = 6$), every nonzero coordinate in $C$ is a signed copy of one
+of these six forms.
+\end{proof}
+
+\subsection{Unambiguous sign ratio on a balanced set (Proof of \texorpdfstring{\cref{lem:cancel}}{Lemma 4.5})}\label{app:cancel}
+
+\begin{proof}[Proof of \cref{lem:cancel}]
+Suppose for contradiction that two base circuits $q^{(1)}, q^{(2)}$ supported
+in $B$ satisfy $f_1(q^{(1)}) f_2(q^{(1)}) = 1$ and
+$f_1(q^{(2)}) f_2(q^{(2)}) = -1$. Restrict the appended graph $\widehat V$ to
+the ordinary positions in $B$ (setting all other ordinary positions to zero)
+and project to the two exchange coordinates $a = f_1$ and $b = f_2$. The
+resulting subspace $\widehat W$ is a TU kernel by \cref{lem:tu-basics}(b), and
+$q^{(1)}, q^{(2)}$ remain circuits of $\widehat W$.
+
+Apply \cref{lem:k4} to $\widehat W$ to obtain a $3$-dimensional restriction
+parametrized by $(a, b, c)$, whose ordinary coordinates (after discarding
+zeros and choosing signs) are copies of $a$, $b$, and the four corner forms
+$c$, $c + a$, $c + b$, $c + a + b$ (with each corner occurring at least once).
+Let $D_0 \subseteq B$ be the set of ordinary positions surviving in this
+restriction.
+
+\paragraph{Step 1: Evaluating all forms on the restriction.}
+Consider the two vectors $(a, b, c) = (1, 1, -1)$ and $(1, -1, 0)$ in this
+$3$-dimensional space. Each vanishes on two of the four corner forms and is
+nonzero on the other two; because the four corner forms are pairwise linearly
+independent in $(a, b, c)$ and setting two of them to zero cuts out a line,
+both vectors are base circuits supported in $D_0 \subseteq B$. Each sees both
+$a$ and $b$ ($m \ge 2$), so by \eqref{eq:marks} and balance both circuits
+annihilate every other exchange form $f_j$ ($j \notin \{1, 2\}$) and, when
+$p = 3$, also annihilate $G_3$.
+
+The orthogonal complement of $\{(1, 1, -1), (1, -1, 0)\}$ in the $(a, b, c)$
+space is spanned by $2c + a + b$. Since every $f_j$ ($j \notin \{1, 2\}$) and
+$G_3$ is integral on $(a, b, c) \in \Z^3$, each is an integer multiple of
+$2c + a + b$ on this restriction. However, the vector $(a, b, c) = (0, 0, 1)$ is a circuit of $\widehat V$
+(setting $a = b = 0$ and all ordinary coordinates outside $D_0$ to zero cuts
+out the $1$-dimensional line $\R(0, 0, 1)$ inside $\widehat V$), on which
+$2c + a + b$ evaluates to $2$. Because every $f_j$ takes values in
+$\{-1, 0, 1\}$ on circuits of $\widehat V$, every other exchange form $f_j$
+must vanish identically on the restriction.
+
+Now consider $(a, b, c) = (1, 0, 0)$, which vanishes on the corners $c$ and
+$c + b$ (and on $b$), hence is a base circuit supported in $D_0 \subseteq B$
+seeing \emph{exactly one} exchange form ($m = 1$). When $p = 2$, $m = 1$ is
+impossible on a balanced set, immediately giving a contradiction. When
+$p = 3$, \eqref{eq:marks} and balance require $|G_3(1, 0, 0)| = 3$, so on the
+restriction
+\[
+  G_3 = \pm 3(2c + a + b).
+\]
+
+\paragraph{Step 2: Extending to the working component $L$ ($p = 3$).}
+Project $L$ away from $D_0$, obtaining $L' = L|_{D_0^c}$. Since $D_0 \subseteq B$
+is balanced, $\chi_{E'}$ vanishes on $\ker(L \to L') \cap \Z^{E'}$ and
+descends to $L'$. Choose an integral section $\sigma : L' \to L$ by setting an ordinary
+coordinate basis $B_0$ of $\ker(L \to L')$ to zero (\cref{lem:tu-basics}(b)).
+Because any lift of $w \in L'$ with $D_0 = 0$ vanishes on $B_0$ and therefore
+equals $\sigma(w)$, a vector $w \in L'$ lifts with $D_0 = 0$ if and only if
+$\sigma(w)|_{D_0} = 0$. On each connected component $L'_1$ of $L'$, at least
+one coordinate $e \in D_0$ does not vanish identically on $\sigma(L'_1)$
+(otherwise $L'_1$ would split off from $L$ in the ordinary space,
+contradicting connectivity of $L$). Applying the splitting rule of
+\cref{lem:tu-basics}(e) to that linear form $w \mapsto (\sigma(w))_e$ on each
+component shows that $L' \cap \Z^{D_0^c}$ is generated by circuits of $L'$
+that admit \emph{no} lift to $L$ vanishing identically on $D_0$. We show that
+every such circuit $q_0$ of $L'$ is neutral, contradicting that $L$ is a
+working component.
+
+Consider the $4$-dimensional subspace of $L$ lying over $\R q_0$,
+parametrized by $(a, b, c, t)$ where $t$ is the scalar along $q_0$ and
+$a = f_1$, $b = f_2$ are the actual exchange forms. Because the coordinates in
+$D_0$ restrict at $t = 0$ to $a$, $b$, and the four corner forms and are
+integral on the $4$-dimensional lattice parametrized by $(a, b, c, t)$, the
+ordinary coordinates in $D_0$ (with the signs fixed above) take the form
+\[
+  a + \rho t, \qquad b + \sigma t, \qquad
+  c + ia + jb + \lambda_{ij} t \quad (i, j \in \{0, 1\}),
+\]
+where the integer shifts $\rho, \sigma, \lambda_{ij}$ may depend on the copy.
+For any choice of three ordinary coordinates whose $(a, b, c)$-parts are
+linearly independent, setting those three coordinates to zero at $t = 1$ cuts
+out a unique integral vector in the $4$-dimensional space whose projection to
+$L'$ is $q_0$; because $q_0$ is a circuit of $L'$, this vector is a base
+circuit of $L$ lifting $q_0$.
+
+If any such lift has both $a \ne 0$ and $b \ne 0$ (so $m \ge 2$), then
+\eqref{eq:marks} gives $G_3 = 0$ on that lift, so $q_0$ is neutral and we are
+done. Assume therefore that \emph{every} such base-circuit lift has $a = 0$ or
+$b = 0$. Pick one copy of each of the four corners $(i, j) \in \{0, 1\}^2$.
+For any corner $(i, j)$, setting that corner and its two adjacent corners
+$(1-i, j)$ and $(i, 1-j)$ to zero at $t = 1$ yields a lift with
+$a = \pm(\lambda_{1-i,j} - \lambda_{ij})$ and
+$b = \pm(\lambda_{i,1-j} - \lambda_{ij})$. Since $a = 0$ or $b = 0$, every
+corner $\lambda_{ij}$ equals at least one of its two adjacent values. On a
+$4$-cycle, this forces either all four values equal or two parallel equal
+pairs; in either case
+\[
+  \lambda_{00} + \lambda_{11} = \lambda_{01} + \lambda_{10}.
+\]
+Because this identity holds for every choice of one copy per corner, all
+copies at a fixed corner $(i, j)$ must have the same value $\lambda_{ij}$.
+Shifting the integer parameters $(a, b, c)$ by integer multiples of $t$ to
+\[
+  A = a + (\lambda_{10} - \lambda_{00}) t, \qquad
+  B = b + (\lambda_{01} - \lambda_{00}) t, \qquad
+  C = c + \lambda_{00} t
+\]
+reduces all corner coordinates to $C$, $C + A$, $C + B$, $C + A + B$ (with no
+$t$-term).
+
+Because $q_0$ admits no lift with $D_0 = 0$, some surviving ordinary coordinate
+in $D_0$ must now be $A + r t$ or $B + r t$ with $r \in \Z \setminus \{0\}$;
+without loss of generality, suppose $A + r t$ occurs. At $t = 1$, solve the
+two systems:
+\begin{enumerate}
+\item $A + r = 0$, $B = 0$, $C = 0$ (vanishing on $A + r t$, $C$, and $C + B$);
+\item $A + r = 0$, $B = 0$, $C = r$ (vanishing on $A + r t$, $C + A$, and
+  $C + A + B$).
+\end{enumerate}
+Both systems zero three ordinary coordinates whose $(a, b, c)$-parts are
+linearly independent, so both define base circuits of $L$ lifting $q_0$. Their
+difference is $(A, B, C, t) = (0, 0, r, 0)$, on which $G_3 = \pm 3(2c + a + b)$
+evaluates to $\pm 6r$. Since $|G_3| \le 3$ on both circuits and $|6r| \ge 6$,
+the two $G_3$-values must be $+3$ and $-3$ (with $|r| = 1$). Both are
+multiples of $3$, so $q_0$ is neutral. This contradiction completes the proof.
+\end{proof}
+
+\section{Deferred local lift-geometry and cap-shifting proofs}\label{app:geom}
+
+This appendix collects the technical determinant and basis-change proofs from
+\cref{sec:linkage,sec:caps}: \cref{lem:border,lem:adjacent,lem:same}
+(\cref{app:border,app:adjacent,app:same}) and \cref{clm:stars,clm:remove}
+(\cref{app:stars,app:remove}).
+
+\subsection{Bordered minors (Proof of \texorpdfstring{\cref{lem:border}}{Lemma 6.1})}\label{app:border}
+
+\begin{proof}[Proof of \cref{lem:border}]
+We analyze the cases $L_0 = \{0\}$ and $l = \dim L_0 > 0$ separately.
+
+\emph{Case 1: $L_0 = \{0\}$.} Then $V$ is a vertex of the full indicator cone
+fiber. Since $V$ is not optimal for $c$, there is a primitive descending
+incident edge direction $-d$ at $V$, with $d \in \ker X$ and $cd > 0$. Every
+zero position at $V$ has nonnegative change along $-d$, and every positive
+position at $V$ starts at least at $1$ and changes by at most $1$ along $-d$
+(since $-d$ is an inverse column of a TU basis), so $V - d \in K$. For each
+tested site $i \in \{1, \dots, k\}$, some $i$-exclusive position $e_i$ must
+satisfy $e_i d = 1$ (equivalently $e_i(-d) = -1$): otherwise every position
+vanishing on $V - u_i$ (namely the zeros at $V$ and the $i$-exclusive
+positions) would be nonnegative on $-d$, so $(V - u_i) - d$ would lie in the
+deletion fiber with strictly lower cost, contradicting optimality of $V - u_i$.
+Because $u_1, \dots, u_r, d$ are joint columns, evaluating the rows
+$\{e_i : i \in J\} \cup \{f\}$ on the columns $\{u_i : i \in J\} \cup \{d\}$
+gives the bordered matrix
+\[
+  \begin{pmatrix}
+    I_{|J|} & \mathbf{1}\\
+    (f u_i)_{i \in J} & f d
+  \end{pmatrix},
+\]
+whose determinant is $f d - \sum_{i \in J} f u_i$. By the minor bound on
+$M_0$, its magnitude is at most $1$, proving \eqref{eq:border}.
+
+\emph{Case 2: $l = \dim L_0 > 0$.} We first observe that for \emph{any} choice
+of omitted tested site $i \in \{1, \dots, k\}$, the deletion $V - u_i$ is
+uniquely optimal for $c$ on its cone fiber, so on $L_0$ the feasible
+directions at $V - u_i$ are cut out precisely by $e w \ge 0$ for all
+$i$-exclusive positions $e$, and $cw > 0$ for every nonzero $w \in L_0$
+satisfying those inequalities. By LP duality and genericity of $c$ (avoiding
+inverse images of proper spans on $L_0^*$), $c|_{L_0}$ is a strictly positive
+combination of $l$ $i$-exclusive positions $e^{(1)}, \dots, e^{(l)}$ whose
+restrictions form a basis of $L_0^*$. Forming a row basis $B$ of $D$ from
+$n - r - l$ linearly independent zero positions at $V$ defining $L_0$ together
+with the $r$ sites and $e^{(1)}, \dots, e^{(l)}$, the columns of $B^{-1}$
+corresponding to $e^{(1)}, \dots, e^{(l)}$ and the $r$ sites are precisely
+\[
+  d_1, \dots, d_l \in L_0, \qquad
+  u_t \ \ (t \ne i), \qquad
+  \widetilde u_i = u_i - \sum_{j=1}^l d_j,
+\]
+with $c d_j > 0$ for every $j = 1, \dots, l$. For each $j$ and each tested
+site $t \in \{1, \dots, k\} \setminus \{i\}$, the same deletion test applied
+to $(V - u_t) - d_j$ yields a $t$-exclusive position $e_{t,j}$ with
+$e_{t,j} d_j = 1$. Hence the bordered determinant above proves
+\eqref{eq:border} for every $d_j$ and every
+$J \subseteq \{1, \dots, k\} \setminus \{i\}$, without yet using~(ii) or~(iii).
+
+In particular, when $k \ge 4$, no position $f_0$ can hit all $k$ tested lifts:
+applying \eqref{eq:border} to $d_1$ and any $3$-element subset
+$J \subseteq \{1, \dots, k\} \setminus \{i\}$ would give $|f_0 d_1 - 3| \le 1$,
+contradicting $|f_0 d_1| \le 1$. Thus under~(iii) with $k \ge 4$, the shared
+position $f_0$ automatically misses some tested lift.
+
+Now choose the omitted site $i \in \{1, \dots, k\}$ to lie outside the two
+lifts sharing the centered hit $f_0$ in~(ii), or to be a tested lift missed
+by the shared position $f_0$ in~(iii), and form $B$ and $d_1, \dots, d_l$ for
+that choice of $i$. Applying \eqref{eq:border} to $f_0$ on the two shared
+lifts $\{a, b\} \subseteq \{1, \dots, k\} \setminus \{i\}$ gives
+$|f_0 d_j - 4/3| \le 1$ in~(ii) or $|f_0 d_j - 2| \le 1$ in~(iii). Since
+$d_j \in \ker X$, $f_0 d_j$ is an integer (as $3P \equiv -H = 0$ on $\ker X$
+for centered rows), and since $d_j$ is an inverse column, $|f_0 d_j| \le 1$.
+Thus $f_0 d_j = 1$ for every $j = 1, \dots, l$. Evaluating $f_0$ on the
+inverse column $\widetilde u_i$ gives
+\[
+  -1 \le f_0 \widetilde u_i = f_0 u_i - l.
+\]
+In~(ii) we have $f_0 u_i \le 2/3$, and in~(iii) we have $f_0 u_i = 0$; in both
+cases $f_0 u_i < 1$, forcing $l = 1$. Set $d = d_1$ (the unique primitive
+vector in the $1$-dimensional line $L_0$ with $cd > 0$, independent of the
+valid choice of omitted site $i$); then $V - d \in K$ (since $d \in L_0$
+vanishes on all zeros at $V$ and changes positive positions by at most $1$),
+the vectors $\{u_t : t \ne i\} \cup \{u_i - d, d\}$ are joint columns of
+$B^{-1}$, and $e^{(1)}$ together with $e_{t,1}$ ($t \ne i$) provide an
+exclusive position reading $1$ on $d$ for every tested site. Finally, for any
+$J \subseteq \{1, \dots, k\}$ containing $i$, form the bordered matrix on rows
+$\{e_{t,1} : t \in J \setminus \{i\}\} \cup \{e^{(1)}, f\}$ and columns
+$\{u_t : t \in J \setminus \{i\}\} \cup \{u_i, d_1\}$. Because
+$u_i = \widetilde u_i + d_1$, subtracting the last column from the $u_i$-column
+converts this to a minor of $M_0 B^{-1}$ without changing its determinant,
+proving \eqref{eq:border} for all $J$.
+\end{proof}
+
+\subsection{Adjacent directions for a triple-sum certificate (Proof of \texorpdfstring{\cref{lem:adjacent}}{Lemma 6.6})}\label{app:adjacent}
+
+\begin{proof}[Proof of \cref{lem:adjacent}]
+For~(a), take a lift selection minimizing $\Phi$ on $\{p, z\}$ (refining by a
+putative triple-sum certificate $\Psi$ before breaking ties generically when
+ruling out a triple-sum certificate). For~(b), take the assumed simultaneous
+minimizing lift selection on $\{p, y, z\}$. In either case, the sum of these
+lifts is a vertex $V$ minimizing $\Phi$ on its indicator cone fiber (by
+\cref{clm:fibers}). Relabeling the summands of $\Phi$, let $P_1, P_2$ be the
+two hits on $u_p$ (by \cref{lem:masks}(c)), so $P_3$ misses $u_p$, while
+$u_z$ misses all three of $P_1, P_2, P_3$ (since $z$ is $\Phi$-empty).
+
+Consider the face cone $C_\Phi$ of feasible directions at $V$ that preserve
+$\Phi$ (so $\Phi d = 0$). By \cref{lem:masks}(b)--(c), varying $u_p$ alone
+gives a direction in $C_\Phi$ along which $P_1$ decreases. Decomposing
+this direction into extreme rays gives a primitive ray $d$ with $P_1d < 0$.
+On any such ray, $P_1d = -1$. If $P_2d = 1$, the rows $P_1, P_2$ on the
+joint columns $u_p, d$ would give a $4/3$-minor. Thus $\Phi d = 0$ forces
+the derivative triple $(-1, 0, 1)$ (type~1). Interchanging $P_1$ and $P_2$
+gives type~2, $(0, -1, 1)$. Slicing $C_\Phi$ by setting
+the sum of active inward position readings to $1$ yields a polytope on which
+$P_2 = 0$ at any type-1 vertex while $P_2 < 0$ at every type-2 vertex. Moving
+along a $P_2$-descending edge from a type-1 vertex gives an adjacent vertex
+$b$ of type~2; thus there exist two adjacent extreme rays $a, b$ of $C_\Phi$
+of types~1 and~2, respectively, spanning a $2$-face of the tangent cone at
+$V$. In particular, $u_p, u_z, a, b$ are joint columns.
+
+Let $Q$ be any centered row hitting both $u_p$ and $u_z$. We claim that
+$(Qa, Qb)$ is either $(-1, 0)$ or $(0, -1)$. Since $Q$ hits $u_p$ alongside
+$P_1$ and $P_2$, we cannot have $Qa = 1$ (a $4/3$-minor with $P_1$ on
+$u_p, a$) or $Qb = 1$ (with $P_2$ on $u_p, b$). We cannot have
+$(Qa, Qb) = (-1, -1)$, since evaluating rows $P_1, P_2, Q$ on columns
+$u_z, a, b$ gives
+\[
+  \det \begin{pmatrix}
+    -1/3 & -1 & 0\\
+    -1/3 & 0 & -1\\
+    2/3 & -1 & -1
+  \end{pmatrix} = \frac{4}{3} > 1.
+\]
+We also cannot have $(Qa, Qb) = (0, 0)$, since evaluating rows $P_1, P_2, \Phi, Q$
+(whose determinant equals that with $P_3$ in place of $\Phi$, hence has
+magnitude at most $1$) on columns $u_p, u_z, a, b$ gives
+\[
+  \det \begin{pmatrix}
+    2/3 & -1/3 & -1 & 0\\
+    2/3 & -1/3 & 0 & -1\\
+    1 & -1 & 0 & 0\\
+    2/3 & 2/3 & 0 & 0
+  \end{pmatrix} = \frac{4}{3} > 1.
+\]
+Hence $(Qa, Qb) \in \{(-1, 0), (0, -1)\}$.
+
+For~(b), by \cref{lem:masks}(a) the two common hits $R_1, R_2$ of $\Psi$ on
+$u_p$ and $u_z$ each have derivatives $(-1, 0)$ or $(0, -1)$ on $(a, b)$. The
+third summand $R_3$ of $\Psi$ can increase by at most $1$ on $a$ and on $b$,
+while $\Psi a, \Psi b \ge 0$ (by $\Psi$-minimality of $V$). Therefore one of
+$R_1, R_2$ decreases on $a$ and the other decreases on $b$, and both $a$ and $b$
+preserve $\Psi$ (with $R_3 a = R_3 b = 1$). Neither $a$ nor $b$ can be a
+bounded edge of the three-site fiber: along $a$, the $z$-lift cannot move
+(since $u_z$ misses the decreasing row $P_1$), and the $y$-lift cannot move
+(since $u_y$ is $\Psi$-empty and hence misses the decreasing row of $\Psi$);
+if $a$ moved only $u_p$, it would change the $\Psi$-mask of $u_p$ while
+leaving $u_z$ fixed, contradicting \cref{lem:masks}(a) at the adjacent
+$\Psi$-minimizing selection. Hence $a$ (and $b$) is an unbounded ray in $E$.
+Since $y$ is $\Phi$-positive, \cref{lem:masks}(c) implies that $P_1$ hits
+$u_y$ (and misses $u_z$), while the decreasing row of $\Psi$ hits $u_z$ (and
+misses $u_y$). Finally, $a$ stays incident to the two-site vertex $u_y + u_z$
+because the tangent cone of the $\{y, z\}$ fiber sits inside the three-site
+tangent cone and contains $a$.
+
+For~(a), because $P_1, P_2, P_3$ are all free, neither $a$ nor $b$ can be a
+recession ray (since $P_1 a = -1$ and $P_2 b = -1$), so both $a$ and $b$ are
+bounded edges. Every centered row hitting both $u_p$ and $u_z$ must decrease
+on $a$ or $b$, which immediately rules out any universal hit on $\{p, z\}$
+(hence any single-row or difference certificate). If $\Psi$ were a triple-sum
+certificate for $\{p, z\}$, then $\Psi a,\Psi b \ge 0$ by our choice of
+selection refining $\Phi$ by $\Psi$. At least two of the three summands
+of $\Psi$ hit each lift, so one hits both. Choose $d \in \{a, b\}$ on
+which this common hit decreases. Another summand must increase on $d$
+and hence miss both lifts by the $4/3$-minor test. Thus both lifts have
+exactly two hits and attain the unit minimum $1$ of $\Psi$. Neither
+common hit can increase on $d$, so $\Psi d = 0$. The bounded
+edge in direction $d$ cannot move $u_z$, which misses $P_1$ and $P_2$.
+It therefore changes the $\Psi$-mask of $u_p$ alone, contradicting
+\cref{lem:masks}(a) at the adjacent $\Psi$-minimizing selection.
+Finally, if a position $d$
+certified $\{p, z\}$, then $d u_p = d u_z = 1$ and $da, db \in \{0, -1\}$ (as
+$d$ cannot exceed $1$ on the bounded edges $a, b$). Evaluating rows
+$P_1, P_2, \Phi, d$ on columns $u_p, u_z, a, b$ yields a determinant of
+magnitude
+\[
+  \Bigl|\det \begin{pmatrix}
+    2/3 & -1/3 & -1 & 0\\
+    2/3 & -1/3 & 0 & -1\\
+    1 & -1 & 0 & 0\\
+    1 & 1 & da & db
+  \end{pmatrix}\Bigr|
+  = \Bigl|2 + \frac{da + db}{3}\Bigr| \ge \frac{4}{3} > 1,
+\]
+ruling out a position certificate as well.
+\end{proof}
+
+\subsection{The same difference at two vertices (Proof of \texorpdfstring{\cref{lem:same}}{Lemma 6.8})}\label{app:same}
+
+\begin{proof}[Proof of \cref{lem:same}]
+Every site in $A$ has $g$-unit minimum at least $1$, hence exactly $1$ (since
+$P - Q \le 1$ on every lift). No marked triple can lie inside $A$, since on a
+height-$3$ ray we have $P \le 1$ and $Q \ge -1$, so $g \le 2 < 3$.
+
+Suppose for contradiction that some site $z \notin A$ has $g$-unit minimum
+$\ge 0$. First, $z$ must complete a marked triple with some pair $x, y \in A$:
+otherwise $A \cup \{z\}$ is triple-free, hence supports no multisite ray by
+\cref{lem:multi}, and \cref{lem:local} yields a unit cover retaining $A$ with
+coefficient at least $0$ at $z$, contradicting either maximality of $A$ or
+\cref{lem:anchor}(c). By \cref{lem:triple}(a), $P$ universally hits $z$.
+
+\emph{Case 1: The $g$-unit minimum at $z$ is $0$.} Apply \cref{clm:shift} with
+$d = a$ and $R_0 = T_0$ to shift the origin to $a/3$. In the new chart, $P$
+and $Q$ become $-P$ and $-Q$, so the exact same unit cover now has
+positive-bound form $(-Q) - (-P) = g$, and $g$ keeps the same unit minima at
+all sites. Applying the first paragraph in the new chart shows that $-Q$
+universally hits $z$ in the new chart.
+
+Pick an old $g$-minimizing lift $u$ at $z$; since $Pu = 2/3$ and $gu = 0$, we
+have $Qu = 2/3$. Because $P$ universally hits $z$ and $Pa = -1$,
+\cref{lem:avoid} shows that all lifts at $z$ avoid $a$ and $u + \R_+ a$ is an
+exposed edge of the unit fiber, so the image of $u$ modulo $\R a$ is a vertex
+of the projected unit fiber. Moreover, every centered row $T$ with $Ta = 1$
+must miss $u$ ($Tu = -1/3$, by the $4/3$-determinant with $P$ on $u, a$).
+Consider the shifted vector $\widetilde u = u + a/3$: in the new chart it
+satisfies every retained position (unchanged by $a$) and vanishes on every new
+position $-T$ (since $T(u + a/3) = -1/3 + 1/3 = 0$, fixing the coordinate
+along $a$ over the projected vertex), so $\widetilde u$ is a new lift at $z$.
+Yet $(-Q)\widetilde u = -(2/3 - 1/3) = -1/3$, contradicting that $-Q$
+universally hits $z$ in the new chart.
+
+\emph{Case 2: The $g$-unit minimum at $z$ is $1$.} Project the old cone $K$
+along $\R a$ (as in the first paragraph of \cref{clm:five}), retaining only
+the positions vanishing on $a$ and slicing by setting one position positive on
+$a$ to zero. By \cref{lem:avoid}(a), every lift of $x, y, z$ avoids $a$, so
+the three sites retain their $g$-unit minima $1$ and universal hits under $P$,
+while the projected height-$3$ ray on $\{x, y, z\}$ has $g \le 2$. Moreover,
+$g$ is jointly TU with the retained positions: in any minor containing
+row $g$, adjoin column $a$ and replace row $g$ by the two rows $P, Q$ (which
+both read $-1$ on $a$); subtracting row $Q$ from row $P$ puts $0$ in column
+$a$ and row $g$ in the remaining columns, so Laplace expansion on column $a$
+shows the minor equals a minor of $M_0$ and hence has magnitude at most $1$.
+At a generic refinement of $g$ in the projected cone, the three lifts $u_x, u_y, u_z$
+fail to minimize on the triple fiber (since the projected marked ray costs at
+most $2 < 3$), while every pair sum minimizes (since image rays lift to
+original rays with the same site readings). Applying \cref{lem:border}(ii)
+using the common hit $P$ yields $d$ with $|gd - 3| \le 1$ (from $J = \{x, y, z\}$),
+contradicting $|gd| \le 1$.
+
+Thus every site $z \notin A$ has $g$-unit minimum $-1$. Since any marked
+triple $\{x, y, z\}$ with $x, y \in A$ would force $P$ to universally hit $z$
+(giving $g$-unit minimum $\ge 0$ at $z$), no marked triple contains two sites
+of $A$.
+\end{proof}
+
+\subsection{Graphs of pair traces (Proof of \texorpdfstring{\cref{clm:stars}}{Claim 7.D})}\label{app:stars}
+
+\begin{proof}[Proof of \cref{clm:stars}]
+We exclude three small induced configurations by checking $4 \times 4$ and
+$5 \times 5$ determinants on joint columns. Write $\mathbf{J}$ (or
+$\mathbf{J}_r$ for size $r \times r$) for the all-ones matrix; if a binary
+matrix $M$ records hits ($1$) and misses ($0$), the actual matrix of centered
+entries is $M - \frac13 \mathbf{J}$.
+
+\emph{No triple induces a single edge.} Suppose $i, j, \ell$ has edge $j\ell$
+and nonedges $ij, i\ell$. Let $R$ be a row hitting $u_i$ and $u_x$ and
+missing $u_j, u_\ell$ (either the spoke $S_i$ when $k = 4$, or $P_{im}$ for a
+neighbor $m \notin \{j, \ell\}$ of $i$ when $k \ge 5$). On columns
+$u_i, u_j, u_\ell, u_x$, rows $P_{ij}, P_{i\ell}, P_{j\ell}, R$ have binary
+hit matrix
+\[
+  \begin{pmatrix}
+    1 & 1 & 0 & 0\\
+    1 & 0 & 1 & 0\\
+    0 & 1 & 1 & 1\\
+    1 & 0 & 0 & 1
+  \end{pmatrix}.
+\]
+Subtracting $\frac13 \mathbf{J}$ gives determinant of magnitude $4/3 > 1$ (subtracting
+row~4 from rows~1--3 leaves $(0,1,0,-1)$, $(0,0,1,-1)$, $(-1,1,1,0)$, and
+expanding yields magnitude $4/3$). Hence nonadjacency (together with equality)
+is an equivalence relation, so $G$ is a complete multipartite graph.
+
+\emph{No two parts of size $\ge 2$.} If $\{1, 2\}$ and $\{3, 4\}$ belonged to
+two distinct non-singleton parts (so $12$ and $34$ are nonedges, while $13, 14, 23$
+are edges), then on columns $u_1, u_2, u_3, u_4, u_x$, rows
+$P_{12}, P_{13}, P_{14}, P_{23}, P_{34}$ have binary hit matrix
+\[
+  \begin{pmatrix}
+    1 & 1 & 0 & 0 & 0\\
+    1 & 0 & 1 & 0 & 1\\
+    1 & 0 & 0 & 1 & 1\\
+    0 & 1 & 1 & 0 & 1\\
+    0 & 0 & 1 & 1 & 0
+  \end{pmatrix},
+\]
+and subtracting $\frac13 \mathbf{J}$ again gives determinant magnitude $4/3 > 1$.
+Thus $G$ has at most one part of size $\ge 2$ (all other parts are singletons).
+
+\emph{No triangle disjoint from a spoke or edge.} If $i, j, \ell$ form a
+triangle in $G$ and there is a fourth row $R$ hitting $u_x$ and missing all
+three of $u_i, u_j, u_\ell$ (for $k = 4$, the spoke $S_m$ of the fourth vertex
+$m$; for $k \ge 5$, an edge $P_{mr}$ disjoint from $\{i, j, \ell\}$), then on
+$u_i, u_j, u_\ell, u_x$, rows $P_{ij}, P_{i\ell}, P_{j\ell}, R$ have binary
+hit matrix
+\[
+  \begin{pmatrix}
+    1 & 1 & 0 & 1\\
+    1 & 0 & 1 & 1\\
+    0 & 1 & 1 & 1\\
+    0 & 0 & 0 & 1
+  \end{pmatrix}.
+\]
+Subtracting row~4 from the first three leaves a $3 \times 3$ block of
+determinant $2$ alongside $2/3$ in the corner, giving magnitude $4/3 > 1$.
+For $k = 4$, this rules out any triangle, leaving only the empty graph (one
+part of size $4$) or a full star (one singleton part and one part of size $3$).
+For $k \ge 5$ without isolated vertices, if there were at least $3$ singleton
+parts, picking two singletons and one vertex from the largest remaining part
+(or a third singleton) leaves an edge disjoint from that triangle; hence there
+are only $1$ or $2$ singleton parts, giving a full star or a double star.
+\end{proof}
+
+\subsection{Removing a marked triple (Proof of \texorpdfstring{\cref{clm:remove}}{Claim 7.E})}\label{app:remove}
+
+\begin{proof}[Proof of \cref{clm:remove}]
+Let $P$ be a free witness of one pair of $T$; by \cref{lem:triple}(a), $P$
+universally hits all three sites of $T$. Refine the cost selecting
+$(u_1, u_2, u_3, u_p)$ generically, and set $V = u_1 + u_2 + u_3 + u_p$.
+Let $L_0$ be the kernel of the four sites and all positions vanishing at $V$.
+Notice that $L_0 \ne \{0\}$: otherwise $u_1, u_2, u_3, u_p$ would be joint
+columns, contradicting the spoke bound (\cref{clm:spokes}) applied to $P$
+(which hits all three of $u_1, u_2, u_3$). Moreover, deleting any single site
+of $T$ leaves a triple-free set on which the lift selection sum is uniquely
+optimal. Applying \cref{lem:border}(ii) (with tested sites $T$, unmodified
+lift $u_p$, and shared hit $P$) gives $\dim L_0 = 1$ and an integral vector
+$d \in L_0$ with $Pd = 1$, satisfying \eqref{eq:border} for all subsets
+$J \subseteq T$, with exclusive positions $D'_1, D'_2, D'_3$ (relative to
+all four lifts) reading $1$ on $d$, and such that for every omitted site
+$i \in \{1, 2, 3\}$ the vectors $\{u_t : t \ne i\} \cup \{u_i - d, d\}$ are
+joint columns (since $P$ hits the remaining two tested sites).
+
+By \eqref{eq:border} applied to each spoke $S_i$ on $\{i\}$ and on
+$T \setminus \{i\}$, we have $|S_i d - 2/3| \le 1$ and $|S_i d + 2/3| \le 1$,
+forcing $S_i d = 0$ for $i = 1, 2, 3$.
+
+\paragraph{Step 1: Support disjointness and $d \in E$.}
+For any position $b$, write $b_1, b_2, b_3, b_p \in \{0, 1\}$ and
+$h = bd \in \{-1, 0, 1\}$ for its values on $u_1, u_2, u_3, u_p, d$. We claim
+that for any permutation $(i, j, k)$ of $(1, 2, 3)$,
+\begin{equation}\label{eq:remove-ineq}
+  b_i + b_j + b_p - h \le 1, \qquad
+  b_p + h - b_i \le 1, \qquad
+  b_1 + b_2 + b_3 - h \le 1.
+\end{equation}
+The third inequality is \eqref{eq:border} with $J = T$. For the first, taking
+$i$ as the omitted site in \cref{lem:border} makes $u_i - d, u_j, u_p, d$
+joint columns. Because $D'_j d = 1$ and $D'_j u_i = 0$, we have
+$D'_j(u_i - d) = -1$. Evaluating rows $S_k, D'_j, b$ on columns
+$u_i - d, u_j, u_p$ and adding column~2 to column~1 gives
+\[
+  \det \begin{pmatrix}
+    -1/3 & -1/3 & 2/3\\
+    -1 & 1 & 0\\
+    b_i - h & b_j & b_p
+  \end{pmatrix}
+  = \det \begin{pmatrix}
+    -2/3 & -1/3 & 2/3\\
+    0 & 1 & 0\\
+    b_i + b_j - h & b_j & b_p
+  \end{pmatrix}
+  = -\frac{2}{3}\bigl(b_i + b_j + b_p - h\bigr).
+\]
+Since the determinant has magnitude at most $1$ and $b_i + b_j + b_p - h$ is
+an integer, $|b_i + b_j + b_p - h| \le 1$, proving the first inequality of
+\eqref{eq:remove-ineq}. For the second inequality, taking $k \ne i$ as the
+omitted site in \cref{lem:border} makes $u_i, u_p, d$ joint columns;
+evaluating rows $S_i, D'_i, b$ on $u_i, u_p, d$ gives
+\[
+  \det \begin{pmatrix}
+    2/3 & 2/3 & 0\\
+    1 & 0 & 1\\
+    b_i & b_p & h
+  \end{pmatrix}
+  = -\frac{2}{3}\bigl(b_p + h - b_i\bigr),
+\]
+so $|b_p + h - b_i| \le 1$ by the same integrality argument.
+
+Now inspect all values of $h \in \{-1, 0, 1\}$ using \eqref{eq:remove-ineq}:
+\begin{itemize}
+\item If $h = -1$, the first inequality gives $b_i + b_j + b_p \le 0$ for all
+  $i, j$, forcing $b_1 = b_2 = b_3 = b_p = 0$; then $b$ vanishes at $V$,
+  contradicting $d \in L_0$ (which requires $bd = 0$).
+\item If $h = 0$, the first and third inequalities force at most one of
+  $b_1, b_2, b_3, b_p$ to equal $1$.
+\item If $h = 1$ and $b_p = 1$, the second inequality gives $b_i \ge 1$ for
+  all $i = 1, 2, 3$, contradicting the third ($b_1 + b_2 + b_3 \le 2$). Thus
+  $h = 1$ forces $b_p = 0$. At least one leaf bit must be $1$ (otherwise $b$
+  vanishes at $V$, forcing $bd = 0$). Moreover, two leaf bits $b_i = b_j = 1$
+  are impossible: taking $k$ as the omitted site so $u_i, u_j, u_p, d$ are
+  joint columns, rows $S_i, S_j, D'_k, b$ on $u_i, u_j, u_p, d$ give
+  \[
+    \det \begin{pmatrix}
+      2/3 & -1/3 & 2/3 & 0\\
+      -1/3 & 2/3 & 2/3 & 0\\
+      0 & 0 & 0 & 1\\
+      1 & 1 & 0 & 1
+    \end{pmatrix} = \frac{4}{3} > 1,
+  \]
+  found by expanding along row~3 and then subtracting row~2 from row~1.
+  Hence $h = 1$ forces $b_p = 0$ and \emph{exactly one} leaf bit equal to $1$.
+\end{itemize}
+Therefore: the position supports of $u_1, u_2, u_3, u_p$ are pairwise
+disjoint, $Dd \ge 0$, and $\supp(Dd)$ is contained in the union of the three
+leaf supports. Since $d$ is primitive, lies in the $1$-dimensional line $L_0$
+cut out by the sites and common zeros, and satisfies $Dd \ge 0$, $d$ generates
+a ray of $E$.
+
+\paragraph{Step 2: Persistence of spoke traces and free rows.}
+Consider any generic path of costs on $\{1, 2, 3, p\}$. Because the four lift
+supports are disjoint, at any single tie crossing along the path at most one
+lift can move (every bounded move decreases some position, and parallel moves
+share the same sense). Across a single-lift move, each spoke retains its required hits at $p$ and its
+private leaf and cannot gain a second hit on $T$ by \cref{clm:gap}; Step~1
+therefore reapplies at the new lift selection, preserving pairwise
+disjointness of the four lift supports for the next crossing. By induction
+across crossings, the private spoke traces persist at \emph{every} lift selection on $\{1, 2, 3, p\}$. Likewise, any
+centered row hitting all three leaves at one selection hits them universally
+(otherwise moving one lift would leave it hitting exactly two leaves,
+contradicting \cref{clm:gap}). Consequently, every free centered row $R$ that
+does \emph{not} universally hit all of $T$ misses at least one of $u_1, u_2, u_3$
+at our selection; by \eqref{eq:border} on a missed lift ($|Rd + 1/3| \le 1$)
+and freeness ($Rd \ge 0$), we get $Rd = 0$.
+
+\paragraph{Step 3: Shifting the origin to $d/3$.}
+Apply \cref{clm:shift} with $R_0 = P$ to shift the origin to $d/3$. By
+\cref{clm:shift}, the sites, $W_*$, and $\Pi$ are unchanged, and every free
+centered row $R$ not universally hitting all of $T$ (hence having $Rd = 0$)
+remains free with the exact same set of universally hit sites. Moreover, for
+any old lift $u$ at any site, the shifted vector $\widetilde u = u - \frac23 d$
+belongs to the new unit fiber at that site: every retained position vanishes
+on $d$ (keeping its value on $u$), and every new tight position $-R$ (from an
+old centered row with $Rd = 1$) satisfies
+$-R \widetilde u = \frac23 - Ru \ge 0$.
+
+Finally, express $P$ using the dual representation of \cref{sub:projection} at
+the pair $\{1, 2\} \subset T$:
+\[
+  P = \beta X + \sum_{b' \in B_P} b',
+\]
+where $\beta_1 = \beta_2 = 2/3$, $\beta_3 = -1/3$, and $B_P$ is a set of
+positions. Evaluating on $d \in E$ gives $\sum_{b' \in B_P} b' d = Pd = 1$.
+Since $Dd \ge 0$, \emph{exactly one} summand $b_* \in B_P$ has $b_* d = 1$.
+Because $P = 2/3$ on $u_1$ and $u_2$ while $\beta X = 2/3$ there, every
+summand of $B_P$ vanishes on $u_1$ and $u_2$; by Step~1, $b_* d = 1$ forces
+$b_* u_3 = 1$. In the new chart at $d/3$, $-b_*$ is now the unique centered
+row in the same projected cancellation (since $P$ became a tight position $-P$,
+and all other $b' \in B_P$ stay tight positions), so $-b_*$ is a free centered
+row universally hitting $\{1, 2\}$. Yet at $\widetilde u_3 = u_3 - \frac23 d$
+we have $(-b_*)\widetilde u_3 = -(1 - 2/3) = -1/3$, so $-b_*$ does not
+universally hit site $3$. By \cref{lem:triple}(a), $T$ is now unmarked.
+\end{proof}
+
+\clearpage
+\section{Formal verification in Lean}\label{app:lean}
+
+\paragraph{Model of computation.}
+We use the arithmetic model of \cite[Appendix~J]{Companion}.
+The formal statement of \cref{thm:main} fixes a single program and two
+natural numbers $d,e$ before the dimensions and the data are given.
+The program receives $A$, $b$, and the numerators and positive denominators
+of the entries of $c$. It receives neither the rank of $A$ nor the constant
+$R$ of \cref{thm:mass}. If the rank-order minors of $A$ have absolute value
+at most $3$, the program makes no oracle calls. Its arithmetic cost is at
+most $(m+n+2)^d$, and the width of every register is at most
+$(m+n+L+2)^e$, where $L$ is the largest input register width.
+In the same run it reports infeasibility, returns an optimal integer point,
+or returns an integer feasible point and an integral improving recession
+direction. The file \texttt{challenge-trimodular.lean} spells out these
+requirements and checks that they agree by definition with the proposition
+\texttt{Trimodular}.
+
+\paragraph{Formal statements.}
+The Lean~4 project is in \texttt{lean/trimodular/} at
+\url{https://github.com/JonathanBodine/group-optimization}.
+\Cref{tab:lean} lists the proposition corresponding to each theorem,
+proposition, and corollary. The names are relative to the namespace
+\texttt{GroupOptimization.TrimodularIP}, and the files are in
+\texttt{TrimodularChallenges/}. These files state the results independently
+of their proofs. For example, \texttt{TrimodularIP/Main.lean} proves
+\texttt{trimodular} of type \texttt{Trimodular}.
+
+\begin{table}[!ht]
+\centering
+\caption{Lean statements of the theorems, propositions, and corollaries.}\label{tab:lean}
+\smallskip
+\small
+\begin{tabular}{@{}lll@{}}
+\toprule
+Result & Lean proposition & Statement file\\
+\midrule
+Theorem~\ref{thm:main} & \texttt{Trimodular} & \texttt{Main.lean}\\
+Theorem~\ref{thm:rep} & \texttt{RepresentingCongruence} & \texttt{Representative.lean}\\
+Theorem~\ref{thm:mass} & \texttt{ChargedRayWeight} & \texttt{Weight.lean}\\
+Proposition~\ref{prop:unit} & \texttt{ShortUnitReduction} & \texttt{Reduction.lean}\\
+Theorem~\ref{thm:decision} & \texttt{UnitBox.BinarySolver} & \texttt{UnitProgram.lean}\\
+Proposition~\ref{prop:rep-from-split} & \texttt{SignedSupportRepresentative} & \texttt{SignedSupport.lean}\\
+Proposition~\ref{prop:coloring-switch} & \texttt{ColorFormErrors} & \texttt{Recoloring.lean}\\
+Theorem~\ref{thm:integral} & \texttt{IntegralDecompositions} & \texttt{Mass.lean}\\
+Corollary~\ref{lem:thin} & \texttt{NearMinimizingPositions} & \texttt{Thin.lean}\\
+Theorem~\ref{thm:linked} & \texttt{CompleteLinkage} & \texttt{Linkage.lean}\\
+Theorem~\ref{thm:cap} & \texttt{ExclusionOfCompleteLinkage} & \texttt{Linkage.lean}\\
+Corollary~\ref{cor:neighbors} & \texttt{CheapPairNeighborhoods} & \texttt{Marks.lean}\\
+Theorem~\ref{thm:negative} & \texttt{NegativeGains} & \texttt{Gains.lean}\\
+Theorem~\ref{thm:positive} & \texttt{PositiveGains} & \texttt{Gains.lean}\\
+Corollary~\ref{lem:tangent} & \texttt{RoundingPrices} & \texttt{Tangent.lean}\\
+\bottomrule
+\end{tabular}
+\end{table}
+\FloatBarrier
+
+\paragraph{Checking the proofs.}
+The file \texttt{STATEMENTS.md} links each of the 57 numbered results and
+15 lettered claims to its Lean proposition and proof. The Lean comparator
+checked all 72 proofs against the corresponding statements. The only axioms
+used are \texttt{propext}, \texttt{Quot.sound}, and \texttt{Classical.choice}.
+To limit memory use, the full check splits ten private proofs from
+\cite{Companion} into smaller cases without changing the public statements.
+The project README gives instructions for repeating the checks.
+\clearpage

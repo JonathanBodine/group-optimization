@@ -1,0 +1,9 @@
+File	SHA	Name	Label	Verdict	Scope
+TrimodularIP/Linkage/Common.lean	4B7ED2454FCA13DA	GroupOptimization.TrimodularIP.Linkage.pair_family	lem:adjacent	HELPER	Pair of lifts as a Boolean family.
+TrimodularIP/Linkage/Common.lean	4B7ED2454FCA13DA	GroupOptimization.TrimodularIP.Linkage.pair_small	lem:adjacent	HELPER	Pair excludes multisite rays.
+TrimodularIP/Linkage/Common.lean	4B7ED2454FCA13DA	GroupOptimization.TrimodularIP.Linkage.Turn.not_free	lem:adjacent	HELPER	Negative derivative of a free form prevents recession.
+TrimodularIP/Linkage/Common.lean	4B7ED2454FCA13DA	GroupOptimization.TrimodularIP.Linkage.PairPattern.common	lem:adjacent	HELPER	A common hit in the adjacent pattern permits a jump changing only the positive lift.
+TrimodularIP/Linkage/Crossing.lean	5AE924FDBADF97D4	GroupOptimization.TrimodularIP.Linkage.Crossing	lem:cross	HELPER	Pair selection with incident receding turn and the two opposing hit patterns.
+TrimodularIP/Linkage/Crossing.lean	5AE924FDBADF97D4	GroupOptimization.TrimodularIP.Linkage.Turn.exposed	lem:cross	HELPER	Receding turn exposes its ray.
+TrimodularIP/Linkage/Crossing.lean	5AE924FDBADF97D4	GroupOptimization.TrimodularIP.Linkage.Crossing.edge	lem:cross	HELPER	Crossing yields exposed edge and primitive zero-footprint ray.
+TrimodularIP/Linkage/Crossing.lean	5AE924FDBADF97D4	GroupOptimization.TrimodularIP.Linkage.Turn.restrict	lem:cross	HELPER	Receding turn remains incident under support restriction.

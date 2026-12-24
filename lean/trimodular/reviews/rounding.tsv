@@ -1,0 +1,32 @@
+File	SHA	Name	Label	Verdict	Scope
+TrimodularIP/Rounding/Marks.lean	49774C4DF382E81A	GroupOptimization.TrimodularIP.Marked.indices	lem:rainbow	HELPER	Marked support keeps repeated readings separate.
+TrimodularIP/Rounding/Marks.lean	49774C4DF382E81A	GroupOptimization.TrimodularIP.Marked.mem_indices	lem:rainbow	HELPER	Membership means nonzero reading.
+TrimodularIP/Rounding/Marks.lean	49774C4DF382E81A	GroupOptimization.TrimodularIP.Marked.Price	lem:rainbow	HELPER	Ambient linear form nonnegative throughout the cone.
+TrimodularIP/Rounding/Marks.lean	49774C4DF382E81A	GroupOptimization.TrimodularIP.Marked.Price.restrict	lem:rainbow	HELPER	Restriction to a coordinate face preserves prices.
+TrimodularIP/Rounding/Marks.lean	49774C4DF382E81A	GroupOptimization.TrimodularIP.Marked.Price.scale	lem:rainbow	HELPER	Nonnegative scaling preserves prices.
+TrimodularIP/Rounding/Marks.lean	49774C4DF382E81A	GroupOptimization.TrimodularIP.Marked.allowed	lem:rainbow	HELPER	Outside marks are fixed to zero including coincident readings.
+TrimodularIP/Rounding/Marks.lean	49774C4DF382E81A	GroupOptimization.TrimodularIP.Marked.allowed_iff	lem:rainbow	HELPER	The face enforces mark support containment.
+TrimodularIP/Rounding/Marks.lean	49774C4DF382E81A	GroupOptimization.TrimodularIP.Marked.Bounded	lem:rainbow	HELPER	Signed circuit bound on the mark sum.
+TrimodularIP/Rounding/Marks.lean	49774C4DF382E81A	GroupOptimization.TrimodularIP.Marked.Bounded.restrict	lem:rainbow	HELPER	Face restriction preserves the signed circuit bound.
+TrimodularIP/Rounding/Marks.lean	49774C4DF382E81A	GroupOptimization.TrimodularIP.Marked.binary	lem:rainbow	HELPER	Nonnegative circuits have binary readings.
+TrimodularIP/Rounding/Marks.lean	49774C4DF382E81A	GroupOptimization.TrimodularIP.Marked.sum_eq_card	lem:rainbow	HELPER	Total equals marked cardinality including repeated coordinates.
+TrimodularIP/Rounding/Marks.lean	49774C4DF382E81A	GroupOptimization.TrimodularIP.Marked.Bounded.card_le	lem:rainbow	HELPER	Positive circuits see at most three marks.
+TrimodularIP/Rounding/Marks.lean	49774C4DF382E81A	GroupOptimization.TrimodularIP.Marked.circuit_allowed	lem:rainbow	HELPER	Restricted circuits are exactly those supported on allowed indices.
+TrimodularIP/Rounding/Marks.lean	49774C4DF382E81A	GroupOptimization.TrimodularIP.Marked.pairGraph	lem:neighbors	HELPER	Exact pair support with additional predicate on a positive circuit.
+TrimodularIP/Rounding/Marks.lean	49774C4DF382E81A	GroupOptimization.TrimodularIP.Marked.delta	lem:rainbow	HELPER	Strict threshold uses ten to power minus seven.
+TrimodularIP/Rounding/Marks.lean	49774C4DF382E81A	GroupOptimization.TrimodularIP.Marked.Rainbow	lem:rainbow	HELPER	Every cheap positive p-mark circuit sees every color.
+TrimodularIP/Rounding/Marks.lean	49774C4DF382E81A	GroupOptimization.TrimodularIP.Marked.RainbowLemma	lem:rainbow	MATCH	Encodes both moduli with all signed bounds and the positive circuit price floor. This is the proposition only.
+TrimodularIP/Rounding/Bipartite.lean	12CDF88D972C64C1	GroupOptimization.TrimodularIP.Marked.cheapGraph	cor:neighbors	HELPER	Strict pair cutoff of ten to power seventeen.
+TrimodularIP/Rounding/Bipartite.lean	12CDF88D972C64C1	GroupOptimization.TrimodularIP.Marked.price_on_support	cor:neighbors	HELPER	Support containment gives the circuit price bound for integral nonnegative points.
+TrimodularIP/Rounding/Bipartite.lean	12CDF88D972C64C1	GroupOptimization.TrimodularIP.Marked.support_subset	cor:neighbors	HELPER	Support monotonicity under nonnegative domination.
+TrimodularIP/Rounding/Bipartite.lean	12CDF88D972C64C1	GroupOptimization.TrimodularIP.Marked.edge_inside	cor:neighbors	HELPER	Pair witnesses survive coordinate restriction.
+TrimodularIP/Rounding/Bipartite.lean	12CDF88D972C64C1	GroupOptimization.TrimodularIP.Marked.triple_price	cor:neighbors	HELPER	Neighborhood triple floor of ten to power twenty-five assumes four-mark exclusion.
+TrimodularIP/Rounding/Bipartite.lean	12CDF88D972C64C1	GroupOptimization.TrimodularIP.Marked.rainbow_on_subset	cor:neighbors	HELPER	Conditional rainbow statement on a subset of marks.
+TrimodularIP/Rounding/Bipartite.lean	12CDF88D972C64C1	GroupOptimization.TrimodularIP.bipartiteNeighborhoods	cor:neighbors	PARTIAL	All neighborhoods with exact strict threshold and singleton floor, conditional on four-mark exclusion and coloring switch.
+TrimodularIP/Rounding/Selection.lean	6C888CBFC541320B	GroupOptimization.TrimodularIP.LocallyBipartite.comap	lem:color-select	HELPER	Pullback handles coincident designated marks.
+TrimodularIP/Rounding/Selection.lean	6C888CBFC541320B	GroupOptimization.TrimodularIP.Marked.indep_image	lem:color-select	HELPER	Images preserve independence from the pulled-back graph.
+TrimodularIP/Rounding/Selection.lean	6C888CBFC541320B	GroupOptimization.TrimodularIP.Marked.third	lem:color-select	HELPER	One color retains at least one third of entries.
+TrimodularIP/Rounding/Selection.lean	6C888CBFC541320B	GroupOptimization.TrimodularIP.Marked.eta	lem:color-select	HELPER	Required floor of ten to power minus twenty.
+TrimodularIP/Rounding/Selection.lean	6C888CBFC541320B	GroupOptimization.TrimodularIP.Marked.pair_price	lem:color-select	HELPER	Excludes pairs strictly below ten to power minus thirteen.
+TrimodularIP/Rounding/Selection.lean	6C888CBFC541320B	GroupOptimization.TrimodularIP.Marked.expensive_class	lem:color-select	HELPER	Conditional three-coloring forces the required floor on nonempty monochromatic support.
+TrimodularIP/Rounding/Selection.lean	6C888CBFC541320B	GroupOptimization.TrimodularIP.colorClassSelection	lem:color-select	PARTIAL	Exact image of a nonempty selection, uniform constant 1/48 and both cost bounds with repeated entries. Assumes four-mark exclusion and coloring switch.

@@ -1,0 +1,79 @@
+File	SHA	Name	Label	Verdict	Scope
+TrimodularIP/Structural.lean	C7824DDEC23DBF94	GroupOptimization.TrimodularIP.positiveHeightOne	lem:heightone	MATCH	Uniform bound on listed height-one packing under the cheap vertex and tangent hypotheses.
+TrimodularIP/Structural.lean	C7824DDEC23DBF94	GroupOptimization.TrimodularIP.negativeGainBound	thm:negative	MATCH	Absolute gain minus two packing bound with the weak sign condition on the support face.
+TrimodularIP/Structural.lean	C7824DDEC23DBF94	GroupOptimization.TrimodularIP.oneSignReduction	lem:onesign	MATCH	Uniform positive-gain bound implies the full charged packing bound.
+TrimodularIP/Structural.lean	C7824DDEC23DBF94	GroupOptimization.TrimodularIP.positiveGainBound	thm:positive	MATCH	Absolute gain one packing bound on a nonnegative face.
+TrimodularIP/Structural.lean	C7824DDEC23DBF94	GroupOptimization.TrimodularIP.chargedWeight	thm:mass	MATCH	One absolute natural number at least two for every admissible system and all nonnegative ray decompositions.
+TrimodularIP/Structural.lean	C7824DDEC23DBF94	GroupOptimization.TrimodularIP.mathematicalOptimizer	thm:main	PARTIAL	Mathematical trace for every rank and all outcomes. The timed uniform program is separate.
+TrimodularIP/UniformRounding.lean	86A3F602463CD2FF	GroupOptimization.TrimodularIP.integralConstant	thm:integral	HELPER	One absolute witness chosen from integral decompositions.
+TrimodularIP/UniformRounding.lean	86A3F602463CD2FF	GroupOptimization.TrimodularIP.integralBound	thm:integral	MATCH	Specialization at that single constant independent of chart.
+TrimodularIP/UniformRounding.lean	86A3F602463CD2FF	GroupOptimization.TrimodularIP.uniformRealPacking	lem:round	MATCH	Exact 100 over 6 packing bound with relaxed signs and nonnegative b.
+TrimodularIP/UniformRounding.lean	86A3F602463CD2FF	GroupOptimization.TrimodularIP.uniformDyadic	lem:dyadic	MATCH	Uniform bound with the stated extraction premise and both target heights.
+TrimodularIP/Linkage/LargeCover.lean	94599269DBD9388A	GroupOptimization.TrimodularIP.Linkage.LargeCover.impossible	lem:large	HELPER	Large maximal cover contradiction.
+TrimodularIP/Linkage/LargeCover.lean	94599269DBD9388A	GroupOptimization.TrimodularIP.Linkage.large	lem:large	MATCH	All unit covers containing an unlinked pair uniformly bounded above global mass two.
+TrimodularIP/Linkage/TripleClear.lean	19D424A2B794235F	GroupOptimization.TrimodularIP.Linkage.triple_omitted	lem:large	HELPER	Omitted site has unit minimum minus one in the triple-free extension.
+TrimodularIP/Linkage/TripleClear.lean	19D424A2B794235F	GroupOptimization.TrimodularIP.Linkage.triple_clear	lem:large	HELPER	Two free summands force absence of multi-site rays after adjoining one site.
+TrimodularIP/Caps/Complete.lean	3F84EA5AE882FC05	GroupOptimization.TrimodularIP.Caps.existsFive	clm:existcap	MATCH	Five-cap above an explicit mass threshold.
+TrimodularIP/Caps/Complete.lean	3F84EA5AE882FC05	GroupOptimization.TrimodularIP.Caps.chooseMaximum	thm:cap	HELPER	Maximum cap with size between five and seven.
+TrimodularIP/Caps/Complete.lean	3F84EA5AE882FC05	GroupOptimization.TrimodularIP.Caps.maximumBound	thm:cap	HELPER	Global mass at most seven halves given a maximum cap of size at least five.
+TrimodularIP/Caps/Complete.lean	3F84EA5AE882FC05	GroupOptimization.TrimodularIP.Caps.capThreshold	thm:cap	HELPER	Absolute threshold from both cases.
+TrimodularIP/Caps/Complete.lean	3F84EA5AE882FC05	GroupOptimization.TrimodularIP.Caps.completeBound	thm:cap	MATCH	Uniform mass bound under complete linkage.
+TrimodularIP/Caps/Complete.lean	3F84EA5AE882FC05	GroupOptimization.TrimodularIP.Caps.cap	thm:cap	MATCH	No diverging sequence even with variable row types and dimension.
+TrimodularIP/Caps/Integral.lean	E11AF0AF1A5B5831	GroupOptimization.TrimodularIP.Caps.uniformGlobal	thm:integral	HELPER	Uniform mass bound for all global systems from linkage and caps.
+TrimodularIP/Caps/Integral.lean	E11AF0AF1A5B5831	GroupOptimization.TrimodularIP.Caps.integral	thm:integral	MATCH	One absolute bound on all integral decompositions including multiplicities and face exclusion.
+TrimodularIP/Caps/FourLeaves.lean	DEAD86CA74BF2C50	GroupOptimization.TrimodularIP.Caps.fourDichotomy	clm:fourleaves	HELPER	Two distinct marked triples inside a four-site cap force all triples marked.
+TrimodularIP/Caps/FourLeaves.lean	DEAD86CA74BF2C50	GroupOptimization.TrimodularIP.Caps.afterOne	clm:fourleaves	HELPER	One unmarked triple suffices for classification after at most one further shift.
+TrimodularIP/Caps/FourLeaves.lean	DEAD86CA74BF2C50	GroupOptimization.TrimodularIP.Caps.fourLeaves	clm:fourleaves	PARTIAL	Graph dichotomy and cap in the empty case. Ordinary witness assertion separate in Ordinary.miss.
+TrimodularIP/Caps/Fewer.lean	BF57CA9A0184EB6D	GroupOptimization.TrimodularIP.Caps.marks	clm:fourleaves	HELPER	Marked subfamilies.
+TrimodularIP/Caps/Fewer.lean	BF57CA9A0184EB6D	GroupOptimization.TrimodularIP.Caps.memMarks	clm:fourleaves	HELPER	Membership formula.
+TrimodularIP/Caps/Fewer.lean	BF57CA9A0184EB6D	GroupOptimization.TrimodularIP.Caps.counted	clm:fourleaves	HELPER	Shift preserves size.
+TrimodularIP/Caps/Fewer.lean	BF57CA9A0184EB6D	GroupOptimization.TrimodularIP.Caps.Removed.noNew	clm:fourleaves	HELPER	No new marks on a cap after removal.
+TrimodularIP/Caps/Fewer.lean	BF57CA9A0184EB6D	GroupOptimization.TrimodularIP.Caps.Removed.fewer	clm:fourleaves	HELPER	Strict decrease of mark count.
+TrimodularIP/Caps/Fewer.lean	BF57CA9A0184EB6D	GroupOptimization.TrimodularIP.Caps.Removed.leaves	clm:fourleaves	HELPER	Persistence of private spokes.
+TrimodularIP/Caps/FirstTie.lean	F5C13358507A1971	GroupOptimization.TrimodularIP.Caps.separateCost	clm:remove	HELPER	Cost separation on a finite set.
+TrimodularIP/Caps/FirstTie.lean	F5C13358507A1971	GroupOptimization.TrimodularIP.Caps.candidates	clm:remove	HELPER	Normalized improving moves.
+TrimodularIP/Caps/FirstTie.lean	F5C13358507A1971	GroupOptimization.TrimodularIP.Caps.tidy	clm:remove	HELPER	Strict selection and injection on normalized moves.
+TrimodularIP/Caps/FirstTie.lean	F5C13358507A1971	GroupOptimization.TrimodularIP.Caps.firstTie	clm:remove	HELPER	First tie changes just one lift index.
+TrimodularIP/Caps/NewPair.lean	52F948C61A11333B	GroupOptimization.TrimodularIP.Caps.markedThrough	clm:remove	HELPER	Propagation of a pair witness on a marked triple.
+TrimodularIP/Caps/NewPair.lean	52F948C61A11333B	GroupOptimization.TrimodularIP.Caps.dominantPair	clm:remove	HELPER	Dominance gives a pair witness.
+TrimodularIP/Caps/NewPair.lean	52F948C61A11333B	GroupOptimization.TrimodularIP.Caps.RemovalRay.newPair	clm:remove	HELPER	Shifted witness misses a member of the triple.
+TrimodularIP/Caps/NewPair.lean	52F948C61A11333B	GroupOptimization.TrimodularIP.Caps.RemovalRay.unmark	clm:remove	HELPER	Triple becomes unmarked at the shifted vertex.
+TrimodularIP/Caps/Persist.lean	A0AAEDC77F4937B6	GroupOptimization.TrimodularIP.Caps.noSplitAt	clm:remove	HELPER	No split at a generic selection.
+TrimodularIP/Caps/Persist.lean	A0AAEDC77F4937B6	GroupOptimization.TrimodularIP.Caps.Retained	clm:remove	HELPER	Trace preservation conditions.
+TrimodularIP/Caps/Persist.lean	A0AAEDC77F4937B6	GroupOptimization.TrimodularIP.Caps.Retained.privateAt	clm:remove	HELPER	Retained conditions imply private traces.
+TrimodularIP/Caps/Persist.lean	A0AAEDC77F4937B6	GroupOptimization.TrimodularIP.Caps.twoFixed	clm:remove	HELPER	Two unchanged indices in a triple.
+TrimodularIP/Caps/Persist.lean	A0AAEDC77F4937B6	GroupOptimization.TrimodularIP.Caps.Retained.step	clm:remove	HELPER	Retention through a one-index change.
+TrimodularIP/Caps/Persist.lean	A0AAEDC77F4937B6	GroupOptimization.TrimodularIP.Caps.PrivateAt.retained	clm:remove	HELPER	Transfer of retained properties across generic selections.
+TrimodularIP/Caps/RemovalRay.lean	32D4CADDB03DF245	GroupOptimization.TrimodularIP.Caps.PrivateAt.universal	clm:remove	HELPER	Triple hits at one private selection are universal.
+TrimodularIP/Caps/RemovalRay.lean	32D4CADDB03DF245	GroupOptimization.TrimodularIP.Caps.RemovalRay	clm:remove	HELPER	Requirements on a removing recession ray.
+TrimodularIP/Caps/RemovalRay.lean	32D4CADDB03DF245	GroupOptimization.TrimodularIP.Caps.PrivateAt.ray	clm:remove	HELPER	Existence of such a ray for a private selection.
+TrimodularIP/Caps/Remove.lean	1155D73B87CE16CA	GroupOptimization.TrimodularIP.Caps.Removed	clm:remove	HELPER	Full removal requirements including site bijection via SitesMap.
+TrimodularIP/Caps/Remove.lean	1155D73B87CE16CA	GroupOptimization.TrimodularIP.Caps.Removable	clm:remove	HELPER	Existence of new chart and removal.
+TrimodularIP/Caps/Remove.lean	1155D73B87CE16CA	GroupOptimization.TrimodularIP.Caps.tripleWitness	clm:remove	HELPER	Single witness for a marked triple under completeness.
+TrimodularIP/Caps/Remove.lean	1155D73B87CE16CA	GroupOptimization.TrimodularIP.Caps.removeAt	clm:remove	MATCH	Removal with all preservation clauses given the stated trace selection.
+TrimodularIP/Caps/Remove.lean	1155D73B87CE16CA	GroupOptimization.TrimodularIP.Caps.remove	clm:remove	MATCH	Removal even starting from private leaves alone.
+TrimodularIP/Caps/Spread.lean	E18920E8CD9DBF2E	GroupOptimization.TrimodularIP.Caps.Leaves.restrict	clm:fourleaves	HELPER	Restrict a private leaf set.
+TrimodularIP/Caps/Spread.lean	E18920E8CD9DBF2E	GroupOptimization.TrimodularIP.Caps.Leaves.cap	clm:fourleaves	HELPER	Private leaves give a cap.
+TrimodularIP/Caps/Spread.lean	E18920E8CD9DBF2E	GroupOptimization.TrimodularIP.Caps.Cap.forced	clm:fourleaves	HELPER	Common universal witness forces marking inside cap.
+TrimodularIP/Caps/Spread.lean	E18920E8CD9DBF2E	GroupOptimization.TrimodularIP.Caps.Cap.offPair	clm:fourleaves	HELPER	Off-pair exclusion.
+TrimodularIP/Caps/Spread.lean	E18920E8CD9DBF2E	GroupOptimization.TrimodularIP.Caps.Cap.spokes	clm:fourleaves	HELPER	Obtain spokes to a marked triple in large cap.
+TrimodularIP/Caps/Spread.lean	E18920E8CD9DBF2E	GroupOptimization.TrimodularIP.Caps.Cap.survivor	clm:fourleaves	HELPER	Surviving witness for an unmarked triple.
+TrimodularIP/Caps/Summand.lean	ED4B8FB29355A213	GroupOptimization.TrimodularIP.Caps.pairExpansion	clm:remove	HELPER	Nonnegative integral position expansion of pair slack.
+TrimodularIP/Caps/Summand.lean	ED4B8FB29355A213	GroupOptimization.TrimodularIP.Caps.activeSummand	clm:remove	HELPER	Summand active on the ray.
+TrimodularIP/Caps/Summand.lean	ED4B8FB29355A213	GroupOptimization.TrimodularIP.Caps.RemovalRay.summand	clm:remove	HELPER	Active position with pair inequality.
+TrimodularIP/Caps/Transfer.lean	FC796FE1A7E2FBFF	GroupOptimization.TrimodularIP.Caps.preimageSite	clm:fourleaves	HELPER	Inverse image of shifted site.
+TrimodularIP/Caps/Transfer.lean	FC796FE1A7E2FBFF	GroupOptimization.TrimodularIP.Caps.sameSubset	clm:fourleaves	HELPER	Transfer of inclusion.
+TrimodularIP/Caps/Transfer.lean	FC796FE1A7E2FBFF	GroupOptimization.TrimodularIP.Caps.sameTargets	clm:fourleaves	HELPER	Uniqueness of image.
+TrimodularIP/Caps/Transfer.lean	FC796FE1A7E2FBFF	GroupOptimization.TrimodularIP.Caps.allSites	clm:fourleaves	HELPER	Full-set correspondence.
+TrimodularIP/Caps/Transfer.lean	FC796FE1A7E2FBFF	GroupOptimization.TrimodularIP.Caps.samePair	clm:fourleaves	HELPER	Pair hits preserved.
+TrimodularIP/Caps/Transfer.lean	FC796FE1A7E2FBFF	GroupOptimization.TrimodularIP.Caps.sameTriple	clm:fourleaves	HELPER	Triple hits preserved.
+TrimodularIP/Caps/Transfer.lean	FC796FE1A7E2FBFF	GroupOptimization.TrimodularIP.Caps.neSites	clm:fourleaves	HELPER	Distinct sites remain distinct.
+TrimodularIP/Caps/Transfer.lean	FC796FE1A7E2FBFF	GroupOptimization.TrimodularIP.Caps.Complete.transfer	clm:fourleaves	HELPER	Complete linkage preserved.
+TrimodularIP/Caps/Transfer.lean	FC796FE1A7E2FBFF	GroupOptimization.TrimodularIP.Caps.Cap.transfer	clm:fourleaves	HELPER	Cap condition preserved.
+TrimodularIP/Caps/Transfer.lean	FC796FE1A7E2FBFF	GroupOptimization.TrimodularIP.Caps.returnLeaves	clm:fourleaves	HELPER	Return the dichotomy to original system.
+TrimodularIP/Caps/Translated.lean	B09E07B746A33B85	GroupOptimization.TrimodularIP.Caps.throughLower	clm:remove	HELPER	Free-row hit as unit lower bound.
+TrimodularIP/Caps/Translated.lean	B09E07B746A33B85	GroupOptimization.TrimodularIP.Caps.RemovalRay.keep	clm:remove	HELPER	Preserve a free row and precisely its universal hit set.
+TrimodularIP/Caps/Translated.lean	B09E07B746A33B85	GroupOptimization.TrimodularIP.Caps.RemovalRay.translatedPositive	clm:remove	HELPER	Translated lift is nonnegative.
+TrimodularIP/Caps/Translated.lean	B09E07B746A33B85	GroupOptimization.TrimodularIP.Caps.RemovalRay.translatedFiber	clm:remove	HELPER	Translated lift belongs to corresponding fiber.
+TrimodularIP/Caps/Walk.lean	8D693D3B740C38E1	GroupOptimization.TrimodularIP.Caps.walkMin	clm:remove	HELPER	Obtain minimizing lifts while maintaining inductive property.
+TrimodularIP/Caps/Walk.lean	8D693D3B740C38E1	GroupOptimization.TrimodularIP.Caps.walk	clm:remove	HELPER	Transfer property to arbitrary generic selection.

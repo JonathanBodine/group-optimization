@@ -1,0 +1,2 @@
+File	SHA	Name	Label	Verdict	Scope
+TrimodularIP/Timing/ZeroOutput.lean	D2747B7B2B25E5F5	GroupOptimization.TrimodularIP.Label.zeroOutput	eq:tu-label	HELPER	Given programs for the dimension index and rational zero, a common tabulation body constructs the encoded optimal zero vector with the correct two answer bits, including length zero. The proof charges time and width in the original environment. Optimality for empty costs and zero target is verified separately.

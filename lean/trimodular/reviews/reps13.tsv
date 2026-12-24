@@ -1,0 +1,13 @@
+File	SHA	Name	Label	Verdict	Scope
+TrimodularIP/Caps/Failure.lean	0A418B5822D86AA6	GroupOptimization.TrimodularIP.Caps.enumerate	clm:existcap	HELPER	Choose any requested number of distinct members.
+TrimodularIP/Caps/Failure.lean	0A418B5822D86AA6	GroupOptimization.TrimodularIP.Caps.failure	clm:existcap	HELPER	A minimal failure produces the deletion incidence pattern.
+TrimodularIP/Caps/Failure.lean	0A418B5822D86AA6	GroupOptimization.TrimodularIP.Caps.fourDeletions	clm:existcap	HELPER	Four distinct deletion rows excluded.
+TrimodularIP/Caps/Failure.lean	0A418B5822D86AA6	GroupOptimization.TrimodularIP.Caps.oneRow	clm:existcap	HELPER	Simultaneous universal hit follows from all restrictions of size at most three.
+TrimodularIP/Caps/Failure.lean	0A418B5822D86AA6	GroupOptimization.TrimodularIP.Caps.oneThrough	clm:existcap	HELPER	Shared-site universal hit from pair restrictions with outside witness.
+TrimodularIP/Linkage/PairPattern.lean	ECE8CCBFA12E3F2F	GroupOptimization.TrimodularIP.Linkage.Best.value	lem:adjacent	HELPER	Read a prescribed minimum at a best lift.
+TrimodularIP/Linkage/PairPattern.lean	ECE8CCBFA12E3F2F	GroupOptimization.TrimodularIP.Linkage.Obstruction.min	lem:adjacent	HELPER	A positive obstruction has minimum exactly one.
+TrimodularIP/Linkage/PairPattern.lean	ECE8CCBFA12E3F2F	GroupOptimization.TrimodularIP.Linkage.secondary	lem:adjacent	HELPER	Secondary minimization among best lifts.
+TrimodularIP/Linkage/PairPattern.lean	ECE8CCBFA12E3F2F	GroupOptimization.TrimodularIP.Linkage.PairPattern	lem:adjacent	HELPER	Pair and associated flat neighboring pattern.
+TrimodularIP/Linkage/PairPattern.lean	ECE8CCBFA12E3F2F	GroupOptimization.TrimodularIP.Linkage.ordered_free	lem:adjacent	HELPER	Order the free hits on a positive lift.
+TrimodularIP/Linkage/PairPattern.lean	ECE8CCBFA12E3F2F	GroupOptimization.TrimodularIP.Linkage.pair_pattern	lem:adjacent	HELPER	Existence of a pair with flat pattern and secondary minimum for free summands.
+TrimodularIP/Linkage/PairPattern.lean	ECE8CCBFA12E3F2F	GroupOptimization.TrimodularIP.Linkage.two	lem:adjacent	HELPER	Two-element family indexed by Bool.

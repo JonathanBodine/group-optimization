@@ -1,0 +1,127 @@
+File	SHA	Name	Label	Verdict	Scope
+TrimodularIP/Caps/AtMost.lean	54F59EF478B66D38	GroupOptimization.TrimodularIP.Caps.Leaves	clm:existcap	HELPER	Distinct private leaves of spokes.
+TrimodularIP/Caps/AtMost.lean	54F59EF478B66D38	GroupOptimization.TrimodularIP.Caps.FullStar	clm:existcap	HELPER	Full star through a given center.
+TrimodularIP/Caps/AtMost.lean	54F59EF478B66D38	GroupOptimization.TrimodularIP.Caps.FourLeaves	clm:existcap	HELPER	Dichotomy needed from four leaves.
+TrimodularIP/Caps/AtMost.lean	54F59EF478B66D38	GroupOptimization.TrimodularIP.Caps.HasFive	clm:existcap	HELPER	Five-site cap predicate.
+TrimodularIP/Caps/AtMost.lean	54F59EF478B66D38	GroupOptimization.TrimodularIP.Caps.CoverAt.leaves	clm:existcap	HELPER	Private sites give four leaves.
+TrimodularIP/Caps/AtMost.lean	54F59EF478B66D38	GroupOptimization.TrimodularIP.Caps.CoverAt.atMostThree	clm:existcap	HELPER	Minimum cover through a site uses at most three rows under the dichotomy and no five-cap.
+TrimodularIP/Caps/AtMost.lean	54F59EF478B66D38	GroupOptimization.TrimodularIP.Caps.toThree	clm:existcap	HELPER	Complete a short cover with repeated rows.
+TrimodularIP/Caps/AtMost.lean	54F59EF478B66D38	GroupOptimization.TrimodularIP.Caps.throughThree	clm:existcap	HELPER	Three covers through every site conditional on the dichotomy and no five-cap.
+TrimodularIP/Caps/Centers.lean	D3EB18E0756A6D80	GroupOptimization.TrimodularIP.Caps.Overlap	clm:existcap	HELPER	Bound on sites with multiple hits by three rows.
+TrimodularIP/Caps/Centers.lean	D3EB18E0756A6D80	GroupOptimization.TrimodularIP.Caps.CenterCover	clm:existcap	HELPER	Three covering rows through one site.
+TrimodularIP/Caps/Centers.lean	D3EB18E0756A6D80	GroupOptimization.TrimodularIP.Caps.Centers	clm:existcap	HELPER	Ordered family with fixed forward and backward label.
+TrimodularIP/Caps/Centers.lean	D3EB18E0756A6D80	GroupOptimization.TrimodularIP.Caps.Centers.inside	clm:existcap	HELPER	Chosen centers are sites.
+TrimodularIP/Caps/Centers.lean	D3EB18E0756A6D80	GroupOptimization.TrimodularIP.Caps.largeHit	clm:existcap	HELPER	Complete linkage supplies a large hit set.
+TrimodularIP/Caps/Centers.lean	D3EB18E0756A6D80	GroupOptimization.TrimodularIP.Caps.centerSize	clm:existcap	HELPER	Threshold for selecting centers.
+TrimodularIP/Caps/Centers.lean	D3EB18E0756A6D80	GroupOptimization.TrimodularIP.Caps.centers	clm:existcap	HELPER	Uniform ordered pattern on sufficiently many centers.
+TrimodularIP/Caps/ClassCover.lean	0ED3F3AE17731513	GroupOptimization.TrimodularIP.Caps.groupSites	thm:cap	HELPER	Class for one label.
+TrimodularIP/Caps/ClassCover.lean	0ED3F3AE17731513	GroupOptimization.TrimodularIP.Caps.groupMem	thm:cap	HELPER	Class membership equivalence.
+TrimodularIP/Caps/ClassCover.lean	0ED3F3AE17731513	GroupOptimization.TrimodularIP.Caps.subSingle	thm:cap	HELPER	Restriction of a single row.
+TrimodularIP/Caps/ClassCover.lean	0ED3F3AE17731513	GroupOptimization.TrimodularIP.Caps.Core.throughHit	thm:cap	HELPER	A pair row through a third site witnesses a triple.
+TrimodularIP/Caps/ClassCover.lean	0ED3F3AE17731513	GroupOptimization.TrimodularIP.Caps.Core.classAnd	thm:cap	HELPER	Single row through a class and an additional core site.
+TrimodularIP/Caps/ClassCover.lean	0ED3F3AE17731513	GroupOptimization.TrimodularIP.Caps.Core.classUnion	thm:cap	HELPER	One free witness for any two distinct classes.
+TrimodularIP/Caps/Core.lean	50F100530326648C	GroupOptimization.TrimodularIP.Caps.Core	thm:cap	HELPER	Maximum ordinary cap of size at least five.
+TrimodularIP/Caps/Core.lean	50F100530326648C	GroupOptimization.TrimodularIP.Caps.NoSingle	thm:cap	HELPER	No induced single-edge triple.
+TrimodularIP/Caps/Core.lean	50F100530326648C	GroupOptimization.TrimodularIP.Caps.Core.nonempty	thm:cap	HELPER	Outside site has a nonempty graph by maximality.
+TrimodularIP/Caps/Core.lean	50F100530326648C	GroupOptimization.TrimodularIP.Caps.Core.noSingle	thm:cap	HELPER	No single-edge triple in this graph.
+TrimodularIP/Caps/Core.lean	50F100530326648C	GroupOptimization.TrimodularIP.Caps.Core.noIsolate	thm:cap	HELPER	Every vertex meets an edge.
+TrimodularIP/Caps/Core.lean	50F100530326648C	GroupOptimization.TrimodularIP.Caps.Core.addFree	thm:cap	HELPER	Adjoining one site preserves triple freeness.
+TrimodularIP/Caps/Cover.lean	31181347C1CB6A84	GroupOptimization.TrimodularIP.Caps.CoverAt	clm:existcap	HELPER	Centered row cover through one site.
+TrimodularIP/Caps/Cover.lean	31181347C1CB6A84	GroupOptimization.TrimodularIP.Caps.Only	clm:existcap	HELPER	Private site for a row.
+TrimodularIP/Caps/Cover.lean	31181347C1CB6A84	GroupOptimization.TrimodularIP.Caps.Only.ne	clm:existcap	HELPER	Distinct rows have distinct private sites.
+TrimodularIP/Caps/Cover.lean	31181347C1CB6A84	GroupOptimization.TrimodularIP.Caps.coverExists	clm:existcap	HELPER	Cover exists from completeness.
+TrimodularIP/Caps/Cover.lean	31181347C1CB6A84	GroupOptimization.TrimodularIP.Caps.CoverAt.badPair	clm:existcap	HELPER	Each pair in a minimum cover of at least three has private leaves with no common triple hit through the center.
+TrimodularIP/Caps/Crossing.lean	490580BB7BFAE9E9	GroupOptimization.TrimodularIP.Caps.turnEndpoint	clm:fourleaves	HELPER	Bounded turn endpoint is a lift.
+TrimodularIP/Caps/Crossing.lean	490580BB7BFAE9E9	GroupOptimization.TrimodularIP.Caps.crossing	clm:fourleaves	HELPER	Adjacent lifts across a nonconstant predicate.
+TrimodularIP/Caps/Double.lean	56CA857C076AF1DB	GroupOptimization.TrimodularIP.Caps.ForcedPairs	thm:cap	HELPER	Edges force all corresponding pair witnesses.
+TrimodularIP/Caps/Double.lean	56CA857C076AF1DB	GroupOptimization.TrimodularIP.Caps.Core.doubleLift	thm:cap	HELPER	Outside the star case every lift has a double star with fixed edge readings.
+TrimodularIP/Caps/Double.lean	56CA857C076AF1DB	GroupOptimization.TrimodularIP.Caps.Core.shape	thm:cap	HELPER	Full star or forced double star at an outside site.
+TrimodularIP/Caps/Endpoint.lean	DC7D4835E2C15DC8	GroupOptimization.TrimodularIP.Caps.exposeJoint	clm:fourleaves	HELPER	Joint columns and a selected family exposed at an incident direction with constant minimizing price.
+TrimodularIP/Caps/Equal.lean	0C89FB79E52E12C7	GroupOptimization.TrimodularIP.Caps.hitSpokesImpossible	clm:existcap	HELPER	Three simultaneously hit private leaves impossible.
+TrimodularIP/Caps/Equal.lean	0C89FB79E52E12C7	GroupOptimization.TrimodularIP.Caps.Centers.mainRow	clm:existcap	HELPER	Main row through every center in equal case.
+TrimodularIP/Caps/Equal.lean	0C89FB79E52E12C7	GroupOptimization.TrimodularIP.Caps.Centers.spare	clm:existcap	HELPER	Spare spoke from failure of a main row.
+TrimodularIP/Caps/Equal.lean	0C89FB79E52E12C7	GroupOptimization.TrimodularIP.Caps.Centers.exceptional	clm:existcap	HELPER	At most one further exceptional index.
+TrimodularIP/Caps/Equal.lean	0C89FB79E52E12C7	GroupOptimization.TrimodularIP.Caps.Centers.equalImpossible	clm:existcap	HELPER	Equal case impossible with at least ten centers and no two-row cover.
+TrimodularIP/Caps/Five.lean	A726A8F52F218775	GroupOptimization.TrimodularIP.Caps.globalOverlap	clm:existcap	HELPER	Overlap bound under global hypotheses.
+TrimodularIP/Caps/Five.lean	A726A8F52F218775	GroupOptimization.TrimodularIP.Caps.fiveThreshold	clm:existcap	HELPER	Explicit size threshold.
+TrimodularIP/Caps/Five.lean	A726A8F52F218775	GroupOptimization.TrimodularIP.Caps.fiveOfOverlap	clm:existcap	HELPER	Five-cap from overlap and four-leaf dichotomy.
+TrimodularIP/Caps/Five.lean	A726A8F52F218775	GroupOptimization.TrimodularIP.Caps.massLeCard	clm:existcap	HELPER	Mass at most site cardinality.
+TrimodularIP/Caps/Five.lean	A726A8F52F218775	GroupOptimization.TrimodularIP.Caps.fiveOfFourLeaves	clm:existcap	PARTIAL	Uniform large-mass five-cap conditional on four-leaf dichotomy.
+TrimodularIP/Caps/Graph.lean	986A30CCDF2DE49E	GroupOptimization.TrimodularIP.Caps.PairRow	clm:fourleaves	HELPER	Free centered witness for two sites.
+TrimodularIP/Caps/Graph.lean	986A30CCDF2DE49E	GroupOptimization.TrimodularIP.Caps.PairRow.flip	clm:fourleaves	HELPER	Swap the sites of a witness.
+TrimodularIP/Caps/Graph.lean	986A30CCDF2DE49E	GroupOptimization.TrimodularIP.Caps.pairRow	clm:fourleaves	HELPER	Hit pair has a witness.
+TrimodularIP/Caps/Graph.lean	986A30CCDF2DE49E	GroupOptimization.TrimodularIP.Caps.graph	clm:fourleaves	HELPER	Lift-dependent edge predicate.
+TrimodularIP/Caps/Graph.lean	986A30CCDF2DE49E	GroupOptimization.TrimodularIP.Caps.graph_symm	clm:fourleaves	HELPER	Symmetry of lift edges.
+TrimodularIP/Caps/Graph.lean	986A30CCDF2DE49E	GroupOptimization.TrimodularIP.Caps.ExactTrace	clm:fourleaves	HELPER	Exact pair readings on indexed columns with an extra lift.
+TrimodularIP/Caps/Graph.lean	986A30CCDF2DE49E	GroupOptimization.TrimodularIP.Caps.omitPair	clm:fourleaves	HELPER	Delete one undirected edge.
+TrimodularIP/Caps/Graph.lean	986A30CCDF2DE49E	GroupOptimization.TrimodularIP.Caps.ExactTrace.choose	clm:fourleaves	HELPER	Realize pair traces by choosing witnesses with prescribed extra readings.
+TrimodularIP/Caps/Graph.lean	986A30CCDF2DE49E	GroupOptimization.TrimodularIP.Caps.ExactTrace.full	clm:fourleaves	HELPER	Full lift graph gives pair traces.
+TrimodularIP/Caps/Graph.lean	986A30CCDF2DE49E	GroupOptimization.TrimodularIP.Caps.ExactTrace.omit	clm:fourleaves	HELPER	Delete an edge with an alternative missing witness.
+TrimodularIP/Caps/LeafGraph.lean	0406B51E6D5BB163	GroupOptimization.TrimodularIP.Caps.leafGraph	clm:fourleaves	HELPER	Lift graph on private leaves.
+TrimodularIP/Caps/LeafGraph.lean	0406B51E6D5BB163	GroupOptimization.TrimodularIP.Caps.hitGraph	clm:fourleaves	HELPER	Common triple-hit graph.
+TrimodularIP/Caps/LeafGraph.lean	0406B51E6D5BB163	GroupOptimization.TrimodularIP.Caps.hitGraph.symm	clm:fourleaves	HELPER	Symmetry for triple hits.
+TrimodularIP/Caps/LeafGraph.lean	0406B51E6D5BB163	GroupOptimization.TrimodularIP.Caps.hitGraph.sub	clm:fourleaves	HELPER	A triple edge persists at every center lift.
+TrimodularIP/Caps/LeafGraph.lean	0406B51E6D5BB163	GroupOptimization.TrimodularIP.Caps.StarLaw	clm:fourleaves	HELPER	Classification and forced readings at all lifts.
+TrimodularIP/Caps/LeafGraph.lean	0406B51E6D5BB163	GroupOptimization.TrimodularIP.Caps.Leaves.law	clm:fourleaves	HELPER	Obtain the star law for triple-free leaves.
+TrimodularIP/Caps/LeafGraph.lean	0406B51E6D5BB163	GroupOptimization.TrimodularIP.Caps.minimizeThrough	clm:fourleaves	HELPER	Simultaneously expose failure of hits for rows through one site.
+TrimodularIP/Caps/LeafGraph.lean	0406B51E6D5BB163	GroupOptimization.TrimodularIP.Caps.Leaves.atLeaf	clm:fourleaves	HELPER	Exact agreement on one leaf neighborhood.
+TrimodularIP/Caps/LeafGraph.lean	0406B51E6D5BB163	GroupOptimization.TrimodularIP.Caps.star_neighbor	clm:fourleaves	HELPER	A nontrivial star has no isolates.
+TrimodularIP/Caps/LeafGraph.lean	0406B51E6D5BB163	GroupOptimization.TrimodularIP.Caps.subStar	clm:fourleaves	HELPER	No-isolate symmetric subgraph of a star equals that star.
+TrimodularIP/Caps/LeafGraph.lean	0406B51E6D5BB163	GroupOptimization.TrimodularIP.Caps.Leaves.emptyLift	clm:fourleaves	HELPER	Empty triple graph yields an empty lift graph.
+TrimodularIP/Caps/LeafGraph.lean	0406B51E6D5BB163	GroupOptimization.TrimodularIP.Caps.Leaves.classify	clm:fourleaves	HELPER	Classification from the star law.
+TrimodularIP/Caps/LeafGraph.lean	0406B51E6D5BB163	GroupOptimization.TrimodularIP.Caps.Leaves.capOfEmpty	clm:fourleaves	HELPER	Empty triple graph gives a cap.
+TrimodularIP/Caps/LeafGraph.lean	0406B51E6D5BB163	GroupOptimization.TrimodularIP.Caps.Leaves.unmarked	clm:fourleaves	PARTIAL	First assertions for triple-free leaves only.
+TrimodularIP/Caps/Leaves.lean	C357233B1FB3238A	GroupOptimization.TrimodularIP.Caps.leafRows	clm:fourleaves	HELPER	Family of spoke rows.
+TrimodularIP/Caps/Leaves.lean	C357233B1FB3238A	GroupOptimization.TrimodularIP.Caps.leafIndex	clm:fourleaves	HELPER	Center and leaf indexing.
+TrimodularIP/Caps/Leaves.lean	C357233B1FB3238A	GroupOptimization.TrimodularIP.Caps.leafImage	clm:fourleaves	HELPER	Image of the indexing.
+TrimodularIP/Caps/Leaves.lean	C357233B1FB3238A	GroupOptimization.TrimodularIP.Caps.Leaves.distinct	clm:fourleaves	HELPER	Indexing is injective.
+TrimodularIP/Caps/Leaves.lean	C357233B1FB3238A	GroupOptimization.TrimodularIP.Caps.Leaves.through	clm:fourleaves	HELPER	All chosen rows pass through the center.
+TrimodularIP/Caps/Leaves.lean	C357233B1FB3238A	GroupOptimization.TrimodularIP.Caps.Leaves.intersecting	clm:fourleaves	HELPER	Intersecting family of spokes.
+TrimodularIP/Caps/Leaves.lean	C357233B1FB3238A	GroupOptimization.TrimodularIP.Caps.Leaves.joint	clm:fourleaves	HELPER	Joint family with prescribed center and selected leaf lifts.
+TrimodularIP/Caps/Leaves.lean	C357233B1FB3238A	GroupOptimization.TrimodularIP.Caps.Leaves.traces	clm:fourleaves	HELPER	Spoke traces on selected leaves.
+TrimodularIP/Caps/Leaves.lean	C357233B1FB3238A	GroupOptimization.TrimodularIP.Caps.Leaves.exclude	clm:fourleaves	HELPER	No row hits three selected leaves.
+TrimodularIP/Caps/Leaves.lean	C357233B1FB3238A	GroupOptimization.TrimodularIP.Caps.Leaves.exactPairs	clm:fourleaves	HELPER	Exact pair trace readings for joint selected leaves.
+TrimodularIP/Caps/Loss.lean	F93550CF67ED5D8B	GroupOptimization.TrimodularIP.Caps.missingValue	clm:fourleaves	HELPER	Reading of each missing pair.
+TrimodularIP/Caps/Loss.lean	F93550CF67ED5D8B	GroupOptimization.TrimodularIP.Caps.Leaves.edge	clm:fourleaves	HELPER	Pair trace family along a bounded center turn.
+TrimodularIP/Caps/Loss.lean	F93550CF67ED5D8B	GroupOptimization.TrimodularIP.Caps.Leaves.starLoss	clm:fourleaves	HELPER	A star cannot vanish across one turn.
+TrimodularIP/Caps/Loss.lean	F93550CF67ED5D8B	GroupOptimization.TrimodularIP.Caps.Leaves.alwaysEmpty	clm:fourleaves	HELPER	No lift edges when the triple graph is empty for triple-free leaves.
+TrimodularIP/Caps/Mandatory.lean	8F6CD41E85EF6364	GroupOptimization.TrimodularIP.Caps.otherPair	clm:fourleaves	HELPER	Two auxiliary vertices away from designated endpoints.
+TrimodularIP/Caps/Mandatory.lean	8F6CD41E85EF6364	GroupOptimization.TrimodularIP.Caps.DoubleStar.omitNoIsolate	clm:fourleaves	HELPER	Double star stays free of isolates after deleting an edge.
+TrimodularIP/Caps/Mandatory.lean	8F6CD41E85EF6364	GroupOptimization.TrimodularIP.Caps.edgeObstruction	clm:fourleaves	HELPER	Missing hub edge violates trace restrictions.
+TrimodularIP/Caps/Mandatory.lean	8F6CD41E85EF6364	GroupOptimization.TrimodularIP.Caps.starObstruction	clm:fourleaves	HELPER	Star edge cannot be deleted with spokes.
+TrimodularIP/Caps/Mandatory.lean	8F6CD41E85EF6364	GroupOptimization.TrimodularIP.Caps.DoubleStar.flip	clm:fourleaves	HELPER	Exchange double star centers.
+TrimodularIP/Caps/Mandatory.lean	8F6CD41E85EF6364	GroupOptimization.TrimodularIP.Caps.doubleObstruction	clm:fourleaves	HELPER	Double star edge cannot be deleted.
+TrimodularIP/Caps/Mandatory.lean	8F6CD41E85EF6364	GroupOptimization.TrimodularIP.Caps.ExactTrace.starForced	clm:fourleaves	HELPER	Every witness realizes each edge of a star with spokes.
+TrimodularIP/Caps/Mandatory.lean	8F6CD41E85EF6364	GroupOptimization.TrimodularIP.Caps.ExactTrace.doubleForced	clm:fourleaves	HELPER	Every witness realizes each edge of a double star.
+TrimodularIP/Caps/Marking.lean	6B636B77B91A7497	GroupOptimization.TrimodularIP.Caps.LabelAt	thm:cap	HELPER	One or two labels determining triple hits with core pairs.
+TrimodularIP/Caps/Marking.lean	6B636B77B91A7497	GroupOptimization.TrimodularIP.Caps.Tag.labelAt	thm:cap	HELPER	Tagged site has singleton label.
+TrimodularIP/Caps/Marking.lean	6B636B77B91A7497	GroupOptimization.TrimodularIP.Caps.Core.atSite	thm:cap	HELPER	Assign labels for every site.
+TrimodularIP/Caps/Marking.lean	6B636B77B91A7497	GroupOptimization.TrimodularIP.Caps.Core.pairLabels	thm:cap	HELPER	Simultaneous labels for a maximum ordinary cap.
+TrimodularIP/Caps/Marking.lean	6B636B77B91A7497	GroupOptimization.TrimodularIP.Caps.Core.bound	thm:cap	HELPER	Explicit mass bound conditional on a maximum ordinary cap.
+TrimodularIP/Caps/Mixed.lean	2BEFD35C4ADA5142	GroupOptimization.TrimodularIP.Caps.Centers.firstRow	clm:existcap	HELPER	First forward row through all chosen centers.
+TrimodularIP/Caps/Mixed.lean	2BEFD35C4ADA5142	GroupOptimization.TrimodularIP.Caps.Centers.missing	clm:existcap	HELPER	Overlap supplies a site missed by three specified rows.
+TrimodularIP/Caps/Mixed.lean	2BEFD35C4ADA5142	GroupOptimization.TrimodularIP.Caps.Centers.mixedImpossible	clm:existcap	HELPER	Unequal labels force contradiction.
+TrimodularIP/Caps/Mixed.lean	2BEFD35C4ADA5142	GroupOptimization.TrimodularIP.Caps.Centers.impossible	clm:existcap	HELPER	Uniform pattern impossible in both cases.
+TrimodularIP/Caps/Ordinary.lean	BC9C3C4274A86663	GroupOptimization.TrimodularIP.Caps.unmarkedHit	clm:fourleaves	HELPER	Common witness gives a hit on unmarked triples.
+TrimodularIP/Caps/Ordinary.lean	BC9C3C4274A86663	GroupOptimization.TrimodularIP.Caps.Ordinary.privatePair	clm:fourleaves	HELPER	No pair witness universally hits a third ordinary cap member.
+TrimodularIP/Caps/Ordinary.lean	BC9C3C4274A86663	GroupOptimization.TrimodularIP.Caps.Ordinary.leaves	clm:fourleaves	HELPER	Other sites provide private leaves.
+TrimodularIP/Caps/Ordinary.lean	BC9C3C4274A86663	GroupOptimization.TrimodularIP.Caps.Cap.leafEmpty	clm:fourleaves	HELPER	Cap gives empty leaf triple graph.
+TrimodularIP/Caps/Ordinary.lean	BC9C3C4274A86663	GroupOptimization.TrimodularIP.Caps.Ordinary.miss	clm:fourleaves	PARTIAL	Last assertion for all ordinary caps of at least five and all lifts.
+TrimodularIP/Caps/Ordinary.lean	BC9C3C4274A86663	GroupOptimization.TrimodularIP.Caps.Ordinary.exact	clm:fourleaves	HELPER	Exact pair traces on ordinary cap columns.
+TrimodularIP/Caps/Swap.lean	F48A090B3CBF4EAB	GroupOptimization.TrimodularIP.Caps.Core.third	thm:cap	HELPER	Further core member outside three sites.
+TrimodularIP/Caps/Swap.lean	F48A090B3CBF4EAB	GroupOptimization.TrimodularIP.Caps.Tag.noCross	thm:cap	HELPER	No cross-class triple hit with a third core label.
+TrimodularIP/Caps/Swap.lean	F48A090B3CBF4EAB	GroupOptimization.TrimodularIP.Caps.Tag.exchangeDiff	thm:cap	HELPER	Exchanging one label preserves other tag.
+TrimodularIP/Caps/Swap.lean	F48A090B3CBF4EAB	GroupOptimization.TrimodularIP.Caps.Tag.mixedHit	thm:cap	HELPER	Triple with two members of one class and one of another is hit.
+TrimodularIP/Caps/Tag.lean	5CF4EEDE1803DA80	GroupOptimization.TrimodularIP.Caps.Tag	thm:cap	HELPER	Singleton label via excluded pairs.
+TrimodularIP/Caps/Tag.lean	5CF4EEDE1803DA80	GroupOptimization.TrimodularIP.Caps.Core.tagSelf	thm:cap	HELPER	Core member tagged by itself.
+TrimodularIP/Caps/Tag.lean	5CF4EEDE1803DA80	GroupOptimization.TrimodularIP.Caps.Core.other	thm:cap	HELPER	Third core member.
+TrimodularIP/Caps/Tag.lean	5CF4EEDE1803DA80	GroupOptimization.TrimodularIP.Caps.Tag.eqOfMem	thm:cap	HELPER	Tag identifies internal site.
+TrimodularIP/Caps/Tag.lean	5CF4EEDE1803DA80	GroupOptimization.TrimodularIP.Caps.Tag.hits	thm:cap	HELPER	Each pair containing tag gives a triple hit.
+TrimodularIP/Caps/Tag.lean	5CF4EEDE1803DA80	GroupOptimization.TrimodularIP.Caps.Tag.unique	thm:cap	HELPER	Labels of this type are unique.
+TrimodularIP/Caps/Tag.lean	5CF4EEDE1803DA80	GroupOptimization.TrimodularIP.Caps.exchange	thm:cap	HELPER	Replace core member with another site.
+TrimodularIP/Caps/Tag.lean	5CF4EEDE1803DA80	GroupOptimization.TrimodularIP.Caps.Tag.fresh	thm:cap	HELPER	Replacement site outside retained core.
+TrimodularIP/Caps/Tag.lean	5CF4EEDE1803DA80	GroupOptimization.TrimodularIP.Caps.Tag.exchangeCore	thm:cap	HELPER	Exchange preserves maximum ordinary cap.
+TrimodularIP/Caps/Tag.lean	5CF4EEDE1803DA80	GroupOptimization.TrimodularIP.Caps.Tag.exchangeSame	thm:cap	HELPER	Updated tag in exchanged class.
+TrimodularIP/Caps/UniqueStar.lean	85BB467343E20CB4	GroupOptimization.TrimodularIP.Caps.uniqueAt	thm:cap	HELPER	A unique neighbor forces a star under triple rule.
+TrimodularIP/Caps/UniqueStar.lean	85BB467343E20CB4	GroupOptimization.TrimodularIP.Caps.bothCenters	thm:cap	HELPER	Both centers must remain adjacent to each noncenter.
+TrimodularIP/Caps/UniqueStar.lean	85BB467343E20CB4	GroupOptimization.TrimodularIP.Caps.doubleSubset	thm:cap	HELPER	Any two containing double stars share the designated center.

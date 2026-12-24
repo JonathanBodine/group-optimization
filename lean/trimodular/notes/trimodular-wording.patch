@@ -1,0 +1,356 @@
+--- a/manuscripts/trimodular-ip/sections/reduction.tex
++++ b/manuscripts/trimodular-ip/sections/reduction.tex
+@@ -39,9 +39,9 @@
+ \begin{enumerate}
+ \item \emph{Exact rational linear programming}
+   \cite[Theorem~6.6.3]{GLS}: given a rational LP, decide feasibility and
+-  boundedness in polynomial binary time, returning a vertex optimum whenever
+-  the optimum is finite (and solving dual LPs explicitly whenever dual
+-  multipliers are needed).
++  boundedness in polynomial binary time. When the optimum is finite, return
++  an optimal solution, choosing a vertex optimum if the feasible polyhedron
++  is pointed. Solve dual LPs explicitly whenever multipliers are needed.
+ \item \emph{Weight reduction} (Frank and Tardos \cite[Theorem~3.3]{FT}):
+   given $w \in \Q^k$ and an integer $N \ge 1$, compute an integral vector
+   $\bar w \in \Z^k$ satisfying
+@@ -63,8 +63,9 @@
+     \min\Bigl\{wy : 0 \le Dy \le \mathbf{1},\ (Dy)_{I_{\mathrm{fix}}} = 0,\
+                 y \in \Z^n,\ \sum_{j=1}^n \alpha_j y_j \equiv r_0 \pmod p\Bigr\}
+   \end{equation}
+-  (or determine infeasibility) in deterministic strongly polynomial time. In
+-  our applications all inputs to \eqref{eq:tu-label} are short.
++  in deterministic strongly polynomial time, reporting infeasibility or
++  unboundedness when appropriate. In our applications all inputs to
++  \eqref{eq:tu-label} are short.
+ \end{enumerate}
+ 
+ \paragraph{Elementary properties of TU kernels.}
+--- a/manuscripts/trimodular-ip/sections/algorithm.tex
++++ b/manuscripts/trimodular-ip/sections/algorithm.tex
+@@ -209,9 +209,12 @@
+   \[
+     \sum_{i \in J} \min\{s_i(u), 1 - s_i(u)\} \le K_*.
+   \]
+-  Then in time polynomial in $m$, $n$, and the encoding length of $u$ (for
+-  fixed $K_*$), one can either return a feasible integer solution $x$ of
+-  \eqref{eq:box-instance} with $\ell x \ge t$, or return a vector
++  For fixed $K_*$ the following procedure runs in time polynomial in the
++  total binary input length. If the box data, objective and threshold have
++  total length bounded by a fixed polynomial in $m+n$, this is polynomial
++  in $m$, $n$ and the encoding length of $u$. The procedure either returns
++  a feasible integer solution $x$ of
++  \eqref{eq:box-instance} with $\ell x \ge t$, or returns a vector
+   $\alpha \in \{-1, 0, 1\}^m$ such that
+   $\alpha^\top (s(x) - s(u)) \ge 1$ for every feasible integer solution $x$
+   satisfying $\ell x \ge t$.
+@@ -367,8 +370,9 @@
+ ray decomposition of $z$, so the LP optimum is at most $R$. By LP duality,
+ there exists $c \in \R_{\ge 0}^{m_T}$ with $cx' \le R \le \widehat R$ and
+ $cDr \ge 1$ for every charged ray $r$. Truncating each entry of $c$ to
+-$\min(c_i, 1)$ preserves $cx' \le \widehat R$ and still pays at least $1$ on
+-every binary vector $Dr$, so the truncated vector lies in $S$. By
++$\min(c_i,1)$ preserves $cx' \le \widehat R$ and, by binarity of $Dr$,
++still pays at least $1$ on every charged ray. Thus the truncated vector lies
++in $S$. By
+ contraposition, $S = \varnothing$ implies that a qualifying integer solution
+ exists.
+ \end{proof}
+@@ -457,9 +461,10 @@
+ and by \cref{lem:chart}(b) its full change along $B_0^{-1} r$ is an odd
+ half-integer of magnitude at most $3/2$, hence $\pm 1/2$ or $\pm 3/2$. Because
+ $v_0 + B_0^{-1} r$ violated some loose bound, at least one loose row changes
+-by $\pm 3/2$ and therefore reaches $0$ or $1$ at $v$, while all others land in
+-$\{1/3, 2/3\}$. This newly tight row has nonzero inner product with $r$ and
+-completes the $n - 1$ unchanged tight rows to a row basis, so $v$ is a vertex
++by $\pm 3/2$. Every such row reaches $0$ or $1$ at $v$, while the rows
++changing by $\pm 1/2$ land in $\{1/3, 2/3\}$. Any one of the newly tight
++rows has nonzero inner product with $r$ in the chart and completes $n-1$
++independent unchanged tight rows to a row basis, so $v$ is a vertex
+ of the LP relaxation. Moreover, some tight row at $v_0$ changed from $0$ to
+ $1/3$ (since $r \ne 0$), so $v$ has denominator $3$ and at least one loose
+ row. We proceed to Case~2 using this vertex $v$ and the value $\delta$.
+@@ -564,7 +569,8 @@
+ is infeasible, Step~2 finds the true optimum $t^*$, and Step~3 preserves
+ feasibility at every bit-fixing step so Step~4 succeeds. Therefore the trial
+ loop executes at most $\lceil \log_2 R \rceil$ times, with $\widehat R < 2R$
+-throughout. Each trial performs $O(\log B_* + m)$ calls to
++throughout. Each trial performs at most
++$1+\lceil\log_2(2B_*+1)\rceil+m$ calls to
+ \cref{lem:threshold-test}, yielding a polynomial binary-time algorithm.
+ \Cref{fig:alg} summarizes the overall procedure.
+ \end{proof}
+@@ -594,7 +600,9 @@
+   \begin{enumerate}[label=\textup{(\alph*)},leftmargin=1.6em,itemsep=1pt,topsep=1pt]
+   \item If \textsc{ThresholdTest}$(\dots, -B_*, \widehat R)$ returns \emph{no}, return \emph{infeasible}.
+   \item Binary search $[t_{\mathrm{lo}}, t_{\mathrm{hi}}] = [-B_*, B_* + 1]$ using \textsc{ThresholdTest} to find $t^* = t_{\mathrm{lo}}$ with $t_{\mathrm{hi}} = t^* + 1$.
+-  \item For each $i \notin I_{\mathrm{fix}}$, fix $s_i(x) = 0$ if \textsc{ThresholdTest} at $t^*$ returns \emph{yes}; otherwise fix $s_i(x) = 1$.
++  \item For each $i \notin I_{\mathrm{fix}}$, retain earlier decisions in this trial and
++    call \textsc{ThresholdTest} at $t^*$ with $s_i(x)$ tentatively fixed to $0$.
++    Keep $0$ on \emph{yes} and fix $s_i(x)=1$ otherwise.
+   \item Solve the fixed system for $x$; if $x$ is integral, feasible, and $\ell x \ge t^*$, return $x$. Otherwise set $\widehat R \leftarrow 2\widehat R$.
+   \end{enumerate}
+ \end{enumerate}
+--- a/manuscripts/trimodular-ip/sections/representatives.tex
++++ b/manuscripts/trimodular-ip/sections/representatives.tex
+@@ -54,8 +54,8 @@
+   a^* v \equiv hv \pmod p \quad \text{for all } v \in V \cap \Z^N,
+   \qquad |a^*| x \le 1170\, W_0.
+ \]
+-Moreover, given the TU matrix, $p, h, x, y, z, a, b$, such a row $a^*$ can be
+-computed in polynomial binary time.
++Moreover, given the TU matrix, $p,h$, and rational $x,y,z,a,b$, such a
++row $a^*$ can be computed in polynomial binary time.
+ \end{proposition}
+ 
+ Before proving \cref{prop:rep-from-split}, we verify that it immediately
+@@ -442,10 +442,14 @@
+ component separately shows that $q^{(1)}, \dots, q^{(s)}$ are simultaneous
+ inverse columns of one ordinary basis. The $s \times s$ submatrix of values
+ $(f_{j_u}(q^{(v)}))_{1 \le u, v \le s}$ is therefore a minor of the TU
+-appended graph $\widehat V$. Because it is the signed incidence matrix of a
+-negative cycle (two $\pm 1$ entries per column with product $-1$), its
+-determinant has magnitude $2$ (cf.\ Camion~\cite{Camion}), contradicting total
+-unimodularity of $\widehat V$.
++appended graph $\widehat V$. Number the cycle so that column $v$ has
++nonzero entries $a_v=f_{j_v}(q^{(v)})$ and
++$b_v=f_{j_{v+1}}(q^{(v)})$, with indices modulo $s$.
++Each entry is $\pm 1$. The edge signs are
++$-a_v b_v$, so $\prod_v(-a_v b_v)=-1$. Thus the two terms
++$\prod_v a_v$ and $(-1)^{s-1}\prod_v b_v$ of the determinant have the
++same sign, giving magnitude $2$ (cf.\ Camion~\cite{Camion}) and
++contradicting total unimodularity of $\widehat V$.
+ 
+ \paragraph{Step 3: Passing from bounded unions to all of $\mathcal{Q}$.}
+ Build an auxiliary signed graph $\Gamma$ on the exchange forms: join $f_j$ and
+@@ -532,8 +536,8 @@
+ \item \emph{Existential version (when $J = \varnothing$).} If $r_{E'} = 0$,
+   there exists a valid $p$-coloring of $I$ such that every color form
+   $G_1, \dots, G_p$ vanishes on every cheap positive circuit of $V_{E'}$.
+-\item \emph{Algorithmic version.} Given a rational vector
+-  $x_{E'} \in (V_{E'})_{\ge 0}$, in polynomial binary time (at most
++\item \emph{Algorithmic version.} For rational $b_{E'}$ and $\delta_0$,
++  given a rational vector $x_{E'} \in (V_{E'})_{\ge 0}$, in polynomial binary time (at most
+   $\dim V_{E',0}$ recolorings) we can find a valid $p$-coloring of $I$ whose
+   $p$-th color form $G_p$ satisfies
+   \[
+--- a/manuscripts/trimodular-ip/sections/sites.tex
++++ b/manuscripts/trimodular-ip/sections/sites.tex
+@@ -517,8 +517,10 @@
+ vertex $v'$ with $H(v') \in \{0, 1\}$, its denominator $d$ satisfies
+ $d(H(v') - 2) \equiv 0 \pmod 3$, forcing $d = 3$), all sites $X_i$ stay tight
+ at $v'$, and $H = \sum_{i \in I} X_i$ remains a global minimizer with the same
+-value $W_*$, sites, lifts, and independence. We call this choice $(v_*, H)$ a
+-\emph{global minimum}.
++value $W_*$ and the same linearly independent sites. Every site still
++admits a lift in the new chart. The lifts need not be the same, but after
++identifying the two coordinate systems their site readings agree.
++We call this choice $(v_*, H)$ a \emph{global minimum}.
+ 
+ \subsection{The site projection and the four certificate types}\label{sub:projection}
+ 
+--- a/manuscripts/trimodular-ip/sections/linkage.tex
++++ b/manuscripts/trimodular-ip/sections/linkage.tex
+@@ -187,8 +187,9 @@
+ \end{stepclaim}
+ 
+ \begin{proof}
+-Set $k = P + H/3$, so $k = 0$ on $E$, $k = 1$ on lifts of sites in $A(P)$,
+-and $k = 0$ on missed lifts. By the TU basis-duality calculation of
++Set $k = P + H/3$. Since $P$ is free and $H$ vanishes on $E$, we have
++$k \ge 0$ on $E$. Also $k = 1$ on lifts of sites in $A(P)$ and $k = 0$
++on missed lifts. By the TU basis-duality calculation of
+ \cref{sub:projection}, $\min\{ky : y \in K,\ Xy = x\}$ is attained by a form
+ $\sum_{r \in W} x_r$ where $W \subseteq I$ satisfies $k \ge X(W)$ on $K$
+ (each dual coefficient $\alpha_r$ lies in $\{0, 1\}$, as $P \in \{-1/3, 2/3\}$
+--- a/manuscripts/trimodular-ip/sections/caps.tex
++++ b/manuscripts/trimodular-ip/sections/caps.tex
+@@ -34,9 +34,10 @@
+ an unmarked triple lies in a hit set if and only if some free centered row
+ universally hits it. Moreover, by \cref{lem:triple}(a), every free witness of
+ a pair inside a marked triple universally hits all three sites of the triple;
+-it is therefore constant on the three unit fibers, so any lift selection on a
+-marked triple refines its minimization and \cref{clm:gap} forbids any centered
+-row from hitting exactly two of the three lifts.
++it therefore attains its unit minimum at every lift of each of the three
++sites. Thus any lift selection on a marked triple refines its minimization
++and \cref{clm:gap} forbids any centered row from hitting exactly two of
++the three lifts.
+ 
+ \statementspace[6]
+ \begin{stepclaim}[Cap size bound and the four-site rule]\label{clm:capbound}
+@@ -95,13 +96,15 @@
+   \det \begin{pmatrix} 2/3 & -1 \\ 2/3 & 1 \end{pmatrix} = \frac{4}{3} > 1,
+ \]
+ a contradiction. Finally, if all rows in the family universally hit $p$, then
+-$\Sigma$ is constant on the unit fiber at $p$, so tie-breaking can prescribe
+-any lift at $p$.
++every lift at $p$ minimizes each of the rows on that unit fiber, hence
++also their sum $\Sigma$. Tie-breaking can therefore prescribe any lift at $p$.
+ \end{proof}
+ 
+-Given a family of free centered rows through a site $p$, call a site $i$ a
+-\emph{private leaf} of a row $S_i$ in the family if $S_i$ is the unique row
+-in the family universally hitting $i$; we call the rows $S_i$ \emph{spokes}.
++Given a family of free centered rows through a site $p$, a site $i \ne p$
++is private to a row if that row alone in the family universally hits $i$.
++Choose one such site for each row that has one. We call the chosen sites
++\emph{private leaves} and their respective distinct rows $S_i$
++\emph{spokes}.
+ At the simultaneous minimizing lift selection of \cref{clm:simultaneous}, each
+ spoke $S_i$ hits $p$ and its own private leaf $i$, and misses all other
+ private leaves in the family. Moreover, for any two private leaves $i, j$, the
+--- a/manuscripts/trimodular-ip/sections/positive.tex
++++ b/manuscripts/trimodular-ip/sections/positive.tex
+@@ -29,8 +29,9 @@
+ $h = 3F_1 \ge 0$ on the support face of $Y$. Because $L$ is nonnegative on
+ $K$, write $L = \ell D$ with $\ell \ge 0$. Since $LY \le Lz \le 2$, the total
+ weight of rays in $Y$ with $Lr > N^{-1/2}$ is at most $2\sqrt{N}$; discard all
+-such rays, leaving a packing (still denoted $Y$) of weight $N - 2\sqrt{N} \to
+-\infty$ in which every listed ray $r$ satisfies $Lr \le N^{-1/2}$.
++such rays, leaving a packing (still denoted $Y$) of weight at least
++$N - 2\sqrt{N} \to \infty$ in which every listed ray $r$ satisfies
++$Lr \le N^{-1/2}$.
+ 
+ Restrict to the support face of this retained packing $Y$ (we call this
+ position face \emph{our face}). Because $h \ge 0$ on our face and $h$ is
+@@ -85,11 +86,13 @@
+ $Lw$ is bounded above by the sum of the $L$-prices of the scaled witnesses.
+ Whenever that total $L$-price is strictly below $1$, \emph{no} integral point
+ of residue $2$ can lie in $Q_3$ on the patch (since every such point has
+-$L > 1$ by hypothesis). Consequently, on any such patch, restricting
+-coordinates as in \cref{lem:support} yields a system satisfying both~(H1)
+-and~(H2) of \cref{sub:projection}, so all local results of
+-\cref{sec:sites,sec:linkage} that do not require global minimality apply
+-directly.
++$L > 1$ by hypothesis). On any such patch using at least one site,
++restricting coordinates as in \cref{lem:support} preserves a nonzero
++character, as witnessed by the chosen unit at that site. Thus both~(H1)
++and~(H2) of \cref{sub:projection} hold, and all local results of
++\cref{sec:sites,sec:linkage} that do not require global minimality apply.
++The exclusion of integral points of residue $2$ also holds for a patch
++using no sites.
+ 
+ \statementspace[6]
+ \begin{corollary}[Rounding prices at a new vertex]\label{lem:tangent}
+@@ -101,8 +104,9 @@
+ on that tangent cone, for fixed constants $C \ge 0$ and $0 < \eps \le 1$.
+ Then by deleting a set of old zeros globally, we can ensure that
+ $\varphi \ge 0$ holds on the restricted tangent cone while retaining diverging
+-leaf weight. In particular, an inequality $t + C L_\circ \ge \eps s$ allows
+-us to enforce $t \ge s$ by taking $\varphi = t - s$.
++leaf weight. In particular, if $t-s$ is integral on the tight lattice
++at $v$, an inequality $t + C L_\circ \ge \eps s$ allows us to enforce
++$t \ge s$ by taking $\varphi = t - s$.
+ \end{corollary}
+ 
+ \begin{proof}
+@@ -254,8 +258,8 @@
+ constant $1$ splits into either one old upper position, two loose slacks of
+ values $1/3$ and $2/3$, or three loose slacks of value $1/3$) shows that on
+ $K_{\mathrm{rem}}$, $H$ is dominated by a position $d$, a difference $P - Q$,
+-or a triple sum $\Phi = P_1 + P_2 + P_3$ of centered rows (each nonnegative on
+-$K_{\mathrm{rem}} \cap \ker H$).
++or a triple sum $\Phi = P_1 + P_2 + P_3$ of centered rows. In each case
++the dominating form is nonnegative on $K_{\mathrm{rem}} \cap \ker H$.
+ 
+ Now pin the anchor sites $A_v$ and all leaves in $J$ without a surviving entry
+ in $\mathcal{A}_1$ to zero, obtaining a face $K_{\mathrm{surv}} \subseteq
+@@ -273,7 +277,9 @@
+ \item If $H$ is dominated by a triple sum $\Phi = P_1 + P_2 + P_3$, then no
+   ray of $K_{\mathrm{surv}}$ has height $2$ (at height $2$, each centered row
+   reads at most $1/3$, so $\Phi \le 1 < 2$). Thus~(H1) holds and no ray meets
+-  exactly two sites on $K_{\mathrm{surv}}$.
++  exactly two sites on $K_{\mathrm{surv}}$. If there is no height-$3$ ray,
++  $\mathcal{B}=\mathcal{A}_1$ is already good. Otherwise such a ray meets
++  three distinct sites by binarity. In this case we argue as follows.
+   \begin{itemize}
+   \item If every pair of sites in $I_{\mathrm{surv}}$ has a single-row
+     certificate on $K_{\mathrm{surv}}$, then by \cref{clm:fibers} and
+@@ -380,13 +386,14 @@
+ already holds. If $t(d) \le 0$, then $s(d) = 3 t(d) + 2a(d) \le 3$, so $d$
+ uses at most $3$ leaves. If no fixed $C_1$ worked, there would be a sequence
+ of primitive rays $d$ violating $t(d) \ge s(d)/6$ (hence having $t(d) \le 0$
+-and $1 \le s(d) \le 3$) with $L_\circ d \to 0$. Since $v$ and $d$ use at most
++and $0 \le s(d) \le 3$) with $L_\circ d \to 0$. Since $v$ and $d$ use at most
+ $4$ sites together, they lie in a cheap patch. On that cheap patch,
+-differentiating every hit inequality through $p$ gives
+-$t(d) \ge \sum_{j \in S} d_j \ge 0$ (as in \eqref{eq:halftangent}). Hence
+-$t(d) = 0$ and $s(d) \ge 1$, so any leaf $j$ with $d_j = 1$ shares no hit set
+-with $p$ on the cheap patch. Since $p$ is hit on the cheap patch (Step~1),
+-\cref{lem:anchor}(a) implies that $\frac23 e_p + \frac13 e_j$ belongs to the
++Step~1 gives a hit through $p$. Differentiating each hit inequality
++for a hit set $S$ containing $p$ gives
++$t(d) \ge \sum_{j \in S \setminus \{p\}} d_j \ge 0$
++(as in \eqref{eq:halftangent}). Hence $t(d) = 0$ and $s(d) \ge 1$, so
++any leaf $j$ with $d_j = 1$ shares no hit set with $p$ on the cheap patch.
++Thus \cref{lem:anchor}(a) implies that $\frac23 e_p + \frac13 e_j$ belongs to the
+ projection of the cheap patch, giving a cheap point for $\rho_{pj}$ and
+ contradicting $\rho_{pj} \ge \eta$.
+ 
+@@ -471,7 +478,7 @@
+ \cref{lem:heightone}. Thus $\rho_{pjk} \to 0$ in probability.
+ 
+ \paragraph{Step 4: Conclusion via the local finite obstruction.}
+-Let $M_0^*$ be an integer strictly exceeding the absolute bound in
++Let $M_0^* \ge 3$ be an integer strictly exceeding the absolute bound in
+ \cref{lem:finite}. Sample $M_0^*$ sites independently from $I$. By Step~3 and
+ the union bound, for sufficiently large instances there exist
+ $M_0^*$ distinct sites $S^*$ such that $\rho_{pjk} \to 0$ for every ordered
+--- a/manuscripts/trimodular-ip/sections/appendix.tex
++++ b/manuscripts/trimodular-ip/sections/appendix.tex
+@@ -669,8 +669,13 @@
+ 
+ Consider the face cone $C_\Phi$ of feasible directions at $V$ that preserve
+ $\Phi$ (so $\Phi d = 0$). By \cref{lem:masks}(b)--(c), varying $u_p$ alone
+-produces extreme rays of $C_\Phi$ with derivative triples $(-1, 0, 1)$ (type~1)
+-and $(0, -1, 1)$ (type~2) on $(P_1, P_2, P_3)$. Slicing $C_\Phi$ by setting
++gives a direction in $C_\Phi$ decreasing $P_1$. Decomposing it into
++extreme rays of this cone gives a primitive extreme direction $d$ with
++$P_1d=-1$. Since $P_2$ also hits $u_p$, $P_2d=1$ would give a $4/3$-minor
++on the joint columns $u_p,d$. Thus $\Phi d=0$ forces the derivative
++triple $(-1,0,1)$ (type~1). Interchanging $P_1,P_2$ gives type~2,
++$(0,-1,1)$. The same calculation applies to every primitive extreme
++direction decreasing the indicated summand. Slicing $C_\Phi$ by setting
+ the sum of active inward position readings to $1$ yields a polytope on which
+ $P_2 = 0$ at any type-1 vertex while $P_2 < 0$ at every type-2 vertex. Moving
+ along a $P_2$-descending edge from a type-1 vertex gives an adjacent vertex
+@@ -702,10 +707,10 @@
+     2/3 & 2/3 & 0 & 0
+   \end{pmatrix} = \frac{4}{3} > 1.
+ \]
+-Hence $(Qa, Qb) \in \{(-1, 0), (0, -1)\}$. Note that a single-row certificate
+-for $\{p, z\}$ cannot decrease on either $a$ or $b$ (it is constant on bounded
+-edges and nonnegative on recession), so $\{p, z\}$ has no single-row
+-certificate.
++Hence $(Qa, Qb) \in \{(-1, 0), (0, -1)\}$. In~(a), a single-row
++certificate for $\{p,z\}$ cannot decrease on either $a$ or $b$, since
++it is minimized at both lifts and is nonnegative on recession.
++In~(b), the absence of a single-row certificate is an assumption.
+ 
+ For~(b), by \cref{lem:masks}(a) the two common hits $R_1, R_2$ of $\Psi$ on
+ $u_p$ and $u_z$ each have derivatives $(-1, 0)$ or $(0, -1)$ on $(a, b)$. The
+@@ -730,12 +735,18 @@
+ bounded edges. Every centered row hitting both $u_p$ and $u_z$ must decrease
+ on $a$ or $b$, which immediately rules out any universal hit on $\{p, z\}$
+ (hence any single-row or difference certificate). If $\Psi$ were a triple-sum
+-certificate for $\{p, z\}$, then by our choice of selection refining $\Phi$ by
+-$\Psi$, both $a$ and $b$ have $\Psi \ge 0$, so the two common hits of $\Psi$
+-on $u_p, u_z$ again decrease one on $a$ and one on $b$, compensated by a third
+-row missing both $u_p$ and $u_z$; thus both $a$ and $b$ preserve $\Psi$, yet
+-cannot move $u_z$ (which misses $P_1$ and $P_2$), changing the $\Psi$-mask of
+-$u_p$ alone and contradicting \cref{lem:masks}(a). Finally, if a position $d$
++certificate for $\{p, z\}$, then both $a$ and $b$ would have
++nonnegative $\Psi$-derivative by refinement on the $\Phi$-minimizing
++face. Each of $u_p,u_z$ has at least two hits among the three summands
++of $\Psi$, hence they share a hit. Choose $d \in \{a,b\}$ on which that
++common hit decreases. Another summand must increase on $d$. By the
++$4/3$-minor test on the shared hit and this increasing row, the increasing
++row misses both lifts. Thus both lifts have exactly two hits, so they
++minimize $\Psi$ on their full unit fibers with value $1$. The other
++shared hit cannot increase on $d$, hence $\Psi d=0$. Moving along this
++bounded edge cannot move $u_z$, which misses $P_1$ and $P_2$. It changes
++the $\Psi$-mask of $u_p$ alone at the adjacent $\Psi$-minimizing selection,
++contradicting \cref{lem:masks}(a). Finally, if a position $d$
+ certified $\{p, z\}$, then $d u_p = d u_z = 1$ and $da, db \in \{0, -1\}$ (as
+ $d$ cannot exceed $1$ on the bounded edges $a, b$). Evaluating rows
+ $P_1, P_2, \Phi, d$ on columns $u_p, u_z, a, b$ yields a determinant of

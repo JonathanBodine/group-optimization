@@ -1,0 +1,41 @@
+File	SHA	Name	Label	Verdict	Scope
+TrimodularIP/SearchCode/Face.lean	42626F3D5126DB99	GroupOptimization.TrimodularIP.UnitBox.FaceLP.upper	lem:threshold-test	HELPER	Upper slack with fixed-bit precedence
+TrimodularIP/SearchCode/Face.lean	42626F3D5126DB99	GroupOptimization.TrimodularIP.UnitBox.FaceLP.lower	lem:threshold-test	HELPER	Lower assigned slack
+TrimodularIP/SearchCode/Face.lean	42626F3D5126DB99	GroupOptimization.TrimodularIP.UnitBox.FaceLP.rows	lem:threshold-test	HELPER	Two signs of box rows
+TrimodularIP/SearchCode/Face.lean	42626F3D5126DB99	GroupOptimization.TrimodularIP.UnitBox.FaceLP.rhs	lem:threshold-test	HELPER	Offsets for both signs
+TrimodularIP/SearchCode/Face.lean	42626F3D5126DB99	GroupOptimization.TrimodularIP.UnitBox.FaceLP.solve	lem:threshold-test	HELPER	Box-face LP call
+TrimodularIP/SearchCode/Face.lean	42626F3D5126DB99	GroupOptimization.TrimodularIP.UnitBox.FaceLP.row_top	lem:threshold-test	HELPER	Upper row effect
+TrimodularIP/SearchCode/Face.lean	42626F3D5126DB99	GroupOptimization.TrimodularIP.UnitBox.FaceLP.row_bottom	lem:threshold-test	HELPER	Lower row effect
+TrimodularIP/SearchCode/Face.lean	42626F3D5126DB99	GroupOptimization.TrimodularIP.UnitBox.FaceLP.bounded	lem:threshold-test	HELPER	Full rank excludes nonzero recession
+TrimodularIP/SearchCode/Face.lean	42626F3D5126DB99	GroupOptimization.TrimodularIP.UnitBox.FaceLP.top	lem:threshold-test	HELPER	Upper slack relation
+TrimodularIP/SearchCode/Face.lean	42626F3D5126DB99	GroupOptimization.TrimodularIP.UnitBox.FaceLP.bottom	lem:threshold-test	HELPER	Lower slack relation
+TrimodularIP/SearchCode/Face.lean	42626F3D5126DB99	GroupOptimization.TrimodularIP.UnitBox.FaceLP.domain	lem:threshold-test	HELPER	Equivalent face predicates
+TrimodularIP/SearchCode/Face.lean	42626F3D5126DB99	GroupOptimization.TrimodularIP.UnitBox.FaceLP.reply	lem:threshold-test	HELPER	Infeasible or optimal certificate on face
+TrimodularIP/SearchCode/Face.lean	42626F3D5126DB99	GroupOptimization.TrimodularIP.UnitBox.FaceLP.solveCode	lem:threshold-test	HELPER	Machine form of face LP
+TrimodularIP/SearchCode/Labels.lean	12E707856A5A56C1	GroupOptimization.TrimodularIP.Label.packed	lem:denom3-test	HELPER	Optional optimizer encoding
+TrimodularIP/SearchCode/Labels.lean	12E707856A5A56C1	GroupOptimization.TrimodularIP.Label.packCode	lem:denom3-test	HELPER	Convert encoded IP answers
+TrimodularIP/SearchCode/Labels.lean	12E707856A5A56C1	GroupOptimization.TrimodularIP.Label.optimizeBinary	lem:denom3-test	HELPER	Bounded TU labeled optimization in binary time
+TrimodularIP/SearchCode/Labels.lean	12E707856A5A56C1	GroupOptimization.TrimodularIP.Margin.Code.residueCode	lem:denom3-test	HELPER	Prepare one target residue
+TrimodularIP/SearchCode/Labels.lean	12E707856A5A56C1	GroupOptimization.TrimodularIP.Margin.Code.residueBinary	lem:denom3-test	HELPER	Evaluate one of two nonzero residue queries
+TrimodularIP/SearchCode/Labels.lean	12E707856A5A56C1	GroupOptimization.TrimodularIP.Margin.Code.halfCode	lem:denom3-test	HELPER	Check strict threshold one half
+TrimodularIP/SearchCode/Labels.lean	12E707856A5A56C1	GroupOptimization.TrimodularIP.Margin.Code.nonzeroCode	lem:denom3-test	HELPER	Combine both optimal witnesses
+TrimodularIP/SearchCode/Labels.lean	12E707856A5A56C1	GroupOptimization.TrimodularIP.Margin.Code.nonzeroBinary	lem:denom3-test	HELPER	Computed cheap binary witness or exhaustive negative answer
+TrimodularIP/SearchCode/LP.lean	E8FD1E48B0669E71	GroupOptimization.TrimodularIP.SearchLP.bounded	lem:threshold-test	HELPER	Trivial recession condition
+TrimodularIP/SearchCode/LP.lean	E8FD1E48B0669E71	GroupOptimization.TrimodularIP.SearchLP.full	lem:threshold-test	HELPER	No null direction
+TrimodularIP/SearchCode/LP.lean	E8FD1E48B0669E71	GroupOptimization.TrimodularIP.SearchLP.vertex_real	lem:threshold-test	HELPER	Real vertex criterion via rational certificate
+TrimodularIP/SearchCode/LP.lean	E8FD1E48B0669E71	GroupOptimization.TrimodularIP.SearchLP.Optimal	lem:threshold-test	HELPER	Primal dual certificate including extremality
+TrimodularIP/SearchCode/LP.lean	E8FD1E48B0669E71	GroupOptimization.TrimodularIP.SearchLP.Optimal.max	lem:threshold-test	HELPER	Objective upper bound over all real points
+TrimodularIP/SearchCode/LP.lean	E8FD1E48B0669E71	GroupOptimization.TrimodularIP.SearchLP.Optimal.slack	lem:threshold-test	HELPER	Dual cost gap equals slack charge
+TrimodularIP/SearchCode/LP.lean	E8FD1E48B0669E71	GroupOptimization.TrimodularIP.SearchLP.Optimal.complement	lem:threshold-test	HELPER	Complementary slackness at optimum
+TrimodularIP/SearchCode/LP.lean	E8FD1E48B0669E71	GroupOptimization.TrimodularIP.SearchLP.optimal	lem:threshold-test	HELPER	Translate rational certificates into real certificates
+TrimodularIP/SearchCode/LP.lean	E8FD1E48B0669E71	GroupOptimization.TrimodularIP.SearchLP.exec	lem:threshold-test	HELPER	Integral-data LP call
+TrimodularIP/SearchCode/LP.lean	E8FD1E48B0669E71	GroupOptimization.TrimodularIP.SearchLP.Solved	lem:threshold-test	HELPER	Encoding of infeasibility or optimal vertex
+TrimodularIP/SearchCode/LP.lean	E8FD1E48B0669E71	GroupOptimization.TrimodularIP.SearchLP.solved	lem:threshold-test	HELPER	Totality for bounded systems
+TrimodularIP/SearchCode/LP.lean	E8FD1E48B0669E71	GroupOptimization.TrimodularIP.SearchLP.execCode	lem:threshold-test	HELPER	Machine routine for primal and dual
+TrimodularIP/SearchCode/Probe.lean	6DD49E38F3FE49D5	GroupOptimization.TrimodularIP.PriceJob.HasRows	lem:denom3-test	HELPER	Existence of mass rows for the price instance
+TrimodularIP/SearchCode/Probe.lean	6DD49E38F3FE49D5	GroupOptimization.TrimodularIP.PriceJob.HasRows.tu	lem:denom3-test	HELPER	TU hypothesis follows from mass rows
+TrimodularIP/SearchCode/Probe.lean	6DD49E38F3FE49D5	GroupOptimization.TrimodularIP.PriceJob.Fallback.pull	lem:denom3-test	HELPER	Restrict supplied expensive-branch procedure
+TrimodularIP/SearchCode/Probe.lean	6DD49E38F3FE49D5	GroupOptimization.TrimodularIP.PriceJob.probe	lem:denom3-test	PARTIAL	Computes cheap branch, assumes expensive-branch fallback
+TrimodularIP/SearchCode/Probe.lean	6DD49E38F3FE49D5	GroupOptimization.TrimodularIP.PriceJob.Requests	lem:denom3-test	HELPER	Subtype of all allowed queries
+TrimodularIP/SearchCode/Probe.lean	6DD49E38F3FE49D5	GroupOptimization.TrimodularIP.PriceJob.priceOracle	lem:denom3-test	PARTIAL	Uniform oracle given expensive branch and mass rows
+TrimodularIP/SearchCode/Probe.lean	6DD49E38F3FE49D5	GroupOptimization.TrimodularIP.PriceJob.inner	lem:denom3-test	PARTIAL	Inner search with cheap TU probes and supplied fallback

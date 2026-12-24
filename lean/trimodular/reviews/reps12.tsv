@@ -1,0 +1,63 @@
+File	SHA	Name	Label	Verdict	Scope
+TrimodularIP/Caps/Heavy.lean	1422F693D551F751	GroupOptimization.TrimodularIP.Caps.separateOptimal	clm:nomarks	HELPER	Sum optimality implies individual optimality at a corner with shared lift below.
+TrimodularIP/Caps/Heavy.lean	1422F693D551F751	GroupOptimization.TrimodularIP.Caps.heavyOptimal	clm:nomarks	HELPER	Simultaneous two-row optimum over any site vector with strictly dominant common site.
+TrimodularIP/Caps/NoMark.lean	07767118B2C1632D	GroupOptimization.TrimodularIP.Caps.heavyJoint	clm:nomarks	HELPER	Joint heavy-site lift and residual vector under equality on triple.
+TrimodularIP/Caps/NoMark.lean	07767118B2C1632D	GroupOptimization.TrimodularIP.Caps.markedConflict	clm:nomarks	HELPER	Contradiction from the two free rows and specified absence of replacement marks.
+TrimodularIP/Caps/PairLabels.lean	5014880ECE0F3597	GroupOptimization.TrimodularIP.Caps.PairLabels	clm:nomarks	HELPER	Ordinary large cap with pair witnesses exactly encoding the labels.
+TrimodularIP/Caps/PairLabels.lean	5014880ECE0F3597	GroupOptimization.TrimodularIP.Caps.PairLabels.includeEither	clm:nomarks	HELPER	Marked triple forces one label included in third.
+TrimodularIP/Caps/PairLabels.lean	5014880ECE0F3597	GroupOptimization.TrimodularIP.Caps.sandwichThree	clm:nomarks	HELPER	Two equal minimal labels suffice.
+TrimodularIP/Caps/PairLabels.lean	5014880ECE0F3597	GroupOptimization.TrimodularIP.Caps.PairLabels.extremes	clm:nomarks	HELPER	Extreme labels of marked triple.
+TrimodularIP/Caps/PairLabels.lean	5014880ECE0F3597	GroupOptimization.TrimodularIP.Caps.PairLabels.noMarks	clm:nomarks	MATCH	No marked triple given the cap labels and pair witnesses constructed before the claim.
+TrimodularIP/Caps/PairLabels.lean	5014880ECE0F3597	GroupOptimization.TrimodularIP.Caps.PairLabels.labels	clm:nomarks	HELPER	Pair labels imply averaged label assumptions.
+TrimodularIP/Caps/PairLabels.lean	5014880ECE0F3597	GroupOptimization.TrimodularIP.Caps.PairLabels.bound	thm:cap	PARTIAL	Seven-halves under pair labels, construction of those labels separate.
+TrimodularIP/Caps/Pattern.lean	39F816C72D805E02	GroupOptimization.TrimodularIP.Caps.separated	clm:existcap	HELPER	Two universal hits and one miss prevent a marked triple.
+TrimodularIP/Caps/Pattern.lean	39F816C72D805E02	GroupOptimization.TrimodularIP.Caps.Pattern	clm:existcap	HELPER	Four by four binary pattern.
+TrimodularIP/Caps/Pattern.lean	39F816C72D805E02	GroupOptimization.TrimodularIP.Caps.compatible	clm:existcap	HELPER	Separated columns and intersecting rows with required triple witnesses.
+TrimodularIP/Caps/Pattern.lean	39F816C72D805E02	GroupOptimization.TrimodularIP.Caps.signature	clm:existcap	HELPER	Physical readings at hits and misses.
+TrimodularIP/Caps/Pattern.lean	39F816C72D805E02	GroupOptimization.TrimodularIP.Caps.Displays	clm:existcap	HELPER	Realization by four free rows on designated sites.
+TrimodularIP/Caps/Pattern.lean	39F816C72D805E02	GroupOptimization.TrimodularIP.Caps.Displays.triple	clm:existcap	HELPER	Displayed compatible pattern excludes marks given first unmarked triple.
+TrimodularIP/Caps/Pattern.lean	39F816C72D805E02	GroupOptimization.TrimodularIP.Caps.Displays.bound	clm:existcap	HELPER	Determinant bound on compatible displays.
+TrimodularIP/Caps/Pattern.lean	39F816C72D805E02	GroupOptimization.TrimodularIP.Caps.deletion	clm:existcap	HELPER	Complement of the identity pattern.
+TrimodularIP/Caps/Pattern.lean	39F816C72D805E02	GroupOptimization.TrimodularIP.Caps.Displays.deletionImpossible	clm:existcap	HELPER	This complement pattern cannot occur.
+TrimodularIP/Caps/Pattern.lean	39F816C72D805E02	GroupOptimization.TrimodularIP.Caps.common	clm:existcap	HELPER	Common last column and singleton fourth row.
+TrimodularIP/Caps/Pattern.lean	39F816C72D805E02	GroupOptimization.TrimodularIP.Caps.Displays.commonImpossible	clm:existcap	HELPER	This common-column pattern cannot occur.
+TrimodularIP/Caps/Pattern.lean	39F816C72D805E02	GroupOptimization.TrimodularIP.Caps.middleFirst	clm:existcap	HELPER	First middle case matrix.
+TrimodularIP/Caps/Pattern.lean	39F816C72D805E02	GroupOptimization.TrimodularIP.Caps.Displays.middleFirstImpossible	clm:existcap	HELPER	First middle case excluded with initial unmarked triple.
+TrimodularIP/Caps/Pattern.lean	39F816C72D805E02	GroupOptimization.TrimodularIP.Caps.middleSecond	clm:existcap	HELPER	Second middle case matrix.
+TrimodularIP/Caps/Pattern.lean	39F816C72D805E02	GroupOptimization.TrimodularIP.Caps.Displays.middleSecondImpossible	clm:existcap	HELPER	Second middle case excluded with initial unmarked triple.
+TrimodularIP/Caps/Score.lean	DD60579A407A0FFF	GroupOptimization.TrimodularIP.Caps.heavySites	clm:nomarks	HELPER	Heavy site vector.
+TrimodularIP/Caps/Score.lean	DD60579A407A0FFF	GroupOptimization.TrimodularIP.Caps.heavyNN	clm:nomarks	HELPER	Nonnegative heavy vector.
+TrimodularIP/Caps/Score.lean	DD60579A407A0FFF	GroupOptimization.TrimodularIP.Caps.heavySum	clm:nomarks	HELPER	Sum on any set.
+TrimodularIP/Caps/Score.lean	DD60579A407A0FFF	GroupOptimization.TrimodularIP.Caps.heavyScore	clm:nomarks	HELPER	Score formula at heavy vector.
+TrimodularIP/Caps/Score.lean	DD60579A407A0FFF	GroupOptimization.TrimodularIP.Caps.heavyLarge	clm:nomarks	HELPER	Heavy site dominates the remainder.
+TrimodularIP/Caps/Score.lean	DD60579A407A0FFF	GroupOptimization.TrimodularIP.Caps.heavyValue	clm:nomarks	HELPER	Optimal value equals maximal score.
+TrimodularIP/Caps/Score.lean	DD60579A407A0FFF	GroupOptimization.TrimodularIP.Caps.tightScore	clm:nomarks	HELPER	Dominating inequality tight below equality point.
+TrimodularIP/Caps/Score.lean	DD60579A407A0FFF	GroupOptimization.TrimodularIP.Caps.heavyThree	clm:nomarks	HELPER	Value eleven thirds and tight relation on the heavy marked face.
+TrimodularIP/Caps/Score.lean	DD60579A407A0FFF	GroupOptimization.TrimodularIP.Caps.heavyOne	clm:nomarks	HELPER	Value five thirds when the triple is missed.
+TrimodularIP/Linkage/Block.lean	9537B8494E37A393	GroupOptimization.TrimodularIP.Linkage.shared_summand	lem:adjacent	HELPER	Two large triple readings share a hit after reordering.
+TrimodularIP/Linkage/Block.lean	9537B8494E37A393	GroupOptimization.TrimodularIP.Linkage.Turn.one	lem:adjacent	HELPER	Losing a hit while cost does not decrease forces flatness and unit initial reading.
+TrimodularIP/Linkage/Block.lean	9537B8494E37A393	GroupOptimization.TrimodularIP.Linkage.Jump.block	lem:adjacent	HELPER	Shared loss incompatible with moving one endpoint and leaving the other fixed.
+TrimodularIP/Linkage/Find.lean	BB7AB5DE00C9DF3C	GroupOptimization.TrimodularIP.Linkage.extreme_drop	lem:adjacent	HELPER	An extreme direction decreases a specified hit and preserves total cost.
+TrimodularIP/Linkage/Find.lean	BB7AB5DE00C9DF3C	GroupOptimization.TrimodularIP.Linkage.find_pattern	lem:adjacent	HELPER	Neighboring directions realizing required pattern under an optimal corner and prescribed readings.
+TrimodularIP/Linkage/Four.lean	EAE236B247EFEC33	GroupOptimization.TrimodularIP.Linkage.Turn.pivot	lem:adjacent	HELPER	Unit pivot from incident direction.
+TrimodularIP/Linkage/Four.lean	EAE236B247EFEC33	GroupOptimization.TrimodularIP.Linkage.Turn.bound	lem:adjacent	HELPER	Bounded readings for incident directions.
+TrimodularIP/Linkage/Four.lean	EAE236B247EFEC33	GroupOptimization.TrimodularIP.Linkage.Turn.bit	lem:adjacent	HELPER	Positive position has unit reading.
+TrimodularIP/Linkage/Four.lean	EAE236B247EFEC33	GroupOptimization.TrimodularIP.Linkage.on_site	lem:adjacent	HELPER	Site evaluation on lift.
+TrimodularIP/Linkage/Four.lean	EAE236B247EFEC33	GroupOptimization.TrimodularIP.Linkage.Neighbor.joint	lem:adjacent	HELPER	Two lifts below a point and two neighbors there give four joint columns.
+TrimodularIP/Linkage/Jump.lean	401801B1E6D9AC36	GroupOptimization.TrimodularIP.Linkage.LiftFamily.below	lem:adjacent	HELPER	Lift below family sum.
+TrimodularIP/Linkage/Jump.lean	401801B1E6D9AC36	GroupOptimization.TrimodularIP.Linkage.Jump	lem:adjacent	HELPER	Transition to a corner by nonnegative steps on one direction.
+TrimodularIP/Linkage/Jump.lean	401801B1E6D9AC36	GroupOptimization.TrimodularIP.Linkage.LiftFamily.jump	lem:adjacent	HELPER	Transition exists on a nonreceding turn without multisite ray.
+TrimodularIP/Linkage/Jump.lean	401801B1E6D9AC36	GroupOptimization.TrimodularIP.Linkage.Jump.flat	lem:adjacent	HELPER	Flat moves preserve all costs.
+TrimodularIP/Linkage/Jump.lean	401801B1E6D9AC36	GroupOptimization.TrimodularIP.Linkage.Jump.decrease	lem:adjacent	HELPER	Strict decline on changed components.
+TrimodularIP/Linkage/Jump.lean	401801B1E6D9AC36	GroupOptimization.TrimodularIP.Linkage.Jump.fixed	lem:adjacent	HELPER	Missed lift frozen under decreasing row.
+TrimodularIP/Linkage/Jump.lean	401801B1E6D9AC36	GroupOptimization.TrimodularIP.Linkage.Jump.pair	lem:adjacent	HELPER	Best pair after a flat transition.
+TrimodularIP/Linkage/Neighbor.lean	CEDBC30CC6267783	GroupOptimization.TrimodularIP.Linkage.Along	lem:adjacent	HELPER	Two-dimensional span on a zero face.
+TrimodularIP/Linkage/Neighbor.lean	CEDBC30CC6267783	GroupOptimization.TrimodularIP.Linkage.Neighbor	lem:adjacent	HELPER	Adjacent turn data and separating pivots.
+TrimodularIP/Linkage/Neighbor.lean	CEDBC30CC6267783	GroupOptimization.TrimodularIP.Linkage.Turn.project	lem:adjacent	HELPER	Projected negative direction with second pivot.
+TrimodularIP/Linkage/Neighbor.lean	CEDBC30CC6267783	GroupOptimization.TrimodularIP.Linkage.Turn.neighbor	lem:adjacent	HELPER	Improving adjacent direction restricted to combined support.
+TrimodularIP/Linkage/Next.lean	C4455B7E476497D9	GroupOptimization.TrimodularIP.Linkage.Turn.next	lem:adjacent	HELPER	Nonreceding direction reaches next corner.
+TrimodularIP/Linkage/Next.lean	C4455B7E476497D9	GroupOptimization.TrimodularIP.Linkage.Corner.lift	lem:adjacent	HELPER	Unit fiber point below corner is a lift.
+TrimodularIP/Linkage/Next.lean	C4455B7E476497D9	GroupOptimization.TrimodularIP.Linkage.Corner.decompose	lem:adjacent	HELPER	Decomposition of corners over sites without multisite rays.
+TrimodularIP/Linkage/Pattern.lean	0B483AE9FB6AAA37	GroupOptimization.TrimodularIP.Linkage.Pattern	lem:adjacent	HELPER	Neighbor data with four joint columns and twelve prescribed centered readings.
+TrimodularIP/Linkage/Pattern.lean	0B483AE9FB6AAA37	GroupOptimization.TrimodularIP.Linkage.Pattern.decreases	lem:adjacent	HELPER	Row hitting both lifts decreases on exactly one neighbor.
+TrimodularIP/Linkage/Pattern.lean	0B483AE9FB6AAA37	GroupOptimization.TrimodularIP.Linkage.Pattern.noPosition	lem:adjacent	HELPER	No common positive position for the two lifts.

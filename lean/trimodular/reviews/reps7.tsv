@@ -1,0 +1,111 @@
+File	SHA	Name	Label	Verdict	Scope
+TrimodularIP/Positive/Anchor.lean	4B957F2F8855A786	GroupOptimization.TrimodularIP.Positive.Link	thm:positive	HELPER	Scalar linkage inequality.
+TrimodularIP/Positive/Anchor.lean	4B957F2F8855A786	GroupOptimization.TrimodularIP.Positive.Joint	thm:positive	HELPER	Scalar triple cover bound.
+TrimodularIP/Positive/Anchor.lean	4B957F2F8855A786	GroupOptimization.TrimodularIP.Positive.Anchors	thm:positive	HELPER	Patch assumptions combining hit, unlinked pair vertex and coverage with finite obstruction.
+TrimodularIP/Positive/Anchor.lean	4B957F2F8855A786	GroupOptimization.TrimodularIP.Positive.pair_p	thm:positive	HELPER	Pair value at first anchor.
+TrimodularIP/Positive/Anchor.lean	4B957F2F8855A786	GroupOptimization.TrimodularIP.Positive.pair_k	thm:positive	HELPER	Pair value at second anchor.
+TrimodularIP/Positive/Anchor.lean	4B957F2F8855A786	GroupOptimization.TrimodularIP.Positive.pair_out	thm:positive	HELPER	Pair vanishes elsewhere.
+TrimodularIP/Positive/Anchor.lean	4B957F2F8855A786	GroupOptimization.TrimodularIP.Positive.Fiber.pair_height	thm:positive	HELPER	Pair height one.
+TrimodularIP/Positive/Anchor.lean	4B957F2F8855A786	GroupOptimization.TrimodularIP.Positive.Fiber.no_link	thm:positive	HELPER	Pair point contradicts link.
+TrimodularIP/Positive/Anchor.lean	4B957F2F8855A786	GroupOptimization.TrimodularIP.Positive.PairPoint	thm:positive	HELPER	Vertex with bounded support fee at pair.
+TrimodularIP/Positive/Anchor.lean	4B957F2F8855A786	GroupOptimization.TrimodularIP.Positive.TriplePoint	thm:positive	HELPER	Bounded support midpoint feasibility.
+TrimodularIP/Positive/Anchor.lean	4B957F2F8855A786	GroupOptimization.TrimodularIP.Positive.Anchors.pairPoint	thm:positive	HELPER	Lifting a projected pair to a cheap vertex.
+TrimodularIP/Positive/BadLeaves.lean	5E335330E79E961C	GroupOptimization.TrimodularIP.Positive.Trial.triple_bound	thm:positive	HELPER	Triple tail estimate from listed leaves on a trial.
+TrimodularIP/Positive/BadLeaves.lean	5E335330E79E961C	GroupOptimization.TrimodularIP.Positive.Family.listed_on	thm:positive	HELPER	Restriction of family to listed leaves.
+TrimodularIP/Positive/BadLeaves.lean	5E335330E79E961C	GroupOptimization.TrimodularIP.Positive.mass	thm:positive	HELPER	Listed weight by site.
+TrimodularIP/Positive/BadLeaves.lean	5E335330E79E961C	GroupOptimization.TrimodularIP.Positive.Family.pair_tail	thm:positive	HELPER	Uniform pair tail estimate.
+TrimodularIP/Positive/BadLeaves.lean	5E335330E79E961C	GroupOptimization.TrimodularIP.Positive.Family.triple_tail	thm:positive	HELPER	Triple tail estimate using a cheap pair vertex.
+TrimodularIP/Positive/Bound.lean	20D04498C3401F9D	GroupOptimization.TrimodularIP.Positive.pairTail	thm:positive	HELPER	Tail constant for bad pairs.
+TrimodularIP/Positive/Bound.lean	20D04498C3401F9D	GroupOptimization.TrimodularIP.Positive.tripleTail	thm:positive	HELPER	Tail constant for bad triples.
+TrimodularIP/Positive/Bound.lean	20D04498C3401F9D	GroupOptimization.TrimodularIP.Positive.Family.mass_all	thm:positive	HELPER	Full site mass counts all family weight.
+TrimodularIP/Positive/Bound.lean	20D04498C3401F9D	GroupOptimization.TrimodularIP.Positive.Family.tails	thm:positive	HELPER	Combining pair and triple tail estimates.
+TrimodularIP/Positive/Bound.lean	20D04498C3401F9D	GroupOptimization.TrimodularIP.Positive.cheapBound	thm:positive	HELPER	Bound by height control or sampling budget.
+TrimodularIP/Positive/Bound.lean	20D04498C3401F9D	GroupOptimization.TrimodularIP.Positive.Family.bound	thm:positive	HELPER	Uniform bound for the cheap portion with geometric and height controls.
+TrimodularIP/Positive/Bound.lean	20D04498C3401F9D	GroupOptimization.TrimodularIP.Positive.parameters	thm:positive	HELPER	Small budget parameters for any fixed obstruction threshold.
+TrimodularIP/Positive/Conflict.lean	9F5BFFD50A5AF275	GroupOptimization.TrimodularIP.Positive.Fiber.mid_height	thm:positive	HELPER	Triple midpoint height.
+TrimodularIP/Positive/Conflict.lean	9F5BFFD50A5AF275	GroupOptimization.TrimodularIP.Positive.Fiber.no_joint	thm:positive	HELPER	Midpoint excludes a permuted joint inequality.
+TrimodularIP/Positive/Conflict.lean	9F5BFFD50A5AF275	GroupOptimization.TrimodularIP.Positive.FiniteAt	thm:positive	HELPER	Finite scalar obstruction assumption on a patch.
+TrimodularIP/Positive/Conflict.lean	9F5BFFD50A5AF275	GroupOptimization.TrimodularIP.Positive.Context.conflict	thm:positive	HELPER	Contradiction using bounded costs and oriented sample.
+TrimodularIP/Positive/Correspondence.lean	E4920AC8EEA5FFF4	GroupOptimization.TrimodularIP.Positive.Corresponds	thm:positive	HELPER	Preservation of projected feasibility under face coordinates.
+TrimodularIP/Positive/Correspondence.lean	E4920AC8EEA5FFF4	GroupOptimization.TrimodularIP.Positive.Patch.project	thm:positive	HELPER	Patch reduction to H1 and H2 with equivalent projection.
+TrimodularIP/Positive/Correspondence.lean	E4920AC8EEA5FFF4	GroupOptimization.TrimodularIP.Positive.Corresponds.lift	thm:positive	HELPER	Slab point gives projected feasibility.
+TrimodularIP/Positive/Correspondence.lean	E4920AC8EEA5FFF4	GroupOptimization.TrimodularIP.Positive.Corresponds.projected	thm:positive	HELPER	Transport of projected midpoint uniqueness.
+TrimodularIP/Positive/Correspondence.lean	E4920AC8EEA5FFF4	GroupOptimization.TrimodularIP.Positive.Corresponds.hit	thm:positive	HELPER	Hit from exclusion of unit fibers.
+TrimodularIP/Positive/Cost.lean	36B8B80A1F4AC4AF	GroupOptimization.TrimodularIP.Positive.fee	thm:positive	HELPER	Total support price.
+TrimodularIP/Positive/Cost.lean	36B8B80A1F4AC4AF	GroupOptimization.TrimodularIP.Positive.supp	thm:positive	HELPER	Position support.
+TrimodularIP/Positive/Cost.lean	36B8B80A1F4AC4AF	GroupOptimization.TrimodularIP.Positive.Loss	thm:positive	HELPER	Nonnegative price representation of loss.
+TrimodularIP/Positive/Cost.lean	36B8B80A1F4AC4AF	GroupOptimization.TrimodularIP.Positive.fee_empty	thm:positive	HELPER	Empty support cost.
+TrimodularIP/Positive/Cost.lean	36B8B80A1F4AC4AF	GroupOptimization.TrimodularIP.Positive.fee_nonneg	thm:positive	HELPER	Nonnegative fee.
+TrimodularIP/Positive/Cost.lean	36B8B80A1F4AC4AF	GroupOptimization.TrimodularIP.Positive.fee_mono	thm:positive	HELPER	Monotone fee.
+TrimodularIP/Positive/Cost.lean	36B8B80A1F4AC4AF	GroupOptimization.TrimodularIP.Positive.fee_union	thm:positive	HELPER	Union bound.
+TrimodularIP/Positive/Cost.lean	36B8B80A1F4AC4AF	GroupOptimization.TrimodularIP.Positive.fee_iUnion	thm:positive	HELPER	Finite union estimate.
+TrimodularIP/Positive/Cost.lean	36B8B80A1F4AC4AF	GroupOptimization.TrimodularIP.Positive.Loss.price	thm:positive	HELPER	Loss bounded by fee.
+TrimodularIP/Positive/Cost.lean	36B8B80A1F4AC4AF	GroupOptimization.TrimodularIP.Positive.Loss.ray	thm:positive	HELPER	Ray support pays exact loss.
+TrimodularIP/Positive/Cost.lean	36B8B80A1F4AC4AF	GroupOptimization.TrimodularIP.Positive.Loss.vertex	thm:positive	HELPER	Support fee at a chart vertex.
+TrimodularIP/Positive/Cost.lean	36B8B80A1F4AC4AF	GroupOptimization.TrimodularIP.Positive.Loss.direction	thm:positive	HELPER	Bound newly used positions by old loss.
+TrimodularIP/Positive/Delete.lean	FB1C553C82487819	GroupOptimization.TrimodularIP.Positive.Listed	thm:positive	HELPER	Listed gain-one support condition.
+TrimodularIP/Positive/Delete.lean	FB1C553C82487819	GroupOptimization.TrimodularIP.Positive.Trial.reduce	lem:tangent	PARTIAL	Quantitative restricted tangent deletion on trials with weight at least epsilon times the original minus twice the price multiplier.
+TrimodularIP/Positive/Finite.lean	79376F2A830BBDE0	GroupOptimization.TrimodularIP.Positive.FiniteObstruction	lem:finite	HELPER	Local finite obstruction expressed by cancellations under H2.
+TrimodularIP/Positive/Finite.lean	79376F2A830BBDE0	GroupOptimization.TrimodularIP.Positive.anchors_of_finite	thm:positive	HELPER	Scalar patch consequences from finite obstruction and earlier projection results.
+TrimodularIP/Positive/Finite.lean	79376F2A830BBDE0	GroupOptimization.TrimodularIP.positiveGains_of_finite	thm:positive	PARTIAL	Positive gains assuming integral decompositions, earlier site facts and finite obstruction.
+TrimodularIP/Positive/Finite.lean	79376F2A830BBDE0	GroupOptimization.TrimodularIP.mass_of_integral_finite	thm:mass	PARTIAL	Mass bound conditional on the same three inputs.
+TrimodularIP/Positive/GoodBound.lean	3F5A79D1E78458EB	GroupOptimization.TrimodularIP.Positive.Listed.bound	thm:positive	HELPER	Listed weight under gain range bound via batching.
+TrimodularIP/Positive/GoodBound.lean	3F5A79D1E78458EB	GroupOptimization.TrimodularIP.Positive.old_tangent	thm:positive	HELPER	Scaled difference gives a tangent.
+TrimodularIP/Positive/GoodBound.lean	3F5A79D1E78458EB	GroupOptimization.TrimodularIP.Positive.Trial.pair_bound	thm:positive	HELPER	Trial bound with a half anchor and no cheap pair extension.
+TrimodularIP/Positive/Join.lean	4BCA991577C65A67	GroupOptimization.TrimodularIP.Positive.join_supports	thm:positive	HELPER	Aggregate supports with bounded total price.
+TrimodularIP/Positive/Join.lean	4BCA991577C65A67	GroupOptimization.TrimodularIP.Positive.Fiber.within	thm:positive	HELPER	Fiber with no outside marks stays within.
+TrimodularIP/Positive/Join.lean	4BCA991577C65A67	GroupOptimization.TrimodularIP.Positive.Fiber.down	thm:positive	HELPER	Fiber restriction to fewer sites.
+TrimodularIP/Positive/Join.lean	4BCA991577C65A67	GroupOptimization.TrimodularIP.Positive.pair_supports	thm:positive	HELPER	Aggregate cheap pair supports with quadratic budget.
+TrimodularIP/Positive/Join.lean	4BCA991577C65A67	GroupOptimization.TrimodularIP.Positive.triple_supports	thm:positive	HELPER	Aggregate cheap midpoint supports with cubic budget.
+TrimodularIP/Positive/OneVertex.lean	2D5B22F2F13ACE12	GroupOptimization.TrimodularIP.Positive.ray_half	thm:positive	HELPER	Half a unit gain ray is feasible.
+TrimodularIP/Positive/OneVertex.lean	2D5B22F2F13ACE12	GroupOptimization.TrimodularIP.Positive.Anchors.half_extreme	thm:positive	HELPER	Extremality at half for a singleton patch.
+TrimodularIP/Positive/OneVertex.lean	2D5B22F2F13ACE12	GroupOptimization.TrimodularIP.Positive.Context.half_vertex	thm:positive	HELPER	Cheap vertex above half a marked position.
+TrimodularIP/Positive/PairSlope.lean	219344F732FCBAA4	GroupOptimization.TrimodularIP.Positive.gain_step	thm:positive	HELPER	Linear gain along displacement.
+TrimodularIP/Positive/PairSlope.lean	219344F732FCBAA4	GroupOptimization.TrimodularIP.Positive.Step.old_nn	thm:positive	HELPER	Old price term nonnegative.
+TrimodularIP/Positive/PairSlope.lean	219344F732FCBAA4	GroupOptimization.TrimodularIP.Positive.Trial.pair_slope	thm:positive	HELPER	Gain slope at a half anchor without cheap pairs.
+TrimodularIP/Positive/Patch.lean	2C2AE33281DE32E8	GroupOptimization.TrimodularIP.Positive.Patch	thm:positive	HELPER	Localized data excluding targets and unit fibers.
+TrimodularIP/Positive/Patch.lean	2C2AE33281DE32E8	GroupOptimization.TrimodularIP.Positive.Within	thm:positive	HELPER	Support restriction relative to visible sites.
+TrimodularIP/Positive/Patch.lean	2C2AE33281DE32E8	GroupOptimization.TrimodularIP.Positive.Within.union	thm:positive	HELPER	Union respects restriction.
+TrimodularIP/Positive/Patch.lean	2C2AE33281DE32E8	GroupOptimization.TrimodularIP.Positive.Within.sum	thm:positive	HELPER	Site sums agree under restriction.
+TrimodularIP/Positive/Patch.lean	2C2AE33281DE32E8	GroupOptimization.TrimodularIP.Positive.Within.fiber	thm:positive	HELPER	Transport to ambient fiber.
+TrimodularIP/Positive/Patch.lean	2C2AE33281DE32E8	GroupOptimization.TrimodularIP.Positive.Context	thm:positive	HELPER	Context with priced loss, costly unit fibers and cheap lifts.
+TrimodularIP/Positive/Patch.lean	2C2AE33281DE32E8	GroupOptimization.TrimodularIP.Positive.Context.patch	thm:positive	HELPER	Add inexpensive lifts to a prescribed support.
+TrimodularIP/Positive/PriceOne.lean	C0DD49C8BFEF43CB	GroupOptimization.TrimodularIP.Positive.Controls	thm:positive	HELPER	Height-one obstruction as a uniform bound.
+TrimodularIP/Positive/PriceOne.lean	C0DD49C8BFEF43CB	GroupOptimization.TrimodularIP.Positive.Family.site_cap	thm:positive	HELPER	Weight at a single site at most one.
+TrimodularIP/Positive/PriceOne.lean	C0DD49C8BFEF43CB	GroupOptimization.TrimodularIP.Positive.Family.at_one	thm:positive	HELPER	Unit vertex gives height data.
+TrimodularIP/Positive/PriceOne.lean	C0DD49C8BFEF43CB	GroupOptimization.TrimodularIP.Positive.ExpensiveUnits	thm:positive	HELPER	All unit fibers require appreciable cost.
+TrimodularIP/Positive/PriceOne.lean	C0DD49C8BFEF43CB	GroupOptimization.TrimodularIP.Positive.Family.expensive	thm:positive	HELPER	Large mass forces expensive unit fibers.
+TrimodularIP/Positive/ProjectedBounds.lean	018BB0AC38D44491	GroupOptimization.TrimodularIP.Positive.Corresponds.hit_le	thm:positive	HELPER	Hit inequality transferred to original coordinates.
+TrimodularIP/Positive/ProjectedBounds.lean	018BB0AC38D44491	GroupOptimization.TrimodularIP.Positive.Corresponds.cover_le	thm:positive	HELPER	Cover inequality in original coordinates.
+TrimodularIP/Positive/ProjectedBounds.lean	018BB0AC38D44491	GroupOptimization.TrimodularIP.Positive.Corresponds.link	thm:positive	HELPER	Pair hit implies scalar link.
+TrimodularIP/Positive/ProjectedBounds.lean	018BB0AC38D44491	GroupOptimization.TrimodularIP.Positive.Corresponds.joint	thm:positive	HELPER	Triple coverage implies scalar joint inequality.
+TrimodularIP/Positive/Restriction.lean	7C7EE77CCDD6CFFE	GroupOptimization.TrimodularIP.Positive.restrict_rows	thm:positive	HELPER	Stacked rows in face coordinates.
+TrimodularIP/Positive/Restriction.lean	7C7EE77CCDD6CFFE	GroupOptimization.TrimodularIP.Positive.restrict_eval	thm:positive	HELPER	Position evaluation in new coordinates.
+TrimodularIP/Positive/Restriction.lean	7C7EE77CCDD6CFFE	GroupOptimization.TrimodularIP.Positive.restrict_slab	thm:positive	HELPER	Slab equivalence.
+TrimodularIP/Positive/Restriction.lean	7C7EE77CCDD6CFFE	GroupOptimization.TrimodularIP.Positive.Local.restrict_eq	thm:positive	HELPER	Site congruence after restriction.
+TrimodularIP/Positive/Restriction.lean	7C7EE77CCDD6CFFE	GroupOptimization.TrimodularIP.Positive.Local.chart_data	thm:positive	HELPER	H1 in a nonempty face chart with minor bound.
+TrimodularIP/Positive/Sampling.lean	F7435ADEB5C6E68B	GroupOptimization.TrimodularIP.Positive.mass_nonneg	thm:positive	HELPER	Nonnegative site mass.
+TrimodularIP/Positive/Sampling.lean	F7435ADEB5C6E68B	GroupOptimization.TrimodularIP.Positive.mass_mono	thm:positive	HELPER	Site mass monotone.
+TrimodularIP/Positive/Sampling.lean	F7435ADEB5C6E68B	GroupOptimization.TrimodularIP.Positive.mass_union	thm:positive	HELPER	Mass subadditive.
+TrimodularIP/Positive/Sampling.lean	F7435ADEB5C6E68B	GroupOptimization.TrimodularIP.Positive.mass_many	thm:positive	HELPER	Mass of finite union.
+TrimodularIP/Positive/Sampling.lean	F7435ADEB5C6E68B	GroupOptimization.TrimodularIP.Positive.Tails	thm:positive	HELPER	Three tail bounds on listed site mass.
+TrimodularIP/Positive/Sampling.lean	F7435ADEB5C6E68B	GroupOptimization.TrimodularIP.Positive.budget	thm:positive	HELPER	Sampling budget.
+TrimodularIP/Positive/Sampling.lean	F7435ADEB5C6E68B	GroupOptimization.TrimodularIP.Positive.Tails.next	thm:positive	HELPER	A new compatible site under budget condition.
+TrimodularIP/Positive/Sampling.lean	F7435ADEB5C6E68B	GroupOptimization.TrimodularIP.Positive.Orient	thm:positive	HELPER	Orientation conditions on selected pairs and triples.
+TrimodularIP/Positive/Sampling.lean	F7435ADEB5C6E68B	GroupOptimization.TrimodularIP.Positive.Tails.select	thm:positive	HELPER	Deterministic selection by mass.
+TrimodularIP/Positive/Theorem.lean	D93E1233A09215BB	GroupOptimization.TrimodularIP.Positive.discard	thm:positive	HELPER	Discard costly rays at expense at most twice reciprocal threshold.
+TrimodularIP/Positive/Theorem.lean	D93E1233A09215BB	GroupOptimization.TrimodularIP.Positive.positive	thm:positive	PARTIAL	Full positive gains conclusion given integral decomposition, height-one and patch consequences.
+TrimodularIP/Positive/Theorem.lean	D93E1233A09215BB	GroupOptimization.TrimodularIP.positiveGains	thm:positive	PARTIAL	Same conclusion given integral decomposition, earlier site facts and patch assumptions.
+TrimodularIP/Positive/Theorem.lean	D93E1233A09215BB	GroupOptimization.TrimodularIP.mass_of_integral_sites	thm:mass	PARTIAL	Mass bound with the preceding three assumptions.
+TrimodularIP/Positive/Trial.lean	8E12438F111B0092	GroupOptimization.TrimodularIP.Positive.region	thm:positive	HELPER	Anchor and leaf region.
+TrimodularIP/Positive/Trial.lean	8E12438F111B0092	GroupOptimization.TrimodularIP.Positive.Trial	thm:positive	HELPER	Trial data with chart and zero leaves.
+TrimodularIP/Positive/Trial.lean	8E12438F111B0092	GroupOptimization.TrimodularIP.Positive.Trial.display	thm:positive	HELPER	Display from trial.
+TrimodularIP/Positive/Trial.lean	8E12438F111B0092	GroupOptimization.TrimodularIP.Positive.Step	thm:positive	HELPER	On-face nonnegative tangent circuit.
+TrimodularIP/Positive/Trial.lean	8E12438F111B0092	GroupOptimization.TrimodularIP.Positive.active	thm:positive	HELPER	Active leaves.
+TrimodularIP/Positive/Trial.lean	8E12438F111B0092	GroupOptimization.TrimodularIP.Positive.Trial.reads	thm:positive	HELPER	Binary readings of active leaves.
+TrimodularIP/Positive/Trial.lean	8E12438F111B0092	GroupOptimization.TrimodularIP.Positive.Trial.count	thm:positive	HELPER	Count active leaves by weight.
+TrimodularIP/Positive/Trial.lean	8E12438F111B0092	GroupOptimization.TrimodularIP.Positive.Trial.visible	thm:positive	HELPER	Step enlarges support only at active leaves among sites.
+TrimodularIP/Positive/Trial.lean	8E12438F111B0092	GroupOptimization.TrimodularIP.Positive.On.add_smul	thm:positive	HELPER	A step remains on support.
+TrimodularIP/Positive/Trial.lean	8E12438F111B0092	GroupOptimization.TrimodularIP.Positive.Trial.patch	thm:positive	HELPER	Cheap patch containing the trial step.
+TrimodularIP/Positive/TripleSlope.lean	8C0397DCBEF3F993	GroupOptimization.TrimodularIP.Positive.Trial.unique_leaf	thm:positive	HELPER	One active leaf at gain two produces prescribed midpoint.
+TrimodularIP/Positive/TripleSlope.lean	8C0397DCBEF3F993	GroupOptimization.TrimodularIP.Positive.Trial.triple_slope	thm:positive	HELPER	Slope bound in absence of cheap triples.

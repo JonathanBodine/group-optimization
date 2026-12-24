@@ -1,0 +1,87 @@
+File	SHA	Name	Label	Verdict	Scope
+TrimodularIP/Sites/Divergence.lean	2D5D7FC8A304E866	GroupOptimization.TrimodularIP.Sites.Projection.thin_price	sub:origin	HELPER	A bounded price meeting all unit lifts implies a finite thinness bound.
+TrimodularIP/Sites/Divergence.lean	2D5D7FC8A304E866	GroupOptimization.TrimodularIP.Sites.Projection.testCost_mono	sub:origin	HELPER	Test-family cost is monotone in its size parameter.
+TrimodularIP/Sites/Divergence.lean	2D5D7FC8A304E866	GroupOptimization.TrimodularIP.Sites.Projection.Global.card_le	sub:origin	HELPER	Cardinality bound with the common-point factor 78.
+TrimodularIP/Sites/Divergence.lean	2D5D7FC8A304E866	GroupOptimization.TrimodularIP.Sites.Projection.initialBound	sub:origin	HELPER	Explicit dependence on a real global threshold.
+TrimodularIP/Sites/Divergence.lean	2D5D7FC8A304E866	GroupOptimization.TrimodularIP.Sites.Projection.divergence	sub:origin	HELPER	A bound on the global minimum bounds the initial site count.
+TrimodularIP/Sites/Divergence.lean	2D5D7FC8A304E866	GroupOptimization.TrimodularIP.Sites.Projection.UniformGlobal	sub:origin	HELPER	A chart-independent uniform upper bound on global minimal site mass.
+TrimodularIP/Sites/Divergence.lean	2D5D7FC8A304E866	GroupOptimization.TrimodularIP.Sites.Projection.integral_of_global	thm:integral	PARTIAL	Derives the integral decompositions theorem conditional on UniformGlobal.
+TrimodularIP/Sites/ModularBound.lean	5A0C9DE3F40DD4DC	GroupOptimization.TrimodularIP.Sites.Projection.Modular.bits	sub:origin	HELPER	Bit pattern extended by zero off the tested rows.
+TrimodularIP/Sites/ModularBound.lean	5A0C9DE3F40DD4DC	GroupOptimization.TrimodularIP.Sites.Projection.Modular.pattern	sub:origin	HELPER	The extension satisfies the pattern predicate.
+TrimodularIP/Sites/ModularBound.lean	5A0C9DE3F40DD4DC	GroupOptimization.TrimodularIP.Sites.Projection.Modular.tests	sub:origin	HELPER	One test per row and binary tuple. Every negative unit lift violates some test.
+TrimodularIP/Sites/ModularBound.lean	5A0C9DE3F40DD4DC	GroupOptimization.TrimodularIP.Sites.Projection.Modular.cost	sub:origin	HELPER	Aggregate cost with the factor 78 converting to initial prices.
+TrimodularIP/Sites/ModularBound.lean	5A0C9DE3F40DD4DC	GroupOptimization.TrimodularIP.Sites.Projection.Modular.bound	sub:origin	HELPER	Finite quantitative version of the absence of small modular dependences.
+TrimodularIP/Sites/ModularCircuit.lean	5461DA2F523EF427	GroupOptimization.TrimodularIP.Sites.Projection.Modular.both	sub:origin	HELPER	Both signed copies of each physical coefficient row.
+TrimodularIP/Sites/ModularCircuit.lean	5461DA2F523EF427	GroupOptimization.TrimodularIP.Sites.Projection.Modular.eval_both	sub:origin	HELPER	Oriented evaluation of the signed row matrix.
+TrimodularIP/Sites/ModularCircuit.lean	5461DA2F523EF427	GroupOptimization.TrimodularIP.Sites.Projection.Modular.small	sub:origin	HELPER	Primitive dependence coefficients are bounded by three.
+TrimodularIP/Sites/ModularCircuit.lean	5461DA2F523EF427	GroupOptimization.TrimodularIP.Sites.Projection.Modular.stable_farkas	sub:origin	HELPER	A nonnegative Farkas circuit separates an infeasible stable system.
+TrimodularIP/Sites/ModularCircuit.lean	5461DA2F523EF427	GroupOptimization.TrimodularIP.Sites.Projection.Modular.side	sub:origin	HELPER	Bounds with fixed equalities on the tested rows.
+TrimodularIP/Sites/ModularCircuit.lean	5461DA2F523EF427	GroupOptimization.TrimodularIP.Sites.Projection.Modular.separator	sub:origin	HELPER	A separating circuit for an empty tuple face.
+TrimodularIP/Sites/ModularCost.lean	6C0F30E039FE954E	GroupOptimization.TrimodularIP.Sites.Projection.Modular.outside	sub:origin	HELPER	Retains coefficients outside the tested row set.
+TrimodularIP/Sites/ModularCost.lean	6C0F30E039FE954E	GroupOptimization.TrimodularIP.Sites.Projection.Modular.diff	sub:origin	HELPER	Difference of the two oriented coefficients.
+TrimodularIP/Sites/ModularCost.lean	6C0F30E039FE954E	GroupOptimization.TrimodularIP.Sites.Projection.Modular.aux_cost	sub:origin	HELPER	Strict estimate on the exterior slack sum from a separator.
+TrimodularIP/Sites/ModularCost.lean	6C0F30E039FE954E	GroupOptimization.TrimodularIP.Sites.Projection.Modular.bit_test	sub:origin	HELPER	One bounded cost test that rules out the compatible pattern on all target points.
+TrimodularIP/Sites/ModularFace.lean	56C8F16317B50C14	GroupOptimization.TrimodularIP.Sites.Projection.Modular.full	sub:origin	HELPER	Physical coefficients have full column rank.
+TrimodularIP/Sites/ModularFace.lean	56C8F16317B50C14	GroupOptimization.TrimodularIP.Sites.Projection.Modular.physical_preimage	sub:origin	HELPER	Integral physical preimage of a target point.
+TrimodularIP/Sites/ModularFace.lean	56C8F16317B50C14	GroupOptimization.TrimodularIP.Sites.Projection.Modular.no_face	sub:origin	HELPER	A compatible binary pattern on the modularly dependent rows defines an empty face.
+TrimodularIP/Sites/NegativeLift.lean	77B4B682EF93E218	GroupOptimization.TrimodularIP.Sites.Projection.neg_target	sub:origin	HELPER	The negative unit lift lies in the target coset.
+TrimodularIP/Sites/NegativeLift.lean	77B4B682EF93E218	GroupOptimization.TrimodularIP.Sites.Projection.neg_reading	sub:origin	HELPER	Loose readings on a negative lift remain inside their box.
+TrimodularIP/Sites/NegativeLift.lean	77B4B682EF93E218	GroupOptimization.TrimodularIP.Sites.Projection.neg_range	sub:origin	HELPER	All atomic slack values lie between minus one and two.
+TrimodularIP/Sites/NegativeLift.lean	77B4B682EF93E218	GroupOptimization.TrimodularIP.Sites.Projection.lowerPart	sub:origin	HELPER	Multiplicities of lower position slacks.
+TrimodularIP/Sites/NegativeLift.lean	77B4B682EF93E218	GroupOptimization.TrimodularIP.Sites.Projection.lower_nn	sub:origin	HELPER	Nonnegative lower multiplicities.
+TrimodularIP/Sites/NegativeLift.lean	77B4B682EF93E218	GroupOptimization.TrimodularIP.Sites.Projection.lower_value	sub:origin	HELPER	The full slack dominates the lower contribution at a slab point.
+TrimodularIP/Sites/NegativeLift.lean	77B4B682EF93E218	GroupOptimization.TrimodularIP.Sites.Projection.lower_hit	sub:origin	HELPER	A violated combination at a negative lift uses a lower position met by that lift.
+TrimodularIP/Sites/Penalty.lean	54A960179C7DD92A	GroupOptimization.TrimodularIP.Sites.Projection.Change.neg_range	sub:origin	HELPER	Negative unit lifts map to positions between minus one and two.
+TrimodularIP/Sites/Penalty.lean	54A960179C7DD92A	GroupOptimization.TrimodularIP.Sites.Projection.lower_cost	sub:origin	HELPER	Initial lower position cost bounded by 78 times common-point slack.
+TrimodularIP/Sites/Penalty.lean	54A960179C7DD92A	GroupOptimization.TrimodularIP.Sites.Projection.testCost	sub:origin	HELPER	Four readings per site give the family cost bound.
+TrimodularIP/Sites/Penalty.lean	54A960179C7DD92A	GroupOptimization.TrimodularIP.Sites.Projection.Change.price	sub:origin	HELPER	Aggregated price meets every initial lift with cost controlled by the new site count.
+TrimodularIP/Sites/Shift.lean	A415BCB83CB14FEB	GroupOptimization.TrimodularIP.Sites.Projection.recession_vertex	clm:shift	HELPER	A centered reading of one makes the one-third point a vertex.
+TrimodularIP/Sites/Shift.lean	A415BCB83CB14FEB	GroupOptimization.TrimodularIP.Sites.Projection.thirdStep	clm:shift	HELPER	The displacement by one third of the ray.
+TrimodularIP/Sites/Shift.lean	A415BCB83CB14FEB	GroupOptimization.TrimodularIP.Sites.Projection.shift	clm:shift	PARTIAL	Vertex, zero site mass, new H1 and H2 chart and transfer of global minimality and its value. Other clauses use the SitesMap lemmas.
+TrimodularIP/Sites/Shift.lean	A415BCB83CB14FEB	GroupOptimization.TrimodularIP.Sites.Projection.SitesMap.shift_position	clm:shift	PARTIAL	Both position transitions, with the correct sign on the new centered row.
+TrimodularIP/Sites/Shift.lean	A415BCB83CB14FEB	GroupOptimization.TrimodularIP.Sites.Projection.SitesMap.shift_centered	clm:shift	PARTIAL	All three centered transitions and preservation of freeness at derivative zero.
+TrimodularIP/Sites/Shift.lean	A415BCB83CB14FEB	GroupOptimization.TrimodularIP.Sites.Projection.SitesMap.shift_minimum	clm:shift	PARTIAL	Equality of unit minimum values for forms vanishing on the ray.
+TrimodularIP/Sites/ShiftCone.lean	CEC7C38346B36C56	GroupOptimization.TrimodularIP.Sites.Projection.small_slab	clm:shift	HELPER	Small positive multiples of cone points lie in the slab.
+TrimodularIP/Sites/ShiftCone.lean	CEC7C38346B36C56	GroupOptimization.TrimodularIP.Sites.Projection.SitesMap.realize	clm:shift	PARTIAL	An original cone vector moves into the shifted cone modulo the shift line.
+TrimodularIP/Sites/ShiftCone.lean	CEC7C38346B36C56	GroupOptimization.TrimodularIP.Sites.Projection.SitesMap.reverse_realize	clm:shift	PARTIAL	A shifted cone vector moves into the original cone modulo the shift line.
+TrimodularIP/Sites/ShiftCone.lean	CEC7C38346B36C56	GroupOptimization.TrimodularIP.Sites.Projection.SitesMap.coordinate	clm:shift	HELPER	Linear direction coordinates agree at corresponding sites.
+TrimodularIP/Sites/ShiftCone.lean	CEC7C38346B36C56	GroupOptimization.TrimodularIP.Sites.Projection.SitesMap.Correspond.values	clm:shift	HELPER	Identical lower-bound sets over corresponding indicator fibers.
+TrimodularIP/Sites/ShiftCone.lean	CEC7C38346B36C56	GroupOptimization.TrimodularIP.Sites.Projection.SitesMap.free	clm:shift	HELPER	Freeness equivalence for forms vanishing on the displacement.
+TrimodularIP/Sites/ShiftCone.lean	CEC7C38346B36C56	GroupOptimization.TrimodularIP.Sites.Projection.SitesMap.lower	clm:shift	HELPER	Unit lower-bound equivalence for forms vanishing on the displacement.
+TrimodularIP/Sites/ShiftData.lean	A99DE0DC921B2B93	GroupOptimization.TrimodularIP.Sites.Projection.lift_from_half	clm:shift	HELPER	A projected half point gives an integral unit lift.
+TrimodularIP/Sites/ShiftData.lean	A99DE0DC921B2B93	GroupOptimization.TrimodularIP.Sites.Projection.SitesMap.weight	clm:shift	HELPER	The full site mass is preserved under chart transport.
+TrimodularIP/Sites/ShiftData.lean	A99DE0DC921B2B93	GroupOptimization.TrimodularIP.Sites.Projection.SitesMap.over_half	clm:shift	HELPER	Half-site fiber identification.
+TrimodularIP/Sites/ShiftData.lean	A99DE0DC921B2B93	GroupOptimization.TrimodularIP.Sites.Projection.SitesMap.data	clm:shift	HELPER	Local data are preserved by the site chart.
+TrimodularIP/Sites/ShiftData.lean	A99DE0DC921B2B93	GroupOptimization.TrimodularIP.Sites.Projection.SitesMap.global	clm:shift	HELPER	Global minimality passes to the new chart.
+TrimodularIP/Sites/ShiftData.lean	A99DE0DC921B2B93	GroupOptimization.TrimodularIP.Sites.Projection.shift_data	clm:shift	HELPER	New chart and local hypotheses at any zero-height vertex, including global transfer.
+TrimodularIP/Sites/ShiftProjection.lean	8F393B09B2740150	GroupOptimization.TrimodularIP.Sites.Projection.SitesMap.undo	clm:shift	HELPER	Explicit solution to the affine coordinate change.
+TrimodularIP/Sites/ShiftProjection.lean	8F393B09B2740150	GroupOptimization.TrimodularIP.Sites.Projection.SitesMap.inverse	clm:shift	HELPER	Inverse site-preserving chart map.
+TrimodularIP/Sites/ShiftProjection.lean	8F393B09B2740150	GroupOptimization.TrimodularIP.Sites.Projection.SitesMap.projection	clm:shift	PARTIAL	Equality of projected feasible sets on corresponding site vectors.
+TrimodularIP/Sites/ShiftProjection.lean	8F393B09B2740150	GroupOptimization.TrimodularIP.Sites.Projection.SitesMap.beta_preserved	clm:shift	HELPER	Preserves the constant in a site cancellation.
+TrimodularIP/Sites/ShiftProjection.lean	8F393B09B2740150	GroupOptimization.TrimodularIP.Sites.Projection.SitesMap.preserve	clm:shift	HELPER	Positive-bound cancellations retain their slack evaluation and all site coefficients.
+TrimodularIP/Sites/ShiftRows.lean	6BFC3629D06A4DA8	GroupOptimization.TrimodularIP.Sites.Projection.Change.from_zero	clm:shift	HELPER	Zero slack transfers to a position row.
+TrimodularIP/Sites/ShiftRows.lean	6BFC3629D06A4DA8	GroupOptimization.TrimodularIP.Sites.Projection.Change.from_third	clm:shift	HELPER	One-third slack transfers to a centered row with the stated sign.
+TrimodularIP/Sites/ShiftRows.lean	6BFC3629D06A4DA8	GroupOptimization.TrimodularIP.Sites.Projection.Change.position_zero	clm:shift	HELPER	A zero position remains a position.
+TrimodularIP/Sites/ShiftRows.lean	6BFC3629D06A4DA8	GroupOptimization.TrimodularIP.Sites.Projection.Change.position_third	clm:shift	HELPER	A one-third position becomes a negated centered reading.
+TrimodularIP/Sites/ShiftRows.lean	6BFC3629D06A4DA8	GroupOptimization.TrimodularIP.Sites.Projection.Change.centered_third	clm:shift	HELPER	A positive one-third centered reading becomes a negated position.
+TrimodularIP/Sites/ShiftRows.lean	6BFC3629D06A4DA8	GroupOptimization.TrimodularIP.Sites.Projection.Change.centered_negative	clm:shift	HELPER	A negative one-third centered reading changes sign.
+TrimodularIP/Sites/ShiftRows.lean	6BFC3629D06A4DA8	GroupOptimization.TrimodularIP.Sites.Projection.Change.centered_zero	clm:shift	HELPER	A vanishing centered reading persists.
+TrimodularIP/Sites/ShiftRows.lean	6BFC3629D06A4DA8	GroupOptimization.TrimodularIP.Sites.Projection.min_free	clm:shift	HELPER	Attainment and a unit fiber bound imply freeness.
+TrimodularIP/Sites/ShiftRows.lean	6BFC3629D06A4DA8	GroupOptimization.TrimodularIP.Sites.Projection.SitesMap.unit_min	clm:shift	HELPER	Transported forms with zero value on the translation keep their unit minima.
+TrimodularIP/Sites/ShiftSets.lean	544F10F0E948825C	GroupOptimization.TrimodularIP.Sites.Projection.SitesMap.Correspond	clm:shift	HELPER	Site subsets identified through the chart equivalence.
+TrimodularIP/Sites/ShiftSets.lean	544F10F0E948825C	GroupOptimization.TrimodularIP.Sites.Projection.SitesMap.Correspond.symm	clm:shift	HELPER	Correspondence is symmetric.
+TrimodularIP/Sites/ShiftSets.lean	544F10F0E948825C	GroupOptimization.TrimodularIP.Sites.Projection.SitesMap.Correspond.empty	clm:shift	HELPER	Empty sets correspond.
+TrimodularIP/Sites/ShiftSets.lean	544F10F0E948825C	GroupOptimization.TrimodularIP.Sites.Projection.SitesMap.Correspond.single	clm:shift	HELPER	Individual sites correspond.
+TrimodularIP/Sites/ShiftSets.lean	544F10F0E948825C	GroupOptimization.TrimodularIP.Sites.Projection.SitesMap.Correspond.union	clm:shift	HELPER	Correspondence respects unions.
+TrimodularIP/Sites/ShiftSets.lean	544F10F0E948825C	GroupOptimization.TrimodularIP.Sites.Projection.SitesMap.Correspond.move	clm:shift	HELPER	Transfer of a fixed cancellation coefficient on a subset.
+TrimodularIP/Sites/ShiftSets.lean	544F10F0E948825C	GroupOptimization.TrimodularIP.Sites.Projection.SitesMap.Correspond.hit	clm:shift	PARTIAL	Hit sets are preserved in both directions.
+TrimodularIP/Sites/ShiftSets.lean	544F10F0E948825C	GroupOptimization.TrimodularIP.Sites.Projection.SitesMap.Correspond.covered	clm:shift	HELPER	Preservation of joint coverability.
+TrimodularIP/Sites/SiteChange.lean	173F0F56360BBC68	GroupOptimization.TrimodularIP.Sites.Projection.zero_at_sites	clm:shift	HELPER	Every site vanishes at zero total mass in the slab.
+TrimodularIP/Sites/SiteChange.lean	173F0F56360BBC68	GroupOptimization.TrimodularIP.Sites.Projection.zero_chart	clm:shift	HELPER	A vertex of site mass zero or one has denominator three under exclusion.
+TrimodularIP/Sites/SiteChange.lean	173F0F56360BBC68	GroupOptimization.TrimodularIP.Sites.Projection.Change.keep	clm:shift	HELPER	A zero position is retained with identical slack.
+TrimodularIP/Sites/SiteChange.lean	173F0F56360BBC68	GroupOptimization.TrimodularIP.Sites.Projection.SitesMap	clm:shift	HELPER	Affine chart equivalence preserving all site coordinates via an index equivalence.
+TrimodularIP/Sites/SiteChange.lean	173F0F56360BBC68	GroupOptimization.TrimodularIP.Sites.Projection.Change.sites	clm:shift	HELPER	Construction of the site equivalence at a zero-mass vertex.
+TrimodularIP/Sites/Subsum.lean	81DD8D45904F6CDD	GroupOptimization.TrimodularIP.Sites.Projection.SitesMap.pull_support	clm:shift	HELPER	Slack pullback with explicit origins for supported atoms.
+TrimodularIP/Sites/Subsum.lean	81DD8D45904F6CDD	GroupOptimization.TrimodularIP.Sites.Projection.SitesMap.pull_orth	clm:shift	HELPER	Orthogonality of pulled-back site cancellations.
+TrimodularIP/Sites/Subsum.lean	81DD8D45904F6CDD	GroupOptimization.TrimodularIP.Sites.Projection.SitesMap.push_orth	clm:shift	HELPER	Orthogonality in the reverse direction.
+TrimodularIP/Sites/Subsum.lean	81DD8D45904F6CDD	GroupOptimization.TrimodularIP.Sites.Projection.SitesMap.subsum	clm:shift	HELPER	Expansion of a transported cancellation into a supported binary subsum.

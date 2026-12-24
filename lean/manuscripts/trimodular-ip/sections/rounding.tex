@@ -1,0 +1,557 @@
+\section{Rounding real packings and dyadic batching}\label{sec:round}
+
+With \cref{thm:integral} established, we now bridge from integral ray
+decompositions to real packings in \cref{thm:mass}. This section develops the
+shared tools used for both negative and positive gains in
+\cref{sec:negative,sec:positive}: a rounding lemma converting
+\cref{thm:integral} into an upper bound on bounded-coefficient linear forms
+(\cref{lem:round}), a finite-form position-deletion lemma (\cref{lem:delete}),
+a color-class selection lemma built from rainbow coloring and locally
+bipartite pair graphs (\cref{lem:color-select}), and a single qualitative
+dyadic batching lemma (\cref{lem:dyadic}).
+
+Retain $D$, $F$, $M_0 = \binom{D}{F}$, $K$, $Q_3$, and $\gamma$ from
+\cref{thm:mass}. Fix the first loose row and set $h = 3 F_1 \in \Z^{1 \times n}$.
+The \emph{gain} of a ray $r$ of $K$ is $hr \in \{-3, -2, -1, 0, 1, 2, 3\}$
+(since $|F_1 r| \le 1$). Because $h \equiv \gamma \pmod 3$, every charged ray
+of residue $1$ has gain either $1$ or $-2$. A \emph{packing below $z$} is a
+nonnegative real combination $u = \sum_r \lambda_r r$ of specified rays of $K$
+satisfying $Du \le Dz$; its \emph{weight} is $\sum_r \lambda_r$.
+
+\subsection{Random rounding, linear-form bounds, and position deletion}\label{sub:rounding}
+
+We first isolate the random rounding step, which will be applied both in
+\cref{lem:round} and in the dyadic batching of \cref{lem:dyadic}.
+
+\statementspace[6]
+\begin{lemma}[Six-fold random rounding]\label{lem:random-round}
+Under the matrix hypotheses of \cref{thm:mass}, for every vector $u \in K$
+there exists a finite-support random integral vector $V \in K \cap \Z^n$ lying
+in the support face of $u$ such that
+\[
+  \mathbb{E}[V] = 6u \qquad \text{and} \qquad
+  \|M_0(V - 6u)\|_\infty \le 6 \quad \text{almost surely.}
+\]
+\end{lemma}
+
+\begin{proof}
+Consider the bounded polytope
+\[
+  P_u = \bigl\{w \in \R^n : \lfloor M_0 u \rfloor \le M_0 w \le \lceil M_0 u \rceil\bigr\}.
+\]
+Because $u \in P_u$, Carath\'eodory's theorem expresses $u$ as a convex
+combination $u = \sum_t p_t w^{(t)}$ of vertices $w^{(t)}$ of $P_u$. In a
+lattice basis $B_0$ of $\{y \in \Z^n : \gamma y \equiv 0 \pmod 3\}$ (as in
+\cref{sub:origin}, with $|\det B_0| = 3$), the matrix $M_0 B_0$ is integral
+with all maximal minors of absolute value at most $3$ (as every maximal minor
+of $M_0$ has magnitude at most $1$). Therefore every vertex $w^{(t)}$ of $P_u$
+satisfies $6 w^{(t)} \in \Z^n$ (each basis determinant of $M_0 B_0$ lies in
+$\{\pm 1, \pm 2, \pm 3\}$ and hence divides $6$).
+Define $V = 6 w^{(t)}$ with probability $p_t$. Then $\mathbb{E}[V] = 6u$. For
+every row $f$ of $M_0$, $f w^{(t)}$ and $f u$ lie in the same unit interval
+$[\lfloor fu \rfloor, \lceil fu \rceil]$, so $|f(V - 6u)| = 6|f(w^{(t)} - u)| \le 6$.
+Finally, whenever $D_i u = 0$, the interval $[\lfloor 0 \rfloor, \lceil 0 \rceil]$
+forces $D_i w^{(t)} = 0$, and whenever $D_i u > 0$, $\lfloor D_i u \rfloor \ge 0$
+gives $D_i w^{(t)} \ge 0$; thus $V$ always lies in the support face of $u$
+inside $K$.
+\end{proof}
+
+\statementspace[6]
+\begin{lemma}[Bounding a linear form on a real packing]\label{lem:round}
+Assume the hypotheses of \cref{thm:mass}, allowing the slightly more general
+query condition $z \in K$, $\|M_0 z\|_\infty \le 2$, and $Lz \le 2$. Let
+$s \in K$ satisfy $Ds \le Dz$. Suppose that on the support face of $s$, a
+nonnegative linear form $h'$ satisfies $h' r = 0$ on every neutral ray $r$,
+$h' r \le b$ on every charged ray $r$, and coincides on that face with a
+linear combination of rows of $M_0$ whose absolute coefficients sum to at most
+$a$ (for fixed constants $a, b > 0$). Then
+\[
+  h' s \le \frac{100}{6}\,(b R_I + 6a),
+\]
+where $R_I$ is the absolute constant from \cref{thm:integral}.
+\end{lemma}
+
+\begin{proof}
+First note that every ray $r$ of $K$ with $\gamma r \equiv 2 \pmod 3$
+automatically belongs to $Q_3$ (as $Dr$ is binary and every entry of $Fr$
+lies in $\{-1/3, 2/3\}$), so by the hypothesis of \cref{thm:mass} it must
+satisfy $Lr > 1$.
+
+Apply \cref{lem:random-round} separately to $s/100$ and to $(z - s)/100$
+(both lie in $K$ since $Ds \le Dz$). In each case choose a deterministic
+realization $V \in K \cap \Z^n$ (in the support face of $s$) and
+$T \in K \cap \Z^n$ (in the support face of $z - s$) whose loss does not
+exceed its expectation:
+\[
+  LV \le \frac{6}{100} Ls, \qquad LT \le \frac{6}{100} L(z - s).
+\]
+Consider the integral vector $W = V + T \in K \cap \Z^n$. Its loss satisfies
+\[
+  LW \le \frac{6}{100} Lz \le \frac{12}{100} < 1,
+\]
+and by the triangle inequality,
+\[
+  \|M_0 W\|_\infty \le \|M_0(V - \tfrac{6}{100}s)\|_\infty
+    + \|M_0(T - \tfrac{6}{100}(z - s))\|_\infty
+    + \frac{6}{100} \|M_0 z\|_\infty
+    \le 6 + 6 + \frac{12}{100} < 13.
+\]
+We claim that the support face of $W$ contains no integral point
+$w \in Q_3 \cap \Z^n$ with $\gamma w \equiv 2 \pmod 3$. Indeed, for every
+position $D_i$, if $D_i W = 0$ then $D_i w = 0$ (as $w$ lies in the support
+face of $W$), while if $D_i W > 0$ then $D_i W \ge 1 \ge D_i w$ (by
+integrality of $DW$ and $w \in Q_3$). Thus $Dw \le DW$, and because $L$ is
+nonnegative on $K$ (hence a nonnegative combination of rows of $D$), we get
+$Lw \le LW < 1$, which contradicts the hypothesis of \cref{thm:mass}.
+
+Concatenating integral ray decompositions of $V$ and $T$ yields an integral
+ray decomposition of $W$. By \cref{thm:integral}, at most $R_I$ summands in
+this decomposition are charged; in particular, the decomposition of $V$ uses
+at most $R_I$ charged rays (all in the support face of $s$), so
+$h' V \le b R_I$. On the other hand, expressing $h'$ on the support face of
+$s$ as a combination of rows of $M_0$ with $\ell_1$-norm at most $a$ gives
+\[
+  \Bigl|h' V - \frac{6}{100}\, h' s\Bigr|
+  \le a\, \|M_0(V - \tfrac{6}{100} s)\|_\infty \le 6a.
+\]
+Therefore $\frac{6}{100} h' s \le h' V + 6a \le b R_I + 6a$, which gives the
+stated bound.
+\end{proof}
+
+We also record an LP-rounding deletion tool on TU cones that turns a
+relaxed linear lower bound into exact nonnegativity at controlled cost on a
+test vector $V$ (which need not belong to the cone).
+
+\statementspace[6]
+\begin{lemma}[Finite-form position deletion]\label{lem:delete}
+Let $D' \in \Z^{m' \times n'}$ be a TU matrix containing $I_{n'}$, with
+pointed cone $K' = \{y \in \R^{n'} : D' y \ge 0\}$, and let
+$Z_{\mathrm{old}} \subseteq \{1, \dots, m'\}$ be a distinguished set of rows.
+Let $V \in \R^{n'}$ satisfy $D'_i V \ge 0$ for every $i \in Z_{\mathrm{old}}$
+($V$ need not lie in $K'$). Suppose $\varphi \in \Z^{1 \times n'}$ is an
+integral linear form satisfying
+\[
+  \varphi + \psi \ge 0 \qquad \text{on } K'
+\]
+for some nonnegative linear combination $\psi = \sum_{i \in Z_{\mathrm{old}}}
+\beta_i D'_i$ ($\beta_i \ge 0$). Then there exists a subset
+$S_{\mathrm{del}} \subseteq Z_{\mathrm{old}}$ such that
+\[
+  \varphi \ge 0 \quad \text{on } K' \cap \{y : D'_i y = 0 \text{ for all } i \in S_{\mathrm{del}}\},
+  \qquad \text{and} \qquad
+  \sum_{i \in S_{\mathrm{del}}} D'_i V \le \psi V.
+\]
+\end{lemma}
+
+\begin{proof}
+Consider the linear program in variables $\alpha^+ \in \R_{\ge 0}^{m'}$ and
+$\alpha^- \in \R_{\ge 0}^{Z_{\mathrm{old}}}$:
+\[
+  \min\Biggl\{\sum_{i \in Z_{\mathrm{old}}} (D'_i V)\, \alpha^-_i :
+              (\alpha^+)^\top D' - \sum_{i \in Z_{\mathrm{old}}} \alpha^-_i D'_i = \varphi,\
+              \alpha^+ \ge 0,\ \alpha^- \ge 0\Biggr\}.
+\]
+Because $\varphi + \psi \ge 0$ on $K'$, Farkas' lemma provides
+$\alpha^+ \in \R_{\ge 0}^{m'}$ with $(\alpha^+)^\top D' = \varphi + \psi$;
+taking $\alpha^- = \beta \ge 0$ gives a feasible solution of objective value
+$\psi V$. Since all weights $D'_i V$ ($i \in Z_{\mathrm{old}}$) are
+nonnegative and all variables are nonnegative, the feasible polyhedron is
+pointed and the objective is bounded below by $0$, so an optimal vertex
+$(\alpha^+, \alpha^-)$ exists. The constraint matrix
+$[(D')^\top\ -(D'_{Z_{\mathrm{old}}})^\top]$ is TU (obtained by duplicating
+and negating columns of $(D')^\top$) and the right-hand side $\varphi^\top$ is
+integral, so by \cite[Theorem~19.1]{Schrijver} the optimal vertex
+$(\alpha^+, \alpha^-)$ is integral.
+
+Set $S_{\mathrm{del}} = \{i \in Z_{\mathrm{old}} : \alpha^-_i \ge 1\}$. On the
+face where $D'_i y = 0$ for all $i \in S_{\mathrm{del}}$, every term carrying
+$\alpha^-_i > 0$ vanishes, leaving $\varphi y = (\alpha^+)^\top D' y \ge 0$.
+Because $\alpha^-_i \ge 1$ on $S_{\mathrm{del}}$ and $D'_i V \ge 0$ throughout
+$Z_{\mathrm{old}}$,
+\[
+  \sum_{i \in S_{\mathrm{del}}} D'_i V
+  \le \sum_{i \in Z_{\mathrm{old}}} (D'_i V)\, \alpha^-_i
+  \le \psi V,
+\]
+completing the proof.
+\end{proof}
+
+\subsection{Rainbow coloring of marked coordinates}\label{sub:rainbow}
+
+In the remainder of this section we work inside a general TU kernel $V$ (with
+nonnegative cone $C = V_{\ge 0}$). A \emph{price} is a linear form nonnegative
+on $C$; by duality it admits a nonnegative representation in the coordinates
+of $V$. Write $X$ for a chosen collection of \emph{marked positions} (allowing
+copies of the same position as separate equal coordinates) and $s = \sum X_i$
+for their sum. Throughout \cref{sub:rainbow,sub:select}, we assume $|sq| \le 3$
+for every signed circuit $q$ of $V$. In position coordinates, a positive
+circuit of $V$ is the same as a primitive integral extreme ray of $C$.
+
+\statementspace[6]
+\begin{lemma}[Rainbow coloring of marked coordinates]\label{lem:rainbow}
+Fix $p \in \{2, 3\}$ and let $V$ be a TU kernel with marked positions summing
+to $s$ such that $|sq| \le 3$ on every circuit $q$ of $V$. Set
+$\delta = 10^{-7}$. If a price $c$ satisfies $cq \ge 1$ for every positive
+circuit $q$ of $V$ with $sq \not\equiv 0 \pmod p$, then the marked positions
+can be colored with $p$ colors so that every positive circuit $q$ of $V$ with
+$sq = p$ and $cq < \delta$ uses all $p$ colors.
+\end{lemma}
+
+\begin{proof}
+Fix to zero and discard every coordinate that vanishes identically on
+$C = V_{\ge 0}$. The surviving coordinates admit a strictly positive vector in
+$C$ (obtained by summing one nonnegative witness per coordinate); we repeat
+this convention whenever further coordinates are fixed to zero.
+
+Set $M_1 = 10^6$. Choose multipliers $\lambda_i \in [0, 1]$ on the marked
+positions minimizing $\sum_i \lambda_i$ subject to the condition that
+\[
+  d = c + \frac{\lambda X - s}{M_1} \ge 0 \qquad \text{on } C.
+\]
+The choice $\lambda = \mathbf{1}$ is feasible (giving $d = c \ge 0$), so a
+minimizer exists. Let $U$ be the support of the face $\{v \in C : dv = 0\}$.
+Every positive circuit $q$ supported in $U$ satisfies $dq = 0$, hence
+$sq \equiv 0 \pmod p$ (otherwise $cq \ge 1$ while $sq \le 3$ would give
+$dq \ge 1 - 3/M_1 > 0$). Moreover, every marked position $i \notin U$ has
+$\lambda_i = 0$: otherwise decreasing $\lambda_i$ slightly would preserve
+$dq \ge 0$ on all finitely many positive circuits of $C$ (every positive
+circuit using $i$ has $dq > 0$). Consequently, any positive circuit $q$ using
+at least one marked position outside $U$ satisfies
+\[
+  0 \le dq \le cq - \frac{1}{M_1} \implies cq \ge \frac{1}{M_1} > \delta.
+\]
+Thus we only need to color the marked positions inside $U$ (coloring outside
+marks arbitrarily).
+
+Fix all outside marks to zero, discard coordinates forced to zero on $C$, and
+project $V$ away from $U$ to $V_1 = V|_{U^c}$. Because $U$ is the support of a
+nonnegative vector in $C$ (the sum of witnesses on the face $d = 0$) on which
+$d = 0$ and $s \equiv 0 \pmod p$, both the price $d$ and the character
+$s \bmod p$ descend to $V_1$ by \cref{lem:tu-basics}(c). Every charged
+positive circuit $q_1$ of $V_1$ lifts to a positive circuit $q$ of $V$
+(\cref{lem:tu-basics}(d)), which is charged and satisfies
+$d q_1 = d q = cq + (\lambda X - s)q / M_1 \ge 1 - 3/M_1$.
+
+Decompose $V_1$ into connected components (\cref{lem:tu-basics}(e)) and absorb
+every component of $V_1$ with trivial character into the internal coordinates
+(deleting its coordinates from the exterior set $E'$). The enlarged internal
+space still has character $0$ modulo $p$ and still admits a strictly positive
+vector (take the projection of a strictly positive vector of $C$ onto the
+absorbed components, lift it through $U$, and add a sufficiently large
+strictly positive vector supported on $U$). On the surviving exterior space
+$V_{E'}$, every connected component is working, and the restriction $b_{E'}$
+of $d$ to $V_{E'}$ is a nonnegative price paying at least
+$\beta_0 = 1 - 3/M_1$ on every charged positive circuit.
+
+Finally, project away all unmarked internal positions (each has coefficient
+$0$ in $s$, preserving $|sq| \le 3$ on all circuits). The surviving internal
+positions $I$ are precisely the marked positions inside $U$, and the gain is
+$\ell(v) = \mathbf{1}^\top v_I$ (with $r_{E'} = 0$ and $J = \varnothing$).
+Since $216 \delta = 2.16 \cdot 10^{-5} < 1 - 3 \cdot 10^{-6} = \beta_0$, all
+four conditions (C1)--(C4) of \cref{sub:rep-coloring} hold with
+$\delta_0 = \delta$. Applying \cref{prop:coloring-switch}(a) produces a valid
+$p$-coloring of $I$ whose color forms $G_1, \dots, G_p$ vanish on every
+positive circuit of $V_{E'}$ costing less than $\delta$ under $b_{E'}$.
+
+Now let $q$ be any positive circuit of $V$ with $sq = p$ and $cq < \delta$.
+Then $q$ uses only marks in $I$. Its projection $q_{E'}$ to $V_{E'}$ satisfies
+$b_{E'} q_{E'} \le d q \le c q < \delta$ (since $\lambda_i \le 1$ implies
+$d \le c$ on $C$, and the dropped components had nonnegative $d$-price).
+Decomposing $q_{E'}$ integrally into positive circuits of $V_{E'}$, every
+summand costs less than $\delta$ and is therefore annihilated by every $G_i$.
+Hence $G_i(q) = 0$ for all $i = 1, \dots, p$ (including when $q_{E'} = 0$). By
+\eqref{eq:color-forms}, $p \sum_{e \in I_i} q_e = sq = p$, so $q$ uses each
+of the $p$ colors once.
+\end{proof}
+
+\subsection{Locally bipartite pair graphs and color-class selection}\label{sub:select}
+
+To extract large batches whose marked circuits are all expensive inside a
+single color class, we combine \cref{lem:rainbow} with a local bipartiteness
+property of cheap pair graphs and Alon's independence-number bound.
+
+\statementspace[6]
+\begin{lemma}[No triple of neighbors of one mark]\label{lem:neighbors}
+Let $V$ be a TU kernel with marked positions summing to $s$ such that
+$|sq| \le 3$ on all circuits of $V$, and suppose no positive circuit of $V$
+meets exactly $1$ mark. Form a graph on the marks by joining two marks
+whenever some positive circuit of $V$ has those two marks as its exact mark
+support. Then no positive circuit of $V$ has as its $3$ marks three neighbors
+of a single mark $i$.
+\end{lemma}
+
+The proof of \cref{lem:neighbors} reduces to \cref{lem:clique} on a projected
+TU cone and is given in \cref{app:neighbors}.
+
+\statementspace[6]
+\begin{corollary}[Bipartite neighborhoods]\label{cor:neighbors}
+Let $V$ be a TU kernel with marked positions summing to $s$ ($|sq| \le 3$ on
+circuits), and let $\pi$ be a price paying at least $10^{30}$ on every
+$1$-mark positive circuit. Form the graph on the marks joining two marks
+whenever some positive circuit on that pair has $\pi q < 10^{17}$. Then the
+neighborhood of every mark is bipartite.
+\end{corollary}
+
+\begin{proof}
+Fix a mark $i$, and let $N(i)$ be its neighborhood. No positive circuit with
+$3$ marks all in $N(i)$ can have price below $10^{25}$: otherwise, restricting
+to the coordinate support of that $3$-mark circuit together with the three
+witnessing pair circuits (each costing $< 10^{17}$), every positive circuit
+on this support costs at most the sum of their prices
+($< 10^{25} + 3 \cdot 10^{17} < 10^{30}$), so no $1$-mark positive circuit
+exists on this support, contradicting \cref{lem:neighbors}.
+
+Now fix all marks outside $N(i)$ to zero, and apply \cref{lem:rainbow} with
+$p = 2$ and rescaled price $c = \pi / 10^{25}$ (every odd-mark positive
+circuit has $1$ or $3$ marks, hence pays at least $10^{25}$ under $\pi$ and at
+least $1$ under $c$). Since $10^{17} / 10^{25} = 10^{-8} < 10^{-7} = \delta$,
+\cref{lem:rainbow} $2$-colors $N(i)$ so that every edge of $N(i)$ uses both
+colors, proving that $N(i)$ is bipartite.
+\end{proof}
+
+To extract large independent sets from graphs with bipartite neighborhoods,
+we apply Alon's bound for locally $r$-colorable graphs~\cite{Alon1996}.
+
+\statementspace[6]
+\begin{lemma}[Independent sets in locally bipartite graphs]\label{lem:count}
+Every $m$-vertex graph in which the neighborhood of each vertex is bipartite
+contains an independent set of size $\Omega\bigl(\sqrt{m \log(2m)}\bigr)$.
+\end{lemma}
+
+\begin{proof}
+Let $G$ be an $m$-vertex graph whose open neighborhoods $N(v)$ are all
+bipartite (hence $2$-colorable), with average degree $t$ and independence
+number $\alpha = \alpha(G)$. Because each $N(v)$ contains an independent set
+of size at least $\deg(v)/2$, we have $t \le \max_v \deg(v) \le 2\alpha$. If
+$t \le m^{1/3}$, Tur\'an's bound gives
+$\alpha \ge m/(t + 1) \ge m/(m^{1/3} + 1) = \Omega(m^{2/3})$. Otherwise
+$t > m^{1/3} \ge 1$, so Alon \cite[Theorem~1.1]{Alon1996} (with $r = 2$)
+yields an absolute constant $c > 0$ such that
+\[
+  \alpha \ge c\,\frac{m \log t}{t} \ge c\,\frac{m \cdot \tfrac13 \log m}{2\alpha},
+\]
+and hence $\alpha \ge \sqrt{\frac{c}{6}\, m \log m} = \Omega\bigl(\sqrt{m \log(2m)}\bigr)$.
+\end{proof}
+
+\statementspace[6]
+\begin{lemma}[Color-class selection for marked circuits]\label{lem:color-select}
+Let $V$ be a TU kernel with marked positions summing to $s$ such that
+$|sq| \le 3$ on every signed circuit $q$ of $V$, and let $c$ be a price on
+$C = V_{\ge 0}$ satisfying $cq > 1$ for every $1$-mark positive circuit $q$ of
+$V$. Set $\eta = 10^{-20}$. Given any nonempty multiset $\mathcal{L}$ of $m$
+entries (allowing repetitions), each equipped with a designated mark $i(e)$
+among the marked positions, one can extract a sublist
+$\mathcal{A} \subseteq \mathcal{L}$ of size
+$a = |\mathcal{A}| = \Omega\bigl(\sqrt{m \log(2m)}\bigr)$ (at least $1$) and a
+set $J$ of marked positions containing $\{i(e) : e \in \mathcal{A}\}$ such that:
+\begin{enumerate}[label=\textup{(\alph*)}]
+\item no $2$-mark positive circuit $q$ of $V$ with $cq < 10^{-13}$ has both of
+  its marks in $J$; and
+\item every positive circuit $q$ of $V$ whose mark support is nonempty and
+  contained in $J$ satisfies $cq \ge \eta$.
+\end{enumerate}
+\end{lemma}
+
+\begin{proof}
+Form the graph $G$ on the marked positions joining two marks whenever some
+$2$-mark positive circuit $q$ of $V$ with those two marks as its exact mark
+support satisfies $cq < 10^{-13}$. Setting $\pi = 10^{30} c$, every $1$-mark
+positive circuit satisfies $\pi q > 10^{30}$, and the edge condition in $G$ is
+precisely $\pi q < 10^{17}$. By \cref{cor:neighbors}, the neighborhood of
+every mark in $G$ is bipartite.
+
+Build a graph $G_{\mathcal{L}}$ on the $m$ entries of $\mathcal{L}$ by joining
+two entries $e, e'$ whenever their designated marks $i(e), i(e')$ are adjacent
+in $G$ (entries sharing the same designated mark are not joined). Copying a
+$2$-coloring of any mark neighborhood in $G$ onto duplicate entries shows that
+every vertex neighborhood in $G_{\mathcal{L}}$ is bipartite. By
+\cref{lem:count}, $G_{\mathcal{L}}$ contains an independent sublist
+$\mathcal{L}_0 \subseteq \mathcal{L}$ of size
+$\Omega\bigl(\sqrt{m \log(2m)}\bigr)$. Let $J_0 = \{i(e) : e \in \mathcal{L}_0\}$
+be the set of designated mark identities occurring in $\mathcal{L}_0$; then
+$J_0$ is independent in $G$, so every $2$-mark positive circuit of $V$ with
+both marks in $J_0$ satisfies $cq \ge 10^{-13}$.
+
+Temporarily fix all marks outside $J_0$ to zero, obtaining a restricted TU
+kernel on which the remaining mark sum still equals $s$ and hence obeys
+$|sq| \le 3$ on all signed circuits. Every positive circuit $q$ of this
+restricted kernel with $sq \not\equiv 0 \pmod 3$ has $sq \in \{1, 2\}$ and
+therefore satisfies $10^{13} cq \ge 1$. Applying \cref{lem:rainbow} with
+$p = 3$ and rescaled price $c_1 = 10^{13} c$ yields a $3$-coloring of $J_0$
+such that every $3$-mark positive circuit $q$ supported on $J_0$ with
+$c_1 q < \delta = 10^{-7}$ (that is, $cq < 10^{-20} = \eta$) uses all $3$
+colors.
+
+Partition $\mathcal{L}_0$ according to the color of $i(e)$, let
+$\mathcal{A} \subseteq \mathcal{L}_0$ be a largest color class, and let
+$J \subseteq J_0$ be its set of designated marks. Then
+$a = |\mathcal{A}| \ge |\mathcal{L}_0|/3 = \Omega\bigl(\sqrt{m \log(2m)}\bigr)$
+(and $a \ge 1$ whenever $m \ge 1$). Property~(a) holds because
+$J \subseteq J_0$ is independent in $G$. For~(b), let $q$ be any positive
+circuit of $V$ with $1 \le sq \le 3$ and mark support contained in $J$: if
+$sq = 1$, then $cq > 1 > \eta$; if $sq = 2$, then $cq \ge 10^{-13} > \eta$ by
+part~(a); and if $sq = 3$, then $q$ lies in the $J_0$-restricted kernel and is
+monochromatic in the $3$-coloring, so $cq \ge \eta$.
+\end{proof}
+
+\subsection{Dyadic batched rounding from good batches}\label{sub:dyadic}
+
+We now return to the matrix setting of \cref{thm:mass} and prove a single
+qualitative dyadic rounding bound that handles both negative gains
+(\cref{thm:negative}) and inexpensive height-$1$ vertices
+(\cref{lem:heightone}).
+
+\statementspace[6]
+\begin{lemma}[Dyadic batched rounding]\label{lem:dyadic}
+Under the hypotheses of \cref{thm:mass}, let $\eps_0 \in (0, 1]$, let $K_0$ be
+a position face of $K$, and let $h' = \pm 3 F_1$ be nonnegative on $K_0$, with
+target entry height $q_0 = 2$ if $h' = -3 F_1$ and $q_0 = 1$ if $h' = 3 F_1$.
+Call a nonempty multiset $\mathcal{B}$ of rays $r$ of $K_0$ with $h' r = q_0$
+and $Lr \le \eps_0$ a \emph{good batch} if every ray $r$ on the support face
+of $\mathcal{B}$ inside $K$ satisfies $h' r \in \{0, q_0\}$.
+
+Suppose there exists an absolute constant $c_0 > 0$ such that from every
+nonempty multiset $\mathcal{L}$ of $m$ rays $r$ of $K_0$ with $h' r = q_0$ and
+$Lr \le \eps_0$ (allowing repetitions), one can extract a good batch
+$\mathcal{B} \subseteq \mathcal{L}$ of size
+$|\mathcal{B}| \ge c_0 \sqrt{m \log(2m)}$. Then every packing $Y$ below $z$
+consisting of rays of $K_0$ with $h' r = q_0$ has weight bounded by a constant
+depending only on $c_0$, $\eps_0$, and $R_I$.
+\end{lemma}
+
+\begin{proof}
+Let $Y$ be a packing below $z$ consisting of rays of $K_0$ with $h' r = q_0$.
+Because $LY \le Lz \le 2$, discarding all rays in $Y$ with $Lr > \eps_0$ loses
+weight at most $2/\eps_0$. It therefore suffices to bound the weight of the
+remaining packing $Y_0$, whose rays all satisfy $Lr \le \eps_0$.
+
+Let $T = 2^a$ be any power of two smaller than the weight of $Y_0$; we show
+that $T$ is bounded by a constant depending only on $c_0$, $\eps_0$, and $R_I$.
+Select a sub-packing of $Y_0$ of total weight exactly $T$ (splitting one
+coefficient if needed), and pick a dyadic scale $d_0 = 2^{-k_0} < 1/T$ small
+enough that rounding every coefficient in this sub-packing down to an integer
+multiple of $d_0$ loses total weight at most $1$. Represent the rounded
+sub-packing as a multiset $\mathcal{L}$ of copies of rays of $K_0$ with
+$h' r = q_0$ and $Lr \le \eps_0$, each carrying weight $d = d_0$, and place
+the remainder
+\[
+  r_{\mathrm{res}} = z - d \sum_{q \in \mathcal{L}} q \in K
+\]
+into a \emph{reserve}. Initially the current total vector
+$z_{\mathrm{curr}} = d \sum_{q \in \mathcal{L}} q + r_{\mathrm{res}}$ equals
+$z$ (so $\|M_0 z_{\mathrm{curr}}\|_\infty \le 1$ and $L z_{\mathrm{curr}} \le 2$),
+and the list weight $d|\mathcal{L}|$ lies in $[T - 1, T]$.
+
+We iteratively double the per-entry weight across the dyadic scales
+$d = d_0, 2d_0, \dots, 1/T$, maintaining a multiset $\mathcal{L}$ of rays of
+$K_0$ with $h' r = q_0$ and $Lr \le \eps_0$ (of weight $d|\mathcal{L}| \le T$)
+and a reserve $r_{\mathrm{res}} \in K$. At each scale $d < 1/T$, initialize an
+empty next-scale list $\mathcal{L}_{\mathrm{next}}$ (whose entries carry
+weight $2d$) and repeat until $\mathcal{L}$ is empty:
+\begin{enumerate}
+\item Let $m = |\mathcal{L}| \ge 1$. Extract a good batch
+  $\mathcal{B} \subseteq \mathcal{L}$ of size
+  $k = |\mathcal{B}| \ge c_0 \sqrt{m \log(2m)}$ (at least $1$), and remove
+  $\mathcal{B}$ from $\mathcal{L}$.
+\item Let $U = \sum_{q \in \mathcal{B}} q \in K_0$ be the unweighted sum of
+  the removed batch. Apply \cref{lem:random-round} to $U/12$ (giving
+  expectation $U/2$), and choose a deterministic integral vector
+  $w \in K \cap \Z^n$ in the support face of $U$ inside $K$ with
+  $Lw \le \frac12 LU$ and $\|M_0(w - U/2)\|_\infty \le 6$.
+\item Decompose $w$ integrally into rays on the support face of $U$ (which is
+  contained in $K_0$). Because $\mathcal{B}$ is a good batch, every summand
+  ray $r'$ satisfies $h' r' \in \{0, q_0\}$. Permanently add $2d$ times the
+  sum of all neutral summands ($h' r' = 0$) and all newly expensive summands
+  ($h' r' = q_0$ with $Lr' > \eps_0$) to the reserve $r_{\mathrm{res}}$, and
+  append every remaining cheap summand ($h' r' = q_0$ and $Lr' \le \eps_0$) to
+  $\mathcal{L}_{\mathrm{next}}$ (with weight $2d$).
+\end{enumerate}
+
+Track the changes during a single batch step:
+\begin{itemize}
+\item The total vector
+  $z_{\mathrm{curr}} = d \sum_{q \in \mathcal{L}} q
+    + 2d \sum_{q \in \mathcal{L}_{\mathrm{next}}} q + r_{\mathrm{res}}$
+  changes by $2dw - dU = 2d(w - U/2)$, so its row values change by at most
+  $12d$ in maximum norm, while its loss changes by $2d Lw - d LU \le 0$. In
+  particular, $L z_{\mathrm{curr}} \le Lz \le 2$ holds throughout.
+\item Let $k_{\mathrm{out}}$ be the number of summands of $w$ with
+  $h' r' = q_0$, and let $k_{\mathrm{exp}}$ be the number among them with
+  $Lr' > \eps_0$. Then $h' w = q_0 k_{\mathrm{out}}$ and $h' U = q_0 k$.
+  Because $h' = \pm 3 F_1$ is three times a row of $M_0$,
+  \[
+    \bigl|2d k_{\mathrm{out}} - dk\bigr|
+    = \frac{2d}{q_0}\bigl|h'(w - U/2)\bigr|
+    = \frac{6d}{q_0}\bigl|F_1(w - U/2)\bigr|
+    \le \frac{36d}{q_0} \le 36d.
+  \]
+  Hence the combined list weight
+  $W = d|\mathcal{L}| + 2d|\mathcal{L}_{\mathrm{next}}|$ decreases by
+  $dk - 2d(k_{\mathrm{out}} - k_{\mathrm{exp}}) \le 36d + 2d k_{\mathrm{exp}}$.
+  Therefore the weight deficit $\operatorname{def} = \max(0, T - W)$ below $T$
+  increases by at most $36d + 2d k_{\mathrm{exp}}$.
+\end{itemize}
+Once $\mathcal{L}$ becomes empty, if $2d|\mathcal{L}_{\mathrm{next}}| > T$,
+move excess entries from $\mathcal{L}_{\mathrm{next}}$ permanently into
+$r_{\mathrm{res}}$ until the list weight equals $T$ (possible because $2d$
+divides $1/T$ and hence divides $T$); this leaves $z_{\mathrm{curr}}$
+unchanged and keeps $\operatorname{def} = 0$. Replace $\mathcal{L}$ by
+$\mathcal{L}_{\mathrm{next}}$, set $d \leftarrow 2d$, and continue until
+$d = 1/T$.
+
+Because newly expensive rays are moved permanently into $r_{\mathrm{res}}$ and
+every term added to $r_{\mathrm{res}}$ lies in $K$ (where $L \ge 0$), the
+total weight $\sum 2d k_{\mathrm{exp}}$ of newly expensive rays discarded
+across all scales and batches satisfies
+\[
+  \eps_0 \sum_{\text{all batches}} 2d k_{\mathrm{exp}}
+  \le L r_{\mathrm{res}}^{\mathrm{final}}
+  \le L z_{\mathrm{curr}}^{\mathrm{final}}
+  \le 2,
+\]
+so the cumulative discarded expensive weight is at most $2/\eps_0$.
+
+Next count the batch steps at a single scale $d < 1/T$, where initially
+$m = |\mathcal{L}| \le T/d$. While $m \ge T$, each step removes at least
+$c_0 \sqrt{m \log(2T)}$ entries, decreasing $\sqrt{m}$ by at least
+$\frac{k}{2\sqrt{m}} \ge \frac{c_0}{2}\sqrt{\log(2T)}$; hence at most
+$O\bigl(\sqrt{T/d}/\sqrt{\log(2T)}\bigr)$ steps bring $m$ below $T$. Once
+$m < T$, each step decreases $\sqrt{m}$ by at least
+$\frac{c_0}{2}\sqrt{\log 2}$, taking at most $O(\sqrt{T})$ further steps.
+Because $d \le 1/(2T)$ implies $\sqrt{T/d} \ge \sqrt{2}\, T$, the second
+phase is absorbed into $O\bigl(\sqrt{T/d}/\sqrt{\log(2T)}\bigr)$ (with
+implied constant depending only on $c_0$).
+
+Summing the per-step row error $12d$ and pre-discard weight error $36d$ over
+all dyadic scales $d = 2^{-k} \le 1/(2T)$ gives
+\[
+  O\Biggl(\sum_{d = 2^{-k} \le 1/(2T)} d \cdot \frac{\sqrt{T/d}}{\sqrt{\log(2T)}}\Biggr)
+  = O\Biggl(\sum_{d = 2^{-k} \le 1/(2T)} \frac{\sqrt{Td}}{\sqrt{\log(2T)}}\Biggr)
+  = O\biggl(\frac{1}{\sqrt{\log(2T)}}\biggr).
+\]
+Consequently, upon reaching scale $d = 1/T$, the final vector
+$z_{\mathrm{final}} = z_{\mathrm{curr}} \in K$ satisfies
+$\|M_0 z_{\mathrm{final}}\|_\infty \le 1 + O(1/\sqrt{\log(2T)})$ and
+$L z_{\mathrm{final}} \le 2$, while the final list weight satisfies
+\[
+  \frac{|\mathcal{L}_{\mathrm{final}}|}{T}
+  \ge T - 1 - \frac{2}{\eps_0} - O\biggl(\frac{1}{\sqrt{\log(2T)}}\biggr).
+\]
+If $T$ exceeds a sufficiently large constant depending only on $c_0$ and
+$\eps_0$, then $\|M_0 z_{\mathrm{final}}\|_\infty \le 2$ and
+$|\mathcal{L}_{\mathrm{final}}| \ge T^2/2$. Extracting one final good batch
+$\mathcal{B}_{\mathrm{final}} \subseteq \mathcal{L}_{\mathrm{final}}$ yields
+at least $c_0 \sqrt{(T^2/2)\log(T^2)} = c_0 T \sqrt{\log T}$ entries. Let
+$s^* = \frac{1}{T} \sum_{q \in \mathcal{B}_{\mathrm{final}}} q \in K_0$ be
+their weighted sum. Then $D s^* \le D z_{\mathrm{final}}$, and on the support
+face of $s^*$ inside $K$ every ray $r$ has $h' r \in \{0, q_0\}$: every
+neutral ray satisfies $h' r \equiv \pm \gamma r \equiv 0 \pmod 3$, hence
+$h' r = 0$ (as $q_0 \in \{1, 2\}$), and every charged ray satisfies
+$h' r \le q_0$. Because $h' = \pm 3 F_1$ has $\ell_1$-norm $3$ in rows of
+$M_0$, \cref{lem:round} (with $z_{\mathrm{final}}$, $s^*$, $a = 3$, and
+$b = q_0$) gives
+\[
+  q_0 c_0 \sqrt{\log T} \le h' s^* \le \frac{100}{6}\,(q_0 R_I + 18),
+\]
+bounding $T$ by a constant depending only on $c_0$, $\eps_0$, and $R_I$.
+\end{proof}

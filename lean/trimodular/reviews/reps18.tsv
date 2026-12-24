@@ -1,0 +1,73 @@
+File	SHA	Name	Label	Verdict	Scope
+TrimodularIP/Linkage/CrossMinor.lean	436BE7FCE5F4B368	GroupOptimization.TrimodularIP.Linkage.Turn.twoLifts	lem:cross	HELPER	Two subordinate lifts on a turn form a joint triple with its direction.
+TrimodularIP/Linkage/CrossMinor.lean	436BE7FCE5F4B368	GroupOptimization.TrimodularIP.Linkage.Crossing.parts	lem:cross	HELPER	Lift and support data extracted from a crossing.
+TrimodularIP/Linkage/CrossMinor.lean	436BE7FCE5F4B368	GroupOptimization.TrimodularIP.Linkage.Crossing.joint	lem:cross	HELPER	Joint columns at a crossing.
+TrimodularIP/Linkage/CrossMinor.lean	436BE7FCE5F4B368	GroupOptimization.TrimodularIP.Linkage.Crossing.common	lem:cross	HELPER	A common hitting row takes value minus one on the crossing ray.
+TrimodularIP/Linkage/CrossMinor.lean	436BE7FCE5F4B368	GroupOptimization.TrimodularIP.Linkage.Crossing.position_forbidden	lem:cross	HELPER	A position cannot hit both columns.
+TrimodularIP/Linkage/EdgePrism.lean	C7C6DB8099A116BC	GroupOptimization.TrimodularIP.Linkage.ray_pivot	lem:avoid	HELPER	A negative centered reading supplies a primitive ray pivot.
+TrimodularIP/Linkage/EdgePrism.lean	C7C6DB8099A116BC	GroupOptimization.TrimodularIP.Linkage.Turn.midpoint	lem:avoid	HELPER	Interior turn point preserving exactly the common zeros and compact support.
+TrimodularIP/Linkage/EdgePrism.lean	C7C6DB8099A116BC	GroupOptimization.TrimodularIP.Linkage.Turn.ray_joint	lem:avoid	HELPER	Joint directions for a bounded unit turn and a universally avoided recession ray.
+TrimodularIP/Linkage/Extrude.lean	8FC2960509D7F6A6	GroupOptimization.TrimodularIP.Linkage.CompactSupport	lem:avoid	HELPER	No nonzero recession vector supported there.
+TrimodularIP/Linkage/Extrude.lean	8FC2960509D7F6A6	GroupOptimization.TrimodularIP.Linkage.fiber_prism	lem:avoid	HELPER	Prism for a compactly supported fiber point over sites without multi-site rays.
+TrimodularIP/Linkage/Extrude.lean	8FC2960509D7F6A6	GroupOptimization.TrimodularIP.Linkage.Prism.separate	lem:avoid	HELPER	Separation of the ray coordinate in the prism.
+TrimodularIP/Linkage/Forced.lean	065613691C7EAB8D	GroupOptimization.TrimodularIP.Linkage.Forced	lem:cross	HELPER	Absence of singles and forced match predicate.
+TrimodularIP/Linkage/Forced.lean	065613691C7EAB8D	GroupOptimization.TrimodularIP.Linkage.Crossing.nonnegative	lem:cross	HELPER	Free forms have nonnegative crossing direction.
+TrimodularIP/Linkage/Forced.lean	065613691C7EAB8D	GroupOptimization.TrimodularIP.Linkage.Crossing.other	lem:cross	HELPER	Opposite-sign row cannot hit either crossing lift.
+TrimodularIP/Linkage/Forced.lean	065613691C7EAB8D	GroupOptimization.TrimodularIP.Linkage.Crossing.not_sum	lem:cross	HELPER	Triple sum excluded on the crossing.
+TrimodularIP/Linkage/Forced.lean	065613691C7EAB8D	GroupOptimization.TrimodularIP.Linkage.Crossing.forced	lem:cross	PARTIAL	Part b excludes singles and forces every unit form certificate to be a match.
+TrimodularIP/Linkage/Join.lean	6A8E54918419FAA5	GroupOptimization.TrimodularIP.Linkage.contraction_joint	lem:same	HELPER	Lifted contracted pivot joint with contracted ray.
+TrimodularIP/Linkage/Join.lean	6A8E54918419FAA5	GroupOptimization.TrimodularIP.Linkage.projected_center	lem:same	HELPER	Centered row under contraction.
+TrimodularIP/Linkage/Join.lean	6A8E54918419FAA5	GroupOptimization.TrimodularIP.Linkage.contraction_difference	lem:same	HELPER	Unit absolute bound on the projected match at every pivot.
+TrimodularIP/Linkage/Match.lean	C95E5635882F8E3F	GroupOptimization.TrimodularIP.Linkage.Match	lem:cross	HELPER	Difference of rows both negative on one ray.
+TrimodularIP/Linkage/Match.lean	C95E5635882F8E3F	GroupOptimization.TrimodularIP.Linkage.negative_ray	lem:cross	HELPER	Failure of freeness exposes a negative recession ray.
+TrimodularIP/Linkage/Match.lean	C95E5635882F8E3F	GroupOptimization.TrimodularIP.Linkage.match_ray	lem:cross	PARTIAL	Part a existence of the matching ray.
+TrimodularIP/Linkage/Match.lean	C95E5635882F8E3F	GroupOptimization.TrimodularIP.Linkage.match_crossing	lem:cross	PARTIAL	Part a crossing for each matching ray and each negative lift.
+TrimodularIP/Linkage/NoMatch.lean	2091BD008A1A3769	GroupOptimization.TrimodularIP.Linkage.pivot_exclusion	lem:same	HELPER	Marked triple inconsistent with universal hits and a pivot-bounded unit lower form.
+TrimodularIP/Linkage/NoMatch.lean	2091BD008A1A3769	GroupOptimization.TrimodularIP.Linkage.match_exclusion	lem:same	HELPER	Matching difference excludes marking on its unit lower set.
+TrimodularIP/Linkage/Parallel.lean	B478CCB94D622945	GroupOptimization.TrimodularIP.Linkage.Turn.avoids	lem:cross	HELPER	Avoidance from a positive lift reading and negative recession reading on a turn.
+TrimodularIP/Linkage/Parallel.lean	B478CCB94D622945	GroupOptimization.TrimodularIP.Linkage.Turn.align	lem:cross	HELPER	Alignment of a moving ray with an avoided turn direction.
+TrimodularIP/Linkage/Parallel.lean	B478CCB94D622945	GroupOptimization.TrimodularIP.Linkage.turn_pair_ray	lem:cross	HELPER	Turn on a matching ray for opposite lift readings.
+TrimodularIP/Linkage/Same.lean	8C0F6CAD307E5851	GroupOptimization.TrimodularIP.Linkage.omitted_negative	lem:same	HELPER	Omitted site has minimum minus one when adding it precludes coverage.
+TrimodularIP/Linkage/Same.lean	8C0F6CAD307E5851	GroupOptimization.TrimodularIP.Linkage.negative_miss	lem:same	HELPER	Negative unit minimum prevents a universal hit.
+TrimodularIP/Linkage/Same.lean	8C0F6CAD307E5851	GroupOptimization.TrimodularIP.Linkage.same_difference	lem:same	MATCH	Both signed minima and the marked triple exclusion for relative maximality in J including J equal to all sites.
+TrimodularIP/Linkage/ShiftLift.lean	B462003562636923	GroupOptimization.TrimodularIP.Linkage.shifted_positive	lem:same	HELPER	Positivity at a preimage of the shifted hit lift.
+TrimodularIP/Linkage/ShiftLift.lean	B462003562636923	GroupOptimization.TrimodularIP.Linkage.shifted_lift	lem:same	HELPER	Universal hit lift transfers through the third-step shift.
+TrimodularIP/Linkage/ShiftNo.lean	73CF4488DAE7EF48	GroupOptimization.TrimodularIP.Linkage.corresponding	lem:same	HELPER	Cardinality-preserving site correspondence.
+TrimodularIP/Linkage/ShiftNo.lean	73CF4488DAE7EF48	GroupOptimization.TrimodularIP.Linkage.shifted_no	lem:same	HELPER	Transport of absence of marked triples for a preserved unit difference.
+TrimodularIP/Linkage/ShiftNo.lean	73CF4488DAE7EF48	GroupOptimization.TrimodularIP.Linkage.shifted_hit	lem:same	HELPER	Omitted site universally hit in shifted coordinates under nonnegative lower bound.
+TrimodularIP/Linkage/Sign.lean	79289CE411853E11	GroupOptimization.TrimodularIP.Linkage.diff_min	lem:same	HELPER	Unit lower bound realized for a difference.
+TrimodularIP/Linkage/Sign.lean	79289CE411853E11	GroupOptimization.TrimodularIP.Linkage.diff_negative	lem:same	HELPER	Realized negative minimum under failure of nonnegative lower bound.
+TrimodularIP/Linkage/Sign.lean	79289CE411853E11	GroupOptimization.TrimodularIP.Linkage.unlinked_single	lem:same	HELPER	Unlinked pair excludes a single row.
+TrimodularIP/Linkage/Sign.lean	79289CE411853E11	GroupOptimization.TrimodularIP.Linkage.local_sign	lem:same	HELPER	Sign obstruction for extending a no-multi set.
+TrimodularIP/Linkage/Sign.lean	79289CE411853E11	GroupOptimization.TrimodularIP.Linkage.forced_hit	lem:same	HELPER	Nonnegative omitted site forces universal hit.
+TrimodularIP/Linkage/UniversalTurn.lean	00F8137A10323B4A	GroupOptimization.TrimodularIP.Linkage.universal_turn	lem:same	HELPER	Universal hit produces an incident turn on a negative ray.
+TrimodularIP/Linkage/UniversalTurn.lean	00F8137A10323B4A	GroupOptimization.TrimodularIP.Linkage.universal_miss	lem:same	HELPER	A positive-on-ray row misses every universal lift in question.
+TrimodularIP/Linkage/Aggregate.lean	DBFB35239BC021C0	GroupOptimization.TrimodularIP.Linkage.unused	lem:two	HELPER	Positions zero on all relevant lifts.
+TrimodularIP/Linkage/Aggregate.lean	DBFB35239BC021C0	GroupOptimization.TrimodularIP.Linkage.padded	lem:two	HELPER	Form padded by unused positions.
+TrimodularIP/Linkage/Aggregate.lean	DBFB35239BC021C0	GroupOptimization.TrimodularIP.Linkage.padded_lift	lem:two	HELPER	Same on listed site lifts.
+TrimodularIP/Linkage/Aggregate.lean	DBFB35239BC021C0	GroupOptimization.TrimodularIP.Linkage.recession_level	lem:two	HELPER	Negative zero-site ray reading is minus one.
+TrimodularIP/Linkage/Aggregate.lean	DBFB35239BC021C0	GroupOptimization.TrimodularIP.Linkage.padded_free	lem:two	HELPER	Universal avoidance implies padded freeness.
+TrimodularIP/Linkage/Aggregate.lean	DBFB35239BC021C0	GroupOptimization.TrimodularIP.Linkage.names	lem:two	HELPER	Distinct first row names.
+TrimodularIP/Linkage/Aggregate.lean	DBFB35239BC021C0	GroupOptimization.TrimodularIP.Linkage.aggregate	lem:two	HELPER	Aggregate sum of padded rows.
+TrimodularIP/Linkage/Aggregate.lean	DBFB35239BC021C0	GroupOptimization.TrimodularIP.Linkage.Catalog.free	lem:two	HELPER	Free aggregate for a catalog.
+TrimodularIP/Linkage/Catalog.lean	DB66C6D40D36298B	GroupOptimization.TrimodularIP.Linkage.Catalog	lem:two	HELPER	Data assuming failure of two covers and one initial entry.
+TrimodularIP/Linkage/Catalog.lean	DB66C6D40D36298B	GroupOptimization.TrimodularIP.Linkage.AvoidAll	lem:two	HELPER	Universal lift avoidance over a subset.
+TrimodularIP/Linkage/Catalog.lean	DB66C6D40D36298B	GroupOptimization.TrimodularIP.Linkage.Catalog.entries	lem:two	HELPER	Any two listed sites have a common entry.
+TrimodularIP/Linkage/Catalog.lean	DB66C6D40D36298B	GroupOptimization.TrimodularIP.Linkage.Catalog.noMulti	lem:two	HELPER	No multi-site rays for a catalog.
+TrimodularIP/Linkage/Catalog.lean	DB66C6D40D36298B	GroupOptimization.TrimodularIP.Linkage.Catalog.avoid	lem:two	HELPER	Each negative ray of a listed first row universally avoided.
+TrimodularIP/Linkage/Catalog.lean	DB66C6D40D36298B	GroupOptimization.TrimodularIP.Linkage.Catalog.avoids	lem:two	HELPER	Original ray universally avoided.
+TrimodularIP/Linkage/JointTrace.lean	836C1F64F2123397	GroupOptimization.TrimodularIP.Linkage.Catalog.joint	lem:two	HELPER	Joint columns for generic selections with catalog direction.
+TrimodularIP/Linkage/JointTrace.lean	836C1F64F2123397	GroupOptimization.TrimodularIP.Linkage.Catalog.joint_trace	lem:two	HELPER	Simultaneous incidence readings on one joint family.
+TrimodularIP/Linkage/Listing.lean	195ED4EFFF285B5D	GroupOptimization.TrimodularIP.Linkage.ContainsPair	lem:two	HELPER	Distinct unlinked pair predicate.
+TrimodularIP/Linkage/Listing.lean	195ED4EFFF285B5D	GroupOptimization.TrimodularIP.Linkage.MaxCover	lem:two	HELPER	Relative maximality of positive sets.
+TrimodularIP/Linkage/Listing.lean	195ED4EFFF285B5D	GroupOptimization.TrimodularIP.Linkage.extend_cover	lem:two	HELPER	Extend to maximal positive set.
+TrimodularIP/Linkage/Listing.lean	195ED4EFFF285B5D	GroupOptimization.TrimodularIP.Linkage.TwoCovers	lem:two	HELPER	Two unit covers each containing an unlinked pair.
+TrimodularIP/Linkage/Listing.lean	195ED4EFFF285B5D	GroupOptimization.TrimodularIP.Linkage.ListEntry	lem:two	HELPER	Listed difference with both unit levels and mark exclusion.
+TrimodularIP/Linkage/Listing.lean	195ED4EFFF285B5D	GroupOptimization.TrimodularIP.Linkage.CrossingCase	lem:two	HELPER	Alternatives i or ii.
+TrimodularIP/Linkage/Listing.lean	195ED4EFFF285B5D	GroupOptimization.TrimodularIP.Linkage.listed	lem:two	HELPER	Forced pair yields a listed cover through both members.
+TrimodularIP/Linkage/Listing.lean	195ED4EFFF285B5D	GroupOptimization.TrimodularIP.Linkage.ListEntry.omitted	lem:two	HELPER	Missing site if two covers impossible.
+TrimodularIP/Linkage/Listing.lean	195ED4EFFF285B5D	GroupOptimization.TrimodularIP.Linkage.ListEntry.negative_partner	lem:two	HELPER	Pair across the boundary forced along any matching negative ray of the first row.
+TrimodularIP/Linkage/Listing.lean	195ED4EFFF285B5D	GroupOptimization.TrimodularIP.Linkage.ListEntry.universal	lem:two	HELPER	First row universally hits on the entry.
+TrimodularIP/Linkage/Listing.lean	195ED4EFFF285B5D	GroupOptimization.TrimodularIP.Linkage.ListEntry.outside	lem:two	HELPER	Failure of universal hit off the entry.
+TrimodularIP/Linkage/Trace.lean	8F74D7B50E088213	GroupOptimization.TrimodularIP.Linkage.Catalog.minimize	lem:two	HELPER	Aggregate minimizing lift minimizes each first row.
+TrimodularIP/Linkage/Trace.lean	8F74D7B50E088213	GroupOptimization.TrimodularIP.Linkage.Catalog.trace	lem:two	HELPER	Centered trace equals shifted membership bit.

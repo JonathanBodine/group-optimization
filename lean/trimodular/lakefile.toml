@@ -1,0 +1,27 @@
+name = "trimodular"
+version = "0.1.0"
+defaultTargets = ["TrimodularIP"]
+
+[[require]]
+name = "groupOptimization"
+path = ".lake/papers"
+
+[[lean_lib]]
+name = "TrimodularIP"
+globs = ["TrimodularIP.+"]
+allowNonModules = true
+leanOptions = {autoImplicit = false, relaxedAutoImplicit = false}
+
+[[lean_lib]]
+name = "TrimodularChallenges"
+globs = ["TrimodularChallenges.+"]
+allowNonModules = true
+leanOptions = {autoImplicit = false, relaxedAutoImplicit = false}
+
+# Only tools/compare.py supplies this comparator fixture. It is deliberately
+# outside both the default build and the solution import graph.
+[[lean_lib]]
+name = "TrimodularExpected"
+srcDir = ".lake/trimodular-comparator"
+allowNonModules = true
+leanOptions = {autoImplicit = false, relaxedAutoImplicit = false}

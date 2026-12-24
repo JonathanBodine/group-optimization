@@ -1,0 +1,121 @@
+File	SHA	Name	Label	Verdict	Scope
+TrimodularIP/Representatives/Auxiliary.lean	D16FD4404257273F	GroupOptimization.TrimodularIP.Representatives.Block	lem:consistent	HELPER	Two-mark cheap positive circuit.
+TrimodularIP/Representatives/Auxiliary.lean	D16FD4404257273F	GroupOptimization.TrimodularIP.Representatives.Small	lem:consistent	HELPER	At most four such circuits.
+TrimodularIP/Representatives/Auxiliary.lean	D16FD4404257273F	GroupOptimization.TrimodularIP.Representatives.Gamma	lem:consistent	HELPER	Pair constraints witnessed inside a small union.
+TrimodularIP/Representatives/Auxiliary.lean	D16FD4404257273F	GroupOptimization.TrimodularIP.Representatives.gamma_signed	lem:consistent	HELPER	Undirected constraints carrying signs.
+TrimodularIP/Representatives/Auxiliary.lean	D16FD4404257273F	GroupOptimization.TrimodularIP.Representatives.Block.active	lem:consistent	HELPER	A block sees some form.
+TrimodularIP/Representatives/Auxiliary.lean	D16FD4404257273F	GroupOptimization.TrimodularIP.Representatives.Small.near	lem:consistent	HELPER	Common piece in small union yields adjacency.
+TrimodularIP/Representatives/Auxiliary.lean	D16FD4404257273F	GroupOptimization.TrimodularIP.Representatives.Gamma.trim	lem:consistent	HELPER	Remove irrelevant blocks preserving the edge.
+TrimodularIP/Representatives/Auxiliary.lean	D16FD4404257273F	GroupOptimization.TrimodularIP.Representatives.SeparatedMarks	lem:consistent	HELPER	No common exchange index.
+TrimodularIP/Representatives/Auxiliary.lean	D16FD4404257273F	GroupOptimization.TrimodularIP.Representatives.Shortest.separated	lem:consistent	HELPER	Distant positions force separate components and disjoint exchange marks.
+TrimodularIP/Representatives/BalancedSigns.lean	3C0899E3D1E7A2D0	GroupOptimization.TrimodularIP.Representatives.Shortest.conflict	lem:consistent	HELPER	A sign assignment rules out a shortest contradiction.
+TrimodularIP/Representatives/BalancedSigns.lean	3C0899E3D1E7A2D0	GroupOptimization.TrimodularIP.Representatives.balancedSigns	lem:consistent	HELPER	Signs for every pair in one balanced restriction only.
+TrimodularIP/Representatives/BlockPivot.lean	1219C7D32AA435BC	GroupOptimization.TrimodularIP.Representatives.inside_nested	lem:consistent	HELPER	Nested restrictions collapse.
+TrimodularIP/Representatives/BlockPivot.lean	1219C7D32AA435BC	GroupOptimization.TrimodularIP.Representatives.Apart.disjoint	lem:consistent	HELPER	Separate components imply disjoint supports.
+TrimodularIP/Representatives/BlockPivot.lean	1219C7D32AA435BC	GroupOptimization.TrimodularIP.Representatives.Apart.lift	lem:consistent	HELPER	Circuit lift via one zero per block.
+TrimodularIP/Representatives/BlockPivot.lean	1219C7D32AA435BC	GroupOptimization.TrimodularIP.Representatives.zero_on_block	lem:consistent	HELPER	Projected circuit surviving projection misses a coordinate in each block.
+TrimodularIP/Representatives/BlockPivot.lean	1219C7D32AA435BC	GroupOptimization.TrimodularIP.Representatives.chargedLift	lem:consistent	HELPER	Lift of charged circuit outside balanced restriction.
+TrimodularIP/Representatives/BlockPivot.lean	1219C7D32AA435BC	GroupOptimization.TrimodularIP.Representatives.Sees	lem:consistent	HELPER	Sharing an exchange index.
+TrimodularIP/Representatives/BlockPivot.lean	1219C7D32AA435BC	GroupOptimization.TrimodularIP.Representatives.manyMarks	lem:consistent	HELPER	Pivots on separately marked blocks that every charged circuit meets.
+TrimodularIP/Representatives/Cheap.lean	B83CE6171C6C8CB0	GroupOptimization.TrimodularIP.Representatives.Working	lem:consistent	HELPER	Each active piece has a charged lattice vector.
+TrimodularIP/Representatives/Cheap.lean	B83CE6171C6C8CB0	GroupOptimization.TrimodularIP.Representatives.Prices	lem:consistent	HELPER	Positive threshold and charged cost gap of factor 216.
+TrimodularIP/Representatives/Cheap.lean	B83CE6171C6C8CB0	GroupOptimization.TrimodularIP.Representatives.Cheap	lem:consistent	HELPER	Positive circuit strictly below threshold.
+TrimodularIP/Representatives/Cheap.lean	B83CE6171C6C8CB0	GroupOptimization.TrimodularIP.Representatives.blocks	lem:consistent	HELPER	Union of supports.
+TrimodularIP/Representatives/Cheap.lean	B83CE6171C6C8CB0	GroupOptimization.TrimodularIP.Representatives.block_subset	lem:consistent	HELPER	Individual support inclusion.
+TrimodularIP/Representatives/Cheap.lean	B83CE6171C6C8CB0	GroupOptimization.TrimodularIP.Representatives.blocks_mono	lem:consistent	HELPER	Monotonicity of support unions.
+TrimodularIP/Representatives/Cheap.lean	B83CE6171C6C8CB0	GroupOptimization.TrimodularIP.Representatives.blocks_union	lem:consistent	HELPER	Support union identity.
+TrimodularIP/Representatives/Cheap.lean	B83CE6171C6C8CB0	GroupOptimization.TrimodularIP.Representatives.Balanced.mono	lem:consistent	HELPER	Balance inherited by subsets.
+TrimodularIP/Representatives/Cheap.lean	B83CE6171C6C8CB0	GroupOptimization.TrimodularIP.Representatives.Prices.neutral	lem:consistent	HELPER	Cheap circuits neutral.
+TrimodularIP/Representatives/Cheap.lean	B83CE6171C6C8CB0	GroupOptimization.TrimodularIP.Representatives.Prices.balanced	lem:consistent	HELPER	Step 1 for up to 108 cheap circuits under stated price bounds.
+TrimodularIP/Representatives/Distant.lean	10FDBCC820A4F308	GroupOptimization.TrimodularIP.Representatives.Far	lem:consistent	HELPER	Cyclic distance above three.
+TrimodularIP/Representatives/Distant.lean	10FDBCC820A4F308	GroupOptimization.TrimodularIP.Representatives.Far.symm	lem:consistent	HELPER	Cyclic symmetry.
+TrimodularIP/Representatives/Distant.lean	10FDBCC820A4F308	GroupOptimization.TrimodularIP.Representatives.Shortest.far	lem:consistent	HELPER	No adjacency bridging far positions of shortest contradiction.
+TrimodularIP/Representatives/Distant.lean	10FDBCC820A4F308	GroupOptimization.TrimodularIP.Representatives.distant_indices	lem:consistent	HELPER	Greedy selection with multiplicity four and threshold 32(k−1).
+TrimodularIP/Representatives/EvenGraph.lean	CD7B00AA82540E6C	GroupOptimization.TrimodularIP.Representatives.Apart	lem:consistent	HELPER	Blocks in distinct pieces.
+TrimodularIP/Representatives/EvenGraph.lean	CD7B00AA82540E6C	GroupOptimization.TrimodularIP.Representatives.Apart.subset	lem:consistent	HELPER	Contained circuit stays in one block.
+TrimodularIP/Representatives/EvenGraph.lean	CD7B00AA82540E6C	GroupOptimization.TrimodularIP.Representatives.twoSum	lem:consistent	HELPER	Two active marks exhaust signed sum.
+TrimodularIP/Representatives/EvenGraph.lean	CD7B00AA82540E6C	GroupOptimization.TrimodularIP.Representatives.Witness.even	lem:consistent	HELPER	Two marks give even parity.
+TrimodularIP/Representatives/EvenGraph.lean	CD7B00AA82540E6C	GroupOptimization.TrimodularIP.Representatives.Witness.signed	lem:consistent	HELPER	Product constraint equivalent to cancellation with two marks.
+TrimodularIP/Representatives/EvenGraph.lean	CD7B00AA82540E6C	GroupOptimization.TrimodularIP.Representatives.evenGraph	lem:consistent	HELPER	Evenness on lattice gives signing killing all lattice vectors.
+TrimodularIP/Representatives/EvenGraph.lean	CD7B00AA82540E6C	GroupOptimization.TrimodularIP.Representatives.Apart.even	lem:consistent	HELPER	Parity propagated from isolated blocks.
+TrimodularIP/Representatives/ExchangeLift.lean	CB25DA79ED76DA73	GroupOptimization.TrimodularIP.Representatives.stable_graph	lem:color-exist	HELPER	Stability under adjoining integral forms.
+TrimodularIP/Representatives/ExchangeLift.lean	CB25DA79ED76DA73	GroupOptimization.TrimodularIP.Representatives.graph_lattice	lem:color-exist	HELPER	Integral graph vector lifts.
+TrimodularIP/Representatives/ExchangeLift.lean	CB25DA79ED76DA73	GroupOptimization.TrimodularIP.Representatives.graph_base	lem:color-exist	HELPER	Lattice projection to base.
+TrimodularIP/Representatives/ExchangeLift.lean	CB25DA79ED76DA73	GroupOptimization.TrimodularIP.Representatives.Sparse.graph_support	lem:color-exist	HELPER	Graph support monotonicity for sparse conformal vectors.
+TrimodularIP/Representatives/ExchangeLift.lean	CB25DA79ED76DA73	GroupOptimization.TrimodularIP.Representatives.Sparse.circuit	lem:color-exist	HELPER	Sparse circuit lift preserving projection.
+TrimodularIP/Representatives/ExchangeLift.lean	CB25DA79ED76DA73	GroupOptimization.TrimodularIP.Representatives.Labels.graphLift	lem:color-exist	HELPER	Graph circuit lifts with prescribed survivors.
+TrimodularIP/Representatives/ExchangeLift.lean	CB25DA79ED76DA73	GroupOptimization.TrimodularIP.Representatives.Labels.graphUnit	lem:color-exist	PARTIAL	Appended graph is a TU space.
+TrimodularIP/Representatives/ExchangeLift.lean	CB25DA79ED76DA73	GroupOptimization.TrimodularIP.Representatives.Labels.extreme	lem:color-exist	HELPER	Both extreme paired sums attained on circuit lifts.
+TrimodularIP/Representatives/Numerical.lean	E8777B121D7A6969	GroupOptimization.TrimodularIP.Representatives.paired_two	lem:color-exist	HELPER	Two colors exhaust the internal set.
+TrimodularIP/Representatives/Numerical.lean	E8777B121D7A6969	GroupOptimization.TrimodularIP.Representatives.sum_three	lem:color-exist	HELPER	Split ternary color sum.
+TrimodularIP/Representatives/Numerical.lean	E8777B121D7A6969	GroupOptimization.TrimodularIP.Representatives.sum_paired_three	lem:color-exist	HELPER	Split internal reading.
+TrimodularIP/Representatives/Numerical.lean	E8777B121D7A6969	GroupOptimization.TrimodularIP.Representatives.Labels.marks_two	lem:color-exist	PARTIAL	Binary bound on residual and count.
+TrimodularIP/Representatives/Numerical.lean	E8777B121D7A6969	GroupOptimization.TrimodularIP.Representatives.Labels.parity_two	lem:color-exist	HELPER	Parity for binary zero residual.
+TrimodularIP/Representatives/Numerical.lean	E8777B121D7A6969	GroupOptimization.TrimodularIP.Representatives.Labels.marks_three	lem:color-exist	PARTIAL	Ternary bound and parity under zero residual.
+TrimodularIP/Representatives/Numerical.lean	E8777B121D7A6969	GroupOptimization.TrimodularIP.Representatives.Labels.control	lem:color-exist	HELPER	Exchange control restricted to vanishing residual.
+TrimodularIP/Representatives/Ratio.lean	B798914EB729C457	GroupOptimization.TrimodularIP.Representatives.Witness	lem:consistent	HELPER	Negative sign product witnessed on a base circuit.
+TrimodularIP/Representatives/Ratio.lean	B798914EB729C457	GroupOptimization.TrimodularIP.Representatives.PairEdge	lem:consistent	HELPER	Existential witness.
+TrimodularIP/Representatives/Ratio.lean	B798914EB729C457	GroupOptimization.TrimodularIP.Representatives.Witness.symm	lem:consistent	HELPER	Witness symmetry.
+TrimodularIP/Representatives/Ratio.lean	B798914EB729C457	GroupOptimization.TrimodularIP.Representatives.Witness.sign	lem:consistent	HELPER	Unit graph forces a sign.
+TrimodularIP/Representatives/Ratio.lean	B798914EB729C457	GroupOptimization.TrimodularIP.Representatives.Witness.restrict	lem:consistent	HELPER	Restrict to supporting set.
+TrimodularIP/Representatives/Ratio.lean	B798914EB729C457	GroupOptimization.TrimodularIP.Representatives.Witness.out	lem:consistent	HELPER	Return witness to ambient space.
+TrimodularIP/Representatives/Ratio.lean	B798914EB729C457	GroupOptimization.TrimodularIP.Representatives.Witness.supported	lem:consistent	HELPER	Restriction forces support.
+TrimodularIP/Representatives/Ratio.lean	B798914EB729C457	GroupOptimization.TrimodularIP.Representatives.pair_signed	lem:consistent	HELPER	Signed symmetric edge relation.
+TrimodularIP/Representatives/Ratio.lean	B798914EB729C457	GroupOptimization.TrimodularIP.Representatives.ExchangeControl.inside	lem:consistent	HELPER	Exchange control persists on restriction.
+TrimodularIP/Representatives/Ratio.lean	B798914EB729C457	GroupOptimization.TrimodularIP.Representatives.pair_exists	lem:consistent	HELPER	Pair witness in connected space.
+TrimodularIP/Representatives/Ratio.lean	B798914EB729C457	GroupOptimization.TrimodularIP.Representatives.Clique	lem:consistent	HELPER	Unique signs and two-mark cap in connected space.
+TrimodularIP/Representatives/Ratio.lean	B798914EB729C457	GroupOptimization.TrimodularIP.Representatives.Working.clique	lem:consistent	HELPER	Apply balanced sign uniqueness in each piece.
+TrimodularIP/Representatives/Ratio.lean	B798914EB729C457	GroupOptimization.TrimodularIP.Representatives.Clique.triangle	lem:consistent	HELPER	Consistent triangle through another active form.
+TrimodularIP/Representatives/Ratio.lean	B798914EB729C457	GroupOptimization.TrimodularIP.Representatives.Clique.compose	lem:consistent	HELPER	Two constraints compose or cancel.
+TrimodularIP/Representatives/Shortcuts.lean	777157412C31C969	GroupOptimization.TrimodularIP.Representatives.Near	lem:consistent	HELPER	Equality or adjacency.
+TrimodularIP/Representatives/Shortcuts.lean	777157412C31C969	GroupOptimization.TrimodularIP.Representatives.Near.symm	lem:consistent	HELPER	Symmetry.
+TrimodularIP/Representatives/Shortcuts.lean	777157412C31C969	GroupOptimization.TrimodularIP.Representatives.Near.walk	lem:consistent	HELPER	Path of length at most one.
+TrimodularIP/Representatives/Shortcuts.lean	777157412C31C969	GroupOptimization.TrimodularIP.Representatives.Shortest.noShortcut	lem:consistent	HELPER	A shortest contradiction admits no shorter signed subwalk.
+TrimodularIP/Representatives/Shortcuts.lean	777157412C31C969	GroupOptimization.TrimodularIP.Representatives.collapsed	lem:consistent	HELPER	Collapse a composed edge.
+TrimodularIP/Representatives/Shortcuts.lean	777157412C31C969	GroupOptimization.TrimodularIP.Representatives.Clique.short	lem:consistent	HELPER	Shortcut inside clique.
+TrimodularIP/Representatives/Shortcuts.lean	777157412C31C969	GroupOptimization.TrimodularIP.Representatives.Shortest.separate	lem:consistent	HELPER	Distinct steps cannot both lie in one such clique.
+TrimodularIP/Representatives/SignedWalk.lean	5F9FB4711343F67C	GroupOptimization.TrimodularIP.Representatives.IsSign	lem:consistent	HELPER	Signs are integers ±1.
+TrimodularIP/Representatives/SignedWalk.lean	5F9FB4711343F67C	GroupOptimization.TrimodularIP.Representatives.IsSign.neg	lem:consistent	HELPER	Negation.
+TrimodularIP/Representatives/SignedWalk.lean	5F9FB4711343F67C	GroupOptimization.TrimodularIP.Representatives.IsSign.sq	lem:consistent	HELPER	Square equals one.
+TrimodularIP/Representatives/SignedWalk.lean	5F9FB4711343F67C	GroupOptimization.TrimodularIP.Representatives.IsSign.mul	lem:consistent	HELPER	Product closure.
+TrimodularIP/Representatives/SignedWalk.lean	5F9FB4711343F67C	GroupOptimization.TrimodularIP.Representatives.IsSign.cases	lem:consistent	HELPER	Two possible relative signs.
+TrimodularIP/Representatives/SignedWalk.lean	5F9FB4711343F67C	GroupOptimization.TrimodularIP.Representatives.IsSign.ne	lem:consistent	HELPER	Nonvanishing.
+TrimodularIP/Representatives/SignedWalk.lean	5F9FB4711343F67C	GroupOptimization.TrimodularIP.Representatives.SignedEdges	lem:consistent	HELPER	Symmetric signed relation.
+TrimodularIP/Representatives/SignedWalk.lean	5F9FB4711343F67C	GroupOptimization.TrimodularIP.Representatives.SolvesSigns	lem:consistent	HELPER	Product equations on every edge.
+TrimodularIP/Representatives/SignedWalk.lean	5F9FB4711343F67C	GroupOptimization.TrimodularIP.Representatives.Trace	lem:consistent	HELPER	Signed edge sequence.
+TrimodularIP/Representatives/SignedWalk.lean	5F9FB4711343F67C	GroupOptimization.TrimodularIP.Representatives.Walk	lem:consistent	HELPER	Endpoint constraints.
+TrimodularIP/Representatives/SignedWalk.lean	5F9FB4711343F67C	GroupOptimization.TrimodularIP.Representatives.Trace.segment	lem:consistent	HELPER	Subwalk extraction.
+TrimodularIP/Representatives/SignedWalk.lean	5F9FB4711343F67C	GroupOptimization.TrimodularIP.Representatives.Walk.refl	lem:consistent	HELPER	Empty walk.
+TrimodularIP/Representatives/SignedWalk.lean	5F9FB4711343F67C	GroupOptimization.TrimodularIP.Representatives.Walk.one	lem:consistent	HELPER	Single edge.
+TrimodularIP/Representatives/SignedWalk.lean	5F9FB4711343F67C	GroupOptimization.TrimodularIP.Representatives.Walk.neg	lem:consistent	HELPER	Negate walk signs.
+TrimodularIP/Representatives/SignedWalk.lean	5F9FB4711343F67C	GroupOptimization.TrimodularIP.Representatives.Walk.symm	lem:consistent	HELPER	Reverse walk.
+TrimodularIP/Representatives/SignedWalk.lean	5F9FB4711343F67C	GroupOptimization.TrimodularIP.Representatives.Walk.trans	lem:consistent	HELPER	Concatenate walks.
+TrimodularIP/Representatives/SignedWalk.lean	5F9FB4711343F67C	GroupOptimization.TrimodularIP.Representatives.Walk.follows	lem:consistent	HELPER	Product consistency along a walk.
+TrimodularIP/Representatives/SignedWalk.lean	5F9FB4711343F67C	GroupOptimization.TrimodularIP.Representatives.ContradictionAt	lem:consistent	HELPER	Closed walk with sign change.
+TrimodularIP/Representatives/SignedWalk.lean	5F9FB4711343F67C	GroupOptimization.TrimodularIP.Representatives.Linked	lem:consistent	HELPER	Reachability from positive sign.
+TrimodularIP/Representatives/SignedWalk.lean	5F9FB4711343F67C	GroupOptimization.TrimodularIP.Representatives.linked_extend	lem:consistent	HELPER	Extend reachability.
+TrimodularIP/Representatives/SignedWalk.lean	5F9FB4711343F67C	GroupOptimization.TrimodularIP.Representatives.SignedEdges.solve	lem:consistent	HELPER	Existence by propagation, no runtime claim.
+TrimodularIP/Representatives/SignedWalk.lean	5F9FB4711343F67C	GroupOptimization.TrimodularIP.Representatives.Shortest	lem:consistent	HELPER	Minimal inconsistent closed walk.
+TrimodularIP/Representatives/SignedWalk.lean	5F9FB4711343F67C	GroupOptimization.TrimodularIP.Representatives.SignedEdges.shortest	lem:consistent	HELPER	Shortest obstruction if signs fail.
+TrimodularIP/Representatives/SignedWalk.lean	5F9FB4711343F67C	GroupOptimization.TrimodularIP.Representatives.Shortest.pos	lem:consistent	HELPER	Positive length.
+TrimodularIP/Representatives/SignedWalk.lean	5F9FB4711343F67C	GroupOptimization.TrimodularIP.Representatives.Shortest.transport	lem:consistent	HELPER	Short path has prescribed endpoint sign.
+TrimodularIP/Representatives/SignedWalk.lean	5F9FB4711343F67C	GroupOptimization.TrimodularIP.Representatives.Shortest.distance	lem:consistent	HELPER	Short paths respect spacing.
+TrimodularIP/Representatives/Survivors.lean	99943ADDE1997764	GroupOptimization.TrimodularIP.Representatives.Survivors	lem:color-exist	HELPER	Specified side representative for every component.
+TrimodularIP/Representatives/Survivors.lean	99943ADDE1997764	GroupOptimization.TrimodularIP.Representatives.Sparse	lem:color-exist	HELPER	Paired support only at representatives.
+TrimodularIP/Representatives/Survivors.lean	99943ADDE1997764	GroupOptimization.TrimodularIP.Representatives.Labels.survivors	lem:color-exist	HELPER	Choose representatives of prescribed signs.
+TrimodularIP/Representatives/Survivors.lean	99943ADDE1997764	GroupOptimization.TrimodularIP.Representatives.Labels.clear	lem:color-exist	HELPER	Clear all other paired positions preserving exterior.
+TrimodularIP/Representatives/Survivors.lean	99943ADDE1997764	GroupOptimization.TrimodularIP.Representatives.Sparse.conforms	lem:color-exist	HELPER	Conformal restriction preserves sparsity.
+TrimodularIP/Representatives/Survivors.lean	99943ADDE1997764	GroupOptimization.TrimodularIP.Representatives.Sparse.value	lem:color-exist	HELPER	Surviving coordinate evaluates exchange.
+TrimodularIP/Representatives/Survivors.lean	99943ADDE1997764	GroupOptimization.TrimodularIP.Representatives.no_label	lem:color-exist	HELPER	Unused labels give zero.
+TrimodularIP/Representatives/Survivors.lean	99943ADDE1997764	GroupOptimization.TrimodularIP.Representatives.Sparse.sum	lem:color-exist	HELPER	Paired sum as signed exchange sum.
+TrimodularIP/Representatives/Switch.lean	AF086DFACA816AA9	GroupOptimization.TrimodularIP.Representatives.swapIf	lem:color-exist	HELPER	Swap only on negative label.
+TrimodularIP/Representatives/Switch.lean	AF086DFACA816AA9	GroupOptimization.TrimodularIP.Representatives.switched	lem:color-exist	HELPER	Apply component permutations.
+TrimodularIP/Representatives/Switch.lean	AF086DFACA816AA9	GroupOptimization.TrimodularIP.Representatives.swapIf.fixed	lem:color-exist	HELPER	Other colors fixed.
+TrimodularIP/Representatives/Switch.lean	AF086DFACA816AA9	GroupOptimization.TrimodularIP.Representatives.third_part	lem:color-exist	HELPER	Third part fixed.
+TrimodularIP/Representatives/Switch.lean	AF086DFACA816AA9	GroupOptimization.TrimodularIP.Representatives.third_row	lem:color-exist	PARTIAL	Third row fixed.
+TrimodularIP/Representatives/Switch.lean	AF086DFACA816AA9	GroupOptimization.TrimodularIP.Representatives.Labels.switch_valid	lem:color-exist	HELPER	Component swaps retain validity.
+TrimodularIP/Representatives/Switch.lean	AF086DFACA816AA9	GroupOptimization.TrimodularIP.Representatives.switched_paired	lem:color-exist	HELPER	Paired set fixed.
+TrimodularIP/Representatives/Switch.lean	AF086DFACA816AA9	GroupOptimization.TrimodularIP.Representatives.switched_exchange	lem:color-exist	HELPER	Signed row transformation.
+TrimodularIP/Representatives/Switch.lean	AF086DFACA816AA9	GroupOptimization.TrimodularIP.Representatives.ExchangeForms.switch	lem:color-exist	PARTIAL	Component swaps sign exchange forms.
+TrimodularIP/Representatives/Switch.lean	AF086DFACA816AA9	GroupOptimization.TrimodularIP.Representatives.Labels.switch_pair	lem:color-exist	HELPER	Paired positive circuit retains both colors.
+TrimodularIP/Representatives/Switch.lean	AF086DFACA816AA9	GroupOptimization.TrimodularIP.Representatives.Labels.switch	lem:color-exist	HELPER	Component labels persist after swaps.

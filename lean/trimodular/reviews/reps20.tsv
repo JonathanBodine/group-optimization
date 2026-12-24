@@ -1,0 +1,50 @@
+File	SHA	Name	Label	Verdict	Scope
+TrimodularIP/Caps/Removal.lean	3A61F0A7CE5A66CB	GroupOptimization.TrimodularIP.Caps.tested	clm:remove	HELPER	Spokes excluding the center.
+TrimodularIP/Caps/Removal.lean	3A61F0A7CE5A66CB	GroupOptimization.TrimodularIP.Caps.tested_mem	clm:remove	HELPER	Membership of leaves in test set.
+TrimodularIP/Caps/Removal.lean	3A61F0A7CE5A66CB	GroupOptimization.TrimodularIP.Caps.tested_card	clm:remove	HELPER	Correct number of tests.
+TrimodularIP/Caps/Removal.lean	3A61F0A7CE5A66CB	GroupOptimization.TrimodularIP.Caps.tripleIndices	clm:remove	HELPER	Three index witnesses.
+TrimodularIP/Caps/Removal.lean	3A61F0A7CE5A66CB	GroupOptimization.TrimodularIP.Caps.trio	clm:remove	HELPER	Three distinct leaves exhaust a triple.
+TrimodularIP/Caps/Removal.lean	3A61F0A7CE5A66CB	GroupOptimization.TrimodularIP.Caps.PrivateAt	clm:remove	HELPER	Private traces on chosen lifts.
+TrimodularIP/Caps/Removal.lean	3A61F0A7CE5A66CB	GroupOptimization.TrimodularIP.Caps.Leaves.selection	clm:remove	HELPER	Simultaneous generic selection giving private traces.
+TrimodularIP/Caps/Removal.lean	3A61F0A7CE5A66CB	GroupOptimization.TrimodularIP.Caps.PrivateAt.traces	clm:remove	HELPER	Individual private trace on three indices.
+TrimodularIP/Caps/Removal.lean	3A61F0A7CE5A66CB	GroupOptimization.TrimodularIP.Caps.PrivateAt.tests	clm:remove	HELPER	Three-leaf test system.
+TrimodularIP/Caps/Removal.lean	3A61F0A7CE5A66CB	GroupOptimization.TrimodularIP.Caps.PrivateAt.line	clm:remove	HELPER	Witness direction supported by selected lifts and increasing the common row.
+TrimodularIP/Caps/SupportMinor.lean	6517E4714C981D26	GroupOptimization.TrimodularIP.Caps.stackedPosition	clm:remove	HELPER	Stacked positions agree with original readings.
+TrimodularIP/Caps/SupportMinor.lean	6517E4714C981D26	GroupOptimization.TrimodularIP.Caps.spokeZero	clm:remove	HELPER	Private spoke zero on witness.
+TrimodularIP/Caps/SupportMinor.lean	6517E4714C981D26	GroupOptimization.TrimodularIP.Caps.removeFirst	clm:remove	HELPER	Bound on two leaves plus center minus witness.
+TrimodularIP/Caps/SupportMinor.lean	6517E4714C981D26	GroupOptimization.TrimodularIP.Caps.removeSecond	clm:remove	HELPER	Center plus witness minus leaf inequality.
+TrimodularIP/Caps/SupportMinor.lean	6517E4714C981D26	GroupOptimization.TrimodularIP.Caps.removeThird	clm:remove	HELPER	Three leaves minus witness at most one.
+TrimodularIP/Caps/SupportMinor.lean	6517E4714C981D26	GroupOptimization.TrimodularIP.Caps.removeFourth	clm:remove	HELPER	Exclude two shared leaves with absent center.
+TrimodularIP/Linkage/Difference.lean	F1B1C3EBFD75FF6B	GroupOptimization.TrimodularIP.Linkage.proper	lem:large	HELPER	Every relevant cover omits a site above mass two.
+TrimodularIP/Linkage/Difference.lean	F1B1C3EBFD75FF6B	GroupOptimization.TrimodularIP.Linkage.double_position	lem:large	HELPER	Double shift realizes negative ray row as a position.
+TrimodularIP/Linkage/Difference.lean	F1B1C3EBFD75FF6B	GroupOptimization.TrimodularIP.Linkage.difference_bound	lem:large	PARTIAL	Uniform bound in the maximal difference certificate case.
+TrimodularIP/Linkage/Double.lean	7663D0F33C5A9935	GroupOptimization.TrimodularIP.Linkage.largeBound	lem:large	HELPER	Explicit bound from thinness.
+TrimodularIP/Linkage/Double.lean	7663D0F33C5A9935	GroupOptimization.TrimodularIP.Linkage.position_bound	lem:large	HELPER	Site count bound for a common position.
+TrimodularIP/Linkage/Double.lean	7663D0F33C5A9935	GroupOptimization.TrimodularIP.Linkage.doubleStep	lem:large	HELPER	Two-thirds step on a ray.
+TrimodularIP/Linkage/Double.lean	7663D0F33C5A9935	GroupOptimization.TrimodularIP.Linkage.double_vertex	lem:large	HELPER	Double shift on the zero-mass face gives a vertex without a positive row.
+TrimodularIP/Linkage/Obstacle.lean	0DAD32F6F6966375	GroupOptimization.TrimodularIP.Linkage.Omits	lem:two	HELPER	Subset missed by every list entry.
+TrimodularIP/Linkage/Obstacle.lean	0DAD32F6F6966375	GroupOptimization.TrimodularIP.Linkage.Catalog.obstacle	lem:two	HELPER	Minimal missed set in the complement has at least three members with single omissions witnessed.
+TrimodularIP/Linkage/Two.lean	2AD12CF19D465E4D	GroupOptimization.TrimodularIP.Linkage.Catalog.impossible	lem:two	HELPER	Catalog contradiction.
+TrimodularIP/Linkage/Two.lean	2AD12CF19D465E4D	GroupOptimization.TrimodularIP.Linkage.two_covers	lem:two	PARTIAL	Both local alternatives with two covers each through an unlinked pair.
+TrimodularIP/Linkage/Two.lean	2AD12CF19D465E4D	GroupOptimization.TrimodularIP.Linkage.covered_weight	lem:two	HELPER	Mass estimate for one such cover.
+TrimodularIP/Linkage/Two.lean	2AD12CF19D465E4D	GroupOptimization.TrimodularIP.Linkage.crossing_bound	lem:two	PARTIAL	Global consequence with explicit mass threshold two for both alternatives.
+TrimodularIP/Caps/Strict.lean	22FD42D607F6CA2C	GroupOptimization.TrimodularIP.Caps.genericUnique	clm:remove	HELPER	Uniqueness of a lift optimum under genericity.
+TrimodularIP/Caps/Strict.lean	22FD42D607F6CA2C	GroupOptimization.TrimodularIP.Caps.genericStrict	clm:remove	HELPER	Strict generic optimum against other lifts.
+TrimodularIP/Caps/Strict.lean	22FD42D607F6CA2C	GroupOptimization.TrimodularIP.Caps.gain	clm:remove	HELPER	Decrease in a selected form.
+TrimodularIP/Caps/Strict.lean	22FD42D607F6CA2C	GroupOptimization.TrimodularIP.Caps.normalized	clm:remove	HELPER	Direction normalized by decrease.
+TrimodularIP/Caps/Strict.lean	22FD42D607F6CA2C	GroupOptimization.TrimodularIP.Caps.falls	clm:remove	HELPER	Positive improvement decreases a position.
+TrimodularIP/Caps/Strict.lean	22FD42D607F6CA2C	GroupOptimization.TrimodularIP.Caps.distinctMoves	clm:remove	HELPER	Normalized improvements from separated lifts identify their index.
+TrimodularIP/Caps/Support.lean	4F6D2CC0FF6A0D4F	GroupOptimization.TrimodularIP.Caps.others	clm:remove	HELPER	Two other leaves in a triple.
+TrimodularIP/Caps/Support.lean	4F6D2CC0FF6A0D4F	GroupOptimization.TrimodularIP.Caps.remaining	clm:remove	HELPER	Third leaf.
+TrimodularIP/Caps/Support.lean	4F6D2CC0FF6A0D4F	GroupOptimization.TrimodularIP.Caps.Separate	clm:remove	HELPER	Disjoint position supports.
+TrimodularIP/Caps/Support.lean	4F6D2CC0FF6A0D4F	GroupOptimization.TrimodularIP.Caps.PrivateAt.centerZero	clm:remove	HELPER	Witness nonpositive on center support.
+TrimodularIP/Caps/Support.lean	4F6D2CC0FF6A0D4F	GroupOptimization.TrimodularIP.Caps.PrivateAt.separates	clm:remove	HELPER	Pairwise disjointness of selected supports.
+TrimodularIP/Caps/Support.lean	4F6D2CC0FF6A0D4F	GroupOptimization.TrimodularIP.Caps.PrivateAt.nonnegative	clm:remove	HELPER	Witness has nonnegative positions.
+TrimodularIP/Caps/Support.lean	4F6D2CC0FF6A0D4F	GroupOptimization.TrimodularIP.Caps.PrivateAt.support	clm:remove	HELPER	Positive witness positions come from a leaf.
+TrimodularIP/Linkage/Occurrence.lean	693DD532DE9A369B	GroupOptimization.TrimodularIP.Linkage.move_max	lem:large	HELPER	Maximal coverage and an unlinked pair under shift.
+TrimodularIP/Linkage/Occurrence.lean	693DD532DE9A369B	GroupOptimization.TrimodularIP.Linkage.sub_budget_bound	lem:large	HELPER	Size bound with a large individual slack budget.
+TrimodularIP/Linkage/Occurrence.lean	693DD532DE9A369B	GroupOptimization.TrimodularIP.Linkage.vertex_budget_bound	lem:large	HELPER	Size bound with a large shifted budget.
+TrimodularIP/Linkage/Occurrence.lean	693DD532DE9A369B	GroupOptimization.TrimodularIP.Linkage.upper_free	lem:large	HELPER	Upper occurrences in oversized cover force free centered rows.
+TrimodularIP/Linkage/Upper.lean	DA66973B37273E39	GroupOptimization.TrimodularIP.Linkage.LargeCover	lem:large	HELPER	Hypothetical oversized maximal cover with budget and certificate.
+TrimodularIP/Linkage/Upper.lean	DA66973B37273E39	GroupOptimization.TrimodularIP.Linkage.LargeCover.peel	lem:large	HELPER	Peel a free third-budget occurrence.
+TrimodularIP/Linkage/Upper.lean	DA66973B37273E39	GroupOptimization.TrimodularIP.Linkage.LargeCover.triple_free	lem:large	HELPER	Obtain a triple-sum certificate of three free rows.

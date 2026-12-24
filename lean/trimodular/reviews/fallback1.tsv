@@ -1,0 +1,4 @@
+File	SHA	Name	Label	Verdict	Scope
+TrimodularIP/FallbackCode/Interface.lean	8F56302D78C4ABF8	GroupOptimization.TrimodularIP.FallbackCode.Priced	lem:denom3-test	HELPER	Priced search contract using adequate circuit prices and chart labels
+TrimodularIP/FallbackCode/Interface.lean	8F56302D78C4ABF8	GroupOptimization.TrimodularIP.FallbackCode.job	lem:denom3-test	HELPER	Map chart data to a price search job
+TrimodularIP/FallbackCode/Interface.lean	8F56302D78C4ABF8	GroupOptimization.TrimodularIP.FallbackCode.Fallback	lem:denom3-test	HELPER	Fallback contract for expensive probes and mass-row data

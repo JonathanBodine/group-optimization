@@ -1,0 +1,6 @@
+{
+  "challenge_module": "TrimodularExpected",
+  "solution_module": "TrimodularIP.Main",
+  "theorem_names": ["GroupOptimization.TrimodularIP.trimodular"],
+  "permitted_axioms": ["propext", "Quot.sound", "Classical.choice"]
+}

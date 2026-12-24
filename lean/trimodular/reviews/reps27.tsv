@@ -1,0 +1,59 @@
+File	SHA	Name	Label	Verdict	Scope
+TrimodularIP/RepresentativeCode/Batch.lean	EBF9EF9D155CA170	GroupOptimization.TrimodularIP.RepresentativeCode.Batch	thm:rep	HELPER	Rational coloring data for fixed prices after expansion.
+TrimodularIP/RepresentativeCode/Batch.lean	EBF9EF9D155CA170	GroupOptimization.TrimodularIP.RepresentativeCode.Batch.S	thm:rep	HELPER	Complement of residual support.
+TrimodularIP/RepresentativeCode/Batch.lean	EBF9EF9D155CA170	GroupOptimization.TrimodularIP.RepresentativeCode.Batch.D	thm:rep	HELPER	Trivial positions to remove.
+TrimodularIP/RepresentativeCode/Batch.lean	EBF9EF9D155CA170	GroupOptimization.TrimodularIP.RepresentativeCode.Batch.data	thm:rep	HELPER	Reduced coloring instance beyond removal.
+TrimodularIP/RepresentativeCode/Batch.lean	EBF9EF9D155CA170	GroupOptimization.TrimodularIP.RepresentativeCode.Batch.nn	thm:rep	HELPER	Nonnegative price vector.
+TrimodularIP/RepresentativeCode/Batch.lean	EBF9EF9D155CA170	GroupOptimization.TrimodularIP.RepresentativeCode.Batch.job	thm:rep	HELPER	Reduced problem with target color zero.
+TrimodularIP/RepresentativeCode/Batch.lean	EBF9EF9D155CA170	GroupOptimization.TrimodularIP.RepresentativeCode.Batch.Result	thm:rep	HELPER	Character and cost postcondition.
+TrimodularIP/RepresentativeCode/Batch.lean	EBF9EF9D155CA170	GroupOptimization.TrimodularIP.RepresentativeCode.Batch.result	thm:rep	HELPER	Restore the target form after the reduced problem.
+TrimodularIP/RepresentativeCode/BatchCode.lean	96BAF0C56621C933	GroupOptimization.TrimodularIP.RepresentativeCode.hideCode	thm:rep	HELPER	Mask integer entries.
+TrimodularIP/RepresentativeCode/BatchCode.lean	96BAF0C56621C933	GroupOptimization.TrimodularIP.RepresentativeCode.BatchAvailable	thm:rep	HELPER	Machine registers required before removal.
+TrimodularIP/RepresentativeCode/BatchCode.lean	96BAF0C56621C933	GroupOptimization.TrimodularIP.RepresentativeCode.batchCode	thm:rep	HELPER	Construct descended bounded functional without an input character.
+TrimodularIP/RepresentativeCode/Blocks.lean	9976C324D4B1DC97	GroupOptimization.TrimodularIP.RepresentativeCode.blocks	thm:rep	HELPER	Split a concatenated finite vector.
+TrimodularIP/RepresentativeCode/Blocks.lean	9976C324D4B1DC97	GroupOptimization.TrimodularIP.RepresentativeCode.blocks_left	thm:rep	HELPER	Original coordinate lookup.
+TrimodularIP/RepresentativeCode/Blocks.lean	9976C324D4B1DC97	GroupOptimization.TrimodularIP.RepresentativeCode.blocks_right	thm:rep	HELPER	Appended coordinate lookup.
+TrimodularIP/RepresentativeCode/Blocks.lean	9976C324D4B1DC97	GroupOptimization.TrimodularIP.RepresentativeCode.blocks_inj	thm:rep	HELPER	Injectivity of block splitting.
+TrimodularIP/RepresentativeCode/Blocks.lean	9976C324D4B1DC97	GroupOptimization.TrimodularIP.RepresentativeCode.blocks_dot	thm:rep	HELPER	Dot product on concatenated vectors.
+TrimodularIP/RepresentativeCode/Blocks.lean	9976C324D4B1DC97	GroupOptimization.TrimodularIP.RepresentativeCode.Matches	thm:rep	HELPER	Agreement of spaces under block splitting.
+TrimodularIP/RepresentativeCode/Blocks.lean	9976C324D4B1DC97	GroupOptimization.TrimodularIP.RepresentativeCode.Matches.circuit	thm:rep	HELPER	Transport support circuits.
+TrimodularIP/RepresentativeCode/Blocks.lean	9976C324D4B1DC97	GroupOptimization.TrimodularIP.RepresentativeCode.Matches.unit	thm:rep	HELPER	Transport unit spaces.
+TrimodularIP/RepresentativeCode/Blocks.lean	9976C324D4B1DC97	GroupOptimization.TrimodularIP.RepresentativeCode.extendZeros	thm:rep	HELPER	Append zeros.
+TrimodularIP/RepresentativeCode/Blocks.lean	9976C324D4B1DC97	GroupOptimization.TrimodularIP.RepresentativeCode.blocks_zeros	thm:rep	HELPER	Zero extension in split coordinates.
+TrimodularIP/RepresentativeCode/Blocks.lean	9976C324D4B1DC97	GroupOptimization.TrimodularIP.RepresentativeCode.extend_real	thm:rep	HELPER	Cast extended vector.
+TrimodularIP/RepresentativeCode/Blocks.lean	9976C324D4B1DC97	GroupOptimization.TrimodularIP.RepresentativeCode.extend_mono	thm:rep	HELPER	Monotonicity of extension.
+TrimodularIP/RepresentativeCode/Blocks.lean	9976C324D4B1DC97	GroupOptimization.TrimodularIP.RepresentativeCode.extend_nn	thm:rep	HELPER	Nonnegativity of extension.
+TrimodularIP/RepresentativeCode/Expanded.lean	6AB3CDC2F32F062F	GroupOptimization.TrimodularIP.RepresentativeCode.Slots.ExpansionData	thm:rep	HELPER	Hypotheses for a padded expansion.
+TrimodularIP/RepresentativeCode/Expanded.lean	6AB3CDC2F32F062F	GroupOptimization.TrimodularIP.RepresentativeCode.Slots.ExpansionData.value	thm:rep	HELPER	Gain on expanded image recovers original functional.
+TrimodularIP/RepresentativeCode/Expanded.lean	6AB3CDC2F32F062F	GroupOptimization.TrimodularIP.RepresentativeCode.Slots.ExpansionData.descent	thm:rep	HELPER	Descent over internal marks.
+TrimodularIP/RepresentativeCode/Expanded.lean	6AB3CDC2F32F062F	GroupOptimization.TrimodularIP.RepresentativeCode.Slots.ExpansionData.setup_bound	thm:rep	HELPER	Absolute circuit bound in the expansion.
+TrimodularIP/RepresentativeCode/Expanded.lean	6AB3CDC2F32F062F	GroupOptimization.TrimodularIP.RepresentativeCode.Slots.ExpansionData.setup	thm:rep	HELPER	Coloring hypotheses on expanded image.
+TrimodularIP/RepresentativeCode/Expanded.lean	6AB3CDC2F32F062F	GroupOptimization.TrimodularIP.RepresentativeCode.Slots.ExpansionData.prices	thm:rep	HELPER	Prices on the residual complement with constants 1/12 and 18.
+TrimodularIP/RepresentativeCode/Extract.lean	F81E04FDC5FE05B4	GroupOptimization.TrimodularIP.RepresentativeCode.Slots.extract	thm:rep	HELPER	Recover external entries with deleted coordinates zeroed.
+TrimodularIP/RepresentativeCode/Extract.lean	F81E04FDC5FE05B4	GroupOptimization.TrimodularIP.RepresentativeCode.Slots.extract_dot	thm:rep	HELPER	Integral evaluation on padded argument.
+TrimodularIP/RepresentativeCode/Extract.lean	F81E04FDC5FE05B4	GroupOptimization.TrimodularIP.RepresentativeCode.Slots.extract_real	thm:rep	HELPER	Real evaluation on padded argument.
+TrimodularIP/RepresentativeCode/Extract.lean	F81E04FDC5FE05B4	GroupOptimization.TrimodularIP.RepresentativeCode.Slots.zero_mem	thm:rep	HELPER	Zero padded hidden image lies in projection.
+TrimodularIP/RepresentativeCode/Extract.lean	F81E04FDC5FE05B4	GroupOptimization.TrimodularIP.RepresentativeCode.Slots.ExpansionData.start	thm:rep	HELPER	Configure reduced coloring instance.
+TrimodularIP/RepresentativeCode/Extract.lean	F81E04FDC5FE05B4	GroupOptimization.TrimodularIP.RepresentativeCode.Slots.ExpansionData.extracted	thm:rep	HELPER	Recovered modular equality on the integer image.
+TrimodularIP/RepresentativeCode/Extract.lean	F81E04FDC5FE05B4	GroupOptimization.TrimodularIP.RepresentativeCode.Slots.ExpansionData.limit	thm:rep	HELPER	Real box bound with coefficients three and thirty-six.
+TrimodularIP/RepresentativeCode/Joined.lean	2055F9B77FC8E1C1	GroupOptimization.TrimodularIP.RepresentativeCode.Slots.joined	thm:rep	HELPER	Stack erased coordinates and copy forms.
+TrimodularIP/RepresentativeCode/Joined.lean	2055F9B77FC8E1C1	GroupOptimization.TrimodularIP.RepresentativeCode.Slots.joined_mul	thm:rep	HELPER	Split multiplication along internal coordinates.
+TrimodularIP/RepresentativeCode/Joined.lean	2055F9B77FC8E1C1	GroupOptimization.TrimodularIP.RepresentativeCode.Slots.joined_matches	thm:rep	HELPER	Joined image realizes expanded space.
+TrimodularIP/RepresentativeCode/Joined.lean	2055F9B77FC8E1C1	GroupOptimization.TrimodularIP.RepresentativeCode.Slots.marks	thm:rep	HELPER	Embed internal marks after external coordinates.
+TrimodularIP/RepresentativeCode/Joined.lean	2055F9B77FC8E1C1	GroupOptimization.TrimodularIP.RepresentativeCode.Slots.left	thm:rep	HELPER	Original coordinates unmarked.
+TrimodularIP/RepresentativeCode/Joined.lean	2055F9B77FC8E1C1	GroupOptimization.TrimodularIP.RepresentativeCode.Slots.right	thm:rep	HELPER	Internal marks recover the input subset.
+TrimodularIP/RepresentativeCode/Joined.lean	2055F9B77FC8E1C1	GroupOptimization.TrimodularIP.RepresentativeCode.Slots.Padded	thm:rep	HELPER	Unused slots are zero.
+TrimodularIP/RepresentativeCode/Joined.lean	2055F9B77FC8E1C1	GroupOptimization.TrimodularIP.RepresentativeCode.Slots.hide_eq	thm:rep	HELPER	Hiding marked slots hides all internal entries on the image.
+TrimodularIP/RepresentativeCode/Joined.lean	2055F9B77FC8E1C1	GroupOptimization.TrimodularIP.RepresentativeCode.Slots.exterior	thm:rep	HELPER	Projected image agrees with padded external graph.
+TrimodularIP/RepresentativeCode/Joined.lean	2055F9B77FC8E1C1	GroupOptimization.TrimodularIP.RepresentativeCode.Slots.hide_int	thm:rep	HELPER	Integral version of internal deletion.
+TrimodularIP/RepresentativeCode/PiecesCode.lean	B1EF88120A0C394A	GroupOptimization.TrimodularIP.RepresentativeCode.Pieces.edgesCode	thm:rep	HELPER	Construct component edges.
+TrimodularIP/RepresentativeCode/PiecesCode.lean	B1EF88120A0C394A	GroupOptimization.TrimodularIP.RepresentativeCode.Pieces.checkCode	thm:rep	HELPER	Divisibility test for bounded values and moduli two or three.
+TrimodularIP/RepresentativeCode/PiecesCode.lean	B1EF88120A0C394A	GroupOptimization.TrimodularIP.RepresentativeCode.Pieces.oneCode	thm:rep	HELPER	Test the character on one column.
+TrimodularIP/RepresentativeCode/PiecesCode.lean	B1EF88120A0C394A	GroupOptimization.TrimodularIP.RepresentativeCode.Pieces.columnCode	thm:rep	HELPER	Mask for supported rows in trivial components.
+TrimodularIP/RepresentativeCode/PiecesCode.lean	B1EF88120A0C394A	GroupOptimization.TrimodularIP.RepresentativeCode.Pieces.removalCode	thm:rep	HELPER	Construct trivial position mask from rational image and bounded functional.
+TrimodularIP/RepresentativeCode/Reduction.lean	4B4EEAF6038BE298	GroupOptimization.TrimodularIP.RepresentativeCode.reduce_at	thm:rep	HELPER	Reduction to the coloring problem after projecting trivial positions.
+TrimodularIP/RepresentativeCode/Reduction.lean	4B4EEAF6038BE298	GroupOptimization.TrimodularIP.RepresentativeCode.removeMask	thm:rep	HELPER	Compute the same removable positions using the lifted gain.
+TrimodularIP/RepresentativeCode/Reduction.lean	4B4EEAF6038BE298	GroupOptimization.TrimodularIP.RepresentativeCode.removed	thm:rep	HELPER	Finite mask of trivial positions.
+TrimodularIP/RepresentativeCode/Reduction.lean	4B4EEAF6038BE298	GroupOptimization.TrimodularIP.RepresentativeCode.boundLift	thm:rep	HELPER	Lifted gain inherits absolute three bound.
+TrimodularIP/RepresentativeCode/Reduction.lean	4B4EEAF6038BE298	GroupOptimization.TrimodularIP.RepresentativeCode.gainCode	thm:rep	HELPER	Compute gain from mask and residual.
+TrimodularIP/RepresentativeCode/Reduction.lean	4B4EEAF6038BE298	GroupOptimization.TrimodularIP.RepresentativeCode.removedCode	thm:rep	HELPER	Compute removable mask without supplying descended character.

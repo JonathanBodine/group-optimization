@@ -1,0 +1,53 @@
+File	SHA	Name	Label	Verdict	Scope
+TrimodularIP/Obstruction/Contract.lean	71744FA9BBCB2EE5	GroupOptimization.TrimodularIP.Obstruction.Contract	clm:five	HELPER	Record for projection along one ray retaining the zero positions and a section
+TrimodularIP/Obstruction/Contract.lean	71744FA9BBCB2EE5	GroupOptimization.TrimodularIP.Obstruction.choose_contract	clm:five	HELPER	Integral projection with a strictly smaller number of columns
+TrimodularIP/Obstruction/ContractData.lean	B2355F36050ADD61	GroupOptimization.TrimodularIP.Obstruction.peel	clm:five	HELPER	Peel an extreme ray through a positive position
+TrimodularIP/Obstruction/ContractData.lean	B2355F36050ADD61	GroupOptimization.TrimodularIP.Obstruction.Contract.eval	clm:five	HELPER	Evaluation on the retained rows
+TrimodularIP/Obstruction/ContractData.lean	B2355F36050ADD61	GroupOptimization.TrimodularIP.Obstruction.Contract.project	clm:five	HELPER	Projected vector has the retained readings
+TrimodularIP/Obstruction/ContractData.lean	B2355F36050ADD61	GroupOptimization.TrimodularIP.Obstruction.Contract.site	clm:five	HELPER	All sites are retained
+TrimodularIP/Obstruction/ContractData.lean	B2355F36050ADD61	GroupOptimization.TrimodularIP.Obstruction.Contract.character	clm:five	HELPER	Transport of the character congruence
+TrimodularIP/Obstruction/ContractData.lean	B2355F36050ADD61	GroupOptimization.TrimodularIP.Obstruction.Contract.mass	clm:five	HELPER	Minor and character data after contraction
+TrimodularIP/Obstruction/ContractData.lean	B2355F36050ADD61	GroupOptimization.TrimodularIP.Obstruction.Contract.data	clm:five	HELPER	H1 after contraction
+TrimodularIP/Obstruction/ContractData.lean	B2355F36050ADD61	GroupOptimization.TrimodularIP.Obstruction.Contract.footprint_eq	clm:five	HELPER	Footprints preserved under projection
+TrimodularIP/Obstruction/ContractRays.lean	3534DC3BF559A926	GroupOptimization.TrimodularIP.Obstruction.rigid	clm:five	HELPER	Uniqueness on an extreme ray after normalization
+TrimodularIP/Obstruction/ContractRays.lean	3534DC3BF559A926	GroupOptimization.TrimodularIP.Obstruction.Contract.pull	clm:five	HELPER	Lift a projected ray with nonempty footprint
+TrimodularIP/Obstruction/ContractRays.lean	3534DC3BF559A926	GroupOptimization.TrimodularIP.Obstruction.Contract.trace	clm:five	HELPER	Transfer of nonempty footprints back to original system
+TrimodularIP/Obstruction/ContractRays.lean	3534DC3BF559A926	GroupOptimization.TrimodularIP.Obstruction.Contract.universal	clm:five	HELPER	Universal hit preserved for a row decreasing on the contracted ray
+TrimodularIP/Obstruction/ContractRays.lean	3534DC3BF559A926	GroupOptimization.TrimodularIP.Obstruction.Contract.marked	clm:five	HELPER	Marked triples with common hit survive contraction
+TrimodularIP/Obstruction/Five.lean	AA973389FF010173	GroupOptimization.TrimodularIP.Obstruction.rate_two	clm:five	HELPER	Half-size bound for footprints on at most four sites
+TrimodularIP/Obstruction/Five.lean	AA973389FF010173	GroupOptimization.TrimodularIP.Obstruction.free_five	clm:five	HELPER	Five-site conclusion for a free row
+TrimodularIP/Obstruction/Five.lean	AA973389FF010173	GroupOptimization.TrimodularIP.Obstruction.rate_three	clm:five	HELPER	Two-thirds guarantee on four sites with an unmarked triple
+TrimodularIP/Obstruction/Five.lean	AA973389FF010173	GroupOptimization.TrimodularIP.Obstruction.free_four	clm:five	HELPER	Fourth triple forced for a free common hit
+TrimodularIP/Obstruction/Five.lean	AA973389FF010173	GroupOptimization.TrimodularIP.Obstruction.five	clm:five	MATCH	Both five-site exclusion and four-site closure for an arbitrary common universal hit
+TrimodularIP/Obstruction/FreeSystem.lean	092355FE2D308402	GroupOptimization.TrimodularIP.Obstruction.AvoidFive	clm:five	HELPER	Absence of rays on five sites
+TrimodularIP/Obstruction/FreeSystem.lean	092355FE2D308402	GroupOptimization.TrimodularIP.Obstruction.avoid_five	clm:five	HELPER	H2 rules out five-site rays
+TrimodularIP/Obstruction/FreeSystem.lean	092355FE2D308402	GroupOptimization.TrimodularIP.Obstruction.free_system	clm:five	HELPER	Free row reduction preserving all marks on the prescribed subset and forbidding two and five
+TrimodularIP/Obstruction/RayPrice.lean	7D19BE858BDE9B1C	GroupOptimization.TrimodularIP.Obstruction.Clear	clm:five	HELPER	Triple-free subsets
+TrimodularIP/Obstruction/RayPrice.lean	7D19BE858BDE9B1C	GroupOptimization.TrimodularIP.Obstruction.dominate_small	clm:five	HELPER	Dominance of small unmarked sets using no two-site rays
+TrimodularIP/Obstruction/RayPrice.lean	7D19BE858BDE9B1C	GroupOptimization.TrimodularIP.Obstruction.Rate	clm:five	HELPER	Fractional size guarantee on all supported rays
+TrimodularIP/Obstruction/RayPrice.lean	7D19BE858BDE9B1C	GroupOptimization.TrimodularIP.Obstruction.Rate.ray	clm:five	HELPER	Lower bound on a supported ray via free universal hit
+TrimodularIP/Obstruction/RayPrice.lean	7D19BE858BDE9B1C	GroupOptimization.TrimodularIP.Obstruction.Rate.select	clm:five	HELPER	Weighted triple-free selection for a supported site vector
+TrimodularIP/Obstruction/Transport.lean	E170392F6C7AC685	GroupOptimization.TrimodularIP.Obstruction.Contract.eval_real	clm:five	HELPER	Real evaluation of retained positions
+TrimodularIP/Obstruction/Transport.lean	E170392F6C7AC685	GroupOptimization.TrimodularIP.Obstruction.Contract.project_real	clm:five	HELPER	Real projection preserves retained readings
+TrimodularIP/Obstruction/Transport.lean	E170392F6C7AC685	GroupOptimization.TrimodularIP.Obstruction.Contract.residual_real	clm:five	HELPER	The projection followed by the section changes a vector by a multiple of the ray
+TrimodularIP/Obstruction/Transport.lean	E170392F6C7AC685	GroupOptimization.TrimodularIP.Obstruction.Contract.project_cone	clm:five	HELPER	Projection of nonnegative positions
+TrimodularIP/Obstruction/Transport.lean	E170392F6C7AC685	GroupOptimization.TrimodularIP.Obstruction.Contract.project_over	clm:five	HELPER	Preserves prescribed site vector
+TrimodularIP/Obstruction/Transport.lean	E170392F6C7AC685	GroupOptimization.TrimodularIP.Obstruction.Contract.project_fiber	clm:five	HELPER	Projection of a whole fiber
+TrimodularIP/Obstruction/Transport.lean	E170392F6C7AC685	GroupOptimization.TrimodularIP.Obstruction.Contract.lift_back	clm:five	HELPER	Projected lifts lift back
+TrimodularIP/Obstruction/Transport.lean	E170392F6C7AC685	GroupOptimization.TrimodularIP.Obstruction.Contract.lift_forward	clm:five	HELPER	Avoiding unit lifts project to lifts when all lifts at their site avoid the ray
+TrimodularIP/Positive/SixCover.lean	39032418DF0A688D	GroupOptimization.TrimodularIP.Positive.cone_hit	clm:six	HELPER	Cone inequality of a projected hit
+TrimodularIP/Positive/SixCover.lean	39032418DF0A688D	GroupOptimization.TrimodularIP.Positive.Restriction.hit	clm:six	HELPER	Transport of hit inequality to restricted cone
+TrimodularIP/Positive/SixCover.lean	39032418DF0A688D	GroupOptimization.TrimodularIP.Positive.Restriction.pair	clm:six	HELPER	Single-row pair on the restriction gives a projected hit in absence of two-site rays
+TrimodularIP/Positive/SixCover.lean	39032418DF0A688D	GroupOptimization.TrimodularIP.Positive.local_six	clm:six	PARTIAL	Six hit sets cover the pairwise linked restriction with at least two sites
+TrimodularIP/Positive/Transfer.lean	39312F9CC7BD18CB	GroupOptimization.TrimodularIP.Positive.Restriction.free	thm:positive	HELPER	Equivalence of freeness under restriction
+TrimodularIP/Positive/Transfer.lean	39312F9CC7BD18CB	GroupOptimization.TrimodularIP.Positive.Restriction.centered	thm:positive	HELPER	Centered row evaluations after restriction
+TrimodularIP/Positive/Transfer.lean	39312F9CC7BD18CB	GroupOptimization.TrimodularIP.Positive.Restriction.single	thm:positive	HELPER	Equivalence of pair single-row certificates
+TrimodularIP/Positive/TripleRead.lean	CDAC3F1F2085F49D	GroupOptimization.TrimodularIP.Positive.remove_one	lem:masks	HELPER	Remove one occurrence from the multiplicity vector
+TrimodularIP/Positive/TripleRead.lean	CDAC3F1F2085F49D	GroupOptimization.TrimodularIP.Positive.list_three	lem:masks	HELPER	Three occurrences including repetitions
+TrimodularIP/Positive/TripleRead.lean	CDAC3F1F2085F49D	GroupOptimization.TrimodularIP.Positive.phi_read	lem:masks	HELPER	Evaluate the sum of the three centered occurrences
+TrimodularIP/Positive/TripleRead.lean	CDAC3F1F2085F49D	GroupOptimization.TrimodularIP.Positive.restricted_triple	lem:masks	HELPER	Equality with restricted triple sum
+TrimodularIP/Positive/TripleRead.lean	CDAC3F1F2085F49D	GroupOptimization.TrimodularIP.Positive.Restriction.values	lem:masks	HELPER	Attained readings across restricted lift sets
+TrimodularIP/Positive/TripleRead.lean	CDAC3F1F2085F49D	GroupOptimization.TrimodularIP.Positive.Restriction.lower	lem:masks	HELPER	Positive site yields unit lower bound on restricted fiber
+TrimodularIP/Positive/TripleRead.lean	CDAC3F1F2085F49D	GroupOptimization.TrimodularIP.Positive.local_masks	lem:masks	PARTIAL	Attainment of value one at sites of certified pairs when some certified pair lacks a single row
+TrimodularIP/Positive/TripleRead.lean	CDAC3F1F2085F49D	GroupOptimization.TrimodularIP.Positive.local_gap	clm:gap	PARTIAL	Height-three conclusion for the restricted sum with unit minima on all sites
+TrimodularIP/Positive/TripleRead.lean	CDAC3F1F2085F49D	GroupOptimization.TrimodularIP.Positive.siteFacts	thm:positive	HELPER	Bundle of the three section 10 applications of six hit sets, masks and strict gap

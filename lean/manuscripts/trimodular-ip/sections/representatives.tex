@@ -1,0 +1,692 @@
+\section{Representing a congruence on a TU kernel}\label{sec:rep}
+
+This section proves \cref{thm:rep}. We also isolate two intermediate
+propositions---one extracting a low-cost congruence representative from a
+signed support decomposition (\cref{prop:rep-from-split}), and one producing
+an internal $p$-coloring whose color forms vanish on all cheap circuits
+(\cref{prop:coloring-switch})---that will be reused directly in
+\cref{sec:round,sec:negative}.
+
+Throughout this section we use the TU-kernel properties of
+\cref{lem:tu-basics}. Given a TU kernel $V \subseteq \R^N$ and an integral
+congruence row $h \in \Z^{1 \times N}$, we call the induced homomorphism
+$\chi : V \cap \Z^N \to \Z/p\Z$ given by $\chi(y) = hy \bmod p$ the
+\emph{character} of $h$ on $V$. For a nonnegative vector $x \in V$, the cost
+of a coordinate representative $a \in \R^{1 \times N}$ is $|a|x = \sum_i |a_i| x_i$.
+By LP duality (subtracting the lower-bound dual multipliers from the
+upper-bound dual multipliers), any linear form $g$ on $V$ satisfies
+\begin{equation}\label{eq:box-dual}
+  \max\bigl\{gz : z \in V,\ -x \le z \le x\bigr\}
+  = \min\bigl\{|a|x : a \in \R^{1 \times N},\ a|_V = g\bigr\}.
+\end{equation}
+When $g$ is integral on $V \cap \Z^N$, \cref{lem:tu-basics}(a) ensures that
+the minimum on the right-hand side is attained by an integral row $a$ (which
+can be found in polynomial time by reducing an optimal representation to
+linearly independent positions). Our task is therefore to construct an
+integral form $g$ on $V$ inducing the character $\chi$ modulo $p$ whose
+maximum on the symmetric box $\{z \in V : |z| \le x\}$ is bounded by
+$1170\,cx$.
+
+\subsection{Projecting away two tight supports}\label{sub:rep-proj}
+
+Let $V \subseteq \R^N$, $p \in \{2, 3\}$, $h \in \Z^{1 \times N}$ with
+$|hq| \le 3$ on all circuits $q$ of $V$, and $x \in V_{\ge 0}$ be as in
+\cref{thm:rep}. We first state the main structural reduction from a signed
+support decomposition of $x$; \cref{thm:rep} follows from it by solving a
+single LP.
+
+\statementspace[8]
+\begin{proposition}[Representative from a signed support decomposition]\label{prop:rep-from-split}
+Let $p \in \{2, 3\}$, let $V \subseteq \R^N$ be a TU kernel, let
+$h \in \Z^{1 \times N}$ satisfy $|hq| \le 3$ on every circuit $q$ of $V$, and
+let $x \in V_{\ge 0}$. Suppose we are given vectors $y, z \in V_{\ge 0}$ with
+$y + z \le x$, a row $b \in \R_{\ge 0}^{1 \times N}$ satisfying $bq \ge 30$ on
+every positive charged circuit $q$ of $V$, and a row $a \in \R^{1 \times N}$
+satisfying $|a| \le b$ entrywise and $a|_V = h|_V$, such that
+\[
+  a_i = b_i \quad \text{for } i \in U = \supp(y), \qquad
+  a_i = -b_i \quad \text{for } i \in \supp(z).
+\]
+Set $R' = \supp(z) \setminus U$, $E = (U \cup R')^c$, and let
+$W_0 \ge b_E x_E / 30$. Then there exists an integral row
+$a^* \in \Z^{1 \times N}$ satisfying
+\[
+  a^* v \equiv hv \pmod p \quad \text{for all } v \in V \cap \Z^N,
+  \qquad |a^*| x \le 1170\, W_0.
+\]
+Moreover, given the TU matrix, $p, h, x, y, z, a, b$, such a row $a^*$ can be
+computed in polynomial binary time.
+\end{proposition}
+
+Before proving \cref{prop:rep-from-split}, we verify that it immediately
+implies \cref{thm:rep}.
+
+\begin{proof}[Proof of \cref{thm:rep} from \cref{prop:rep-from-split}]
+Set $W_0 = cx$. If $W_0 = 0$, then $cq = 0$ on every positive circuit $q$
+supported in $\supp(x)$, so no such circuit is charged. By
+\cref{lem:tu-basics}(c), positive circuits generate the lattice supported in
+$\supp(x)$, so $\chi$ vanishes on $\ker(V \to V|_{\supp(x)^c})$ and descends
+to $V|_{\supp(x)^c}$ via an integral section (\cref{lem:tu-basics}(b)).
+Representing $\chi$ on a coordinate basis of $V|_{\supp(x)^c}$ by taking
+residues in $\{-1, 0, 1\}$ on the lifted unit vectors and extending by $0$ on
+$\supp(x)$ yields an integral representative $a^*$ with $|a^*|x = 0$.
+
+Assume $W_0 > 0$, and solve the rational LP
+\[
+  \max\bigl\{h(y - z) - 30c(y + z) : y, z \in V,\ y \ge 0,\ z \ge 0,\ y + z \le x\bigr\}.
+\]
+Let $(y, z)$ be an optimal primal solution, and let $\lambda \in \R_{\ge 0}^{1\times N}$
+(for $y + z \le x$) and $\alpha, \beta \in \R_{\ge 0}^{1\times N}$ (for
+$-y \le 0$ and $-z \le 0$) be optimal dual multipliers. Dual feasibility for
+$y, z \in V$ states that $\alpha = 30c + \lambda - h$ and
+$\beta = 30c + \lambda + h$ as linear forms on $V$. Define the row vectors
+\[
+  b = \frac{\alpha + \beta}{2} \in \R_{\ge 0}^{1 \times N}, \qquad
+  a = \frac{\beta - \alpha}{2} \in \R^{1 \times N}.
+\]
+Then $b - a = \alpha \ge 0$ and $b + a = \beta \ge 0$, so $|a| \le b$
+entrywise. On $V$, we have $a = h$ and $b = 30c + \lambda$; hence every
+positive charged circuit $q$ of $V$ satisfies $bq = 30cq + \lambda q \ge 30$.
+By complementary slackness, $\alpha_i y_i = 0$ gives $a_i = b_i$ on
+$U = \supp(y)$, $\beta_i z_i = 0$ gives $a_i = -b_i$ on $\supp(z)$, and
+$\lambda(x - y - z) = 0$. Since $x - y - z \in V_{\ge 0}$ agrees with $x$ on
+$E = (U \cup \supp(z))^c$ and $b \ge 0$, we obtain
+\[
+  b_E x_E \le b(x - y - z) = (30c + \lambda)(x - y - z)
+  = 30c(x - y - z) \le 30cx = 30 W_0.
+\]
+Applying \cref{prop:rep-from-split} completes the proof.
+\end{proof}
+
+We now begin the proof of \cref{prop:rep-from-split}. Call coordinates in $E$
+\emph{exterior} and coordinates in $U \cup R'$ \emph{internal}. Let
+$V_E = V|_E$ be the coordinate projection of $V$ onto $E$. The first lemma
+shows that the character descends cleanly to $V_E$ while preserving a large
+lower bound on the exterior price $b_E$ of every charged positive circuit.
+
+\statementspace[6]
+\begin{lemma}[Descending to the exterior projection]\label{lem:exterior}
+Under the hypotheses of \cref{prop:rep-from-split}, the character $\chi$ of
+$h$ modulo $p$ vanishes on $\ker(V \to V_E) \cap \Z^N$ and therefore descends
+to a character $\chi_E : V_E \cap \Z^E \to \Z/p\Z$. Moreover, every positive
+circuit $q$ of $V_E$ that is charged under $\chi_E$ satisfies $b_E q \ge 18$.
+\end{lemma}
+
+\begin{proof}
+We project out $U$ and $R'$ in two stages. First, on $U = \supp(y)$, we have
+$a_U = b_U$, so every positive circuit $q$ of $V$ supported in $U$ satisfies
+$bq = b_U q_U = a_U q_U = hq \le 3 < 30$. Hence no positive circuit supported
+in $U$ is charged. By \cref{lem:tu-basics}(c), positive circuits generate the
+sublattice of $V \cap \Z^N$ supported in $U$, so $\chi$ vanishes on
+$\ker(V \to V|_{U^c}) \cap \Z^N$ and descends to $V|_{U^c}$.
+
+Second, let $q_1$ be any positive circuit of $V|_{U^c}$ supported in $R'$. By
+\cref{lem:tu-basics}(d) applied to the positive support $U = \supp(y)$, $q_1$
+lifts to two circuits $A^+$ and $A^-$ of $V$ with $A^+_U \ge 0$ and
+$A^-_U \le 0$. Because $A^+_{R'} = A^-_{R'} = (q_1)_{R'} \ge 0$ and both
+circuits vanish on $E$, we use $a_{R'} = -b_{R'}$ and $a_U = b_U$ to compute:
+\[
+  b_{R'} A^-_{R'} = -a_{R'} A^-_{R'} = -h A^- + a_U A^-_U
+  = -h A^- + b_U A^-_U \le -h A^- \le 3,
+\]
+since $b_U \ge 0$ and $A^-_U \le 0$. Likewise, $A^+ - A^-$ is supported in $U$
+with $(A^+ - A^-)_U \ge 0$, so
+\[
+  b_U A^+_U \le b_U (A^+ - A^-)_U = a_U (A^+ - A^-)_U = h(A^+ - A^-) \le 6.
+\]
+Combining the two bounds gives $b A^+ = b_{R'} A^+_{R'} + b_U A^+_U \le 3 + 6 = 9 < 30$.
+Thus $A^+$ cannot be charged, so $q_1$ is neutral. Since $z|_{U^c}$ is
+nonnegative with support $R'$, \cref{lem:tu-basics}(c) implies that $\chi$
+descends to $V_E = V|_E$.
+
+Now let $q$ be any positive circuit of $V_E$ that is charged under $\chi_E$.
+Applying \cref{lem:tu-basics}(d) first to $R'$ (covered by $z|_{U^c}$) and
+then to $U$ (covered by $y$) yields two circuits $A$ and $B$ of $V$ projecting
+to $q$ such that $A_{R'} \ge 0$, $A_U \le 0$ and $B_{R'} \le 0$, $B_U \ge 0$.
+Because $B - A$ vanishes on $E$,
+\[
+  b_{R'}(A - B)_{R'} + b_U(B - A)_U
+  = -a_{R'}(A - B)_{R'} + a_U(B - A)_U
+  = a(B - A) = h(B - A) \le 6.
+\]
+Since $(A - B)_{R'} \ge A_{R'} \ge 0$ and $(B - A)_U \ge -A_U \ge 0$, each
+nonnegative term on the left is at most $6$; in particular,
+$b_{R'} A_{R'} \le 6$. Next, take the projection $A|_{U^c}$ and apply
+\cref{lem:tu-basics}(d) to lift it through $U$ to a circuit $A'$ of $V$ with
+$A'_U \ge 0$ (and $A'_{R'} = A_{R'} \ge 0$, $A'_E = q \ge 0$). Then $A'$ is a
+positive charged circuit of $V$, and $A' - A$ is supported in $U$ with
+$(A' - A)_U \ge A'_U \ge 0$, so
+\[
+  b_U A'_U \le b_U (A' - A)_U = a_U (A' - A)_U = h(A' - A) \le 6.
+\]
+Therefore $30 \le b A' = b_E q + b_{R'} A_{R'} + b_U A'_U \le b_E q + 12$,
+which gives $b_E q \ge 18$.
+\end{proof}
+
+\subsection{Internal \texorpdfstring{$p$}{p}-colorings and exchange forms}\label{sub:rep-coloring}
+
+We now set up the internal $p$-coloring framework in a general form that
+serves both \cref{prop:rep-from-split} and the rainbow coloring lemma of
+\cref{sec:round}.
+
+\paragraph{Standing setup for internal coloring.}
+Let $p \in \{2, 3\}$ and let $\widetilde V \subseteq \R^{I \sqcup E'}$ be a TU
+kernel on disjoint coordinate sets $I$ (\emph{internal}) and $E'$
+(\emph{exterior}), with exterior projection $V_{E'} = \widetilde V|_{E'}$ and
+internal kernel $K_{\mathrm{int}} = \ker(\widetilde V \to V_{E'})$. Let
+$r_{E'} \in \Z^{1 \times E'}$ be an integral row with support
+$J = \supp(r_{E'}) \subseteq E'$, and define the \emph{gain}
+\[
+  \ell(v) = \mathbf{1}^\top v_I + r_{E'} v_{E'} \qquad (v \in \widetilde V).
+\]
+Assume that:
+\begin{enumerate}[label=\textup{(C\arabic*)}]
+\item $|\ell(q)| \le 3$ for every circuit $q$ of $\widetilde V$;
+\item $K_{\mathrm{int}}$ contains a vector strictly positive on $I$, and
+  $\ell(v) \equiv 0 \pmod p$ for every $v \in K_{\mathrm{int}} \cap \Z^{I \sqcup E'}$;
+\item setting $V_{E',0} = \{q \in V_{E'} : q_J = 0\}$, every connected
+  component of $V_{E',0}$ (after discarding identically zero coordinates) has
+  a nontrivial character $\chi_{E'}(q) = \ell(v) \bmod p$ (where $v$ lifts $q$
+  to $\widetilde V$); we call these \emph{working components};
+\item we are given a price $b_{E'} \in \R_{\ge 0}^{1 \times E'}$ and constants
+  $\beta_0 > 0$ and $0 < \delta_0 \le \beta_0 / 216$ such that
+  $b_{E'} q \ge \beta_0$ for every positive charged circuit $q$ of $V_{E',0}$.
+\end{enumerate}
+Under~(C1) and~(C2), every positive circuit $q$ of $K_{\mathrm{int}}$ is
+supported in $I$ and satisfies $0 < \ell(q) = \mathbf{1}^\top q_I \le 3$ and
+$p \mid \ell(q)$, so $q$ has \emph{exact size $p$}. Since $p \in \{2, 3\}$,
+all positive circuits of $K_{\mathrm{int}}$ can be listed in polynomial time
+by testing the indicator of every $p$-subset of $I$ for membership in
+$K_{\mathrm{int}}$ (any such indicator in $K_{\mathrm{int}}$ is necessarily
+primitive).
+
+A \emph{valid $p$-coloring} of $I$ is a partition of $I$ into $p$ color
+classes $I_1, \dots, I_p$ such that every positive circuit of
+$K_{\mathrm{int}}$ contains one position of each color. Given a valid
+$p$-coloring, define the $p$ \emph{color forms} on $\widetilde V$ by
+\begin{equation}\label{eq:color-forms}
+  G_i(v) = \ell(v) - p \sum_{e \in I_i} v_e \qquad (i = 1, \dots, p).
+\end{equation}
+
+\statementspace[6]
+\begin{lemma}[Existence of a valid coloring and exchange forms]\label{lem:color-exist}
+Under \textup{(C1)--(C2)}:
+\begin{enumerate}[label=\textup{(\alph*)}]
+\item A valid $p$-coloring of $I$ exists and can be computed in polynomial
+  binary time.
+\item For any valid $p$-coloring, each $G_i$ vanishes on $K_{\mathrm{int}}$
+  and therefore descends to an integral linear form on $V_{E'} \cap \Z^{E'}$
+  satisfying $G_i \equiv \chi_{E'} \pmod p$, $\sum_{i=1}^p G_i = p r_{E'}$,
+  and $|G_i q| \le 3$ for every circuit $q$ of $V_{E'}$. In particular,
+  $|r_{E'} q| \le 3$ on every circuit $q$ of $V_{E'}$.
+\item Fix any two distinct colors, say $1$ and $2$, and form the bipartite
+  graph on $I_1 \sqcup I_2$ joining the color-$1$ and color-$2$ positions of
+  each positive circuit of $K_{\mathrm{int}}$. For each connected component
+  $C_j$ of this bipartite graph, define the \emph{exchange form}
+  \[
+    f_j(v) = \sum_{e \in C_j \cap I_1} v_e - \sum_{e \in C_j \cap I_2} v_e.
+  \]
+  Then each $f_j$ descends to $V_{E'}$, interchanging colors $1$ and $2$ on
+  $C_j$ reverses the sign of $f_j$ (and leaves every other $f_{j'}$ and any
+  third color form $G_3$ unchanged), and
+  \begin{equation}\label{eq:diff-exchange}
+    G_2 - G_1 = p \sum_j f_j.
+  \end{equation}
+  Moreover, the appended graph $\widehat V = \{(q, (f_j(q))_j) : q \in V_{E'}\}$
+  is a TU kernel, and every circuit $(q, (f_j(q))_j)$ of $\widehat V$ with
+  $m = \sum_j |f_j(q)|$ nonzero exchange forms satisfies
+  \begin{equation}\label{eq:marks}
+    \begin{aligned}
+      p = 2:& \qquad |r_{E'} q| + m \le 3,\\
+      p = 3,\ q_J = 0:& \qquad 3m + |G_3 q| \le 6
+        \quad \text{and} \quad G_3 q \equiv m \pmod 2.
+    \end{aligned}
+  \end{equation}
+\end{enumerate}
+\end{lemma}
+
+\begin{proof}
+For~(a), by~(C2) and \cref{lem:tu-basics}(c), positive circuits of size $p$
+generate $K_{\mathrm{int}} \cap \Z^{I \sqcup E'}$, so $X(I)/p$ is integral on
+$K_{\mathrm{int}} \cap \Z^{I \sqcup E'}$. Applying \cref{lem:tu-round}(b) to
+the TU kernel $K_{\mathrm{int}}$ with $S = I$ computes in polynomial binary
+time a partition $I = I_1 \sqcup \dots \sqcup I_p$ with
+$X(I_1) = \dots = X(I_p) = X(I)/p$ on $K_{\mathrm{int}}$. Every positive
+circuit $q$ of $K_{\mathrm{int}}$ has $X(I)q = p$ and hence meets each $I_i$
+exactly once, so $I_1, \dots, I_p$ is a valid $p$-coloring.
+
+For~(b), because every positive circuit of $K_{\mathrm{int}}$ hits each $I_i$
+once, $G_i$ vanishes on all positive circuits of $K_{\mathrm{int}}$ and hence
+on $K_{\mathrm{int}}$. Thus $G_i$ descends to $V_{E'}$, is congruent to
+$\chi_{E'}$ modulo $p$, and satisfies
+$\sum_{i=1}^p G_i = p\ell - p\mathbf{1}^\top v_I = p r_{E'}$. For any color $i$, no nonzero linear combination $\sum_{e \in I_i} \alpha_e v_e$
+can vanish identically on $K_{\mathrm{int}}$: because $K_{\mathrm{int}}$
+contains a vector strictly positive on $I$, every $e \in I_i$ belongs to some
+positive circuit $q \in K_{\mathrm{int}}$, and since $q$ meets $I_i$ only at
+$e$, evaluating the linear combination on $q$ gives $\alpha_e = 0$. Therefore
+the coordinate forms in $I_i$ are linearly independent on $K_{\mathrm{int}}$
+and extend to a coordinate basis of $K_{\mathrm{int}}$. Setting that basis to
+zero gives an integral section $V_{E'} \to \widetilde V$
+(\cref{lem:tu-basics}(b)) on which $v_{I_i} = 0$ identically, so
+$G_i(q) = \ell(\text{lift of } q)$. Since sections map circuits to circuits,
+(C1) gives $|G_i q| \le 3$ on every circuit $q$ of $V_{E'}$. Averaging over
+$i = 1, \dots, p$ yields $|r_{E'} q| \le 3$.
+
+For~(c), every positive circuit of $K_{\mathrm{int}}$ has either zero or two
+positions in $C_j$ (one in $C_j \cap I_1$, one in $C_j \cap I_2$), so $f_j$
+vanishes on $K_{\mathrm{int}}$ and descends to $V_{E'}$. The identity
+\eqref{eq:diff-exchange} and the sign-flip effect of interchanging colors $1$
+and $2$ on $C_j$ are immediate from \eqref{eq:color-forms}.
+
+To see that $\widehat V$ is TU, project $\widetilde V$ away from $I_3$ (when
+$p = 3$). By \cref{lem:tu-basics}(b), the projected space $\widetilde V'$ on
+$I_1 \sqcup I_2 \sqcup E'$ is a TU kernel, and the kernel of
+$\widetilde V' \to V_{E'}$ is spanned by the edge indicators of the bipartite
+graph on $I_1 \sqcup I_2$ (the projections of the positive circuits of
+$K_{\mathrm{int}}$). A vector in $\R^{I_1 \sqcup I_2}$ annihilates all edge
+indicators of a connected bipartite component $C_j$ if and only if it is
+constant on $C_j \cap I_1$ and takes the opposite constant on $C_j \cap I_2$.
+Hence a vector $v_{I_1 \sqcup I_2}$ belongs to $\ker(\widetilde V' \to V_{E'})$
+if and only if $f_j(v) = 0$ for every component $C_j$. Thus on each fiber over
+$q \in V_{E'}$, the values $f_j(q)$ are the only constraints on
+$v_{I_1 \sqcup I_2}$, so choosing one survivor position $e_j \in C_j$ per
+component (on either side of the bipartition, at our choice) and setting all
+other coordinates of $I_1 \sqcup I_2$ to zero defines a coordinate restriction
+of $\widetilde V'$ whose surviving internal coordinates are precisely
+$\pm f_j(q)$ (with signs chosen freely by picking $e_j \in C_j \cap I_1$ or
+$e_j \in C_j \cap I_2$). By \cref{lem:tu-basics}(b), $\widehat V$ is a TU
+kernel.
+
+Finally, let $(q, (f_j(q))_j)$ be a circuit of $\widehat V$ with $m$ nonzero
+exchange forms (each $\pm 1$ since $\widehat V$ is TU). Choosing the survivor
+side $e_j \in C_j$ for each component $C_j$ arbitrarily lifts this circuit to
+a circuit of $\widetilde V'$ whose internal sum $A = \sum_j (\pm f_j(q))$ can
+be set to either $+m$ or $-m$. For $p = 2$, $\widetilde V' = \widetilde V$, so
+(C1) gives $|r_{E'} q \pm m| \le 3$, which is $|r_{E'} q| + m \le 3$. For
+$p = 3$ and $q_J = 0$, lift the circuit of $\widetilde V'$ through $I_3$ by a
+section of $\widetilde V \to \widetilde V'$, obtaining a circuit $v$ of
+$\widetilde V$ with $I_3$-sum $C = \sum_{e \in I_3} v_e \in \Z$. Then
+$\ell(v) = A + C$ and $G_3(q) = \ell(v) - 3C = A - 2C$, so
+$G_3(q) \equiv A \equiv m \pmod 2$ and $\ell(v) = (3A - G_3(q))/2$. Applying
+$|\ell(v)| \le 3$ to both choices $A = +m$ and $A = -m$ gives
+$3m + |G_3(q)| \le 6$.
+\end{proof}
+
+\subsection{Consistent sign flips on cheap circuits}\label{sub:rep-signs}
+
+Fix a valid $p$-coloring and two colors $1, 2$, with exchange forms $f_j$.
+To distinguish coordinates of $V_{E'}$ from the appended exchange-form
+coordinates in $\widehat V$, we call the coordinates of $V_{E'}$
+\emph{ordinary} and the circuits of $V_{E'}$ \emph{base circuits}. Note that
+every base circuit $q$ lifts uniquely to a circuit $(q, (f_j(q))_j)$ of
+$\widehat V$ (since the values $f_j(q)$ are determined by $q$).
+
+We call a subset $B$ of ordinary positions in $V_{E',0}$ \emph{balanced} if
+the character $\chi_{E'}$ vanishes on the entire sublattice of
+$V_{E',0} \cap \Z^{E'}$ supported on $B$. For any base circuit $q$ supported
+in a balanced set, $q$ is neutral ($G_3(q) \equiv 0 \pmod 3$ when $p = 3$;
+$r_{E'} q = 0$ and $G_1(q) + G_2(q) = 0$ with $G_1(q) \equiv G_2(q) \equiv 0
+\pmod 2$ when $p = 2$). By \eqref{eq:marks}:
+\begin{itemize}
+\item for $p = 2$, $m \le 3$, and since $G_2(q) - G_1(q) = 2\sum_j f_j(q)$ is
+  a multiple of $4$ (as $G_1(q) = -G_2(q) \in \{-2, 0, 2\}$), $m$ is even, so
+  $m \in \{0, 2\}$;
+\item for $p = 3$, $3m + |G_3(q)| \le 6$ with $G_3(q) \in \{-3, 0, 3\}$ and
+  $G_3(q) \equiv m \pmod 2$, so either $m = 0$ (and $G_3(q) = 0$), $m = 1$
+  (and $|G_3(q)| = 3$), or $m = 2$ (and $G_3(q) = 0$).
+\end{itemize}
+In particular, every base circuit supported in a balanced set sees at most two
+exchange forms.
+
+To prove that two exchange forms have a unique relative sign on a balanced
+set, we extract a $K_4$-structured restriction from opposite sign ratios using
+the oriented-matroid inseparability characterization of Keijsper, Pendavingh,
+and Schrijver~\cite{KPS} together with Heller's bound~\cite{Heller}. The
+coordinate-algebra proofs of the next two lemmas are deferred to
+\cref{app:rep}.
+
+\statementspace[6]
+\begin{lemma}[Opposite sign ratios in a TU kernel]\label{lem:k4}
+Let $\widehat W$ be a TU kernel containing two coordinates $a$ and $b$.
+Suppose $\widehat W$ contains two circuits $q^{(1)}$ and $q^{(2)}$ with
+$q^{(1)}_a q^{(1)}_b = 1$ and $q^{(2)}_a q^{(2)}_b = -1$. Then setting a
+suitable subset of coordinates outside $\{a, b\}$ to zero yields a
+$3$-dimensional coordinate restriction of $\widehat W$, parametrized by
+coordinates $(a, b, c)$, in which every surviving coordinate outside
+$\{a, b\}$ is either identically $0$, or a signed copy of $a$ or $b$, or a
+signed copy of one of the four forms
+\[
+  c, \qquad c + a, \qquad c + b, \qquad c + a + b,
+\]
+with each of these four forms occurring at least once.
+\end{lemma}
+
+\statementspace[6]
+\begin{lemma}[Unambiguous sign ratio on a balanced set]\label{lem:cancel}
+Under \textup{(C1)--(C3)}, let $L$ be a working component of $V_{E',0}$ and
+let $B$ be a balanced subset of ordinary positions in $L$. For any two
+exchange forms $f_1, f_2$, the product $f_1(q) f_2(q)$ has the same sign on
+all base circuits $q$ (of either sign) supported in $B$ that see both $f_1$
+and $f_2$.
+\end{lemma}
+
+The proofs of \cref{lem:k4,lem:cancel} appear in \cref{app:k4,app:cancel}.
+
+Now we lift pairwise sign consistency from balanced sets to the entire family
+of cheap circuits across all working components.
+
+\statementspace[6]
+\begin{lemma}[Consistent signs across working components]\label{lem:consistent}
+Assume \textup{(C1)--(C4)}, and call a positive circuit $q$ in a working
+component of $V_{E',0}$ \emph{cheap} if $b_{E'} q < \delta_0$. Fix a valid
+$p$-coloring and two distinct colors $1, 2$, with exchange forms $f_j$. For
+any family $\mathcal{Q}$ of cheap circuits each seeing exactly two exchange
+forms, there exists a choice of signs $\sigma_j \in \{+1, -1\}$ (one per
+exchange form $f_j$) such that
+\[
+  \sum_j \sigma_j f_j(q) = 0 \qquad \text{for every } q \in \mathcal{Q},
+\]
+simultaneously across all working components. Such signs can be found in
+polynomial time by sign propagation on the input equations.
+\end{lemma}
+
+\begin{proof}
+Treat the ordinary supports of the circuits in $\mathcal{Q}$ as \emph{blocks}.
+
+\paragraph{Step 1: Every union of at most $108$ blocks is balanced.}
+Let $q^{(1)}, \dots, q^{(r)} \in \mathcal{Q}$ with $r \le 108$, and set
+$S = \sum_{t=1}^r q^{(t)}$. Each $q^{(t)}$ is neutral (since
+$b_{E'} q^{(t)} < \delta_0 < \beta_0$). Suppose a signed charged circuit $q^*$
+is supported in $\supp(S)$. Because each $q^{(t)}$ is binary and $q^*$ has
+entries in $\{-1, 0, 1\}$, we have $0 \le S + q^* \le 2S$, and $S + q^*$ is
+charged. In an integral positive circuit decomposition of $S + q^*$
+(\cref{lem:tu-basics}(c)), at least one positive circuit is charged, yet its
+price is at most
+\[
+  b_{E'}(S + q^*) \le 2 b_{E'} S < 2 \cdot 108\, \delta_0 \le \beta_0,
+\]
+contradicting~(C4). Thus the union of any $108$ blocks is balanced.
+
+\paragraph{Step 2: Consistency on any balanced union.}
+Let $B$ be a balanced union of blocks. We claim that the sign equations
+$\sigma_j f_j(q) + \sigma_k f_k(q) = 0$ over all base circuits $q$ supported in
+$B$ seeing two exchange forms $f_j, f_k$ are consistent.
+
+First, consider a single connected component $L_0$ of the ordinary kernel
+supported on $B$ (which lies inside a single working component of $V_{E',0}$).
+By \cref{lem:tu-basics}(e), any two exchange forms that do not vanish
+identically on $L_0$ are seen together by some base circuit $q$ in $L_0$, and
+by \cref{lem:cancel} their required ratio
+$\sigma_k / \sigma_j = -f_j(q)/f_k(q)$ is uniquely determined. Moreover, these
+ratios are transitive on $L_0$: if $f_1, f_2, f_3$ are all active on $L_0$ and
+$q_{13}$ is a base circuit seeing $f_1$ and $f_3$, then $q_{13}$ misses $f_2$
+(since a circuit in a balanced set sees at most two exchange forms). Applying
+the splitting rule of \cref{lem:tu-basics}(e) to $q_{13}$ with the single
+appended form $f_2$ writes $q_{13} = q' + q''$ as the sum of two base circuits
+in $L_0$ each seeing $f_2$. Each of $q', q''$ has room for at most one
+additional exchange form, so $f_1$ and $f_3$ must lie on different summands
+and $f_2(q') + f_2(q'') = 0$, proving transitivity.
+
+Second, to check consistency across distinct ordinary components of $B$, form
+the signed graph whose vertices are the exchange forms and whose edges encode
+the required sign ratios from each component $L_0$ (with edge sign $+1$ if
+$\sigma_j = \sigma_k$ and $-1$ if $\sigma_j = -\sigma_k$). If the system were
+inconsistent, there would be a shortest negative closed walk (a cycle whose
+product of edge signs is $-1$, possibly of length $2$). Because each component
+$L_0$ induces a consistent complete signed clique, a shortest negative cycle
+uses at most one edge from each component (a repeated component would supply a
+chord creating a shorter negative cycle). Let $q^{(1)}, \dots, q^{(s)}$ be
+witnessing base circuits on distinct ordinary components corresponding to the
+edges of this cycle, involving exchange forms $f_{j_1}, \dots, f_{j_s}$.
+Because the components are in direct sum, taking a coordinate basis in each
+component separately shows that $q^{(1)}, \dots, q^{(s)}$ are simultaneous
+inverse columns of one ordinary basis. The $s \times s$ submatrix of values
+$(f_{j_u}(q^{(v)}))_{1 \le u, v \le s}$ is therefore a minor of the TU
+appended graph $\widehat V$. Because it is the signed incidence matrix of a
+negative cycle (two $\pm 1$ entries per column with product $-1$), its
+determinant has magnitude $2$ (cf.\ Camion~\cite{Camion}), contradicting total
+unimodularity of $\widehat V$.
+
+\paragraph{Step 3: Passing from bounded unions to all of $\mathcal{Q}$.}
+Build an auxiliary signed graph $\Gamma$ on the exchange forms: join $f_j$ and
+$f_k$ by an edge whenever they are both active on the same connected component
+of the ordinary kernel supported on a union of at most four blocks from
+$\mathcal{Q}$, assigning the unique ratio from Step~2 and recording one
+inclusion-minimal witness set of at most four blocks for each edge. Because
+every block is a circuit, the union of a minimal witness is connected in the
+ordinary kernel. Two different witnesses for the same edge give the same ratio
+because their union has at most $8 \le 108$ blocks and is therefore balanced.
+Moreover, every required equation from a single block $q \in \mathcal{Q}$ is
+an edge of $\Gamma$.
+
+If no consistent sign assignment exists on $\Gamma$, let $\gamma_0$ be a
+shortest negative closed walk in $\Gamma$. Then $\gamma_0$ is a simple cycle
+and is isometric in $\Gamma$ (any shorter path between two vertices of
+$\gamma_0$ would combine with one of the two arcs to produce a shorter
+negative closed walk). Let $\mathcal{B}$ be the collection of all blocks
+appearing in the recorded witnesses of edges of $\gamma_0$. By Step~2, the
+union of $\mathcal{B}$ cannot be balanced. Choose an inclusion-minimal
+unbalanced subfamily $\mathcal{B}_0 \subseteq \mathcal{B}$. By Step~1,
+$|\mathcal{B}_0| > 108$.
+
+Assign each block in $\mathcal{B}_0$ to the initial vertex of one cycle edge
+of $\gamma_0$ whose witness contains that block; at most $4$ blocks are
+assigned to each vertex of $\gamma_0$. Because each vertex of $\gamma_0$ is at
+cycle distance at most $4$ from at most $9$ vertices of $\gamma_0$ (covering
+at most $9 \cdot 4 = 36$ blocks), and $|\mathcal{B}_0| > 108 = 3 \cdot 36$, a
+greedy selection yields four blocks $B_1, B_2, B_3, B_4 \in \mathcal{B}_0$
+whose assigned vertices have pairwise distances strictly greater than $4$ along
+$\gamma_0$.
+
+We claim that $B_1, B_2, B_3, B_4$ see pairwise disjoint sets of exchange
+forms and lie in four distinct ordinary components of the union
+$B_1 \cup B_2 \cup B_3 \cup B_4$. Indeed, each $B_r$ is part of a connected
+witness (of at most $4$ blocks) for an edge incident to its assigned vertex
+$v_r$, so every exchange form active on $B_r$ is at distance at most $1$ from
+$v_r$ in $\Gamma$. If $B_r$ and $B_s$ shared an exchange form or belonged to
+the same connected component of $B_1 \cup B_2 \cup B_3 \cup B_4$ (a union of
+four blocks), then an exchange form of $B_r$ and an exchange form of $B_s$
+would be equal or adjacent in $\Gamma$, placing $v_r$ and $v_s$ at distance at
+most $3$ in $\Gamma$, contradicting that $\gamma_0$ is isometric and
+$\operatorname{dist}_{\gamma_0}(v_r, v_s) \ge 5$.
+
+Now work in a TU equation matrix $T_0$ for the ordinary kernel supported on
+$\bigcup \mathcal{B}_0$. Because $B_1, B_2, B_3, B_4$ are circuits in distinct
+ordinary components of their union, deleting one column $e_r \in B_r$ from
+each leaves four column sets whose spans are in direct sum; extend their union
+to a column basis $\mathcal{C}$ of $T_0$ on $\bigcup \mathcal{B}_0$. Since
+$\bigcup \mathcal{B}_0$ is unbalanced, some fundamental circuit $q^*$ with
+respect to $\mathcal{C}$ is charged. Its nonbasis element $e^*$ lies outside
+$B_1 \cup B_2 \cup B_3 \cup B_4$ (as each $B_r$ is neutral), and by
+minimality of $\mathcal{B}_0$, $q^*$ must meet every block $B_r$ ($r = 1, 2, 3, 4$)
+in at least one basis column $c_r \in B_r \setminus \{e_r\}$.
+
+For each $r \in \{1, 2, 3, 4\}$, if $q^*$ sees neither of the two exchange
+forms of $B_r$, swap $c_r$ out of the basis $\mathcal{C}$ and bring $e_r$ in.
+This basis pivot replaces $q^*$ by $q^* \pm B_r$ (canceling the coefficient at
+$c_r$), which is still a charged fundamental circuit of $T_0$. Because the
+blocks $B_1, \dots, B_4$ see pairwise disjoint exchange forms and lie in
+disjoint spans on the other blocks' columns, this pivot introduces both
+exchange forms of $B_r$ onto $q^*$ while leaving $q^*$'s evaluations on all
+other exchange forms and its coefficients on the other three blocks unchanged.
+After performing this swap for every $r$ where $q^*$ initially missed both
+exchange forms of $B_r$, the resulting base circuit sees at least one exchange
+form from each of $B_1, B_2, B_3, B_4$---hence at least four exchange forms in
+total, contradicting \eqref{eq:marks} (which forces $m \le 3$ for $p = 2$ and
+$m \le 2$ for $p = 3$).
+
+Therefore $\Gamma$ has no negative closed walk, and propagating signs along
+spanning trees of the input equations from $\mathcal{Q}$ finds a consistent
+sign assignment in polynomial time.
+\end{proof}
+
+\subsection{Rank-increasing switches and completion of the proof}\label{sub:rep-finish}
+
+Combining \cref{lem:color-exist,lem:consistent} yields the reusable
+coloring-and-switching engine needed both here and in \cref{sec:round}.
+
+\statementspace[8]
+\begin{proposition}[Eliminating color-form errors on cheap circuits]\label{prop:coloring-switch}
+Assume \textup{(C1)--(C4)}.
+\begin{enumerate}[label=\textup{(\alph*)}]
+\item \emph{Existential version (when $J = \varnothing$).} If $r_{E'} = 0$,
+  there exists a valid $p$-coloring of $I$ such that every color form
+  $G_1, \dots, G_p$ vanishes on every cheap positive circuit of $V_{E'}$.
+\item \emph{Algorithmic version.} Given a rational vector
+  $x_{E'} \in (V_{E'})_{\ge 0}$, in polynomial binary time (at most
+  $\dim V_{E',0}$ recolorings) we can find a valid $p$-coloring of $I$ whose
+  $p$-th color form $G_p$ satisfies
+  \[
+    \max\bigl\{G_p z' : z' \in V_{E'},\ -x_{E'} \le z' \le x_{E'}\bigr\}
+    \le 3\|x_J\|_1 + \frac{3}{\delta_0}\, b_{E'} x_{E'}.
+  \]
+\end{enumerate}
+\end{proposition}
+
+\begin{proof}
+Maintain a valid $p$-coloring of $I$ (initialized via
+\cref{lem:color-exist}(a)) and a list $\mathcal{L}$ of cheap positive circuits
+in working components of $V_{E',0}$ on which \emph{all} $p$ color forms
+$G_1, \dots, G_p$ currently vanish.
+
+Suppose $q$ is a cheap positive circuit in a working component of $V_{E',0}$ on
+which at least one color form is nonzero. Because $q$ is cheap,
+$b_{E'} q < \delta_0 < \beta_0$, so $q$ is neutral by~(C4). Since $q_J = 0$,
+\cref{lem:color-exist}(b) gives $G_i(q) \equiv 0 \pmod p$, $|G_i(q)| \le 3$,
+and $\sum_{i=1}^p G_i(q) = p r_{E'} q = 0$. Therefore each $G_i(q)$ lies in
+$\{-p, 0, p\}$, and since they sum to $0$ and not all vanish, \emph{exactly
+two} color forms are nonzero on $q$, with opposite signs $+p$ and $-p$.
+
+Temporarily relabel those two colors as $1$ and $2$, so that
+$G_1(q') + G_2(q') = 0$ (and $G_3(q') = 0$ if $p = 3$) for every
+$q' \in \mathcal{L} \cup \{q\}$. For each $q' \in \mathcal{L} \cup \{q\}$,
+\eqref{eq:diff-exchange} gives $G_2(q') - G_1(q') = p\sum_j f_j(q')$, and by
+\eqref{eq:marks} (using $G_3(q') = 0$ for $p = 3$, and even parity for
+$p = 2$), $q'$ sees either $0$ or $2$ exchange forms. Apply
+\cref{lem:consistent} to the subfamily of $\mathcal{L} \cup \{q\}$ seeing two
+exchange forms, and interchange colors $1$ and $2$ on every bipartite
+component $C_j$ assigned $\sigma_j = -1$. By \cref{lem:color-exist}(c), these
+switches preserve $G_1 + G_2$ and any $G_3$, while setting $G_2 - G_1 = 0$ on
+every member of $\mathcal{L} \cup \{q\}$ (circuits seeing $0$ exchange forms
+already have $G_2 - G_1 = 0$). Hence all $p$ color forms now vanish on
+$\mathcal{L} \cup \{q\}$. Restore the original color numbering and append $q$
+to $\mathcal{L}$.
+
+Because the old color form that was nonzero on $q$ vanished on
+$\operatorname{span}(\mathcal{L})$, appending $q$ strictly increases
+$\dim\operatorname{span}(\mathcal{L}) \le \dim V_{E',0}$. Thus this update can
+occur at most $\dim V_{E',0}$ times.
+
+For~(a), when $J = \varnothing$ every component of $V_{E'}$ is working, so
+repeating the update whenever a cheap positive circuit has a nonzero color
+form terminates in at most $\dim V_{E'}$ steps with all color forms vanishing
+on every cheap positive circuit.
+
+For~(b), in each round solve the rational LP
+$\max\{G_p z' : z' \in V_{E'},\ -x_{E'} \le z' \le x_{E'}\}$ for an optimal
+vector $z'$. Write $x_{E'} = \frac12(x_{E'} + z') + \frac12(x_{E'} - z')$ and
+decompose both nonnegative vectors $\frac12(x_{E'} + z')$ and
+$\frac12(x_{E'} - z')$ into positive circuits of $V_{E'}$ in polynomial binary
+time (\cref{lem:tu-basics}(c)). This expresses $x_{E'} = \sum_q \lambda_q q$
+and $z' = \sum_q \varepsilon_q \lambda_q q$ with $\lambda_q > 0$ and
+$\varepsilon_q \in \{+1, -1\}$.
+\begin{itemize}
+\item If some circuit $q$ in this decomposition satisfies $q_J = 0$ (so $q$
+  lies in a working component of $V_{E',0}$ by~(C3)), is cheap
+  ($b_{E'} q < \delta_0$), and satisfies $G_p(q) \ne 0$, execute the color
+  switch above with $q$ and repeat.
+\item Otherwise, every circuit $q$ in the decomposition with $G_p(q) \ne 0$
+  either meets $J$ (so $\sum_{j \in J} q_j \ge 1$) or satisfies
+  $b_{E'} q \ge \delta_0$. By \cref{lem:color-exist}(b), every circuit $q$ of
+  $V_{E'}$ satisfies $|G_p(q)| \le 3$, so
+  \[
+    G_p z' \le \sum_{G_p(q) \ne 0} \lambda_q |G_p(q)|
+    \le 3 \sum_{q:\, q_J \ne 0} \lambda_q \sum_{j \in J} q_j
+        + \frac{3}{\delta_0} \sum_{q:\, b_{E'} q \ge \delta_0} \lambda_q (b_{E'} q)
+    \le 3 \|x_J\|_1 + \frac{3}{\delta_0}\, b_{E'} x_{E'},
+  \]
+  and halt.
+\end{itemize}
+Because at most $\dim V_{E',0}$ switches occur and only the current coloring
+and the recorded unit circuits in $\mathcal{L}$ persist between iterations,
+every LP and circuit decomposition has polynomial binary encoding length.
+\end{proof}
+
+We can now finish the proof of \cref{prop:rep-from-split}.
+
+\begin{proof}[Proof of \cref{prop:rep-from-split}]
+By \cref{lem:exterior}, $\chi$ descends to $\chi_E$ on $V_E = V|_E$ and every
+charged positive circuit $q$ of $V_E$ satisfies $b_E q \ge 18$. If $W_0 = 0$,
+then $b_E x_E = 0$, so $b_E$ vanishes on $\supp(x_E)$ and no positive circuit
+supported in $\supp(x_E)$ is charged; as in the $W_0 = 0$ case of
+\cref{thm:rep}, representing $\chi_E$ outside $\supp(x_E)$ and extending by
+$0$ gives an integral representative $a^*$ with $|a^*|x = 0$.
+
+Assume $W_0 > 0$. By \cref{lem:tu-basics}(a), represent the integral form
+$h|_V = a|_V$ by an integral row $r \in \Z^{1 \times N}$ supported on linearly
+independent positions such that $r$ agrees weakly in sign with $a$ in every
+coordinate (keeping zeros of $a$ as zeros of $r$) and satisfies
+$|r_E| x_E \le |a_E| x_E \le b_E x_E \le 30 W_0$. Explicitly, solve the LP
+minimizing $\sum_{i \in E} |r_i| x_i$ over rows $r$ matching $h$ on $V$ with
+the weak sign constraints of $a$, and reduce an optimal vertex to linearly
+independent support. By \cref{lem:tu-basics}(a), the entries of $r$ are
+integers of magnitude at most $3$ (evaluated on inverse columns). Set
+$J = \supp(r_E) \subseteq E$; then
+\[
+  \|x_J\|_1 = \sum_{j \in J} x_j \le \sum_{j \in J} |r_j| x_j \le 30 W_0.
+\]
+If $r$ vanishes identically on all internal positions $U \cup R'$, then $r_E$
+already represents $h$ on $V$ with $|r|x = |r_E| x_E \le 30 W_0 \le 1170 W_0$,
+and we are done.
+
+Otherwise construct the expanded internal kernel $\widetilde V$ as follows.
+Start from $V$, project away all internal positions $i \in U \cup R'$ with
+$r_i = 0$, negate every surviving internal position with $r_i < 0$, and
+replace each surviving internal position $i$ by $|r_i|$ identical copies (each
+copy adds one new coordinate and one two-term equality $v_{i'} - v_i = 0$,
+preserving total unimodularity and circuits). Let $I$ denote this nonempty set
+of copied internal positions, so the gain $\ell(v) = \mathbf{1}^\top v_I + r_E v_E$
+equals $hv$ on $\widetilde V$, satisfies $|\ell(q)| \le 3$ on all circuits,
+and induces $\chi_E$ modulo $p$. Observe that $y - z \in V$ has $y_i > 0$ on
+$U \setminus \supp(z)$ (where $a_i = b_i \ge 0$), $-z_i < 0$ on $R'$ (where
+$a_i = -b_i \le 0$), and $a_i = 0$ on $U \cap \supp(z)$ (where $b_i = -b_i$,
+so $r_i = 0$ and those positions were projected away). After signing by $r_i$,
+the image of $y - z$ is strictly positive on $I$ and lies in
+$\ker(\widetilde V \to V_E)$.
+
+Next, decompose $V_{E,0} = \{q \in V_E : q_J = 0\}$ into connected components
+(\cref{lem:tu-basics}(e)), let $E_{\mathrm{triv}} \subseteq E \setminus J$ be
+the union of the coordinate sets of the components of $V_{E,0}$ on which
+$\chi_E$ is trivial, set $E' = E \setminus E_{\mathrm{triv}}$, and project
+$\widetilde V$ onto $I \sqcup E'$. Because $E_{\mathrm{triv}}$ is disjoint
+from $J$, the gain $\ell$ descends with unchanged circuit bound $3$. The new
+internal kernel $K_{\mathrm{int}} = \ker(\widetilde V|_{I \sqcup E'} \to V_{E'})$
+contains the old internal kernel (hence still has a strictly positive vector
+on $I$) and still satisfies $\ell \equiv 0 \pmod p$ on its lattice (since only
+trivial-character components were dropped). Moreover, because $V_{E,0}$ is the
+direct sum of its connected components on disjoint coordinate sets,
+$V_{E',0} = \{q \in V_{E'} : q_J = 0\}$ is precisely the direct sum of the
+working components of $V_{E,0}$, and extending any $q \in V_{E',0}$ by $0$ on
+$E_{\mathrm{triv}}$ gives a vector $(q, 0) \in V_{E,0} \subseteq V_E$. In
+particular, every positive charged circuit $q$ of $V_{E',0}$ satisfies
+$b_{E'} q = b_E (q, 0) \ge 18$ by \cref{lem:exterior}. Therefore conditions
+(C1)--(C4) hold with $\beta_0 = 18$ and $\delta_0 = 1/12 = \beta_0/216$.
+
+Apply \cref{prop:coloring-switch}(b) to $x_{E'}$ to obtain in polynomial time
+an integral form $G_p$ on $V_{E'}$ congruent to $\chi_{E'}$ modulo $p$ such
+that
+\begin{align*}
+  \max\bigl\{G_p z' : z' \in V_{E'},\ -x_{E'} \le z' \le x_{E'}\bigr\}
+  &\le 3\|x_J\|_1 + 36\, b_{E'} x_{E'} \\
+  &\le 3(30 W_0) + 36(30 W_0) = 1170\, W_0.
+\end{align*}
+By \eqref{eq:box-dual} and \cref{lem:tu-basics}(a), we compute an integral row
+$a^*_{E'} \in \Z^{1 \times E'}$ representing $G_p$ on $V_{E'}$ with
+$|a^*_{E'}| x_{E'} \le 1170\, W_0$. Extending $a^*_{E'}$ by $0$ on
+$U \cup R' \cup E_{\mathrm{triv}}$ yields an integral row
+$a^* \in \Z^{1 \times N}$ with $|a^*|x = |a^*_{E'}| x_{E'} \le 1170\, W_0$.
+Because $\ker(V_E \to V_{E'})$ consists of the dropped trivial-character
+components of $V_{E,0}$, on which $\chi_E$ vanishes, we have
+$a^* v = a^*_{E'} v_{E'} = G_p(v_{E'}) \equiv \chi_{E'}(v_{E'}) = \chi_E(v_E)
+= \chi(v) \pmod p$ for every $v \in V \cap \Z^N$.
+\end{proof}

@@ -1,0 +1,611 @@
+\section{The algorithm in a unit box}\label{sec:decision}
+
+In this section we prove \cref{thm:main} assuming \cref{thm:rep,thm:mass}. By
+\cref{prop:unit}, it suffices to optimize an integral linear objective $\ell x$
+over a short unit-box system
+\begin{equation}\label{eq:box-instance}
+  0 \le s(x) \le \mathbf{1}, \qquad s_i(x) = 0 \quad (i \in I_{\mathrm{fix}}),
+  \qquad x \in \Z^n,
+\end{equation}
+where $s(x) = a + Qx$ with short integral $a \in \Z^m$ and
+$Q \in \Z^{m \times n}$ of full column rank and $\Delta(Q) \le 3$, and
+$I_{\mathrm{fix}} \subseteq \{1, \dots, m\}$ indexes the \emph{fixed rows}.
+All computations in this section operate on short data and run in polynomial
+binary time.
+
+Our algorithm tests an objective threshold $\ell x \ge t$ using an elementary
+fixed-margin separation search (\cref{lem:distance}) twice: an outer search
+over the row values $s(x)$ of the thresholded LP relaxation, and an inner
+search over candidate fractional covers of charged rays at a denominator-$3$
+vertex. We conclude by showing how to recover an optimal integer solution
+without knowing the value of the constant $R$ in \cref{thm:mass}.
+
+\subsection{Search via fixed-margin separation}\label{sub:distance}
+
+\statementspace[6]
+\begin{lemma}[Separation with a fixed margin]\label{lem:distance}
+Let $X \subseteq [0, 1]^k$ be the coordinate projection of an explicit rational
+LP of polynomial encoding length, and let $S \subseteq X$ be an arbitrary
+(unknown) subset. Suppose we are given a polynomial-time procedure that, on
+any rational query $u \in X$, either halts with a valid answer to an
+enclosing decision problem or returns a rational vector $a \in [-1, 1]^k$
+satisfying
+\begin{equation}\label{eq:margin}
+  a^\top (w - u) \ge \tfrac12 \qquad \text{for all } w \in S.
+\end{equation}
+Then in polynomial binary time we can either obtain a halting answer or
+certify that $S = \varnothing$.
+\end{lemma}
+
+\begin{proof}
+First test whether $X = \varnothing$ by LP; if so, $S = \varnothing$. If
+$k = 0$, a single call on the unique point of $X$ suffices. Assume $k \ge 1$,
+set $\eps = 1/(4k)$ and $\eta = \eps/k = 1/(4k^2)$, and initialize
+$y^{(0)} = 0 \in [0, 1]^k$.
+
+In iteration $j \ge 0$, given $y = y^{(j)} \in [0, 1]^k$, solve the LP
+\[
+  t^* = \min\bigl\{t : u \in X,\ u - y \le t\mathbf{1},\ y - u \le t\mathbf{1}\bigr\},
+\]
+which computes the $\ell_\infty$ distance from $y$ to $X$, with an optimal
+point $u \in X$.
+\begin{itemize}
+\item If $t^* \le \eps$, call the procedure on $u$. If it halts, return its
+  answer. Otherwise it returns $a \in [-1, 1]^k$ satisfying \eqref{eq:margin}.
+  Since $\|u - y\|_\infty \le \eps$ and $\|a\|_1 \le k$, every $w \in S$
+  satisfies
+  \[
+    a^\top (w - y) = a^\top (w - u) + a^\top (u - y)
+    \ge \tfrac12 - k\eps = \tfrac14 \ge \eps.
+  \]
+\item If $t^* > \eps$, let $\alpha, \beta \in \R_{\ge 0}^k$ be optimal dual
+  multipliers for the constraints $u - y \le t\mathbf{1}$ and
+  $y - u \le t\mathbf{1}$, respectively. Dual feasibility for the free
+  variable $t$ forces $\mathbf{1}^\top(\alpha + \beta) = 1$, and strong
+  duality gives
+  \[
+    \min_{u \in X} (\alpha - \beta)^\top (u - y) = t^* > \eps.
+  \]
+  Setting $a = \alpha - \beta$, we have $\|a\|_1 \le 1$ (in particular
+  $a \in [-1, 1]^k$) and $a^\top (w - y) > \eps$ for all $w \in X$, hence for
+  all $w \in S$.
+\end{itemize}
+In either case we obtain $a \in [-1, 1]^k$ with $a^\top(w - y) \ge \eps$ for
+all $w \in S$. Form $y' = \operatorname{clip}_{[0,1]^k}(y + \eta a)$ by
+clipping each coordinate into $[0, 1]$, and then define $y^{(j+1)}$ by
+rounding each coordinate of $y'$ down to the nearest integer multiple of
+$1/(64k^4)$.
+
+For any $w \in S \subseteq [0, 1]^k$, clipping to the convex cube $[0, 1]^k$
+does not increase Euclidean distance to $w$, so
+\begin{align*}
+  \|y' - w\|_2^2
+  &\le \|y + \eta a - w\|_2^2
+   = \|y - w\|_2^2 - 2\eta a^\top (w - y) + \eta^2 \|a\|_2^2 \\
+  &\le \|y - w\|_2^2 - 2\eta\eps + \eta^2 k
+   = \|y - w\|_2^2 - \frac{\eps^2}{k}.
+\end{align*}
+Because $s \mapsto s^2$ is $2$-Lipschitz on $[-1, 1]$ and
+$|y^{(j+1)}_i - y'_i| \le 1/(64k^4)$ for every $i$, the grid rounding
+increases the squared Euclidean distance by at most
+\[
+  2k \cdot \frac{1}{64k^4} = \frac{1}{32k^3} = \frac{\eps^2}{2k}.
+\]
+Thus $\|y^{(j+1)} - w\|_2^2 \le \|y^{(j)} - w\|_2^2 - \eps^2/(2k)$ at every
+step. Since $\|y^{(0)} - w\|_2^2 \le k$ initially, after more than
+$2k^2/\eps^2 = 32k^4$ continued steps no $w \in S$ can exist, certifying
+$S = \varnothing$. Because $y^{(j)}$ always lies on the grid
+$(64k^4)^{-1}\Z^k \cap [0, 1]^k$, every LP solved during the search has
+encoding length bounded independently of the iteration count.
+\end{proof}
+
+\subsection{Vertex charts and face enumeration}\label{sub:charts}
+
+To pass from a fractional vertex of the LP relaxation of
+\eqref{eq:box-instance} to the hypotheses of \cref{thm:rep,thm:mass}, we
+record the coordinate structure at any fractional vertex.
+
+\statementspace[8]
+\begin{lemma}[Coordinates at a fractional vertex]\label{lem:chart}
+Let $v$ be a fractional vertex of the LP relaxation of
+\eqref{eq:box-instance}, and let $p$ be the least common denominator of its
+entries. Write $T$ for the matrix indexed by all constraint indices
+$i \in \{1, \dots, m\}$ tight at $v$ (allowing repeated rows), with row $i$
+oriented inward (that is, $Q_i$ if $s_i(v) = 0$ and $-Q_i$ if $s_i(v) = 1$;
+for a fixed row $i \in I_{\mathrm{fix}}$, take $Q_i$). Choose a row basis $B$ of $T$, and define the \emph{chart} coordinates
+$y = B(x - v)$ and $D = TB^{-1}$. Call a row $i$ \emph{loose} at $v$ if
+$0 < s_i(v) < 1$. Then:
+\begin{enumerate}[label=\textup{(\alph*)}]
+\item $p \in \{2, 3\}$, $|\det B| = p$, the matrix $D$ is TU and contains all
+  rows of $I_n$, and every square minor of the transformed full coefficient
+  matrix $QB^{-1}$ has absolute value at most $3/p$.
+\item For $y \in \Z^n$, integrality of $x = v + B^{-1}y$ is equivalent to a
+  single congruence $Hy \equiv -HBv \pmod p$ for an integral row
+  $H \in \Z^{1 \times n}$ satisfying $HB \equiv 0 \pmod p$ and
+  $-HBv \not\equiv 0 \pmod p$. If there is a loose row, and $f$ is its
+  transformed coefficient row in $y$-coordinates (possibly complemented to
+  $-f$), then $H = pf$ is such a row and satisfies $|Hr| \le 3$ whenever $Dr$
+  is a circuit of $\operatorname{col}(D)$.
+\item When $p = 3$, complement each loose row if necessary so that its value
+  at $v$ is $1/3$, and let $F$ be the matrix of their transformed coefficient
+  rows in $y$-coordinates. If at least one row is loose, then $D$ and $F$
+  satisfy the matrix hypotheses of \cref{thm:mass} with
+  $\gamma \equiv 3F_i \pmod 3$, and the integrality target is
+  $\gamma y \equiv 2 \pmod 3$.
+\item Setting $K = \{y \in \R^n : Dy \ge 0\}$, the linear isomorphism
+  $y \mapsto Dy$ identifies the primitive integral extreme rays $r$ of $K$
+  bijectively with the nonnegative circuits $Dr$ of the TU kernel
+  $\operatorname{col}(D)$. Every ray $r$ has $Dr \in \{0, 1\}^{m_T}$, and
+  every vector in $K$ is a nonnegative combination of rays (with integral
+  coefficients if the vector is integral).
+\end{enumerate}
+\end{lemma}
+
+\begin{proof}
+Because $v$ is a vertex, $B$ is a row basis of $Q$ with $Bv \in \Z^n$ (as the
+offsets $a_i$ are integral). Hence $p$ divides $|\det B| \le 3$, and since $v$
+is fractional, $p = |\det B| \in \{2, 3\}$. Completing any square submatrix of
+$QB^{-1}$ with rows of $BB^{-1} = I_n$ and multiplying on the right by $B$
+expresses its determinant as a maximal minor of $Q$ divided by $\det B$, so
+every square minor of $QB^{-1}$ has absolute value at most $3/p$. For the
+tight rows, $TB^{-1}$ is integral because $v$ is a vertex with $Bv \in \Z^n$
+and $T_i v \in \Z$: indeed, every transformed row $f = Q_i B^{-1}$ is
+integral on $B\Z^n$, and $Bv$ generates the cyclic quotient $\Z^n / B\Z^n$ of
+prime order $p$, so $f$ is integral if and only if $f(Bv) = Q_i v$ is an
+integer, which holds precisely when row $i$ is tight. Since $D = TB^{-1}$ is
+integral with all square minors of magnitude at most $3/p < 2$, $D$ is TU; it
+contains $I_n$ because $B$ is a submatrix of $T$. This proves~(a).
+
+For~(b), as in \cref{prop:unit}, $B\Z^n = \{u \in \Z^n : Hu \equiv 0 \pmod p\}$
+for any integral row $H$ that vanishes modulo $p$ on $B\Z^n$ and is nonzero
+modulo $p$. Thus for $y \in \Z^n$, $x = v + B^{-1}y \in \Z^n$ holds if and
+only if $B(x - v) + Bv = y + Bv \in B\Z^n$, that is,
+$Hy \equiv -HBv \pmod p$. Since $v \notin \Z^n$, $HBv \not\equiv 0 \pmod p$.
+If all rows are tight, take $H$ to be any row of $pB^{-1}$ nonzero modulo $p$.
+If a loose row has transformed row $f = \pm Q_i B^{-1}$, then $H = pf$ is
+integral, satisfies $HB = \pm p Q_i \equiv 0 \pmod p$, and is nonzero modulo
+$p$ because $f$ is nonintegral. If $Dr$ is a circuit of $\operatorname{col}(D)$,
+then by \cref{lem:tu-basics}(a), $r$ is (up to sign) a column of the inverse
+of a row basis of $D$. Replacing that basis row by $f$ gives a square minor of
+the tableau matrix whose value is $\pm fr$, so $|fr| \le 3/p$ and hence
+$|Hr| \le 3$.
+
+For~(c), when $p = 3$ and every loose row is oriented so that its value at $v$
+is $1/3$, we have $a_i + Q_i v = 1/3$, so
+$3 F_i (Bv) = 3 Q_i v \equiv 1 \pmod 3$ for every row $F_i$ of $F$. Because
+all rows of $3F$ lie in the same one-dimensional space modulo $3$ (the
+annihilator of $B\Z^n$ modulo $3$), agreeing on $Bv$ forces them to have the
+same reduction $\gamma \equiv 3F_i \pmod 3$, and the target residue is
+$-\gamma(Bv) \equiv -1 \equiv 2 \pmod 3$. Every square minor of
+$\binom{D}{F}$ has magnitude at most $3/3 = 1$, establishing~(c).
+
+For~(d), reordering the rows of $D$ as $D = \binom{I_n}{E_D}$ identifies
+$\operatorname{col}(D)$ with the TU kernel $\ker([-E_D\ \ I])$. Because $D$
+contains $I_n$, $y \mapsto Dy$ is a lattice isomorphism from $\Z^n$ onto
+$\operatorname{col}(D) \cap \Z^{m_T}$. A nonzero vector $r \in K$ generates an
+extreme ray of $K$ if and only if $Dr$ has inclusion-minimal support among
+nonzero vectors in $\operatorname{col}(D) \cap \R_{\ge 0}^{m_T}$. Since
+perturbing within the active kernel preserves nonnegativity on positive
+entries, inclusion-minimal support in $\operatorname{col}(D)_{\ge 0}$ is
+equivalent to inclusion-minimal support in $\operatorname{col}(D)$, that is,
+being a positive circuit. By \cref{lem:tu-basics}(a) and~(c), every ray has
+$Dr \in \{0, 1\}^{m_T}$, and every $y \in K$ decomposes into rays (integrally
+when $y \in \Z^n$).
+\end{proof}
+
+Next we formalize how a low-cost congruence representative from \cref{thm:rep}
+turns into either a qualifying integer point or a separating cut
+\eqref{eq:margin}.
+
+\statementspace[8]
+\begin{lemma}[Enumerating nearby bit assignments]\label{lem:bit}
+Let $K_* \ge 1$ be a fixed integer, let $t \in \Z$ be an objective threshold
+for \eqref{eq:box-instance}, and let $u \in \R^n$ be a rational point of the
+LP relaxation satisfying $\ell u \ge t$.
+\begin{enumerate}[label=\textup{(\alph*)}]
+\item Suppose $J \subseteq \{1, \dots, m\}$ is a set of rows of $Q$ that are
+  linearly independent over $\R$ but linearly dependent modulo $p$ for some
+  $p \in \{2, 3\}$, and satisfy
+  \[
+    \sum_{i \in J} \min\{s_i(u), 1 - s_i(u)\} \le K_*.
+  \]
+  Then in time polynomial in $m$, $n$, and the encoding length of $u$ (for
+  fixed $K_*$), one can either return a feasible integer solution $x$ of
+  \eqref{eq:box-instance} with $\ell x \ge t$, or return a vector
+  $\alpha \in \{-1, 0, 1\}^m$ such that
+  $\alpha^\top (s(x) - s(u)) \ge 1$ for every feasible integer solution $x$
+  satisfying $\ell x \ge t$.
+\item Let $v$ be a fractional vertex of the LP relaxation of denominator
+  $p \in \{2, 3\}$ with at least one loose row, and let $(B, D, H)$ be its
+  chart from \cref{lem:chart}. Set $x' = DB(u - v) \ge 0$, and let $h$ be the
+  row indexed by the rows of $D$ that agrees with $H$ on the $I_n$ rows of $D$
+  and is $0$ elsewhere. If $a'$ is an integral row satisfying
+  $a' w \equiv h w \pmod p$ for all $w \in \operatorname{col}(D) \cap \Z^{m_T}$
+  and $|a'| x' \le K_*$, then a row set $J$ as in~\textup{(a)} can be
+  computed in polynomial binary time.
+\end{enumerate}
+\end{lemma}
+
+\begin{proof}
+We begin with~(b). The integral linear form $a' D$ is congruent to $H$ modulo
+$p$ on $\Z^n$ (since $h(Dy) = Hy$). Express $a' D$ as a combination of rows of
+$D$ with minimum weighted $\ell_1$-norm under the nonnegative weights $x'$ by
+solving an LP; by \cref{lem:tu-basics}(a), we obtain an integral row $a''$
+supported on a set of linearly independent rows of $D$ such that
+$a'' D = a' D$ and $|a''| x' \le |a'| x' \le K_*$. Let $J$ be the set of
+original rows of $Q$ corresponding to the nonzero entries of $a''$, so the
+rows $Q_J$ are linearly independent over $\R$. Since $D = TB^{-1}$ and
+$HB \equiv 0 \pmod p$, we have
+\[
+  a'' T = a'' D B = a' D B \equiv H B \equiv 0 \pmod p.
+\]
+Not all entries of $a''$ are divisible by $p$, because
+$a'' D \equiv H \not\equiv 0 \pmod p$. Reversing signs on rows of $T$ that
+were complemented at $v$ gives a nonzero linear dependence of $Q_J$ modulo
+$p$. Finally, for each $i \in J$, $x'_i$ is the distance from $s_i(u)$ to its
+tight bit $s_i(v) \in \{0, 1\}$, which is at least
+$\min\{s_i(u), 1 - s_i(u)\}$. Because $|a''_i| \ge 1$ for every $i \in J$,
+\[
+  \sum_{i \in J} \min\{s_i(u), 1 - s_i(u)\} \le \sum_{i \in J} x'_i
+  \le |a''| x' \le K_*.
+\]
+
+For~(a), compute a nonzero vector $\mu \in \F_p^J$ with
+$\sum_{i \in J} \mu_i Q_i \equiv 0 \pmod p$. For each $i \in J$, let
+$\hat b_i \in \{0, 1\}$ be the bit nearest to $s_i(u)$ (breaking ties
+arbitrarily). Enumerate all binary vectors $b \in \{0, 1\}^J$ differing from
+$\hat b$ in at most $K_*$ coordinates; there are $\sum_{r=0}^{K_*} \binom{|J|}{r}
+= O(m^{K_*})$ such vectors. Discard any $b$ that violates $b_i = 0$ for some
+fixed row $i \in J \cap I_{\mathrm{fix}}$, or fails the modular compatibility
+check $\sum_{i \in J} \mu_i (b_i - a_i) \equiv 0 \pmod p$.
+
+For each surviving pattern $b$, solve the continuous LP maximizing $\ell x$
+over the LP relaxation of \eqref{eq:box-instance} with the additional
+equations $s_i(x) = b_i$ ($i \in J$), and \emph{without} the threshold
+inequality $\ell x \ge t$. Because the box is bounded, any nonempty face has
+an optimal vertex $x^*$. We claim that $x^*$ is integral. Indeed, the tight
+rows at $x^*$ contain $Q_J$ and hence include a row basis $B^*$ of $Q$
+containing $Q_J$. Since $Q_J$ is dependent modulo $p$, $p$ divides
+$|\det B^*| \le 3$, so $|\det B^*| = p$. Extending $\mu$ by zeros on
+$B^* \setminus J$ spans the unique one-dimensional left kernel of $B^*$
+modulo $p$. Writing $b_i = s_i(x^*) \in \{0, 1\}$ for the tight bit at each
+$i \in B^* \setminus J$, the integral vector
+$r^* = (b_i - a_i)_{i \in B^*}$ satisfies $\mu^\top r^* \equiv 0 \pmod p$ by
+the compatibility check, so $r^* \in B^* \Z^n$ (as in Step~1 of
+\cref{prop:unit}), proving $x^* = (B^*)^{-1} r^* \in \Z^n$.
+
+If any branch returns a vertex $x^*$ with $\ell x^* \ge t$, output $x^*$.
+Otherwise, every feasible integer solution $x$ of \eqref{eq:box-instance} with
+$\ell x \ge t$ must differ from $\hat b$ in at least $K_* + 1$ entries of $J$.
+Define $\alpha \in \{-1, 0, 1\}^m$ by $\alpha_i = 1$ if $i \in J$ and
+$\hat b_i = 0$, $\alpha_i = -1$ if $i \in J$ and $\hat b_i = 1$, and
+$\alpha_i = 0$ otherwise. For every $w \in [0, 1]^m$,
+$\sum_{i \in J} |w_i - \hat b_i| = \alpha^\top w + \sum_{i \in J} \hat b_i$.
+Therefore every qualifying integer solution $x$ satisfies
+\[
+  \alpha^\top (s(x) - s(u))
+  = \sum_{i \in J} |s_i(x) - \hat b_i| - \sum_{i \in J} |s_i(u) - \hat b_i|
+  \ge (K_* + 1) - K_* = 1. \qedhere
+\]
+\end{proof}
+
+\subsection{Testing an objective threshold with a trial parameter}\label{sub:threshold}
+
+Fix a trial integer $\widehat R \ge 2$ and set $\widehat K = 2340 \widehat R$.
+We first describe the inner price-search subroutine at a denominator-$3$
+vertex, and then assemble the full threshold test.
+
+\statementspace[8]
+\begin{lemma}[Inner price search at a denominator-$3$ vertex]\label{lem:denom3-test}
+Assume \cref{thm:rep,thm:mass}, let $\widehat R \ge 2$, and set
+$\widehat K = 2340\widehat R$. Let $t \in \Z$, let $u$ be a rational point of
+the LP relaxation of \eqref{eq:box-instance} with $\ell u \ge t$, and let $v$
+be a vertex of denominator $3$ of the LP relaxation with at least one loose
+row. Let $(B, D, F, \gamma)$ be its chart from \cref{lem:chart}, and set
+$z = B(u - v) \in Q_3$ and $x' = Dz$. Suppose $L \in \R^{1 \times n}$ is a
+linear form nonnegative on $K$ with $Lz \le 2$ such that every integral
+$y \in Q_3 \cap \Z^n$ satisfying $\gamma y \equiv 2 \pmod 3$ and $Ly \le 1$ yields a feasible integer solution $x = v + B^{-1}y$ of
+\eqref{eq:box-instance} with $\ell x \ge t$.
+
+In polynomial binary time (for fixed $\widehat R$), we can return one of three
+outcomes:
+\begin{enumerate}[label=\textup{(\roman*)}]
+\item a feasible integer solution $x$ of \eqref{eq:box-instance} with
+  $\ell x \ge t$;
+\item a vector $\alpha \in \{-1, 0, 1\}^m$ satisfying
+  $\alpha^\top(s(x) - s(u)) \ge 1$ for every qualifying integer solution $x$;
+  or
+\item a certificate that the price system
+  \begin{equation}\label{eq:prices}
+    0 \le c \le \mathbf{1}, \qquad c x' \le \widehat R, \qquad
+    cDr \ge 1 \quad \text{for every charged ray } r \text{ of } K
+  \end{equation}
+  is infeasible. Whenever $\widehat R \ge R$ (where $R$ is the constant in
+  \cref{thm:mass}), outcome~\textup{(iii)} guarantees that a qualifying
+  integer solution exists.
+\end{enumerate}
+\end{lemma}
+
+\begin{proof}
+Run \cref{lem:distance} on the explicit polytope
+$X = \{c \in [0, 1]^{m_T} : cx' \le \widehat R\}$ with hidden set $S$ equal to
+the feasible set of \eqref{eq:prices}. Given a rational query $c \in X$
+(an optimal vertex of the inner $\ell_\infty$ LP at a grid point, hence of
+short binary length), minimize $(cD)y$ over $y \in \Z^n$ satisfying
+$0 \le Dy \le \mathbf{1}$ (omitting fixed-row constraints) and each nonzero
+residue $\gamma y \equiv r_0 \pmod 3$ using \eqref{eq:tu-label} (setting
+$w = Dy \in \operatorname{col}(D) \cap \{0, 1\}^{m_T}$). Ignore any residue
+class that is infeasible.
+\begin{itemize}
+\item If one of the two nonzero residue classes yields a binary vector $q$
+  with $cq < 1/2$, return $q \in [0, 1]^{m_T}$ as a separating vector for
+  \cref{lem:distance}. Indeed, by \cref{lem:chart}(d), $q$ decomposes
+  integrally into rays of $K$, and since $q$ is charged at least one ray in
+  the decomposition is charged. Thus every $c^* \in S$ satisfies
+  $c^* q \ge 1$, giving $(c^* - c) q \ge 1/2$.
+\item Otherwise every binary charged vector in $\operatorname{col}(D)$ has
+  price at least $1/2$ under $c$. Then $2c$ satisfies $2c(Dr) \ge 1$ for every
+  charged ray $r$ of $K$, with cost $(2c)x' \le 2\widehat R$. Applying
+  \cref{thm:rep} to $V = \operatorname{col}(D)$, $p = 3$, $h$ (agreeing with
+  $H$ on the $I_n$ coordinates and $0$ elsewhere), $x'$, and $2c$ produces an
+  integral representative $a'$ with
+  $|a'| x' \le 1170(2\widehat R) = \widehat K$. Applying \cref{lem:bit}(b) and
+  then \cref{lem:bit}(a) yields outcome~(i) or~(ii) and halts the inner
+  search.
+\end{itemize}
+If \cref{lem:distance} does not halt early, it certifies that
+$S = \varnothing$, giving outcome~(iii).
+
+Finally, suppose $\widehat R \ge R$ and no qualifying integer solution exists.
+Then no integral $y \in Q_3$ satisfies $\gamma y \equiv 2 \pmod 3$ and
+$Ly \le 1$. By \cref{thm:mass}, every nonnegative decomposition of $z$ into
+rays of $K$ puts total coefficient at most $R$ on the charged rays. Consider
+the LP maximizing the total weight $\sum_r \lambda_r$ of a nonnegative
+combination of charged rays subject to $\sum_r \lambda_r Dr \le x'$. Because
+the unused nonnegative slack $x' - \sum_r \lambda_r Dr \in \operatorname{col}(D)$
+splits into rays by \cref{lem:chart}(d), every feasible packing extends to a
+ray decomposition of $z$, so the LP optimum is at most $R$. By LP duality,
+there exists $c \in \R_{\ge 0}^{m_T}$ with $cx' \le R \le \widehat R$ and
+$cDr \ge 1$ for every charged ray $r$. Truncating each entry of $c$ to
+$\min(c_i, 1)$ preserves $cx' \le \widehat R$ and still pays at least $1$ on
+every binary vector $Dr$, so the truncated vector lies in $S$. By
+contraposition, $S = \varnothing$ implies that a qualifying integer solution
+exists.
+\end{proof}
+
+\statementspace[8]
+\begin{lemma}[Testing a threshold with a trial parameter]\label{lem:threshold-test}
+Assume \cref{thm:rep,thm:mass}. Given a short instance
+\eqref{eq:box-instance}, an integral threshold $t \in \Z$, and a trial
+integer $\widehat R \ge 2$, there is a polynomial binary-time procedure (for
+fixed $\widehat R$) that returns either \emph{yes} or \emph{no}, such that:
+\begin{enumerate}[label=\textup{(\alph*)}]
+\item whenever it returns \emph{no}, \eqref{eq:box-instance} has no feasible
+  integer solution with $\ell x \ge t$ (for every $\widehat R \ge 2$);
+\item whenever $\widehat R \ge R$, the answer is exact.
+\end{enumerate}
+\end{lemma}
+
+\begin{proof}
+Set $\widehat K = 2340 \widehat R$. First solve the LP relaxation of
+\eqref{eq:box-instance} \emph{without} the threshold inequality, maximizing
+$\ell x$. If the LP is infeasible or its maximum is strictly below $t$, return
+\emph{no}. Otherwise let $v_0$ be an optimal vertex. If $v_0$ is integral,
+return \emph{yes}.
+
+Assume $v_0$ is fractional, with denominator $p_0 \in \{2, 3\}$, and set the
+optimality gap
+\[
+  g = \ell v_0 - t \ge 0.
+\]
+Let $(B_0, D_0, H_0)$ be the chart at $v_0$ from \cref{lem:chart}. By LP
+duality, there exist optimal nonnegative dual multipliers $\lambda_i \ge 0$ on
+the tight inward rows at $v_0$ such that
+\[
+  \ell v_0 - \ell x = \sum_i \lambda_i (D_0 B_0 (x - v_0))_i
+\]
+for all $x$ satisfying the fixed-row equations, with $\lambda_i = 0$ on fixed
+rows (since their displacements vanish).
+
+If all rows of \eqref{eq:box-instance} are tight at $v_0$, then in the chart
+at $v_0$ the entire problem \eqref{eq:box-instance} is just minimizing
+$(\lambda D_0) y$ over $y \in \Z^n$ satisfying $0 \le D_0 y \le \mathbf{1}$,
+the fixed-row equations, and the target congruence modulo $p_0$. Solve this
+directly via \eqref{eq:tu-label} and return \emph{yes} if the minimum is at
+most $g$, and \emph{no} otherwise.
+
+Assume now that at least one row is loose at $v_0$. Run \cref{lem:distance} on
+the image $X = \{s(x) : x \text{ LP-feasible for \eqref{eq:box-instance} and }
+\ell x \ge t\} \subseteq [0, 1]^m$, with hidden set $S$ consisting of the row
+vectors $s(x)$ of qualifying integer solutions. On any query $s(u) \in X$,
+recover $u$ uniquely by full column rank of $Q$, and branch according to
+$p_0$:
+
+\paragraph{Case 1: $p_0 = 2$.}
+(Note that the ray $r$, minimum loss $\delta$, and shifted vertex $v$ below
+depend only on $v_0$ and may be computed once before the outer loop.)
+Using \eqref{eq:tu-label}, minimize $(\lambda D_0) r$ over $r \in \Z^n$
+satisfying $0 \le D_0 r \le \mathbf{1}$, vanishing on all fixed rows, and
+having odd residue $H_0 r \equiv 1 \pmod 2$, breaking ties in favor of the
+fewest ones in $D_0 r$ (by clearing the common denominator of $\lambda$,
+multiplying by $m + 1$, and adding $\mathbf{1}^\top D_0 r$). If this problem is
+infeasible or its minimum loss $\delta$ satisfies $\delta > g$, then no
+qualifying integer solution exists; halt and return \emph{no}.
+
+Otherwise let $D_0 r$ be the selected optimizer. Then $r$ is a ray of $K_0$:
+in an integral ray decomposition of $D_0 r$, at least one summand $r'$ is odd,
+respects fixed rows, has loss at most $\delta$, and would have strictly fewer
+ones if the decomposition had more than one term. If $v_0 + B_0^{-1} r$
+satisfies all loose bounds of \eqref{eq:box-instance}, it is a qualifying
+integer solution; halt and return \emph{yes}.
+
+Next, suppose $\delta > 0$ and $g \le 2\delta$. Define prices $c_i$ on the
+tight rows at $v_0$ by $c_i = \lambda_i / \delta$ on non-fixed rows and
+$c_i = 1$ on fixed rows. Every odd ray $q$ either violates a fixed row (paying
+at least $1$) or respects all fixed rows (paying at least $\delta/\delta = 1$
+by optimality of $r$). At $x'_0 = D_0 B_0 (u - v_0)$, the fixed rows vanish,
+so $c x'_0 = (\ell v_0 - \ell u)/\delta \le g/\delta \le 2$. Applying
+\cref{thm:rep} with $p = 2$ gives an integral representative of cost at most
+$1170 \cdot 2 = 2340 < \widehat K$, and \cref{lem:bit} either returns a
+qualifying integer solution (halt with \emph{yes}) or returns a valid
+separating cut \eqref{eq:margin} for the outer search.
+
+In the remaining subcase, either $\delta = 0$ or $g > 2\delta$. Set
+$v = v_0 + \frac13 B_0^{-1} r$. Because $D_0 r$ is binary, every row tight at
+$v_0$ takes value $0$ or $1/3$ at $v$, and since $r$ is a ray, the rows
+remaining at $0$ have rank $n - 1$. Every loose row starts at $1/2$ at $v_0$,
+and by \cref{lem:chart}(b) its full change along $B_0^{-1} r$ is an odd
+half-integer of magnitude at most $3/2$, hence $\pm 1/2$ or $\pm 3/2$. Because
+$v_0 + B_0^{-1} r$ violated some loose bound, at least one loose row changes
+by $\pm 3/2$ and therefore reaches $0$ or $1$ at $v$, while all others land in
+$\{1/3, 2/3\}$. This newly tight row has nonzero inner product with $r$ and
+completes the $n - 1$ unchanged tight rows to a row basis, so $v$ is a vertex
+of the LP relaxation. Moreover, some tight row at $v_0$ changed from $0$ to
+$1/3$ (since $r \ne 0$), so $v$ has denominator $3$ and at least one loose
+row. We proceed to Case~2 using this vertex $v$ and the value $\delta$.
+
+\paragraph{Case 2: $p_0 = 3$ (or transfer from Case 1).}
+If $p_0 = 3$, set $v = v_0$ and $\delta = 0$. Let $(B, D, F, \gamma)$ be the
+chart at $v$ from \cref{lem:chart}, and set $z = B(u - v) \in Q_3$. Every row
+tight at $v_0$ is either \emph{common} (still tight at $v$, with inward
+displacement $(Dy)_i$ equal to its old inward displacement at $v_0$, which
+includes all fixed rows since $r$ vanished on them) or \emph{lost} (moved from
+$0$ to $1/3$ during the transfer, with total multiplier
+$\sum_{\text{lost}} \lambda_i = \delta$). Define the loss form $L$ on $K$ by
+\[
+  Ly =
+  \begin{cases}
+    \dfrac{1}{g - \delta}\displaystyle\sum_{i\text{ common}} \lambda_i (Dy)_i
+    + 2 \sum_{i \in I_{\mathrm{fix}}} (Dy)_i, & \text{if } g > 0,\\[1.2em]
+    2\displaystyle\sum_{\substack{i\text{ common}\\ \lambda_i > 0}} (Dy)_i
+    + 2 \sum_{i \in I_{\mathrm{fix}}} (Dy)_i, & \text{if } g = 0.
+  \end{cases}
+\]
+Clearly $L$ is nonnegative on $K$. At $z = B(u - v)$, the fixed rows vanish;
+if $g > 0$, then $g - \delta > g/2$ (either $\delta = 0$ or $g > 2\delta$), so
+$Lz \le (\ell v_0 - \ell u)/(g - \delta) \le g/(g - \delta) \le 2$; if
+$g = 0$, then $\ell u = \ell v_0$ forces $(Dz)_i = 0$ whenever $\lambda_i > 0$,
+so $Lz = 0 \le 2$.
+
+Conversely, let $y \in Q_3 \cap \Z^n$ satisfy $\gamma y \equiv 2 \pmod 3$ and
+$Ly \le 1$, and set $x = v + B^{-1}y \in \Z^n$. Because $(Dy)_i \in \Z_{\ge 0}$
+and $2\sum_{i \in I_{\mathrm{fix}}} (Dy)_i \le 1$, $x$ satisfies every fixed
+row. If $g > 0$, then $\sum_{i\text{ common}} \lambda_i (Dy)_i \le g - \delta$,
+while each lost row has value at most $1$ at $x$, contributing at most
+$\delta$; hence $\ell v_0 - \ell x \le (g - \delta) + \delta = g$, so
+$\ell x \ge t$. If $g = 0$, then $\delta = 0$ as well, so $\lambda_i = 0$ on
+all lost rows, and $Ly \le 1$ with integrality forces $(Dy)_i = 0$ on every
+common row with $\lambda_i > 0$, giving $\ell x = \ell v_0 = t$.
+
+Thus the hypotheses of \cref{lem:denom3-test} hold. Call
+\cref{lem:denom3-test}: on outcome~(i), halt and return \emph{yes}; on
+outcome~(ii), pass the separating vector $\alpha$ to the outer
+\cref{lem:distance} loop; on outcome~(iii), halt and return \emph{yes}.
+
+If the outer \cref{lem:distance} loop certifies $S = \varnothing$, return
+\emph{no}. Because every separating vector produced by \cref{lem:bit} and
+every direct infeasibility check is valid independently of $\widehat R$, a
+\emph{no} answer is always correct. The only step that relies on
+$\widehat R \ge R$ is concluding \emph{yes} from outcome~(iii) of
+\cref{lem:denom3-test}, so when $\widehat R \ge R$ every answer is exact.
+Since the nesting depth of \cref{lem:distance} is $2$ and grid rounding bounds
+every LP input length, the total running time is polynomial in the input bit
+length for fixed $\widehat R$.
+\end{proof}
+
+\subsection{Recovering an optimizer without knowing \texorpdfstring{$R$}{R}}\label{sub:recovery}
+
+\statementspace[6]
+\begin{theorem}[Optimization in a unit box]\label{thm:decision}
+Assuming \cref{thm:rep,thm:mass}, the unit-box integer program
+\eqref{eq:box-instance} can be solved in polynomial binary time, returning an
+optimal integer solution whenever one exists.
+\end{theorem}
+
+\begin{proof}
+Because $Q$ has full column rank, solving for $x$ on a row basis of $Q$ shows
+that every feasible point of \eqref{eq:box-instance} satisfies
+$|\ell x| \le B_*$, where
+\[
+  B_* = n!\,\max\bigl(1,\ \|Q\|_{\max},\ 1 + \|a\|_\infty\bigr)^n\, \|\ell\|_1
+\]
+has binary encoding length polynomial in the input length.
+
+Initialize $\widehat R = 2$ and repeat the following trial procedure:
+\begin{enumerate}
+\item Call \cref{lem:threshold-test} with parameter $\widehat R$ at threshold
+  $t = -B_*$. If it returns \emph{no}, then by \cref{lem:threshold-test}(a)
+  the problem is unconditionally infeasible; halt and report infeasibility.
+\item Otherwise maintain an interval $[t_{\mathrm{lo}}, t_{\mathrm{hi}}]$
+  initialized to $[-B_*, B_* + 1]$ such that $t_{\mathrm{lo}}$ received
+  \emph{yes} and $t_{\mathrm{hi}}$ has no qualifying integer solution. While
+  $t_{\mathrm{hi}} - t_{\mathrm{lo}} > 1$, test
+  $t_{\mathrm{mid}} = \lfloor(t_{\mathrm{lo}} + t_{\mathrm{hi}})/2\rfloor$
+  with \cref{lem:threshold-test}; set $t_{\mathrm{lo}} = t_{\mathrm{mid}}$ on
+  \emph{yes} and $t_{\mathrm{hi}} = t_{\mathrm{mid}}$ on \emph{no}. At
+  termination $t_{\mathrm{hi}} = t_{\mathrm{lo}} + 1$, and by
+  \cref{lem:threshold-test}(a) no feasible integer solution has objective
+  strictly greater than $t^* = t_{\mathrm{lo}}$ (even if provisional
+  \emph{yes} answers were nonmonotone).
+\item To recover a solution of value at least $t^*$, iterate over all
+  non-fixed rows $i \notin I_{\mathrm{fix}}$ in order. Tentatively fix
+  $s_i(x) = 0$ and test threshold $t^*$ using \cref{lem:threshold-test} with
+  $\widehat R$; if it returns \emph{yes}, keep $s_i(x) = 0$, and otherwise
+  complement row $i$ and fix $1 - s_i(x) = 0$ (fixing $s_i(x) = 1$).
+\item Solve the resulting linear system $s(x) = b^*$ (uniquely determined, if
+  consistent, by full column rank of $Q$) and check directly whether $x$ is
+  integral, satisfies \eqref{eq:box-instance}, and achieves $\ell x \ge t^*$.
+  If all checks pass, $x$ is guaranteed optimal (since no feasible integer
+  point exceeds $t^*$); halt and return $x$.
+\item If any check fails, double $\widehat R$ and restart from Step~1.
+\end{enumerate}
+Once $\widehat R \ge R$, \cref{lem:threshold-test}(b) ensures that every
+threshold answer is exact; hence Step~1 detects infeasibility if the problem
+is infeasible, Step~2 finds the true optimum $t^*$, and Step~3 preserves
+feasibility at every bit-fixing step so Step~4 succeeds. Therefore the trial
+loop executes at most $\lceil \log_2 R \rceil$ times, with $\widehat R < 2R$
+throughout. Each trial performs $O(\log B_* + m)$ calls to
+\cref{lem:threshold-test}, yielding a polynomial binary-time algorithm.
+\Cref{fig:alg} summarizes the overall procedure.
+\end{proof}
+
+\begin{figure}[!htb]
+\centering
+\setlength{\fboxsep}{8pt}%
+\fbox{\begin{minipage}{.93\linewidth}
+\small
+\textbf{Procedure} \textsc{ThresholdTest}$(a, Q, I_{\mathrm{fix}}, \ell, t, \widehat R)$
+\begin{enumerate}[label=\arabic*.,leftmargin=1.5em,itemsep=2pt,topsep=3pt]
+\item Solve the LP $\max\{\ell x : 0 \le s(x) \le \mathbf{1},\ s_{I_{\mathrm{fix}}}(x) = 0\}$ for a vertex $v_0$; return \emph{no} if infeasible or $\ell v_0 < t$, and \emph{yes} if $v_0 \in \Z^n$.
+\item If all rows are tight at $v_0$, minimize $\ell v_0 - \ell x$ in the chart via \eqref{eq:tu-label}; return \emph{yes} if and only if the minimum is at most $g = \ell v_0 - t$.
+\item If $p_0 = 2$, find a minimum-loss, fewest-ones odd ray $r$ respecting $I_{\mathrm{fix}}$ via \eqref{eq:tu-label} (loss $\delta$); return \emph{no} if infeasible or $\delta > g$, and \emph{yes} if $v_0 + B_0^{-1}r$ satisfies all loose bounds.
+\item Run \cref{lem:distance} on $X = \{s(x) : \text{LP-feasible and } \ell x \ge t\}$; on each query $s(u)$:
+  \begin{enumerate}[label=\textup{(\alph*)},leftmargin=1.6em,itemsep=1pt,topsep=1pt]
+  \item If $p_0 = 2$, $\delta > 0$, and $g \le 2\delta$: apply \cref{thm:rep} ($p = 2$) and \cref{lem:bit}; return \emph{yes} or pass the cut \eqref{eq:margin} to the outer search.
+  \item Otherwise pass to the denominator-$3$ vertex $v$ ($v_0$ if $p_0 = 3$, or $v_0 + \frac13 B_0^{-1}r$ if $p_0 = 2$), form $z = B(u - v)$ and $x' = Dz$, and run the inner \cref{lem:distance} search on \eqref{eq:prices}: test each price query $c$ via \eqref{eq:tu-label} (returning a violated binary vector $q$ if $cq < 1/2$, or invoking \cref{thm:rep} and \cref{lem:bit} on $2c$ otherwise). Return \emph{yes} if \eqref{eq:prices} is certified empty or an integer point is found; otherwise pass the cut \eqref{eq:margin} to the outer search.
+  \end{enumerate}
+\item If the outer \cref{lem:distance} loop certifies $S = \varnothing$, return \emph{no}.
+\end{enumerate}
+\vspace{4pt}
+\textbf{Procedure} \textsc{OptimizeUnitBox}$(a, Q, I_{\mathrm{fix}}, \ell)$
+\begin{enumerate}[label=\arabic*.,leftmargin=1.5em,itemsep=2pt,topsep=3pt]
+\item Set $\widehat R \leftarrow 2$ and compute the objective bound $B_*$.
+\item Repeat:
+  \begin{enumerate}[label=\textup{(\alph*)},leftmargin=1.6em,itemsep=1pt,topsep=1pt]
+  \item If \textsc{ThresholdTest}$(\dots, -B_*, \widehat R)$ returns \emph{no}, return \emph{infeasible}.
+  \item Binary search $[t_{\mathrm{lo}}, t_{\mathrm{hi}}] = [-B_*, B_* + 1]$ using \textsc{ThresholdTest} to find $t^* = t_{\mathrm{lo}}$ with $t_{\mathrm{hi}} = t^* + 1$.
+  \item For each $i \notin I_{\mathrm{fix}}$, fix $s_i(x) = 0$ if \textsc{ThresholdTest} at $t^*$ returns \emph{yes}; otherwise fix $s_i(x) = 1$.
+  \item Solve the fixed system for $x$; if $x$ is integral, feasible, and $\ell x \ge t^*$, return $x$. Otherwise set $\widehat R \leftarrow 2\widehat R$.
+  \end{enumerate}
+\end{enumerate}
+\end{minipage}}
+\caption{Summary of the unit-box optimization algorithm (\cref{lem:denom3-test,lem:threshold-test,thm:decision}).}
+\label{fig:alg}
+\end{figure}
+
+\begin{proof}[Proof of \cref{thm:main}]
+Combine \cref{prop:unit} with \cref{thm:decision}. The single call to
+\cref{thm:decision} runs on short data of dimension $O(mn)$ in polynomial
+binary time, and all preceding operations in \cref{prop:unit} are strongly
+polynomial with polynomial intermediate bit lengths.
+\end{proof}

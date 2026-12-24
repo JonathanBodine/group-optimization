@@ -1,0 +1,189 @@
+File	SHA	Name	Label	Verdict	Scope
+TrimodularIP/SearchCode/Binary.lean	3D72BF669377311B	GroupOptimization.TrimodularIP.Margin.size	lem:distance	HELPER	Words plus maximum bit width
+TrimodularIP/SearchCode/Binary.lean	3D72BF669377311B	GroupOptimization.TrimodularIP.Margin.size_pair	lem:distance	HELPER	Pair size bound
+TrimodularIP/SearchCode/Binary.lean	3D72BF669377311B	GroupOptimization.TrimodularIP.Margin.binaryEnv	lem:distance	HELPER	Source-sized environment
+TrimodularIP/SearchCode/Binary.lean	3D72BF669377311B	GroupOptimization.TrimodularIP.Margin.Binary	lem:distance	HELPER	Deterministic binary computation
+TrimodularIP/SearchCode/Binary.lean	3D72BF669377311B	GroupOptimization.TrimodularIP.Margin.Binary.finish	lem:distance	HELPER	Uniform code and degree extraction
+TrimodularIP/SearchCode/Binary.lean	3D72BF669377311B	GroupOptimization.TrimodularIP.Margin.Binary.of_runs	lem:distance	HELPER	Turn a uniform run bound into computation
+TrimodularIP/SearchCode/Binary.lean	3D72BF669377311B	GroupOptimization.TrimodularIP.Margin.Binary.sized	lem:distance	HELPER	Binary outputs have polynomial size
+TrimodularIP/SearchCode/Binary.lean	3D72BF669377311B	GroupOptimization.TrimodularIP.Margin.Binary.rescale	lem:distance	HELPER	Rescale a run under a polynomial source bound
+TrimodularIP/SearchCode/Binary.lean	3D72BF669377311B	GroupOptimization.TrimodularIP.Margin.Binary.seq	lem:distance	HELPER	Sequential composition
+TrimodularIP/SearchCode/Binary.lean	3D72BF669377311B	GroupOptimization.TrimodularIP.Margin.Binary.pair	lem:distance	HELPER	Construct paired output
+TrimodularIP/SearchCode/Binary.lean	3D72BF669377311B	GroupOptimization.TrimodularIP.Margin.Binary.fst	lem:distance	HELPER	Read first field
+TrimodularIP/SearchCode/Binary.lean	3D72BF669377311B	GroupOptimization.TrimodularIP.Margin.Binary.snd	lem:distance	HELPER	Read second field
+TrimodularIP/SearchCode/Binary.lean	3D72BF669377311B	GroupOptimization.TrimodularIP.Margin.Binary.arg	lem:distance	HELPER	Identity on paired input
+TrimodularIP/SearchCode/Binary.lean	3D72BF669377311B	GroupOptimization.TrimodularIP.Margin.Binary.map	lem:distance	HELPER	Compose seeded arithmetic block
+TrimodularIP/SearchCode/Binary.lean	3D72BF669377311B	GroupOptimization.TrimodularIP.Margin.Binary.congr	lem:distance	HELPER	Pointwise output substitution
+TrimodularIP/SearchCode/Binary.lean	3D72BF669377311B	GroupOptimization.TrimodularIP.Margin.Binary.pull	lem:distance	HELPER	Restrict input family
+TrimodularIP/SearchCode/Binary.lean	3D72BF669377311B	GroupOptimization.TrimodularIP.Margin.Binary.split	lem:distance	HELPER	Branch over decidable test
+TrimodularIP/SearchCode/Binary.lean	3D72BF669377311B	GroupOptimization.TrimodularIP.Margin.Binary.loop	lem:distance	HELPER	Counted binary iteration with explicit state size bounds
+TrimodularIP/SearchCode/Box.lean	652EDC1135B8A751	GroupOptimization.TrimodularIP.Margin.Display.ordered	lem:threshold-test	HELPER	Flatten display indices
+TrimodularIP/SearchCode/Box.lean	652EDC1135B8A751	GroupOptimization.TrimodularIP.Margin.Display.ordered_points	lem:threshold-test	HELPER	Permutation preserves projection
+TrimodularIP/SearchCode/Box.lean	652EDC1135B8A751	GroupOptimization.TrimodularIP.UnitBox.boxOrder	lem:threshold-test	HELPER	Order threshold and slack rows
+TrimodularIP/SearchCode/Box.lean	652EDC1135B8A751	GroupOptimization.TrimodularIP.UnitBox.boxOrder_zero	lem:threshold-test	HELPER	Threshold row first
+TrimodularIP/SearchCode/Box.lean	652EDC1135B8A751	GroupOptimization.TrimodularIP.UnitBox.boxLP	lem:threshold-test	HELPER	Flattened unit-box LP
+TrimodularIP/SearchCode/Box.lean	652EDC1135B8A751	GroupOptimization.TrimodularIP.UnitBox.boxLP_points	lem:threshold-test	HELPER	Projection equals threshold relaxation
+TrimodularIP/SearchCode/Box.lean	652EDC1135B8A751	GroupOptimization.TrimodularIP.UnitBox.boxLP_coord	lem:threshold-test	HELPER	Displayed entries are slack prefix
+TrimodularIP/SearchCode/Box.lean	652EDC1135B8A751	GroupOptimization.TrimodularIP.UnitBox.zeroRow	lem:threshold-test	HELPER	Negated reward inequality
+TrimodularIP/SearchCode/Box.lean	652EDC1135B8A751	GroupOptimization.TrimodularIP.UnitBox.unitRow	lem:threshold-test	HELPER	One slack bound
+TrimodularIP/SearchCode/Box.lean	652EDC1135B8A751	GroupOptimization.TrimodularIP.UnitBox.slackEq	lem:threshold-test	HELPER	Slack equation row
+TrimodularIP/SearchCode/Box.lean	652EDC1135B8A751	GroupOptimization.TrimodularIP.UnitBox.boxLP_mat	lem:threshold-test	HELPER	Signed block matrix identity
+TrimodularIP/SearchCode/Box.lean	652EDC1135B8A751	GroupOptimization.TrimodularIP.UnitBox.boxLP_rhs	lem:threshold-test	HELPER	Fixed positions have zero upper bounds
+TrimodularIP/SearchCode/BoxCode.lean	42F1B9517C69E3CF	GroupOptimization.TrimodularIP.Margin.Code.minusVector	lem:threshold-test	HELPER	Negate query
+TrimodularIP/SearchCode/BoxCode.lean	42F1B9517C69E3CF	GroupOptimization.TrimodularIP.Margin.Code.minusRows	lem:threshold-test	HELPER	Negate matrix rows
+TrimodularIP/SearchCode/BoxCode.lean	42F1B9517C69E3CF	GroupOptimization.TrimodularIP.Margin.Code.consRow	lem:threshold-test	HELPER	Prepend one row
+TrimodularIP/SearchCode/BoxCode.lean	42F1B9517C69E3CF	GroupOptimization.TrimodularIP.UnitBox.unitRowsCode	lem:threshold-test	HELPER	Generate slack bound matrix
+TrimodularIP/SearchCode/BoxCode.lean	42F1B9517C69E3CF	GroupOptimization.TrimodularIP.UnitBox.slackEqCode	lem:threshold-test	HELPER	Compute slack equations
+TrimodularIP/SearchCode/BoxCode.lean	42F1B9517C69E3CF	GroupOptimization.TrimodularIP.UnitBox.boxMatrixCode	lem:threshold-test	HELPER	Assemble displayed matrix
+TrimodularIP/SearchCode/BoxCode.lean	42F1B9517C69E3CF	GroupOptimization.TrimodularIP.UnitBox.boxRhsCode	lem:threshold-test	HELPER	Assemble bounds with fixed zeros
+TrimodularIP/SearchCode/BoxCode.lean	42F1B9517C69E3CF	GroupOptimization.TrimodularIP.UnitBox.boxCode	lem:threshold-test	HELPER	Encode complete relaxed box LP
+TrimodularIP/SearchCode/BoxIntegral.lean	6F1C42726DB5B21D	GroupOptimization.TrimodularIP.UnitBox.boxIntegral	lem:threshold-test	HELPER	Integral data of displayed LP
+TrimodularIP/SearchCode/BoxIntegral.lean	6F1C42726DB5B21D	GroupOptimization.TrimodularIP.UnitBox.OuterJob.FractionTimed	lem:threshold-test	HELPER	Uniform threshold query machine on explicitly encoded fractions
+TrimodularIP/SearchCode/BoxIntegral.lean	6F1C42726DB5B21D	GroupOptimization.TrimodularIP.UnitBox.OuterJob.FractionTimed.oracle	lem:threshold-test	HELPER	Pass fraction oracle to margin problem
+TrimodularIP/SearchCode/BoxIntegral.lean	6F1C42726DB5B21D	GroupOptimization.TrimodularIP.UnitBox.OuterJob.threshold_of_fractions	lem:threshold-test	PARTIAL	Outer threshold procedure given timed fractional queries and nonempty positive-dimensional relaxation
+TrimodularIP/SearchCode/Detail.lean	00CE00F7B6E98D3C	GroupOptimization.TrimodularIP.Margin.Shadow.Detail	lem:distance	HELPER	Distance solver fraction witnesses
+TrimodularIP/SearchCode/Detail.lean	00CE00F7B6E98D3C	GroupOptimization.TrimodularIP.Margin.Shadow.Detail.point	lem:distance	HELPER	Displayed coordinate fraction extraction
+TrimodularIP/SearchCode/Detail.lean	00CE00F7B6E98D3C	GroupOptimization.TrimodularIP.Margin.Shadow.Detail.cut	lem:distance	HELPER	Difference of signed multipliers
+TrimodularIP/SearchCode/Detail.lean	00CE00F7B6E98D3C	GroupOptimization.TrimodularIP.Margin.Shadow.Detail.close	lem:distance	HELPER	Compare optimum with margin
+TrimodularIP/SearchCode/Detail.lean	00CE00F7B6E98D3C	GroupOptimization.TrimodularIP.Margin.Shadow.Detail.valid	lem:distance	HELPER	Projection validity predicate
+TrimodularIP/SearchCode/Detail.lean	00CE00F7B6E98D3C	GroupOptimization.TrimodularIP.Margin.Shadow.Detail.near	lem:distance	HELPER	Close reply supplies feasible rational query
+TrimodularIP/SearchCode/Detail.lean	00CE00F7B6E98D3C	GroupOptimization.TrimodularIP.Margin.Shadow.Detail.far	lem:distance	HELPER	Far reply supplies unit separating row
+TrimodularIP/SearchCode/Detail.lean	00CE00F7B6E98D3C	GroupOptimization.TrimodularIP.Margin.Shadow.Detail.raw	lem:distance	HELPER	Success status and primal-dual registers
+TrimodularIP/SearchCode/Detail.lean	00CE00F7B6E98D3C	GroupOptimization.TrimodularIP.Margin.Shadow.Detail.encode	lem:distance	HELPER	Tagged point and cut
+TrimodularIP/SearchCode/Detail.lean	00CE00F7B6E98D3C	GroupOptimization.TrimodularIP.Margin.Shadow.detailed_reply	lem:distance	HELPER	Recover validated detailed reply from LP certificate
+TrimodularIP/SearchCode/Detail.lean	00CE00F7B6E98D3C	GroupOptimization.TrimodularIP.Margin.Binary.arith	lem:distance	HELPER	Translate seeded arithmetic output to binary program
+TrimodularIP/SearchCode/Detail.lean	00CE00F7B6E98D3C	GroupOptimization.TrimodularIP.Margin.Code.detailCode	lem:distance	HELPER	Compute detailed encoding from raw reply
+TrimodularIP/SearchCode/Detail.lean	00CE00F7B6E98D3C	GroupOptimization.TrimodularIP.Margin.Code.detailProgram	lem:distance	HELPER	Compute valid detailed reply on integral LP and grid
+TrimodularIP/SearchCode/Distance.lean	700303F2185CD8A6	GroupOptimization.TrimodularIP.Margin.Shadow.test	lem:distance	HELPER	Zero-cost feasibility LP
+TrimodularIP/SearchCode/Distance.lean	700303F2185CD8A6	GroupOptimization.TrimodularIP.Margin.Shadow.infeasible	lem:distance	HELPER	Infeasibility certificate excludes feasible point
+TrimodularIP/SearchCode/Distance.lean	700303F2185CD8A6	GroupOptimization.TrimodularIP.Margin.Shadow.test_iff	lem:distance	HELPER	Status detects nonempty projection
+TrimodularIP/SearchCode/Distance.lean	700303F2185CD8A6	GroupOptimization.TrimodularIP.Margin.Shadow.distA	lem:distance	HELPER	Two signs of coordinate deviations with free distance variable
+TrimodularIP/SearchCode/Distance.lean	700303F2185CD8A6	GroupOptimization.TrimodularIP.Margin.Shadow.distB	lem:distance	HELPER	Distance bounds
+TrimodularIP/SearchCode/Distance.lean	700303F2185CD8A6	GroupOptimization.TrimodularIP.Margin.Shadow.distC	lem:distance	HELPER	Minimize distance by negative objective
+TrimodularIP/SearchCode/Distance.lean	700303F2185CD8A6	GroupOptimization.TrimodularIP.Margin.Shadow.initial	lem:distance	HELPER	Extract multiplier prefix
+TrimodularIP/SearchCode/Distance.lean	700303F2185CD8A6	GroupOptimization.TrimodularIP.Margin.Shadow.finalPart	lem:distance	HELPER	Extract multiplier suffix
+TrimodularIP/SearchCode/Distance.lean	700303F2185CD8A6	GroupOptimization.TrimodularIP.Margin.Shadow.cons_dot	lem:distance	HELPER	Separate leading coordinate in dot product
+TrimodularIP/SearchCode/Distance.lean	700303F2185CD8A6	GroupOptimization.TrimodularIP.Margin.Shadow.append_dot	lem:distance	HELPER	Split dot product into blocks
+TrimodularIP/SearchCode/Distance.lean	700303F2185CD8A6	GroupOptimization.TrimodularIP.Margin.Shadow.cost	lem:distance	HELPER	Negative leading coordinate evaluation
+TrimodularIP/SearchCode/Distance.lean	700303F2185CD8A6	GroupOptimization.TrimodularIP.Margin.Shadow.values	lem:distance	HELPER	Matrix action computes original constraints and deviation rows
+TrimodularIP/SearchCode/Distance.lean	700303F2185CD8A6	GroupOptimization.TrimodularIP.Margin.Shadow.read_feasible	lem:distance	HELPER	Feasible point gives sup bound
+TrimodularIP/SearchCode/Distance.lean	700303F2185CD8A6	GroupOptimization.TrimodularIP.Margin.Shadow.dist_feasible	lem:distance	HELPER	Nonempty projection gives feasible distance LP
+TrimodularIP/SearchCode/Distance.lean	700303F2185CD8A6	GroupOptimization.TrimodularIP.Margin.Shadow.no_ray	lem:distance	HELPER	Exclude unbounded status in positive dimension
+TrimodularIP/SearchCode/Distance.lean	700303F2185CD8A6	GroupOptimization.TrimodularIP.Margin.Shadow.distance	lem:distance	HELPER	Distance LP call
+TrimodularIP/SearchCode/Distance.lean	700303F2185CD8A6	GroupOptimization.TrimodularIP.Margin.Shadow.project	lem:distance	HELPER	Near point or signed dual multiplier difference
+TrimodularIP/SearchCode/Distance.lean	700303F2185CD8A6	GroupOptimization.TrimodularIP.Margin.Shadow.valid_projection	lem:distance	HELPER	LP answer validates projection rule
+TrimodularIP/SearchCode/Distance.lean	700303F2185CD8A6	GroupOptimization.TrimodularIP.Margin.Shadow.project_valid	lem:distance	HELPER	Correct solver supplies a valid projection
+TrimodularIP/SearchCode/FractionSearch.lean	745FBDD061CD27DC	GroupOptimization.TrimodularIP.Margin.Problem.fractionQuery	lem:distance	HELPER	Queries with explicit denominator arrays
+TrimodularIP/SearchCode/FractionSearch.lean	745FBDD061CD27DC	GroupOptimization.TrimodularIP.Margin.Problem.FractionOracle	lem:distance	HELPER	Uniform legal fractional oracle
+TrimodularIP/SearchCode/FractionSearch.lean	745FBDD061CD27DC	GroupOptimization.TrimodularIP.Margin.Problem.FractionOracle.pull	lem:distance	HELPER	Restrict oracle domain
+TrimodularIP/SearchCode/FractionSearch.lean	745FBDD061CD27DC	GroupOptimization.TrimodularIP.Margin.Problem.stepAnswer	lem:distance	HELPER	Step validity with reduced margin
+TrimodularIP/SearchCode/FractionSearch.lean	745FBDD061CD27DC	GroupOptimization.TrimodularIP.Margin.Problem.use_near	lem:distance	HELPER	Allowed query answer loses only movement slack
+TrimodularIP/SearchCode/FractionSearch.lean	745FBDD061CD27DC	GroupOptimization.TrimodularIP.Margin.Problem.use_far	lem:distance	HELPER	Far projection cut works on hidden target
+TrimodularIP/SearchCode/FractionSearch.lean	745FBDD061CD27DC	GroupOptimization.TrimodularIP.Margin.Problem.consult	lem:distance	HELPER	Branch between oracle and direct cut
+TrimodularIP/SearchCode/FractionSearch.lean	745FBDD061CD27DC	GroupOptimization.TrimodularIP.Margin.Problem.fractionStep	lem:distance	HELPER	One step at a grid point
+TrimodularIP/SearchCode/FractionSearch.lean	745FBDD061CD27DC	GroupOptimization.TrimodularIP.Margin.Problem.stepFamily	lem:distance	HELPER	Choose a uniform timed family of step replies
+TrimodularIP/SearchCode/FractionSearch.lean	745FBDD061CD27DC	GroupOptimization.TrimodularIP.Margin.Problem.fractionSearch	lem:distance	PARTIAL	Fraction-query version on nonempty positive-dimensional integral displays
+TrimodularIP/SearchCode/Grid.lean	66FB9F2D20B3FDAF	GroupOptimization.TrimodularIP.Margin.grid_width	lem:distance	HELPER	Rounded grid controls rational width
+TrimodularIP/SearchCode/Grid.lean	66FB9F2D20B3FDAF	GroupOptimization.TrimodularIP.Margin.Code.fourth	lem:distance	HELPER	Fourth power of dimension
+TrimodularIP/SearchCode/Grid.lean	66FB9F2D20B3FDAF	GroupOptimization.TrimodularIP.Margin.Code.epsCode	lem:distance	HELPER	Compute positive-dimension margin
+TrimodularIP/SearchCode/Grid.lean	66FB9F2D20B3FDAF	GroupOptimization.TrimodularIP.Margin.Code.etaCode	lem:distance	HELPER	Compute step size
+TrimodularIP/SearchCode/Grid.lean	66FB9F2D20B3FDAF	GroupOptimization.TrimodularIP.Margin.Code.clipCode	lem:distance	HELPER	Clip to cube
+TrimodularIP/SearchCode/Grid.lean	66FB9F2D20B3FDAF	GroupOptimization.TrimodularIP.Margin.Code.floorCode	lem:distance	HELPER	Bounded nonnegative floor by scanning indices
+TrimodularIP/SearchCode/Grid.lean	66FB9F2D20B3FDAF	GroupOptimization.TrimodularIP.Margin.Code.downCode	lem:distance	HELPER	Round down to mesh
+TrimodularIP/SearchCode/Grid.lean	66FB9F2D20B3FDAF	GroupOptimization.TrimodularIP.Margin.Code.stepCode	lem:distance	HELPER	Compute rounded projected update
+TrimodularIP/SearchCode/Integral.lean	ADEAEAE9B538D61D	GroupOptimization.TrimodularIP.Margin.Whole	lem:distance	HELPER	Rational has integer value
+TrimodularIP/SearchCode/Integral.lean	ADEAEAE9B538D61D	GroupOptimization.TrimodularIP.Margin.Whole.zero	lem:distance	HELPER	Zero integral
+TrimodularIP/SearchCode/Integral.lean	ADEAEAE9B538D61D	GroupOptimization.TrimodularIP.Margin.Whole.one	lem:distance	HELPER	Unit integral
+TrimodularIP/SearchCode/Integral.lean	ADEAEAE9B538D61D	GroupOptimization.TrimodularIP.Margin.Whole.neg	lem:distance	HELPER	Closed under negation
+TrimodularIP/SearchCode/Integral.lean	ADEAEAE9B538D61D	GroupOptimization.TrimodularIP.Margin.Whole.mul	lem:distance	HELPER	Closed under product
+TrimodularIP/SearchCode/Integral.lean	ADEAEAE9B538D61D	GroupOptimization.TrimodularIP.Margin.Whole.ofNat	lem:distance	HELPER	Natural casts integral
+TrimodularIP/SearchCode/Integral.lean	ADEAEAE9B538D61D	GroupOptimization.TrimodularIP.Margin.Whole.cons	lem:distance	HELPER	Prepend integral entry
+TrimodularIP/SearchCode/Integral.lean	ADEAEAE9B538D61D	GroupOptimization.TrimodularIP.Margin.Whole.append	lem:distance	HELPER	Append integral blocks
+TrimodularIP/SearchCode/Integral.lean	ADEAEAE9B538D61D	GroupOptimization.TrimodularIP.Margin.Whole.single	lem:distance	HELPER	Single nonzero entry
+TrimodularIP/SearchCode/Integral.lean	ADEAEAE9B538D61D	GroupOptimization.TrimodularIP.Margin.Whole.matrix	lem:distance	HELPER	Construct integer matrix witness
+TrimodularIP/SearchCode/Integral.lean	ADEAEAE9B538D61D	GroupOptimization.TrimodularIP.Margin.Whole.fractions	lem:distance	HELPER	Construct common positive denominator encoding
+TrimodularIP/SearchCode/Integral.lean	ADEAEAE9B538D61D	GroupOptimization.TrimodularIP.Margin.Shadow.Integral	lem:distance	HELPER	Display integrality condition
+TrimodularIP/SearchCode/Integral.lean	ADEAEAE9B538D61D	GroupOptimization.TrimodularIP.Margin.Shadow.dist_matrix	lem:distance	HELPER	Integral distance matrix
+TrimodularIP/SearchCode/Integral.lean	ADEAEAE9B538D61D	GroupOptimization.TrimodularIP.Margin.Shadow.dist_rhs	lem:distance	HELPER	Grid denominator suffices for RHS
+TrimodularIP/SearchCode/Integral.lean	ADEAEAE9B538D61D	GroupOptimization.TrimodularIP.Margin.Shadow.dist_cost	lem:distance	HELPER	Unit denominator for objective
+TrimodularIP/SearchCode/Integral.lean	ADEAEAE9B538D61D	GroupOptimization.TrimodularIP.Margin.Code.fractionsCode	lem:distance	HELPER	Recover fractions with known common denominator
+TrimodularIP/SearchCode/Integral.lean	ADEAEAE9B538D61D	GroupOptimization.TrimodularIP.Margin.Code.integralMatrixCode	lem:distance	HELPER	Read known integral matrix from rational entries
+TrimodularIP/SearchCode/Outer.lean	9E9C0DE46EF85DF9	GroupOptimization.TrimodularIP.UnitBox.OuterJob	lem:threshold-test	HELPER	Threshold request including trial and auxiliary data
+TrimodularIP/SearchCode/Outer.lean	9E9C0DE46EF85DF9	GroupOptimization.TrimodularIP.UnitBox.OuterJob.data	lem:threshold-test	HELPER	Machine payload with threshold and trial
+TrimodularIP/SearchCode/Outer.lean	9E9C0DE46EF85DF9	GroupOptimization.TrimodularIP.UnitBox.OuterJob.src	lem:threshold-test	HELPER	Seeded box request
+TrimodularIP/SearchCode/Outer.lean	9E9C0DE46EF85DF9	GroupOptimization.TrimodularIP.UnitBox.OuterJob.accept	lem:threshold-test	HELPER	Boolean trial answer semantics
+TrimodularIP/SearchCode/Outer.lean	9E9C0DE46EF85DF9	GroupOptimization.TrimodularIP.UnitBox.OuterJob.problem	lem:threshold-test	HELPER	Outer separation with unknown integer slack set
+TrimodularIP/SearchCode/Outer.lean	9E9C0DE46EF85DF9	GroupOptimization.TrimodularIP.UnitBox.OuterJob.answer	lem:threshold-test	HELPER	Legal halt or half-margin separator
+TrimodularIP/SearchCode/Outer.lean	9E9C0DE46EF85DF9	GroupOptimization.TrimodularIP.UnitBox.OuterJob.answers	lem:threshold-test	HELPER	Transfer to abstract oracle answer
+TrimodularIP/SearchCode/Outer.lean	9E9C0DE46EF85DF9	GroupOptimization.TrimodularIP.UnitBox.OuterJob.decode	lem:threshold-test	HELPER	Emptiness decodes to negative
+TrimodularIP/SearchCode/Outer.lean	9E9C0DE46EF85DF9	GroupOptimization.TrimodularIP.UnitBox.OuterJob.decode_valid	lem:threshold-test	HELPER	Outer result satisfies trial predicate
+TrimodularIP/SearchCode/Outer.lean	9E9C0DE46EF85DF9	GroupOptimization.TrimodularIP.UnitBox.OuterJob.Timed	lem:threshold-test	HELPER	Timed rational query requirement
+TrimodularIP/SearchCode/Outer.lean	9E9C0DE46EF85DF9	GroupOptimization.TrimodularIP.UnitBox.OuterJob.Timed.oracle	lem:threshold-test	HELPER	Derive margin oracle
+TrimodularIP/SearchCode/Outer.lean	9E9C0DE46EF85DF9	GroupOptimization.TrimodularIP.UnitBox.OuterJob.prepare	lem:threshold-test	HELPER	Compute LP source from job
+TrimodularIP/SearchCode/Outer.lean	9E9C0DE46EF85DF9	GroupOptimization.TrimodularIP.UnitBox.OuterJob.decodeCode	lem:threshold-test	HELPER	Decode result in binary time
+TrimodularIP/SearchCode/Outer.lean	9E9C0DE46EF85DF9	GroupOptimization.TrimodularIP.UnitBox.OuterJob.threshold_of_query	lem:threshold-test	PARTIAL	Outer threshold search given a uniform legal query routine
+TrimodularIP/SearchCode/Price.lean	03FE363E3A2F4EB6	GroupOptimization.TrimodularIP.priceOrder	lem:denom3-test	HELPER	Order budget and two signed bounds
+TrimodularIP/SearchCode/Price.lean	03FE363E3A2F4EB6	GroupOptimization.TrimodularIP.priceOrder_zero	lem:denom3-test	HELPER	Budget inequality first
+TrimodularIP/SearchCode/Price.lean	03FE363E3A2F4EB6	GroupOptimization.TrimodularIP.priceLP	lem:denom3-test	HELPER	Cleared integral price LP
+TrimodularIP/SearchCode/Price.lean	03FE363E3A2F4EB6	GroupOptimization.TrimodularIP.clearedReal	lem:denom3-test	HELPER	Real scaling by positive denominator
+TrimodularIP/SearchCode/Price.lean	03FE363E3A2F4EB6	GroupOptimization.TrimodularIP.priceLP_points	lem:denom3-test	HELPER	Clearing preserves projected price set
+TrimodularIP/SearchCode/Price.lean	03FE363E3A2F4EB6	GroupOptimization.TrimodularIP.priceLP_integer	lem:denom3-test	HELPER	Integer display
+TrimodularIP/SearchCode/Price.lean	03FE363E3A2F4EB6	GroupOptimization.TrimodularIP.priceUnits	lem:denom3-test	HELPER	Coordinate units
+TrimodularIP/SearchCode/Price.lean	03FE363E3A2F4EB6	GroupOptimization.TrimodularIP.priceLP_matrix	lem:denom3-test	HELPER	Budget and signed unit matrix
+TrimodularIP/SearchCode/Price.lean	03FE363E3A2F4EB6	GroupOptimization.TrimodularIP.priceLP_rhs	lem:denom3-test	HELPER	Scaled budget and cube bounds
+TrimodularIP/SearchCode/Price.lean	03FE363E3A2F4EB6	GroupOptimization.TrimodularIP.Margin.Code.priceCode	lem:denom3-test	HELPER	Compute price display for trial threshold
+TrimodularIP/SearchCode/Problem.lean	942C64BD025D7D6E	GroupOptimization.TrimodularIP.Margin.Procedure	lem:distance	HELPER	Uniform binary relational procedure
+TrimodularIP/SearchCode/Problem.lean	942C64BD025D7D6E	GroupOptimization.TrimodularIP.Margin.Procedure.iff_binary	lem:distance	HELPER	Equivalent deterministic outputs
+TrimodularIP/SearchCode/Problem.lean	942C64BD025D7D6E	GroupOptimization.TrimodularIP.Margin.Problem	lem:distance	HELPER	Projected LP, unknown arbitrary subset and acceptance relation
+TrimodularIP/SearchCode/Problem.lean	942C64BD025D7D6E	GroupOptimization.TrimodularIP.Margin.Problem.query	lem:distance	HELPER	Legal query encoding
+TrimodularIP/SearchCode/Problem.lean	942C64BD025D7D6E	GroupOptimization.TrimodularIP.Margin.Problem.source	lem:distance	HELPER	Input excludes hidden subset
+TrimodularIP/SearchCode/Problem.lean	942C64BD025D7D6E	GroupOptimization.TrimodularIP.Margin.Problem.answers	lem:distance	HELPER	Half-margin or accepted reply
+TrimodularIP/SearchCode/Problem.lean	942C64BD025D7D6E	GroupOptimization.TrimodularIP.Margin.Problem.result	lem:distance	HELPER	Accepted answer or empty target
+TrimodularIP/SearchCode/Problem.lean	942C64BD025D7D6E	GroupOptimization.TrimodularIP.Margin.Problem.run	lem:distance	HELPER	Feasibility, zero dimension and bounded walk cases
+TrimodularIP/SearchCode/Problem.lean	942C64BD025D7D6E	GroupOptimization.TrimodularIP.Margin.Problem.zero_mem	lem:distance	HELPER	Feasible zero-dimensional projection contains zero
+TrimodularIP/SearchCode/Problem.lean	942C64BD025D7D6E	GroupOptimization.TrimodularIP.Margin.Problem.run_valid	lem:distance	HELPER	Semantic correctness conditional on legal replies
+TrimodularIP/SearchCode/Problem.lean	942C64BD025D7D6E	GroupOptimization.TrimodularIP.Margin.Problem.TimedOracle	lem:distance	HELPER	One machine on rational points of projection
+TrimodularIP/SearchCode/Problem.lean	942C64BD025D7D6E	GroupOptimization.TrimodularIP.Margin.Problem.Oracle	lem:distance	HELPER	Abstract reply family
+TrimodularIP/SearchCode/Problem.lean	942C64BD025D7D6E	GroupOptimization.TrimodularIP.Margin.Problem.Implements	lem:distance	HELPER	Machine agreement on legal inputs only
+TrimodularIP/SearchCode/Problem.lean	942C64BD025D7D6E	GroupOptimization.TrimodularIP.Margin.Problem.select_oracle	lem:distance	HELPER	Choose replies of given timed oracle with legal semantics
+TrimodularIP/SearchCode/Problem.lean	942C64BD025D7D6E	GroupOptimization.TrimodularIP.Margin.Problem.Implements.pull	lem:distance	HELPER	Restrict implementation to subfamily
+TrimodularIP/SearchCode/Problem.lean	942C64BD025D7D6E	GroupOptimization.TrimodularIP.Margin.Problem.Implements.call	lem:distance	HELPER	Invoke machine at legal rational point
+TrimodularIP/SearchCode/Projection.lean	11BD7BF90415A0A1	GroupOptimization.TrimodularIP.Margin.Shadow.encode	lem:distance	HELPER	Encode dimensions, rational matrix and RHS and displayed coordinates
+TrimodularIP/SearchCode/Projection.lean	11BD7BF90415A0A1	GroupOptimization.TrimodularIP.Margin.Projection.encode	lem:distance	HELPER	Tag near point versus far separator
+TrimodularIP/SearchCode/Projection.lean	11BD7BF90415A0A1	GroupOptimization.TrimodularIP.Margin.Code.zeroVector	lem:distance	HELPER	Compute zero vector
+TrimodularIP/SearchCode/Projection.lean	11BD7BF90415A0A1	GroupOptimization.TrimodularIP.Margin.Code.appendQ	lem:distance	HELPER	Append rational vectors
+TrimodularIP/SearchCode/Projection.lean	11BD7BF90415A0A1	GroupOptimization.TrimodularIP.Margin.Code.stackQ	lem:distance	HELPER	Stack rational blocks
+TrimodularIP/SearchCode/Projection.lean	11BD7BF90415A0A1	GroupOptimization.TrimodularIP.Margin.Code.singleQ	lem:distance	HELPER	Create coordinate vector
+TrimodularIP/SearchCode/Projection.lean	11BD7BF90415A0A1	GroupOptimization.TrimodularIP.Margin.Code.testCode	lem:distance	HELPER	Test projection feasibility
+TrimodularIP/SearchCode/Projection.lean	11BD7BF90415A0A1	GroupOptimization.TrimodularIP.Margin.Code.distACode	lem:distance	HELPER	Assemble signed distance rows
+TrimodularIP/SearchCode/Projection.lean	11BD7BF90415A0A1	GroupOptimization.TrimodularIP.Margin.Code.distBCode	lem:distance	HELPER	Append positive and negative query bounds
+TrimodularIP/SearchCode/Projection.lean	11BD7BF90415A0A1	GroupOptimization.TrimodularIP.Margin.Code.distanceCode	lem:distance	HELPER	Invoke timed LP solver
+TrimodularIP/SearchCode/Projection.lean	11BD7BF90415A0A1	GroupOptimization.TrimodularIP.Margin.Code.displayedCode	lem:distance	HELPER	Read displayed coordinates
+TrimodularIP/SearchCode/Projection.lean	11BD7BF90415A0A1	GroupOptimization.TrimodularIP.Margin.Code.cutCode	lem:distance	HELPER	Subtract signed multiplier blocks
+TrimodularIP/SearchCode/Projection.lean	11BD7BF90415A0A1	GroupOptimization.TrimodularIP.Margin.Code.projectCode	lem:distance	HELPER	Compute projection reply at positive dimension
+TrimodularIP/SearchCode/Separation.lean	E45CE805E0B25916	GroupOptimization.TrimodularIP.Margin.Problem.near	lem:distance	HELPER	Detect nearby LP point
+TrimodularIP/SearchCode/Separation.lean	E45CE805E0B25916	GroupOptimization.TrimodularIP.Margin.Problem.row	lem:distance	HELPER	Read point or cut
+TrimodularIP/SearchCode/Separation.lean	E45CE805E0B25916	GroupOptimization.TrimodularIP.Margin.Problem.queryCode	lem:distance	HELPER	Use oracle only for valid nearby query
+TrimodularIP/SearchCode/Separation.lean	E45CE805E0B25916	GroupOptimization.TrimodularIP.Margin.Problem.oneCode	lem:distance	HELPER	Combine projection with oracle
+TrimodularIP/SearchCode/Separation.lean	E45CE805E0B25916	GroupOptimization.TrimodularIP.Margin.Problem.positiveCode	lem:distance	HELPER	Execute nonempty positive-dimensional walk
+TrimodularIP/SearchCode/Separation.lean	E45CE805E0B25916	GroupOptimization.TrimodularIP.Margin.Problem.nonemptyCode	lem:distance	HELPER	Handle feasible zero dimension by a single call
+TrimodularIP/SearchCode/Separation.lean	E45CE805E0B25916	GroupOptimization.TrimodularIP.Margin.Problem.runCode	lem:distance	HELPER	Include empty projection branch
+TrimodularIP/SearchCode/Separation.lean	E45CE805E0B25916	GroupOptimization.TrimodularIP.Margin.Problem.separation	lem:distance	MATCH	Uniform binary procedure on explicit rational projection, arbitrary hidden subset and timed half-margin oracle
+TrimodularIP/SearchCode/TimedTests.lean	80BD07DD03408E17	GroupOptimization.TrimodularIP.UnitBox.TimedTests	lem:threshold-test	HELPER	Interface requiring bounded-family timed threshold algorithms with actual rank and minor promises, not a witness of existence
+TrimodularIP/SearchCode/Walk.lean	B2AD90E26507284C	GroupOptimization.TrimodularIP.Margin.Code.encode	lem:distance	HELPER	Halt or query tags
+TrimodularIP/SearchCode/Walk.lean	B2AD90E26507284C	GroupOptimization.TrimodularIP.Margin.Code.output	lem:distance	HELPER	Option output encoding
+TrimodularIP/SearchCode/Walk.lean	B2AD90E26507284C	GroupOptimization.TrimodularIP.Margin.Code.finish	lem:distance	HELPER	Drop unfinished query
+TrimodularIP/SearchCode/Walk.lean	B2AD90E26507284C	GroupOptimization.TrimodularIP.Margin.Code.move	lem:distance	HELPER	Halt or perform grid update
+TrimodularIP/SearchCode/Walk.lean	B2AD90E26507284C	GroupOptimization.TrimodularIP.Margin.Code.advance	lem:distance	HELPER	Preserve already halted state
+TrimodularIP/SearchCode/Walk.lean	B2AD90E26507284C	GroupOptimization.TrimodularIP.Margin.Code.state	lem:distance	HELPER	Start at zero
+TrimodularIP/SearchCode/Walk.lean	B2AD90E26507284C	GroupOptimization.TrimodularIP.Margin.Code.finish_walk	lem:distance	HELPER	State iteration agrees with walk
+TrimodularIP/SearchCode/Walk.lean	B2AD90E26507284C	GroupOptimization.TrimodularIP.Margin.Code.state_spec	lem:distance	HELPER	Every stored state on grid or direct answer at a grid point
+TrimodularIP/SearchCode/Walk.lean	B2AD90E26507284C	GroupOptimization.TrimodularIP.Margin.Code.Grid	lem:distance	HELPER	Family of rounded inputs
+TrimodularIP/SearchCode/Walk.lean	B2AD90E26507284C	GroupOptimization.TrimodularIP.Margin.Code.TimedStep	lem:distance	HELPER	Binary time for one step on grid
+TrimodularIP/SearchCode/Walk.lean	B2AD90E26507284C	GroupOptimization.TrimodularIP.Margin.Code.state_size	lem:distance	HELPER	Uniform size independent of prior iterates
+TrimodularIP/SearchCode/Walk.lean	B2AD90E26507284C	GroupOptimization.TrimodularIP.Margin.Code.encode_parts	lem:distance	HELPER	Split result tag and payload
+TrimodularIP/SearchCode/Walk.lean	B2AD90E26507284C	GroupOptimization.TrimodularIP.Margin.Code.encode_right	lem:distance	HELPER	Decode query-only branch
+TrimodularIP/SearchCode/Walk.lean	B2AD90E26507284C	GroupOptimization.TrimodularIP.Margin.Code.moveCode	lem:distance	HELPER	Compute transition after reply
+TrimodularIP/SearchCode/Walk.lean	B2AD90E26507284C	GroupOptimization.TrimodularIP.Margin.Code.advanceCode	lem:distance	HELPER	Execute one guarded step
+TrimodularIP/SearchCode/Walk.lean	B2AD90E26507284C	GroupOptimization.TrimodularIP.Margin.Code.outputCode	lem:distance	HELPER	Translate final state
+TrimodularIP/SearchCode/Walk.lean	B2AD90E26507284C	GroupOptimization.TrimodularIP.Margin.Code.walkCode	lem:distance	HELPER	Timed bounded walk of 32 k⁴ plus one steps

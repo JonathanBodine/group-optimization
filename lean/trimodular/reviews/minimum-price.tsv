@@ -1,0 +1,2 @@
+File	SHA	Name	Label	Verdict	Scope
+TrimodularIP/Rounding/MinimizePrices.lean	D678C0898BC47A65	GroupOptimization.TrimodularIP.Marked.minimizing_multiplier	lem:rainbow	HELPER	Minimizes the sum over all marked copies with individual bounds [0,1], requiring adjusted price nonnegative on the entire cone. The all-ones choice recovers c. Closed half-spaces inside the compact box give attainment without TU or circuit hypotheses.

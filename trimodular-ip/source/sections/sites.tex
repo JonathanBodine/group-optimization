@@ -1,0 +1,1063 @@
+\section{Sites, projections, and anchor covers}\label{sec:sites}
+
+We now begin the proof of \cref{thm:mass}. Retain $D$, $F$, $K$, $Q_3$, and
+$\gamma$ from its statement, and write $M_0 = \binom{D}{F}$ for the matrix of
+the full system. Throughout \cref{sec:sites,sec:linkage,sec:caps,sec:round,sec:negative,sec:positive},
+we call the rows of $D$ \emph{positions} (identified with their evaluations on
+displacements $y \in \R^n$), and the \emph{support face} of a vector $u \in K$
+(or of a family of vectors in $K$) is the face of $K$ obtained by setting to
+zero all positions that vanish on $u$ (respectively, on every member of the
+family). Since every position is nonnegative on $K$, a positive combination of
+a family has the same support face as the family.
+
+The proof of \cref{thm:mass} is purely existential and proceeds in two main
+stages. In \cref{sec:sites,sec:linkage,sec:caps} we first prove the following
+integral decomposition bound, which involves no objective or loss function.
+
+\statementspace[6]
+\begin{theorem}[Integral decompositions]\label{thm:integral}
+Under the matrix hypotheses of \cref{thm:mass}, let $v \in K \cap \Z^n$
+satisfy $\|M_0 v\|_\infty \le 13$. Suppose the support face of $v$ contains no
+integral vector $y \in Q_3 \cap \Z^n$ with $\gamma y \equiv 2 \pmod 3$. Then
+there exists an absolute constant $R_I$ such that in every representation of
+$v$ as a sum of primitive integral extreme rays of $K$ with positive integer
+multiplicities, at most $R_I$ summands (counted with multiplicity) are charged.
+\end{theorem}
+
+To prove \cref{thm:integral}, we assume for contradiction that no such
+constant $R_I$ exists and pass to a sequence of instances on which the number
+of charged summands diverges. Throughout \cref{sec:sites,sec:linkage,sec:caps},
+``bounded'' means bounded by an absolute constant (or a constant depending
+only on previously fixed parameters), and whenever a quantity is unbounded
+along the sequence we freely pass to a subsequence on which it tends to
+infinity. We often write residues modulo $3$ as elements of $\Z/3\Z$ without
+explicitly writing ``$\bmod 3$''.
+
+In this section we restrict to the support face of $v$, represent $\gamma$ by
+a minimizing sum of positions called \emph{sites}, pass to a global minimum
+over all denominator-$3$ vertices at a common interior point, and analyze the
+projection of the slab polytope onto the site coordinates. Because several
+local structural lemmas from \cref{sec:sites,sec:linkage} are reused on
+localized faces in \cref{sec:positive} without a global minimum, we separate
+our results cleanly by hypothesis level: the \emph{local toolkit} under~(H1)
+and~(H2) below (\cref{lem:projection,lem:anchor,lem:local,clm:six} here, and
+\cref{lem:border,lem:multi,lem:avoid,clm:five,lem:masks,clm:gap,lem:triple,lem:adjacent,lem:cross,lem:two,lem:finite}
+in \cref{sec:linkage}) requires no minimality assumption, whereas the
+\emph{global-minimum contradiction machinery} under~(H3) (\cref{sub:origin},
+\cref{lem:partners}(b), \cref{lem:large,thm:linked}, and \cref{sec:caps})
+drives the proof of \cref{thm:integral}.
+
+\subsection{Support restriction, minimizing sites, and TU selection}\label{sub:sites-min}
+
+We negate the loose rows and write $P, Q, R, \dots$ for the rows of $-F$,
+calling them \emph{centered rows}. In the slab box $Q_3$, every centered row
+$P$ satisfies $-2/3 \le Py \le 1/3$, and $3P \equiv -\gamma \pmod 3$.
+
+\statementspace[6]
+\begin{lemma}[Restriction to the support face]\label{lem:support}
+In \cref{thm:integral}, passing to the support face of $v$ yields an integral
+vector $Y \in K \cap \Z^n$ with $1 \le DY \le 13\mathbf{1}$ and
+$\|FY\|_\infty \le 13$ (after discarding identically zero rows of $D$), such
+that $Q_3 \cap \Z^n$ contains no point of residue $2$. If the restricted
+character $\gamma$ is nonzero, then no ray of $K$ has residue $2$.
+\end{lemma}
+
+\begin{proof}
+Select linearly independent positions spanning the rows of $D$ that vanish at
+$v$, complete them to a row basis of $D$, and delete the coordinates
+corresponding to the zero positions. Because $D$ is TU and contains $I_n$,
+this is a lattice isomorphism onto the support face of $v$, preserving the
+minor bound on $M_0$ (by completing any minor with the deleted basis rows) and
+preserving all ray decompositions of $v$. Discard identically zero rows of
+$D$, and write $Y$ for the image of $v$; then $DY$ is integral and strictly
+positive in every coordinate, and $Q_3 \cap \Z^n$ has no point of residue $2$.
+
+If $\gamma$ vanishes identically on the support face, then no ray is charged
+and \cref{thm:integral} holds trivially. Otherwise, any ray $r$ of $K$ has
+$Dr \in \{0, 1\}^{m_D}$ by \cref{lem:chart}(d), and for every centered row $P$,
+$3Pr \equiv -\gamma r \pmod 3$ with $|Pr| \le 1$. If $\gamma r = 2$, then
+$Pr \in \{-2/3, 1/3\}$ for every centered row $P$, so $r \in Q_3 \cap \Z^n$, a
+contradiction.
+\end{proof}
+
+We assume from now on that the restricted character $\gamma$ is nonzero. In
+the next two lemmas, we require only that $Y \in K \cap \Z^n$ satisfies
+$1 \le DY \le B\mathbf{1}$ for a fixed constant $B \ge 1$ (initially $B = 13$,
+and later $B = 18 \cdot 13$).
+
+\statementspace[6]
+\begin{lemma}[A minimizing sum of positions]\label{lem:sites}
+Suppose $Y \in K \cap \Z^n$ satisfies $1 \le DY \le B\mathbf{1}$ and no ray of
+$K$ has residue $2$. Among all integral linear forms $H$ that are nonnegative
+on $K$ and satisfy $H \equiv \gamma \pmod 3$, let $H$ minimize $HY$. Then:
+\begin{enumerate}[label=\textup{(\alph*)}]
+\item $H$ can be written as a sum $H = \sum_{i \in I} X_i$ of distinct
+  positions $X_i$, called \emph{sites};
+\item for every site $i \in I$, there exists a \emph{lift} at $i$, meaning a
+  ray $r$ of $K$ with $X_i r = 1$ and $X_j r = 0$ for all $j \in I \setminus \{i\}$;
+\item the sites $\{X_i : i \in I\}$ are linearly independent;
+\item the \emph{height} $Hr$ of every ray $r$ of $K$ is congruent to $0$ or
+  $1$ modulo $3$; and
+\item if the number of charged summands in some integral ray decomposition of
+  $Y$ diverges, then $|I| \to \infty$.
+\end{enumerate}
+\end{lemma}
+
+\begin{proof}
+Taking least nonnegative residues of $\gamma$ on the identity rows of $D$
+produces a valid candidate, so the minimum of $HY$ is attained by some form
+$H$. By Farkas' lemma, $H$ lies in the nonnegative cone spanned by the rows of
+$D$. Reducing to linearly independent support and completing to a row basis of
+$D$ (which is TU) expresses $H = \sum_d \alpha_d d$ with integers
+$\alpha_d \ge 0$. In \emph{any} such nonnegative integral expression of a
+minimizer $H$, every coefficient satisfies $\alpha_d \le 2$: otherwise
+replacing $\alpha_d$ by $\alpha_d - 3$ preserves nonnegativity on $K$ and
+congruence modulo $3$ while strictly reducing $HY$ (since $dY \ge 1$).
+
+Fix a position $d$ with $\alpha_d > 0$ in a representation of $H$, and write
+$I$ for the set of used positions. Suppose $d$ has no lift. Because every ray
+of $K$ has binary $D$-readings and rays generate $K$, the system
+$\{y \in K : dy \ge 1,\ d'y = 0 \text{ for } d' \in I \setminus \{d\}\}$ is
+infeasible. By Farkas' lemma, there is a linear dependence
+$c_d d + \sum_{d' \notin I} c_{d'} d' + \sum_{d' \in I \setminus \{d\}} c_{d'} d' = 0$
+with $c_d > 0$ and $c_{d'} \ge 0$ for all $d' \notin I$. Because
+$c \in \ker(D^\top)$ and $D^\top$ is TU, decomposing $c$ conformally into
+circuits via \cite[Lemma~2.2]{Companion} and picking a summand $c^*$ with
+$c^*_d > 0$ yields a dependence with entries in $\{-1, 0, 1\}$, $c^*_d = 1$,
+and $c^*_{d'} \in \{0, 1\}$ for all $d' \notin I$. Adding this zero identity to
+$H = \sum \alpha_{d'} d'$ produces a new representation $H = \sum \alpha'_{d'} d'$
+in which $\alpha'_d = \alpha_d + 1$, every entry outside $I$ stays
+nonnegative, and every entry in $I \setminus \{d\}$ decreases by at most $1$,
+remaining nonnegative.
+
+Now, if $\alpha_d = 2$, this yields a contradiction in two cases: if $d$ has a
+lift $r$, then $Hr = 2$, so $\gamma r = 2$, impossible; if $d$ has no lift,
+adding the zero identity above produces a nonnegative integral representation
+with $\alpha'_d = 3$, which we already ruled out. Hence $\alpha_d = 1$ for
+every $d \in I$. Repeating the same zero-identity addition when $\alpha_d = 1$
+and $d$ has no lift would produce a nonnegative integral representation with
+$\alpha'_d = 2$, which is also impossible. Therefore every $i \in I$ has
+$\alpha_i = 1$ and admits a lift.
+
+Evaluating $X_i$ on the lifts shows that the sites are linearly independent.
+For any ray $r$, $Hr \equiv \gamma r \pmod 3$ and $\gamma r \ne 2$, so
+$Hr \equiv 0$ or $1 \pmod 3$. Finally, every charged ray has height at least
+$1$, so the number of charged summands in any integral ray decomposition of
+$Y$ is at most $HY \le B|I|$; thus diverging charged count forces
+$|I| \to \infty$.
+\end{proof}
+
+Write $X$ for the matrix whose rows are the sites $X_i$ ($i \in I$), and let
+$E = K \cap \ker X$ be the cone of directions vanishing on all sites. The
+\emph{site support} of a ray $r$ is $\{i \in I : X_i r = 1\}$. A lift is also
+called a \emph{unit ray}; a ray meeting at least two sites is a
+\emph{multisite ray}. A \emph{marked triple} is the site support of a ray of
+height $3$, and a set of sites containing no marked triple is called
+\emph{triple-free}.
+
+Before bounding positions used by nearly minimizing forms, we record a
+self-contained combinatorial lemma on TU cones that will be invoked three times
+in the paper (in \cref{lem:tu-select} below, in \cref{lem:finite}, and in
+\cref{lem:neighbors}). Its proof is given in \cref{app:clique}.
+
+\statementspace[6]
+\begin{lemma}[Four mutually adjacent marks]\label{lem:clique}
+Let $C = V \cap \R_{\ge 0}^N$ be the nonnegative cone of a TU kernel $V$, and
+distinguish a subset of coordinates as \emph{marks}. Form a graph on the marks
+by joining two marks whenever some vector in $C$ has those two marks as its
+exact support among the marks. If no primitive integral extreme ray of $C$
+meets exactly one or exactly four marks, then this graph has clique number at
+most $3$.
+\end{lemma}
+
+We now prove a single selection lemma on TU cones (writing
+$X(S) = \sum_{i \in S} e_i^\top$ as in \cref{lem:tu-round}) that simultaneously
+drives our bound on nearly minimizing forms (\cref{lem:thin}) and our
+extraction of jointly covered unhit sites (\cref{clm:unhit}). The key mechanism
+upgrades a bound $g \ge j X(T)$ to $g \ge (j+1) X(P)$ on a large subset
+$P \subseteq T$ by combining the congruence $g \equiv h \pmod 3$ with a bounded
+signed lift $h$, isolating the double-equality face, removing a full mark
+support on that face via \cref{lem:clique} and \cref{lem:tu-round}(b), and
+rounding twice via \cref{lem:tu-round}(a).
+
+\statementspace[6]
+\begin{lemma}[TU mark selection]\label{lem:tu-select}
+Let $V \subseteq \R^N$ be a TU kernel with nonnegative cone
+$C = V \cap \R_{\ge 0}^N$, and let $J \subseteq \{1, \dots, N\}$ be a set of
+marked coordinates. Let $g$ be an integral linear form on $V \cap \Z^N$ that
+is nonnegative on $C$, takes residues $0$ or $1$ modulo $3$ on every positive
+circuit of $V$, and satisfies $g \equiv h \pmod 3$ on $V \cap \Z^N$ for an
+integral linear form $h$ obeying $|hq| \le 3$ on every signed circuit $q$ of
+$V$. Assume $gr \ne 1$ for every positive circuit $r$ of $V$ meeting $J$.
+\begin{enumerate}[label=\textup{(\alph*)}]
+\item \emph{Coefficient upgrade.} If $g \ge j X(T)$ on $C$ for some
+  $j \in \{1, 2\}$ and $T \subseteq J$, then there exists $P \subseteq T$ with
+  $g \ge (j + 1) X(P)$ on $C$ and size
+  \[
+    |P| \ge \frac{|T|}{90} \quad (j = 1), \qquad
+    |P| \ge \frac{1}{90}\bigl\lfloor |T|^{1/3} \bigr\rfloor \quad (j = 2).
+  \]
+\item \emph{Full selection.} If $g \ge \eps X(J)$ on $C$ for a constant
+  $0 < \eps \le 1$, then there exists $P \subseteq J$ with $g \ge 3 X(P)$ on
+  $C$ and $|P| \ge \frac{1}{90}\bigl\lfloor (\eps |J| / 90)^{1/3} \bigr\rfloor$.
+\end{enumerate}
+\end{lemma}
+
+\begin{proof}
+Part~(b) follows directly from part~(a) and \cref{lem:tu-round}(a): rounding
+$g \ge \eps X(J)$ yields $T_1 \subseteq J$ with $|T_1| \ge \eps |J|$ and
+$g \ge X(T_1)$, applying~(a) with $j = 1$ yields $T_2 \subseteq T_1$ with
+$|T_2| \ge |T_1|/90$ and $g \ge 2 X(T_2)$, and applying~(a) with $j = 2$ yields
+$P \subseteq T_2$ with $g \ge 3 X(P)$ and the stated size bound.
+
+It remains to prove~(a) for a fixed $j \in \{1, 2\}$ and nonempty
+$T \subseteq J$ (when $T = \varnothing$, take $P = \varnothing$).
+
+\paragraph{Step 1: Projecting away the zero face of $g$.}
+Let $U_0 = \supp(\{v \in C : gv = 0\})$ be the set of coordinates positive on
+some vector of the face $\{v \in C : gv = 0\}$. Because $g \ge j X(T) \ge 0$
+on $C$, every mark in $T$ vanishes on this face and thus lies outside $U_0$.
+Project $V$ away from $U_0$ to the TU kernel $V' = V|_{U_0^c}$ with
+nonnegative cone $C' = V' \cap \R_{\ge 0}^{U_0^c}$ (\cref{lem:tu-basics}(b)).
+Because $U_0$ is the support of a nonnegative vector in $V$, the integral
+sublattice of the projection kernel $K_0 = \{v \in V : v_{U_0^c} = 0\}$ is
+generated by positive circuits supported in $U_0$ (\cref{lem:tu-basics}(c)).
+Since $g \ge 0$ vanishes on a vector of full support $U_0$, it vanishes on
+every positive circuit supported in $U_0$ and hence on all of $K_0$, so $g$
+descends to a linear form $g'$ on $V'$ satisfying $g'(v|_{U_0^c}) = g(v)$ for
+all $v \in V$.
+
+Fix a circuit-preserving integral linear section $\sigma : V' \to V$
+(\cref{lem:tu-basics}(b)), and set $h' = h \circ \sigma$. Since
+$g'(v') = g(\sigma(v'))$, both $g'$ and $h'$ are integral on
+$V' \cap \Z^{U_0^c}$ with $g' \equiv h' \pmod 3$, and every signed circuit
+$q'$ of $V'$ satisfies $|h'(q')| = |h(\sigma(q'))| \le 3$. Moreover, every
+positive circuit $r'$ of $V'$ lifts via \cref{lem:tu-basics}(d) to a circuit
+$r^+$ of $V$ with $r^+_{U_0} \ge 0$, which is therefore a positive circuit of
+$V$. Because $r'$ is nonzero on $U_0^c$, $r^+$ is not supported in $U_0$, so
+$g'(r') = g(r^+) \ge 1$; the congruence $g'(r') \equiv 0, 1 \pmod 3$, the
+inequality $g'(r') \ge j X(T) r'$, and the exclusion $g'(r') \ne 1$ when $r'$
+meets $T$ all transfer from $r^+$. Finally, any bound $g' \ge (j+1) X(P)$ on
+$C'$ (with $P \subseteq T \subseteq U_0^c$) pulls back immediately to
+$g \ge (j+1) X(P)$ on $C$. Replacing $(V, C, g, h)$ by $(V', C', g', h')$, we
+assume henceforth that $gr \ge 1$ for every positive circuit $r$ of $V$.
+
+\paragraph{Step 2: Clearing the double-equality face.}
+Set $s = X(T)$, $h_1 = -h$, and $h_2 = h$, so that $|h_j q| \le 3$ on every
+signed circuit $q$ of $V$. Because $g - js \ge 0$ on $C$, the equality face
+$F_1 = \{v \in C : (g - js)v = 0\}$ is a coordinate face of $C$: letting $V_1$
+be the TU kernel obtained by fixing to zero all coordinates that vanish
+identically on $F_1$, we have $F_1 = V_1 \cap \R_{\ge 0}^N$. By positive
+circuit generation (\cref{lem:tu-basics}(c)), $g = js$ holds on all of $V_1$.
+Hence $s + h_j$ is divisible by $3$ on $V_1 \cap \Z^N$ (for $j = 1$,
+$s - h = g - h \equiv 0$; for $j = 2$, $s + h \equiv s + g = 3s \equiv 0$), so
+the form
+\[
+  k = \frac{s + h_j}{3}
+\]
+is integral on $V_1 \cap \Z^N$.
+
+Let $r$ be any positive circuit of $V_1$. Since $gr \ge 1$ and $gr = j sr$,
+the circuit $r$ meets $T \subseteq J$, so $gr \ne 1$ and hence $gr \ge 3$:
+\begin{itemize}
+\item if $j = 1$, then $sr = gr \ge 3$, so $3kr = sr + h_1 r \ge 3 - 3 = 0$,
+  with equality $kr = 0$ only if $sr = 3$;
+\item if $j = 2$, then $2sr = gr \ge 3$ forces $sr \ge 2$. When $sr = 2$, we
+  have $gr = 4 \equiv 1 \pmod 3$, so $h_2 r \equiv 1 \pmod 3$ with
+  $|h_2 r| \le 3$ gives $h_2 r \in \{-2, 1\}$ and $3kr = 2 + h_2 r \ge 0$.
+  When $sr \ge 3$, we have $3kr = sr + h_2 r \ge 3 - 3 = 0$, with equality
+  only if $sr = 3$.
+\end{itemize}
+Thus $k \ge 0$ on $F_1$, and on the further coordinate face
+$F_2 = \{v \in F_1 : kv = 0\}$, every positive circuit $r$ satisfies $sr = 3$
+when $j = 1$ and $sr \in \{2, 3\}$ when $j = 2$.
+
+We choose a subset $T' \subseteq T$ eliminating $2$-mark circuits on $F_2$.
+When $j = 1$, no $2$-mark circuit exists on $F_2$ and we keep $T' = T$. When
+$j = 2$, form the graph $G$ on $T$ joining two marks whenever some vector in
+$F_2$ has those two marks as its exact mark support. Since no positive circuit
+of $F_2$ meets $1$ or $4$ marks of $T$, \cref{lem:clique} implies that $G$ is
+$K_4$-free. Set $m = \lfloor |T|^{1/3} \rfloor \ge 1$. If every vertex of $G$
+has degree at most $m^2 - 1$, greedily selecting vertices and deleting their
+closed neighborhoods removes at most $m^2$ vertices per step and yields an
+independent set $T' \subseteq T$ of size at least $\lceil |T|/m^2 \rceil \ge m$.
+Otherwise some vertex $v$ has at least $m^2$ neighbors; because $G$ is
+$K_4$-free, the neighborhood $N(v)$ induces a triangle-free graph, so either
+some $w \in N(v)$ has at least $m$ neighbors in $N(v)$ (which then form an
+independent set) or every vertex in $N(v)$ has degree at most $m - 1$ inside
+$N(v)$ (so greedy selection inside $N(v)$ yields an independent set of size at
+least $\lceil m^2 / m \rceil = m$). In every case we obtain an independent set
+$T' \subseteq T$ of size at least $\lfloor |T|^{1/3} \rfloor$.
+
+Set all marks in $T \setminus T'$ to zero inside $F_2$ to obtain the face
+$F'_2 = \{v \in F_2 : v_i = 0 \text{ for all } i \in T \setminus T'\}$. In
+both cases $j = 1$ and $j = 2$, every positive circuit $r$ of $F'_2$ satisfies
+$X(T') r = 3$. Let $V'_2$ be the TU kernel obtained by fixing to zero all
+coordinates vanishing identically on $F'_2$, and split $T'$ into the marks
+$T'_{\mathrm{act}}$ active on $F'_2$ and the marks $T'_{\mathrm{inact}}$
+vanishing identically on $F'_2$. Because positive circuits of $F'_2$ generate
+$V'_2 \cap \Z^N$ (\cref{lem:tu-basics}(c)) and each has
+$X(T'_{\mathrm{act}}) r = X(T') r = 3$, the form $X(T'_{\mathrm{act}})/3$ is
+integral on $V'_2 \cap \Z^N$. Apply \cref{lem:tu-round}(b) on $V'_2$ to
+partition $T'_{\mathrm{act}} = S_1 \sqcup S_2 \sqcup S_3$ with
+$X(S_1) = X(S_2) = X(S_3) = X(T'_{\mathrm{act}})/3$ on $V'_2$. Letting $S_3$
+be a smallest class and setting
+\[
+  U = S_1 \cup S_2 \cup T'_{\mathrm{inact}} \subseteq T'
+\]
+retains $|U| \ge \frac23 |T'|$ marks. No positive circuit $r$ of $F_2$ can
+satisfy $X(U) r = X(T) r$: such a circuit would vanish on $T \setminus T'$
+(hence belong to $F'_2 \subseteq V'_2$) and vanish on $S_3$, contradicting
+$X(S_3) r = X(T'_{\mathrm{act}}) r / 3 = 1$.
+
+\paragraph{Step 3: Auxiliary form and two roundings.}
+Returning to the full cone $C$, write $u = X(U)$, set $M = 3 + j \in \{4, 5\}$,
+and define
+\[
+  b = \frac{h_j + u + M(g - ju)}{3}.
+\]
+Because $h_1 + u + 4(g - u) = 4g - h - 3u \equiv 3g \equiv 0 \pmod 3$ and
+$h_2 + u + 5(g - 2u) = 5g + h - 9u \equiv 6g \equiv 0 \pmod 3$, the form $b$
+is integral on $V \cap \Z^N$. We verify that $b \ge u/6$ on every positive
+circuit $r$ of $V$. Since $g - ju \ge g - js \ge 0$ is integral, there are two
+cases:
+\begin{itemize}
+\item if $gr - jur \ge 1$, then $h_j r \ge -3$ gives
+  $3br \ge -3 + ur + (3 + j) = ur + j \ge ur$, so $br \ge ur/3 \ge ur/6$;
+\item if $gr = jur$, then $j ur \le j sr \le gr = j ur$ forces $gr = j sr$
+  (so $r \in F_1$) and $ur = sr$. By Step~2, $r \notin F_2$, so $kr \ge 1$.
+  Hence $br = (h_j r + sr)/3 = kr \ge 1$, and $h_j r \ge -3$ gives
+  $ur = sr = 3kr - h_j r \le 3kr + 3 \le 6kr = 6br$, so $br \ge ur/6$.
+\end{itemize}
+Therefore $b \ge \frac16 X(U)$ on $C$.
+
+Apply \cref{lem:tu-round}(a) to obtain $V_0 \subseteq U$ with
+$|V_0| \ge |U|/6$ and $b \ge v = X(V_0)$ on $C$. Since $u - v \ge 0$ on $C$
+and $Mj - 1 \in \{3, 9\}$ is positive,
+\[
+  h_j + v + M(g - jv) = 3b + (Mj - 1)(u - v) \ge 3v \qquad \text{on } C,
+\]
+which rearranges to $M(g - jv) \ge 2v - h_j$. We check that
+$g - jv \ge v/10$ on every positive circuit $r$ of $V$:
+\begin{itemize}
+\item if $vr = 0$, then $gr - jvr = gr \ge 0$;
+\item if $vr = 1$, then $r$ meets $V_0 \subseteq J$, so $gr \ge 3$ and
+  $gr - jvr \ge 3 - j \ge 1 \ge vr/10$;
+\item if $vr \ge 2$, then $h_j r \le 3$ gives $2vr - h_j r \ge 2vr - 3 \ge vr/2$,
+  so $gr - jvr \ge vr / (2M) \ge vr / 10$ (since $M \le 5$).
+\end{itemize}
+Applying \cref{lem:tu-round}(a) once more to the integral form
+$g - jv \ge \frac{1}{10} X(V_0)$ yields a subset $P \subseteq V_0 \subseteq T$
+with
+\[
+  |P| \ge \frac{|V_0|}{10} \ge \frac{|U|}{60} \ge \frac{|T'|}{90}
+\]
+and $g - jv \ge X(P)$ on $C$. Since $v \ge X(P)$ on $C$, we conclude that
+$g \ge jv + X(P) \ge (j + 1) X(P)$ on $C$.
+\end{proof}
+
+As a direct corollary, we recover the bound on positions used by nearly
+minimizing forms.
+
+\statementspace[6]
+\begin{corollary}[Positions used by a nearly minimizing form]\label{lem:thin}
+Under the hypotheses of \cref{lem:sites}, let $f$ be an integral linear form
+that is nonnegative on $K$, satisfies $f \equiv H \pmod 3$, and has
+$(f - H)Y \le M$ for a fixed constant $M$. Let $J$ be a set of positions, and
+write $X(J) = \sum_{d \in J} d$. If there is a fixed constant $\eta > 0$ such
+that every ray $r$ of $K$ meeting $J$ satisfies
+\[
+  fr \ge \eta X(J) r \qquad \text{and} \qquad fr \ne 1,
+\]
+then $|J|$ is bounded. When $J \subseteq I$ consists of sites, the weaker
+bound $fr \ge \frac14 Hr$ suffices in place of $fr \ge \eta X(J) r$. In
+particular, for any single position $d$, the number of sites whose lifts all
+use $d$ is bounded.
+\end{corollary}
+
+\begin{proof}
+Work in position coordinates $V = \operatorname{col}(D)$ with nonnegative cone
+$C = V_{\ge 0}$ (identified with $K$ via $y \mapsto Dy$). Since $f$ is
+nonnegative on $K$ and $f \equiv H \equiv \gamma \pmod 3$, every positive
+circuit $r$ of $V$ has $fr \equiv 0$ or $1 \pmod 3$. Fix any loose row $F_1$
+of $F$ and set $h = 3 F_1$ on $V$. Then $h$ is integral on $V \cap \Z^N$ with
+$f \equiv h \pmod 3$. Moreover, every signed circuit $q = Dy$ of $V$ is, up to
+sign, a column of $D B^{-1}$ for some row basis $B$ of $D$
+(\cref{lem:tu-basics}(a)), so Cramer's rule and the minor bound on $\binom{D}{F}$
+give $|F_1 y| \le 1$, hence $|hq| \le 3$.
+
+Set $\eps = \min(\eta, 1)$ (or $\eps = 1/4$ when $J \subseteq I$ and
+$fr \ge \frac14 Hr \ge \frac14 X(J) r$). Then $f \ge \eps X(J)$ on $C$, since
+rays avoiding $J$ have $X(J)r = 0 \le fr$. Applying \cref{lem:tu-select}(b) to
+$g = f$ produces $P \subseteq J$ with $f \ge 3 X(P)$ on $K$ and
+$|P| \ge \frac{1}{90}\bigl\lfloor (\eps |J|/90)^{1/3} \bigr\rfloor$. The form
+$f' = f - 3 X(P)$ is integral, nonnegative on $K$, and congruent to
+$\gamma \pmod 3$. Because every position satisfies $dY \ge 1$, minimality of
+$HY$ (\cref{lem:sites}) gives
+\[
+  HY \le f' Y = fY - 3 X(P) Y \le HY + M - 3|P|,
+\]
+so $3|P| \le M$, which bounds $|P|$ and hence $|J|$.
+
+Finally, for any single position $d$, let $J \subseteq I$ be the set of sites
+whose lifts all use $d$, and apply the result to $f = H + 3d$. Clearly
+$f \ge H$, $f \equiv H \pmod 3$, and $(f - H)Y = 3dY \le 3B$. Any ray $r$
+meeting $J$ with $Hr = 1$ must be a lift at that site, hence uses $d$ and
+satisfies $fr = 1 + 3 = 4 \ne 1$. Thus $|J|$ is bounded.
+\end{proof}
+
+\subsection{A globally minimizing vertex at a common interior point}\label{sub:origin}
+
+The sites in \cref{lem:sites} depended on the initial origin $y = 0$. To compare
+minima across different vertices of the same polytope, we switch to fixed
+\emph{physical coordinates} independent of the choice of vertex.
+
+Choose $y_0 \in \Z^n$ with $\gamma y_0 \equiv 2 \pmod 3$, and choose a lattice
+basis $B_0 \in \Z^{n \times n}$ ($|\det B_0| = 3$) for
+$\{y \in \Z^n : \gamma y \equiv 0 \pmod 3\}$. Setting $y = y_0 + B_0 x$
+identifies the physical integer lattice $x \in \Z^n$ with the forbidden coset
+$\{y \in \Z^n : \gamma y \equiv 2 \pmod 3\}$. In the $x$-coordinates, every
+position $D_i y$ and every shifted loose row $\frac13 + F_j y$ becomes an
+integral affine form $a_k + Q_k x$ bounded in $[0, 1]$, forming a unit box
+with $\Delta(Q) \le 3$ containing no physical integer point. We call each such
+value $a_k + Q_k x$ and its complement $1 - (a_k + Q_k x)$ a \emph{physical
+slack}. Notice that the rows of $Q$ generate the entire dual lattice $\Z^n$:
+the rows of $D B_0$ generate a sublattice of index $3$ (since $I_n \subseteq D$
+and $|\det B_0| = 3$), and each row of $F B_0$ lies outside that sublattice
+because $F$ is nonintegral. Consequently, every denominator-$3$ vertex of the
+physical box has at least one loose physical reading.
+
+Set $C = 13$ and define the common interior point $\mu$ by $y(\mu) = Y/(6C)$
+in the initial chart. Because $1 \le DY \le C\mathbf{1}$ and
+$\|FY\|_\infty \le C$, every nonconstant physical slack at $\mu$ is at least
+\[
+  \delta_1 = \frac{1}{6C}.
+\]
+(Indeed, each position $D_i y(\mu) \ge 1/(6C)$ and $1 - D_i y(\mu) \ge 5/6$,
+while each loose reading $\frac13 + F_j y(\mu)$ lies in $[1/6, 1/2]$.)
+
+\paragraph{Absence of small modularly dependent row sets.}
+We claim that along our diverging sequence, the smallest size of a set $J$ of
+linearly independent rows of $Q$ that are linearly dependent modulo $2$ or $3$
+tends to infinity. Suppose to the contrary that such sets $J$ of bounded size
+exist on a subsequence. Consider any unit lift $r$ in the initial chart that
+vanishes on all positions belonging to $J$. Because $\gamma r \equiv 1 \pmod 3$,
+the vector $y = -r$ satisfies $\gamma(-r) \equiv 2 \pmod 3$ and therefore
+corresponds to a physical integer point $x_r \in \Z^n$. On every row in $J$,
+its value is a bit: positions in $J$ evaluate to $0$ at $-r$, and loose rows
+evaluate to $1/3 - F_j r \in \{0, 1\}$ (since $3F_j r \equiv 1 \pmod 3$ and
+$|F_j r| \le 1$).
+
+Each binary tuple $b \in \{0, 1\}^J$ arising in this way satisfies the modular
+compatibility check of \cref{lem:bit}(a) (since $b_i = a_i + Q_i x_r$ comes
+from the physical integer point $x_r \in \Z^n$), and must therefore lie
+outside the projection of the physical box onto the $J$-coordinates:
+otherwise, by the integrality proof in \cref{lem:bit}(a), the nonempty fiber
+over $b$ would contain a physical integer point, contradicting that the
+physical box is integer-free. Hence for each such $b$, Farkas' lemma provides
+a nonnegative vector $\lambda \ge 0$ and $\alpha \in \R^J$ such that the
+combined physical slack $\sum_k \lambda_k s_k(x) + \sum_{j \in J} \alpha_j(s_j(x) - b_j)$
+is constant in $x$---so $(\lambda, \alpha) \in U = \ker(M_{\mathrm{rows}}^\top)$,
+where the rows of $M_{\mathrm{rows}}$ are the inward slopes $Q'_k = \pm Q_k$
+together with $Q_j$ ($j \in J$)---and evaluates to a strictly negative
+constant $c(\lambda, \alpha) < 0$.
+
+Because every row of $M_{\mathrm{rows}}$ is $\pm Q_i$ and $Q$ has full column
+rank with $\Delta(Q) \le 3$, every maximal minor of $M_{\mathrm{rows}}$ has
+magnitude at most $3$, so $\mu(U) = \mu(U^\perp) \le 3$ by
+\cite[Lemma~E.2]{Companion}. Decomposing $(\lambda, \alpha) \in U$ conformally
+into circuits via \cite[Lemma~2.2]{Companion} preserves nonnegativity of the
+$\lambda$-coordinates on every summand, and linearity forces at least one
+summand circuit $(\lambda^*, \alpha^*)$ to satisfy $c(\lambda^*, \alpha^*) < 0$.
+By \cite[Lemma~E.2]{Companion}, $(\lambda^*, \alpha^*)$ is integral with all
+entries bounded in absolute value by $3$. Evaluating at $\mu$ and using
+$|s_j(\mu) - b_j| \le 1$ for every $j \in J$ gives
+$\sum_k \lambda^*_k s_k(\mu) < 3|J|$. Since every nonconstant physical slack
+at $\mu$ is at least $\delta_1$, at most $3|J|/\delta_1$ physical slacks carry
+positive multipliers in this cancellation.
+
+At the point $y = -r$, the only physical slacks that can be negative are the
+lower positions $D_i(-r) = -D_i r$ (as $D_i r \in \{0, 1\}$ and
+$1/3 - F_j r \in \{0, 1\}$). Therefore every initial lift $r$ avoiding $J$
+must use at least one of these at most $3|J|/\delta_1$ positions. Collecting
+these positions across all at most $2^{|J|}$ binary tuples $b \in \{0, 1\}^J$,
+together with the positions in $J$ itself, yields a set $S_0$ of boundedly
+many positions meeting \emph{every} initial unit lift. Applying \cref{lem:thin}
+to $f = H + 3\sum_{d \in S_0} d$ with $J = I$ bounds $|I|$, contradicting
+$|I| \to \infty$.
+
+\paragraph{Choosing a global minimum.}
+Among all denominator-$3$ vertices $v$ of the physical box and all nonnegative
+integral sums of physical slacks tight at $v$ whose value on the physical
+lattice is congruent to $2$ modulo $3$, choose a pair $(v_*, H_*)$ minimizing
+the value $W_* = H_*(\mu)$ at $\mu$. The initial origin $y = 0$ is one
+candidate, so the minimum is attained.
+
+We claim that $W_* \to \infty$ along our sequence. Indeed, in the chart at
+$v_*$, the target condition on the physical lattice is precisely the character
+condition $H_* \equiv \gamma \pmod 3$ of \cref{lem:sites} (by
+\cref{lem:chart}(c)). By \cref{lem:sites}, $H_*$ is a sum $H_* = \sum_{i \in I} X_i$
+of linearly independent tight positions at $v_*$, whose coefficient rows in
+$Q$ are linearly independent over $\R$ yet linearly dependent modulo $3$
+(since $H_*$ is constant modulo $3$ on $\Z^n$ and its coefficients are $1$).
+Because every tight slack at $v_*$ has value at least $\delta_1$ at $\mu$, we
+have $|I| \le W_* / \delta_1$, so the absence of small modularly dependent
+row sets forces $W_* \to \infty$.
+
+Work henceforth in the chart at $v_*$, writing $H = \sum_{i \in I} X_i$ and
+$\mu(A) = \sum_{i \in A} X_i(\mu)$ for any site set $A \subseteq I$, so that
+$\mu(I) = W_*$. At $\mu$, every physical slack has denominator dividing $18C$
+(position readings are multiples of $1/(6C)$, and loose readings
+$\frac13 + F_j Y/(6C)$ have $3 F_j Y \in \Z$). Setting
+$Y_{\mathrm{new}} = 18C\, y(\mu)$ in the chart at $v_*$ therefore yields an
+integral vector with $1 \le D Y_{\mathrm{new}} \le 18C\mathbf{1}$ and
+$\|M_0 Y_{\mathrm{new}}\|_\infty \le 18C$, so \cref{lem:sites,lem:thin}
+remain valid with $B = 18C$. Moreover, at \emph{every} vertex $v'$ of the physical box on
+the face $H = 0$, the denominator of $v'$ is $3$ (more generally, at any
+vertex $v'$ with $H(v') \in \{0, 1\}$, its denominator $d$ satisfies
+$d(H(v') - 2) \equiv 0 \pmod 3$, forcing $d = 3$), all sites $X_i$ stay tight
+at $v'$, and $H = \sum_{i \in I} X_i$ remains a global minimizer with the same
+value $W_*$ and the same independent sites, each still admitting a lift.
+We call this choice $(v_*, H)$ a \emph{global minimum}.
+
+\subsection{The site projection and the four certificate types}\label{sub:projection}
+
+Because several lemmas below will be reused in \cref{sec:positive} on
+localized faces without a global minimum, we distinguish three nested
+hypothesis levels:
+\begin{enumerate}[label=\textup{(H\arabic*)}]
+\item \emph{Local hypotheses:} $D$ and $F$ satisfy the matrix hypotheses of
+  \cref{thm:mass}, $\{X_i : i \in I\}$ is a set of linearly independent
+  positions with a lift at every site, and $H = \sum_{i \in I} X_i \equiv
+  \gamma \pmod 3$. In particular, every site reads $0$ or $1$ on every ray.
+\item \emph{Slab exclusion:} in addition to~(H1), $Q_3 \cap \Z^n$ contains no
+  point of residue $2$ (in particular, no ray meets exactly two sites; some
+  results use only the weaker hypothesis that no ray meets exactly two sites).
+\item \emph{Global minimum:} in addition to~(H1) and~(H2), the chart and site
+  sum $H$ are chosen as a global minimum at $\mu$ as in \cref{sub:origin}.
+\end{enumerate}
+
+Complete the site rows $X$ to a row basis of $D$, and write any displacement
+in this basis as $(x, w)$, where $x = Xy \in \R^I$ gives the site coordinates
+and $w$ gives the remaining (\emph{free}) coordinates. Every defining
+inequality of the slab box $Q_3$---namely $0 \le Dy \le \mathbf{1}$ and
+$-\frac23\mathbf{1} \le Py \le \frac13\mathbf{1}$ for all centered rows
+$P$---takes the form
+\[
+  g x + q w \le \beta.
+\]
+Because $3P \equiv -H = -\sum_{i \in I} X_i \pmod 3$, the free-column block
+$q$ is integral (and hence TU), while in every row the entries of $g$ share a
+common fractional part in $\frac13\Z / \Z$, and $\beta \equiv 2 g_i \pmod 1$
+for every site $i \in I$: for a position lower $-d \le 0$ or upper
+$d \le 1$, both $g_i$ and $\beta$ are integral; for a centered upper
+$P \le 1/3$, $g_i \equiv 2/3 \pmod 1$ and $2g_i \equiv 1/3 = \beta$;
+and for a centered lower $-P \le 2/3$, $g_i \equiv 1/3 \pmod 1$ and
+$2g_i \equiv 2/3 = \beta$. Let
+\[
+  \Pi = \{Xy : y \in Q_3\} \subseteq [0, 1]^I
+\]
+be the projection of the slab box onto the site coordinates. Because every
+site has a lift (on which every centered row reads $-1/3$ or $2/3$, so the
+half-lift lies in $Q_3$), $\Pi$ contains $0$ and a positive segment along each
+coordinate axis $e_i$.
+
+\statementspace[6]
+\begin{lemma}[Inequalities of the site projection]\label{lem:projection}
+Assume \textup{(H1)}.
+\begin{enumerate}[label=\textup{(\alph*)}]
+\item The projection $\Pi$ is defined by the inequalities $gx \le \beta$
+  obtained from inclusion-minimal nonempty nonnegative linear combinations of
+  the defining inequalities of $Q_3$ that cancel the free columns $q$
+  (including single rows with $q = 0$). In each such minimal cancellation, the
+  multipliers normalize to $1$, every coefficient $g_i$ satisfies
+  $|g_i| \le 1$, all entries $g_i$ share a common fractional part in thirds
+  with $\beta \equiv 2 g_i \pmod 1$, and every inequality with $\beta = 0$
+  satisfies $g \le 0$.
+\item Call a minimal projected inequality $gx \le \beta$ a \emph{hit
+  inequality} if $\beta = 1/3$ (its \emph{hit set} is $\{i : g_i = 2/3\}$) and
+  a \emph{unit cover} if $\beta = 1$ (its \emph{positive set} is
+  $\{i : g_i = 1\}$). Under \textup{(H2)}, no indicator vector $\mathbf{1}_S$
+  with $|S| \equiv 2 \pmod 3$ (in particular, $|S| = 2$ or $5$) belongs to
+  $\Pi$, and every pair of distinct sites belongs either to a hit set or to
+  the positive set of a unit cover.
+\end{enumerate}
+\end{lemma}
+
+\begin{proof}
+For~(a), Farkas' lemma shows that $\Pi$ is cut out by all nonnegative
+cancellations of the free columns $q$, and every nonnegative cancellation
+decomposes into inclusion-minimal ones. Because the free-column matrix is TU,
+solving a minimal dependence on $q$ by cofactors yields $\{0, 1\}$
+multipliers (hence integer cancellations also decompose integrally into
+minimal ones). Bordering the free-column cofactor block by any site column
+shows $|g_i| \le 1$ (since every minor of $M_0$ has magnitude at most
+$1$). The fractional-part congruence persists under integer sums, and
+$\beta = 0$ forces $g \le 0$ because $\Pi$ contains a positive segment on
+every coordinate axis.
+
+For~(b), let $x \in \{0, 1\}^I$ satisfy $\sum_i x_i \equiv 2 \pmod 3$. For
+every defining inequality $gx + qw \le \beta$ of $Q_3$, the congruence
+$\beta \equiv 2 g_i \pmod 1$ implies that $\beta - gx$ is an integer. Because
+the free-column matrix is TU, any nonempty fiber over $x$ in $Q_3$ has an
+integral vertex $w$, giving an integral point of $Q_3$ of residue $2$, which
+(H2) forbids. In particular, for any pair $\{i, j\}$, the indicator
+$e_i + e_j$ violates some minimal projected inequality $gx \le \beta$. Since
+$g_i + g_j - \beta$ is a positive integer (by congruence) and $g_i, g_j \le 1$,
+we must have $g_i + g_j \ge \beta + 1$, forcing $\beta \le 1$. If $\beta = 0$
+then $g \le 0$; if $\beta = 2/3$ then $g_i \equiv 1/3 \pmod 1$ with
+$|g_i| \le 1$ gives $g_i \le 1/3$, so $g_i + g_j \le 2/3$. Thus either
+$\beta = 1/3$ (with $g_i = g_j = 2/3$, a hit set) or $\beta = 1$ (with
+$g_i = g_j = 1$, a unit cover).
+\end{proof}
+
+\paragraph{Cone fibers, universal hits, and the four certificate types.}
+For a site vector $x \in \R_{\ge 0}^I$, we distinguish its \emph{slab fiber}
+$\{y \in Q_3 : Xy = x\}$ from its \emph{cone fiber} $\{y \in K : Xy = x\}$,
+whose recession cone is $E = K \cap \ker X$. The cone fiber over $e_i$ is the
+\emph{unit fiber} at site $i$. For a linear form $f$ nonnegative on $E$, its
+minimum on the unit fiber at $i$ is called its \emph{unit minimum} at $i$.
+
+\statementspace[6]
+\begin{stepclaim}[Cone fibers over small indicator vectors]\label{clm:fibers}
+Under \textup{(H1)}, the vertices of the unit fiber at $i$ are precisely the
+lifts at $i$. If in addition no ray of $K$ meets exactly two sites, then for
+any pair or unmarked triple $S \subseteq I$, the cone fiber over
+$\mathbf{1}_S$ equals the Minkowski sum of $E$ and the convex hulls of the
+lifts at $i \in S$.
+\end{stepclaim}
+
+\begin{proof}
+Because $D$ is TU, every cone fiber over an integral site vector has integral
+vertices. Decomposing a vertex $y$ of the cone fiber over $\mathbf{1}_S$ into rays of
+$K$, no summand $r$ can lie in $E$ (writing $y = y' + r$ with $y'$ in the
+fiber, both $y - r = y'$ and $y + r$ would lie in the fiber, contradicting
+extremality), so the site supports of the summands partition $S$. When $|S| = 1$, or when $S$ is a pair or unmarked triple and
+no two-site ray exists, every summand must be a lift. Conversely, every lift
+is an extreme ray of $K$ and hence a vertex of its unit fiber. Taking convex
+hulls and adding the recession cone $E$ yields the stated fiber formula.
+\end{proof}
+
+A centered row $P$ \emph{hits} a lift $u$ if $Pu = 2/3$ and \emph{misses} $u$
+if $Pu = -1/3$ (the only two possibilities, since $3Pu \equiv -1 \pmod 3$ and
+$|Pu| \le 1$). We say that $P$ \emph{universally hits} a site $i$ if $Pu = 2/3$
+for every lift $u$ at $i$, and that $P$ is \emph{free} if $Py \ge 0$ for all
+$y \in E$. Thus a free centered row $P$ universally hits $i$ if and only if
+its unit minimum at $i$ is $2/3$.
+
+Now inspect the positive-bound inequalities appearing in a minimal projected
+cancellation $gx \le \beta$ of \cref{lem:projection}(a):
+\begin{itemize}
+\item A \emph{hit inequality} ($\beta = 1/3$) uses exactly one centered upper
+  bound $P \le 1/3$ together with position lower bounds $-d \le 0$. Because
+  the sum of lower-bound positions cancels $P$ on the free columns, $P$ is
+  nonnegative on $E$ (hence free) and universally hits every site in the hit
+  set. Conversely, assuming~(H1) and no two-site ray, if a free centered row
+  $P$ universally hits both sites of a pair (or all three sites of an unmarked
+  triple) $S$, then $S$ lies in a hit set: by \cref{clm:fibers}, $P$ has
+  minimum $\frac23 |S|$ on the cone fiber over $\mathbf{1}_S$. By LP duality,
+  expressing the minimizing form as a combination of the sites and nonnegative
+  tight positions (reducing the nonsite rows to linear independence modulo $X$
+  and completing to a row basis of $D$) writes $P = \sum_i g_i X_i + \sum c_d d$
+  with $g_i = 2/3$ on $S$, $g_i \in \{2/3, -1/3\}$ elsewhere (by inverse
+  columns), and $c_d = 1$ on the used positions (by TU). Combining with
+  $P \le 1/3$ gives an integral cancellation of right-hand side $1/3$;
+  decomposing off any zero-bound minimal cancellations (which have nonpositive
+  site coefficients by \cref{lem:projection}(a)) leaves a minimal hit
+  inequality containing $S$. By contrast, no marked
+  triple can lie in a hit set, since $P \le 1$ on its height-$3$ ray whereas
+  $gx = 2$ on the triple indicator.
+\item A \emph{unit cover} ($\beta = 1$) combines position lower bounds with
+  positive-bound inequalities whose right-hand sides sum to $1$. Since the
+  available positive right-hand sides are $1$ (position upper $d \le 1$),
+  $2/3$ (centered lower $-Q \le 2/3$), and $1/3$ (centered upper $P \le 1/3$),
+  the positive-bound part of a unit cover is one of three forms: a single
+  position $d$, a difference $P - Q$ of two centered rows, or a triple sum
+  $\Phi = P_1 + P_2 + P_3$ of three centered rows (allowing repetitions). In
+  every case, this positive-bound part is nonnegative on $E$ and has unit
+  minimum at least $1$ at every site in the positive set of the unit cover.
+\end{itemize}
+
+We call any of these four forms---a free centered row $P$ universally hitting
+both sites (\emph{single-row certificate}), or a form $d$, $P - Q$, or
+$\Phi = P_1 + P_2 + P_3$ nonnegative on $E$ with unit minimum at least $1$ at
+both sites (\emph{position}, \emph{difference}, or \emph{triple-sum
+certificate})---a \emph{certificate} for a pair of sites.
+\Cref{tab:terminology,tab:certificates} summarize this terminology.
+
+\begin{table}[!htb]
+\caption{Terminology for \cref{sec:sites,sec:linkage,sec:caps}. Here $y$ is
+the displacement in the current chart, $x = Xy$, $E = K \cap \ker X$, and
+$\Pi = \{Xy : y \in Q_3\}$.}\label{tab:terminology}
+\medskip
+\centering\small
+\renewcommand{\arraystretch}{1.14}
+\begin{tabular}{@{}>{\raggedright\arraybackslash}p{.29\linewidth}
+                   >{\raggedright\arraybackslash}p{.67\linewidth}@{}}
+\toprule
+Term & Meaning\\
+\midrule
+Physical slack & An affine unit-box row value or its complement\\
+Position $d$ & A row of $D$, satisfying $0 \le dy \le 1$ in $Q_3$\\
+Centered row $P$ & A row of $-F$, satisfying $-2/3 \le Py \le 1/3$ in $Q_3$\\
+Site $X_i$ & A position in the sum $H = \sum_{i \in I} X_i$\\
+Unit fiber at $i$ & $\{y \in K : Xy = e_i\}$, whose vertices are the lifts at $i$\\
+\midrule
+$P$ hits / misses $u$ & $Pu = 2/3$ / $Pu = -1/3$ on a lift $u$\\
+$P$ is free & $Py \ge 0$ for all $y \in E$\\
+$P$ universally hits $i$ & $Pu = 2/3$ on every lift $u$ at $i$\\
+Hit inequality / hit set & Minimal projected inequality $gx \le 1/3$ / $\{i : g_i = 2/3\}$\\
+Unit cover / positive set & Minimal projected inequality $gx \le 1$ / $\{i : g_i = 1\}$\\
+Linked sites & Two sites belonging to a common hit set\\
+Certificate for a pair & A form of one of the four types in \cref{tab:certificates}\\
+\bottomrule
+\end{tabular}
+\end{table}
+
+\begin{table}[!htb]
+\caption{The four certificate types excluding a pair of sites. Each form in
+the third column is nonnegative on $E$, and the last column lists its required
+unit minimum at both sites. Here $d$ is a position and $P, Q, P_1, P_2, P_3$
+are centered rows.}\label{tab:certificates}
+\medskip
+\centering\small
+\renewcommand{\arraystretch}{1.15}
+\begin{tabular}{@{}llll@{}}
+\toprule
+Certificate type & Projected bound $\beta$ & Positive-bound form & Unit minimum\\
+\midrule
+Single-row & $1/3$ & $P$ & $2/3$\\
+Position & $1$ & $d$ & $1$\\
+Difference & $1$ & $P - Q$ & $1$\\
+Triple-sum & $1$ & $\Phi = P_1 + P_2 + P_3$ & at least $1$\\
+\bottomrule
+\end{tabular}
+\end{table}
+
+\subsection{Anchor vertices, cover weights, and six hit sets}\label{sub:anchors}
+
+Two sites are \emph{linked} if they belong to a common hit set. A site is
+\emph{hit} if it belongs to at least one hit set, and \emph{unhit} otherwise;
+write $U_0 \subseteq I$ for the set of unhit sites. We compare unit covers by
+inclusion of their positive sets, and say a set of sites is \emph{jointly
+covered} if it is contained in the positive set of a single unit cover. When
+one or two sites are held fixed as \emph{anchors}, we call the remaining sites
+under consideration \emph{leaves}.
+
+\statementspace[6]
+\begin{lemma}[Unit covers through fixed anchors]\label{lem:anchor}
+Assume \textup{(H1)} and \textup{(H2)}. Choose as anchors either a single
+unhit site $p$, or two unlinked sites $p, j$ with $p$ hit. Then:
+\begin{enumerate}[label=\textup{(\alph*)}]
+\item the point $e_p$ (in the one-anchor case), respectively
+  $\frac23 e_p + \frac13 e_j$ (in the two-anchor case), is a vertex of $\Pi$;
+\item if $U$ is an inclusion-minimal set of leaves such that no unit cover
+  contains both the anchors and $U$, then every unit cover containing the
+  anchors and all but one member of $U$ has coefficient $-1$ at the omitted
+  member;
+\item consequently, any inclusion-maximal unit cover containing an unlinked
+  pair has all entries in $\{+1, -1\}$ (no zero entries); and
+\item in the two-anchor case, every hit set containing $p$ extends together
+  with $j$ to the positive set of a unit cover.
+\end{enumerate}
+\end{lemma}
+
+\begin{proof}
+Let $x_0$ denote $e_p$ (one anchor) or $\frac23 e_p + \frac13 e_j$ (two
+anchors). Checking every minimal projected inequality $gx \le \beta$ of
+\cref{lem:projection}(a) shows that $x_0 \in \Pi$: in the one-anchor case $p$
+is unhit, so every hit inequality has $g_p = -1/3$, and the tight nontrivial
+inequalities at $e_p$ are precisely the unit covers through $p$ (including
+$x_p \le 1$); in the two-anchor case $p$ and $j$ are unlinked, so no hit
+inequality has $g_p = g_j = 2/3$, and the tight nontrivial inequalities at
+$x_0$ are precisely the hit inequalities through $p$ (which satisfy
+$\frac23 \cdot \frac23 + \frac13(-1/3) = 1/3$) and the unit covers through
+both $p$ and $j$. Because at least one hit inequality passes through $p$ and
+at least one unit cover passes through $\{p, j\}$, these tight equations
+together with $x_i = 0$ ($i \notin \{p, j\}$) force $x = x_0$, proving that
+$x_0$ is a vertex of $\Pi$.
+
+Lift $x_0$ to a vertex $v$ of the slab polytope $Q_3$. Since $H(v) = 1$, $v$
+has physical denominator $3$ (as $d(H(v) - 2) \equiv 0 \pmod 3$). In the
+tight-basis chart at $v$ (\cref{lem:chart}), every primitive tangent ray $r$
+changes every physical slack by at most $1$ in magnitude, and changes every
+zero site by $0$ or $1$. Every projected tangent direction $w$ of $\Pi$ at
+$x_0$ lifts to the tangent cone of $Q_3$ at $v$ (for sufficiently small
+$\eps > 0$, pick a point of $Q_3$ over $x_0 + \eps w$, subtract $v$, and
+divide by $\eps$). Moreover, \emph{no} primitive tangent ray $r$ at $v$ can
+satisfy $dH(r) \equiv 1 \pmod 3$: in physical coordinates the linear part of
+$H$ is divisible by $3$, so in the tight chart at $v$ the displacement to any
+physical integer point has $dH \equiv 2 - H(v) = 1 \pmod 3$, which defines the
+exact integrality coset of index $3$; hence a primitive tangent ray with
+$dH(r) \equiv 1 \pmod 3$ would take a full step to a physical integer point in
+$Q_3$ (each coordinate changes by at most $1$ from a value in $[0, 1]$ and
+lands on an integer), contradicting~(H2).
+
+Let $u \ge 0$ denote the leaf changes, and let $a$ (and $c$ in the two-anchor
+case, taking $c = 0$ with one anchor) denote the anchor changes at $p$ (and
+$j$). On the projected tangent cone at $x_0$, the tight unit covers impose
+\[
+  a + c \le -\max_g g u,
+\]
+where $g$ ranges over the leaf coefficient vectors of unit covers through the
+anchors. In the two-anchor case, the tight hit inequalities through $p$
+(each of the form $\frac23 x_p - \frac13 x_j + \sum_{i \in S} \frac23 x_i
+- \sum_{i \notin S} \frac13 x_i \le \frac13$ on leaves) additionally impose
+\[
+  2a - c \le \sum u - 3 \max_S u(S),
+\]
+where $S$ ranges over the leaf parts of hit sets through $p$.
+
+Now let $U$ be a minimal failure of size $m = |U|$. Set $u = \mathbf{1}_U$,
+let $f = \max_g g \mathbf{1}_U$, and (with two anchors) let
+$k = \max_S |S \cap U|$. By minimality of $U$, for every $i \in U$ there is a
+unit cover containing the anchors and $U \setminus \{i\}$, which has score at
+least $m - 2$ on $\mathbf{1}_U$ (since its entry at $i$ is at least $-1$),
+while no unit cover achieves $m$; thus $m - 2 \le f \le m - 1$. Choose $a$ and
+$c$ so that the tight inequalities above hold with equality (so $a + c = -f$,
+and with two anchors $2a - c = m - 3k$), lift this projected tangent direction
+to the tangent cone at $v$, and decompose the lift into primitive tangent
+rays. Every tight equality at a maximizing cover $g$ (and maximizing hit set
+$S$) persists on every summand ray. If every summand had proper leaf support
+$U' \subsetneq U$, then by minimality of $U$ each summand would have a cover
+with leaf score $|U'|$, forcing $a + c \le -|U'|$ on every summand and hence
+$a + c \le -m$ on the sum, contradicting $f \le m - 1$. Therefore some
+primitive tangent ray $r$ has leaf changes $\mathbf{1}_U$ and achieves all the
+same equalities. On $r$, the change in $H$ is
+\[
+  dH(r) = m + a + c = m - f \in \{1, 2\}.
+\]
+Since $dH(r) \not\equiv 1 \pmod 3$, we must have $f = m - 2$. Thus every unit
+cover containing the anchors and $U \setminus \{i\}$ achieves score $m - 2$ on
+$U$, forcing its coefficient at $i$ to be $-1$. This proves~(b).
+
+For~(c), let $A$ be the positive set of a maximal unit cover containing an
+unlinked pair; choose anchors from that pair (using an unhit endpoint if one
+exists, otherwise both endpoints). For any $i \notin A$, no unit cover
+contains $A \cup \{i\}$, so an inclusion-minimal failure $U \subseteq
+(A \cup \{i\}) \setminus \{\text{anchors}\}$ must contain $i$. Applying~(b)
+to $U$ shows that our cover has coefficient $-1$ at $i$.
+
+For~(d), in the two-anchor case, solving $a + c = 2 - m$ and $2a - c = m - 3k$
+gives $a = \frac23 - k$ and $c = \frac43 - m + k$. If a minimal failure $U$
+lay entirely inside a single hit set through $p$, then $k = m$, which forces
+$c = 4/3$, contradicting $|c| \le 1$.
+\end{proof}
+
+\statementspace[6]
+\begin{stepclaim}[Large jointly covered subsets of unhit sites]\label{clm:unhit}
+Assume \textup{(H1)} and \textup{(H2)}. For any unhit site $p \in U_0$, there
+exists a subset $P \subseteq U_0 \setminus \{p\}$ of size
+$|P| \ge \frac{1}{90}\bigl\lfloor (|U_0| - 1)^{1/3} \bigr\rfloor$ such that
+$P \cup \{p\}$ lies in the positive set of a single unit cover. In particular,
+if $|U_0| \to \infty$, then there exist arbitrarily large subsets of $U_0$
+each jointly covered by a single unit cover.
+\end{stepclaim}
+
+\begin{proof}
+Fix all sites outside $U_0$ to zero. By \cref{lem:anchor}(a), $e_p$ is a
+vertex of the site projection $\Pi$, and lifting $e_p$ gives a vertex $v$ of
+the restricted slab polytope $Q_3 \cap \{X_i = 0 : i \notin U_0\}$ (hence also
+a vertex of $Q_3$). Because $H(v) = X_p(v) = 1$, $v$ has physical denominator
+$3$. As noted in \cref{sub:origin} (which uses only~(H1)), the rows of the
+physical constraint matrix $Q$ generate the dual lattice $\Z^n$, so at least
+one row of $Q$ must be loose at $v$ (otherwise $v$ would be a physical integer).
+
+Pass to the tight-basis chart at $v$ (\cref{lem:chart}) and restrict to the
+coordinate face where all sites outside $U_0$ remain zero. In the inward tight
+position coordinates, the tangent cone at $v$ on this face is the nonnegative
+cone $C = V \cap \R_{\ge 0}^N$ of a TU kernel $V$. Set $T = U_0 \setminus \{p\}$,
+let $s = X(T)$ sum the leaf changes, and set $t = -dX_p$. Because $X_p(v) = 1$,
+the complemented position $1 - X_p$ is tight at $v$, so $t$ is integral on
+$V \cap \Z^N$ and nonnegative on $C$.
+
+Define $g = 2s + t$. Then $g$ is integral on $V \cap \Z^N$, satisfies
+$g \ge 2 X(T) \ge 0$ on $C$, and satisfies $gr \ge 2 \ne 1$ on every positive
+circuit $r$ of $V$ meeting $T$. Orient a loose row $F'_1$ at $v$ to have physical value $1/3$ at $v$, and set
+$h = 3 F'_1$. By \cref{lem:chart}(b)--(c), on the full tight lattice at $v$
+the integral form $h$ vanishes modulo $3$ on the index-$3$ physical difference
+sublattice, takes value $2 \pmod 3$ on the physical integer coset, and obeys
+$|hq| \le 3$ on every signed circuit $q$. Since $H \equiv 2 \pmod 3$ on the
+physical integer lattice and $H(v) = 1$, the form $-dH$ satisfies the exact
+same congruences on the full tight lattice at $v$; hence $-dH \equiv h \pmod 3$
+there. Restricting to the coordinate face $\{X_i = 0 : i \notin U_0\}$
+preserves signed circuits and gives $-dH = t - s \equiv 2s + t = g \pmod 3$,
+so $g \equiv h \pmod 3$ on $V \cap \Z^N$ and $|hq| \le 3$ on every signed
+circuit $q$ of $V$. Moreover, as shown in the proof of \cref{lem:anchor}, no
+positive circuit $r$ of $V$ has $dH(r) \equiv 1 \pmod 3$, so
+$gr \equiv -dH(r) \equiv 0$ or $1 \pmod 3$ on every positive circuit $r$ of $V$.
+
+Apply \cref{lem:tu-select}(a) with $j = 2$ to $g \ge 2 X(T)$ on $C$. This
+yields a subset $P \subseteq T$ of size
+$|P| \ge \frac{1}{90}\bigl\lfloor (|U_0| - 1)^{1/3} \bigr\rfloor$ satisfying
+$2s + t \ge 3 X(P)$ on $C$. Restricting further by fixing all leaves outside
+$P$ to zero forces $s = X(P)$ and hence $t \ge X(P)$ on the resulting tangent
+cone at $v$.
+
+Finally, in the projected tangent cone of $\Pi$ at $e_p$, take the leaf vector
+$u = \mathbf{1}_P$ (zero outside $P$) and anchor change
+$a = -\max_g g \mathbf{1}_P$, where $g$ ranges over the leaf coefficient
+vectors of unit covers of $\Pi$ through $p$. As verified in \cref{lem:anchor},
+the only tight projected inequalities at $e_p$ are the unit covers through $p$,
+the zero-bound inequalities (which have nonpositive coefficients), and the
+nonnegativity bounds $x_i \ge 0$ ($i \ne p$), so $(a, u)$ belongs to the
+projected tangent cone of $\Pi$ at $e_p$. Any lift of $(a, u)$ to the tangent
+cone of $Q_3$ at $v$ has zero change on all sites outside $\{p\} \cup P$ and
+therefore satisfies $t \ge X(P)$, giving
+\[
+  \max_g g \mathbf{1}_P = -a = t \ge |P|.
+\]
+Since every entry of $g$ is at most $1$ (\cref{lem:projection}(a)), a
+maximizing unit cover through $p$ must take value $1$ on every site of $P$,
+so $P \cup \{p\}$ lies in its positive set.
+\end{proof}
+
+\statementspace[6]
+\begin{lemma}[Unlinked partners and cover weight bound]\label{lem:partners}
+\leavevmode
+\begin{enumerate}[label=\textup{(\alph*)}]
+\item Assume \textup{(H1)} and \textup{(H2)}. Let $p$ be a hit site, and let
+  $J$ be the set of sites other than $p$ that are not linked to $p$. If every
+  pair of sites in a subset $S \subseteq J$ is jointly covered together with
+  $p$, then $S \cup \{p\}$ is jointly covered by a single unit cover.
+\item Assume \textup{(H3)} (a global minimum with value $W_*$). If $A$ is the
+  positive set of any unit cover containing an unlinked pair, then
+  \[
+    \mu(A) \le \frac{W_* + 1}{3}.
+  \]
+\end{enumerate}
+\end{lemma}
+
+\begin{proof}
+For~(a), every singleton in $J$ is jointly covered with $p$ by
+\cref{lem:projection}(b). Suppose $S \cup \{p\}$ is not jointly covered, and
+choose an inclusion-minimal failure $U' \subseteq S$; then $|U'| \ge 3$. Pick
+$j \in U'$ as second anchor alongside $p$, and set $U = U' \setminus \{j\}$
+(so $m = |U| \ge 2$). Because no member of $U$ is linked to $p$, we have
+$k = 0$ in the proof of \cref{lem:anchor}(d), which yields a primitive tangent
+ray $r$ at the slab vertex over $\frac23 e_p + \frac13 e_j$ with leaf changes
+$\mathbf{1}_U$, $a = 2/3$, and $c = \frac43 - m$. Since $|c| \le 1$ and
+$m \ge 2$, we must have $m = 2$ and $c = -2/3$, with $dH(r) = m + a + c = 2$.
+We claim that taking a half-step $v + \frac12 r$ stays inside the slab box
+$Q_3$: every tight position changes by $0$ or $1$ (staying in $[0, 1]$), and
+because $dH(r) = 2$, the opposite displacement $-r$ has residue $1$ modulo $3$,
+so every loose reading starting at $1/3$ changes by $1/3$ or $-2/3$ along $r$
+(hence by $1/6$ or $-1/3$ along $\frac12 r$, staying in $[0, 1]$). At this
+feasible half-step, $X_p = 1$, $X_j = 0$, and the two sites of $U$ equal
+$1/2$, which violates the assumed unit cover containing $\{p\} \cup U$ (whose
+sum at this point is $1 + 1/2 + 1/2 = 2 > 1$).
+
+For~(b), choose the one- or two-anchor vertex $x_0 \in \Pi$ of
+\cref{lem:anchor}(a) on the unlinked pair contained in $A$ (using an unhit
+endpoint if present), and lift $x_0$ to a denominator-$3$ vertex $v$ of $Q_3$.
+Write the unit cover as $X(A) - X(N) \le 1$, where $N$ is the set of sites
+with coefficient $-1$ and $Z = I \setminus (A \cup N)$ is the set of sites
+with coefficient $0$. Its slack $S_{\mathrm{cov}} = 1 - X(A) + X(N)$ is a sum
+of physical slacks that vanishes at $v$. Because every site in $N \cup Z$ also
+vanishes at $v$, all terms in the identity
+\[
+  S_{\mathrm{cov}} + X(N) + 2 X(Z) = 1 + 2H - 3X(A)
+\]
+are nonnegative integral sums of physical slacks tight at $v$. On the physical
+lattice (where $H \equiv 2 \pmod 3$), this sum has residue
+$1 + 2(2) - 0 \equiv 2 \pmod 3$. Comparing its value at $\mu$ with the global
+minimum $W_* = H(\mu)$ gives $1 + 2W_* - 3\mu(A) \ge W_*$, which rearranges
+to $\mu(A) \le (W_* + 1)/3$.
+\end{proof}
+
+\statementspace[6]
+\begin{lemma}[Projection without multisite rays]\label{lem:local}
+Assume \textup{(H1)}, and let $U \subseteq I$ be a set of sites that supports
+no multisite ray of $K$. Suppose $g$ is a position, difference, or triple-sum
+certificate for two sites $i, j \in U$ that have no single-row certificate.
+Then there exists a unit cover (in the original projection $\Pi$) whose
+coefficients on $U$ are at least the respective unit minima of $g$.
+\end{lemma}
+
+\begin{proof}
+Minimize $g$ over the cone fiber $\{y \in K : Xy = \mathbf{1}_U\}$. Because
+$U$ supports no multisite ray, every vertex of this fiber is a sum of unit
+lifts (one per site of $U$), so the minimum of $g$ equals the sum of its unit
+minima on $U$. By the TU basis-duality calculation of \cref{sub:projection},
+$g$ can be expressed as a linear combination of the sites $X_k$ plus a
+nonnegative integral combination of tight positions, such that for every
+$k \in U$ the coefficient of $X_k$ equals the unit minimum of $g$ at $k$.
+Combining this identity with the positive-bound inequalities defining $g$
+(whose right-hand sides sum to $1$) yields an integral cancellation of the
+free columns of total right-hand side $1$.
+
+Decompose this integral cancellation into minimal cancellations
+(\cref{lem:projection}(a)). Any zero-bound summand has nonpositive
+coefficients on all sites. If there were two or more positive-bound summands,
+their right-hand sides would have to split as $1/3 + 2/3$ or $1/3 + 1/3 + 1/3$.
+Because the total coefficients at $i$ and $j$ are at least $1$, in a
+$1/3 + 2/3$ split (where the $2/3$-row has all entries $\le 1/3$) both $i$ and
+$j$ must have coefficient $2/3$ in the $1/3$-row, giving a hit inequality
+through $\{i, j\}$; in a $1/3 + 1/3 + 1/3$ split, each of $i$ and $j$ must
+have coefficient $2/3$ in at least two of the three $1/3$-rows, so by the
+pigeonhole principle some $1/3$-row hits both $i$ and $j$. Either case gives a
+single-row certificate for $\{i, j\}$, a contradiction. Therefore there is a
+single positive-bound summand, which is a unit cover whose coefficients on $U$
+dominate the unit minima of $g$.
+\end{proof}
+
+We close this section with a local bound on the number of hit sets needed to
+capture all sites linked to a given hit site $p$.
+
+\statementspace[6]
+\begin{stepclaim}[Six hit sets suffice for all linked partners]\label{clm:six}
+Assume only \textup{(H1)}. For any hit site $p$, at most six hit sets
+containing $p$ suffice to cover all sites linked to $p$ in their union.
+\end{stepclaim}
+
+\begin{proof}
+Let $J$ be the set of sites other than $p$ that are linked to $p$, and fix all
+sites outside $\{p\} \cup J$ to zero. By the coefficient bounds and
+congruences of \cref{lem:projection}(a), the point $\frac12 e_p$ belongs to
+$\Pi$, and the only tight projected inequalities of positive right-hand side
+are the hit inequalities through $p$ (since $\frac23 \cdot \frac12 = \frac13$,
+while every unit cover gives at most $\frac12 < 1$). Together with the zero
+equations on $J$, these show that $\frac12 e_p$ is a vertex of the restricted
+projection. Writing $a$ for the change at $p$, $u$ for the changes on $J$,
+$s = \sum_{j \in J} u_j$, and $u(S) = \sum_{j \in J \cap S} u_j$, the
+projected tangent cone at $\frac12 e_p$ is defined by
+\begin{equation}\label{eq:halftangent}
+  u \ge 0, \qquad
+  t = \frac{s - 2a}{3} \ge u(S)
+  \quad \text{for every hit set } S \text{ containing } p,
+\end{equation}
+because the slack of the hit inequality for $S$ is $\frac13(1 + H) - X(S)$.
+
+Lift $\frac12 e_p$ to a vertex $v$ of the restricted slab polytope. In
+physical coordinates (\cref{sub:origin}), the denominator of $v$ is even
+(since $X_p(v) = 1/2$) and at most $3$, hence equals $2$. As in
+\cref{lem:anchor}, the tangent cone of the slab at $v$ projects onto the
+tangent cone \eqref{eq:halftangent}. For any primitive tangent ray $r$ in the
+tight-basis chart at $v$, \cref{lem:chart}(a)--(b) gives $u \in \{0, 1\}^J$
+and $|a| \le 3/2$ (as $X_p$ is loose at $v$ with denominator $2$). Moreover,
+$t$ is integral on the tight lattice, because for any hit set $S$ through $p$,
+$t - u(S)$ is a sum of derivatives of tight physical slacks. If $s > 0$, then
+some $j \in J$ has $u_j = 1$, and choosing a hit set $S$ containing $\{p, j\}$
+gives $t \ge u(S) \ge 1$, so
+\[
+  s = 3t + 2a \le 3t + 3 \le 6t.
+\]
+The inequality $6t - s \ge 0$ holds trivially when $s = 0$ as well (since
+$t \ge u(S) \ge 0$).
+
+Because $6t - s$ is integral on the tight lattice and nonnegative on the full
+tangent cone (with sites outside $\{p\} \cup J$ fixed to zero), Farkas' lemma
+and TU basis completion represent $6t - s$ as a nonnegative integral
+combination of tight physical slacks plus an arbitrary integral combination of
+the fixed sites. The nonnegative physical-slack part cancels the original free
+columns $w$ (as $6t - s$ and the fixed sites depend only on $x$), so by
+\cref{lem:projection}(a) it decomposes integrally into minimal cancellations
+tight at $\frac12 e_p$. Each minimal cancellation with positive right-hand
+side is a hit inequality through $p$, contributing $t - u(S_\nu)$ on
+$\{p\} \cup J$, while each zero-bound cancellation contributes a nonnegative
+combination of the $u_j$. Comparing the coefficient of $a$ on both sides
+(namely $-4$ on $6t - s$, and $-2/3$ per hit inequality) forces exactly six
+hit inequalities $S_1, \dots, S_6$ (counted with multiplicity), showing that
+$\sum_{\nu=1}^6 u(S_\nu) - s$ has nonnegative coefficients on $J$. Hence every
+$j \in J$ belongs to $\bigcup_{\nu=1}^6 S_\nu$.
+\end{proof}

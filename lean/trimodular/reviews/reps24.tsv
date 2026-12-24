@@ -1,0 +1,45 @@
+File	SHA	Name	Label	Verdict	Scope
+TrimodularIP/RepresentativeCode/Forms.lean	747524E4D8B4AA00	GroupOptimization.TrimodularIP.RepresentativeCode.exteriorForm	prop:coloring-switch	HELPER	Apply transposed lifting then erase internal coefficients.
+TrimodularIP/RepresentativeCode/Forms.lean	747524E4D8B4AA00	GroupOptimization.TrimodularIP.RepresentativeCode.exterior_eval	prop:coloring-switch	HELPER	Real evaluation by the lift.
+TrimodularIP/RepresentativeCode/Forms.lean	747524E4D8B4AA00	GroupOptimization.TrimodularIP.RepresentativeCode.exterior_realizes	prop:coloring-switch	HELPER	Lift yields a descended row when one exists.
+TrimodularIP/RepresentativeCode/Forms.lean	747524E4D8B4AA00	GroupOptimization.TrimodularIP.RepresentativeCode.computed	prop:coloring-switch	HELPER	Lifted color forms.
+TrimodularIP/RepresentativeCode/Forms.lean	747524E4D8B4AA00	GroupOptimization.TrimodularIP.RepresentativeCode.computed_spec	prop:coloring-switch	HELPER	Correctness on valid colorings.
+TrimodularIP/RepresentativeCode/Forms.lean	747524E4D8B4AA00	GroupOptimization.TrimodularIP.RepresentativeCode.exteriorCode	prop:coloring-switch	HELPER	Timed exterior form.
+TrimodularIP/RepresentativeCode/Forms.lean	747524E4D8B4AA00	GroupOptimization.TrimodularIP.RepresentativeCode.computedCode	prop:coloring-switch	HELPER	Timed color form.
+TrimodularIP/RepresentativeCode/Iterate.lean	C999F14351EB80DD	GroupOptimization.TrimodularIP.RepresentativeCode.States	prop:coloring-switch	HELPER	Indexed loop state.
+TrimodularIP/RepresentativeCode/Iterate.lean	C999F14351EB80DD	GroupOptimization.TrimodularIP.RepresentativeCode.walk	prop:coloring-switch	HELPER	Bounded recursive iteration.
+TrimodularIP/RepresentativeCode/Iterate.lean	C999F14351EB80DD	GroupOptimization.TrimodularIP.RepresentativeCode.iterate	prop:coloring-switch	HELPER	Timed iteration with simultaneous storage bounds for every legal state.
+TrimodularIP/RepresentativeCode/Job.lean	47E2085EE5838FF2	GroupOptimization.TrimodularIP.RepresentativeCode.Job	prop:coloring-switch	HELPER	Input and hypotheses for one iteration of recorded corrections.
+TrimodularIP/RepresentativeCode/Job.lean	47E2085EE5838FF2	GroupOptimization.TrimodularIP.RepresentativeCode.Job.Color	prop:coloring-switch	HELPER	Color labels.
+TrimodularIP/RepresentativeCode/Job.lean	47E2085EE5838FF2	GroupOptimization.TrimodularIP.RepresentativeCode.Job.V	prop:coloring-switch	HELPER	Original space.
+TrimodularIP/RepresentativeCode/Job.lean	47E2085EE5838FF2	GroupOptimization.TrimodularIP.RepresentativeCode.Job.U	prop:coloring-switch	HELPER	Projected space.
+TrimodularIP/RepresentativeCode/Job.lean	47E2085EE5838FF2	GroupOptimization.TrimodularIP.RepresentativeCode.Job.W	prop:coloring-switch	HELPER	Restricted space.
+TrimodularIP/RepresentativeCode/Job.lean	47E2085EE5838FF2	GroupOptimization.TrimodularIP.RepresentativeCode.Job.T	prop:coloring-switch	HELPER	Projected equations.
+TrimodularIP/RepresentativeCode/Job.lean	47E2085EE5838FF2	GroupOptimization.TrimodularIP.RepresentativeCode.Job.tu	prop:coloring-switch	HELPER	Total unimodularity.
+TrimodularIP/RepresentativeCode/Job.lean	47E2085EE5838FF2	GroupOptimization.TrimodularIP.RepresentativeCode.Job.space	prop:coloring-switch	HELPER	Correct equation kernel.
+TrimodularIP/RepresentativeCode/Job.lean	47E2085EE5838FF2	GroupOptimization.TrimodularIP.RepresentativeCode.Job.ker	prop:coloring-switch	HELPER	Integral box vector belongs to kernel.
+TrimodularIP/RepresentativeCode/Job.lean	47E2085EE5838FF2	GroupOptimization.TrimodularIP.RepresentativeCode.Job.L	prop:coloring-switch	HELPER	Lift matrix.
+TrimodularIP/RepresentativeCode/Job.lean	47E2085EE5838FF2	GroupOptimization.TrimodularIP.RepresentativeCode.Job.G	prop:coloring-switch	HELPER	Color forms.
+TrimodularIP/RepresentativeCode/Job.lean	47E2085EE5838FF2	GroupOptimization.TrimodularIP.RepresentativeCode.Job.forms	prop:coloring-switch	HELPER	Forms on valid colors.
+TrimodularIP/RepresentativeCode/Job.lean	47E2085EE5838FF2	GroupOptimization.TrimodularIP.RepresentativeCode.Job.opt	prop:coloring-switch	HELPER	Selected box solution.
+TrimodularIP/RepresentativeCode/Job.lean	47E2085EE5838FF2	GroupOptimization.TrimodularIP.RepresentativeCode.Job.best	prop:coloring-switch	HELPER	Optimality.
+TrimodularIP/RepresentativeCode/Job.lean	47E2085EE5838FF2	GroupOptimization.TrimodularIP.RepresentativeCode.Job.witness	prop:coloring-switch	HELPER	Witness search.
+TrimodularIP/RepresentativeCode/Job.lean	47E2085EE5838FF2	GroupOptimization.TrimodularIP.RepresentativeCode.Job.fresh	prop:coloring-switch	HELPER	Lifted witness.
+TrimodularIP/RepresentativeCode/Job.lean	47E2085EE5838FF2	GroupOptimization.TrimodularIP.RepresentativeCode.Job.Done	prop:coloring-switch	HELPER	Stopping predicate.
+TrimodularIP/RepresentativeCode/Job.lean	47E2085EE5838FF2	GroupOptimization.TrimodularIP.RepresentativeCode.Job.witness_spec	prop:coloring-switch	HELPER	Stop with a box bound or get a cheap violated circuit.
+TrimodularIP/RepresentativeCode/Job.lean	47E2085EE5838FF2	GroupOptimization.TrimodularIP.RepresentativeCode.Job.done	prop:coloring-switch	HELPER	Zero witness certifies bound.
+TrimodularIP/RepresentativeCode/Job.lean	47E2085EE5838FF2	GroupOptimization.TrimodularIP.RepresentativeCode.Job.fresh_spec	prop:coloring-switch	HELPER	Lifted record is bounded and projects to the witness.
+TrimodularIP/RepresentativeCode/Job.lean	47E2085EE5838FF2	GroupOptimization.TrimodularIP.RepresentativeCode.Job.fresh_error	prop:coloring-switch	HELPER	Nonzero witness gives a fresh error.
+TrimodularIP/RepresentativeCode/Trial.lean	36EE2184D2E17188	GroupOptimization.TrimodularIP.RepresentativeCode.plusNull	prop:coloring-switch	HELPER	Positive shift in kernel.
+TrimodularIP/RepresentativeCode/Trial.lean	36EE2184D2E17188	GroupOptimization.TrimodularIP.RepresentativeCode.minusNull	prop:coloring-switch	HELPER	Negative shift in kernel.
+TrimodularIP/RepresentativeCode/Trial.lean	36EE2184D2E17188	GroupOptimization.TrimodularIP.RepresentativeCode.trials	prop:coloring-switch	HELPER	Stack both lists of conformal terms.
+TrimodularIP/RepresentativeCode/Trial.lean	36EE2184D2E17188	GroupOptimization.TrimodularIP.RepresentativeCode.trial_spec	prop:coloring-switch	HELPER	Every term a nonnegative circuit or padding.
+TrimodularIP/RepresentativeCode/Trial.lean	36EE2184D2E17188	GroupOptimization.TrimodularIP.RepresentativeCode.findTrial	prop:coloring-switch	HELPER	Search for an offending recorded term.
+TrimodularIP/RepresentativeCode/Trial.lean	36EE2184D2E17188	GroupOptimization.TrimodularIP.RepresentativeCode.Bound	prop:coloring-switch	HELPER	Real box stopping bound.
+TrimodularIP/RepresentativeCode/Trial.lean	36EE2184D2E17188	GroupOptimization.TrimodularIP.RepresentativeCode.findTrial_spec	prop:coloring-switch	HELPER	Violation or bound alternative.
+TrimodularIP/RepresentativeCode/TrialCode.lean	80A085D0D91BCB05	GroupOptimization.TrimodularIP.RepresentativeCode.charge	prop:coloring-switch	HELPER	Rational price row.
+TrimodularIP/RepresentativeCode/TrialCode.lean	80A085D0D91BCB05	GroupOptimization.TrimodularIP.RepresentativeCode.trialCode	prop:coloring-switch	HELPER	Timed term list.
+TrimodularIP/RepresentativeCode/TrialCode.lean	80A085D0D91BCB05	GroupOptimization.TrimodularIP.RepresentativeCode.offendCode	prop:coloring-switch	HELPER	Timed support price and reading test.
+TrimodularIP/RepresentativeCode/TrialCode.lean	80A085D0D91BCB05	GroupOptimization.TrimodularIP.RepresentativeCode.findCode	prop:coloring-switch	HELPER	Timed selection of offending row or zero.
+TrimodularIP/Positive/Divergence.lean	3E85AF4C5E03F874	GroupOptimization.TrimodularIP.Positive.tangent_diverges	lem:tangent	MATCH	Diverging surviving weight and nonnegativity on old-position deletion in the abstract lattice setting.
+TrimodularIP/Positive/Divergence.lean	3E85AF4C5E03F874	GroupOptimization.TrimodularIP.Positive.tangent_dominates	lem:tangent	HELPER	Application yielding domination by an integral difference.

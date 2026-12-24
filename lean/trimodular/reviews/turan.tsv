@@ -1,0 +1,2 @@
+File	SHA	Name	Label	Verdict	Scope
+TrimodularIP/Rounding/Turan.lean	FCD8DB22A2C6F8D5	GroupOptimization.TrimodularIP.LocalCounting.turan_average	lem:count	HELPER	For any upper bound A on all independent set sizes, applies the Turán edge bound to the complement and sums the degree identities to obtain m ≤ (t + 1)A with t the actual mean open degree. Taking A maximal gives the manuscript inequality. Handles m = 0 before cancelling m.

@@ -1,0 +1,61 @@
+\documentclass[11pt]{article}
+\usepackage[backend=biber,bibencoding=utf8,texencoding=ascii,style=alphabetic,sorting=nyt,maxbibnames=99,
+  maxalphanames=4,minalphanames=3,doi=false,url=false,eprint=false,isbn=false]{biblatex}
+\DeclareLabelalphaTemplate{%
+  \labelelement{%
+    \field[final]{shorthand}
+    \field[strwidth=3,strside=left,ifnames=1]{labelname}
+    \field[strwidth=1,strside=left]{labelname}}
+  \labelelement{\field{year}}}
+\renewcommand*{\bibfont}{\small\raggedright}
+\addbibresource{references.bib}
+\input{shared/preamble}
+\usepackage{flafter}
+\renewcommand{\shorttitle}{Trimodular integer programming}
+\hypersetup{pdftitle={A Strongly Polynomial Algorithm for Trimodular Integer
+Programming}}
+\title{A Strongly Polynomial Algorithm for\\Trimodular Integer Programming}
+\author{%
+  \begin{tabular}[t]{c}Jonathan Bodine\\ \normalsize\texttt{jonathan.m.bodine@berkeley.edu}\end{tabular}
+  \qquad
+  \begin{tabular}[t]{c}Phillip Kerger\\ \normalsize\texttt{kerger@berkeley.edu}\end{tabular}
+  \\[0.8em]
+  \normalsize Department of Industrial Engineering and Operations Research\\
+  \normalsize University of California, Berkeley}
+\hypersetup{pdfauthor={ Jonathan Bodine, Phillip Kerger}}
+\begin{document}
+\maketitle
+\vspace{-.75em}
+\begin{abstract}
+It has long been conjectured that integer linear programs \(\max\{c^\top x : Ax \le b,\ x \in \mathbb Z^n\}\) can be solved in polynomial time whenever \(A\) and \(b\) are integral, \(c\) is rational, and all rank-order subdeterminants of \(A\) are bounded in absolute value by a fixed integer \(\Delta\). In the unimodular case (\(\Delta = 1\)), every vertex of the linear programming relaxation is integral. In 2017, Artmann, Weismantel, and Zenklusen gave a strongly polynomial algorithm for the bimodular case (\(\Delta = 2\)). In this paper, we give a deterministic strongly polynomial algorithm for the trimodular case (\(\Delta = 3\)).
+\titlekeywords{integer programming, $\Delta$-modular matrices,
+bounded subdeterminants, total unimodularity, strongly polynomial
+algorithms}{90C10 (primary); 90C27, 68Q25 (secondary)}
+\end{abstract}
+
+\articlecontents
+\clearpage
+\input{sections/introduction}
+\input{sections/reduction}
+\input{sections/algorithm}
+\input{sections/representatives}
+\input{sections/sites}
+\input{sections/linkage}
+\input{sections/caps}
+\input{sections/rounding}
+\input{sections/negative}
+\input{sections/positive}
+\input{sections/appendix}
+
+\section*{Use of AI}
+The results and proofs in this paper were derived together with the help of AI agents, which also drafted
+the manuscript. The authors directed the work and take full responsibility for its content. All
+numbered results are formally verified in Lean 4; see \url{https://github.com/JonathanBodine/group-optimization}.
+
+\emph{Remark:} After initially posting these results on Hexagon (in their currently heavily AI assisted form) to be available to the community, the authors are planning to spend significant time improving exposition, and looking for ways to simplify the mathematics and algorithms for future updates to the manuscript. With the current rapid pace of advances in complexity and algorithms, the authors felt compelled to release this earlier version on Hexagon.
+
+\begingroup
+\small\raggedright
+\printbibliography
+\endgroup
+\end{document}

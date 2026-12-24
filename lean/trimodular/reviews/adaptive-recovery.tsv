@@ -1,0 +1,80 @@
+File	SHA	Name	Label	Verdict	Scope
+TrimodularIP/TestsReduction.lean	7EB972FBBDF5836B	GroupOptimization.TrimodularIP.trimodular_of_tests	thm:main	PARTIAL	Arbitrary-rank solver from one threshold machine on all padded trials.
+TrimodularIP/RecoveryCode/Access.lean	6D303C9F2EE9CB9A	GroupOptimization.TrimodularIP.UnitBox.Recovery.Tester	thm:decision	HELPER	One Boolean test on all sizes and integer thresholds.
+TrimodularIP/RecoveryCode/Access.lean	6D303C9F2EE9CB9A	GroupOptimization.TrimodularIP.UnitBox.Recovery.Access	thm:decision	HELPER	The same physical procedure across every legal trial and row fixation with cost measured on padded input.
+TrimodularIP/RecoveryCode/Access.lean	6D303C9F2EE9CB9A	GroupOptimization.TrimodularIP.UnitBox.Recovery.getAccess	thm:decision	HELPER	Select replies of that program on the legal domain. Extension outside has no code obligation.
+TrimodularIP/RecoveryCode/Access.lean	6D303C9F2EE9CB9A	GroupOptimization.TrimodularIP.UnitBox.Recovery.invoke	thm:decision	HELPER	Supply the actual input token without a ceiling.
+TrimodularIP/RecoveryCode/Decision.lean	CD50D31A88BD00D1	GroupOptimization.TrimodularIP.UnitBox.binarySolver_of_paddedTests	thm:decision	PARTIAL	Theorem 3.6 conditional only on the uniform padded trial program. Compression and the mass bound are discharged.
+TrimodularIP/RecoveryCode/Doubling.lean	F5EA6A39E79B1DC2	GroupOptimization.TrimodularIP.UnitBox.Recovery.Driver.state	thm:decision	HELPER	Record the packed phase after i steps.
+TrimodularIP/RecoveryCode/Doubling.lean	F5EA6A39E79B1DC2	GroupOptimization.TrimodularIP.UnitBox.Recovery.Driver.counter	thm:decision	HELPER	Read m from the input and generate m+1.
+TrimodularIP/RecoveryCode/Doubling.lean	F5EA6A39E79B1DC2	GroupOptimization.TrimodularIP.UnitBox.Recovery.Driver.start	thm:decision	HELPER	Initialize trial two and its exact quota from m.
+TrimodularIP/RecoveryCode/Doubling.lean	F5EA6A39E79B1DC2	GroupOptimization.TrimodularIP.UnitBox.Recovery.Driver.body	thm:decision	HELPER	Use the same transition at each counted round.
+TrimodularIP/RecoveryCode/Doubling.lean	F5EA6A39E79B1DC2	GroupOptimization.TrimodularIP.UnitBox.Recovery.Driver.run	thm:decision	HELPER	Use the mass theorem for storage and final correctness with no R in the counter or body.
+TrimodularIP/RecoveryCode/Doubling.lean	F5EA6A39E79B1DC2	GroupOptimization.TrimodularIP.UnitBox.Recovery.doubled	thm:decision	HELPER	Supply the driver with the original box encoding and computed search window.
+TrimodularIP/RecoveryCode/FixCode.lean	758D54F59CF98A23	GroupOptimization.TrimodularIP.UnitBox.Recovery.fixCode	thm:decision	HELPER	Update a masked constraint with the chosen sign.
+TrimodularIP/RecoveryCode/FixCode.lean	758D54F59CF98A23	GroupOptimization.TrimodularIP.UnitBox.Recovery.fixNextCode	thm:decision	HELPER	Test tentative zero only for rows still free.
+TrimodularIP/RecoveryCode/HalvingLoop.lean	AC5A0C5CF425C2F4	GroupOptimization.TrimodularIP.UnitBox.Recovery.searchCode	thm:decision	HELPER	Compute the final lower endpoint by counted iteration using the same trial token.
+TrimodularIP/RecoveryCode/History.lean	69D846B7C6F8C239	GroupOptimization.TrimodularIP.UnitBox.Recovery.Driver.trace_spec	thm:decision	HELPER	Every halted state contains a correct result and every active state satisfies both bounds.
+TrimodularIP/RecoveryCode/History.lean	69D846B7C6F8C239	GroupOptimization.TrimodularIP.UnitBox.Recovery.Driver.live_bound	thm:decision	HELPER	At active index i the trial is exactly 2^(i+1), below 2R with i+1 at most the ceiling logarithm.
+TrimodularIP/RecoveryCode/History.lean	69D846B7C6F8C239	GroupOptimization.TrimodularIP.UnitBox.Recovery.Driver.rounds	thm:decision	HELPER	The padded iteration count depends on rows alone.
+TrimodularIP/RecoveryCode/History.lean	69D846B7C6F8C239	GroupOptimization.TrimodularIP.UnitBox.Recovery.Driver.terminal	thm:decision	HELPER	The active-index bound forces a correct halted reply after m+1 rounds including m zero.
+TrimodularIP/RecoveryCode/History.lean	69D846B7C6F8C239	GroupOptimization.TrimodularIP.UnitBox.Recovery.Driver.allowance	thm:decision	HELPER	Storage envelope for active phases under an arbitrary true bound.
+TrimodularIP/RecoveryCode/History.lean	69D846B7C6F8C239	GroupOptimization.TrimodularIP.UnitBox.Recovery.Driver.live_size	thm:decision	HELPER	Bound both token fields by monotonicity in trial size.
+TrimodularIP/RecoveryCode/History.lean	69D846B7C6F8C239	GroupOptimization.TrimodularIP.UnitBox.Recovery.Driver.store	thm:decision	HELPER	Charge reachable live states via the absolute bound and halted states via the last transition size.
+TrimodularIP/RecoveryCode/Midpoint.lean	3F9BD4433B814707	GroupOptimization.TrimodularIP.UnitBox.Recovery.abs_width	thm:decision	HELPER	Register width comparison by absolute value.
+TrimodularIP/RecoveryCode/Midpoint.lean	3F9BD4433B814707	GroupOptimization.TrimodularIP.UnitBox.Recovery.pair_width	thm:decision	HELPER	Intermediate bracket entries have bounded width.
+TrimodularIP/RecoveryCode/Midpoint.lean	3F9BD4433B814707	GroupOptimization.TrimodularIP.UnitBox.Recovery.pack	thm:decision	HELPER	Encode the two signed integer endpoints.
+TrimodularIP/RecoveryCode/Midpoint.lean	3F9BD4433B814707	GroupOptimization.TrimodularIP.UnitBox.Recovery.interval_size	thm:decision	HELPER	Nested intervals never enlarge storage.
+TrimodularIP/RecoveryCode/Midpoint.lean	3F9BD4433B814707	GroupOptimization.TrimodularIP.UnitBox.Recovery.midCode	thm:decision	HELPER	Compute the Euclidean quotient by two even for negative endpoints.
+TrimodularIP/RecoveryCode/Midpoint.lean	3F9BD4433B814707	GroupOptimization.TrimodularIP.UnitBox.Recovery.advanceCode	thm:decision	HELPER	Skip the test on a finished interval and otherwise query its midpoint.
+TrimodularIP/RecoveryCode/Positive.lean	4C2CE46BE7C2D8D1	GroupOptimization.TrimodularIP.UnitBox.Recovery.original_reply	thm:decision	HELPER	Transfer success and infeasibility to the original objective.
+TrimodularIP/RecoveryCode/Positive.lean	4C2CE46BE7C2D8D1	GroupOptimization.TrimodularIP.UnitBox.Recovery.positiveCodeFromBox	thm:decision	HELPER	From positive column rank compute compression and bounds before calling the adaptive solver.
+TrimodularIP/RecoveryCode/Prefix.lean	623A62704A789118	GroupOptimization.TrimodularIP.UnitBox.Recovery.stage	thm:decision	HELPER	Process the rows in order at one fixed trial.
+TrimodularIP/RecoveryCode/Prefix.lean	623A62704A789118	GroupOptimization.TrimodularIP.UnitBox.Recovery.stage_step	thm:decision	HELPER	Advance one in-range index.
+TrimodularIP/RecoveryCode/Prefix.lean	623A62704A789118	GroupOptimization.TrimodularIP.UnitBox.Recovery.stage_correct	thm:decision	HELPER	All previous indices fixed with validity and exactness at either bound.
+TrimodularIP/RecoveryCode/Prefix.lean	623A62704A789118	GroupOptimization.TrimodularIP.UnitBox.Recovery.Signed	thm:decision	HELPER	Rows either unchanged or complemented including the offset.
+TrimodularIP/RecoveryCode/Prefix.lean	623A62704A789118	GroupOptimization.TrimodularIP.UnitBox.Recovery.signed_fix	thm:decision	HELPER	A new fixation preserves the two allowed row forms.
+TrimodularIP/RecoveryCode/Prefix.lean	623A62704A789118	GroupOptimization.TrimodularIP.UnitBox.Recovery.signed_stage	thm:decision	HELPER	All intermediate boxes have the same signed-row structure.
+TrimodularIP/RecoveryCode/Solver.lean	B3A50B249AEBFEDC	GroupOptimization.TrimodularIP.UnitBox.Recovery.Request	thm:decision	HELPER	All sizes and integral objectives subject only to rank and minor promises.
+TrimodularIP/RecoveryCode/Solver.lean	B3A50B249AEBFEDC	GroupOptimization.TrimodularIP.UnitBox.Recovery.Request.source	thm:decision	HELPER	Encode original arrays and mask.
+TrimodularIP/RecoveryCode/Solver.lean	B3A50B249AEBFEDC	GroupOptimization.TrimodularIP.UnitBox.Recovery.Request.budget	thm:decision	HELPER	Time size includes the largest input width.
+TrimodularIP/RecoveryCode/Solver.lean	B3A50B249AEBFEDC	GroupOptimization.TrimodularIP.UnitBox.Recovery.Request.correct	thm:decision	HELPER	Reply requires infeasibility or optimality for the supplied objective.
+TrimodularIP/RecoveryCode/Solver.lean	B3A50B249AEBFEDC	GroupOptimization.TrimodularIP.UnitBox.Recovery.Request.valid	thm:decision	HELPER	Translate rational rank and rank-minor hypotheses.
+TrimodularIP/RecoveryCode/Solver.lean	B3A50B249AEBFEDC	GroupOptimization.TrimodularIP.UnitBox.Recovery.Request.sourceWords	thm:decision	HELPER	Dense input word count polynomial in the chosen size.
+TrimodularIP/RecoveryCode/Solver.lean	B3A50B249AEBFEDC	GroupOptimization.TrimodularIP.UnitBox.Recovery.Request.fullRun	thm:decision	HELPER	Branch on zero columns before compression and adaptive search.
+TrimodularIP/RecoveryCode/Solver.lean	B3A50B249AEBFEDC	GroupOptimization.TrimodularIP.UnitBox.Recovery.solver	thm:decision	HELPER	One solver and exponents for all requests given the compression, test and structural theorems.
+TrimodularIP/RecoveryCode/StageLoop.lean	07C70A20DE6EB785	GroupOptimization.TrimodularIP.UnitBox.Recovery.stageCode	thm:decision	HELPER	Counted fixing over m rows with the same token and threshold and bounded intermediate encodings.
+TrimodularIP/RecoveryCode/Transition.lean	8E5868AE56B86DCC	GroupOptimization.TrimodularIP.UnitBox.Recovery.Search	thm:decision	HELPER	Admissible search instance with a proved objective bracket.
+TrimodularIP/RecoveryCode/Transition.lean	8E5868AE56B86DCC	GroupOptimization.TrimodularIP.UnitBox.Recovery.Search.input	thm:decision	HELPER	Input includes the computed objective window and loop count.
+TrimodularIP/RecoveryCode/Transition.lean	8E5868AE56B86DCC	GroupOptimization.TrimodularIP.UnitBox.Recovery.Param	thm:decision	HELPER	All trial integers from two upwards.
+TrimodularIP/RecoveryCode/Transition.lean	8E5868AE56B86DCC	GroupOptimization.TrimodularIP.UnitBox.Recovery.ticket	thm:decision	HELPER	Combine search data with the exact current token.
+TrimodularIP/RecoveryCode/Transition.lean	8E5868AE56B86DCC	GroupOptimization.TrimodularIP.UnitBox.Recovery.Driver	thm:decision	HELPER	One timed routine gives both stop bit and payload with the trial contract.
+TrimodularIP/RecoveryCode/Transition.lean	8E5868AE56B86DCC	GroupOptimization.TrimodularIP.UnitBox.Recovery.driver	thm:decision	HELPER	Select a driver from padded tests alone before introducing the mass theorem.
+TrimodularIP/RecoveryCode/Transition.lean	8E5868AE56B86DCC	GroupOptimization.TrimodularIP.UnitBox.Recovery.Phase	thm:decision	HELPER	Track trial and optional stopped output.
+TrimodularIP/RecoveryCode/Transition.lean	8E5868AE56B86DCC	GroupOptimization.TrimodularIP.UnitBox.Recovery.Phase.pack	thm:decision	HELPER	Live states encode the current token while stopped states encode only their answer.
+TrimodularIP/RecoveryCode/Transition.lean	8E5868AE56B86DCC	GroupOptimization.TrimodularIP.UnitBox.Recovery.initial	thm:decision	HELPER	Start at trial two.
+TrimodularIP/RecoveryCode/Transition.lean	8E5868AE56B86DCC	GroupOptimization.TrimodularIP.UnitBox.Recovery.Driver.active	thm:decision	HELPER	Keep a checked reply or double the current trial.
+TrimodularIP/RecoveryCode/Transition.lean	8E5868AE56B86DCC	GroupOptimization.TrimodularIP.UnitBox.Recovery.Driver.step	thm:decision	HELPER	Stopped states are absorbing.
+TrimodularIP/RecoveryCode/Transition.lean	8E5868AE56B86DCC	GroupOptimization.TrimodularIP.UnitBox.Recovery.Driver.history	thm:decision	HELPER	History is a deterministic iteration without a true-bound parameter.
+TrimodularIP/RecoveryCode/Transition.lean	8E5868AE56B86DCC	GroupOptimization.TrimodularIP.UnitBox.Recovery.Driver.activeCode	thm:decision	HELPER	Sequence the combined trial result before branching and square the quota only on failure.
+TrimodularIP/RecoveryCode/Transition.lean	8E5868AE56B86DCC	GroupOptimization.TrimodularIP.UnitBox.Recovery.Driver.args	thm:decision	HELPER	Pair the original search with the current state.
+TrimodularIP/RecoveryCode/Transition.lean	8E5868AE56B86DCC	GroupOptimization.TrimodularIP.UnitBox.Recovery.Driver.transition	thm:decision	HELPER	Single transition across all legal trials bypasses the search in halted states.
+TrimodularIP/RecoveryCode/Trial.lean	91C595B342D31A79	GroupOptimization.TrimodularIP.UnitBox.Recovery.Outcome	thm:decision	HELPER	Unconditional soundness at a stop and compulsory stopping under either sufficient bound.
+TrimodularIP/RecoveryCode/Trial.lean	91C595B342D31A79	GroupOptimization.TrimodularIP.UnitBox.Recovery.rejected	thm:decision	HELPER	A negative reply at the lower endpoint excludes every integer point.
+TrimodularIP/RecoveryCode/Trial.lean	91C595B342D31A79	GroupOptimization.TrimodularIP.UnitBox.Recovery.checked	thm:decision	HELPER	Verify the fully fixed candidate and prove success at either bound.
+TrimodularIP/RecoveryCode/Trial.lean	91C595B342D31A79	GroupOptimization.TrimodularIP.UnitBox.Recovery.threshold	thm:decision	HELPER	Use the final lower endpoint after the prescribed count.
+TrimodularIP/RecoveryCode/Trial.lean	91C595B342D31A79	GroupOptimization.TrimodularIP.UnitBox.Recovery.after_search	thm:decision	HELPER	Threshold received yes and upper bounds every feasible integer value even at a small trial.
+TrimodularIP/RecoveryCode/TrialCode.lean	8EF99FA91C235083	GroupOptimization.TrimodularIP.UnitBox.Recovery.Attempt	thm:decision	HELPER	One response encodes both the stopping bit and a conditionally valid result.
+TrimodularIP/RecoveryCode/TrialCode.lean	8EF99FA91C235083	GroupOptimization.TrimodularIP.UnitBox.Recovery.positiveCode	thm:decision	HELPER	Share the threshold across fixations and reuse the checked candidate for output.
+TrimodularIP/RecoveryCode/TrialCode.lean	8EF99FA91C235083	GroupOptimization.TrimodularIP.UnitBox.Recovery.trialCode	thm:decision	HELPER	Return infeasible on an initial negative response or perform the checked recovery attempt.
+TrimodularIP/FallbackCode/Applied.lean	7B3C580D13D0528F	GroupOptimization.TrimodularIP.FallbackCode.timedPriced	lem:denom3-test	HELPER	Supply the variable-budget nearby routine and timed representative without extra hypotheses.
+TrimodularIP/FallbackCode/Applied.lean	7B3C580D13D0528F	GroupOptimization.TrimodularIP.FallbackCode.timedFallback	lem:denom3-test	HELPER	Instantiate the expensive price branch for all trial values.
+TrimodularIP/FallbackCode/Fallback.lean	B7F146F5DDF9B009	GroupOptimization.TrimodularIP.FallbackCode.fallback	lem:denom3-test	HELPER	Use the actual trial T to supply depth 2340 T and the matching quota for the doubled price.
+TrimodularIP/FallbackCode/Interface.lean	9D59AE10647822AF	GroupOptimization.TrimodularIP.FallbackCode.Priced	lem:denom3-test	HELPER	Variable depth requires computable budget and tight-coordinate coverage at unit cost.
+TrimodularIP/FallbackCode/Interface.lean	9D59AE10647822AF	GroupOptimization.TrimodularIP.FallbackCode.job	lem:denom3-test	HELPER	The padded price job carries the original box and exact current trial.
+TrimodularIP/FallbackCode/Interface.lean	9D59AE10647822AF	GroupOptimization.TrimodularIP.FallbackCode.Fallback	lem:denom3-test	HELPER	Uniformity covers all allowed expensive queries without bounding the trials in advance.
+TrimodularIP/FallbackCode/Payment.lean	8BCE8A4FECD09950	GroupOptimization.TrimodularIP.FallbackCode.payment	lem:denom3-test	HELPER	No cheap binary direction implies the doubled price covers every charged position ray.
+TrimodularIP/FallbackCode/Payment.lean	8BCE8A4FECD09950	GroupOptimization.TrimodularIP.FallbackCode.budget	lem:denom3-test	HELPER	The 1170 cost bound at doubled prices is at most 2340 times the actual trial.
+TrimodularIP/FallbackCode/Payment.lean	8BCE8A4FECD09950	GroupOptimization.TrimodularIP.FallbackCode.nonneg	lem:denom3-test	HELPER	Doubling preserves nonnegativity on tight positions.
+TrimodularIP/FallbackCode/Payment.lean	8BCE8A4FECD09950	GroupOptimization.TrimodularIP.FallbackCode.Index	lem:denom3-test	HELPER	Index only legal expensive queries for the same uniform routine.
+TrimodularIP/FallbackCode/Priced.lean	CDF63891F1BE862B	GroupOptimization.TrimodularIP.FallbackCode.priced	lem:denom3-test	HELPER	Compute a representative on padded columns then pass exact depth and quota to the variable-depth solver.

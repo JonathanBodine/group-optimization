@@ -1,0 +1,22 @@
+File	SHA	Name	Label	Verdict	Scope
+TrimodularIP/TestCode/Fractional.lean	B4325DE298968E35	GroupOptimization.TrimodularIP.UnitBox.FractionalTrials	lem:threshold-test	HELPER	Fractional LP branch contract with dual prices and nonnegative gap
+TrimodularIP/TestCode/Guards.lean	D825BDDCF1F7D9A6	GroupOptimization.TrimodularIP.UnitBox.Test.arg	lem:threshold-test	HELPER	Identity read of encoded source
+TrimodularIP/TestCode/Guards.lean	D825BDDCF1F7D9A6	GroupOptimization.TrimodularIP.UnitBox.Test.seed	lem:threshold-test	HELPER	Read required seed
+TrimodularIP/TestCode/Guards.lean	D825BDDCF1F7D9A6	GroupOptimization.TrimodularIP.UnitBox.Test.no	lem:threshold-test	HELPER	Constant rejection
+TrimodularIP/TestCode/Guards.lean	D825BDDCF1F7D9A6	GroupOptimization.TrimodularIP.UnitBox.Test.yes	lem:threshold-test	HELPER	Constant acceptance
+TrimodularIP/TestCode/Guards.lean	D825BDDCF1F7D9A6	GroupOptimization.TrimodularIP.UnitBox.Test.solveCode	lem:threshold-test	HELPER	Initial vertex LP via binary map
+TrimodularIP/TestCode/Guards.lean	D825BDDCF1F7D9A6	GroupOptimization.TrimodularIP.UnitBox.Test.priceCode	lem:threshold-test	HELPER	Read prices from dual fractions
+TrimodularIP/TestCode/Guards.lean	D825BDDCF1F7D9A6	GroupOptimization.TrimodularIP.UnitBox.Test.integralCode	lem:threshold-test	HELPER	Detect integrality via shift
+TrimodularIP/TestCode/Guards.lean	D825BDDCF1F7D9A6	GroupOptimization.TrimodularIP.UnitBox.Test.gapCode	lem:threshold-test	HELPER	Compare optimal objective against threshold
+TrimodularIP/TestCode/Initial.lean	D3271C572ADBC0A3	GroupOptimization.TrimodularIP.UnitBox.Test	lem:threshold-test	HELPER	Bounded trial instance with rank and minors
+TrimodularIP/TestCode/Initial.lean	D3271C572ADBC0A3	GroupOptimization.TrimodularIP.UnitBox.Test.data	lem:threshold-test	HELPER	Unit-box input array
+TrimodularIP/TestCode/Initial.lean	D3271C572ADBC0A3	GroupOptimization.TrimodularIP.UnitBox.Test.src	lem:threshold-test	HELPER	Threshold and parameter encoding
+TrimodularIP/TestCode/Initial.lean	D3271C572ADBC0A3	GroupOptimization.TrimodularIP.UnitBox.Test.ok	lem:threshold-test	HELPER	Answer relation for both soundness directions
+TrimodularIP/TestCode/Initial.lean	D3271C572ADBC0A3	GroupOptimization.TrimodularIP.UnitBox.Test.full	lem:threshold-test	HELPER	Real rank from rational rank
+TrimodularIP/TestCode/Initial.lean	D3271C572ADBC0A3	GroupOptimization.TrimodularIP.UnitBox.Test.small	lem:threshold-test	HELPER	Maximal minors on all row selections
+TrimodularIP/TestCode/Initial.lean	D3271C572ADBC0A3	GroupOptimization.TrimodularIP.UnitBox.Test.face	lem:threshold-test	HELPER	Empty set of extra constraints
+TrimodularIP/TestCode/Initial.lean	D3271C572ADBC0A3	GroupOptimization.TrimodularIP.UnitBox.Test.solve	lem:threshold-test	HELPER	Initial LP on box
+TrimodularIP/TestCode/Initial.lean	D3271C572ADBC0A3	GroupOptimization.TrimodularIP.UnitBox.Test.reply	lem:threshold-test	HELPER	Optimal primal dual reply
+TrimodularIP/TestCode/Initial.lean	D3271C572ADBC0A3	GroupOptimization.TrimodularIP.UnitBox.Test.solve_spec	lem:threshold-test	HELPER	Infeasibility or vertex LP certificate
+TrimodularIP/TestCode/Initial.lean	D3271C572ADBC0A3	GroupOptimization.TrimodularIP.UnitBox.Test.below	lem:threshold-test	HELPER	Reject when optimal LP value too small
+TrimodularIP/TestCode/Initial.lean	D3271C572ADBC0A3	GroupOptimization.TrimodularIP.UnitBox.Test.accept	lem:threshold-test	HELPER	Integral vertex reaching threshold suffices

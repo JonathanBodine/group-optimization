@@ -1,0 +1,2 @@
+File	SHA	Name	Label	Verdict	Scope
+TrimodularIP/BitCode/TabulateAct.lean	546D6D35461FAE9A	GroupOptimization.TrimodularIP.Program.tabulateAct	lem:bit	HELPER	One common body over all input and child index pairs tabulates relational replies. The computed count bounds each unary index word cost. Paper II Seed.Euclidean.Runs.tab charges every iteration at the original time parameter with the original width precondition pulled back along the first projection. This preserves dimension-only time at each fixed depth in 3.3(a).

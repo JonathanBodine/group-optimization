@@ -1,0 +1,58 @@
+\documentclass[11pt]{article}
+\input{shared/preamble}
+\usepackage{flafter}
+\renewcommand{\shorttitle}{Trimodular integer programming}
+\hypersetup{pdftitle={A Strongly Polynomial Algorithm for Trimodular Integer
+Programming}}
+\title{A Strongly Polynomial Algorithm for\\Trimodular Integer Programming}
+% The byline is left open for the authors.
+\begin{document}
+\maketitle
+\vspace{-.75em}
+\begin{abstract}
+It has long been conjectured that integer linear programs
+$\max\{c^\top x : Ax \le b,\ x \in \Z^n\}$ can be solved in polynomial time
+whenever $A$ and $b$ are integral, $c$ is rational, and all rank-order
+subdeterminants of $A$ are bounded in absolute value by a fixed integer
+$\Delta$. In the unimodular case ($\Delta = 1$), every vertex of the linear
+programming relaxation is integral. In 2017, Artmann, Weismantel, and
+Zenklusen gave a strongly polynomial algorithm for the bimodular case
+($\Delta = 2$). In this paper, we give a deterministic strongly polynomial
+algorithm for the trimodular case ($\Delta = 3$). The algorithm combines a
+fixed-margin separation search with two structural results for totally
+unimodular systems: a polynomial-time procedure for converting fractional
+covers of charged circuits into low-cost integral congruence representatives,
+and an absolute upper bound on the weight of charged circuits in fractional
+decompositions when no low-loss integer solution exists.
+\titlekeywords{integer programming, $\Delta$-modular matrices,
+bounded subdeterminants, total unimodularity, strongly polynomial
+algorithms}{90C10 (primary); 90C27, 68Q25 (secondary)}
+\end{abstract}
+
+\articlecontents
+\clearpage
+\input{sections/introduction}
+\input{sections/reduction}
+\input{sections/algorithm}
+\input{sections/representatives}
+\input{sections/sites}
+\input{sections/linkage}
+\input{sections/caps}
+\input{sections/rounding}
+\input{sections/negative}
+\input{sections/positive}
+\input{sections/appendix}
+
+\section*{Use of AI}
+AI agents assisted in deriving and simplifying the arguments and
+in drafting and reviewing this manuscript.
+
+\bibliographystyle{plain}
+\begingroup
+\small\raggedright
+\let\originalbibliography\thebibliography
+\renewcommand{\thebibliography}[1]{%
+  \originalbibliography{#1}\setlength{\itemsep}{1.5pt}\setlength{\parskip}{0pt}}
+\bibliography{references}
+\endgroup
+\end{document}

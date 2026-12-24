@@ -1,0 +1,57 @@
+File	SHA	Name	Label	Verdict	Scope
+TrimodularIP/SearchCode/Chart.lean	E652DC7CC5552E7D	GroupOptimization.TrimodularIP.UnitBox.Chart.active	lem:chart	HELPER	Padded signed tight matrix
+TrimodularIP/SearchCode/Chart.lean	E652DC7CC5552E7D	GroupOptimization.TrimodularIP.UnitBox.Chart.active_apply	lem:chart	HELPER	Slack-dependent signs
+TrimodularIP/SearchCode/Chart.lean	E652DC7CC5552E7D	GroupOptimization.TrimodularIP.UnitBox.Chart.rank	lem:chart	HELPER	Vertex implies full rank
+TrimodularIP/SearchCode/Chart.lean	E652DC7CC5552E7D	GroupOptimization.TrimodularIP.UnitBox.Chart.order	lem:chart	HELPER	Greedy independent order
+TrimodularIP/SearchCode/Chart.lean	E652DC7CC5552E7D	GroupOptimization.TrimodularIP.UnitBox.Chart.basis	lem:chart	HELPER	Basis matrix of chosen rows
+TrimodularIP/SearchCode/Chart.lean	E652DC7CC5552E7D	GroupOptimization.TrimodularIP.UnitBox.Chart.det	lem:chart	HELPER	Nonzero determinant
+TrimodularIP/SearchCode/Chart.lean	E652DC7CC5552E7D	GroupOptimization.TrimodularIP.UnitBox.Chart.chosen	lem:chart	HELPER	Selected rows are tight
+TrimodularIP/SearchCode/Chart.lean	E652DC7CC5552E7D	GroupOptimization.TrimodularIP.UnitBox.Chart.tightOrder	lem:chart	HELPER	Tight subtype injection
+TrimodularIP/SearchCode/Chart.lean	E652DC7CC5552E7D	GroupOptimization.TrimodularIP.UnitBox.Chart.basis_eq	lem:chart	HELPER	Selected basis agrees with chart definition
+TrimodularIP/SearchCode/Chart.lean	E652DC7CC5552E7D	GroupOptimization.TrimodularIP.UnitBox.Chart.frame	lem:chart	HELPER	Frame existence from fractional vertex and minors
+TrimodularIP/SearchCode/Chart.lean	E652DC7CC5552E7D	GroupOptimization.TrimodularIP.UnitBox.Chart.origin	lem:chart	HELPER	Rational coordinate origin
+TrimodularIP/SearchCode/Chart.lean	E652DC7CC5552E7D	GroupOptimization.TrimodularIP.UnitBox.Chart.positions	lem:chart	HELPER	Padded chart from signed rows times inverse
+TrimodularIP/SearchCode/ChartCode.lean	9481E69D47E6A830	GroupOptimization.TrimodularIP.UnitBox.Chart.slacks	lem:chart	HELPER	Rational slack array
+TrimodularIP/SearchCode/ChartCode.lean	9481E69D47E6A830	GroupOptimization.TrimodularIP.UnitBox.Chart.slacks_eq	lem:chart	HELPER	Cast consistency
+TrimodularIP/SearchCode/ChartCode.lean	9481E69D47E6A830	GroupOptimization.TrimodularIP.UnitBox.Chart.slackCode	lem:chart	HELPER	Compute vertex slacks
+TrimodularIP/SearchCode/ChartCode.lean	9481E69D47E6A830	GroupOptimization.TrimodularIP.UnitBox.Chart.slackOne	lem:chart	HELPER	Unit slack test
+TrimodularIP/SearchCode/ChartCode.lean	9481E69D47E6A830	GroupOptimization.TrimodularIP.UnitBox.Chart.activeCode	lem:chart	HELPER	Compute padded signed rows
+TrimodularIP/SearchCode/ChartCode.lean	9481E69D47E6A830	GroupOptimization.TrimodularIP.UnitBox.Chart.orderCode	lem:chart	HELPER	Compute greedy ordering
+TrimodularIP/SearchCode/ChartCode.lean	9481E69D47E6A830	GroupOptimization.TrimodularIP.UnitBox.Chart.basisCode	lem:chart	HELPER	Program selecting tight basis
+TrimodularIP/SearchCode/ChartCode.lean	9481E69D47E6A830	GroupOptimization.TrimodularIP.UnitBox.Chart.originCode	lem:chart	HELPER	Compute integral image of vertex
+TrimodularIP/SearchCode/ChartCode.lean	9481E69D47E6A830	GroupOptimization.TrimodularIP.UnitBox.Chart.primeCode	lem:chart	HELPER	Absolute determinant as rational modulus
+TrimodularIP/SearchCode/ChartCode.lean	9481E69D47E6A830	GroupOptimization.TrimodularIP.UnitBox.Chart.indexCode	lem:chart	HELPER	Convert binary choice to index
+TrimodularIP/SearchCode/ChartCode.lean	9481E69D47E6A830	GroupOptimization.TrimodularIP.UnitBox.Chart.inverseCode	lem:chart	HELPER	Compute nonsingular rational inverse
+TrimodularIP/SearchCode/ChartCode.lean	9481E69D47E6A830	GroupOptimization.TrimodularIP.UnitBox.Chart.positionsCode	lem:chart	HELPER	Compute integral padded coordinates
+TrimodularIP/SearchCode/Dual.lean	EEDCD4594055EA1A	GroupOptimization.TrimodularIP.UnitBox.FaceLP.side	lem:threshold-test	HELPER	Choose active side
+TrimodularIP/SearchCode/Dual.lean	EEDCD4594055EA1A	GroupOptimization.TrimodularIP.UnitBox.FaceLP.prices	lem:threshold-test	HELPER	Selected nonfixed dual price as fractions
+TrimodularIP/SearchCode/Dual.lean	EEDCD4594055EA1A	GroupOptimization.TrimodularIP.UnitBox.FaceLP.prices_val	lem:threshold-test	HELPER	Rational price cast
+TrimodularIP/SearchCode/Dual.lean	EEDCD4594055EA1A	GroupOptimization.TrimodularIP.UnitBox.FaceLP.off_top	lem:threshold-test	HELPER	Complementarity zero on inactive upper side
+TrimodularIP/SearchCode/Dual.lean	EEDCD4594055EA1A	GroupOptimization.TrimodularIP.UnitBox.FaceLP.off_bottom	lem:threshold-test	HELPER	Complementarity zero on inactive lower side
+TrimodularIP/SearchCode/Dual.lean	EEDCD4594055EA1A	GroupOptimization.TrimodularIP.UnitBox.FaceLP.optimal_prices	lem:threshold-test	HELPER	Extract tangent prices from face LP
+TrimodularIP/SearchCode/Dual.lean	EEDCD4594055EA1A	GroupOptimization.TrimodularIP.UnitBox.FaceLP.slackZero	lem:threshold-test	HELPER	Lower slack active test
+TrimodularIP/SearchCode/Dual.lean	EEDCD4594055EA1A	GroupOptimization.TrimodularIP.UnitBox.FaceLP.sideCode	lem:threshold-test	HELPER	Compute active side
+TrimodularIP/SearchCode/Dual.lean	EEDCD4594055EA1A	GroupOptimization.TrimodularIP.UnitBox.FaceLP.pricesCode	lem:threshold-test	HELPER	Compute rational dual prices
+TrimodularIP/SearchCode/LatticeCode.lean	5B638EB5FE40F4AA	GroupOptimization.TrimodularIP.UnitBox.Chart.integral_iff	lem:chart	HELPER	Integral iff equal to discrete shift
+TrimodularIP/SearchCode/LatticeCode.lean	5B638EB5FE40F4AA	GroupOptimization.TrimodularIP.UnitBox.Chart.fractional	lem:chart	HELPER	A fractional coordinate exists
+TrimodularIP/SearchCode/LatticeCode.lean	5B638EB5FE40F4AA	GroupOptimization.TrimodularIP.UnitBox.Chart.test_of_fractional	lem:chart	HELPER	Adjugate row witnesses chart congruence
+TrimodularIP/SearchCode/LatticeCode.lean	5B638EB5FE40F4AA	GroupOptimization.TrimodularIP.UnitBox.Chart.integralCode	lem:chart	HELPER	Equality test with supplied shift
+TrimodularIP/SearchCode/LatticeCode.lean	5B638EB5FE40F4AA	GroupOptimization.TrimodularIP.UnitBox.Chart.testCode	lem:chart	HELPER	Compute witness from a fractional coordinate
+TrimodularIP/SearchCode/LatticeCode.lean	5B638EB5FE40F4AA	GroupOptimization.TrimodularIP.UnitBox.Chart.shiftBinary	lem:chart	HELPER	Integral machine computes shift
+TrimodularIP/SearchCode/LooseCharge.lean	123A13ADE4181350	GroupOptimization.TrimodularIP.UnitBox.Chart.row	lem:chart	HELPER	Select one loose row
+TrimodularIP/SearchCode/LooseCharge.lean	123A13ADE4181350	GroupOptimization.TrimodularIP.UnitBox.Chart.ChargedBy	lem:chart	HELPER	Integral gain aligned with scaled signed loose row
+TrimodularIP/SearchCode/LooseCharge.lean	123A13ADE4181350	GroupOptimization.TrimodularIP.UnitBox.Chart.loose	lem:chart	HELPER	Obtain gain satisfying chart test and bound
+TrimodularIP/SearchCode/LooseCharge.lean	123A13ADE4181350	GroupOptimization.TrimodularIP.UnitBox.Chart.mass	lem:chart	HELPER	Mass hypotheses and target criterion at denominator three
+TrimodularIP/SearchCode/LooseCharge.lean	123A13ADE4181350	GroupOptimization.TrimodularIP.UnitBox.Chart.charge_eq	lem:chart	HELPER	Rational formula for computed gain
+TrimodularIP/SearchCode/LooseCharge.lean	123A13ADE4181350	GroupOptimization.TrimodularIP.UnitBox.Chart.looseCode	lem:chart	HELPER	Loose slack predicate
+TrimodularIP/SearchCode/LooseCharge.lean	123A13ADE4181350	GroupOptimization.TrimodularIP.UnitBox.Chart.anyLooseCode	lem:chart	HELPER	Detect any loose row
+TrimodularIP/SearchCode/LooseCharge.lean	123A13ADE4181350	GroupOptimization.TrimodularIP.UnitBox.Chart.rowCode	lem:chart	HELPER	Find selected loose row
+TrimodularIP/SearchCode/LooseCharge.lean	123A13ADE4181350	GroupOptimization.TrimodularIP.UnitBox.Chart.chargeCode	lem:chart	HELPER	Compute integral charge via rational inverse
+TrimodularIP/SearchCode/PaddedLabel.lean	93F96749FE210320	GroupOptimization.TrimodularIP.UnitBox.Chart.on_tight	lem:threshold-test	HELPER	Tight position action preserved
+TrimodularIP/SearchCode/PaddedLabel.lean	93F96749FE210320	GroupOptimization.TrimodularIP.UnitBox.Chart.off_tight	lem:threshold-test	HELPER	Zero positions away from tight rows
+TrimodularIP/SearchCode/PaddedLabel.lean	93F96749FE210320	GroupOptimization.TrimodularIP.UnitBox.Chart.cost_eq	lem:threshold-test	HELPER	Pad preserves weighted evaluation
+TrimodularIP/SearchCode/PaddedLabel.lean	93F96749FE210320	GroupOptimization.TrimodularIP.UnitBox.Chart.label	lem:threshold-test	HELPER	Padded vertex label data
+TrimodularIP/SearchCode/PaddedLabel.lean	93F96749FE210320	GroupOptimization.TrimodularIP.UnitBox.Chart.weight_eq	lem:threshold-test	HELPER	Weight identity
+TrimodularIP/SearchCode/PaddedLabel.lean	93F96749FE210320	GroupOptimization.TrimodularIP.UnitBox.Chart.feasible_iff	lem:threshold-test	HELPER	Preserve feasibility
+TrimodularIP/SearchCode/PaddedLabel.lean	93F96749FE210320	GroupOptimization.TrimodularIP.UnitBox.Chart.label_answer	lem:threshold-test	HELPER	Solver answer restricts to tight chart
+TrimodularIP/SearchCode/PaddedLabel.lean	93F96749FE210320	GroupOptimization.TrimodularIP.UnitBox.Chart.optimize	lem:threshold-test	HELPER	Binary optimization of padded chart label

@@ -1,0 +1,2 @@
+File	SHA	Name	Label	Verdict	Scope
+TrimodularIP/Sites/Local.lean	44E7D7E611D4E1C0	GroupOptimization.TrimodularIP.Sites.Projection.local_cover	lem:local	MATCH	Under H1, NoMulti on U ⊆ I and absence of a free centered row universally hitting the pair, UnitForm, Free and both Lower tests unpack the certificate in sites.tex 681–685, including repeated triple terms. Local.lean 96–101 gives one minimal cancellation on all I with β = 1 dominating the unit minima at every site of U. UnitMinimum.lean 66 guarantees attainment. No H2 or global minimum is assumed.

@@ -1,0 +1,507 @@
+\section{Positive gains and completion of the proof}\label{sec:positive}
+
+By \cref{lem:onesign}, to complete the proof of \cref{thm:mass} it remains to
+bound the weight of any packing $Y$ below $z$ consisting of rays of gain $1$
+under $h = 3F_1$ when $h \ge 0$ on the support face of $Y$.
+
+\statementspace[6]
+\begin{theorem}[Positive gains]\label{thm:positive}
+Under the hypotheses of \cref{thm:mass}, let $Y$ be a packing below $z$ such
+that every ray $r$ in $Y$ satisfies $hr = 1$ (where $h = 3F_1$), and suppose
+that $h \ge 0$ on the support face of $Y$. Then the weight of $Y$ is bounded
+by an absolute constant.
+\end{theorem}
+
+The main challenge is that changing the origin to a new vertex $v$ can
+introduce tight inequalities that were slack at the old origin, while $h$ need
+only be nonnegative on the support face of $Y$ (not on all of $K$). We
+overcome this by working on localized \emph{patches} of bounded total loss,
+rounding dual price inequalities at new vertices (\cref{lem:tangent}), ruling
+out inexpensive vertices of height $1$ via the dyadic batching of
+\cref{lem:dyadic} (\cref{lem:heightone}), and using probabilistic sampling on
+one, two, and three sites to construct a patch that violates the local finite
+obstruction of \cref{lem:finite}.
+
+\subsection{Setup, patches, and rounding prices at a new vertex}\label{sub:pos-setup}
+
+Suppose for contradiction that \cref{thm:positive} fails, and fix a sequence
+of gain-$1$ packings $Y$ below $z$ of total weight $N \to \infty$, with
+$h = 3F_1 \ge 0$ on the support face of $Y$. Because $L$ is nonnegative on
+$K$, write $L = \ell D$ with $\ell \ge 0$. Since $LY \le Lz \le 2$, the total
+weight of rays in $Y$ with $Lr > N^{-1/2}$ is at most $2\sqrt{N}$; discard all
+such rays, leaving a packing (still denoted $Y$) of weight at least $N - 2\sqrt{N} \to
+\infty$ in which every listed ray $r$ satisfies $Lr \le N^{-1/2}$.
+
+Restrict to the support face of this retained packing $Y$ (we call this
+position face \emph{our face}). Because $h \ge 0$ on our face and $h$ is
+integral, duality and total unimodularity represent $h = \sum_i \alpha_i X_i$
+as a nonnegative integral combination of linearly independent positions on our
+face. Every used position $X_i$ appears on some listed ray $r$ (which has
+$hr = 1$), forcing $\alpha_i = 1$; thus
+\[
+  h = H = \sum_{i \in I} X_i
+\]
+is a sum of linearly independent sites $X_i$, each admitting a listed unit
+lift (fix one chosen listed unit lift $u_i$ per site $i \in I$, with
+$L u_i \le N^{-1/2}$). For each site $i \in I$, set $\mu_i = X_i Y \in (0, 1]$
+(since $X_i Y \le X_i z \le 1$), so $\sum_{i \in I} \mu_i = HY \to \infty$.
+Whenever we restrict attention to a subset of sites or delete positions, we
+retain only the listed terms supported on the surviving face and continue to
+denote their weighted sum by $Y$.
+
+View the slab box $Q_3$ as an affine unit box in physical coordinates on the
+lattice $\gamma y \equiv 2 \pmod 3$, as in \cref{sub:origin}. At the original
+origin $0$, every old position reads $0$ and every loose physical reading
+starts at $1/3$. For any fractional vertex $v$ of denominator $2$ or $3$ lying
+on our face (possibly with further old positions fixed to zero), write $D'$
+for the inward tight readings at $v$ in its tight-basis chart
+(\cref{lem:chart}). We call the old positions $D_i$ satisfying $D_i v = 0$
+the \emph{old zeros} at $v$, and define the old-zero portion of the loss by
+\[
+  L_\circ = \sum_{i:\, D_i v = 0} \ell_i D_i.
+\]
+Notice that on every tight inequality at $v$ that is \emph{not} an old zero,
+its physical slack at the old origin $0$ is at least $1/3$ (either $1$ for an
+old upper position $1 - D_i$, or $1/3$ or $2/3$ for a loose slack), so its
+inward derivative along $-v$ is at least $1/3$.
+
+Hold fixed as \emph{anchors} the sites positive at $v$, and call the remaining
+unpinned sites \emph{leaves}, writing $s$ for the sum of the leaf sites.
+\emph{Deleting old zeros} means fixing a set of old zeros to zero globally on
+our face and discarding every listed term of $Y$ that uses any deleted old
+zero; the total weight lost from $Y$ is at most the sum of their $Y$-readings,
+and because every deleted old zero vanishes at $v$, the vertex $v$ remains
+feasible. (Anchors stay available in the cone even if their chosen listed
+units are discarded.)
+
+\paragraph{Localized patches.}
+A \emph{patch} is the position face of our face supported by a specified
+finite collection of nonnegative vectors in $K$ together with the chosen
+listed unit $u_i$ for every site $i$ used by those vectors. Scale each vector
+in the collection so that every positive old-position reading on it is at
+least $1$. Then for every point $w$ of the slab box $Q_3$ lying on the patch,
+every positive old-position reading of $w$ is at most $1$ and hence is bounded
+above by the corresponding reading of the sum of the scaled witnesses; thus
+$Lw$ is bounded above by the sum of the $L$-prices of the scaled witnesses.
+Whenever that total $L$-price is strictly below $1$, \emph{no} integral point
+of residue $2$ can lie in $Q_3$ on the patch (since every such point has
+$L > 1$ by hypothesis). On any such patch containing at least one site,
+the character remains nonzero on the chosen unit at that site. Restricting
+coordinates as in \cref{lem:support} then yields a system satisfying both~(H1)
+and~(H2) of \cref{sub:projection}, so all local results of
+\cref{sec:sites,sec:linkage} that do not require global minimality apply
+directly.
+
+\statementspace[6]
+\begin{corollary}[Rounding prices at a new vertex]\label{lem:tangent}
+At a fractional vertex $v$ on our face, consider the tangent cone on our face.
+Let $\varphi$ be a linear form integral on the tight lattice at $v$ satisfying
+\[
+  \varphi + C L_\circ \ge -(1 - \eps) s
+\]
+on that tangent cone, for fixed constants $C \ge 0$ and $0 < \eps \le 1$.
+Then by deleting a set of old zeros globally, we can ensure that
+$\varphi \ge 0$ holds on the restricted tangent cone while retaining diverging
+leaf weight. In particular, if $t-s$ is integral on the tight lattice at
+$v$, we can enforce $t \ge s$ from $t + C L_\circ \ge \eps s$ by taking
+$\varphi = t - s$.
+\end{corollary}
+
+\begin{proof}
+Let $Y_{\mathrm{leaf}}$ be the weighted sum of all currently listed leaf terms
+in $Y$, of total weight $N_0 \to \infty$, viewed as a displacement vector on
+our face (all fixed positions defining our face vanish on $Y_{\mathrm{leaf}}$).
+Eliminate the fixed positions defining our face via a row basis of $D'$, and
+apply \cref{lem:delete} on the tangent cone at $v$ with $Z_{\mathrm{old}}$
+the set of old zeros at $v$, test vector $V = Y_{\mathrm{leaf}}$ (satisfying
+$D_i Y_{\mathrm{leaf}} \ge 0$ for every old zero $D_i$), and
+$\psi = (1 - \eps) s + C L_\circ$. Since $s Y_{\mathrm{leaf}} = N_0$ and
+$L_\circ Y_{\mathrm{leaf}} \le Lz \le 2$, deleting the resulting set
+$S_{\mathrm{del}}$ of old zeros enforces $\varphi \ge 0$ on the restricted
+tangent cone while retaining leaf weight at least
+$N_0 - \psi Y_{\mathrm{leaf}} \ge \eps N_0 - 2C \to \infty$.
+\end{proof}
+
+\subsection{Excluding an inexpensive vertex of height one}\label{sub:heightone}
+
+Suppose $v$ is a denominator-$3$ vertex on our face satisfying $H(v) = 1$,
+supported on one or two anchor sites (meaning all other sites vanish at $v$),
+with $Lv < 1/12$. Let $t$ denote minus the sum of the changes of the anchor
+sites at $v$. Then $t$ is integral on the tight lattice at $v$: with one
+anchor ($X_p(v) = 1$), $t = -dX_p$ is itself a tight upper position; with two
+anchors ($X_p(v) + X_j(v) = 1$), their physical values sum to $1$, so their
+sum of changes is integral on the tight lattice by \cref{lem:chart}. In either
+case $|t| \le 2$ on signed primitives. On displacements on our face,
+$h = s - t$; complementing the original first loose row $F_1$ gives a loose
+row in the new chart at $v$ with gain $-h = t - s$ (and $|t - s| \le 3$ on
+signed primitives, so $|s| \le 5$).
+
+\statementspace[6]
+\begin{lemma}[Excluding a cheap vertex of height one]\label{lem:heightone}
+Under the denominator-$3$, height-$1$ hypotheses above (with $Lv < 1/12$),
+it is impossible for $t \ge 0$ to hold throughout the tangent cone at $v$ on
+our face while the listed leaf weight diverges.
+\end{lemma}
+
+\begin{proof}
+Suppose for contradiction that $t \ge 0$ on the tangent cone $K_{\mathrm{tan}}$
+at $v$ on our face while the listed leaf weight diverges. Let $A_v \subseteq I$
+be the anchor sites (positive at $v$), and let $K_0$ be the position face of
+our face obtained by fixing all anchor sites in $A_v$ to zero. On $K_0$, the
+form $h' = 3 F_1 = H = s$ is nonnegative, every listed leaf term is a ray of
+$K_0$ with $h' r = 1$, and conversely every ray $r$ of $K_0$ with $h' r = 1$
+is an old leaf unit on our face (meeting one leaf site and zero anchors).
+
+Set $\eps_0 = 10^{-24}$ and $\eta = 10^{-20}$. By \cref{lem:dyadic} (with
+$q_0 = 1$), to bound the listed leaf weight and reach a contradiction it
+suffices to extract from every nonempty multiset $\mathcal{L}$ of $m$ old leaf
+units $r \in K_0$ with $Lr \le \eps_0$ a good batch
+$\mathcal{B} \subseteq \mathcal{L}$ of size $\Omega\bigl(\sqrt{m \log(2m)}\bigr)$
+whose old support face inside $K$ contains only rays with $Hr \in \{0, 1\}$.
+All restrictions made during the extraction below are temporary.
+
+\paragraph{Step 1: Color-class selection on the tangent face $t = 0$.}
+Work in the tight-basis chart at $v$ (\cref{lem:chart}) restricted to our
+face, writing $K_{\mathrm{tan}}$ for the tangent cone at $v$ on our face.
+Because $t \ge 0$ on $K_{\mathrm{tan}}$, the subset
+$F_0 = \{y' \in K_{\mathrm{tan}} : t y' = 0\}$ is a coordinate face of
+$K_{\mathrm{tan}}$, corresponding in inward tight position coordinates to the
+nonnegative cone $C_0 = V_0 \cap \R_{\ge 0}^{N'}$ of a TU kernel $V_0$ (retain
+all leaf sites as marked coordinates, keeping any leaf vanishing identically on
+$F_0$ as a zero coordinate). Because $F_0$ generates the integral lattice $V_0 \cap \Z^{N'}$
+(\cref{lem:tu-basics}(c)), $t = 0$ holds identically on $V_0$, so the leaf sum
+$s = s - t$ obeys $|sq| = |(t - s)q| \le 3$ on every signed circuit $q$ of
+$V_0$.
+
+Set the price $c = 2 L_\circ$ on $C_0$. We check that every $1$-mark positive
+circuit $r$ of $V_0$ satisfies $cr > 1$. Such a circuit is a primitive tangent
+ray at $v$ on our face with $tr = 0$ and $sr = 1$, so $dH(r) = sr - tr = 1$.
+Because $H(v) = 1$ and $H \equiv 2 \pmod 3$ on physical integers, $v + r$ lies
+on the physical integer lattice; since every tight physical slack changes by
+$0$ or $1$ and every loose physical slack starts at $1/3$ or $2/3$, changes by
+at most $1$, and lands on an integer, $x_{\mathrm{pt}} = v + r$ lies in $Q_3$.
+Every old position $D_i$ with $D_i v > 0$ satisfies $D_i v \ge 1/3$ (as $v$
+has denominator $3$) and $D_i x_{\mathrm{pt}} \le 1 \le 3 D_i v$, so the old
+loss of $x_{\mathrm{pt}}$ obeys
+\[
+  L x_{\mathrm{pt}}
+  = \sum_{D_i v = 0} \ell_i (D_i r) + \sum_{D_i v > 0} \ell_i (D_i x_{\mathrm{pt}})
+  \le L_\circ r + 3 Lv
+  < L_\circ r + \frac{1}{4}.
+\]
+By the hypothesis of \cref{thm:mass}, $L x_{\mathrm{pt}} > 1$, forcing
+$L_\circ r > 3/4$ and hence $cr = 2 L_\circ r > 1$.
+
+Equip each old leaf unit $r \in \mathcal{L}$ with its unique leaf site as its
+designated mark, and apply \cref{lem:color-select} on $(V_0, C_0)$ with price
+$c = 2 L_\circ$. This yields a sublist $\mathcal{A} \subseteq \mathcal{L}$ of
+size $a = |\mathcal{A}| = \Omega\bigl(\sqrt{m \log(2m)}\bigr)$ and a set $J$
+of leaf sites containing the leaves of $\mathcal{A}$ such that every positive
+circuit $q$ of $V_0$ with nonempty leaf support contained in $J$ satisfies
+$2 L_\circ q \ge \eta$.
+
+\paragraph{Step 2: Position deletion on the full leaf-restricted tangent cone.}
+Drop the constraint $t = 0$ and temporarily restrict $K_{\mathrm{tan}}$ by
+fixing all leaves outside $J$ to zero, obtaining the tangent cone
+$K_{\mathrm{tan}, J}$ with leaf sum $s_J = X(J)$. On every primitive ray $r$
+of $K_{\mathrm{tan}, J}$, we verify that
+\[
+  tr + \frac{2}{\eta} L_\circ r \ge \frac{1}{5} s_J r:
+\]
+\begin{itemize}
+\item if $s_J r = 0$, the inequality is trivial (since $t, L_\circ \ge 0$);
+\item if $tr \ge 1$, then $s_J r \le sr \le 5$ gives $tr \ge \frac15 s_J r$;
+\item if $tr = 0$ and $s_J r \ge 1$, then $r$ lies in $F_0$ with nonempty leaf
+  support contained in $J$, so $2 L_\circ r \ge \eta$ and $s_J r \le 3$,
+  giving $\frac{2}{\eta} L_\circ r \ge 1 \ge \frac13 s_J r > \frac15 s_J r$.
+\end{itemize}
+Let $V_{\mathcal{A}} = \sum_{r \in \mathcal{A}} r$ be the unweighted sum of
+the $a$ retained old leaf units, viewed as a displacement vector in the
+tangent space at $v$. Every position defining our face and every leaf outside
+$J$ vanishes on $V_{\mathcal{A}}$, every old zero $D_i$ satisfies
+$D_i V_{\mathcal{A}} \ge 0$, $s_J V_{\mathcal{A}} = a$, and
+$L_\circ V_{\mathcal{A}} \le L V_{\mathcal{A}} \le a \eps_0$. Rewriting our
+bound as $(t - s_J) + (\frac45 s_J + \frac{2}{\eta} L_\circ) \ge 0$ and
+applying \cref{lem:delete} on $K_{\mathrm{tan}, J}$ (after eliminating the
+fixed positions defining our face and leaves outside $J$) with
+$Z_{\mathrm{old}}$ the remaining old zeros at $v$, test vector
+$V_{\mathcal{A}}$, $\varphi = t - s_J$, and
+$\psi = \frac45 s_J + \frac{2}{\eta} L_\circ$ yields a set $S_{\mathrm{del}}$
+of old zeros such that $t \ge s_J$ on
+$K'_{\mathrm{tan}, J} = K_{\mathrm{tan}, J} \cap \{D_i = 0 : i \in S_{\mathrm{del}}\}$
+and
+\[
+  \sum_{i \in S_{\mathrm{del}}} D_i V_{\mathcal{A}}
+  \le \frac45 s_J V_{\mathcal{A}} + \frac{2}{\eta} L_\circ V_{\mathcal{A}}
+  \le \Bigl(\frac45 + \frac{2\eps_0}{\eta}\Bigr) a
+  = \bigl(0.8 + 2 \cdot 10^{-4}\bigr) a
+  < \frac56 a.
+\]
+Let $\mathcal{A}_1 \subseteq \mathcal{A}$ consist of the surviving entries
+satisfying $D_i r = 0$ for all $i \in S_{\mathrm{del}}$. Each eliminated entry
+uses at least one row of $S_{\mathrm{del}}$, so $a_1 = |\mathcal{A}_1| > a/6$
+(and $a_1 \ge 1$).
+
+\paragraph{Step 3: Extracting a good batch from $H \le 1$.}
+Let $Q_{\mathrm{rem}}$ be the face of $Q_3$ obtained from our face by fixing
+all leaves outside $J$ and all positions in $S_{\mathrm{del}}$ to zero, and
+let $K_{\mathrm{rem}}$ be its cone at $0$. Because every fixed position
+defining $Q_{\mathrm{rem}}$ is an old zero vanishing at both $0$ and $v$, both
+$0$ and $v$ lie in $Q_{\mathrm{rem}}$, and the tangent cone of
+$Q_{\mathrm{rem}}$ at $v$ is $K'_{\mathrm{tan}, J}$. Since $H(v) = 1$ and
+$dH = s_J - t \le 0$ on $K'_{\mathrm{tan}, J}$, we have $1 - H \ge 0$
+throughout $Q_{\mathrm{rem}}$. Expressing $1 - H = t - s_J$ as a nonnegative
+integral combination of tight physical slacks at $v$ on the affine span of
+$Q_{\mathrm{rem}}$ and evaluating at $0 \in Q_{\mathrm{rem}}$ (where the
+constant $1$ splits into either one old upper position, two loose slacks of
+values $1/3$ and $2/3$, or three loose slacks of value $1/3$) shows that on
+$K_{\mathrm{rem}}$, $H$ is dominated by a position $d$, a difference $P - Q$,
+or a triple sum $\Phi = P_1 + P_2 + P_3$ of centered rows.
+
+Now pin the anchor sites $A_v$ and all leaves in $J$ without a surviving entry
+in $\mathcal{A}_1$ to zero, obtaining a face $K_{\mathrm{surv}} \subseteq
+K_{\mathrm{rem}}$ with surviving site set $I_{\mathrm{surv}} \subseteq J$.
+Every entry of $\mathcal{A}_1$ lies in $K_{\mathrm{surv}}$ and provides a
+unit lift for its leaf site, so on $K_{\mathrm{surv}}$ the local
+hypotheses~(H1) hold with $H = \sum_{j \in I_{\mathrm{surv}}} X_j = h'$ (and
+every ray has height at most $3$):
+\begin{itemize}
+\item If $H$ is dominated by a position $d$ or a difference $P - Q$, then no
+  ray of $K_{\mathrm{surv}}$ has height $2$ or $3$ (a position reads at most
+  $1$; a difference reads at most $1$ at height $2$ by congruence and at most
+  $2$ at height $3$). Taking $\mathcal{B} = \mathcal{A}_1$ (whose old support
+  face lies in $K_{\mathrm{surv}}$) gives a good batch of size $a_1 > a/6$.
+\item If $H$ is dominated by a triple sum $\Phi = P_1 + P_2 + P_3$, then no
+  ray of $K_{\mathrm{surv}}$ has height $2$ (at height $2$, each centered row
+  reads at most $1/3$, so $\Phi \le 1 < 2$). Thus~(H1) holds and no ray meets
+  exactly two sites on $K_{\mathrm{surv}}$. If only one site survives, every
+  ray has height at most $1$, so $\mathcal{B} = \mathcal{A}_1$ is a good
+  batch. We may therefore assume that at least two sites survive.
+  \begin{itemize}
+  \item If every pair of sites in $I_{\mathrm{surv}}$ has a single-row
+    certificate on $K_{\mathrm{surv}}$, then by \cref{clm:fibers} and
+    \cref{sub:projection} every pair lies in a hit set; picking any
+    $p \in I_{\mathrm{surv}}$, \cref{clm:six} covers $I_{\mathrm{surv}}$ by at
+    most six hit sets $S_1, \dots, S_6$ through $p$. Choose a hit set $S_\nu$
+    containing the leaf sites of the largest number of entries in
+    $\mathcal{A}_1$, and let $\mathcal{B} \subseteq \mathcal{A}_1$ be those
+    entries, so $|\mathcal{B}| \ge a_1/6 > a/36$. On the face of
+    $K_{\mathrm{surv}}$ where all sites outside $S_\nu$ are zero (which
+    contains the old support face of $\mathcal{B}$), the hit-inequality
+    centered row $P_\nu$ satisfies $P_\nu \ge X(S_\nu) - H/3 = \frac23 H$,
+    ruling out height-$3$ rays (since $P_\nu \le 1 < 2$ on rays). Hence
+    $\mathcal{B}$ is a good batch.
+  \item Otherwise, $\Phi$ certifies some pair without a single-row
+    certificate. Because $\Phi \ge H$, every site of $I_{\mathrm{surv}}$ has
+    $\Phi$-unit minimum at least $1$, hence equal to $1$ by
+    \cref{lem:masks}(c). If any marked triple $T$ existed on
+    $K_{\mathrm{surv}}$, \cref{clm:gap} would give $\phi_T(\Phi) \ge 1$, so a
+    height-$3$ ray $r$ on $T$ would satisfy $\Phi(r) \le 3 - 1 = 2$,
+    contradicting $\Phi(r) \ge Hr = 3$. Thus $K_{\mathrm{surv}}$ has no
+    height-$3$ ray either, and $\mathcal{B} = \mathcal{A}_1$ is a good batch
+    of size $a_1 > a/6$.
+  \end{itemize}
+\end{itemize}
+In every case we extract a good batch $\mathcal{B} \subseteq \mathcal{L}$ of
+size at least $a/36 = \Omega\bigl(\sqrt{m \log(2m)}\bigr)$. Applying
+\cref{lem:dyadic} bounds the listed leaf weight by an absolute constant,
+contradicting its divergence.
+\end{proof}
+
+\subsection{Probabilistic sampling on one, two, and three sites}\label{sub:sampling}
+
+\begin{proof}[Proof of \cref{thm:positive}]
+Continue with the sequence of packings $Y$ fixed in \cref{sub:pos-setup}
+(where every chosen listed unit $u_i$ has $L u_i \le N^{-1/2} \to 0$). Sample
+sites independently from $I$ with probabilities proportional to $\mu_i = X_i Y$.
+Because $\mu_i \le 1$ and $\sum_{i \in I} \mu_i \to \infty$, any fixed number
+of independent samples are pairwise distinct with probability $1 - o(1)$.
+
+For distinct sites $p, j, k \in I$, define $\rho_p$, $\rho_{pj}$, and
+$\rho_{pjk}$ to be the minimum $L$-price of a point in the old slab box $Q_3$
+on our face whose site values on $\{p\}$, $\{p, j\}$, and $\{p, j, k\}$ are
+respectively
+\[
+  (1), \qquad \bigl(\tfrac23,\ \tfrac13\bigr), \qquad
+  \bigl(1,\ \tfrac12,\ \tfrac12\bigr),
+\]
+with all other sites fixed to zero (setting the minimum to $+\infty$ if the
+fiber is empty). Call a sequence of points or prices \emph{cheap} if the
+corresponding nonnegative $L$-prices tend to $0$ along our sequence.
+
+We first record a simple construction for producing cheap patches: suppose $v$
+is a cheap vertex of $Q_3$ on our face of denominator $2$ or $3$, and $d$ is a
+primitive tangent ray at $v$ with cheap $L_\circ$-price, such that $v$ and $d$
+together use only boundedly many sites. Then $v$ and $d$ lie as a vertex and
+tangent ray in a cheap patch. Indeed, by \cref{lem:chart}, stepping by $d/3$
+stays inside $Q_3$ (at denominator $3$ changes are at most $1$; at denominator
+$2$ loose changes are at most $3/2$, so a third-step moves at most $1/2$).
+Moreover, $Ld \le L_\circ d + 3 Lv$: every positive old position at $v$ starts
+at least at $1/3$ (at denominator $3$, changing by at most $1$) or at least at
+$1/2$ (at denominator $2$, changing by at most $3/2$, so $3/2 = 3 \cdot 1/2$).
+Since all old-position values of $v$ and $v + d/3$ are multiples of $1/18$,
+scaling $v$ and $v + d/3$ by $18$ and adjoining the chosen listed units for
+their boundedly many sites yields a patch whose total $L$-price is
+$O(Lv + L_\circ d + N^{-1/2}) \to 0$.
+
+\paragraph{Step 1: One site ($\rho_p$ is uniformly bounded away from $0$).}
+We claim that there is a constant $\eta_1 > 0$ such that $\rho_p \ge \eta_1$
+for all $p \in I$ along sufficiently large instances. Otherwise, pass to a
+subsequence admitting a site $p$ with $\rho_p \to 0$, and let $v$ be a
+cheapest vertex of the slab fiber over $e_p$. Since $X_p(v) = 1$ and all other
+sites vanish at $v$, $v$ is a vertex of $Q_3$ on our face with $H(v) = 1$,
+hence has physical denominator $3$ (as $1/3 + F_1 v = 1/3 + H(v)/3 = 2/3$).
+Because $X_p \le 1$ is tight at $v$, the anchor change $t = -dX_p$ satisfies
+$t \ge 0$ on the tangent cone at $v$, contradicting \cref{lem:heightone}.
+
+As an immediate consequence, on every cheap patch (for large indices), no unit
+indicator $e_p$ belongs to the patch projection $\Pi$; by \cref{lem:anchor}(a),
+\emph{every site on a cheap patch is hit}.
+
+\paragraph{Step 2: Two sites ($\rho_{pj} \to 0$ in probability).}
+Suppose to the contrary that there exists $\eta > 0$ such that
+$\Pr[\rho_{pj} \ge \eta]$ does not tend to $0$. Passing to a subsequence and
+conditioning on the first sampled site $p$, we obtain a site $p$ together with
+a set of leaves $j \ne p$ of diverging total weight satisfying
+$\rho_{pj} \ge \eta$. Retain only $p$ and these leaves (fixing all other sites
+to zero). Let $u_p$ be the chosen listed unit at $p$, and set $v = u_p / 2$.
+On the cheap patch supported by $u_p$, site $p$ is hit (by Step~1), so some
+centered row $P$ hits $u_p$ ($P u_p = 2/3$). At $v = u_p / 2$, $P v = 1/3$ is
+tight alongside all zero positions of $u_p$, which have rank $n - 1$; hence
+$v$ is a vertex of $Q_3$ on our face of denominator $2$, with
+$Lv = \frac12 L u_p \to 0$.
+
+At $v$, let $a = dX_p$ and $t = (s - 2a)/3 = h/3 - a$, where $s$ is the sum of
+the surviving leaves. Because both physical readings $X_p$ and $\frac13 + F_1$
+equal $1/2$ at $v$, their difference $t$ is integral on the tight lattice at
+$v$. On every primitive tangent ray $d$ at $v$, \cref{lem:chart} gives
+$|a| \le 3/2$, $|h/3| \le 3/2$, and $d_j \in \{0, 1\}$ on the leaves.
+
+We claim that $t + C_1 L_\circ \ge s/6$ holds on the tangent cone at $v$ for
+some fixed constant $C_1 \ge 0$. For any primitive ray $d$ with $t(d) \ge 1$,
+we have $s(d) = 3 t(d) + 2a(d) \le 3 t(d) + 3 \le 6 t(d)$, so $t(d) \ge s(d)/6$
+already holds. If $t(d) \le 0$, then $s(d) = 3 t(d) + 2a(d) \le 3$, so $d$
+uses at most $3$ leaves. If no fixed $C_1$ worked, there would be a sequence
+of primitive rays $d$ violating $t(d) \ge s(d)/6$ (hence having $t(d) \le 0$
+and $s(d) \le 3$) with $L_\circ d \to 0$. Since $v$ and $d$ use at most
+$4$ sites together, they lie in a cheap patch. By Step~1, some hit set
+contains $p$. For every such set $S$, differentiating its hit inequality gives
+$t(d) \ge \sum_{j \in S \setminus \{p\}} d_j \ge 0$ as in \eqref{eq:halftangent}. Hence
+$t(d) = 0$ and $s(d) \ge 1$, so any leaf $j$ with $d_j = 1$ shares no hit set
+with $p$ on the cheap patch. By \cref{lem:anchor}(a),
+$\frac23 e_p + \frac13 e_j$ belongs to the
+projection of the cheap patch, giving a cheap point for $\rho_{pj}$ and
+contradicting $\rho_{pj} \ge \eta$.
+
+Now apply \cref{lem:tangent} to $t + C_1 L_\circ \ge s/6$ (with
+$\varphi = t - s$, $\eps = 1/6$) to obtain $t \ge s$ on the remaining tangent
+cone at $v$, while retaining diverging leaf weight. Let $w$ be any remaining
+ray of the old cone $K$ that does not use the anchor $p$ (so $X_p w = 0$ and
+$Hw = s(w)$). We claim that $w - 3v$ lies in the tangent cone at $v$: on every
+old zero, $D_i(w - 3v) = D_i w \ge 0$; on every other tight physical slack at
+$v$, its inward derivative along $-v$ is at least $1/3$, so $-3v$ gives inward
+gain at least $1$, which offsets any change of at most $1$ along $w$. Evaluating $t \ge s$ on $w - 3v$ (where $a = -3/2$ and
+$s = s(w)$) gives
+\[
+  \frac{s(w) + 3}{3} = t(w - 3v) \ge s(w - 3v) = s(w),
+\]
+so $s(w) \le 3/2$, and hence $s(w) \le 1$. Fixing $X_p = 0$ therefore leaves no
+ray of height $2$ or $3$, so \cref{lem:round} with $h' = H = h$ bounds the
+surviving leaf weight, a contradiction. Thus $\rho_{pj} \to 0$ in probability.
+
+\paragraph{Step 3: Three sites ($\rho_{pjk} \to 0$ in probability).}
+Suppose to the contrary that there exists $\eta > 0$ such that
+$\Pr[\rho_{pjk} \ge \eta]$ does not tend to $0$. Because $\rho_{pj} \to 0$ in
+probability (Step~2), conditioning on the first two sampled sites $(p, j)$
+along a subsequence yields a pair $(p, j)$ with $\rho_{pj} \to 0$ together
+with a set of leaves $k \notin \{p, j\}$ of diverging total weight satisfying
+$\rho_{pjk} \ge \eta$. Retain only $p, j$ and these leaves.
+
+Let $v$ be a cheapest vertex of the slab fiber over $\frac23 e_p + \frac13 e_j$.
+In the site-plus-free-column coordinates of \cref{sub:projection}, because
+$g_p$ and $g_j$ share the same fractional part $r/3$ in every defining
+inequality $gx + qw \le \beta$, the site evaluation $\frac23 g_p + \frac13 g_j$
+is congruent to $r/3$ modulo $1/3$ and hence lies in $\frac13\Z$; since
+$\beta \in \frac13\Z$ as well, every residual $\beta - gx$ lies in
+$\frac13\Z$, so by total unimodularity of the free columns every old position
+reading of $v$ is a multiple of $1/3$. Scaling $3v$ together with the chosen
+units $u_p, u_j$ gives a cheap patch on which $\frac23 e_p + \frac13 e_j$
+belongs to the patch projection $\Pi_{\mathrm{patch}}$; this point itself
+rules out any hit set containing $\{p, j\}$ (since
+$\frac23 \cdot \frac23 + \frac23 \cdot \frac13 = \frac23 > \frac13$). Since
+$p$ is hit on this cheap patch (Step~1), \cref{lem:anchor}(a) shows that
+$\frac23 e_p + \frac13 e_j$ is a vertex of $\Pi_{\mathrm{patch}}$. It follows
+that $v$ is a vertex of $Q_3$ on our entire face: if $v = \frac12(v_1 + v_2)$
+with $v_1, v_2 \in Q_3$ on our face, then every old position vanishing at $v$
+(which includes all leaves and all old positions zero on the patch, since $3v$
+is a patch generator) vanishes at $v_1$ and $v_2$, so $v_1, v_2$ lie in $Q_3$
+on the patch; their projections $X(v_1), X(v_2) \in \Pi_{\mathrm{patch}}$
+average to the vertex $\frac23 e_p + \frac13 e_j$, forcing
+$X(v_1) = X(v_2) = \frac23 e_p + \frac13 e_j$, and extremality of $v$ on that
+slab fiber gives $v_1 = v_2 = v$. Thus $v$ is a vertex of $Q_3$ on our face of
+denominator $3$, height $1$, and cheap loss $Lv = \rho_{pj} \to 0$.
+
+Define $t = -(dX_p + dX_j)$ as in \cref{sub:heightone} (so $|t| \le 2$ and
+$s \le 5$ on primitive tangent rays at $v$). We claim that
+$t + C_2 L_\circ \ge -s/2$ holds on the tangent cone at $v$ for a fixed
+constant $C_2 \ge 0$. If not, there is a sequence of primitive tangent rays
+$d$ with $t(d) < -s(d)/2$ and $L_\circ d \to 0$ (using at most $5$ leaves).
+Pass to the cheap patch containing $v$ and $d$. On that cheap patch, $\{p, j\}$
+are unlinked and hence lie in a unit cover whose coefficients on the leaves
+are at least $-1$; differentiating that unit cover at $v$ gives
+$t(d) \ge -s(d)$. We also have $s(d) - t(d) = h(d) \le 3$ and $t(d) \in \Z$
+with $t(d) < -s(d)/2$. Checking the finitely many integers satisfying
+$-s \le t < -s/2$ and $s - t \le 3$ leaves the unique solution
+\[
+  s(d) = 1, \qquad t(d) = -1.
+\]
+Thus $d$ uses a unique leaf $k$ ($dX_k = 1$), has $dH = s(d) - t(d) = 2$ (so
+the new gain is $-h(d) = -2$, meaning every loose row oriented from $1/3$
+changes by $1/3$ or $-2/3$ along $d$), and changes the two anchors by
+$dX_p + dX_j = -t(d) = 1$. Since $X_p(v) = 2/3$, its complement $1 - X_p$ starts at $1/3$ and changes by
+$-2/3$ or $+1/3$, so $dX_p \in \{2/3, -1/3\}$, while $X_j(v) = 1/3$ gives
+$dX_j \in \{1/3, -2/3\}$; the unique pair summing to $1$ is $dX_p = 2/3$ and
+$dX_j = 1/3$. Now take the half-step $v' = v + \frac12 d$:
+every tight position changes by $0$ or $1/2$, every loose row starting at
+$1/3$ changes by $+1/6$ or $-1/3$ (staying in $[0, 1]$), so $v' \in Q_3$ is
+feasible with site values $X_p(v') = 2/3 + 1/3 = 1$,
+$X_j(v') = 1/3 + 1/6 = 1/2$, and $X_k(v') = 1/2$, and cheap loss
+$Lv' \le Lv + \frac12 Ld \to 0$, contradicting $\rho_{pjk} \ge \eta$.
+
+Therefore $t + C_2 L_\circ \ge -s/2$ holds on the tangent cone at $v$.
+Applying \cref{lem:tangent} with $\varphi = t$ and $\eps = 1/2$ enforces
+$t \ge 0$ while retaining diverging leaf weight, which contradicts
+\cref{lem:heightone}. Thus $\rho_{pjk} \to 0$ in probability.
+
+\paragraph{Step 4: Conclusion via the local finite obstruction.}
+Let $M_0^*$ be an integer strictly exceeding the absolute bound in
+\cref{lem:finite}. Sample $M_0^*$ sites independently from $I$. By Step~3 and
+the union bound, for sufficiently large instances there exist
+$M_0^*$ distinct sites $S^*$ such that $\rho_{pjk} \to 0$ for every ordered
+triple $(p, j, k)$ of distinct sites in $S^*$. For each ordered triple, choose
+a cheapest vertex $v_{pjk}$ of the slab fiber over $e_p + \frac12 e_j + \frac12 e_k$.
+Because the site sum is $H(v_{pjk}) = 2$, every defining inequality has an
+integral residual on the free columns after doubling (the site coefficients
+share a common fractional part in thirds, and at integral site vectors of
+total $2$ every residual is integral, so at half-integral site vectors of
+total $2$ every residual is a half-integer); by total unimodularity of the
+free columns, $2 v_{pjk}$ has integral old-position readings.
+
+Form the single cheap patch generated by all doubled vertices $2 v_{pjk}$
+together with the chosen listed units $u_i$ for $i \in S^*$ (finitely many
+vectors, total $L$-price tending to $0$). On this patch, both~(H1) and~(H2)
+hold. Every site in $S^*$ is hit (Step~1). No two sites $p, j \in S^*$ can be
+linked (choosing any third $k \in S^*$, the midpoint $e_p + \frac12 e_j + \frac12 e_k$
+violates any hit inequality containing $\{p, j\}$, since
+$\frac23(1) + \frac23(\frac12) - \frac13(\frac12) = \frac56 > \frac13$). And
+no three sites $p, j, k \in S^*$ can lie in a single unit cover (since
+$1 + \frac12 + \frac12 = 2 > 1$ at $v_{pjk}$). Thus $S^*$ consists of $M_0^*$
+pairwise unlinked hit sites with no three jointly covered, contradicting
+\cref{lem:finite}.
+\end{proof}
+
+\begin{proof}[Proof of \cref{thm:mass}]
+Given any nonnegative decomposition of $z \in Q_3$ into rays of $K$, the
+charged summands form a charged packing below $z$. By \cref{thm:positive} and
+\cref{lem:onesign}, its total weight is bounded by an absolute constant $R \ge 2$.
+\end{proof}

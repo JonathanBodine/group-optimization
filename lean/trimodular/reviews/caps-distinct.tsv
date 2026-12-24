@@ -1,0 +1,6 @@
+File	SHA	Name	Label	Verdict	Scope
+TrimodularIP/Caps/Remove.lean	57F41D47A7F18168	GroupOptimization.TrimodularIP.Caps.Removed	clm:remove	HELPER	The new vertex differs from zero on the same face. Correspondence preserves hits both ways, removes the mark and transports each unrelated free row with all its incidences.
+TrimodularIP/Caps/Remove.lean	57F41D47A7F18168	GroupOptimization.TrimodularIP.Caps.Removable	clm:remove	HELPER	Existential chart and local data for the same displacement under the stronger removal predicate.
+TrimodularIP/Caps/Remove.lean	57F41D47A7F18168	GroupOptimization.TrimodularIP.Caps.tripleWitness	clm:remove	HELPER	Complete linkage supplies a single free row through all three marked sites.
+TrimodularIP/Caps/Remove.lean	57F41D47A7F18168	GroupOptimization.TrimodularIP.Caps.removeAt	clm:remove	MATCH	For selected lifts with private traces the centered witness reads one on the ray and one third on its displacement. The new vertex is distinct, removes the mark and preserves global weights, hits and unrelated free incidences.
+TrimodularIP/Caps/Remove.lean	57F41D47A7F18168	GroupOptimization.TrimodularIP.Caps.remove	clm:remove	MATCH	Private spokes at the fourth site suffice for a common selection and the full removal conclusion with a different vertex.

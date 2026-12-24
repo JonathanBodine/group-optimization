@@ -1,0 +1,87 @@
+File	SHA	Name	Label	Verdict	Scope
+TrimodularIP/Caps/Average.lean	8752ECE86B083681	GroupOptimization.TrimodularIP.Caps.tripleCount	thm:cap	HELPER	Number of label-containing triples through a fixed label.
+TrimodularIP/Caps/Average.lean	8752ECE86B083681	GroupOptimization.TrimodularIP.Caps.Labels.lower	thm:cap	HELPER	Aggregate bucket weight lower bound.
+TrimodularIP/Caps/Average.lean	8752ECE86B083681	GroupOptimization.TrimodularIP.Caps.Labels.upper	thm:cap	HELPER	Aggregate bucket weight upper bound.
+TrimodularIP/Caps/Average.lean	8752ECE86B083681	GroupOptimization.TrimodularIP.Caps.Labels.bound	thm:cap	PARTIAL	Uniform seven-halves bound given a label structure on a large enough cap, existence of labels separate.
+TrimodularIP/Caps/Bound.lean	2B0BFE8D0983B697	GroupOptimization.TrimodularIP.Caps.Complete	clm:capbound	HELPER	Complete linkage.
+TrimodularIP/Caps/Bound.lean	2B0BFE8D0983B697	GroupOptimization.TrimodularIP.Caps.Cap	clm:capbound	HELPER	Linked pairs and no jointly hit triple.
+TrimodularIP/Caps/Bound.lean	2B0BFE8D0983B697	GroupOptimization.TrimodularIP.Caps.Ordinary	clm:capbound	HELPER	Cap with no marked triple.
+TrimodularIP/Caps/Bound.lean	2B0BFE8D0983B697	GroupOptimization.TrimodularIP.Caps.Cap.subset	clm:capbound	HELPER	Cap restriction.
+TrimodularIP/Caps/Bound.lean	2B0BFE8D0983B697	GroupOptimization.TrimodularIP.Caps.capBound	clm:capbound	PARTIAL	At most seven under H1, four-site rule separate.
+TrimodularIP/Caps/Bound.lean	2B0BFE8D0983B697	GroupOptimization.TrimodularIP.Caps.threeDot	clm:capbound	HELPER	Triple indicator reading.
+TrimodularIP/Caps/Bound.lean	2B0BFE8D0983B697	GroupOptimization.TrimodularIP.Caps.admitsThree	clm:capbound	HELPER	Nonhit assumptions admit triple at half anchor.
+TrimodularIP/Caps/Bound.lean	2B0BFE8D0983B697	GroupOptimization.TrimodularIP.Caps.pairTight	clm:capbound	HELPER	Tight hit through common site and designated leaf with other leaves missed.
+TrimodularIP/Caps/Bound.lean	2B0BFE8D0983B697	GroupOptimization.TrimodularIP.Caps.fourSum	clm:capbound	HELPER	Dot product on four positions.
+TrimodularIP/Caps/Bound.lean	2B0BFE8D0983B697	GroupOptimization.TrimodularIP.Caps.fourSite	clm:capbound	PARTIAL	Four-site rule when central site is linked to each other site, weaker premise than complete linkage.
+TrimodularIP/Caps/Heavy.lean	1422F693D551F751	GroupOptimization.TrimodularIP.Caps.optimalCorner	clm:existcap	HELPER	Optimal corner over arbitrary nonnegative site vector and free form.
+TrimodularIP/Caps/Heavy.lean	1422F693D551F751	GroupOptimization.TrimodularIP.Caps.heavyLift	clm:existcap	HELPER	Lift below a point concentrated at one site.
+TrimodularIP/Caps/Labels.lean	8939D510B59A9BF6	GroupOptimization.TrimodularIP.Caps.bucket	thm:cap	HELPER	Site bucket for a subset of labels.
+TrimodularIP/Caps/Labels.lean	8939D510B59A9BF6	GroupOptimization.TrimodularIP.Caps.Labels	thm:cap	HELPER	Conditional label structure on a large cap.
+TrimodularIP/Caps/Labels.lean	8939D510B59A9BF6	GroupOptimization.TrimodularIP.Caps.slackAdd	thm:cap	HELPER	Additivity of physical slack costs.
+TrimodularIP/Caps/Labels.lean	8939D510B59A9BF6	GroupOptimization.TrimodularIP.Caps.tripleSlack	thm:cap	HELPER	Integral slack formula on a triple bucket from pair hits.
+TrimodularIP/Caps/Labels.lean	8939D510B59A9BF6	GroupOptimization.TrimodularIP.Caps.Labels.weight	thm:cap	HELPER	Triple bucket weight inequality under H3.
+TrimodularIP/Caps/Private.lean	5CED7DCC32DA1949	GroupOptimization.TrimodularIP.Caps.TripleFree	clm:spokes	HELPER	No marked triple in set.
+TrimodularIP/Caps/Private.lean	5CED7DCC32DA1949	GroupOptimization.TrimodularIP.Caps.TripleFree.mono	clm:spokes	HELPER	Downward closure of triple-freeness.
+TrimodularIP/Caps/Private.lean	5CED7DCC32DA1949	GroupOptimization.TrimodularIP.Caps.TripleFree.noMulti	clm:spokes	HELPER	Triple-free implies no multisite ray under H2.
+TrimodularIP/Caps/Private.lean	5CED7DCC32DA1949	GroupOptimization.TrimodularIP.Caps.TripleFree.hit	clm:spokes	HELPER	Hit from single-row certificate and triple-freeness.
+TrimodularIP/Caps/Private.lean	5CED7DCC32DA1949	GroupOptimization.TrimodularIP.Caps.tripleFreeThree	clm:spokes	HELPER	Unmarked triple is triple-free.
+TrimodularIP/Caps/Private.lean	5CED7DCC32DA1949	GroupOptimization.TrimodularIP.Caps.Spoke	clm:spokes	HELPER	Spoke through center and a private leaf.
+TrimodularIP/Caps/Private.lean	5CED7DCC32DA1949	GroupOptimization.TrimodularIP.Caps.Spoke.noMark	clm:spokes	HELPER	Marked triple through another leaf impossible.
+TrimodularIP/Caps/Private.lean	5CED7DCC32DA1949	GroupOptimization.TrimodularIP.Caps.spokeTripleFree	clm:spokes	HELPER	Adjoining spoke center preserves triple-freeness.
+TrimodularIP/Caps/Private.lean	5CED7DCC32DA1949	GroupOptimization.TrimodularIP.Caps.Spoke.trace	clm:spokes	HELPER	Private hit and miss readings under simultaneous minimization.
+TrimodularIP/Caps/Private.lean	5CED7DCC32DA1949	GroupOptimization.TrimodularIP.Caps.privateSpokes	clm:spokes	MATCH	Simultaneous selection of three private leaves and center, unmarked triple, all stacked rows bounded and no common centered hit.
+TrimodularIP/Caps/TripleVertex.lean	60E9C0A74D808C9B	GroupOptimization.TrimodularIP.Caps.hitSlack	thm:cap	HELPER	Integral slack expression for a subset of a hit set.
+TrimodularIP/Caps/TripleVertex.lean	60E9C0A74D808C9B	GroupOptimization.TrimodularIP.Caps.hitBound	thm:cap	HELPER	Hit inequality on slab.
+TrimodularIP/Caps/TripleVertex.lean	60E9C0A74D808C9B	GroupOptimization.TrimodularIP.Caps.tripleFeasible	thm:cap	HELPER	One third of an unhit triple is feasible.
+TrimodularIP/Caps/TripleVertex.lean	60E9C0A74D808C9B	GroupOptimization.TrimodularIP.Caps.wtTriple	thm:cap	HELPER	Site sum on triple support.
+TrimodularIP/Caps/TripleVertex.lean	60E9C0A74D808C9B	GroupOptimization.TrimodularIP.Caps.tripleProjected	thm:cap	HELPER	Projected extremality from three pair hits.
+TrimodularIP/Caps/TripleVertex.lean	60E9C0A74D808C9B	GroupOptimization.TrimodularIP.Caps.wtOverTriple	thm:cap	HELPER	Weight over a triple.
+TrimodularIP/Caps/TripleVertex.lean	60E9C0A74D808C9B	GroupOptimization.TrimodularIP.Caps.tripleVertex	thm:cap	HELPER	Denominator-three vertex over unhit triple of linked pairs.
+TrimodularIP/Linkage/Constant.lean	AC2DAA546CCBF34B	GroupOptimization.TrimodularIP.Linkage.Turn.recession	lem:triple	HELPER	Decreasing direction under universal hit must recede.
+TrimodularIP/Linkage/Constant.lean	AC2DAA546CCBF34B	GroupOptimization.TrimodularIP.Linkage.universal_cost	lem:triple	HELPER	Universal summand forces constant triple cost at every lift of a positive site.
+TrimodularIP/Linkage/Gap.lean	A19CC5286A8017F8	GroupOptimization.TrimodularIP.Linkage.PairCost.integral	clm:gap	HELPER	Kernel integrality for a permitted pair cost.
+TrimodularIP/Linkage/Gap.lean	A19CC5286A8017F8	GroupOptimization.TrimodularIP.Linkage.gap	clm:gap	MATCH	A full triple ray beats every lift sum by at least one, with restrictions on all minimizing selections given by gap_selection under the same premises.
+TrimodularIP/Linkage/Gap.lean	A19CC5286A8017F8	GroupOptimization.TrimodularIP.Linkage.site_image	clm:gap	HELPER	Image of all subtype indices.
+TrimodularIP/Linkage/Gap.lean	A19CC5286A8017F8	GroupOptimization.TrimodularIP.Linkage.gap_three	clm:gap	HELPER	Triple cost at most two on a ray of the marked triple given three unit minima one.
+TrimodularIP/Linkage/Lex.lean	7223D98240E76BED	GroupOptimization.TrimodularIP.Linkage.Synchronized	lem:triple	HELPER	Constancy across each selection with position triple forbidden.
+TrimodularIP/Linkage/Lex.lean	7223D98240E76BED	GroupOptimization.TrimodularIP.Linkage.refine_position	lem:triple	HELPER	Refine by minimizing one position.
+TrimodularIP/Linkage/Lex.lean	7223D98240E76BED	GroupOptimization.TrimodularIP.Linkage.Synchronized.restrict	lem:triple	HELPER	Synchronization preserved by refinement.
+TrimodularIP/Linkage/Lex.lean	7223D98240E76BED	GroupOptimization.TrimodularIP.Linkage.Synchronized.refine	lem:triple	HELPER	Finite positional refinement retaining synchronized values.
+TrimodularIP/Linkage/Lex.lean	7223D98240E76BED	GroupOptimization.TrimodularIP.Linkage.Synchronized.constant	lem:triple	HELPER	Constancy across all simultaneous selections.
+TrimodularIP/Linkage/Simultaneous.lean	D375700D87DBF004	GroupOptimization.TrimodularIP.Linkage.Simultaneous	lem:triple	HELPER	Selection minimizing the given and a generic cost.
+TrimodularIP/Linkage/Simultaneous.lean	D375700D87DBF004	GroupOptimization.TrimodularIP.Linkage.Refines	lem:triple	HELPER	Refinement via all minimizing lifts.
+TrimodularIP/Linkage/Simultaneous.lean	D375700D87DBF004	GroupOptimization.TrimodularIP.Linkage.Refines.refl	lem:triple	HELPER	Reflexivity of refinement.
+TrimodularIP/Linkage/Simultaneous.lean	D375700D87DBF004	GroupOptimization.TrimodularIP.Linkage.Refines.trans	lem:triple	HELPER	Composition of refinements.
+TrimodularIP/Linkage/Simultaneous.lean	D375700D87DBF004	GroupOptimization.TrimodularIP.Linkage.Selected.best	lem:triple	HELPER	Each selected lift is best.
+TrimodularIP/Linkage/Simultaneous.lean	D375700D87DBF004	GroupOptimization.TrimodularIP.Linkage.Simultaneous.coarser	lem:triple	HELPER	Coarsening inherited by simultaneous selections.
+TrimodularIP/Linkage/Simultaneous.lean	D375700D87DBF004	GroupOptimization.TrimodularIP.Linkage.Simultaneous.pair	lem:triple	HELPER	Pair of selected lifts forms an optimal corner under no two-site ray.
+TrimodularIP/Linkage/Simultaneous.lean	D375700D87DBF004	GroupOptimization.TrimodularIP.Linkage.prescribe	lem:triple	HELPER	Any prescribed minimizing lift extends to a simultaneous selection.
+TrimodularIP/Linkage/Span.lean	2EA413A7830C01B4	GroupOptimization.TrimodularIP.Linkage.ordered	lem:triple	HELPER	Order the summands with two initial hits.
+TrimodularIP/Linkage/Span.lean	2EA413A7830C01B4	GroupOptimization.TrimodularIP.Linkage.Three.mask	lem:triple	HELPER	Obstruction with certified pair gives a triple mask.
+TrimodularIP/Linkage/Span.lean	2EA413A7830C01B4	GroupOptimization.TrimodularIP.Linkage.spans_sum_hit	lem:triple	HELPER	A hit summand on a best lift spans the pair and all its marked extensions.
+TrimodularIP/Linkage/Span.lean	2EA413A7830C01B4	GroupOptimization.TrimodularIP.Linkage.spans_sum	lem:triple	PARTIAL	Triple-sum case without a single certificate supplies two spanning summands.
+TrimodularIP/Linkage/StrictRay.lean	984428ED2C3D3B1C	GroupOptimization.TrimodularIP.Linkage.strictRay	clm:gap	HELPER	Strictly beating a selection attained by a full triple ray.
+TrimodularIP/Linkage/Sync.lean	5834153DD768B5FB	GroupOptimization.TrimodularIP.Linkage.Simultaneous.nosplit	lem:triple	HELPER	Both gap restrictions for simultaneous selection.
+TrimodularIP/Linkage/Sync.lean	5834153DD768B5FB	GroupOptimization.TrimodularIP.Linkage.TripleMask	lem:triple	HELPER	Indexed marked triple with an obstructed positive pair.
+TrimodularIP/Linkage/Sync.lean	5834153DD768B5FB	GroupOptimization.TrimodularIP.Linkage.TripleMask.split	lem:triple	HELPER	No split for a triple sum.
+TrimodularIP/Linkage/Sync.lean	5834153DD768B5FB	GroupOptimization.TrimodularIP.Linkage.TripleMask.le	lem:triple	HELPER	Summand value at first positive site is minimal among three.
+TrimodularIP/Linkage/Sync.lean	5834153DD768B5FB	GroupOptimization.TrimodularIP.Linkage.TripleMask.positive	lem:triple	HELPER	All three sites positive.
+TrimodularIP/Linkage/Sync.lean	5834153DD768B5FB	GroupOptimization.TrimodularIP.Linkage.TripleMask.synchronized	lem:triple	HELPER	Common summand values within selections.
+TrimodularIP/Linkage/Sync.lean	5834153DD768B5FB	GroupOptimization.TrimodularIP.Linkage.TripleMask.universal	lem:triple	HELPER	All lifts at the three sites universally hit when selected hit occurs.
+TrimodularIP/Linkage/Target.lean	AD522281A925956A	GroupOptimization.TrimodularIP.Linkage.AllBest	lem:triple	HELPER	Free cost with strict gap and all lifts of third site minimizing.
+TrimodularIP/Linkage/Target.lean	AD522281A925956A	GroupOptimization.TrimodularIP.Linkage.Three.allBest	lem:triple	HELPER	Certified constant cost supplies all-best condition.
+TrimodularIP/Linkage/Target.lean	AD522281A925956A	GroupOptimization.TrimodularIP.Linkage.Three.single	lem:triple	HELPER	Single certificate gives all-best condition.
+TrimodularIP/Linkage/Target.lean	AD522281A925956A	GroupOptimization.TrimodularIP.Linkage.Three.position_case	lem:triple	HELPER	Position certificate gives all-best condition.
+TrimodularIP/Linkage/Target.lean	AD522281A925956A	GroupOptimization.TrimodularIP.Linkage.Three.certified	lem:triple	HELPER	Every certificate suffices for all-best condition.
+TrimodularIP/Linkage/Three.lean	8B5E28EB08148D4F	GroupOptimization.TrimodularIP.Linkage.three	lem:triple	HELPER	Index three sites.
+TrimodularIP/Linkage/Three.lean	8B5E28EB08148D4F	GroupOptimization.TrimodularIP.Linkage.Three	lem:triple	HELPER	Marked ordered triple.
+TrimodularIP/Linkage/Three.lean	8B5E28EB08148D4F	GroupOptimization.TrimodularIP.Linkage.three_of_marked	lem:triple	HELPER	Marked set gives ordered triple.
+TrimodularIP/Linkage/Three.lean	8B5E28EB08148D4F	GroupOptimization.TrimodularIP.Linkage.universal_apply	lem:triple	HELPER	Universal hit evaluated on any lift.
+TrimodularIP/Linkage/Three.lean	8B5E28EB08148D4F	GroupOptimization.TrimodularIP.Linkage.Spans	lem:triple	HELPER	Universal on pair and all marked third sites.
+TrimodularIP/Linkage/Three.lean	8B5E28EB08148D4F	GroupOptimization.TrimodularIP.Linkage.Three.propagate	lem:triple	HELPER	Propagation to third-site minimizing lift.
+TrimodularIP/Linkage/Three.lean	8B5E28EB08148D4F	GroupOptimization.TrimodularIP.Linkage.spans_single	lem:triple	PARTIAL	Single-row case with prescribed row.
+TrimodularIP/Linkage/Three.lean	8B5E28EB08148D4F	GroupOptimization.TrimodularIP.Linkage.diff_universal	lem:triple	HELPER	First difference summand universally hits a positive site.
+TrimodularIP/Linkage/Three.lean	8B5E28EB08148D4F	GroupOptimization.TrimodularIP.Linkage.spans_diff	lem:triple	PARTIAL	Difference case with prescribed first row.
+TrimodularIP/Linkage/Triple.lean	6A7329D5CC1EC6BB	GroupOptimization.TrimodularIP.Linkage.CenteredCertificate	lem:triple	HELPER	Three allowed certificate kinds excluding positions.
+TrimodularIP/Linkage/Triple.lean	6A7329D5CC1EC6BB	GroupOptimization.TrimodularIP.Linkage.triple_forward	lem:triple	PARTIAL	Forward existence for all allowed types, prescribed single and difference cases in spans_single and spans_diff.
+TrimodularIP/Linkage/Triple.lean	6A7329D5CC1EC6BB	GroupOptimization.TrimodularIP.Linkage.triple_converse	lem:triple	PARTIAL	Converse for any certificate including positions.

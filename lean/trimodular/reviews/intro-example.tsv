@@ -1,0 +1,15 @@
+File	SHA	Name	Label	Verdict	Scope
+TrimodularIP/Introduction/Example.lean	14E5122E34CFB97E	GroupOptimization.TrimodularIP.Introduction.A	eq:example	HELPER	Four rows encode −x ≤ 0, 3x ≤ 2, y ≤ 0 and y − 2x ≤ −1 in manuscript order.
+TrimodularIP/Introduction/Example.lean	14E5122E34CFB97E	GroupOptimization.TrimodularIP.Introduction.b	eq:example	HELPER	Right-hand sides (0, 2, 0, −1) match all four inequalities.
+TrimodularIP/Introduction/Example.lean	14E5122E34CFB97E	GroupOptimization.TrimodularIP.Introduction.problem	eq:example	HELPER	Original instance uses all four rows, two variables and the rational objective (1,1) for maximization.
+TrimodularIP/Introduction/Example.lean	14E5122E34CFB97E	GroupOptimization.TrimodularIP.Introduction.delta	eq:example	PARTIAL	Full rank two and Δ(A) = 3. The six ordered-by-row maximal minors are 0, −1, −1, 3, 3, 2. The tight pair attains three.
+TrimodularIP/Introduction/Example.lean	14E5122E34CFB97E	GroupOptimization.TrimodularIP.Introduction.slack	eq:example	HELPER	The real slack convention b − Az uses the original inequalities.
+TrimodularIP/Introduction/Example.lean	14E5122E34CFB97E	GroupOptimization.TrimodularIP.Introduction.v	eq:example	HELPER	Real point (2/3,0) specified by the example.
+TrimodularIP/Introduction/Example.lean	14E5122E34CFB97E	GroupOptimization.TrimodularIP.Introduction.slacks	eq:example	PARTIAL	The four slacks are 2/3, 0, 0, 1/3, including both slack inequalities.
+TrimodularIP/Introduction/Example.lean	14E5122E34CFB97E	GroupOptimization.TrimodularIP.Introduction.tight_rows	eq:example	PARTIAL	Only the second and third inequalities are tight, numbered 1 and 2 in Lean.
+TrimodularIP/Introduction/Example.lean	14E5122E34CFB97E	GroupOptimization.TrimodularIP.Introduction.lp_optimum	eq:example	PARTIAL	Full real system has feasible v with value 2/3. Equality forces x = 2/3 and y = 0.
+TrimodularIP/Introduction/Example.lean	14E5122E34CFB97E	GroupOptimization.TrimodularIP.Introduction.tightFeasible	eq:example	HELPER	Integer feasibility restricted to precisely the inequalities tight at v, with no added lower bound on x.
+TrimodularIP/Introduction/Example.lean	14E5122E34CFB97E	GroupOptimization.TrimodularIP.Introduction.tight_optimum	eq:example	PARTIAL	Over tight rows alone, integrality gives x ≤ 0 and y ≤ 0. Only the origin attains objective zero.
+TrimodularIP/Introduction/Example.lean	14E5122E34CFB97E	GroupOptimization.TrimodularIP.Introduction.omitted_row	eq:example	PARTIAL	The fourth inequality has slack 1/3 at the LP optimum and is violated by the origin.
+TrimodularIP/Introduction/Example.lean	14E5122E34CFB97E	GroupOptimization.TrimodularIP.Introduction.integer_optimum	eq:example	PARTIAL	The full integer system forces x = 0 and y ≤ −1. The feasible point (0,−1) uniquely maximizes the objective at −1.
+TrimodularIP/Introduction/Example.lean	14E5122E34CFB97E	GroupOptimization.TrimodularIP.Introduction.correct	eq:example	PARTIAL	Checks the rank-minor promise and full integer optimum against the challenge maximization predicate. The LP and tight-system assertions are separate.

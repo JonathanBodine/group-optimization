@@ -1,0 +1,3 @@
+File	SHA	Name	Label	Verdict	Scope
+TrimodularIP/Rounding/Capped.lean	336264546925A711	GroupOptimization.TrimodularIP.Batching.System.reach_last_capped	lem:dyadic	HELPER	Truncates at each new scale before using the bound d times list size ≤ T, including the final scale. The power-of-two capacity is exact. A complete rounding pass and logBudget_step propagate the logarithmic estimate to 1/T, preserving the cap and cone reserve.
+TrimodularIP/Rounding/Capped.lean	336264546925A711	GroupOptimization.TrimodularIP.Batching.System.Stage.last_tolerance	lem:dyadic	HELPER	Uses T(1/T) = 1 and the large-target condition to relax the final logarithmic budget to the existing 1/50 allowance, keeping the same list and total for the final cardinality and row estimates.

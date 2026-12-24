@@ -1,0 +1,30 @@
+File	SHA	Name	Label	Verdict	Scope
+TrimodularIP/SearchCode/Compose.lean	1C25A20EEC9853E4	GroupOptimization.TrimodularIP.Margin.Procedure.pull	lem:distance	HELPER	Restrict problem family
+TrimodularIP/SearchCode/Compose.lean	1C25A20EEC9853E4	GroupOptimization.TrimodularIP.Margin.Procedure.pre	lem:distance	HELPER	Precompose computable input
+TrimodularIP/SearchCode/Compose.lean	1C25A20EEC9853E4	GroupOptimization.TrimodularIP.Margin.Procedure.mono	lem:distance	HELPER	Strengthen output to implied target
+TrimodularIP/SearchCode/Compose.lean	1C25A20EEC9853E4	GroupOptimization.TrimodularIP.Margin.Procedure.branch	lem:distance	HELPER	Combine two branch procedures
+TrimodularIP/SearchCode/Compose.lean	1C25A20EEC9853E4	GroupOptimization.TrimodularIP.Margin.Binary.result	lem:distance	HELPER	Deterministic output realizes relation
+TrimodularIP/SearchCode/Compose.lean	1C25A20EEC9853E4	GroupOptimization.TrimodularIP.Margin.Binary.integer	lem:distance	HELPER	Seeded integral arithmetic composition
+TrimodularIP/SearchCode/Compose.lean	1C25A20EEC9853E4	GroupOptimization.TrimodularIP.Margin.Binary.tab	lem:distance	HELPER	Binary finite tabulation
+TrimodularIP/SearchCode/Compose.lean	1C25A20EEC9853E4	GroupOptimization.TrimodularIP.Margin.Procedure.tab	lem:distance	HELPER	Uniform tabulation of relational answers
+TrimodularIP/SearchCode/Labels.lean	82787502D0F25339	GroupOptimization.TrimodularIP.Label.packed	lem:denom3-test	HELPER	Tagged optional integer vector
+TrimodularIP/SearchCode/Labels.lean	82787502D0F25339	GroupOptimization.TrimodularIP.Label.packCode	lem:denom3-test	HELPER	Convert integer optimization answer
+TrimodularIP/SearchCode/Labels.lean	82787502D0F25339	GroupOptimization.TrimodularIP.Label.optimizeBinary	lem:denom3-test	HELPER	Timed label solver using small-order TU assumptions
+TrimodularIP/SearchCode/Labels.lean	82787502D0F25339	GroupOptimization.TrimodularIP.Margin.Code.residueCode	lem:denom3-test	HELPER	Build denominator-three residue input
+TrimodularIP/SearchCode/Labels.lean	82787502D0F25339	GroupOptimization.TrimodularIP.Margin.Code.residueBinary	lem:denom3-test	HELPER	Compute one residue optimizer
+TrimodularIP/SearchCode/Labels.lean	82787502D0F25339	GroupOptimization.TrimodularIP.Margin.Code.halfCode	lem:denom3-test	HELPER	Filter by strict half price
+TrimodularIP/SearchCode/PriceJob.lean	08AE54C4298580AA	GroupOptimization.TrimodularIP.PriceJob	lem:denom3-test	HELPER	Positive-dimensional price job storing mathematical point externally
+TrimodularIP/SearchCode/PriceJob.lean	08AE54C4298580AA	GroupOptimization.TrimodularIP.PriceJob.data	lem:denom3-test	HELPER	Data payload omits target
+TrimodularIP/SearchCode/PriceJob.lean	08AE54C4298580AA	GroupOptimization.TrimodularIP.PriceJob.src	lem:denom3-test	HELPER	Seeded source
+TrimodularIP/SearchCode/PriceJob.lean	08AE54C4298580AA	GroupOptimization.TrimodularIP.PriceJob.problem	lem:denom3-test	HELPER	Price projection and hidden subset
+TrimodularIP/SearchCode/PriceJob.lean	08AE54C4298580AA	GroupOptimization.TrimodularIP.PriceJob.nonempty	lem:denom3-test	HELPER	Zero price supplies relaxed point
+TrimodularIP/SearchCode/PriceJob.lean	08AE54C4298580AA	GroupOptimization.TrimodularIP.PriceJob.probedata	lem:denom3-test	HELPER	Fraction query payload
+TrimodularIP/SearchCode/PriceJob.lean	08AE54C4298580AA	GroupOptimization.TrimodularIP.PriceJob.allowed	lem:denom3-test	HELPER	Legal relaxed price
+TrimodularIP/SearchCode/PriceJob.lean	08AE54C4298580AA	GroupOptimization.TrimodularIP.PriceJob.expensive	lem:denom3-test	HELPER	No cheap binary direction
+TrimodularIP/SearchCode/PriceJob.lean	08AE54C4298580AA	GroupOptimization.TrimodularIP.PriceJob.qualifies	lem:denom3-test	HELPER	Abstract legal response
+TrimodularIP/SearchCode/PriceJob.lean	08AE54C4298580AA	GroupOptimization.TrimodularIP.PriceJob.cheap	lem:denom3-test	HELPER	Cheap direction gives half-margin separator
+TrimodularIP/SearchCode/PriceJob.lean	08AE54C4298580AA	GroupOptimization.TrimodularIP.PriceJob.success	lem:denom3-test	HELPER	Halt with acceptable answer
+TrimodularIP/SearchCode/PriceJob.lean	08AE54C4298580AA	GroupOptimization.TrimodularIP.PriceJob.failure	lem:denom3-test	PARTIAL	Empty price set implies target existence at sufficiently large trial given mass bound
+TrimodularIP/SearchCode/PriceJob.lean	08AE54C4298580AA	GroupOptimization.TrimodularIP.PriceJob.Fallback	lem:denom3-test	HELPER	Uniform program required on expensive queries
+TrimodularIP/SearchCode/PriceJob.lean	08AE54C4298580AA	GroupOptimization.TrimodularIP.PriceJob.prepare	lem:denom3-test	HELPER	Generate price projection display
+TrimodularIP/SearchCode/PriceJob.lean	08AE54C4298580AA	GroupOptimization.TrimodularIP.PriceJob.inner_of_oracle	lem:denom3-test	PARTIAL	Timed inner price search conditional on legal fractional oracle

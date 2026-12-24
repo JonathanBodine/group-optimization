@@ -1,0 +1,56 @@
+File	SHA	Name	Label	Verdict	Scope
+TrimodularIP/Algorithm/Vertex.lean	543A8A0212963AD4	GroupOptimization.TrimodularIP.UnitBox.tight_sign	lem:chart	HELPER	Tight rows are oriented by the slack at the chosen point.
+TrimodularIP/Algorithm/Vertex.lean	543A8A0212963AD4	GroupOptimization.TrimodularIP.UnitBox.tight_selection	lem:chart	HELPER	The inward tight matrix is a signed selection of original rows.
+TrimodularIP/Algorithm/Vertex.lean	543A8A0212963AD4	GroupOptimization.TrimodularIP.UnitBox.tight_integer	lem:chart	HELPER	Inward tight rows have integral value at the chosen point.
+TrimodularIP/Algorithm/Vertex.lean	543A8A0212963AD4	GroupOptimization.TrimodularIP.UnitBox.slack_step	lem:chart	HELPER	Slack along an affine step.
+TrimodularIP/Algorithm/Vertex.lean	543A8A0212963AD4	GroupOptimization.TrimodularIP.UnitBox.zero_step	lem:chart	HELPER	A tight-kernel direction preserves tight slacks.
+TrimodularIP/Algorithm/Vertex.lean	543A8A0212963AD4	GroupOptimization.TrimodularIP.UnitBox.small_step	lem:chart	HELPER	Small steps in any tight-kernel direction preserve feasibility.
+TrimodularIP/Algorithm/Vertex.lean	543A8A0212963AD4	GroupOptimization.TrimodularIP.UnitBox.Vertex.full	lem:chart	HELPER	The tight matrix of a vertex has full column rank.
+TrimodularIP/Algorithm/Vertex.lean	543A8A0212963AD4	GroupOptimization.TrimodularIP.UnitBox.Vertex.basis_exists	lem:chart	HELPER	Some ordered selection of tight rows is nonsingular.
+TrimodularIP/Algorithm/Frame.lean	3E305CC8E1231C21	GroupOptimization.TrimodularIP.UnitBox.Frame	lem:chart	HELPER	Core data for the chart before loose-row, minor and ray consequences.
+TrimodularIP/Algorithm/Frame.lean	3E305CC8E1231C21	GroupOptimization.TrimodularIP.UnitBox.Frame.nonsing	lem:chart	HELPER	The chart basis is nonsingular.
+TrimodularIP/Algorithm/Frame.lean	3E305CC8E1231C21	GroupOptimization.TrimodularIP.UnitBox.Frame.minors	lem:chart	HELPER	All transformed square minors are bounded by 3/p.
+TrimodularIP/Algorithm/Frame.lean	3E305CC8E1231C21	GroupOptimization.TrimodularIP.UnitBox.Frame.mixed	lem:chart	HELPER	The bound holds for stacked tight and signed transformed rows.
+TrimodularIP/Algorithm/Frame.lean	3E305CC8E1231C21	GroupOptimization.TrimodularIP.UnitBox.frame_tu	lem:chart	HELPER	Integrality and minor bound imply TU for either denominator.
+TrimodularIP/Algorithm/Frame.lean	3E305CC8E1231C21	GroupOptimization.TrimodularIP.UnitBox.frame_identity	lem:chart	HELPER	The selected tight rows become identity rows.
+TrimodularIP/Algorithm/Frame.lean	3E305CC8E1231C21	GroupOptimization.TrimodularIP.UnitBox.original_bounds	lem:chart	HELPER	Pass the order-n determinant hypothesis to real coefficients.
+TrimodularIP/Algorithm/Frame.lean	3E305CC8E1231C21	GroupOptimization.TrimodularIP.UnitBox.frame_of_basis	lem:chart	PARTIAL	For every nonsingular tight basis, derive denominator, determinant, TU, identity rows and a chart congruence.
+TrimodularIP/Algorithm/Loose.lean	7F7E138C0E75AD7C	GroupOptimization.TrimodularIP.UnitBox.loose_nonintegral	lem:chart	HELPER	An interior slack excludes integral row value.
+TrimodularIP/Algorithm/Loose.lean	7F7E138C0E75AD7C	GroupOptimization.TrimodularIP.UnitBox.loose_signed	lem:chart	HELPER	Either sign of a loose row has nonintegral value.
+TrimodularIP/Algorithm/Loose.lean	7F7E138C0E75AD7C	GroupOptimization.TrimodularIP.UnitBox.Frame.looseTest	lem:chart	PARTIAL	The scaled transformed loose row of either sign tests integrality and has circuit bound three.
+TrimodularIP/Algorithm/Thirds.lean	4FE31B4028F56A4C	GroupOptimization.TrimodularIP.UnitBox.loose_thirds	lem:chart	HELPER	Loose slack is one or two thirds.
+TrimodularIP/Algorithm/Thirds.lean	4FE31B4028F56A4C	GroupOptimization.TrimodularIP.UnitBox.loose_signed_rows	lem:chart	HELPER	Complementing loose rows is a signed selection.
+TrimodularIP/Algorithm/Thirds.lean	4FE31B4028F56A4C	GroupOptimization.TrimodularIP.UnitBox.complemented_value	lem:chart	HELPER	Normalized slack is one third with triple row value one modulo three.
+TrimodularIP/Algorithm/Thirds.lean	4FE31B4028F56A4C	GroupOptimization.TrimodularIP.UnitBox.Frame.normalized_row	lem:chart	HELPER	The scaled normalized row kills the basis lattice and evaluates to one at the translated origin modulo three.
+TrimodularIP/Algorithm/Thirds.lean	4FE31B4028F56A4C	GroupOptimization.TrimodularIP.UnitBox.Frame.thirds	lem:chart	PARTIAL	With denominator three and loose rows, obtain mass hypotheses and integrality target two.
+TrimodularIP/Algorithm/Thirds.lean	4FE31B4028F56A4C	GroupOptimization.TrimodularIP.UnitBox.Frame.coordinates	lem:chart	HELPER	Assemble the chart conclusions from the frame.
+TrimodularIP/Algorithm/Thirds.lean	4FE31B4028F56A4C	GroupOptimization.TrimodularIP.coordinatesAtFractionalVertex	lem:chart	MATCH	Every fractional vertex admits a tight basis. Every such basis satisfies all four clauses, including both signs, the conditional thirds claim and primitive ray decompositions.
+TrimodularIP/Structure/CircuitRow.lean	0524AAFDA07E673F	GroupOptimization.TrimodularIP.signed_circuit_row	lem:chart	HELPER	Full minor control of the stack bounds every extra row on signed position circuits.
+TrimodularIP/Negative/Chart.lean	DA4DE5257DCDBDCC	GroupOptimization.TrimodularIP.Negative.gain_row	thm:negative	HELPER	Represent each gain in position coordinates by an integral row.
+TrimodularIP/Negative/Chart.lean	DA4DE5257DCDBDCC	GroupOptimization.TrimodularIP.Negative.extend_loss	thm:negative	HELPER	Extend linear loss from chart to position coordinates.
+TrimodularIP/Negative/Chart.lean	DA4DE5257DCDBDCC	GroupOptimization.TrimodularIP.Negative.signed_bound	thm:negative	HELPER	All signed position circuits satisfy the gain bound of three.
+TrimodularIP/Negative/Counts.lean	A4DAC568DF58208F	GroupOptimization.TrimodularIP.Negative.pay	thm:negative	HELPER	Real linear form of an integer position row.
+TrimodularIP/Negative/Counts.lean	A4DAC568DF58208F	GroupOptimization.TrimodularIP.Negative.pay_cast	thm:negative	HELPER	Position evaluation commutes with integer inclusion.
+TrimodularIP/Negative/Counts.lean	A4DAC568DF58208F	GroupOptimization.TrimodularIP.Negative.cast_nn	thm:negative	HELPER	Nonnegativity is preserved by casting.
+TrimodularIP/Negative/Counts.lean	A4DAC568DF58208F	GroupOptimization.TrimodularIP.Negative.pay_nn	thm:negative	HELPER	A nonnegative row pays nonnegatively on the orthant.
+TrimodularIP/Negative/Counts.lean	A4DAC568DF58208F	GroupOptimization.TrimodularIP.Negative.pay_mono	thm:negative	HELPER	Monotonicity of a nonnegative row on ordered vectors.
+TrimodularIP/Negative/Counts.lean	A4DAC568DF58208F	GroupOptimization.TrimodularIP.Negative.dot_zero	thm:negative	HELPER	A nonnegative row vanishing on a positive vector misses its support.
+TrimodularIP/Negative/Counts.lean	A4DAC568DF58208F	GroupOptimization.TrimodularIP.Negative.pay_zero_of_subset	thm:negative	HELPER	Zero value extends to all vectors on the same support.
+TrimodularIP/Negative/Counts.lean	A4DAC568DF58208F	GroupOptimization.TrimodularIP.Negative.pay_nonneg_row	thm:negative	HELPER	Represent a price by a nonnegative integral row on a unit space.
+TrimodularIP/Negative/Counts.lean	A4DAC568DF58208F	GroupOptimization.TrimodularIP.Negative.copies	thm:negative	HELPER	Repeated positions realize integral nonnegative multiplicities.
+TrimodularIP/Negative/Counts.lean	A4DAC568DF58208F	GroupOptimization.TrimodularIP.Negative.markRow	thm:negative	HELPER	Integer row counting selected copies.
+TrimodularIP/Negative/Counts.lean	A4DAC568DF58208F	GroupOptimization.TrimodularIP.Negative.markRow_nn	thm:negative	HELPER	Selected mark row is nonnegative.
+TrimodularIP/Negative/Counts.lean	A4DAC568DF58208F	GroupOptimization.TrimodularIP.Negative.markRow_dot	thm:negative	HELPER	Selected mark evaluation is the sum over copies.
+TrimodularIP/Negative/Counts.lean	A4DAC568DF58208F	GroupOptimization.TrimodularIP.Negative.markRow_card	thm:negative	HELPER	Evaluation on a nonnegative circuit counts selected marks hit.
+TrimodularIP/Negative/Counts.lean	A4DAC568DF58208F	GroupOptimization.TrimodularIP.Negative.parts	thm:negative	HELPER	Positive and negative parts recover signed and absolute values.
+TrimodularIP/Negative/Prune.lean	475698E3F68C217B	GroupOptimization.TrimodularIP.Negative.cheap_negative	thm:negative	HELPER	The negative part of a suitable row has cost bounded by the auxiliary price.
+TrimodularIP/Negative/Prune.lean	475698E3F68C217B	GroupOptimization.TrimodularIP.Negative.prune	thm:negative	HELPER	At least two fifths survive with the signed form vanishing throughout their support.
+TrimodularIP/Negative/Select.lean	AD9DCB274067582C	GroupOptimization.TrimodularIP.Negative.epsilon	thm:negative	HELPER	The extraction cutoff is ten to the power minus twenty-four.
+TrimodularIP/Negative/Select.lean	AD9DCB274067582C	GroupOptimization.TrimodularIP.Negative.select	thm:negative	HELPER	Assumes the marked switch and clique inputs. Selects many entries and a row hitting each once with the required loss test.
+TrimodularIP/Negative/Select.lean	AD9DCB274067582C	GroupOptimization.TrimodularIP.Negative.batch	thm:negative	HELPER	Conditional extraction in position coordinates with a support allowing only zero or two marks.
+TrimodularIP/Negative/Extraction.lean	162433EED02DE1C9	GroupOptimization.TrimodularIP.Negative.face_circuit	thm:negative	HELPER	A position ray fixed off the face remains a circuit in the restriction.
+TrimodularIP/Negative/Extraction.lean	162433EED02DE1C9	GroupOptimization.TrimodularIP.Negative.sum_positions	thm:negative	HELPER	Chart totals transport to sums of position vectors including multiplicities.
+TrimodularIP/Negative/Extraction.lean	162433EED02DE1C9	GroupOptimization.TrimodularIP.Negative.extracts	thm:negative	HELPER	Conditional transfer of good batches to chart multisets with the stated epsilon and factor 1/120.
+TrimodularIP/Negative/Theorem.lean	997E6D7A7B90BC65	GroupOptimization.TrimodularIP.Packing.member	thm:negative	HELPER	Positive-weight entries belong to the packing support face.
+TrimodularIP/Negative/Theorem.lean	997E6D7A7B90BC65	GroupOptimization.TrimodularIP.Negative.extract_face	thm:negative	HELPER	Transfer the conditional extraction bound to a face with nonpositive gain.
+TrimodularIP/Negative/Theorem.lean	997E6D7A7B90BC65	GroupOptimization.TrimodularIP.negativeGains	thm:negative	PARTIAL	Uniform bound with no support-face residue restriction, conditional on integral decompositions, the no-clique result and marked switches.

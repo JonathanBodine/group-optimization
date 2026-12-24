@@ -1,0 +1,16 @@
+File	SHA	Name	Label	Verdict	Scope
+TrimodularIP/RepresentativeCode/MinCode.lean	A3FA7291574051F7	GroupOptimization.TrimodularIP.RepresentativeCode.Minimum.signedCode	thm:rep	HELPER	Compute a conforming equivalent row of bounded magnitude and no greater cost using exact sign masks.
+TrimodularIP/RepresentativeCode/MinCode.lean	A3FA7291574051F7	GroupOptimization.TrimodularIP.RepresentativeCode.Minimum.magnitudeCode	thm:rep	HELPER	Magnitude of a given row.
+TrimodularIP/RepresentativeCode/MinCode.lean	A3FA7291574051F7	GroupOptimization.TrimodularIP.RepresentativeCode.Minimum.absoluteCode	thm:rep	HELPER	Compute an equivalent integer row and certify its cost by a real box witness.
+TrimodularIP/RepresentativeCode/Pieces.lean	1F88E30283C86330	GroupOptimization.TrimodularIP.RepresentativeCode.Pieces.edges	prop:rep-from-split	HELPER	Equations for constant labels on fundamental circuit supports.
+TrimodularIP/RepresentativeCode/Pieces.lean	1F88E30283C86330	GroupOptimization.TrimodularIP.RepresentativeCode.Pieces.edges_iff	prop:rep-from-split	HELPER	Equation kernel equals endpoint equalities.
+TrimodularIP/RepresentativeCode/Pieces.lean	1F88E30283C86330	GroupOptimization.TrimodularIP.RepresentativeCode.Pieces.key	prop:rep-from-split	HELPER	Canonical component labels.
+TrimodularIP/RepresentativeCode/Pieces.lean	1F88E30283C86330	GroupOptimization.TrimodularIP.RepresentativeCode.Pieces.column	prop:rep-from-split	HELPER	Coordinate columns are circuits.
+TrimodularIP/RepresentativeCode/Pieces.lean	1F88E30283C86330	GroupOptimization.TrimodularIP.RepresentativeCode.Pieces.same	prop:rep-from-split	HELPER	Equal labels at edge endpoints.
+TrimodularIP/RepresentativeCode/Pieces.lean	1F88E30283C86330	GroupOptimization.TrimodularIP.RepresentativeCode.Pieces.related	prop:rep-from-split	HELPER	Equal labels at an active position imply circuit connectivity.
+TrimodularIP/RepresentativeCode/Pieces.lean	1F88E30283C86330	GroupOptimization.TrimodularIP.RepresentativeCode.Pieces.expandInt	prop:rep-from-split	HELPER	Integral reconstruction from pivot coordinates.
+TrimodularIP/RepresentativeCode/Pieces.lean	1F88E30283C86330	GroupOptimization.TrimodularIP.RepresentativeCode.Pieces.name_eq	prop:rep-from-split	HELPER	Common circuit implies equal labels.
+TrimodularIP/RepresentativeCode/Pieces.lean	1F88E30283C86330	GroupOptimization.TrimodularIP.RepresentativeCode.Pieces.active	prop:rep-from-split	HELPER	Activity detected by a nonzero entry.
+TrimodularIP/RepresentativeCode/Pieces.lean	1F88E30283C86330	GroupOptimization.TrimodularIP.RepresentativeCode.Pieces.trivial_iff	prop:rep-from-split	HELPER	Trivial components recognized from divisibility on fundamental circuits.
+TrimodularIP/RepresentativeCode/PiecesCode.lean	6358BDDF694F497F	GroupOptimization.TrimodularIP.RepresentativeCode.Pieces.edgesCode	prop:rep-from-split	HELPER	Compute the edge matrix.
+TrimodularIP/RepresentativeCode/PiecesCode.lean	6358BDDF694F497F	GroupOptimization.TrimodularIP.RepresentativeCode.Pieces.checkCode	prop:rep-from-split	HELPER	Timed divisibility by two or three under a signed bound.

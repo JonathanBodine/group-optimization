@@ -1,0 +1,2 @@
+File	SHA	Name	Label	Verdict	Scope
+TrimodularIP/Timing/ResiduesCode.lean	CC61D17282A3D0D5	GroupOptimization.TrimodularIP.Short.Basis.rowCode	prop:unit	HELPER	Read the pivot sign to orient selected residue row

@@ -1,0 +1,367 @@
+File	SHA	Name	Label	Verdict	Scope
+TrimodularIP/Representatives/CircuitLifts.lean	A05234E025E82558	GroupOptimization.TrimodularIP.Representatives.hide_add	lem:tu-basics	HELPER	Projection preserves sums.
+TrimodularIP/Representatives/CircuitLifts.lean	A05234E025E82558	GroupOptimization.TrimodularIP.Representatives.hide_sub	lem:tu-basics	HELPER	Projection preserves differences.
+TrimodularIP/Representatives/CircuitLifts.lean	A05234E025E82558	GroupOptimization.TrimodularIP.Representatives.hide_smul	lem:tu-basics	HELPER	Projection preserves real scaling.
+TrimodularIP/Representatives/CircuitLifts.lean	A05234E025E82558	GroupOptimization.TrimodularIP.Representatives.hide_support	lem:tu-basics	HELPER	Projected support removes S.
+TrimodularIP/Representatives/CircuitLifts.lean	A05234E025E82558	GroupOptimization.TrimodularIP.Representatives.hideInt	lem:tu-basics	HELPER	Integral projection homomorphism.
+TrimodularIP/Representatives/CircuitLifts.lean	A05234E025E82558	GroupOptimization.TrimodularIP.Representatives.real_sub	lem:tu-basics	HELPER	Real embedding preserves subtraction.
+TrimodularIP/Representatives/CircuitLifts.lean	A05234E025E82558	GroupOptimization.TrimodularIP.Representatives.real_add	lem:tu-basics	HELPER	Real embedding preserves addition.
+TrimodularIP/Representatives/CircuitLifts.lean	A05234E025E82558	GroupOptimization.TrimodularIP.Representatives.real_zsmul	lem:tu-basics	HELPER	Integer scaling embeds as real scaling.
+TrimodularIP/Representatives/CircuitLifts.lean	A05234E025E82558	GroupOptimization.TrimodularIP.Representatives.circuitLift	lem:tu-basics	HELPER	Lift is a circuit if no nonzero hidden vector fits its support.
+TrimodularIP/Representatives/CircuitLifts.lean	A05234E025E82558	GroupOptimization.TrimodularIP.Representatives.integerMultiple	lem:tu-basics	HELPER	Integral vectors supported in a unit circuit are integer multiples.
+TrimodularIP/Representatives/CircuitLifts.lean	A05234E025E82558	GroupOptimization.TrimodularIP.Representatives.subtractLift	lem:tu-basics	HELPER	Difference of overlapping circuits is a circuit under the projected circuit hypothesis.
+TrimodularIP/Representatives/Components.lean	E4E08CEB10F347F7	GroupOptimization.TrimodularIP.Representatives.fromCircuits	lem:tu-basics	HELPER	Containment tested on circuits.
+TrimodularIP/Representatives/Components.lean	E4E08CEB10F347F7	GroupOptimization.TrimodularIP.Representatives.formKernel	lem:tu-basics	HELPER	Integral kernel of a real form.
+TrimodularIP/Representatives/Components.lean	E4E08CEB10F347F7	GroupOptimization.TrimodularIP.Representatives.seesForm	lem:tu-basics	HELPER	Nonzero form seen by some circuit.
+TrimodularIP/Representatives/Components.lean	E4E08CEB10F347F7	GroupOptimization.TrimodularIP.Representatives.splitForm	lem:tu-basics	PARTIAL	Clause (e) split into two circuits seeing the form given circuit connectivity.
+TrimodularIP/Representatives/Components.lean	E4E08CEB10F347F7	GroupOptimization.TrimodularIP.Representatives.bothForms	lem:tu-basics	PARTIAL	Two nonvanishing forms seen jointly on a circuit-connected space.
+TrimodularIP/Representatives/Components.lean	E4E08CEB10F347F7	GroupOptimization.TrimodularIP.Representatives.generatesForm	lem:tu-basics	PARTIAL	Circuits seeing the form generate the integral lattice given connectivity.
+TrimodularIP/Representatives/Components.lean	E4E08CEB10F347F7	GroupOptimization.TrimodularIP.Representatives.piece	lem:tu-basics	HELPER	Shared-circuit component of a coordinate.
+TrimodularIP/Representatives/Components.lean	E4E08CEB10F347F7	GroupOptimization.TrimodularIP.Representatives.piece_symm	lem:tu-basics	HELPER	Symmetry of shared incidence.
+TrimodularIP/Representatives/Components.lean	E4E08CEB10F347F7	GroupOptimization.TrimodularIP.Representatives.piece_trans	lem:tu-basics	HELPER	Transitivity of shared incidence in a unit space.
+TrimodularIP/Representatives/Components.lean	E4E08CEB10F347F7	GroupOptimization.TrimodularIP.Representatives.piece_eq	lem:tu-basics	HELPER	Incident coordinates have identical components.
+TrimodularIP/Representatives/Components.lean	E4E08CEB10F347F7	GroupOptimization.TrimodularIP.Representatives.piece_self	lem:tu-basics	HELPER	Active coordinate belongs to its component.
+TrimodularIP/Representatives/Components.lean	E4E08CEB10F347F7	GroupOptimization.TrimodularIP.Representatives.circuit_piece	lem:tu-basics	HELPER	Circuit support lies in each incident component.
+TrimodularIP/Representatives/Components.lean	E4E08CEB10F347F7	GroupOptimization.TrimodularIP.Representatives.connectedPiece	lem:tu-basics	HELPER	Component restriction is circuit-connected.
+TrimodularIP/Representatives/Components.lean	E4E08CEB10F347F7	GroupOptimization.TrimodularIP.Representatives.hide_components	lem:tu-basics	HELPER	Deleting a union of components stays in V.
+TrimodularIP/Representatives/Components.lean	E4E08CEB10F347F7	GroupOptimization.TrimodularIP.Representatives.hide_piece	lem:tu-basics	HELPER	Deleting one component stays in V.
+TrimodularIP/Representatives/Components.lean	E4E08CEB10F347F7	GroupOptimization.TrimodularIP.Representatives.isolate_piece	lem:tu-basics	HELPER	Isolating a component gives its restriction.
+TrimodularIP/Representatives/Coordinates.lean	F350B3BE3325A8E7	GroupOptimization.TrimodularIP.Representatives.Separates	lem:tu-basics	HELPER	Trivial kernel of selected coordinates.
+TrimodularIP/Representatives/Coordinates.lean	F350B3BE3325A8E7	GroupOptimization.TrimodularIP.Representatives.Separates.ext	lem:tu-basics	HELPER	Selected coordinates determine each vector.
+TrimodularIP/Representatives/Coordinates.lean	F350B3BE3325A8E7	GroupOptimization.TrimodularIP.Representatives.Separates.mono	lem:tu-basics	HELPER	Supersets retain separation.
+TrimodularIP/Representatives/Coordinates.lean	F350B3BE3325A8E7	GroupOptimization.TrimodularIP.Representatives.separates_all	lem:tu-basics	HELPER	All coordinates separate.
+TrimodularIP/Representatives/Coordinates.lean	F350B3BE3325A8E7	GroupOptimization.TrimodularIP.Representatives.elementary_zero	lem:tu-basics	HELPER	Vanishing at one active coordinate forces a supported vector to vanish.
+TrimodularIP/Representatives/Coordinates.lean	F350B3BE3325A8E7	GroupOptimization.TrimodularIP.Representatives.circuit_restrict	lem:tu-basics	HELPER	Restriction retains circuits supported there.
+TrimodularIP/Representatives/Coordinates.lean	F350B3BE3325A8E7	GroupOptimization.TrimodularIP.Representatives.circuitOfZeroRows	lem:tu-basics	HELPER	Unit pivot and support minimality certify a circuit.
+TrimodularIP/Representatives/Coordinates.lean	F350B3BE3325A8E7	GroupOptimization.TrimodularIP.Representatives.CoordBasis	lem:tu-basics	HELPER	Separating coordinates with unit interpolation circuits.
+TrimodularIP/Representatives/Coordinates.lean	F350B3BE3325A8E7	GroupOptimization.TrimodularIP.Representatives.chooseBasis	lem:tu-basics	HELPER	Extract a coordinate basis from a separating set.
+TrimodularIP/Representatives/Coordinates.lean	F350B3BE3325A8E7	GroupOptimization.TrimodularIP.Representatives.adaptedBasis	lem:tu-basics	HELPER	Basis adapted to one circuit and pivot.
+TrimodularIP/Representatives/Coordinates.lean	F350B3BE3325A8E7	GroupOptimization.TrimodularIP.Representatives.CoordBasis.column_unique	lem:tu-basics	HELPER	Unit interpolation vector is a circuit.
+TrimodularIP/Representatives/Coordinates.lean	F350B3BE3325A8E7	GroupOptimization.TrimodularIP.Representatives.Column	lem:tu-basics	HELPER	Signed column with designated active coordinate.
+TrimodularIP/Representatives/Coordinates.lean	F350B3BE3325A8E7	GroupOptimization.TrimodularIP.Representatives.Column.neg	lem:tu-basics	HELPER	Column sign reversal.
+TrimodularIP/Representatives/Coordinates.lean	F350B3BE3325A8E7	GroupOptimization.TrimodularIP.Representatives.Column.mem	lem:tu-basics	HELPER	Column belongs to the ambient space.
+TrimodularIP/Representatives/Coordinates.lean	F350B3BE3325A8E7	GroupOptimization.TrimodularIP.Representatives.exchangeColumn	lem:tu-basics	HELPER	Equal nonzero entry permits column subtraction under the stated separation and pivot conditions.
+TrimodularIP/Representatives/Descent.lean	B095E30E4700C958	GroupOptimization.TrimodularIP.Representatives.Descends	lem:exterior	HELPER	Character equality after projection on every lattice point.
+TrimodularIP/Representatives/Descent.lean	B095E30E4700C958	GroupOptimization.TrimodularIP.Representatives.Descends.trans	lem:exterior	HELPER	Successive descents combine by union.
+TrimodularIP/Representatives/Descent.lean	B095E30E4700C958	GroupOptimization.TrimodularIP.Representatives.Descends.vanish	lem:exterior	HELPER	Character vanishes on the hidden lattice.
+TrimodularIP/Representatives/Descent.lean	B095E30E4700C958	GroupOptimization.TrimodularIP.Representatives.dot_hide	lem:exterior	HELPER	Visible rows ignore omitted coordinates.
+TrimodularIP/Representatives/Descent.lean	B095E30E4700C958	GroupOptimization.TrimodularIP.Representatives.visibleRow	lem:exterior	HELPER	Integral annihilator of the hidden space has a visible integral representative.
+TrimodularIP/Representatives/Descent.lean	B095E30E4700C958	GroupOptimization.TrimodularIP.Representatives.characterDescent	lem:exterior	HELPER	Vanishing on the hidden lattice gives integral descent.
+TrimodularIP/Representatives/Descent.lean	B095E30E4700C958	GroupOptimization.TrimodularIP.Representatives.descendPositive	lem:exterior	HELPER	Neutral positive circuits suffice on a nonnegative support.
+TrimodularIP/Representatives/Descent.lean	B095E30E4700C958	GroupOptimization.TrimodularIP.Representatives.Covers	lem:exterior	HELPER	Price lower bound for every positive charged circuit.
+TrimodularIP/Representatives/Descent.lean	B095E30E4700C958	GroupOptimization.TrimodularIP.Representatives.zeroPriceRepresentative	thm:rep	PARTIAL	Zero total price case gives a lattice representative of zero weighted cost, without the algorithm.
+TrimodularIP/Representatives/Exterior.lean	CA2672EA60D724BC	GroupOptimization.TrimodularIP.Representatives.BoundedGain	lem:exterior	HELPER	Uniform absolute gain bound on signed circuits.
+TrimodularIP/Representatives/Exterior.lean	CA2672EA60D724BC	GroupOptimization.TrimodularIP.Representatives.lostPrice	lem:exterior	HELPER	Agreement on omitted coordinates identifies lost prices.
+TrimodularIP/Representatives/Exterior.lean	CA2672EA60D724BC	GroupOptimization.TrimodularIP.Representatives.nonnegativeLoss	lem:exterior	HELPER	Nonnegative omitted entries cannot lower lifted price.
+TrimodularIP/Representatives/Exterior.lean	CA2672EA60D724BC	GroupOptimization.TrimodularIP.Representatives.BoundedGain.project	lem:exterior	HELPER	Gain bound survives projection away from a nonnegative support.
+TrimodularIP/Representatives/Exterior.lean	CA2672EA60D724BC	GroupOptimization.TrimodularIP.Representatives.descendPriced	lem:exterior	HELPER	One descent step loses at most six units of cover.
+TrimodularIP/Representatives/Exterior.lean	CA2672EA60D724BC	GroupOptimization.TrimodularIP.Representatives.union_hide	lem:exterior	HELPER	Two successive removed supports cover the original union.
+TrimodularIP/Representatives/Exterior.lean	CA2672EA60D724BC	GroupOptimization.TrimodularIP.Representatives.exteriorDescent	lem:exterior	MATCH	Character vanishes on hidden lattice and descends with cover 18 for unit spaces and positive modulus.
+TrimodularIP/Representatives/Exterior.lean	CA2672EA60D724BC	GroupOptimization.TrimodularIP.Representatives.descendingToExteriorProjection	lem:exterior	MATCH	TU specialization with the full hidden lattice and exterior positive charged circuit threshold 18.
+TrimodularIP/Representatives/K4.lean	4CC3D07F8BFEB982	GroupOptimization.TrimodularIP.Representatives.Triple	lem:k4	HELPER	Three real parameters.
+TrimodularIP/Representatives/K4.lean	4CC3D07F8BFEB982	GroupOptimization.TrimodularIP.Representatives.SignedCopy	lem:k4	HELPER	Sign chosen uniformly over parameters.
+TrimodularIP/Representatives/K4.lean	4CC3D07F8BFEB982	GroupOptimization.TrimodularIP.Representatives.SquareChart	lem:k4	HELPER	Injective parametrization onto the restriction with all six allowed row types and four required corners.
+TrimodularIP/Representatives/K4.lean	4CC3D07F8BFEB982	GroupOptimization.TrimodularIP.Representatives.SquareChart.dimension	lem:k4	HELPER	Chart forces dimension three.
+TrimodularIP/Representatives/K4.lean	4CC3D07F8BFEB982	GroupOptimization.TrimodularIP.Representatives.signed_of_factor	lem:k4	HELPER	Nonzero integral unit-bounded multiplier is a sign.
+TrimodularIP/Representatives/K4.lean	4CC3D07F8BFEB982	GroupOptimization.TrimodularIP.Representatives.ReducedPair.Cross.chart	lem:k4	HELPER	Linear parametrization from a crossing witness.
+TrimodularIP/Representatives/K4.lean	4CC3D07F8BFEB982	GroupOptimization.TrimodularIP.Representatives.ReducedPair.Cross.chart_apply	lem:k4	HELPER	Coordinate expansion in three witness vectors.
+TrimodularIP/Representatives/K4.lean	4CC3D07F8BFEB982	GroupOptimization.TrimodularIP.Representatives.ReducedPair.Cross.left_eq	lem:k4	HELPER	First distinguished coordinate equals parameter a.
+TrimodularIP/Representatives/K4.lean	4CC3D07F8BFEB982	GroupOptimization.TrimodularIP.Representatives.ReducedPair.Cross.right_eq	lem:k4	HELPER	Second distinguished coordinate equals parameter b.
+TrimodularIP/Representatives/K4.lean	4CC3D07F8BFEB982	GroupOptimization.TrimodularIP.Representatives.ReducedPair.Cross.zero_corner	lem:k4	HELPER	Witness coordinate yields the c corner.
+TrimodularIP/Representatives/K4.lean	4CC3D07F8BFEB982	GroupOptimization.TrimodularIP.Representatives.ReducedPair.Cross.chart_injective	lem:k4	HELPER	Parametrization has trivial kernel.
+TrimodularIP/Representatives/K4.lean	4CC3D07F8BFEB982	GroupOptimization.TrimodularIP.Representatives.ReducedPair.Cross.chart_range	lem:k4	HELPER	Parametrization covers the restricted space.
+TrimodularIP/Representatives/K4.lean	4CC3D07F8BFEB982	GroupOptimization.TrimodularIP.Representatives.ReducedPair.Cross.zero_entry	lem:k4	HELPER	Outside the first support at least one auxiliary entry vanishes.
+TrimodularIP/Representatives/K4.lean	4CC3D07F8BFEB982	GroupOptimization.TrimodularIP.Representatives.ReducedPair.Cross.square	lem:k4	HELPER	Crossing witness supplies every square chart clause.
+TrimodularIP/Representatives/K4.lean	4CC3D07F8BFEB982	GroupOptimization.TrimodularIP.Representatives.squareRestriction	lem:k4	MATCH	Opposite products give a three-dimensional zero restriction retaining both coordinates and all four signed corners in a unit space.
+TrimodularIP/Representatives/K4.lean	4CC3D07F8BFEB982	GroupOptimization.TrimodularIP.Representatives.oppositeSignRatios	lem:k4	MATCH	TU kernel specialization retains both coordinates, classifies every row and requires each corner form.
+TrimodularIP/Representatives/Graph.lean	597F04C6BBE64987	GroupOptimization.TrimodularIP.Representatives.graphMap	lem:color-exist	HELPER	Append real form evaluations.
+TrimodularIP/Representatives/Graph.lean	597F04C6BBE64987	GroupOptimization.TrimodularIP.Representatives.graphVec	lem:color-exist	HELPER	Append integral evaluations.
+TrimodularIP/Representatives/Graph.lean	597F04C6BBE64987	GroupOptimization.TrimodularIP.Representatives.graph	lem:color-exist	HELPER	Graph as a linear image.
+TrimodularIP/Representatives/Graph.lean	597F04C6BBE64987	GroupOptimization.TrimodularIP.Representatives.graphMap_inl	lem:color-exist	HELPER	Original real coordinates preserved.
+TrimodularIP/Representatives/Graph.lean	597F04C6BBE64987	GroupOptimization.TrimodularIP.Representatives.graphMap_inr	lem:color-exist	HELPER	Appended real entries are form readings.
+TrimodularIP/Representatives/Graph.lean	597F04C6BBE64987	GroupOptimization.TrimodularIP.Representatives.graphVec_inl	lem:color-exist	HELPER	Original integer coordinates preserved.
+TrimodularIP/Representatives/Graph.lean	597F04C6BBE64987	GroupOptimization.TrimodularIP.Representatives.graphVec_inr	lem:color-exist	HELPER	Appended integer entries are form readings.
+TrimodularIP/Representatives/Graph.lean	597F04C6BBE64987	GroupOptimization.TrimodularIP.Representatives.real_graphVec	lem:color-exist	HELPER	Graph commutes with real embedding.
+TrimodularIP/Representatives/Graph.lean	597F04C6BBE64987	GroupOptimization.TrimodularIP.Representatives.graphMap_injective	lem:color-exist	HELPER	Appending forms is injective.
+TrimodularIP/Representatives/Graph.lean	597F04C6BBE64987	GroupOptimization.TrimodularIP.Representatives.graphMap_mem	lem:color-exist	HELPER	Image of a base vector belongs to graph.
+TrimodularIP/Representatives/Graph.lean	597F04C6BBE64987	GroupOptimization.TrimodularIP.Representatives.graph_mem	lem:color-exist	HELPER	Graph membership by a base lift.
+TrimodularIP/Representatives/Graph.lean	597F04C6BBE64987	GroupOptimization.TrimodularIP.Representatives.baseCircuit	lem:color-exist	HELPER	Base circuits lift to graph circuits.
+TrimodularIP/Representatives/Graph.lean	597F04C6BBE64987	GroupOptimization.TrimodularIP.Representatives.form_bound	lem:color-exist	HELPER	Unit graph bounds every appended reading on base circuits.
+TrimodularIP/Representatives/Graph.lean	597F04C6BBE64987	GroupOptimization.TrimodularIP.Representatives.graph_inside	lem:color-exist	HELPER	Restriction commutes with appending forms.
+TrimodularIP/Representatives/Graph.lean	597F04C6BBE64987	GroupOptimization.TrimodularIP.Representatives.keepForms	lem:color-exist	HELPER	Zero omitted forms.
+TrimodularIP/Representatives/Graph.lean	597F04C6BBE64987	GroupOptimization.TrimodularIP.Representatives.graph_keep	lem:color-exist	HELPER	Keeping forms amounts to projection.
+TrimodularIP/Representatives/Graph.lean	597F04C6BBE64987	GroupOptimization.TrimodularIP.Representatives.unit_graph_inside	lem:color-exist	HELPER	Restriction retains a unit graph.
+TrimodularIP/Representatives/Graph.lean	597F04C6BBE64987	GroupOptimization.TrimodularIP.Representatives.unit_graph_keep	lem:color-exist	HELPER	Deleting appended forms retains a unit graph.
+TrimodularIP/Representatives/Lattice.lean	2F21220C83C44441	GroupOptimization.TrimodularIP.Representatives.pivotWeights	lem:tu-basics	HELPER	Pivoted integral sums have integral positive weights.
+TrimodularIP/Representatives/Lattice.lean	2F21220C83C44441	GroupOptimization.TrimodularIP.Representatives.integralDecomposition	lem:tu-basics	PARTIAL	Integral conformal decomposition of lattice vectors, without algorithm.
+TrimodularIP/Representatives/Lattice.lean	2F21220C83C44441	GroupOptimization.TrimodularIP.Representatives.fromConformal	lem:tu-basics	HELPER	Subgroup membership from conformal circuits.
+TrimodularIP/Representatives/Lattice.lean	2F21220C83C44441	GroupOptimization.TrimodularIP.Representatives.nonneg_of_conforms	lem:tu-basics	HELPER	Conformity preserves nonnegativity.
+TrimodularIP/Representatives/Lattice.lean	2F21220C83C44441	GroupOptimization.TrimodularIP.Representatives.fromPositive	lem:tu-basics	HELPER	Positive supported circuits suffice for nonnegative lattice vectors.
+TrimodularIP/Representatives/Lattice.lean	2F21220C83C44441	GroupOptimization.TrimodularIP.Representatives.positiveDifference	lem:tu-basics	HELPER	Signed lattice vector is a difference of nonnegative vectors on the same allowed support.
+TrimodularIP/Representatives/Lattice.lean	2F21220C83C44441	GroupOptimization.TrimodularIP.Representatives.fromSupportedPositive	lem:tu-basics	HELPER	Subgroup membership on a nonnegative support.
+TrimodularIP/Representatives/Lattice.lean	2F21220C83C44441	GroupOptimization.TrimodularIP.Representatives.lattice	lem:tu-basics	HELPER	Integral lattice subgroup.
+TrimodularIP/Representatives/Lattice.lean	2F21220C83C44441	GroupOptimization.TrimodularIP.Representatives.positiveGenerators	lem:tu-basics	PARTIAL	Positive circuits generate the lattice on the support of a nonnegative vector.
+TrimodularIP/Representatives/Lattice.lean	2F21220C83C44441	GroupOptimization.TrimodularIP.Representatives.neutral	lem:tu-basics	HELPER	Character kernel subgroup.
+TrimodularIP/Representatives/Marks.lean	A91CDB25F8AB9733	GroupOptimization.TrimodularIP.Representatives.ColoringSwitchMarks	prop:coloring-switch	HELPER	Marked consequence with repeated coordinates, vanishing price on D and factor 216. Does not encode the general algorithmic clause.
+TrimodularIP/Representatives/OppositePair.lean	5DBFE2D0F271FEDB	GroupOptimization.TrimodularIP.Representatives.OppositePair	lem:k4	HELPER	Opposite product witnesses oriented at a.
+TrimodularIP/Representatives/OppositePair.lean	5DBFE2D0F271FEDB	GroupOptimization.TrimodularIP.Representatives.ReducedPair	lem:k4	HELPER	Minimal joint support containing every circuit of restriction.
+TrimodularIP/Representatives/OppositePair.lean	5DBFE2D0F271FEDB	GroupOptimization.TrimodularIP.Representatives.orientPair	lem:k4	HELPER	Orient witnesses by sign.
+TrimodularIP/Representatives/OppositePair.lean	5DBFE2D0F271FEDB	GroupOptimization.TrimodularIP.Representatives.minimalRestriction	lem:k4	HELPER	Restrict while retaining a and b to obtain a reduced pair.
+TrimodularIP/Representatives/OppositePair.lean	5DBFE2D0F271FEDB	GroupOptimization.TrimodularIP.Representatives.ReducedPair.exclusive	lem:k4	HELPER	First support minus second.
+TrimodularIP/Representatives/OppositePair.lean	5DBFE2D0F271FEDB	GroupOptimization.TrimodularIP.Representatives.ReducedPair.exclusive_nonempty	lem:k4	HELPER	First support has a private coordinate.
+TrimodularIP/Representatives/OppositePair.lean	5DBFE2D0F271FEDB	GroupOptimization.TrimodularIP.Representatives.ReducedPair.meets_exclusive	lem:k4	HELPER	Circuits missing a meet the private set.
+TrimodularIP/Representatives/OppositePair.lean	5DBFE2D0F271FEDB	GroupOptimization.TrimodularIP.Representatives.ReducedPair.first_column	lem:k4	HELPER	First witness is a basis column under the zero condition.
+TrimodularIP/Representatives/OppositePair.lean	5DBFE2D0F271FEDB	GroupOptimization.TrimodularIP.Representatives.ReducedPair.Aligned	lem:k4	HELPER	Aligned column normalized at b.
+TrimodularIP/Representatives/OppositePair.lean	5DBFE2D0F271FEDB	GroupOptimization.TrimodularIP.Representatives.ReducedPair.alignedColumn	lem:k4	HELPER	Every other basis index has an aligned column.
+TrimodularIP/Representatives/Splitting.lean	3155113C05AB6036	GroupOptimization.TrimodularIP.Representatives.conformalOutside	lem:tu-basics	HELPER	Circuit outside a subgroup on the given support.
+TrimodularIP/Representatives/Splitting.lean	3155113C05AB6036	GroupOptimization.TrimodularIP.Representatives.outsideImage	lem:tu-basics	HELPER	Projection retains nonmembership modulo the projected subgroup.
+TrimodularIP/Representatives/Splitting.lean	3155113C05AB6036	GroupOptimization.TrimodularIP.Representatives.splitMeeting	lem:tu-basics	HELPER	Intersecting outside circuit splits a subgroup circuit.
+TrimodularIP/Representatives/Splitting.lean	3155113C05AB6036	GroupOptimization.TrimodularIP.Representatives.CircuitConnected	lem:tu-basics	HELPER	Common circuit for each pair of active positions.
+TrimodularIP/Representatives/Splitting.lean	3155113C05AB6036	GroupOptimization.TrimodularIP.Representatives.outsideAt	lem:tu-basics	HELPER	Outside circuit through any active coordinate.
+TrimodularIP/Representatives/Splitting.lean	3155113C05AB6036	GroupOptimization.TrimodularIP.Representatives.connectedSplit	lem:tu-basics	HELPER	Connected splitting for a general additive subgroup.
+TrimodularIP/Representatives/Splitting.lean	3155113C05AB6036	GroupOptimization.TrimodularIP.Representatives.projectedOutside	lem:tu-basics	HELPER	Projection admits an outside circuit whose zero extension is absent from V.
+TrimodularIP/Representatives/Splitting.lean	3155113C05AB6036	GroupOptimization.TrimodularIP.Representatives.chargedProjection	lem:tu-basics	HELPER	Nontrivial character descends to a charged projected circuit with nontrivial lift.
+TrimodularIP/Representatives/TwoColumns.lean	E433764C97B6FC6E	GroupOptimization.TrimodularIP.Representatives.ReducedPair.expansion	lem:k4	HELPER	Basis expansion in aligned columns.
+TrimodularIP/Representatives/TwoColumns.lean	E433764C97B6FC6E	GroupOptimization.TrimodularIP.Representatives.ReducedPair.missed	lem:k4	HELPER	Each private index is missed by a column.
+TrimodularIP/Representatives/TwoColumns.lean	E433764C97B6FC6E	GroupOptimization.TrimodularIP.Representatives.ReducedPair.incomparable	lem:k4	HELPER	Two distinct columns have incomparable private supports.
+TrimodularIP/Representatives/TwoColumns.lean	E433764C97B6FC6E	GroupOptimization.TrimodularIP.Representatives.ReducedPair.Cross	lem:k4	HELPER	Records pair, basis and crossing entries.
+TrimodularIP/Representatives/TwoColumns.lean	E433764C97B6FC6E	GroupOptimization.TrimodularIP.Representatives.ReducedPair.cross	lem:k4	HELPER	Reduced pair admits crossing data.
+TrimodularIP/Representatives/TwoColumns.lean	E433764C97B6FC6E	GroupOptimization.TrimodularIP.Representatives.ReducedPair.Cross.at_j	lem:k4	HELPER	Second column vanishes at first pivot.
+TrimodularIP/Representatives/TwoColumns.lean	E433764C97B6FC6E	GroupOptimization.TrimodularIP.Representatives.ReducedPair.Cross.at_k	lem:k4	HELPER	First column vanishes at second pivot.
+TrimodularIP/Representatives/TwoColumns.lean	E433764C97B6FC6E	GroupOptimization.TrimodularIP.Representatives.ReducedPair.Cross.span_on_three	lem:k4	HELPER	Expansion when other basis entries vanish.
+TrimodularIP/Representatives/TwoColumns.lean	E433764C97B6FC6E	GroupOptimization.TrimodularIP.Representatives.ReducedPair.Cross.doublePivot	lem:k4	HELPER	Double difference is a circuit.
+TrimodularIP/Representatives/TwoColumns.lean	E433764C97B6FC6E	GroupOptimization.TrimodularIP.Representatives.ReducedPair.Cross.pivot_active	lem:k4	HELPER	Double difference sees coordinates unique to the second witness.
+TrimodularIP/Representatives/TwoColumns.lean	E433764C97B6FC6E	GroupOptimization.TrimodularIP.Representatives.ReducedPair.Cross.no_more	lem:k4	HELPER	No further basis index exists.
+TrimodularIP/Representatives/TwoColumns.lean	E433764C97B6FC6E	GroupOptimization.TrimodularIP.Representatives.ReducedPair.Cross.span	lem:k4	HELPER	Three columns span the restriction.
+TrimodularIP/Rounding/BatchCount.lean	D956A47946555C53	GroupOptimization.TrimodularIP.Batching.batchSize	lem:dyadic	HELPER	Required square-root logarithmic extraction.
+TrimodularIP/Rounding/BatchCount.lean	D956A47946555C53	GroupOptimization.TrimodularIP.Batching.threshold	lem:dyadic	HELPER	Explicit large-list threshold.
+TrimodularIP/Rounding/BatchCount.lean	D956A47946555C53	GroupOptimization.TrimodularIP.Batching.potential	lem:dyadic	HELPER	Amortized extraction count potential.
+TrimodularIP/Rounding/BatchCount.lean	D956A47946555C53	GroupOptimization.TrimodularIP.Batching.budget	lem:dyadic	HELPER	Discrepancy budget.
+TrimodularIP/Rounding/BatchCount.lean	D956A47946555C53	GroupOptimization.TrimodularIP.Batching.scale	lem:dyadic	HELPER	Geometric scales ending at reciprocal T.
+TrimodularIP/Rounding/BatchCount.lean	D956A47946555C53	GroupOptimization.TrimodularIP.Batching.threshold_pos	lem:dyadic	HELPER	Threshold positive.
+TrimodularIP/Rounding/BatchCount.lean	D956A47946555C53	GroupOptimization.TrimodularIP.Batching.large_batch	lem:dyadic	HELPER	Large lists give at least 1000 times square root size.
+TrimodularIP/Rounding/BatchCount.lean	D956A47946555C53	GroupOptimization.TrimodularIP.Batching.potential_drop	lem:dyadic	HELPER	Removing a qualifying batch reduces potential by one.
+TrimodularIP/Rounding/BatchCount.lean	D956A47946555C53	GroupOptimization.TrimodularIP.Batching.budget_nonneg	lem:dyadic	HELPER	Budget nonnegative.
+TrimodularIP/Rounding/BatchCount.lean	D956A47946555C53	GroupOptimization.TrimodularIP.Batching.budget_small	lem:dyadic	HELPER	Budget capped at one fiftieth.
+TrimodularIP/Rounding/BatchCount.lean	D956A47946555C53	GroupOptimization.TrimodularIP.Batching.budget_step	lem:dyadic	HELPER	Doubled budget covers cumulative extraction costs.
+TrimodularIP/Rounding/BatchCount.lean	D956A47946555C53	GroupOptimization.TrimodularIP.Batching.scale_zero	lem:dyadic	HELPER	Terminal scale.
+TrimodularIP/Rounding/BatchCount.lean	D956A47946555C53	GroupOptimization.TrimodularIP.Batching.scale_double	lem:dyadic	HELPER	Doubling advances a scale.
+TrimodularIP/Rounding/BatchCount.lean	D956A47946555C53	GroupOptimization.TrimodularIP.Batching.scale_pos	lem:dyadic	HELPER	Positive scales.
+TrimodularIP/Rounding/BatchCount.lean	D956A47946555C53	GroupOptimization.TrimodularIP.Batching.scale_upper	lem:dyadic	HELPER	Every scale bounded by reciprocal T.
+TrimodularIP/Rounding/BatchCount.lean	D956A47946555C53	GroupOptimization.TrimodularIP.Batching.small_scale	lem:dyadic	HELPER	Arbitrarily small initial scale.
+TrimodularIP/Rounding/BatchCount.lean	D956A47946555C53	GroupOptimization.TrimodularIP.Batching.final_batch	lem:dyadic	HELPER	Final extraction exceeds TB under size assumptions.
+TrimodularIP/Rounding/BatchCount.lean	D956A47946555C53	GroupOptimization.TrimodularIP.Batching.target	lem:dyadic	HELPER	Explicit target from extraction, price and final bound.
+TrimodularIP/Rounding/BatchCount.lean	D956A47946555C53	GroupOptimization.TrimodularIP.Batching.target_bounds	lem:dyadic	HELPER	Target dominates each required cutoff.
+TrimodularIP/Rounding/BatchStep.lean	C3455F370F6779AC	GroupOptimization.TrimodularIP.Batching.Rays	lem:dyadic	HELPER	Multiset of integral vectors.
+TrimodularIP/Rounding/BatchStep.lean	C3455F370F6779AC	GroupOptimization.TrimodularIP.Batching.totalVec	lem:dyadic	HELPER	Real sum counting repetitions.
+TrimodularIP/Rounding/BatchStep.lean	C3455F370F6779AC	GroupOptimization.TrimodularIP.Batching.totalVec_empty	lem:dyadic	HELPER	Empty sum.
+TrimodularIP/Rounding/BatchStep.lean	C3455F370F6779AC	GroupOptimization.TrimodularIP.Batching.totalVec_cons	lem:dyadic	HELPER	Insertion adds one vector.
+TrimodularIP/Rounding/BatchStep.lean	C3455F370F6779AC	GroupOptimization.TrimodularIP.Batching.totalVec_add	lem:dyadic	HELPER	Union adds sums.
+TrimodularIP/Rounding/BatchStep.lean	C3455F370F6779AC	GroupOptimization.TrimodularIP.Batching.Fixed	lem:dyadic	HELPER	Vanishing on designated positions.
+TrimodularIP/Rounding/BatchStep.lean	C3455F370F6779AC	GroupOptimization.TrimodularIP.Batching.Eligible	lem:dyadic	HELPER	Cheap ray on the face at target height.
+TrimodularIP/Rounding/BatchStep.lean	C3455F370F6779AC	GroupOptimization.TrimodularIP.Batching.Good	lem:dyadic	HELPER	Every support-face ray has zero or target height.
+TrimodularIP/Rounding/BatchStep.lean	C3455F370F6779AC	GroupOptimization.TrimodularIP.Batching.Extracts	lem:dyadic	HELPER	Every nonempty eligible multiset contains a nonempty good submultiset of required size.
+TrimodularIP/Rounding/BatchStep.lean	C3455F370F6779AC	GroupOptimization.TrimodularIP.Batching.System	lem:dyadic	HELPER	Abstract rounding data with height a bounded row multiple.
+TrimodularIP/Rounding/BatchStep.lean	C3455F370F6779AC	GroupOptimization.TrimodularIP.Batching.System.ListOK	lem:dyadic	HELPER	All entries eligible.
+TrimodularIP/Rounding/BatchStep.lean	C3455F370F6779AC	GroupOptimization.TrimodularIP.Batching.System.credit	lem:dyadic	HELPER	Threshold times size minus loss.
+TrimodularIP/Rounding/BatchStep.lean	C3455F370F6779AC	GroupOptimization.TrimodularIP.Batching.System.credit_add	lem:dyadic	HELPER	Additive credit.
+TrimodularIP/Rounding/BatchStep.lean	C3455F370F6779AC	GroupOptimization.TrimodularIP.Batching.System.credit_empty	lem:dyadic	HELPER	Empty credit.
+TrimodularIP/Rounding/BatchStep.lean	C3455F370F6779AC	GroupOptimization.TrimodularIP.Batching.System.ListOK.rays	lem:dyadic	HELPER	Eligible lists contain rays.
+TrimodularIP/Rounding/BatchStep.lean	C3455F370F6779AC	GroupOptimization.TrimodularIP.Batching.System.ListOK.subset	lem:dyadic	HELPER	Submultisets inherit eligibility.
+TrimodularIP/Rounding/BatchStep.lean	C3455F370F6779AC	GroupOptimization.TrimodularIP.Batching.System.ListOK.sum	lem:dyadic	HELPER	Sum respects cone, face and total height.
+TrimodularIP/Rounding/BatchStep.lean	C3455F370F6779AC	GroupOptimization.TrimodularIP.Batching.System.keep	lem:dyadic	HELPER	Keep cheap target-height entries.
+TrimodularIP/Rounding/BatchStep.lean	C3455F370F6779AC	GroupOptimization.TrimodularIP.Batching.System.keep_bounds	lem:dyadic	HELPER	Retained size and credit estimates.
+TrimodularIP/Rounding/BatchStep.lean	C3455F370F6779AC	GroupOptimization.TrimodularIP.Batching.System.Pass	lem:dyadic	HELPER	Single scale invariants including discrepancy and loss.
+TrimodularIP/Rounding/BatchStep.lean	C3455F370F6779AC	GroupOptimization.TrimodularIP.Batching.System.emptyPass	lem:dyadic	HELPER	Empty pass.
+TrimodularIP/Rounding/BatchStep.lean	C3455F370F6779AC	GroupOptimization.TrimodularIP.Batching.System.Pass.mono	lem:dyadic	HELPER	Relax error allowance.
+TrimodularIP/Rounding/BatchStep.lean	C3455F370F6779AC	GroupOptimization.TrimodularIP.Batching.System.Pass.add	lem:dyadic	HELPER	Combine passes additively.
+TrimodularIP/Rounding/BatchStep.lean	C3455F370F6779AC	GroupOptimization.TrimodularIP.Batching.System.heightDiscrepancy	lem:dyadic	HELPER	Six-unit discrepancy implies height error at most 36.
+TrimodularIP/Rounding/BatchStep.lean	C3455F370F6779AC	GroupOptimization.TrimodularIP.Batching.System.round_good	lem:dyadic	HELPER	One good batch admits a unit-error pass.
+TrimodularIP/Rounding/BatchStep.lean	C3455F370F6779AC	GroupOptimization.TrimodularIP.Batching.System.round_scale	lem:dyadic	HELPER	Full scale pass controlled by extraction potential.
+TrimodularIP/Rounding/Bipartite.lean	C76A0929076F724E	GroupOptimization.TrimodularIP.Marked.cheapGraph	cor:neighbors	HELPER	Strict pair cost cutoff of ten to the seventeenth.
+TrimodularIP/Rounding/Bipartite.lean	C76A0929076F724E	GroupOptimization.TrimodularIP.Marked.price_on_support	cor:neighbors	HELPER	Supported positive circuit costs no more than its integral upper witness.
+TrimodularIP/Rounding/Bipartite.lean	C76A0929076F724E	GroupOptimization.TrimodularIP.Marked.support_subset	cor:neighbors	HELPER	Nonnegative domination implies support inclusion.
+TrimodularIP/Rounding/Bipartite.lean	C76A0929076F724E	GroupOptimization.TrimodularIP.Marked.edge_inside	cor:neighbors	HELPER	Pair circuit survives restriction to a containing support.
+TrimodularIP/Rounding/Bipartite.lean	C76A0929076F724E	GroupOptimization.TrimodularIP.Marked.triple_price	cor:neighbors	HELPER	Triple of cheap neighbors costs at least ten to the twenty-fifth given clique exclusion.
+TrimodularIP/Rounding/Bipartite.lean	C76A0929076F724E	GroupOptimization.TrimodularIP.Marked.rainbow_on_subset	cor:neighbors	HELPER	Localized rainbow coloring assuming the rainbow lemma.
+TrimodularIP/Rounding/Bipartite.lean	C76A0929076F724E	GroupOptimization.TrimodularIP.bipartiteNeighborhoods	cor:neighbors	PARTIAL	Full neighborhood conclusion with required price thresholds conditional on rainbow and four-mark clique results.
+TrimodularIP/Rounding/Doubling.lean	FC6B0EB8E0AFE466	GroupOptimization.TrimodularIP.Batching.System.Stage	lem:dyadic	HELPER	Scale invariant with implicit cone reserve and credit.
+TrimodularIP/Rounding/Doubling.lean	FC6B0EB8E0AFE466	GroupOptimization.TrimodularIP.Batching.System.Stage.double	lem:dyadic	HELPER	Doubling preserves invariants given sufficient budget.
+TrimodularIP/Rounding/Doubling.lean	FC6B0EB8E0AFE466	GroupOptimization.TrimodularIP.Batching.System.reach_last	lem:dyadic	HELPER	Iterate to reciprocal T.
+TrimodularIP/Rounding/Doubling.lean	FC6B0EB8E0AFE466	GroupOptimization.TrimodularIP.Batching.System.Stage.final_card	lem:dyadic	HELPER	Final list has at least half T squared entries.
+TrimodularIP/Rounding/Dyadic.lean	33B7EC4E63860220	GroupOptimization.TrimodularIP.Batching.formBound	lem:dyadic	HELPER	Linear form bound specialized to height two and norm three.
+TrimodularIP/Rounding/Dyadic.lean	33B7EC4E63860220	GroupOptimization.TrimodularIP.Batching.formBound_nonneg	lem:dyadic	HELPER	Nonnegative final bound.
+TrimodularIP/Rounding/Dyadic.lean	33B7EC4E63860220	GroupOptimization.TrimodularIP.Batching.System.represent	lem:dyadic	HELPER	Stacked representation of height of norm at most three.
+TrimodularIP/Rounding/Dyadic.lean	33B7EC4E63860220	GroupOptimization.TrimodularIP.Batching.System.final_form_bound	lem:dyadic	HELPER	Final good batch size bounded via integral weight and exclusion.
+TrimodularIP/Rounding/Dyadic.lean	33B7EC4E63860220	GroupOptimization.TrimodularIP.Batching.System.bound	lem:dyadic	HELPER	Abstract uniform cap on packing weight from extraction.
+TrimodularIP/Rounding/Dyadic.lean	33B7EC4E63860220	GroupOptimization.TrimodularIP.InQ3.stacked_le	lem:dyadic	HELPER	Slab point has stacked norm at most one.
+TrimodularIP/Rounding/Dyadic.lean	33B7EC4E63860220	GroupOptimization.TrimodularIP.dyadicBatchedRounding	lem:dyadic	MATCH	Uniform in R, c and ε with the integral bound supplied for R. Both signs, heights and all eligible multisets covered. No need for face-wide sign or ε ≤ 1.
+TrimodularIP/Rounding/FourMarks.lean	09FDA37FE4355E10	GroupOptimization.TrimodularIP.Neighbors.center_bound	lem:neighbors	HELPER	Twice center value bounded by mark sum.
+TrimodularIP/Rounding/FourMarks.lean	09FDA37FE4355E10	GroupOptimization.TrimodularIP.Neighbors.binary_three	lem:neighbors	HELPER	Three-mark integral point has binary marks.
+TrimodularIP/Rounding/FourMarks.lean	09FDA37FE4355E10	GroupOptimization.TrimodularIP.Neighbors.remove_center_pair	lem:neighbors	HELPER	Split a full point into center and leaf pairs.
+TrimodularIP/Rounding/FourMarks.lean	09FDA37FE4355E10	GroupOptimization.TrimodularIP.Neighbors.full_splitting	lem:neighbors	HELPER	Double triangle plus star splits into three full points.
+TrimodularIP/Rounding/FourMarks.lean	09FDA37FE4355E10	GroupOptimization.TrimodularIP.Neighbors.half_lower	lem:neighbors	HELPER	Admissible half has weight at least three.
+TrimodularIP/Rounding/FourMarks.lean	09FDA37FE4355E10	GroupOptimization.TrimodularIP.Neighbors.leaf_bound	lem:neighbors	HELPER	Residual six marks have entries at most two.
+TrimodularIP/Rounding/FourMarks.lean	09FDA37FE4355E10	GroupOptimization.TrimodularIP.Neighbors.pair_of_weight_two	lem:neighbors	HELPER	Weight two with other marks zero supplies a pair ray.
+TrimodularIP/Rounding/FourMarks.lean	09FDA37FE4355E10	GroupOptimization.TrimodularIP.Neighbors.all_pairs	lem:neighbors	HELPER	Triangle and star force all pairs.
+TrimodularIP/Rounding/FourMarks.lean	09FDA37FE4355E10	GroupOptimization.TrimodularIP.Neighbors.injective_of_all_pairs	lem:neighbors	HELPER	All pairs distinguish mark positions.
+TrimodularIP/Rounding/InitialScale.lean	EB25955DFDC1D259	GroupOptimization.TrimodularIP.Batching.copies	lem:dyadic	HELPER	Replicate each ray with integer multiplicity.
+TrimodularIP/Rounding/InitialScale.lean	EB25955DFDC1D259	GroupOptimization.TrimodularIP.Batching.card_copies	lem:dyadic	HELPER	Total number counts repetitions.
+TrimodularIP/Rounding/InitialScale.lean	EB25955DFDC1D259	GroupOptimization.TrimodularIP.Batching.total_copies	lem:dyadic	HELPER	Scaled sum realizes rounded displacement.
+TrimodularIP/Rounding/InitialScale.lean	EB25955DFDC1D259	GroupOptimization.TrimodularIP.Batching.mem_copies	lem:dyadic	HELPER	Every copy has positive multiplicity.
+TrimodularIP/Rounding/InitialScale.lean	EB25955DFDC1D259	GroupOptimization.TrimodularIP.Batching.multiplicities	lem:dyadic	HELPER	Round a subpacking of weight T down losing at most one.
+TrimodularIP/Rounding/InitialScale.lean	EB25955DFDC1D259	GroupOptimization.TrimodularIP.Batching.placement_mono	lem:dyadic	HELPER	Shrinking coefficients respects position order.
+TrimodularIP/Rounding/InitialScale.lean	EB25955DFDC1D259	GroupOptimization.TrimodularIP.Batching.System.height_sum	lem:dyadic	HELPER	Constant height sums by multiplicity.
+TrimodularIP/Rounding/InitialScale.lean	EB25955DFDC1D259	GroupOptimization.TrimodularIP.Batching.System.initial_list	lem:dyadic	HELPER	Filtering expensive entries initializes credit.
+TrimodularIP/Rounding/InitialScale.lean	EB25955DFDC1D259	GroupOptimization.TrimodularIP.Batching.System.initial_stage	lem:dyadic	HELPER	Extract an initial geometric scale and stage from sufficient weight.
+TrimodularIP/Rounding/Marks.lean	453458E80F44AD1A	GroupOptimization.TrimodularIP.Marked.indices	lem:rainbow	HELPER	Active mark indices including repeated coordinates.
+TrimodularIP/Rounding/Marks.lean	453458E80F44AD1A	GroupOptimization.TrimodularIP.Marked.mem_indices	lem:rainbow	HELPER	Index membership means nonzero reading.
+TrimodularIP/Rounding/Marks.lean	453458E80F44AD1A	GroupOptimization.TrimodularIP.Marked.Price	lem:rainbow	HELPER	Nonnegative linear price on cone.
+TrimodularIP/Rounding/Marks.lean	453458E80F44AD1A	GroupOptimization.TrimodularIP.Marked.Price.restrict	lem:rainbow	HELPER	Price survives restriction.
+TrimodularIP/Rounding/Marks.lean	453458E80F44AD1A	GroupOptimization.TrimodularIP.Marked.Price.scale	lem:rainbow	HELPER	Nonnegative scaling preserves price.
+TrimodularIP/Rounding/Marks.lean	453458E80F44AD1A	GroupOptimization.TrimodularIP.Marked.allowed	lem:rainbow	HELPER	Allowed coordinates exclude every forbidden mark.
+TrimodularIP/Rounding/Marks.lean	453458E80F44AD1A	GroupOptimization.TrimodularIP.Marked.allowed_iff	lem:rainbow	HELPER	Allowed support iff all active marks allowed.
+TrimodularIP/Rounding/Marks.lean	453458E80F44AD1A	GroupOptimization.TrimodularIP.Marked.Bounded	lem:rainbow	HELPER	Absolute signed mark sum at most three.
+TrimodularIP/Rounding/Marks.lean	453458E80F44AD1A	GroupOptimization.TrimodularIP.Marked.Bounded.restrict	lem:rainbow	HELPER	Bound survives restriction.
+TrimodularIP/Rounding/Marks.lean	453458E80F44AD1A	GroupOptimization.TrimodularIP.Marked.binary	lem:rainbow	HELPER	Positive circuits have binary entries.
+TrimodularIP/Rounding/Marks.lean	453458E80F44AD1A	GroupOptimization.TrimodularIP.Marked.sum_eq_card	lem:rainbow	HELPER	Positive mark sum counts active indices.
+TrimodularIP/Rounding/Marks.lean	453458E80F44AD1A	GroupOptimization.TrimodularIP.Marked.Bounded.card_le	lem:rainbow	HELPER	At most three active marks.
+TrimodularIP/Rounding/Marks.lean	453458E80F44AD1A	GroupOptimization.TrimodularIP.Marked.circuit_allowed	lem:rainbow	HELPER	Restricted circuits characterized by allowed marks.
+TrimodularIP/Rounding/Marks.lean	453458E80F44AD1A	GroupOptimization.TrimodularIP.Marked.pairGraph	lem:rainbow	HELPER	Exact pair graph with optional circuit filter.
+TrimodularIP/Rounding/Marks.lean	453458E80F44AD1A	GroupOptimization.TrimodularIP.Marked.delta	lem:rainbow	HELPER	Strict threshold ten to the negative seventh.
+TrimodularIP/Rounding/Marks.lean	453458E80F44AD1A	GroupOptimization.TrimodularIP.Marked.Rainbow	lem:rainbow	HELPER	All colors occur on each sufficiently cheap p-mark circuit.
+TrimodularIP/Rounding/Marks.lean	453458E80F44AD1A	GroupOptimization.TrimodularIP.Marked.RainbowLemma	lem:rainbow	MATCH	Proposition encodes both moduli, signed bound, charged price floor one and strict rainbow cutoff.
+TrimodularIP/Rounding/Neighbors.lean	17900A3C68BCE2C2	GroupOptimization.TrimodularIP.Neighbors.label_triple	lem:neighbors	HELPER	Label center and triple by four distinct indices.
+TrimodularIP/Rounding/Neighbors.lean	17900A3C68BCE2C2	GroupOptimization.TrimodularIP.Neighbors.four_excludes	lem:neighbors	HELPER	Restriction excludes singleton and four-mark rays.
+TrimodularIP/Rounding/Neighbors.lean	17900A3C68BCE2C2	GroupOptimization.TrimodularIP.Neighbors.pair_restrict	lem:neighbors	HELPER	Edges yield restricted pair rays.
+TrimodularIP/Rounding/Neighbors.lean	17900A3C68BCE2C2	GroupOptimization.TrimodularIP.Neighbors.clique_of_triangle	lem:neighbors	HELPER	Forbidden triple induces four distinct fully adjacent marks in a restriction.
+TrimodularIP/Rounding/Neighbors.lean	17900A3C68BCE2C2	GroupOptimization.TrimodularIP.NoFourMarkClique	lem:clique	HELPER	Four-mark obstruction with circuit pair witnesses after restriction.
+TrimodularIP/Rounding/Neighbors.lean	17900A3C68BCE2C2	GroupOptimization.TrimodularIP.noTripleOfNeighbors	lem:neighbors	PARTIAL	Exact neighbor triple excluded assuming the four-mark obstruction.
+TrimodularIP/Rounding/Rays.lean	CD2DAB3990B923BA	GroupOptimization.TrimodularIP.OnSupportFace.trans	lem:round	HELPER	Support-face containment composes.
+TrimodularIP/Rounding/Rays.lean	CD2DAB3990B923BA	GroupOptimization.TrimodularIP.realVecAdd	lem:round	HELPER	Real embedding preserves sums.
+TrimodularIP/Rounding/Rays.lean	CD2DAB3990B923BA	GroupOptimization.TrimodularIP.RoundingRows.injective	lem:round	HELPER	Identity rows give injectivity.
+TrimodularIP/Rounding/Rays.lean	CD2DAB3990B923BA	GroupOptimization.TrimodularIP.RoundingRows.lift	lem:round	HELPER	Integral column-space point has integral lift.
+TrimodularIP/Rounding/Rays.lean	CD2DAB3990B923BA	GroupOptimization.TrimodularIP.PositionRay.nonneg	lem:round	HELPER	Ray belongs to cone.
+TrimodularIP/Rounding/Rays.lean	CD2DAB3990B923BA	GroupOptimization.TrimodularIP.PositionRay.binary	lem:round	HELPER	TU gives binary position readings.
+TrimodularIP/Rounding/Rays.lean	CD2DAB3990B923BA	GroupOptimization.TrimodularIP.decomposePositionVector	lem:round	HELPER	Integral cone point decomposes as a ray multiset.
+TrimodularIP/Rounding/Rays.lean	CD2DAB3990B923BA	GroupOptimization.TrimodularIP.positionRaySum_nonneg	lem:round	HELPER	Ray sum remains in cone.
+TrimodularIP/Rounding/Rays.lean	CD2DAB3990B923BA	GroupOptimization.TrimodularIP.positionRaySum_le	lem:round	HELPER	Submultiset position readings decrease weakly.
+TrimodularIP/Rounding/Rays.lean	CD2DAB3990B923BA	GroupOptimization.TrimodularIP.OnSupportFace.of_le	lem:round	HELPER	Domination implies support-face membership.
+TrimodularIP/Rounding/Rays.lean	CD2DAB3990B923BA	GroupOptimization.TrimodularIP.positionRaySum_face	lem:round	HELPER	Every summand lies on the sum face.
+TrimodularIP/Rounding/RealPacking.lean	1F4BB0AC20C5F538	GroupOptimization.TrimodularIP.ConePrice.mono	lem:round	HELPER	Loss respects position domination.
+TrimodularIP/Rounding/RealPacking.lean	1F4BB0AC20C5F538	GroupOptimization.TrimodularIP.excludeTargetOnFace	lem:round	HELPER	Low-loss integral point excludes slab targets on its face.
+TrimodularIP/Rounding/RealPacking.lean	1F4BB0AC20C5F538	GroupOptimization.TrimodularIP.Packing.formOnSum	lem:round	HELPER	Charged count bounds the sum form.
+TrimodularIP/Rounding/RealPacking.lean	1F4BB0AC20C5F538	GroupOptimization.TrimodularIP.Packing.joinedDiscrepancy	lem:round	HELPER	Two rounding errors and scaled query fit bound thirteen.
+TrimodularIP/Rounding/RealPacking.lean	1F4BB0AC20C5F538	GroupOptimization.TrimodularIP.Packing.representedError	lem:round	HELPER	Representation norm controls discrepancy.
+TrimodularIP/Rounding/RealPacking.lean	1F4BB0AC20C5F538	GroupOptimization.TrimodularIP.realPackingBound	lem:round	MATCH	Exact factor 100 over 6 and generalized query norm two with integral bound supplied. Face representation and ray bounds suffice without nonnegativity of H.
+TrimodularIP/Rounding/Selection.lean	294941D26878DDA9	GroupOptimization.TrimodularIP.LocallyBipartite.comap	lem:color-select	HELPER	Local bipartiteness survives repeated mark labels.
+TrimodularIP/Rounding/Selection.lean	294941D26878DDA9	GroupOptimization.TrimodularIP.Marked.indep_image	lem:color-select	HELPER	Independent entry set has independent image.
+TrimodularIP/Rounding/Selection.lean	294941D26878DDA9	GroupOptimization.TrimodularIP.Marked.third	lem:color-select	HELPER	Monochromatic subset of size at least one third.
+TrimodularIP/Rounding/Selection.lean	294941D26878DDA9	GroupOptimization.TrimodularIP.Marked.eta	lem:color-select	HELPER	Price floor ten to the negative twentieth.
+TrimodularIP/Rounding/Selection.lean	294941D26878DDA9	GroupOptimization.TrimodularIP.Marked.pair_price	lem:color-select	HELPER	Independence gives pair price at least ten to the negative thirteenth.
+TrimodularIP/Rounding/Selection.lean	294941D26878DDA9	GroupOptimization.TrimodularIP.Marked.expensive_class	lem:color-select	HELPER	Conditional rainbow coloring forces the price floor on every nonempty monochromatic support.
+TrimodularIP/Rounding/Selection.lean	294941D26878DDA9	GroupOptimization.TrimodularIP.colorClassSelection	lem:color-select	PARTIAL	Both floors and explicit selection constant one over 48 with arbitrary repeated labels, conditional on rainbow and clique results.
+TrimodularIP/Rounding/Sixfold.lean	085B0C54BA5A75DA	GroupOptimization.TrimodularIP.ThirdRows	lem:random-round	HELPER	Integral rows plus signed common thirds.
+TrimodularIP/Rounding/Sixfold.lean	085B0C54BA5A75DA	GroupOptimization.TrimodularIP.Sixfold.det_of_integral	lem:random-round	HELPER	Integral entries give integral determinant.
+TrimodularIP/Rounding/Sixfold.lean	085B0C54BA5A75DA	GroupOptimization.TrimodularIP.Sixfold.tripleDet	lem:random-round	HELPER	Triple determinant is integral.
+TrimodularIP/Rounding/Sixfold.lean	085B0C54BA5A75DA	GroupOptimization.TrimodularIP.Sixfold.replaceColumn	lem:random-round	HELPER	Integral column replacement preserves common thirds.
+TrimodularIP/Rounding/Sixfold.lean	085B0C54BA5A75DA	GroupOptimization.TrimodularIP.Sixfold.cramerSix	lem:random-round	HELPER	Cramer solution becomes integral after scaling by six.
+TrimodularIP/Rounding/Sixfold.lean	085B0C54BA5A75DA	GroupOptimization.TrimodularIP.Sixfold.boundedPolytope	lem:random-round	HELPER	Finite distribution on scaled feasible integer points.
+TrimodularIP/Rounding/Sixfold.lean	085B0C54BA5A75DA	GroupOptimization.TrimodularIP.Sixfold.signedRows	lem:random-round	HELPER	Signed selections preserve both matrix conditions.
+TrimodularIP/Rounding/Sixfold.lean	085B0C54BA5A75DA	GroupOptimization.TrimodularIP.Sixfold.InBox	lem:random-round	HELPER	Floor and ceiling box.
+TrimodularIP/Rounding/Sixfold.lean	085B0C54BA5A75DA	GroupOptimization.TrimodularIP.Sixfold.boxBound	lem:random-round	HELPER	Identity rows bound the box.
+TrimodularIP/Rounding/Sixfold.lean	085B0C54BA5A75DA	GroupOptimization.TrimodularIP.Sixfold.boxRounding	lem:random-round	HELPER	Finite scaled box distribution with exact expectation.
+TrimodularIP/Rounding/Sixfold.lean	085B0C54BA5A75DA	GroupOptimization.TrimodularIP.RoundingRows.thirds	lem:random-round	HELPER	Stacked rows have common thirds.
+TrimodularIP/Rounding/Sixfold.lean	085B0C54BA5A75DA	GroupOptimization.TrimodularIP.sixfoldRandomRounding	lem:random-round	MATCH	Finite probability weights sum to one with mean six times u, integral support on its face and all discrepancies at most six.
+TrimodularIP/Rounding/Sixfold.lean	085B0C54BA5A75DA	GroupOptimization.TrimodularIP.roundingSmallLoss	lem:random-round	HELPER	One realization at arbitrary nonnegative scale controls loss and discrepancy.
+TrimodularIP/Sites/CliqueRestriction.lean	4887CD4F8D5887C3	GroupOptimization.TrimodularIP.Sites.Clique.Mandatory	lem:clique	HELPER	Every active coordinate required by some pair.
+TrimodularIP/Sites/CliqueRestriction.lean	4887CD4F8D5887C3	GroupOptimization.TrimodularIP.Sites.Clique.minimal_pairs	lem:clique	HELPER	Minimal restriction enforces mandatory coordinates.
+TrimodularIP/Sites/CliqueRestriction.lean	4887CD4F8D5887C3	GroupOptimization.TrimodularIP.Sites.Clique.pair_of_real	lem:clique	HELPER	Real pair support yields positive circuit pair under exclusions.
+TrimodularIP/Sites/CliqueRestriction.lean	4887CD4F8D5887C3	GroupOptimization.TrimodularIP.Sites.Clique.restrict_marks	lem:clique	HELPER	Reduce arbitrary marked clique to four selected marks retaining all pairs and exclusions.
+TrimodularIP/Sites/MarkRounding.lean	82CC3439C7B6D9B3	GroupOptimization.TrimodularIP.Sites.marks	lem:tu-round	HELPER	Indicator of selected positions.
+TrimodularIP/Sites/MarkRounding.lean	82CC3439C7B6D9B3	GroupOptimization.TrimodularIP.Sites.marks_dot	lem:tu-round	HELPER	Indicator evaluates the mark sum.
+TrimodularIP/Sites/MarkRounding.lean	82CC3439C7B6D9B3	GroupOptimization.TrimodularIP.Sites.round_integral	lem:tu-round	HELPER	Round integral-on-lattice form within coordinate bounds without reducing objective.
+TrimodularIP/Sites/MarkRounding.lean	82CC3439C7B6D9B3	GroupOptimization.TrimodularIP.Sites.round_marks	lem:tu-round	HELPER	Select dominated subset given pointwise lower bounds.
+TrimodularIP/Sites/MarkRounding.lean	82CC3439C7B6D9B3	GroupOptimization.TrimodularIP.Sites.domination_rounding	lem:tu-round	PARTIAL	Clause (a) under unit hypotheses on primal and orthogonal spaces.
+TrimodularIP/Sites/MarkRounding.lean	82CC3439C7B6D9B3	GroupOptimization.TrimodularIP.Sites.select_one_part	lem:tu-round	HELPER	Extract one equal part for positive p.
+TrimodularIP/Sites/MarkRounding.lean	82CC3439C7B6D9B3	GroupOptimization.TrimodularIP.Sites.split_mark_sum	lem:tu-round	HELPER	Exact disjoint partition on all vectors for positive p under unit hypotheses.
+TrimodularIP/Sites/MarkRounding.lean	82CC3439C7B6D9B3	GroupOptimization.TrimodularIP.Sites.tu_mark_rounding	lem:tu-round	PARTIAL	All domination and exact partition assertions for TU kernels, including endpoints and both moduli. Binary algorithm absent.
+TrimodularIP/Sites/Matching.lean	62969AFE7165993F	GroupOptimization.TrimodularIP.Sites.Clique.weight	lem:clique	HELPER	Four-position sum.
+TrimodularIP/Sites/Matching.lean	62969AFE7165993F	GroupOptimization.TrimodularIP.Sites.Clique.FullPoint	lem:clique	HELPER	Integral cone point reading one at each mark.
+TrimodularIP/Sites/Matching.lean	62969AFE7165993F	GroupOptimization.TrimodularIP.Sites.Clique.Triangle	lem:clique	HELPER	Integral point missing one mark with other readings one.
+TrimodularIP/Sites/Matching.lean	62969AFE7165993F	GroupOptimization.TrimodularIP.Sites.Clique.weight_add	lem:clique	HELPER	Weight additive.
+TrimodularIP/Sites/Matching.lean	62969AFE7165993F	GroupOptimization.TrimodularIP.Sites.Clique.weight_sub	lem:clique	HELPER	Weight respects differences.
+TrimodularIP/Sites/Matching.lean	62969AFE7165993F	GroupOptimization.TrimodularIP.Sites.Clique.weight_nonneg	lem:clique	HELPER	Nonnegative weight.
+TrimodularIP/Sites/Matching.lean	62969AFE7165993F	GroupOptimization.TrimodularIP.Sites.Clique.coord_le_weight	lem:clique	HELPER	Each mark bounded by weight.
+TrimodularIP/Sites/Matching.lean	62969AFE7165993F	GroupOptimization.TrimodularIP.Sites.Clique.zero_marks	lem:clique	HELPER	Zero total forces zero mark readings.
+TrimodularIP/Sites/Matching.lean	62969AFE7165993F	GroupOptimization.TrimodularIP.Sites.Clique.FullPoint.total	lem:clique	HELPER	Full point has weight four.
+TrimodularIP/Sites/Matching.lean	62969AFE7165993F	GroupOptimization.TrimodularIP.Sites.Clique.Excludes	lem:clique	HELPER	Positive circuits avoid weights one and four.
+TrimodularIP/Sites/Matching.lean	62969AFE7165993F	GroupOptimization.TrimodularIP.Sites.Clique.peel_mark	lem:clique	HELPER	Peel a positive circuit meeting a mark.
+TrimodularIP/Sites/Matching.lean	62969AFE7165993F	GroupOptimization.TrimodularIP.Sites.Clique.no_singleton	lem:clique	HELPER	Integral cone points avoid singleton weight.
+TrimodularIP/Sites/Matching.lean	62969AFE7165993F	GroupOptimization.TrimodularIP.Sites.Clique.perfect_matching	lem:clique	HELPER	Full point splits into two disjoint mark pairs and unmarked remainder.
+TrimodularIP/Sites/Splitting.lean	9B8279606C745175	GroupOptimization.TrimodularIP.Sites.ConePoint	lem:clique	HELPER	Integral point in nonnegative kernel cone.
+TrimodularIP/Sites/Splitting.lean	9B8279606C745175	GroupOptimization.TrimodularIP.Sites.ConePoint.add	lem:clique	HELPER	Closed under sums.
+TrimodularIP/Sites/Splitting.lean	9B8279606C745175	GroupOptimization.TrimodularIP.Sites.ConePoint.sub	lem:clique	HELPER	Closed under dominated subtraction.
+TrimodularIP/Sites/Splitting.lean	9B8279606C745175	GroupOptimization.TrimodularIP.Sites.ConePoint.peel_at	lem:clique	HELPER	Peel positive circuit through active coordinate.
+TrimodularIP/Sites/Splitting.lean	9B8279606C745175	GroupOptimization.TrimodularIP.Sites.ConePoint.divide	lem:clique	HELPER	Integral subpoint divides divisible entries exactly.
+TrimodularIP/Sites/Splitting.lean	9B8279606C745175	GroupOptimization.TrimodularIP.Sites.ConePoint.split_two	lem:clique	HELPER	Two equal shares on even coordinates.
+TrimodularIP/Sites/Splitting.lean	9B8279606C745175	GroupOptimization.TrimodularIP.Sites.ConePoint.split_three	lem:clique	HELPER	Three equal shares on coordinates divisible by three.
+TrimodularIP/Sites/Support.lean	3449F0D75E595638	GroupOptimization.TrimodularIP.Sites.residue_eval	lem:support	HELPER	Triple loose evaluation congruent to character.
+TrimodularIP/Sites/Support.lean	3449F0D75E595638	GroupOptimization.TrimodularIP.Sites.ray_loose_bound	lem:support	HELPER	Loose readings on rays bounded by one.
+TrimodularIP/Sites/Support.lean	3449F0D75E595638	GroupOptimization.TrimodularIP.Sites.target_ray_in_box	lem:support	HELPER	Every residue-two ray lies in the slab.
+TrimodularIP/Sites/Support.lean	3449F0D75E595638	GroupOptimization.TrimodularIP.Sites.support_face	lem:support	PARTIAL	Original face has positive readings from one to thirteen after ignoring zeros, loose bound and no residue-two rays. No explicit reduced chart or lattice isomorphism.
+TrimodularIP/Sites/Transport.lean	6196A2A1824897AC	GroupOptimization.TrimodularIP.Sites.AdmissibleHeight	lem:sites	HELPER	Cone-nonnegative integral form congruent on the entire lattice.
+TrimodularIP/Sites/Transport.lean	6196A2A1824897AC	GroupOptimization.TrimodularIP.Sites.minimum_exists	lem:sites	HELPER	Existence of a minimizing height.
+TrimodularIP/Sites/Transport.lean	6196A2A1824897AC	GroupOptimization.TrimodularIP.Sites.position_form	lem:sites	HELPER	Represent integral form by positions.
+TrimodularIP/Sites/Transport.lean	6196A2A1824897AC	GroupOptimization.TrimodularIP.Sites.pullback_eval	lem:sites	HELPER	Pullback evaluates on position readings.
+TrimodularIP/Sites/Transport.lean	6196A2A1824897AC	GroupOptimization.TrimodularIP.Sites.display_of_minimum	lem:sites	HELPER	Minimizer is a sum of distinct positions with individual lifts.
+TrimodularIP/Sites/Transport.lean	6196A2A1824897AC	GroupOptimization.TrimodularIP.Sites.display_independent	lem:sites	HELPER	Lifts imply independence.
+TrimodularIP/Sites/Transport.lean	6196A2A1824897AC	GroupOptimization.TrimodularIP.Sites.charged_multiset	lem:sites	HELPER	Charged multiplicity bounded by height of the sum.
+TrimodularIP/Sites/Transport.lean	6196A2A1824897AC	GroupOptimization.TrimodularIP.Sites.minimizing_display	lem:sites	MATCH	All minimizers have lifts, independent sites and residues zero or one. Charged count at most B times site count gives divergence for fixed B.
+TrimodularIP/Sites/Triangles.lean	D663436822207EF9	GroupOptimization.TrimodularIP.Sites.Clique.PairRay	lem:clique	HELPER	Positive circuit with prescribed two-mark readings.
+TrimodularIP/Sites/Triangles.lean	D663436822207EF9	GroupOptimization.TrimodularIP.Sites.Clique.AllPairs	lem:clique	HELPER	Each distinct pair has a witness.
+TrimodularIP/Sites/Triangles.lean	D663436822207EF9	GroupOptimization.TrimodularIP.Sites.Clique.PairRay.point	lem:clique	HELPER	Pair ray is a cone point.
+TrimodularIP/Sites/Triangles.lean	D663436822207EF9	GroupOptimization.TrimodularIP.Sites.Clique.PairRay.total	lem:clique	HELPER	Distinct pair gives weight two.
+TrimodularIP/Sites/Triangles.lean	D663436822207EF9	GroupOptimization.TrimodularIP.Sites.Clique.Others	lem:clique	HELPER	Index complement of one mark.
+TrimodularIP/Sites/Triangles.lean	D663436822207EF9	GroupOptimization.TrimodularIP.Sites.Clique.others	lem:clique	HELPER	The three other indices exist.
+TrimodularIP/Sites/Triangles.lean	D663436822207EF9	GroupOptimization.TrimodularIP.Sites.Clique.triangle_split	lem:clique	HELPER	Three pair rays split into two triangles.
+TrimodularIP/Sites/Triangles.lean	D663436822207EF9	GroupOptimization.TrimodularIP.Sites.Clique.triangle_exists	lem:clique	HELPER	Every omitted index has a triangle.
+TrimodularIP/Sites/Triangles.lean	D663436822207EF9	GroupOptimization.TrimodularIP.Sites.Clique.four_triangles	lem:clique	HELPER	Four complementary triangles split into three full points.
+TrimodularIP/Sites/Triangles.lean	D663436822207EF9	GroupOptimization.TrimodularIP.Sites.Clique.triangle_constant	lem:clique	HELPER	Additive form vanishing on full points is constant for a fixed omitted mark.
+TrimodularIP/Sites/Triangles.lean	D663436822207EF9	GroupOptimization.TrimodularIP.Sites.Clique.triangle_identity	lem:clique	HELPER	Twice triangle value equals its three edge values.
+TrimodularIP/Representatives/Square.lean	683895DB6B520D80	GroupOptimization.TrimodularIP.Representatives.rowSupport	lem:cancel	HELPER	Nonzero rows of parametrization.
+TrimodularIP/Representatives/Square.lean	683895DB6B520D80	GroupOptimization.TrimodularIP.Representatives.OrdinarySquare	lem:cancel	HELPER	Ordinary restrictions with two distinguished form readings and all corners.
+TrimodularIP/Representatives/Square.lean	683895DB6B520D80	GroupOptimization.TrimodularIP.Representatives.OrdinarySquare.mem	lem:cancel	HELPER	Parametrized points belong to V.
+TrimodularIP/Representatives/Square.lean	683895DB6B520D80	GroupOptimization.TrimodularIP.Representatives.OrdinarySquare.param	lem:cancel	HELPER	Every point on the restriction has parameters.
+TrimodularIP/Representatives/Square.lean	683895DB6B520D80	GroupOptimization.TrimodularIP.Representatives.support_param	lem:cancel	HELPER	Point support lies within row support.
+TrimodularIP/Representatives/Square.lean	683895DB6B520D80	GroupOptimization.TrimodularIP.Representatives.ordinary	lem:cancel	HELPER	Forget appended readings.
+TrimodularIP/Representatives/Square.lean	683895DB6B520D80	GroupOptimization.TrimodularIP.Representatives.extractSquare	lem:cancel	HELPER	Extract an ordinary square on B from a restricted graph chart.
+TrimodularIP/Representatives/Square.lean	683895DB6B520D80	GroupOptimization.TrimodularIP.Representatives.ordinaryRestriction	lem:cancel	HELPER	Opposite products on supported circuits yield the ordinary square under unit graph hypothesis.
+TrimodularIP/Rounding/PriceReduction.lean	E6B45DC9DD2AE0E8	GroupOptimization.TrimodularIP.Marked.price_of_circuits	lem:rainbow	HELPER	Nonnegative circuit readings certify price.
+TrimodularIP/Rounding/PriceReduction.lean	E6B45DC9DD2AE0E8	GroupOptimization.TrimodularIP.Marked.finite_through	lem:rainbow	HELPER	Finitely many incident positive circuits.
+TrimodularIP/Rounding/PriceReduction.lean	E6B45DC9DD2AE0E8	GroupOptimization.TrimodularIP.Marked.CheapAt	lem:rainbow	HELPER	Incident positive circuit below strict cutoff.
+TrimodularIP/Rounding/PriceReduction.lean	E6B45DC9DD2AE0E8	GroupOptimization.TrimodularIP.Marked.reduce_one	lem:rainbow	HELPER	Decrease price by at most delta per coordinate unit to produce a zero-price witness.
+TrimodularIP/Rounding/PriceReduction.lean	E6B45DC9DD2AE0E8	GroupOptimization.TrimodularIP.Marked.reduce_marks	lem:rainbow	HELPER	Iterated decrease over marked indices controls total loss and covers cheap marks.
+TrimodularIP/Rounding/PriceReduction.lean	E6B45DC9DD2AE0E8	GroupOptimization.TrimodularIP.Marked.Price.vanish_on_inside	lem:rainbow	HELPER	Price vanishes on restriction to zero-price support.
+TrimodularIP/Rounding/Rainbow.lean	4AA7054CE040CB08	GroupOptimization.TrimodularIP.Marked.cover_positive	lem:rainbow	HELPER	Single witness for union of nonnegative supports.
+TrimodularIP/Rounding/Rainbow.lean	4AA7054CE040CB08	GroupOptimization.TrimodularIP.Marked.sum_kept	lem:rainbow	HELPER	Restricting sum to all nonzero terms is exact.
+TrimodularIP/Rounding/Rainbow.lean	4AA7054CE040CB08	GroupOptimization.TrimodularIP.Marked.charZero	lem:rainbow	HELPER	Kernel subgroup of the mark character.
+TrimodularIP/Rounding/Rainbow.lean	4AA7054CE040CB08	GroupOptimization.TrimodularIP.Marked.switch_on_face	lem:rainbow	HELPER	Conditional switch gives rainbow on designated zero-price support at half-price floor.
+TrimodularIP/Rounding/Rainbow.lean	4AA7054CE040CB08	GroupOptimization.TrimodularIP.rainbowColoring	lem:rainbow	PARTIAL	Full rainbow conclusion conditional on the marked consequence of Proposition 4.7(a).
+TrimodularIP/Representatives/SquareCircuits.lean	A9E2B53CF8F04D52	GroupOptimization.TrimodularIP.Representatives.SignedCopy.eq_zero	lem:cancel	HELPER	Signed copy preserves zeros.
+TrimodularIP/Representatives/SquareCircuits.lean	A9E2B53CF8F04D52	GroupOptimization.TrimodularIP.Representatives.SignedCopy.abs	lem:cancel	HELPER	Signed copy preserves magnitude.
+TrimodularIP/Representatives/SquareCircuits.lean	A9E2B53CF8F04D52	GroupOptimization.TrimodularIP.Representatives.point	lem:cancel	HELPER	Integer triple evaluated by coordinate floors.
+TrimodularIP/Representatives/SquareCircuits.lean	A9E2B53CF8F04D52	GroupOptimization.TrimodularIP.Representatives.circuitOfUnit	lem:cancel	HELPER	Unit entry and support minimality certify a circuit.
+TrimodularIP/Representatives/SquareCircuits.lean	A9E2B53CF8F04D52	GroupOptimization.TrimodularIP.Representatives.OrdinarySquare.real_point	lem:cancel	HELPER	Floors exact on integer triples.
+TrimodularIP/Representatives/SquareCircuits.lean	A9E2B53CF8F04D52	GroupOptimization.TrimodularIP.Representatives.OrdinarySquare.left_point	lem:cancel	HELPER	First form reads x.
+TrimodularIP/Representatives/SquareCircuits.lean	A9E2B53CF8F04D52	GroupOptimization.TrimodularIP.Representatives.OrdinarySquare.right_point	lem:cancel	HELPER	Second form reads y.
+TrimodularIP/Representatives/SquareCircuits.lean	A9E2B53CF8F04D52	GroupOptimization.TrimodularIP.Representatives.OrdinarySquare.point_mem	lem:cancel	HELPER	Point belongs to base space.
+TrimodularIP/Representatives/SquareCircuits.lean	A9E2B53CF8F04D52	GroupOptimization.TrimodularIP.Representatives.OrdinarySquare.point_support	lem:cancel	HELPER	Support lies inside active rows.
+TrimodularIP/Representatives/SquareCircuits.lean	A9E2B53CF8F04D52	GroupOptimization.TrimodularIP.Representatives.OrdinarySquare.point_zero	lem:cancel	HELPER	Zero test via signed form.
+TrimodularIP/Representatives/SquareCircuits.lean	A9E2B53CF8F04D52	GroupOptimization.TrimodularIP.Representatives.OrdinarySquare.point_one	lem:cancel	HELPER	Unit test via signed form.
+TrimodularIP/Representatives/SquareCircuits.lean	A9E2B53CF8F04D52	GroupOptimization.TrimodularIP.Representatives.OrdinarySquare.test	lem:cancel	HELPER	Parameter-space circuit criterion.
+TrimodularIP/Representatives/SquareCircuits.lean	A9E2B53CF8F04D52	GroupOptimization.TrimodularIP.Representatives.OrdinarySquare.plus	lem:cancel	HELPER	Positive product circuit.
+TrimodularIP/Representatives/SquareCircuits.lean	A9E2B53CF8F04D52	GroupOptimization.TrimodularIP.Representatives.OrdinarySquare.minus	lem:cancel	HELPER	Negative product circuit.
+TrimodularIP/Representatives/SquareCircuits.lean	A9E2B53CF8F04D52	GroupOptimization.TrimodularIP.Representatives.OrdinarySquare.axis	lem:cancel	HELPER	First-axis circuit.
+TrimodularIP/Representatives/SquareCircuits.lean	A9E2B53CF8F04D52	GroupOptimization.TrimodularIP.Representatives.OrdinarySquare.vertical	lem:cancel	HELPER	Vertical direction is a full graph circuit.
+TrimodularIP/Representatives/SquareCircuits.lean	A9E2B53CF8F04D52	GroupOptimization.TrimodularIP.Representatives.OrdinarySquare.vertical_eq	lem:cancel	HELPER	Vertical direction equals twice first axis minus both opposite directions.

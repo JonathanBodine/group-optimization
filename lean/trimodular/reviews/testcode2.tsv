@@ -1,0 +1,14 @@
+File	SHA	Name	Label	Verdict	Scope
+TrimodularIP/TestCode/Budget.lean	6C81DCA356F0A04B	GroupOptimization.TrimodularIP.UnitBox.Test.budget	lem:threshold-test	HELPER	Dimension plus original instance and threshold widths
+TrimodularIP/TestCode/Budget.lean	6C81DCA356F0A04B	GroupOptimization.TrimodularIP.UnitBox.Test.words	lem:threshold-test	HELPER	Polynomial size of unit box
+TrimodularIP/TestCode/Budget.lean	6C81DCA356F0A04B	GroupOptimization.TrimodularIP.UnitBox.Test.pair	lem:threshold-test	HELPER	Pairing preserves polynomial size
+TrimodularIP/TestCode/Budget.lean	6C81DCA356F0A04B	GroupOptimization.TrimodularIP.UnitBox.Test.sized	lem:threshold-test	HELPER	Trial encoding fits fixed-bound budget
+TrimodularIP/TestCode/Cases.lean	908D4F50B00CC3B4	GroupOptimization.TrimodularIP.UnitBox.Test.fractional	lem:threshold-test	HELPER	Dispatch fractional optimal vertex with computed prices
+TrimodularIP/TestCode/Cases.lean	908D4F50B00CC3B4	GroupOptimization.TrimodularIP.UnitBox.Test.vertex	lem:threshold-test	HELPER	Dispatch integral versus fractional vertex after gap check
+TrimodularIP/TestCode/Cases.lean	908D4F50B00CC3B4	GroupOptimization.TrimodularIP.UnitBox.Test.first	lem:threshold-test	PARTIAL	Initial LP and direct guards with supplied fractional solver
+TrimodularIP/TestCode/Point.lean	048D7DD74246A1B7	GroupOptimization.TrimodularIP.UnitBox.fromSlacks	lem:threshold-test	HELPER	Rational inverse formula for the point from slacks
+TrimodularIP/TestCode/Point.lean	048D7DD74246A1B7	GroupOptimization.TrimodularIP.UnitBox.rational_injective	lem:threshold-test	HELPER	Column independence over rationals
+TrimodularIP/TestCode/Point.lean	048D7DD74246A1B7	GroupOptimization.TrimodularIP.UnitBox.fromSlacks_slacks	lem:threshold-test	HELPER	Inverse of exact slack evaluation
+TrimodularIP/TestCode/Point.lean	048D7DD74246A1B7	GroupOptimization.TrimodularIP.UnitBox.fromSlacks_spec	lem:threshold-test	HELPER	Recover real point from image slacks
+TrimodularIP/TestCode/Point.lean	048D7DD74246A1B7	GroupOptimization.TrimodularIP.UnitBox.fromSlacksCode	lem:threshold-test	HELPER	Compute rational reference point from slack vector
+TrimodularIP/TestCode/Timed.lean	F5B55D1BFAFD72E3	GroupOptimization.TrimodularIP.UnitBox.timedTests_of_fractional	lem:threshold-test	PARTIAL	Uniform threshold routine for every bounded trial family conditional on the fractional-vertex branch

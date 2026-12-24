@@ -1,0 +1,33 @@
+File	SHA	Name	Label	Verdict	Scope
+TrimodularIP/RecoveryCode/Decision.lean	04B54D39FE5960B0	GroupOptimization.TrimodularIP.UnitBox.binarySolver_of_timedTests	thm:decision	PARTIAL	Unit-box solver using proved compression and charged weight, conditional on timed threshold routine
+TrimodularIP/RecoveryCode/Doubling.lean	01B4E9C3EF854F99	GroupOptimization.TrimodularIP.UnitBox.Recovery.runTrial	thm:decision	HELPER	One trial with output and stopping bit separated
+TrimodularIP/RecoveryCode/Doubling.lean	01B4E9C3EF854F99	GroupOptimization.TrimodularIP.UnitBox.Recovery.restart	thm:decision	HELPER	Restart on rejected candidate with bounded threshold iteration
+TrimodularIP/RecoveryCode/Doubling.lean	01B4E9C3EF854F99	GroupOptimization.TrimodularIP.UnitBox.Recovery.doubled	thm:decision	PARTIAL	Finite doubling from valid starting interval and tester access
+TrimodularIP/RecoveryCode/Empty.lean	13E0BD32E1684625	GroupOptimization.TrimodularIP.UnitBox.Recovery.ZeroOK	thm:decision	HELPER	Test binary offsets and fixed rows
+TrimodularIP/RecoveryCode/Empty.lean	13E0BD32E1684625	GroupOptimization.TrimodularIP.UnitBox.Recovery.zero_iff	thm:decision	HELPER	Zero-vector feasibility criterion
+TrimodularIP/RecoveryCode/Empty.lean	13E0BD32E1684625	GroupOptimization.TrimodularIP.UnitBox.Recovery.testZero	thm:decision	HELPER	Compute zero test on encoded box
+TrimodularIP/RecoveryCode/Empty.lean	13E0BD32E1684625	GroupOptimization.TrimodularIP.UnitBox.Recovery.emptyCode	thm:decision	HELPER	Zero-dimensional optimization and infeasibility output
+TrimodularIP/RecoveryCode/FixCode.lean	A9D18D3E4FC524CE	GroupOptimization.TrimodularIP.UnitBox.Recovery.fixCode	thm:decision	HELPER	Update one bit and fixed-row mask
+TrimodularIP/RecoveryCode/FixCode.lean	A9D18D3E4FC524CE	GroupOptimization.TrimodularIP.UnitBox.Recovery.fixNextCode	thm:decision	HELPER	Tester-directed choice of bit
+TrimodularIP/RecoveryCode/Positive.lean	44C5EB531C5F3FF9	GroupOptimization.TrimodularIP.UnitBox.Recovery.original_reply	thm:decision	HELPER	Transfer compressed optimizer and infeasibility to original reward
+TrimodularIP/RecoveryCode/Positive.lean	44C5EB531C5F3FF9	GroupOptimization.TrimodularIP.UnitBox.Recovery.positiveCodeFromBox	thm:decision	PARTIAL	Positive-dimensional solver from compression, tests and weight
+TrimodularIP/RecoveryCode/Solver.lean	99C93B588A40A1B6	GroupOptimization.TrimodularIP.UnitBox.Recovery.Request	thm:decision	HELPER	Admissible input by rational rank and maximal minors
+TrimodularIP/RecoveryCode/Solver.lean	99C93B588A40A1B6	GroupOptimization.TrimodularIP.UnitBox.Recovery.Request.source	thm:decision	HELPER	Request encoding
+TrimodularIP/RecoveryCode/Solver.lean	99C93B588A40A1B6	GroupOptimization.TrimodularIP.UnitBox.Recovery.Request.budget	thm:decision	HELPER	Dimension plus binary width
+TrimodularIP/RecoveryCode/Solver.lean	99C93B588A40A1B6	GroupOptimization.TrimodularIP.UnitBox.Recovery.Request.correct	thm:decision	HELPER	Required reply for original instance
+TrimodularIP/RecoveryCode/Solver.lean	99C93B588A40A1B6	GroupOptimization.TrimodularIP.UnitBox.Recovery.Request.valid	thm:decision	HELPER	Rank and minor transfer
+TrimodularIP/RecoveryCode/Solver.lean	99C93B588A40A1B6	GroupOptimization.TrimodularIP.UnitBox.Recovery.Request.sourceWords	thm:decision	HELPER	Polynomial size for machine input
+TrimodularIP/RecoveryCode/Solver.lean	99C93B588A40A1B6	GroupOptimization.TrimodularIP.UnitBox.Recovery.Request.fullRun	thm:decision	PARTIAL	Combine empty branch and supplied positive-dimensional dependencies
+TrimodularIP/RecoveryCode/Solver.lean	99C93B588A40A1B6	GroupOptimization.TrimodularIP.UnitBox.Recovery.solver	thm:decision	PARTIAL	Extract uniform binary bounds conditional on compression, tests and weight
+TrimodularIP/RecoveryCode/Start.lean	52522613A5DB78FF	GroupOptimization.TrimodularIP.UnitBox.Recovery.discrete	thm:decision	HELPER	Translate seeded discrete operations
+TrimodularIP/RecoveryCode/Start.lean	52522613A5DB78FF	GroupOptimization.TrimodularIP.UnitBox.Recovery.exists_reading	thm:decision	HELPER	Full rank forces nonzero entry per column
+TrimodularIP/RecoveryCode/Start.lean	52522613A5DB78FF	GroupOptimization.TrimodularIP.UnitBox.Recovery.matrixSeed	thm:decision	HELPER	Extract computational seed using full rank
+TrimodularIP/RecoveryCode/Start.lean	52522613A5DB78FF	GroupOptimization.TrimodularIP.UnitBox.Recovery.seedOfBox	thm:decision	HELPER	Generate seed from encoded positive dimensional box
+TrimodularIP/RecoveryCode/Trial.lean	EC5C071EEA7CB4DD	GroupOptimization.TrimodularIP.UnitBox.Recovery.Outcome	thm:decision	HELPER	Conditional correctness and eventual stopping
+TrimodularIP/RecoveryCode/Trial.lean	EC5C071EEA7CB4DD	GroupOptimization.TrimodularIP.UnitBox.Recovery.rejected	thm:decision	HELPER	Rejection at lower bound certifies infeasibility
+TrimodularIP/RecoveryCode/Trial.lean	EC5C071EEA7CB4DD	GroupOptimization.TrimodularIP.UnitBox.Recovery.checked	thm:decision	HELPER	Accept directly checked candidate at certified upper bound
+TrimodularIP/RecoveryCode/Trial.lean	EC5C071EEA7CB4DD	GroupOptimization.TrimodularIP.UnitBox.Recovery.threshold	thm:decision	HELPER	Binary search lower candidate
+TrimodularIP/RecoveryCode/Trial.lean	EC5C071EEA7CB4DD	GroupOptimization.TrimodularIP.UnitBox.Recovery.after_search	thm:decision	HELPER	Terminal yes and upper objective bound without provisional monotonicity
+TrimodularIP/RecoveryCode/TrialCode.lean	1E1095097F03C469	GroupOptimization.TrimodularIP.UnitBox.Recovery.Attempt	thm:decision	HELPER	Pair encoding termination and answer
+TrimodularIP/RecoveryCode/TrialCode.lean	1E1095097F03C469	GroupOptimization.TrimodularIP.UnitBox.Recovery.positiveCode	thm:decision	HELPER	Fix and check on initial positive answer
+TrimodularIP/RecoveryCode/TrialCode.lean	1E1095097F03C469	GroupOptimization.TrimodularIP.UnitBox.Recovery.trialCode	thm:decision	PARTIAL	Complete single trial with assumed threshold routine

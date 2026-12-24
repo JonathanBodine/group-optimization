@@ -1,10 +1,10 @@
-This repository contains two papers and a Lean formalization, under different licenses.
+This repository contains three papers and a Lean formalization, under different licenses.
 
 Papers
   © 2026 Jonathan Bodine and Phillip Kerger
-  The papers, that is, the PDF and the LaTeX sources (source/) in the folders congruency-submodular/ and
-  group-constrained-ip/, are licensed under the Creative Commons Attribution 4.0 International License (CC BY 4.0).
-  See congruency-submodular/LICENSE and group-constrained-ip/LICENSE, and
+  The papers, that is, the PDF and the LaTeX sources (source/) in the folders congruency-submodular/,
+  group-constrained-ip/ and trimodular-ip/, as well as the audit snapshot in lean/manuscripts/, are licensed under the Creative Commons Attribution 4.0 International License (CC BY 4.0).
+  See congruency-submodular/LICENSE, group-constrained-ip/LICENSE, trimodular-ip/LICENSE and
   https://creativecommons.org/licenses/by/4.0/
 
 Lean code
@@ -14,7 +14,7 @@ Lean code
 Documentation and scripts
   The documentation, that is, README.md, history.md, and the README.md and SCOPE.md of each paper, is licensed under
   CC BY 4.0, like the papers.
-  The scripts, that is, verify.sh and the files in .github/, are licensed under the Apache License, Version 2.0, like
+  The scripts, that is, verify.sh, verify-trimodular.sh and the files in .github/, are licensed under the Apache License, Version 2.0, like
   the Lean code.
 
 Files copied from other projects keep their own licenses and copyright notices. They are listed in lean/NOTICE and

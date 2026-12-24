@@ -1,0 +1,58 @@
+File	SHA	Name	Label	Verdict	Scope
+TrimodularIP/RepresentativeCode/Choice.lean	559C401743461BF1	GroupOptimization.TrimodularIP.RepresentativeCode.Third	prop:coloring-switch	HELPER	Third-color compatibility with a recorded family.
+TrimodularIP/RepresentativeCode/Choice.lean	559C401743461BF1	GroupOptimization.TrimodularIP.RepresentativeCode.colorCode	prop:coloring-switch	HELPER	Generate a color form.
+TrimodularIP/RepresentativeCode/Choice.lean	559C401743461BF1	GroupOptimization.TrimodularIP.RepresentativeCode.thirdCode	prop:coloring-switch	HELPER	Test compatibility against all recorded rows.
+TrimodularIP/RepresentativeCode/Choice.lean	559C401743461BF1	GroupOptimization.TrimodularIP.RepresentativeCode.chooseThird	prop:coloring-switch	HELPER	Find a compatible third color given existence.
+TrimodularIP/RepresentativeCode/Choice.lean	559C401743461BF1	GroupOptimization.TrimodularIP.RepresentativeCode.chooseOther	prop:coloring-switch	HELPER	Pick two distinct exchange colors avoiding third when necessary.
+TrimodularIP/RepresentativeCode/Components.lean	58BB6D9F3ABB6F5C	GroupOptimization.TrimodularIP.RepresentativeCode.Describes	lem:color-exist	HELPER	Rational test matrix encoding a real subspace on rational vectors.
+TrimodularIP/RepresentativeCode/Components.lean	58BB6D9F3ABB6F5C	GroupOptimization.TrimodularIP.RepresentativeCode.mem_paired	lem:color-exist	HELPER	Paired membership.
+TrimodularIP/RepresentativeCode/Components.lean	58BB6D9F3ABB6F5C	GroupOptimization.TrimodularIP.RepresentativeCode.weight	lem:color-exist	HELPER	Signed two-color restriction weight.
+TrimodularIP/RepresentativeCode/Components.lean	58BB6D9F3ABB6F5C	GroupOptimization.TrimodularIP.RepresentativeCode.componentMatrix	lem:color-exist	HELPER	Linear equations encoding exchange components.
+TrimodularIP/RepresentativeCode/Components.lean	58BB6D9F3ABB6F5C	GroupOptimization.TrimodularIP.RepresentativeCode.annihilates	lem:color-exist	HELPER	Kernel of the component matrix annihilates weighted readings.
+TrimodularIP/RepresentativeCode/Components.lean	58BB6D9F3ABB6F5C	GroupOptimization.TrimodularIP.RepresentativeCode.equal_edge	lem:color-exist	HELPER	Equal entries across each color edge.
+TrimodularIP/RepresentativeCode/Components.lean	58BB6D9F3ABB6F5C	GroupOptimization.TrimodularIP.RepresentativeCode.component_indicator	lem:color-exist	HELPER	Component indicators belong to the computed kernel.
+TrimodularIP/RepresentativeCode/Components.lean	58BB6D9F3ABB6F5C	GroupOptimization.TrimodularIP.RepresentativeCode.labels_spec	lem:color-exist	HELPER	Names computed from the matrix give precisely the exchange components.
+TrimodularIP/RepresentativeCode/Correct.lean	5E934F58D10CD45B	GroupOptimization.TrimodularIP.RepresentativeCode.ready	prop:coloring-switch	HELPER	A compatible color exists when at most one list row needs correction.
+TrimodularIP/RepresentativeCode/Correct.lean	5E934F58D10CD45B	GroupOptimization.TrimodularIP.RepresentativeCode.correctCode	prop:coloring-switch	HELPER	Timed correction of all recorded rows given compatible-color existence and internal test matrix.
+TrimodularIP/RepresentativeCode/Image.lean	E1745C4B5893EFBC	GroupOptimization.TrimodularIP.RepresentativeCode.extend	lem:color-exist	HELPER	Cast a rational matrix to reals.
+TrimodularIP/RepresentativeCode/Image.lean	E1745C4B5893EFBC	GroupOptimization.TrimodularIP.RepresentativeCode.image	lem:color-exist	HELPER	Real image.
+TrimodularIP/RepresentativeCode/Image.lean	E1745C4B5893EFBC	GroupOptimization.TrimodularIP.RepresentativeCode.kernel	lem:color-exist	HELPER	Real kernel.
+TrimodularIP/RepresentativeCode/Image.lean	E1745C4B5893EFBC	GroupOptimization.TrimodularIP.RepresentativeCode.image_iff	lem:color-exist	HELPER	Image membership.
+TrimodularIP/RepresentativeCode/Image.lean	E1745C4B5893EFBC	GroupOptimization.TrimodularIP.RepresentativeCode.kernel_iff	lem:color-exist	HELPER	Kernel membership.
+TrimodularIP/RepresentativeCode/Image.lean	E1745C4B5893EFBC	GroupOptimization.TrimodularIP.RepresentativeCode.extend_mul	lem:color-exist	HELPER	Scalar extension preserves products.
+TrimodularIP/RepresentativeCode/Image.lean	E1745C4B5893EFBC	GroupOptimization.TrimodularIP.RepresentativeCode.zero_product	lem:color-exist	HELPER	Projection maps to the kernel.
+TrimodularIP/RepresentativeCode/Image.lean	E1745C4B5893EFBC	GroupOptimization.TrimodularIP.RepresentativeCode.image_project	lem:color-exist	HELPER	Projected real image equals real kernel.
+TrimodularIP/RepresentativeCode/Image.lean	E1745C4B5893EFBC	GroupOptimization.TrimodularIP.RepresentativeCode.orth_image	lem:color-exist	HELPER	Orthogonal complement of image as transpose kernel.
+TrimodularIP/RepresentativeCode/Image.lean	E1745C4B5893EFBC	GroupOptimization.TrimodularIP.RepresentativeCode.project_image	lem:color-exist	HELPER	Delete coordinates by zeroing rows.
+TrimodularIP/RepresentativeCode/Labels.lean	DF695F74540D4673	GroupOptimization.TrimodularIP.RepresentativeCode.pairCode	lem:color-exist	HELPER	Compute two-color mask.
+TrimodularIP/RepresentativeCode/Labels.lean	DF695F74540D4673	GroupOptimization.TrimodularIP.RepresentativeCode.weightCode	lem:color-exist	HELPER	Compute signed weights.
+TrimodularIP/RepresentativeCode/Labels.lean	DF695F74540D4673	GroupOptimization.TrimodularIP.RepresentativeCode.labelsCode	lem:color-exist	HELPER	Compute projected component names.
+TrimodularIP/RepresentativeCode/Labels.lean	DF695F74540D4673	GroupOptimization.TrimodularIP.RepresentativeCode.exchangeCode	lem:color-exist	HELPER	Build exchange matrix.
+TrimodularIP/RepresentativeCode/Labels.lean	DF695F74540D4673	GroupOptimization.TrimodularIP.RepresentativeCode.switchedCode	lem:color-exist	HELPER	Apply a signed switch to the labeling.
+TrimodularIP/RepresentativeCode/Names.lean	0A8929B4229075AD	GroupOptimization.TrimodularIP.RepresentativeCode.project_fix	lem:color-exist	HELPER	Projection acts as identity on the kernel.
+TrimodularIP/RepresentativeCode/Names.lean	0A8929B4229075AD	GroupOptimization.TrimodularIP.RepresentativeCode.sameRow	lem:color-exist	HELPER	Equality of projection rows.
+TrimodularIP/RepresentativeCode/Names.lean	0A8929B4229075AD	GroupOptimization.TrimodularIP.RepresentativeCode.matched	lem:color-exist	HELPER	A row matching each index.
+TrimodularIP/RepresentativeCode/Names.lean	0A8929B4229075AD	GroupOptimization.TrimodularIP.RepresentativeCode.names	lem:color-exist	HELPER	Canonical matching row.
+TrimodularIP/RepresentativeCode/Names.lean	0A8929B4229075AD	GroupOptimization.TrimodularIP.RepresentativeCode.names_iff	lem:color-exist	HELPER	Coincidence of names iff equality on the entire rational kernel.
+TrimodularIP/RepresentativeCode/Names.lean	0A8929B4229075AD	GroupOptimization.TrimodularIP.RepresentativeCode.namesCode	lem:color-exist	HELPER	Timed computation of all names.
+TrimodularIP/RepresentativeCode/Recorded.lean	7E75F06FB9296473	GroupOptimization.TrimodularIP.RepresentativeCode.twoTerms	lem:consistent	HELPER	Signing and row norm force zero or two unit terms.
+TrimodularIP/RepresentativeCode/Recorded.lean	7E75F06FB9296473	GroupOptimization.TrimodularIP.RepresentativeCode.readings	lem:consistent	HELPER	Exchange readings as a matrix product.
+TrimodularIP/RepresentativeCode/Recorded.lean	7E75F06FB9296473	GroupOptimization.TrimodularIP.RepresentativeCode.readings_apply	lem:consistent	HELPER	Entry formula for readings.
+TrimodularIP/RepresentativeCode/Recorded.lean	7E75F06FB9296473	GroupOptimization.TrimodularIP.RepresentativeCode.Recorded	lem:consistent	HELPER	Recorded cheap circuits or zero padding with the extra vanishing premise for three.
+TrimodularIP/RepresentativeCode/Recorded.lean	7E75F06FB9296473	GroupOptimization.TrimodularIP.RepresentativeCode.recorded_system	lem:consistent	HELPER	Recorded-family signing existence and two-term structure.
+TrimodularIP/RepresentativeCode/Recorded.lean	7E75F06FB9296473	GroupOptimization.TrimodularIP.RepresentativeCode.readingsCode	lem:consistent	HELPER	Compute the readings matrix.
+TrimodularIP/RepresentativeCode/Signs.lean	8B346189E309FE7A	GroupOptimization.TrimodularIP.RepresentativeCode.SignedSolution	lem:consistent	HELPER	Kernel sign vector.
+TrimodularIP/RepresentativeCode/Signs.lean	8B346189E309FE7A	GroupOptimization.TrimodularIP.RepresentativeCode.TwoTerms	lem:consistent	HELPER	Every nonzero equation has exactly two unit terms.
+TrimodularIP/RepresentativeCode/Signs.lean	8B346189E309FE7A	GroupOptimization.TrimodularIP.RepresentativeCode.active	lem:consistent	HELPER	A sign vector implies activity.
+TrimodularIP/RepresentativeCode/Signs.lean	8B346189E309FE7A	GroupOptimization.TrimodularIP.RepresentativeCode.signs	lem:consistent	HELPER	Deterministic signs from active projection.
+TrimodularIP/RepresentativeCode/Signs.lean	8B346189E309FE7A	GroupOptimization.TrimodularIP.RepresentativeCode.isSign_signs	lem:consistent	HELPER	Each computed entry is a sign.
+TrimodularIP/RepresentativeCode/Signs.lean	8B346189E309FE7A	GroupOptimization.TrimodularIP.RepresentativeCode.two_sum	lem:consistent	HELPER	Two-term expansion.
+TrimodularIP/RepresentativeCode/Signs.lean	8B346189E309FE7A	GroupOptimization.TrimodularIP.RepresentativeCode.solve_signs	lem:consistent	HELPER	Correct sign solution given feasibility and two-term support.
+TrimodularIP/RepresentativeCode/Signs.lean	8B346189E309FE7A	GroupOptimization.TrimodularIP.RepresentativeCode.signsCode	lem:consistent	HELPER	Compute signs given feasibility.
+TrimodularIP/RepresentativeCode/Switch.lean	6F43DF157EB14546	GroupOptimization.TrimodularIP.RepresentativeCode.projected	prop:coloring-switch	HELPER	Exterior projections of recorded lifts.
+TrimodularIP/RepresentativeCode/Switch.lean	6F43DF157EB14546	GroupOptimization.TrimodularIP.RepresentativeCode.Listed	prop:coloring-switch	HELPER	Admissible recorded list.
+TrimodularIP/RepresentativeCode/Switch.lean	6F43DF157EB14546	GroupOptimization.TrimodularIP.RepresentativeCode.lift_readings	prop:coloring-switch	HELPER	Lifted and projected readings agree.
+TrimodularIP/RepresentativeCode/Switch.lean	6F43DF157EB14546	GroupOptimization.TrimodularIP.RepresentativeCode.list_signs	prop:coloring-switch	HELPER	Coherent signs exist on a compatible list.
+TrimodularIP/RepresentativeCode/Switch.lean	6F43DF157EB14546	GroupOptimization.TrimodularIP.RepresentativeCode.switch_list	prop:coloring-switch	HELPER	Switch clears all color errors on the list.
+TrimodularIP/RepresentativeCode/TimedSigns.lean	633D3185DBC7FF6E	GroupOptimization.TrimodularIP.RepresentativeCode.compute_signs	lem:consistent	HELPER	Timed signs on a recorded family with the specified control hypotheses.
+TrimodularIP/RepresentativeCode/TimedSigns.lean	633D3185DBC7FF6E	GroupOptimization.TrimodularIP.RepresentativeCode.signsAct	lem:consistent	HELPER	Arithmetic machine version including initialization seed.

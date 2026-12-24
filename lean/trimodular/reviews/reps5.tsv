@@ -1,0 +1,47 @@
+File	SHA	Name	Label	Verdict	Scope
+TrimodularIP/Linkage/Joint.lean	4AEBD23B48FFEFD3	GroupOptimization.TrimodularIP.Linkage.position_apply	lem:border	HELPER	Position row evaluation.
+TrimodularIP/Linkage/Joint.lean	4AEBD23B48FFEFD3	GroupOptimization.TrimodularIP.Linkage.Joint	lem:border	HELPER	Dual positions and separating zero positions, an intermediate basis criterion.
+TrimodularIP/Linkage/Joint.lean	4AEBD23B48FFEFD3	GroupOptimization.TrimodularIP.Linkage.Joint.basis	lem:border	HELPER	Common primal basis with singleton evaluations.
+TrimodularIP/Linkage/Joint.lean	4AEBD23B48FFEFD3	GroupOptimization.TrimodularIP.Linkage.Joint.inverse	lem:border	HELPER	Realization as columns of a common inverse.
+TrimodularIP/Linkage/Joint.lean	4AEBD23B48FFEFD3	GroupOptimization.TrimodularIP.Linkage.Joint.minor	lem:border	HELPER	All selected minors bounded given Joint, derivation of Joint from optimality remains separate.
+TrimodularIP/Negative/Applied.lean	5FF68B346919ED49	GroupOptimization.TrimodularIP.negativeGains_of_integral	thm:negative	PARTIAL	Conditional only on Theorem 5.1.
+TrimodularIP/Negative/Applied.lean	5FF68B346919ED49	GroupOptimization.TrimodularIP.oneSign_of_integral	lem:onesign	PARTIAL	Theorem 5.1 remains a hypothesis.
+TrimodularIP/Negative/Applied.lean	5FF68B346919ED49	GroupOptimization.TrimodularIP.mass_of_integral_positive	thm:mass	PARTIAL	Conditional on Theorem 5.1 and positive gains.
+TrimodularIP/Representatives/Pull.lean	B3626ED124A60B29	GroupOptimization.TrimodularIP.Representatives.hide_dot	prop:rep-from-split	HELPER	Coordinate projection self-adjoint.
+TrimodularIP/Representatives/Pull.lean	B3626ED124A60B29	GroupOptimization.TrimodularIP.Representatives.pull	prop:rep-from-split	HELPER	Exterior pullback with deleted and auxiliary positions erased.
+TrimodularIP/Representatives/Pull.lean	B3626ED124A60B29	GroupOptimization.TrimodularIP.Representatives.pull_eval	prop:rep-from-split	HELPER	Real evaluation of pullback.
+TrimodularIP/Representatives/Pull.lean	B3626ED124A60B29	GroupOptimization.TrimodularIP.Representatives.pull_int	prop:rep-from-split	HELPER	Lattice evaluation of pullback.
+TrimodularIP/Representatives/Pull.lean	B3626ED124A60B29	GroupOptimization.TrimodularIP.Representatives.hide_mono	prop:rep-from-split	HELPER	Monotone coordinate deletion.
+TrimodularIP/Representatives/Pull.lean	B3626ED124A60B29	GroupOptimization.TrimodularIP.Representatives.pad_mono	prop:rep-from-split	HELPER	Monotone padding.
+TrimodularIP/Representatives/Pull.lean	B3626ED124A60B29	GroupOptimization.TrimodularIP.Representatives.restricted_mass	prop:rep-from-split	HELPER	Mass on support bounded by absolute cost.
+TrimodularIP/Representatives/Pull.lean	B3626ED124A60B29	GroupOptimization.TrimodularIP.Representatives.Expansion.boundBox	prop:rep-from-split	HELPER	Integral representative with symmetric box estimate after expansion, using exterior price threshold 18.
+TrimodularIP/Representatives/Representative.lean	6A8D8D192A89ED3A	GroupOptimization.TrimodularIP.Representatives.signedCopies	prop:rep-from-split	HELPER	Signed copies encode internal coefficients with residual exterior row.
+TrimodularIP/Representatives/Representative.lean	6A8D8D192A89ED3A	GroupOptimization.TrimodularIP.Representatives.signedPositive	prop:rep-from-split	HELPER	Agreement of internal signs on split support.
+TrimodularIP/Representatives/Representative.lean	6A8D8D192A89ED3A	GroupOptimization.TrimodularIP.Representatives.representativeFromSplit	prop:rep-from-split	PARTIAL	Integral representative on whole lattice and bound 1170 W with intersecting split supports allowed, no runtime.
+TrimodularIP/Representatives/Representative.lean	6A8D8D192A89ED3A	GroupOptimization.TrimodularIP.Representatives.representingCongruence	thm:rep	PARTIAL	Existence for both moduli with the signed circuit bound, full lattice congruence and real cost, no polynomial binary algorithm.
+TrimodularIP/Structure/ColorConsequences.lean	C7A0868616A76838	GroupOptimization.TrimodularIP.rainbow	lem:rainbow	MATCH	Both moduli, charged threshold one and rainbow conclusion below ten to the minus seven.
+TrimodularIP/Structure/ColorConsequences.lean	C7A0868616A76838	GroupOptimization.TrimodularIP.cheapNeighborhoods	cor:neighbors	MATCH	Price thresholds 10^30 and 10^17 for the bipartite neighborhood claim.
+TrimodularIP/Structure/ColorConsequences.lean	C7A0868616A76838	GroupOptimization.TrimodularIP.selectColorClass	lem:color-select	MATCH	Nonempty indexed entries with repetitions, square-root logarithmic bound with constant 48 and both threshold bounds.
+TrimodularIP/Positive/Family.lean	129BA8A8EAE9B678	GroupOptimization.TrimodularIP.Positive.Family	thm:positive	HELPER	Support-restricted local data with each site represented by listed lifts.
+TrimodularIP/Positive/Family.lean	129BA8A8EAE9B678	GroupOptimization.TrimodularIP.Positive.Family.gain_one	thm:positive	HELPER	Listed gains one.
+TrimodularIP/Positive/Family.lean	129BA8A8EAE9B678	GroupOptimization.TrimodularIP.Positive.pure_display	thm:positive	HELPER	Gain display from a nonnegative price and pure rays.
+TrimodularIP/Positive/Family.lean	129BA8A8EAE9B678	GroupOptimization.TrimodularIP.Positive.family_exists	thm:positive	HELPER	Family on the used support under nonnegative gain on packing face.
+TrimodularIP/Positive/Fiber.lean	F102EC9024FBD702	GroupOptimization.TrimodularIP.Positive.Fiber	lem:heightone	HELPER	Slab point with support and prescribed site readings.
+TrimodularIP/Positive/Fiber.lean	F102EC9024FBD702	GroupOptimization.TrimodularIP.Positive.Corner	lem:heightone	HELPER	Corner defined by absence of nonzero symmetric perturbations.
+TrimodularIP/Positive/Fiber.lean	F102EC9024FBD702	GroupOptimization.TrimodularIP.Positive.slab_closed	lem:heightone	HELPER	Closed slab.
+TrimodularIP/Positive/Fiber.lean	F102EC9024FBD702	GroupOptimization.TrimodularIP.Positive.fixed_closed	lem:heightone	HELPER	Closed reading constraints.
+TrimodularIP/Positive/Fiber.lean	F102EC9024FBD702	GroupOptimization.TrimodularIP.Positive.fiber_compact	lem:heightone	HELPER	Compactness via identity positions.
+TrimodularIP/Positive/Fiber.lean	F102EC9024FBD702	GroupOptimization.TrimodularIP.Positive.Fiber.corner	lem:heightone	HELPER	Fiber corner with weakly smaller linear loss.
+TrimodularIP/Positive/Fiber.lean	F102EC9024FBD702	GroupOptimization.TrimodularIP.Positive.ProjectedVertex	lem:heightone	HELPER	Projected midpoint extremality implication, feasibility separate.
+TrimodularIP/Positive/Fiber.lean	F102EC9024FBD702	GroupOptimization.TrimodularIP.Positive.segment_on	lem:heightone	HELPER	Symmetric feasible steps respect the support.
+TrimodularIP/Positive/Fiber.lean	F102EC9024FBD702	GroupOptimization.TrimodularIP.Positive.Corner.vertex	lem:heightone	HELPER	Projected vertex and fiber corner imply a slab vertex.
+TrimodularIP/Positive/Fiber.lean	F102EC9024FBD702	GroupOptimization.TrimodularIP.Positive.single	lem:heightone	HELPER	Unit vector.
+TrimodularIP/Positive/Fiber.lean	F102EC9024FBD702	GroupOptimization.TrimodularIP.Positive.pair	lem:heightone	HELPER	Two-thirds and one-third anchor vector.
+TrimodularIP/Positive/Fiber.lean	F102EC9024FBD702	GroupOptimization.TrimodularIP.Positive.midpointAt	lem:heightone	HELPER	Point with two half leaves.
+TrimodularIP/Positive/Fiber.lean	F102EC9024FBD702	GroupOptimization.TrimodularIP.Positive.single_extreme	lem:heightone	HELPER	Unit vector has midpoint uniqueness in projection.
+TrimodularIP/Positive/Half.lean	99A062A47D631EFA	GroupOptimization.TrimodularIP.Positive.Chart.backwards	lem:heightone	HELPER	Reverse step makes all readings integral for vertex gain one and change two.
+TrimodularIP/Positive/Half.lean	99A062A47D631EFA	GroupOptimization.TrimodularIP.Positive.Chart.loose_change	lem:heightone	HELPER	Two allowed changes for each loose row.
+TrimodularIP/Positive/Half.lean	99A062A47D631EFA	GroupOptimization.TrimodularIP.Positive.Chart.half	lem:heightone	HELPER	Feasible half step on a tight ray with gain change two.
+TrimodularIP/Positive/Steps.lean	0857DC0F9E0C8442	GroupOptimization.TrimodularIP.Positive.Chart.pos	lem:tangent	HELPER	Positive vertex denominator.
+TrimodularIP/Positive/Steps.lean	0857DC0F9E0C8442	GroupOptimization.TrimodularIP.Positive.Chart.third	lem:tangent	HELPER	Feasible third step on a positive tight circuit.
+TrimodularIP/Positive/Steps.lean	0857DC0F9E0C8442	GroupOptimization.TrimodularIP.Positive.Chart.derivative	lem:tangent	HELPER	Price derivative estimate with old loss and factor three.

@@ -1,0 +1,139 @@
+File	SHA	Name	Label	Verdict	Scope
+TrimodularIP/Linkage/Avoid.lean	57BA23B974B04214	GroupOptimization.TrimodularIP.Linkage.Moves.kernel	lem:avoid	HELPER	Site kernel preserved by incident restriction.
+TrimodularIP/Linkage/Avoid.lean	57BA23B974B04214	GroupOptimization.TrimodularIP.Linkage.position_bit	lem:avoid	HELPER	Binary positions of rays.
+TrimodularIP/Linkage/Avoid.lean	57BA23B974B04214	GroupOptimization.TrimodularIP.Linkage.Moves.zero	lem:avoid	HELPER	Zero-cost inheritance by incident moves.
+TrimodularIP/Linkage/Avoid.lean	57BA23B974B04214	GroupOptimization.TrimodularIP.Linkage.Moves.next	lem:avoid	HELPER	Fiber feasibility after an incident step.
+TrimodularIP/Linkage/Avoid.lean	57BA23B974B04214	GroupOptimization.TrimodularIP.Linkage.incident_avoid	lem:avoid	HELPER	Avoidance of lift positions on an unbounded incident drop.
+TrimodularIP/Linkage/Avoid.lean	57BA23B974B04214	GroupOptimization.TrimodularIP.Linkage.disjoint_on_face	lem:avoid	PARTIAL	Disjointness on a minimizing face for each zero-cost recession ray.
+TrimodularIP/Linkage/Avoid.lean	57BA23B974B04214	GroupOptimization.TrimodularIP.Linkage.disjoint_lift	lem:avoid	PARTIAL	Unconditional unit-fiber disjointness in part a.
+TrimodularIP/Linkage/Border.lean	81A36ABD4035E18A	GroupOptimization.TrimodularIP.Linkage.SharedHit	lem:border	HELPER	Two tested lifts sharing a centered hit.
+TrimodularIP/Linkage/Border.lean	81A36ABD4035E18A	GroupOptimization.TrimodularIP.Linkage.SharedPosition	lem:border	HELPER	Shared position with exactly the extra size or miss alternative.
+TrimodularIP/Linkage/Border.lean	81A36ABD4035E18A	GroupOptimization.TrimodularIP.Linkage.third	lem:border	HELPER	Third index in the test set.
+TrimodularIP/Linkage/Border.lean	81A36ABD4035E18A	GroupOptimization.TrimodularIP.Linkage.Tests.witness	lem:border	HELPER	Witness under the three alternatives.
+TrimodularIP/Linkage/Border.lean	81A36ABD4035E18A	GroupOptimization.TrimodularIP.Linkage.borderedMinors	lem:border	MATCH	Deletion-optimal family with extra lifts allowed, integral improvement, all subset inequalities, exclusives and joint columns up to sign, even for every omission in the line case.
+TrimodularIP/Linkage/Column.lean	90B94C9D825BAFFA	GroupOptimization.TrimodularIP.Linkage.Pivot	lem:border	HELPER	Normalized pivot with separating zero positions.
+TrimodularIP/Linkage/Column.lean	90B94C9D825BAFFA	GroupOptimization.TrimodularIP.Linkage.Bounded	lem:border	HELPER	Bound by one in all row readings.
+TrimodularIP/Linkage/Column.lean	90B94C9D825BAFFA	GroupOptimization.TrimodularIP.Linkage.Pivot.joint	lem:border	HELPER	Single joint column from pivot.
+TrimodularIP/Linkage/Column.lean	90B94C9D825BAFFA	GroupOptimization.TrimodularIP.Linkage.Pivot.integral	lem:border	HELPER	Integral pivot vector.
+TrimodularIP/Linkage/Column.lean	90B94C9D825BAFFA	GroupOptimization.TrimodularIP.Linkage.Pivot.bound	lem:border	HELPER	Bounded pivot vector.
+TrimodularIP/Linkage/Column.lean	90B94C9D825BAFFA	GroupOptimization.TrimodularIP.Linkage.Bounded.neg	lem:border	HELPER	Bound invariant by negation.
+TrimodularIP/Linkage/Column.lean	90B94C9D825BAFFA	GroupOptimization.TrimodularIP.Linkage.Bounded.pos	lem:border	HELPER	Restriction to position.
+TrimodularIP/Linkage/Column.lean	90B94C9D825BAFFA	GroupOptimization.TrimodularIP.Linkage.Bounded.hit	lem:border	HELPER	Restriction to centered row.
+TrimodularIP/Linkage/Column.lean	90B94C9D825BAFFA	GroupOptimization.TrimodularIP.Linkage.Pivot.eq	lem:border	HELPER	Pivot span from zeros.
+TrimodularIP/Linkage/DeletionBasis.lean	C6C90375868CB316	GroupOptimization.TrimodularIP.Linkage.pinned	lem:border	HELPER	Pinned rows defining the kernel at the sum.
+TrimodularIP/Linkage/DeletionBasis.lean	C6C90375868CB316	GroupOptimization.TrimodularIP.Linkage.dropSite	lem:border	HELPER	Index deletion.
+TrimodularIP/Linkage/DeletionBasis.lean	C6C90375868CB316	GroupOptimization.TrimodularIP.Linkage.DeletionBasis	lem:border	HELPER	Positive basis with exclusives for an omitted lift.
+TrimodularIP/Linkage/DeletionBasis.lean	C6C90375868CB316	GroupOptimization.TrimodularIP.Linkage.UnitRead.drop	lem:border	HELPER	Unit readings after deletion.
+TrimodularIP/Linkage/DeletionBasis.lean	C6C90375868CB316	GroupOptimization.TrimodularIP.Linkage.Exclusive.drop	lem:border	HELPER	Exclusivity after deletion.
+TrimodularIP/Linkage/DeletionBasis.lean	C6C90375868CB316	GroupOptimization.TrimodularIP.Linkage.DeletionBasis.kills	lem:border	HELPER	Basis columns kill sites.
+TrimodularIP/Linkage/DeletionBasis.lean	C6C90375868CB316	GroupOptimization.TrimodularIP.Linkage.DeletionBasis.zero	lem:border	HELPER	Basis columns kill common zero rows.
+TrimodularIP/Linkage/DeletionBasis.lean	C6C90375868CB316	GroupOptimization.TrimodularIP.Linkage.DeletionBasis.one	lem:border	HELPER	Pivot normalization.
+TrimodularIP/Linkage/DeletionBasis.lean	C6C90375868CB316	GroupOptimization.TrimodularIP.Linkage.DeletionBasis.edge	lem:border	HELPER	Deletion edge columns.
+TrimodularIP/Linkage/DeletionBasis.lean	C6C90375868CB316	GroupOptimization.TrimodularIP.Linkage.DeletionBasis.residual	lem:border	HELPER	Residual at omitted site is a pivot.
+TrimodularIP/Linkage/DeletionBasis.lean	C6C90375868CB316	GroupOptimization.TrimodularIP.Linkage.DeletionBasis.full	lem:border	HELPER	Single basis vector gives full edge.
+TrimodularIP/Linkage/Descending.lean	05B0B837B45B0C6A	GroupOptimization.TrimodularIP.Linkage.neutral_step	lem:border	HELPER	Neutral changes on a minimal descending support.
+TrimodularIP/Linkage/Descending.lean	05B0B837B45B0C6A	GroupOptimization.TrimodularIP.Linkage.descending	lem:border	HELPER	Normalized rank-one direction by support minimization.
+TrimodularIP/Linkage/Direction.lean	E322F2BCF0B206AE	GroupOptimization.TrimodularIP.Linkage.attachDir	lem:border	HELPER	Append a column.
+TrimodularIP/Linkage/Direction.lean	E322F2BCF0B206AE	GroupOptimization.TrimodularIP.Linkage.replaceLift	lem:border	HELPER	Modify one lift.
+TrimodularIP/Linkage/Direction.lean	E322F2BCF0B206AE	GroupOptimization.TrimodularIP.Linkage.Edge.append	lem:border	HELPER	Joint columns with a fresh unit pivot.
+TrimodularIP/Linkage/Direction.lean	E322F2BCF0B206AE	GroupOptimization.TrimodularIP.Linkage.Edge.joint	lem:border	HELPER	Negative direction adjoined at a common zero.
+TrimodularIP/Linkage/Direction.lean	E322F2BCF0B206AE	GroupOptimization.TrimodularIP.Linkage.Edge.adjusted	lem:border	HELPER	Positive direction and exchanged lift at an exclusive pivot.
+TrimodularIP/Linkage/Expose.lean	2E0834F3B59612E6	GroupOptimization.TrimodularIP.Linkage.expose	lem:multi	HELPER	Generic separating cost for the multisite ray and all lifts.
+TrimodularIP/Linkage/Faces.lean	7D45FC6DD1C670DD	GroupOptimization.TrimodularIP.Linkage.Exposes	lem:avoid	HELPER	Exposure via a nonnegative form.
+TrimodularIP/Linkage/Faces.lean	7D45FC6DD1C670DD	GroupOptimization.TrimodularIP.Linkage.expose_zeros	lem:avoid	HELPER	Exposed face of a slice by prescribed zeros.
+TrimodularIP/Linkage/Faces.lean	7D45FC6DD1C670DD	GroupOptimization.TrimodularIP.Linkage.Prism.exposes	lem:avoid	HELPER	Exposure after adding the ray assuming a prism and support inclusion.
+TrimodularIP/Linkage/Faces.lean	7D45FC6DD1C670DD	GroupOptimization.TrimodularIP.Linkage.Prism.edge	lem:avoid	PARTIAL	Exposed edge in prism formulation, supplied exposing cost strict on recession.
+TrimodularIP/Linkage/Faces.lean	7D45FC6DD1C670DD	GroupOptimization.TrimodularIP.Linkage.Prism.twoFace	lem:avoid	PARTIAL	Exposed two-face with independent directions for a prism and supplied bounded minimizing segment.
+TrimodularIP/Linkage/Family.lean	7917AB8A61C7D273	GroupOptimization.TrimodularIP.Linkage.LiftFamily	lem:border	HELPER	Indexed lifts at distinct sites.
+TrimodularIP/Linkage/Family.lean	7917AB8A61C7D273	GroupOptimization.TrimodularIP.Linkage.Optimal	lem:border	HELPER	Cone fiber optimality.
+TrimodularIP/Linkage/Family.lean	7917AB8A61C7D273	GroupOptimization.TrimodularIP.Linkage.Optimal.tangent	lem:border	HELPER	Optimality on feasible tangents.
+TrimodularIP/Linkage/Family.lean	7917AB8A61C7D273	GroupOptimization.TrimodularIP.Linkage.LiftFamily.binary	lem:border	HELPER	Lift positions are binary.
+TrimodularIP/Linkage/Family.lean	7917AB8A61C7D273	GroupOptimization.TrimodularIP.Linkage.LiftFamily.site	lem:border	HELPER	Selected site evaluation.
+TrimodularIP/Linkage/Family.lean	7917AB8A61C7D273	GroupOptimization.TrimodularIP.Linkage.LiftFamily.unit	lem:border	HELPER	Unit reading matrix.
+TrimodularIP/Linkage/Family.lean	7917AB8A61C7D273	GroupOptimization.TrimodularIP.Linkage.LiftFamily.pinned_kernel	lem:border	HELPER	Pinned rows kill all sites.
+TrimodularIP/Linkage/Family.lean	7917AB8A61C7D273	GroupOptimization.TrimodularIP.Linkage.LiftFamily.nonneg	lem:border	HELPER	Nonnegative lift positions.
+TrimodularIP/Linkage/Family.lean	7917AB8A61C7D273	GroupOptimization.TrimodularIP.Linkage.LiftFamily.sum_nonneg	lem:border	HELPER	Nonnegative sums of lifts.
+TrimodularIP/Linkage/Family.lean	7917AB8A61C7D273	GroupOptimization.TrimodularIP.Linkage.LiftFamily.zero_sum	lem:border	HELPER	Zero of a sum kills a summand.
+TrimodularIP/Linkage/Family.lean	7917AB8A61C7D273	GroupOptimization.TrimodularIP.Linkage.LiftFamily.zero_erase	lem:border	HELPER	Zero after deletion is common or exclusive.
+TrimodularIP/Linkage/FiberPrices.lean	980F231136D055F3	GroupOptimization.TrimodularIP.Linkage.SiteBasis	clm:freevalue	HELPER	Independent prices on the site kernel.
+TrimodularIP/Linkage/FiberPrices.lean	980F231136D055F3	GroupOptimization.TrimodularIP.Linkage.fiberPrices	clm:freevalue	HELPER	Complementary independent dual pricing for a free form.
+TrimodularIP/Linkage/FiberPrices.lean	980F231136D055F3	GroupOptimization.TrimodularIP.Linkage.SiteBasis.union	clm:freevalue	HELPER	Independence after adjoining sites.
+TrimodularIP/Linkage/FiberPrices.lean	980F231136D055F3	GroupOptimization.TrimodularIP.Linkage.SiteBasis.disjoint	clm:freevalue	HELPER	Prices vanish at sites.
+TrimodularIP/Linkage/FiberPrices.lean	980F231136D055F3	GroupOptimization.TrimodularIP.Linkage.SiteBasis.isolate	clm:freevalue	HELPER	Site circuit with zero total price.
+TrimodularIP/Linkage/Frame.lean	69ED5A52EA8D6DE8	GroupOptimization.TrimodularIP.Linkage.UnitRead	lem:border	HELPER	Unit evaluations.
+TrimodularIP/Linkage/Frame.lean	69ED5A52EA8D6DE8	GroupOptimization.TrimodularIP.Linkage.Exclusive	lem:border	HELPER	Exclusive evaluation.
+TrimodularIP/Linkage/Frame.lean	69ED5A52EA8D6DE8	GroupOptimization.TrimodularIP.Linkage.CommonZero	lem:border	HELPER	Row vanishing on every lift.
+TrimodularIP/Linkage/Frame.lean	69ED5A52EA8D6DE8	GroupOptimization.TrimodularIP.Linkage.Edge	lem:border	HELPER	Edge direction with one-dimensional residual space when nonzero.
+TrimodularIP/Linkage/Frame.lean	69ED5A52EA8D6DE8	GroupOptimization.TrimodularIP.Linkage.Exclusive.read	lem:border	HELPER	Exclusive subset sum.
+TrimodularIP/Linkage/Frame.lean	69ED5A52EA8D6DE8	GroupOptimization.TrimodularIP.Linkage.Exclusive.weighted	lem:border	HELPER	Exclusive weighted sum.
+TrimodularIP/Linkage/Frame.lean	69ED5A52EA8D6DE8	GroupOptimization.TrimodularIP.Linkage.Edge.expand	lem:border	HELPER	Expansion by lift columns and direction.
+TrimodularIP/Linkage/Frame.lean	69ED5A52EA8D6DE8	GroupOptimization.TrimodularIP.Linkage.Edge.pivot	lem:border	HELPER	Edge pivot.
+TrimodularIP/Linkage/Frame.lean	69ED5A52EA8D6DE8	GroupOptimization.TrimodularIP.Linkage.Edge.exchange	lem:border	HELPER	Exchange by subtraction.
+TrimodularIP/Linkage/Frame.lean	69ED5A52EA8D6DE8	GroupOptimization.TrimodularIP.Linkage.Edge.bordered	lem:border	HELPER	Bound on every subset of touched sites.
+TrimodularIP/Linkage/Generic.lean	DB591AA060671095	GroupOptimization.TrimodularIP.Linkage.Increasing	lem:multi	HELPER	Cone-nonnegative form.
+TrimodularIP/Linkage/Generic.lean	DB591AA060671095	GroupOptimization.TrimodularIP.Linkage.small_change	lem:multi	HELPER	Small perturbation in a neighborhood.
+TrimodularIP/Linkage/Generic.lean	DB591AA060671095	GroupOptimization.TrimodularIP.Linkage.avoid_change	lem:multi	HELPER	Avoiding zero evaluations by perturbation.
+TrimodularIP/Linkage/Generic.lean	DB591AA060671095	GroupOptimization.TrimodularIP.Linkage.perturb	lem:multi	HELPER	Perturbation preserving strict threshold and avoiding a finite list.
+TrimodularIP/Linkage/Generic.lean	DB591AA060671095	GroupOptimization.TrimodularIP.Linkage.makeGeneric	lem:multi	HELPER	Generic perturbation retaining exposure gap.
+TrimodularIP/Linkage/Incident.lean	57F08AFABDAD2585	GroupOptimization.TrimodularIP.Linkage.pivot_ray	lem:avoid	HELPER	Pivot at a unit of a ray.
+TrimodularIP/Linkage/Incident.lean	57F08AFABDAD2585	GroupOptimization.TrimodularIP.Linkage.pivot_lift	lem:avoid	HELPER	Pivot at a lift.
+TrimodularIP/Linkage/Incident.lean	57F08AFABDAD2585	GroupOptimization.TrimodularIP.Linkage.Pivot.ray	lem:avoid	HELPER	Nonnegative pivot gives ray.
+TrimodularIP/Linkage/Incident.lean	57F08AFABDAD2585	GroupOptimization.TrimodularIP.Linkage.Pivot.lift	lem:avoid	HELPER	Pivot in unit fiber gives lift.
+TrimodularIP/Linkage/Incident.lean	57F08AFABDAD2585	GroupOptimization.TrimodularIP.Linkage.Incident	lem:avoid	HELPER	Incident direction by restricted kernel.
+TrimodularIP/Linkage/Incident.lean	57F08AFABDAD2585	GroupOptimization.TrimodularIP.Linkage.Incident.step	lem:avoid	HELPER	Normalized incident pivot.
+TrimodularIP/Linkage/Incident.lean	57F08AFABDAD2585	GroupOptimization.TrimodularIP.Linkage.Incident.cancel	lem:avoid	HELPER	Incident pivot exchange.
+TrimodularIP/Linkage/Incident.lean	57F08AFABDAD2585	GroupOptimization.TrimodularIP.Linkage.Incident.neg	lem:avoid	HELPER	Opposite incidence.
+TrimodularIP/Linkage/Large.lean	DAD1E1BF779C91D0	GroupOptimization.TrimodularIP.Linkage.Witness.hits_all	lem:multi	HELPER	Shared centered hit propagates to all tested lifts.
+TrimodularIP/Linkage/Large.lean	DAD1E1BF779C91D0	GroupOptimization.TrimodularIP.Linkage.Witness.noShared	lem:multi	HELPER	No shared centered hit for four or more.
+TrimodularIP/Linkage/Large.lean	DAD1E1BF779C91D0	GroupOptimization.TrimodularIP.Linkage.Tests.large	lem:multi	HELPER	Full optimality for four deletion tests.
+TrimodularIP/Linkage/Motion.lean	43A37DB33F8CD5CD	GroupOptimization.TrimodularIP.Linkage.Moves	lem:avoid	HELPER	Sign-compatible move on zero positions.
+TrimodularIP/Linkage/Motion.lean	43A37DB33F8CD5CD	GroupOptimization.TrimodularIP.Linkage.incident	lem:avoid	HELPER	Normalized incident decrease from any decrease.
+TrimodularIP/Linkage/Multi.lean	7FB6EEFA83BC3D3F	GroupOptimization.TrimodularIP.Linkage.noMinimalLarge	lem:multi	HELPER	Minimal multisite obstruction has size below four.
+TrimodularIP/Linkage/Multi.lean	7FB6EEFA83BC3D3F	GroupOptimization.TrimodularIP.Linkage.markedTriple	lem:multi	MATCH	Marked triple inside every ray footprint of size at least two assuming H1 and H2.
+TrimodularIP/Linkage/Nonvertex.lean	9239FB378892020C	GroupOptimization.TrimodularIP.Linkage.LiftFamily.bound_centered	lem:border	HELPER	Strict upper centered bound.
+TrimodularIP/Linkage/Nonvertex.lean	9239FB378892020C	GroupOptimization.TrimodularIP.Linkage.Tests.nonempty_basis	lem:border	HELPER	Nonempty deletion basis off vertex.
+TrimodularIP/Linkage/Nonvertex.lean	9239FB378892020C	GroupOptimization.TrimodularIP.Linkage.Tests.shared	lem:border	HELPER	Witness from two shared readings and a miss.
+TrimodularIP/Linkage/Nonvertex.lean	9239FB378892020C	GroupOptimization.TrimodularIP.Linkage.Tests.four	lem:border	HELPER	Four-test obstruction at a triple of positions.
+TrimodularIP/Linkage/Pairs.lean	29AFA10C7DFC72D5	GroupOptimization.TrimodularIP.Linkage.common_hit	lem:multi	HELPER	Common row from pair unit coverage.
+TrimodularIP/Linkage/Pairs.lean	29AFA10C7DFC72D5	GroupOptimization.TrimodularIP.Linkage.LiftFamily.coverPair	lem:multi	HELPER	Any two lifts at distinct sites share a row under H2.
+TrimodularIP/Linkage/PositiveBasis.lean	4F92029155CF288B	GroupOptimization.TrimodularIP.Linkage.Fixed	lem:border	HELPER	Kernel by pinned positions.
+TrimodularIP/Linkage/PositiveBasis.lean	4F92029155CF288B	GroupOptimization.TrimodularIP.Linkage.Generic	lem:border	HELPER	Genericity against proper position spans.
+TrimodularIP/Linkage/PositiveBasis.lean	4F92029155CF288B	GroupOptimization.TrimodularIP.Linkage.vanishing	lem:border	HELPER	Linear space of pinned zeros.
+TrimodularIP/Linkage/PositiveBasis.lean	4F92029155CF288B	GroupOptimization.TrimodularIP.Linkage.PositiveBasis	lem:border	HELPER	Dual basis with positive costs and separation.
+TrimodularIP/Linkage/PositiveBasis.lean	4F92029155CF288B	GroupOptimization.TrimodularIP.Linkage.positiveBasis	lem:border	HELPER	Positive basis from generic nonnegative objective on a pinned cone.
+TrimodularIP/Linkage/Prism.lean	4442251839E8B3C8	GroupOptimization.TrimodularIP.Linkage.Slice	lem:avoid	HELPER	Affine cone slice.
+TrimodularIP/Linkage/Prism.lean	4442251839E8B3C8	GroupOptimization.TrimodularIP.Linkage.Recedes	lem:avoid	HELPER	Recession direction.
+TrimodularIP/Linkage/Prism.lean	4442251839E8B3C8	GroupOptimization.TrimodularIP.Linkage.Avoids	lem:avoid	HELPER	Position avoidance.
+TrimodularIP/Linkage/Prism.lean	4442251839E8B3C8	GroupOptimization.TrimodularIP.Linkage.Below	lem:avoid	HELPER	Support inclusion.
+TrimodularIP/Linkage/Prism.lean	4442251839E8B3C8	GroupOptimization.TrimodularIP.Linkage.Prism	lem:avoid	HELPER	Vertex or face and pivot recession ray under a decomposition and exposing cost.
+TrimodularIP/Linkage/Prism.lean	4442251839E8B3C8	GroupOptimization.TrimodularIP.Linkage.Recedes.add	lem:avoid	HELPER	Add a recession direction.
+TrimodularIP/Linkage/Prism.lean	4442251839E8B3C8	GroupOptimization.TrimodularIP.Linkage.Recedes.scale	lem:avoid	HELPER	Scale a recession direction.
+TrimodularIP/Linkage/Prism.lean	4442251839E8B3C8	GroupOptimization.TrimodularIP.Linkage.Prism.avoid	lem:avoid	HELPER	Minimizers avoid the ray.
+TrimodularIP/Linkage/Prism.lean	4442251839E8B3C8	GroupOptimization.TrimodularIP.Linkage.Prism.avoids	lem:avoid	HELPER	Base avoids ray.
+TrimodularIP/Linkage/Prism.lean	4442251839E8B3C8	GroupOptimization.TrimodularIP.Linkage.Prism.reverse_step	lem:avoid	HELPER	Small reverse step in restricted support.
+TrimodularIP/Linkage/Prism.lean	4442251839E8B3C8	GroupOptimization.TrimodularIP.Linkage.Prism.remove	lem:avoid	HELPER	Removing a multiple of the ray yields a minimizer.
+TrimodularIP/Linkage/Selection.lean	0C8D8F6F999DB1C3	GroupOptimization.TrimodularIP.Linkage.Selected	lem:multi	HELPER	Common free cost selecting the indexed lifts.
+TrimodularIP/Linkage/Selection.lean	0C8D8F6F999DB1C3	GroupOptimization.TrimodularIP.Linkage.selectLifts	lem:multi	HELPER	Existence of minimizing lift family.
+TrimodularIP/Linkage/Selection.lean	0C8D8F6F999DB1C3	GroupOptimization.TrimodularIP.Linkage.LiftFamily.sum_mem	lem:multi	HELPER	Lift sum in indicator fiber.
+TrimodularIP/Linkage/Selection.lean	0C8D8F6F999DB1C3	GroupOptimization.TrimodularIP.Linkage.Selected.optimal	lem:multi	HELPER	Optimality over sets without multisite rays.
+TrimodularIP/Linkage/Shared.lean	FA64347EB28C6F79	GroupOptimization.TrimodularIP.Linkage.Reading	lem:border	HELPER	Either type of reading.
+TrimodularIP/Linkage/Shared.lean	FA64347EB28C6F79	GroupOptimization.TrimodularIP.Linkage.Reading.bound	lem:border	HELPER	Bounded evaluation.
+TrimodularIP/Linkage/Shared.lean	FA64347EB28C6F79	GroupOptimization.TrimodularIP.Linkage.Reading.integral	lem:border	HELPER	Integral evaluation in the site kernel on pivot vectors.
+TrimodularIP/Linkage/Shared.lean	FA64347EB28C6F79	GroupOptimization.TrimodularIP.Linkage.Reading.forced	lem:border	HELPER	Forced reading of one from excess over one.
+TrimodularIP/Linkage/Shared.lean	FA64347EB28C6F79	GroupOptimization.TrimodularIP.Linkage.DeletionBasis.small	lem:border	HELPER	Dimension at most one from shared evaluations and a miss.
+TrimodularIP/Linkage/Shared.lean	FA64347EB28C6F79	GroupOptimization.TrimodularIP.Linkage.Touches	lem:border	HELPER	Exclusive contact of direction.
+TrimodularIP/Linkage/Shared.lean	FA64347EB28C6F79	GroupOptimization.TrimodularIP.Linkage.Touches.drop	lem:border	HELPER	Contact survives another deletion.
+TrimodularIP/Linkage/Shared.lean	FA64347EB28C6F79	GroupOptimization.TrimodularIP.Linkage.Edge.pair	lem:border	HELPER	Reading one forced by pair.
+TrimodularIP/Linkage/Shared.lean	FA64347EB28C6F79	GroupOptimization.TrimodularIP.Linkage.Edge.no_three	lem:border	HELPER	Triple shared position excluded.
+TrimodularIP/Linkage/Tests.lean	1769FB3768584430	GroupOptimization.TrimodularIP.Linkage.Tests	lem:border	HELPER	Generic cost and deletion optimality on tested indices.
+TrimodularIP/Linkage/Tests.lean	1769FB3768584430	GroupOptimization.TrimodularIP.Linkage.Improves	lem:border	HELPER	Positive improvement direction preserving zeros to first order.
+TrimodularIP/Linkage/Tests.lean	1769FB3768584430	GroupOptimization.TrimodularIP.Linkage.Tests.touches	lem:border	HELPER	Every tested site has exclusive contact.
+TrimodularIP/Linkage/Tests.lean	1769FB3768584430	GroupOptimization.TrimodularIP.Linkage.Tests.basis	lem:border	HELPER	Deletion basis existence.
+TrimodularIP/Linkage/Tests.lean	1769FB3768584430	GroupOptimization.TrimodularIP.Linkage.Tests.improves	lem:border	HELPER	Any deletion column improves.
+TrimodularIP/Linkage/Tests.lean	1769FB3768584430	GroupOptimization.TrimodularIP.Linkage.Tests.all_touch	lem:border	HELPER	Each column touches each tested site.
+TrimodularIP/Linkage/Tests.lean	1769FB3768584430	GroupOptimization.TrimodularIP.Linkage.Tests.feasible	lem:border	HELPER	Feasibility after subtraction of an improving pivot.
+TrimodularIP/Linkage/Triangle.lean	A7D2AA47CAE6391F	GroupOptimization.TrimodularIP.Linkage.Joint.triangle	lem:multi	HELPER	Parity obstruction to triangle of positions in joint columns.
+TrimodularIP/Linkage/Triangle.lean	A7D2AA47CAE6391F	GroupOptimization.TrimodularIP.Linkage.Witness.triangle	lem:multi	HELPER	Four tested sites cannot have all position pairs.
+TrimodularIP/Linkage/Vertex.lean	6B81924A6F5D2034	GroupOptimization.TrimodularIP.Linkage.Vertex	lem:border	HELPER	Vertex criterion by pinned rows.
+TrimodularIP/Linkage/Vertex.lean	6B81924A6F5D2034	GroupOptimization.TrimodularIP.Linkage.Witness	lem:border	HELPER	Improvement with exclusive pivots and the joint or pinned alternative.
+TrimodularIP/Linkage/Vertex.lean	6B81924A6F5D2034	GroupOptimization.TrimodularIP.Linkage.Tests.vertexCase	lem:border	HELPER	Witness in vertex case.

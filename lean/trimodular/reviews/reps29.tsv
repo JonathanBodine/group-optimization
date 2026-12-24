@@ -1,0 +1,20 @@
+File	SHA	Name	Label	Verdict	Scope
+TrimodularIP/RepresentativeCode/Column.lean	184BB3C22B2768E9	GroupOptimization.TrimodularIP.RepresentativeCode.SignedLP.solution	thm:rep	HELPER	Signed split with pointwise residual price domination and exact exterior bound.
+TrimodularIP/RepresentativeCode/Column.lean	184BB3C22B2768E9	GroupOptimization.TrimodularIP.RepresentativeCode.SignedLP.instanceOf	thm:rep	HELPER	Build split data for integral x and rational prices.
+TrimodularIP/RepresentativeCode/Column.lean	184BB3C22B2768E9	GroupOptimization.TrimodularIP.RepresentativeCode.SignedLP.core	thm:rep	HELPER	Uniform procedure on integer positions.
+TrimodularIP/RepresentativeCode/Column.lean	184BB3C22B2768E9	GroupOptimization.TrimodularIP.RepresentativeCode.timedRepresentative	thm:rep	PARTIAL	Timed representative on rational inputs in TU column images with encoded fractions and supplied dimensions.
+TrimodularIP/RepresentativeCode/SignedCode.lean	B49A5D899A9A112F	GroupOptimization.TrimodularIP.RepresentativeCode.SignedLP.sumCode	thm:rep	HELPER	Timed matrix sum.
+TrimodularIP/RepresentativeCode/SignedCode.lean	B49A5D899A9A112F	GroupOptimization.TrimodularIP.RepresentativeCode.SignedLP.systemCode	thm:rep	HELPER	Timed signed LP system construction.
+TrimodularIP/RepresentativeCode/SignedCode.lean	B49A5D899A9A112F	GroupOptimization.TrimodularIP.RepresentativeCode.SignedLP.append	thm:rep	HELPER	Append rational vectors.
+TrimodularIP/RepresentativeCode/SignedCode.lean	B49A5D899A9A112F	GroupOptimization.TrimodularIP.RepresentativeCode.SignedLP.solveCode	thm:rep	HELPER	Invoke signed LP.
+TrimodularIP/RepresentativeCode/SignedCode.lean	B49A5D899A9A112F	GroupOptimization.TrimodularIP.RepresentativeCode.SignedLP.halves	thm:rep	HELPER	Read primal halves.
+TrimodularIP/RepresentativeCode/SignedCode.lean	B49A5D899A9A112F	GroupOptimization.TrimodularIP.RepresentativeCode.SignedLP.readRows	thm:rep	HELPER	Read both signed rows.
+TrimodularIP/RepresentativeCode/SignedCode.lean	B49A5D899A9A112F	GroupOptimization.TrimodularIP.RepresentativeCode.SignedLP.signsCode	thm:rep	HELPER	Compute positive and negative masks.
+TrimodularIP/RepresentativeCode/SignedCode.lean	B49A5D899A9A112F	GroupOptimization.TrimodularIP.RepresentativeCode.SignedLP.unionCode	thm:rep	HELPER	Combined support mask.
+TrimodularIP/RepresentativeCode/SignedDual.lean	1DC045C52B56DCD9	GroupOptimization.TrimodularIP.RepresentativeCode.SignedLP.triple	thm:rep	HELPER	Three row blocks give signed evaluation.
+TrimodularIP/RepresentativeCode/SignedDual.lean	1DC045C52B56DCD9	GroupOptimization.TrimodularIP.RepresentativeCode.SignedLP.objective_form	thm:rep	HELPER	Signed objective with factor thirty.
+TrimodularIP/RepresentativeCode/SignedDual.lean	1DC045C52B56DCD9	GroupOptimization.TrimodularIP.RepresentativeCode.SignedLP.dual_form	thm:rep	HELPER	Dual equality on the entire image.
+TrimodularIP/RepresentativeCode/SignedDual.lean	1DC045C52B56DCD9	GroupOptimization.TrimodularIP.RepresentativeCode.SignedLP.rowA	thm:rep	HELPER	Dual row from half difference.
+TrimodularIP/RepresentativeCode/SignedDual.lean	1DC045C52B56DCD9	GroupOptimization.TrimodularIP.RepresentativeCode.SignedLP.rowB	thm:rep	HELPER	Price from half sum.
+TrimodularIP/RepresentativeCode/SignedDual.lean	1DC045C52B56DCD9	GroupOptimization.TrimodularIP.RepresentativeCode.SignedLP.result	thm:rep	HELPER	Split and both residual bounds from complementary slackness.
+TrimodularIP/RepresentativeCode/SignedLP.lean	F4A99E46253E1873	GroupOptimization.TrimodularIP.RepresentativeCode.SignedLP.cert	thm:rep	HELPER	Primal and dual feasibility, objective equations and complementarity for nonnegative bound.

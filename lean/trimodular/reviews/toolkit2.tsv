@@ -1,0 +1,184 @@
+File	SHA	Name	Label	Verdict	Scope
+TrimodularIP/Toolkit/Basis.lean	40A191583D6BB53F	GroupOptimization.TrimodularIP.Toolkit.restrictLinear	lem:tu-basics	HELPER	Real basis restriction
+TrimodularIP/Toolkit/Basis.lean	40A191583D6BB53F	GroupOptimization.TrimodularIP.Toolkit.basis_of_tests	lem:tu-basics	HELPER	Separating coordinates with isolating tests give a basis
+TrimodularIP/Toolkit/Basis.lean	40A191583D6BB53F	GroupOptimization.TrimodularIP.Toolkit.coord_iff	lem:tu-basics	HELPER	Ordinary bijectivity criterion
+TrimodularIP/Toolkit/Basis.lean	40A191583D6BB53F	GroupOptimization.TrimodularIP.Toolkit.any_basis	lem:tu-basics	PARTIAL	Every coordinate basis gives TU parametrization with identity rows and circuit columns in 2.1(a)
+TrimodularIP/Toolkit/Basis.lean	40A191583D6BB53F	GroupOptimization.TrimodularIP.Toolkit.circuit_column	lem:tu-basics	PARTIAL	Every circuit occurs up to sign as such a column in 2.1(a)
+TrimodularIP/Toolkit/Box.lean	CA19559C778AC67B	GroupOptimization.TrimodularIP.Toolkit.boxMatrix	lem:tu-basics	HELPER	Signed activity rows and variable bounds
+TrimodularIP/Toolkit/Box.lean	CA19559C778AC67B	GroupOptimization.TrimodularIP.Toolkit.boxRhs	lem:tu-basics	HELPER	Stacked upper and negated lower bounds
+TrimodularIP/Toolkit/Box.lean	CA19559C778AC67B	GroupOptimization.TrimodularIP.Toolkit.negated	lem:tu-basics	HELPER	Reorient lower inequalities
+TrimodularIP/Toolkit/Box.lean	CA19559C778AC67B	GroupOptimization.TrimodularIP.Toolkit.box_iff	lem:tu-basics	HELPER	LP constraints equal bounded activities
+TrimodularIP/Toolkit/Box.lean	CA19559C778AC67B	GroupOptimization.TrimodularIP.Toolkit.box_ray	lem:tu-basics	HELPER	Variable bounds annihilate recession directions
+TrimodularIP/Toolkit/Box.lean	CA19559C778AC67B	GroupOptimization.TrimodularIP.Toolkit.box_rank	lem:tu-basics	HELPER	Identity rows ensure full column rank
+TrimodularIP/Toolkit/Box.lean	CA19559C778AC67B	GroupOptimization.TrimodularIP.Toolkit.box_integral	lem:tu-basics	HELPER	TU bounded-activity vertices are integral
+TrimodularIP/Toolkit/BoxCode.lean	CD67762DA09DF013	GroupOptimization.TrimodularIP.Toolkit.integralProgram	lem:tu-basics	HELPER	Unit denominators for integer costs
+TrimodularIP/Toolkit/BoxCode.lean	CD67762DA09DF013	GroupOptimization.TrimodularIP.Toolkit.constraintsProgram	lem:tu-basics	HELPER	Arithmetic program for box inequalities
+TrimodularIP/Toolkit/BoxCode.lean	CD67762DA09DF013	GroupOptimization.TrimodularIP.Toolkit.boxProgram	lem:tu-basics	HELPER	Uniform arithmetic optimization over a nonempty TU box
+TrimodularIP/Toolkit/BoxSolve.lean	3E5C0969477DF729	GroupOptimization.TrimodularIP.Toolkit.InBox	lem:tu-basics	HELPER	Integer box predicate
+TrimodularIP/Toolkit/BoxSolve.lean	3E5C0969477DF729	GroupOptimization.TrimodularIP.Toolkit.BestBox	lem:tu-basics	HELPER	Integer optimum over box
+TrimodularIP/Toolkit/BoxSolve.lean	3E5C0969477DF729	GroupOptimization.TrimodularIP.Toolkit.box_int_iff	lem:tu-basics	HELPER	Integer and rational membership agree
+TrimodularIP/Toolkit/BoxSolve.lean	3E5C0969477DF729	GroupOptimization.TrimodularIP.Toolkit.reply	lem:tu-basics	HELPER	LP statuses exclude infeasible and unbounded and yield integral optimum
+TrimodularIP/Toolkit/BoxSolve.lean	3E5C0969477DF729	GroupOptimization.TrimodularIP.Toolkit.engine	lem:tu-basics	HELPER	Select the certified LP engine
+TrimodularIP/Toolkit/BoxSolve.lean	3E5C0969477DF729	GroupOptimization.TrimodularIP.Toolkit.certified	lem:tu-basics	HELPER	Correctness and uniform timing of selected solver
+TrimodularIP/Toolkit/BoxSolve.lean	3E5C0969477DF729	GroupOptimization.TrimodularIP.Toolkit.integralCost	lem:tu-basics	HELPER	Package integer vector as fractions
+TrimodularIP/Toolkit/BoxSolve.lean	3E5C0969477DF729	GroupOptimization.TrimodularIP.Toolkit.integral_value	lem:tu-basics	HELPER	Fraction values recover integer entries
+TrimodularIP/Toolkit/BoxSolve.lean	3E5C0969477DF729	GroupOptimization.TrimodularIP.Toolkit.answer	lem:tu-basics	HELPER	Run solver with stacked box LP
+TrimodularIP/Toolkit/BoxSolve.lean	3E5C0969477DF729	GroupOptimization.TrimodularIP.Toolkit.output	lem:tu-basics	HELPER	Integer optimizer with actual encoded solution
+TrimodularIP/Toolkit/BoxSolve.lean	3E5C0969477DF729	GroupOptimization.TrimodularIP.Toolkit.optimum	lem:tu-basics	HELPER	Select integer optimizer from that answer
+TrimodularIP/Toolkit/BoxSolve.lean	3E5C0969477DF729	GroupOptimization.TrimodularIP.Toolkit.optimum_spec	lem:tu-basics	HELPER	Selected output attains integer maximum
+TrimodularIP/Toolkit/Circuit.lean	3DEA760476B1E140	GroupOptimization.TrimodularIP.Toolkit.lo	lem:tu-basics	HELPER	Conforming lower limits through a pivot
+TrimodularIP/Toolkit/Circuit.lean	3DEA760476B1E140	GroupOptimization.TrimodularIP.Toolkit.up	lem:tu-basics	HELPER	Conforming upper limits through a pivot
+TrimodularIP/Toolkit/Circuit.lean	3DEA760476B1E140	GroupOptimization.TrimodularIP.Toolkit.price	lem:tu-basics	HELPER	Signed objective by coordinate
+TrimodularIP/Toolkit/Circuit.lean	3DEA760476B1E140	GroupOptimization.TrimodularIP.Toolkit.sign_agrees	lem:tu-basics	HELPER	Strict signs agree on nonzero support
+TrimodularIP/Toolkit/Circuit.lean	3DEA760476B1E140	GroupOptimization.TrimodularIP.Toolkit.null_iff	lem:tu-basics	HELPER	Real and integral kernel equations agree
+TrimodularIP/Toolkit/Circuit.lean	3DEA760476B1E140	GroupOptimization.TrimodularIP.Toolkit.circuit_in_box	lem:tu-basics	HELPER	Conforming circuit in unit box through prescribed position
+TrimodularIP/Toolkit/Circuit.lean	3DEA760476B1E140	GroupOptimization.TrimodularIP.Toolkit.box_conforms	lem:tu-basics	HELPER	Box vectors conform and meet pivot
+TrimodularIP/Toolkit/Circuit.lean	3DEA760476B1E140	GroupOptimization.TrimodularIP.Toolkit.best_circuit	lem:tu-basics	HELPER	Extremal choice yields a conforming circuit
+TrimodularIP/Toolkit/Circuit.lean	3DEA760476B1E140	GroupOptimization.TrimodularIP.Toolkit.nonempty	lem:tu-basics	HELPER	Through-position box is nonempty
+TrimodularIP/Toolkit/Circuit.lean	3DEA760476B1E140	GroupOptimization.TrimodularIP.Toolkit.atPosition	lem:tu-basics	HELPER	Selected optimizer through position
+TrimodularIP/Toolkit/Circuit.lean	3DEA760476B1E140	GroupOptimization.TrimodularIP.Toolkit.atPosition_spec	lem:tu-basics	HELPER	Correctness of selected conforming direction
+TrimodularIP/Toolkit/CircuitCode.lean	880A2184FA29D3B7	GroupOptimization.TrimodularIP.Toolkit.loProgram	lem:tu-basics	HELPER	Compute lower limits
+TrimodularIP/Toolkit/CircuitCode.lean	880A2184FA29D3B7	GroupOptimization.TrimodularIP.Toolkit.upProgram	lem:tu-basics	HELPER	Compute upper limits
+TrimodularIP/Toolkit/CircuitCode.lean	880A2184FA29D3B7	GroupOptimization.TrimodularIP.Toolkit.priceProgram	lem:tu-basics	HELPER	Compute signed objective
+TrimodularIP/Toolkit/CircuitCode.lean	880A2184FA29D3B7	GroupOptimization.TrimodularIP.Toolkit.atPositionProgram	lem:tu-basics	HELPER	Compute circuit through nonzero entry
+TrimodularIP/Toolkit/CircuitCode.lean	880A2184FA29D3B7	GroupOptimization.TrimodularIP.Toolkit.nonzeroProgram	lem:tu-basics	HELPER	Test nonzero vector
+TrimodularIP/Toolkit/CircuitCode.lean	880A2184FA29D3B7	GroupOptimization.TrimodularIP.Toolkit.positionProgram	lem:tu-basics	HELPER	Choose nonzero pivot
+TrimodularIP/Toolkit/Complement.lean	8820A3A53989F63A	GroupOptimization.TrimodularIP.Toolkit.onSet	lem:tu-basics	HELPER	Vector extension by zero
+TrimodularIP/Toolkit/Complement.lean	8820A3A53989F63A	GroupOptimization.TrimodularIP.Toolkit.apply_onSet	lem:tu-basics	HELPER	Matrix action on a supported vector
+TrimodularIP/Toolkit/Complement.lean	8820A3A53989F63A	GroupOptimization.TrimodularIP.Toolkit.ColumnBasis	lem:tu-basics	HELPER	Column basis as independent spanning positions
+TrimodularIP/Toolkit/Complement.lean	8820A3A53989F63A	GroupOptimization.TrimodularIP.Toolkit.complement	lem:tu-basics	PARTIAL	Complement of an equation column basis gives a kernel coordinate basis for 2.1(e)
+TrimodularIP/Toolkit/Coordinates.lean	3EA0337013ADAF78	GroupOptimization.TrimodularIP.Toolkit.coord	lem:tu-basics	HELPER	Integer columns indexed by basis positions
+TrimodularIP/Toolkit/Coordinates.lean	3EA0337013ADAF78	GroupOptimization.TrimodularIP.Toolkit.coord_spec	lem:tu-basics	HELPER	Circuit and unit pivot entries
+TrimodularIP/Toolkit/Coordinates.lean	3EA0337013ADAF78	GroupOptimization.TrimodularIP.Toolkit.identity	lem:tu-basics	HELPER	Identity rows
+TrimodularIP/Toolkit/Coordinates.lean	3EA0337013ADAF78	GroupOptimization.TrimodularIP.Toolkit.at_coord	lem:tu-basics	HELPER	Prescribed coefficients recovered at basis
+TrimodularIP/Toolkit/Coordinates.lean	3EA0337013ADAF78	GroupOptimization.TrimodularIP.Toolkit.coord_mem	lem:tu-basics	HELPER	Coordinate image lies in space
+TrimodularIP/Toolkit/Coordinates.lean	3EA0337013ADAF78	GroupOptimization.TrimodularIP.Toolkit.rebuild	lem:tu-basics	HELPER	Rebuild any vector from basis coordinates
+TrimodularIP/Toolkit/Coordinates.lean	3EA0337013ADAF78	GroupOptimization.TrimodularIP.Toolkit.coord_range	lem:tu-basics	HELPER	Column space equality
+TrimodularIP/Toolkit/Coordinates.lean	3EA0337013ADAF78	GroupOptimization.TrimodularIP.Toolkit.real_product	lem:tu-basics	HELPER	Real casting commutes with integer matrix action
+TrimodularIP/Toolkit/Coordinates.lean	3EA0337013ADAF78	GroupOptimization.TrimodularIP.Toolkit.integral_on_separating	lem:tu-basics	HELPER	Integrality detected on separating coordinates
+TrimodularIP/Toolkit/Decomposition.lean	BEAD1370FF1748FF	GroupOptimization.TrimodularIP.Toolkit.width_mono	lem:tu-basics	HELPER	Entry domination controls encoded width
+TrimodularIP/Toolkit/Decomposition.lean	BEAD1370FF1748FF	GroupOptimization.TrimodularIP.Toolkit.residualProgram	lem:tu-basics	HELPER	Timed residual loop with uniform storage bound
+TrimodularIP/Toolkit/Decomposition.lean	BEAD1370FF1748FF	GroupOptimization.TrimodularIP.Toolkit.directionsProgram	lem:tu-basics	HELPER	Compute padded direction rows
+TrimodularIP/Toolkit/Decomposition.lean	BEAD1370FF1748FF	GroupOptimization.TrimodularIP.Toolkit.coefficientsProgram	lem:tu-basics	HELPER	Compute matching multiplicities
+TrimodularIP/Toolkit/Decomposition.lean	BEAD1370FF1748FF	GroupOptimization.TrimodularIP.Toolkit.decompositionAct	lem:tu-basics	HELPER	Integral machine pair for integer decomposition with seed
+TrimodularIP/Toolkit/Graph.lean	D6756D8EB0C8C444	GroupOptimization.TrimodularIP.Toolkit.fundamental	lem:tu-basics	HELPER	Fundamental edge via basic circuit support
+TrimodularIP/Toolkit/Graph.lean	D6756D8EB0C8C444	GroupOptimization.TrimodularIP.Toolkit.component	lem:tu-basics	HELPER	Undirected connectivity closure
+TrimodularIP/Toolkit/Graph.lean	D6756D8EB0C8C444	GroupOptimization.TrimodularIP.Toolkit.component_sub	lem:tu-basics	HELPER	Fundamental edges lie in circuit components
+TrimodularIP/Toolkit/Graph.lean	D6756D8EB0C8C444	GroupOptimization.TrimodularIP.Toolkit.fundamental_column	lem:tu-basics	HELPER	Basis column gives edges
+TrimodularIP/Toolkit/Graph.lean	D6756D8EB0C8C444	GroupOptimization.TrimodularIP.Toolkit.same_component	lem:tu-basics	HELPER	Nonzero row and pivot agree on component membership
+TrimodularIP/Toolkit/Graph.lean	D6756D8EB0C8C444	GroupOptimization.TrimodularIP.Toolkit.restrict_component	lem:tu-basics	HELPER	Restricting to one component preserves space
+TrimodularIP/Toolkit/Graph.lean	D6756D8EB0C8C444	GroupOptimization.TrimodularIP.Toolkit.component_eq	lem:tu-basics	HELPER	Coordinate graph and circuit components coincide
+TrimodularIP/Toolkit/Graph.lean	D6756D8EB0C8C444	GroupOptimization.TrimodularIP.Toolkit.fundamental_components	lem:tu-basics	PARTIAL	Fundamental component identification in 2.1(e)
+TrimodularIP/Toolkit/Graph.lean	D6756D8EB0C8C444	GroupOptimization.TrimodularIP.Toolkit.fundamental_direct	lem:tu-basics	PARTIAL	Projection away from any union of components preserves kernel for 2.1(e)
+TrimodularIP/Toolkit/Graph.lean	D6756D8EB0C8C444	GroupOptimization.TrimodularIP.Toolkit.fundamental_connected	lem:tu-basics	PARTIAL	Individual components are connected TU spaces in 2.1(e)
+TrimodularIP/Toolkit/Initial.lean	6C625ABDC22F50AE	GroupOptimization.TrimodularIP.Toolkit.internalRows	lem:color-exist	HELPER	Internal TU equation construction
+TrimodularIP/Toolkit/Initial.lean	6C625ABDC22F50AE	GroupOptimization.TrimodularIP.Toolkit.internalNull	lem:color-exist	HELPER	Identifies the internal kernel
+TrimodularIP/Toolkit/Initial.lean	6C625ABDC22F50AE	GroupOptimization.TrimodularIP.Toolkit.internalInput	lem:color-exist	HELPER	Verifies splitting hypotheses
+TrimodularIP/Toolkit/Initial.lean	6C625ABDC22F50AE	GroupOptimization.TrimodularIP.Toolkit.blocks	lem:color-exist	HELPER	Internal split pieces
+TrimodularIP/Toolkit/Initial.lean	6C625ABDC22F50AE	GroupOptimization.TrimodularIP.Toolkit.blockChoice	lem:color-exist	HELPER	A color choice on marked positions
+TrimodularIP/Toolkit/Initial.lean	6C625ABDC22F50AE	GroupOptimization.TrimodularIP.Toolkit.initial	lem:color-exist	HELPER	Selected initial labels
+TrimodularIP/Toolkit/Initial.lean	6C625ABDC22F50AE	GroupOptimization.TrimodularIP.Toolkit.initialPart	lem:color-exist	HELPER	Marked color classes equal split pieces
+TrimodularIP/Toolkit/Initial.lean	6C625ABDC22F50AE	GroupOptimization.TrimodularIP.Toolkit.initialValid	lem:color-exist	PARTIAL	Initial coloring valid on all positive internal circuits
+TrimodularIP/Toolkit/Initial.lean	6C625ABDC22F50AE	GroupOptimization.TrimodularIP.Toolkit.initialCodeFor	lem:color-exist	PARTIAL	Arithmetic construction for a rational column presentation
+TrimodularIP/Toolkit/Initial.lean	6C625ABDC22F50AE	GroupOptimization.TrimodularIP.Toolkit.initialCode	lem:color-exist	PARTIAL	Initial coloring program on switch inputs
+TrimodularIP/Toolkit/Minor.lean	7D86698BD9E1611C	GroupOptimization.TrimodularIP.Toolkit.partialSum	lem:tu-basics	HELPER	Selected coordinate combination
+TrimodularIP/Toolkit/Minor.lean	7D86698BD9E1611C	GroupOptimization.TrimodularIP.Toolkit.partial_mem	lem:tu-basics	HELPER	Selected combination stays in space
+TrimodularIP/Toolkit/Minor.lean	7D86698BD9E1611C	GroupOptimization.TrimodularIP.Toolkit.partial_at	lem:tu-basics	HELPER	Evaluation at chosen basis row
+TrimodularIP/Toolkit/Minor.lean	7D86698BD9E1611C	GroupOptimization.TrimodularIP.Toolkit.partial_off	lem:tu-basics	HELPER	Vanishing on remaining basis positions
+TrimodularIP/Toolkit/Minor.lean	7D86698BD9E1611C	GroupOptimization.TrimodularIP.Toolkit.fixedRows	lem:tu-basics	HELPER	Fixed exterior pivot rows
+TrimodularIP/Toolkit/Minor.lean	7D86698BD9E1611C	GroupOptimization.TrimodularIP.Toolkit.separates_fixed	lem:tu-basics	HELPER	Nonsingular minor yields separating positions
+TrimodularIP/Toolkit/Minor.lean	7D86698BD9E1611C	GroupOptimization.TrimodularIP.Toolkit.integral_inverse	lem:tu-basics	HELPER	Integer inverse solves unit tests
+TrimodularIP/Toolkit/Minor.lean	7D86698BD9E1611C	GroupOptimization.TrimodularIP.Toolkit.coord_tu	lem:tu-basics	PARTIAL	TU for coordinate parametrization in 2.1(a)
+TrimodularIP/Toolkit/Minor.lean	7D86698BD9E1611C	GroupOptimization.TrimodularIP.Toolkit.TUKernel	lem:tu-basics	HELPER	Existence of TU equations
+TrimodularIP/Toolkit/Minor.lean	7D86698BD9E1611C	GroupOptimization.TrimodularIP.Toolkit.equations	lem:tu-basics	HELPER	Construct TU kernel via orthogonal coordinates
+TrimodularIP/Toolkit/Minor.lean	7D86698BD9E1611C	GroupOptimization.TrimodularIP.Toolkit.subspaces	lem:tu-basics	PARTIAL	Restrictions and projections remain TU in 2.1(b)
+TrimodularIP/Toolkit/Rational.lean	4FE0A37637FE2F12	GroupOptimization.TrimodularIP.Toolkit.cleared_null	lem:tu-basics	HELPER	Cleared vector stays in kernel
+TrimodularIP/Toolkit/Rational.lean	4FE0A37637FE2F12	GroupOptimization.TrimodularIP.Toolkit.Decodes	lem:tu-basics	HELPER	Rational positive coefficients and conforming circuits with zero padding
+TrimodularIP/Toolkit/Rational.lean	4FE0A37637FE2F12	GroupOptimization.TrimodularIP.Toolkit.weights	lem:tu-basics	HELPER	Clear denominator in multiplicities
+TrimodularIP/Toolkit/Rational.lean	4FE0A37637FE2F12	GroupOptimization.TrimodularIP.Toolkit.encoded	lem:tu-basics	HELPER	Output pair
+TrimodularIP/Toolkit/Rational.lean	4FE0A37637FE2F12	GroupOptimization.TrimodularIP.Toolkit.clear_real	lem:tu-basics	HELPER	Real scalar relation after clearing
+TrimodularIP/Toolkit/Rational.lean	4FE0A37637FE2F12	GroupOptimization.TrimodularIP.Toolkit.decodes	lem:tu-basics	HELPER	Correctness of encoded rational decomposition
+TrimodularIP/Toolkit/Residual.lean	353069095FC5EC7E	GroupOptimization.TrimodularIP.Toolkit.count	lem:tu-basics	HELPER	Nonzero count
+TrimodularIP/Toolkit/Residual.lean	353069095FC5EC7E	GroupOptimization.TrimodularIP.Toolkit.count_zero	lem:tu-basics	HELPER	Zero count criterion
+TrimodularIP/Toolkit/Residual.lean	353069095FC5EC7E	GroupOptimization.TrimodularIP.Toolkit.progress	lem:tu-basics	HELPER	Conforming step shrinks support and entries
+TrimodularIP/Toolkit/Residual.lean	353069095FC5EC7E	GroupOptimization.TrimodularIP.Toolkit.advance	lem:tu-basics	HELPER	Preserves kernel through subtraction
+TrimodularIP/Toolkit/Residual.lean	353069095FC5EC7E	GroupOptimization.TrimodularIP.Toolkit.residual	lem:tu-basics	HELPER	Iterated residual
+TrimodularIP/Toolkit/Residual.lean	353069095FC5EC7E	GroupOptimization.TrimodularIP.Toolkit.residual_bounds	lem:tu-basics	HELPER	Conformality and dimension bound
+TrimodularIP/Toolkit/Residual.lean	353069095FC5EC7E	GroupOptimization.TrimodularIP.Toolkit.directions	lem:tu-basics	HELPER	Padded directions
+TrimodularIP/Toolkit/Residual.lean	353069095FC5EC7E	GroupOptimization.TrimodularIP.Toolkit.coefficients	lem:tu-basics	HELPER	Padded multiplicities
+TrimodularIP/Toolkit/Residual.lean	353069095FC5EC7E	GroupOptimization.TrimodularIP.Toolkit.expansion	lem:tu-basics	PARTIAL	Integral reconstruction in 2.1(c)
+TrimodularIP/Toolkit/Residual.lean	353069095FC5EC7E	GroupOptimization.TrimodularIP.Toolkit.terms	lem:tu-basics	PARTIAL	Nonpadding terms have positive integral coefficients and conforming circuits in 2.1(c)
+TrimodularIP/Toolkit/Section.lean	620E1FDC5F4C44DA	GroupOptimization.TrimodularIP.Toolkit.NormalLift	lem:tu-basics	HELPER	Lift with prescribed zeros
+TrimodularIP/Toolkit/Section.lean	620E1FDC5F4C44DA	GroupOptimization.TrimodularIP.Toolkit.lift_unique	lem:tu-basics	HELPER	Normalized lift uniqueness
+TrimodularIP/Toolkit/Section.lean	620E1FDC5F4C44DA	GroupOptimization.TrimodularIP.Toolkit.normalize_lift	lem:tu-basics	HELPER	Remove interior pivot values
+TrimodularIP/Toolkit/Section.lean	620E1FDC5F4C44DA	GroupOptimization.TrimodularIP.Toolkit.linear_lift	lem:tu-basics	HELPER	Linear normalized right inverse
+TrimodularIP/Toolkit/Section.lean	620E1FDC5F4C44DA	GroupOptimization.TrimodularIP.Toolkit.section_preserves	lem:tu-basics	PARTIAL	Linear section preserves lattice and projected circuits in 2.1(b)
+TrimodularIP/Toolkit/Split.lean	648454474E0FFF8F	GroupOptimization.TrimodularIP.Toolkit.Partitions	lem:tu-round	HELPER	Partition with equal real readings on full kernel
+TrimodularIP/Toolkit/Split.lean	648454474E0FFF8F	GroupOptimization.TrimodularIP.Toolkit.SplitInput.rest	lem:tu-round	HELPER	Recursive unused set
+TrimodularIP/Toolkit/Split.lean	648454474E0FFF8F	GroupOptimization.TrimodularIP.Toolkit.SplitInput.pieces	lem:tu-round	HELPER	Selected pieces
+TrimodularIP/Toolkit/Split.lean	648454474E0FFF8F	GroupOptimization.TrimodularIP.Toolkit.SplitInput.rest_step	lem:tu-round	HELPER	Remove one piece
+TrimodularIP/Toolkit/Split.lean	648454474E0FFF8F	GroupOptimization.TrimodularIP.Toolkit.SplitInput.rest_sub	lem:tu-round	HELPER	Selected piece lies in current remainder
+TrimodularIP/Toolkit/Split.lean	648454474E0FFF8F	GroupOptimization.TrimodularIP.Toolkit.SplitInput.rest_mono	lem:tu-round	HELPER	Nested remainders
+TrimodularIP/Toolkit/Split.lean	648454474E0FFF8F	GroupOptimization.TrimodularIP.Toolkit.SplitInput.rest_empty	lem:tu-round	HELPER	Final remainder empty
+TrimodularIP/Toolkit/Split.lean	648454474E0FFF8F	GroupOptimization.TrimodularIP.Toolkit.SplitInput.ordered	lem:tu-round	HELPER	Ordered pieces disjoint
+TrimodularIP/Toolkit/Split.lean	648454474E0FFF8F	GroupOptimization.TrimodularIP.Toolkit.SplitInput.covered	lem:tu-round	HELPER	Coverage by pieces or remainder
+TrimodularIP/Toolkit/Split.lean	648454474E0FFF8F	GroupOptimization.TrimodularIP.Toolkit.SplitInput.partitions	lem:tu-round	PARTIAL	Exact whole-kernel partition of 2.2(b), arbitrary positive modulus
+TrimodularIP/Toolkit/SplitCode.lean	A6411B53A113BB2D	GroupOptimization.TrimodularIP.Toolkit.indicatorProgram	lem:tu-round	HELPER	Compute indicator
+TrimodularIP/Toolkit/SplitCode.lean	A6411B53A113BB2D	GroupOptimization.TrimodularIP.Toolkit.markedProgram	lem:tu-round	HELPER	Recover selected bits
+TrimodularIP/Toolkit/SplitCode.lean	A6411B53A113BB2D	GroupOptimization.TrimodularIP.Toolkit.testsProgram	lem:tu-round	HELPER	Compute transposed basis tests
+TrimodularIP/Toolkit/SplitCode.lean	A6411B53A113BB2D	GroupOptimization.TrimodularIP.Toolkit.targetProgram	lem:tu-round	HELPER	Compute common target without knowing base set
+TrimodularIP/Toolkit/SplitCode.lean	A6411B53A113BB2D	GroupOptimization.TrimodularIP.Toolkit.partProgram	lem:tu-round	HELPER	Compute balanced piece via TU box
+TrimodularIP/Toolkit/SplitMachine.lean	5313E32F015F91C3	GroupOptimization.TrimodularIP.Toolkit.diffProgram	lem:tu-round	HELPER	Compute mask difference
+TrimodularIP/Toolkit/SplitMachine.lean	5313E32F015F91C3	GroupOptimization.TrimodularIP.Toolkit.restProgram	lem:tu-round	HELPER	Iterate shrinking remainders
+TrimodularIP/Toolkit/SplitMachine.lean	5313E32F015F91C3	GroupOptimization.TrimodularIP.Toolkit.splitProgram	lem:tu-round	HELPER	Arithmetic program for all piece masks
+TrimodularIP/Toolkit/SplitMachine.lean	5313E32F015F91C3	GroupOptimization.TrimodularIP.Toolkit.splitAct	lem:tu-round	HELPER	Seeded integer machine for partition masks
+TrimodularIP/Toolkit/SplitMatrix.lean	791F12A1E24E37B8	GroupOptimization.TrimodularIP.Toolkit.indicator	lem:tu-round	HELPER	Integer position indicator
+TrimodularIP/Toolkit/SplitMatrix.lean	791F12A1E24E37B8	GroupOptimization.TrimodularIP.Toolkit.realIndicator	lem:tu-round	HELPER	Indicator represents mark sum
+TrimodularIP/Toolkit/SplitMatrix.lean	791F12A1E24E37B8	GroupOptimization.TrimodularIP.Toolkit.image_null	lem:tu-round	HELPER	Rational kernel projector gives real nullspace
+TrimodularIP/Toolkit/SplitMatrix.lean	791F12A1E24E37B8	GroupOptimization.TrimodularIP.Toolkit.projected_unit	lem:tu-round	HELPER	Unit property of projected columns
+TrimodularIP/Toolkit/SplitMatrix.lean	791F12A1E24E37B8	GroupOptimization.TrimodularIP.Toolkit.tests	lem:tu-round	HELPER	Basis reading tests
+TrimodularIP/Toolkit/SplitMatrix.lean	791F12A1E24E37B8	GroupOptimization.TrimodularIP.Toolkit.tests_tu	lem:tu-round	HELPER	TU of test matrix
+TrimodularIP/Toolkit/SplitMatrix.lean	791F12A1E24E37B8	GroupOptimization.TrimodularIP.Toolkit.tests_null	lem:tu-round	HELPER	Zero tests characterize orthogonality
+TrimodularIP/Toolkit/SplitMatrix.lean	791F12A1E24E37B8	GroupOptimization.TrimodularIP.Toolkit.tests_eq	lem:tu-round	HELPER	Test values equivalent to mark equality on full kernel
+TrimodularIP/Toolkit/SplitMatrix.lean	791F12A1E24E37B8	GroupOptimization.TrimodularIP.Toolkit.SplitInput	lem:tu-round	HELPER	TU, positive modulus and integral scaled mark form
+TrimodularIP/Toolkit/SplitMatrix.lean	791F12A1E24E37B8	GroupOptimization.TrimodularIP.Toolkit.Balance	lem:tu-round	HELPER	Remaining mark sum with integer multiplicity
+TrimodularIP/Toolkit/SplitMatrix.lean	791F12A1E24E37B8	GroupOptimization.TrimodularIP.Toolkit.SplitInput.initial	lem:tu-round	HELPER	Full set starts balanced
+TrimodularIP/Toolkit/SplitMatrix.lean	791F12A1E24E37B8	GroupOptimization.TrimodularIP.Toolkit.SplitInput.exists_part	lem:tu-round	HELPER	Available balanced piece
+TrimodularIP/Toolkit/SplitMatrix.lean	791F12A1E24E37B8	GroupOptimization.TrimodularIP.Toolkit.SplitInput.base	lem:tu-round	HELPER	Reference witness only
+TrimodularIP/Toolkit/SplitMatrix.lean	791F12A1E24E37B8	GroupOptimization.TrimodularIP.Toolkit.SplitInput.base_spec	lem:tu-round	HELPER	One-copy balance
+TrimodularIP/Toolkit/SplitMatrix.lean	791F12A1E24E37B8	GroupOptimization.TrimodularIP.Toolkit.SplitInput.target	lem:tu-round	HELPER	Reference test values
+TrimodularIP/Toolkit/SplitMatrix.lean	791F12A1E24E37B8	GroupOptimization.TrimodularIP.Toolkit.SplitInput.target_eq	lem:tu-round	HELPER	Scaled target equals original test sum
+TrimodularIP/Toolkit/SplitMatrix.lean	791F12A1E24E37B8	GroupOptimization.TrimodularIP.Toolkit.SplitInput.balance_iff	lem:tu-round	HELPER	Single-copy criterion via test matrix
+TrimodularIP/Toolkit/SplitStep.lean	8B1960075825FB17	GroupOptimization.TrimodularIP.Toolkit.indicator_bounds	lem:tu-round	HELPER	Indicator monotonicity
+TrimodularIP/Toolkit/SplitStep.lean	8B1960075825FB17	GroupOptimization.TrimodularIP.Toolkit.marked	lem:tu-round	HELPER	Positions with entry one
+TrimodularIP/Toolkit/SplitStep.lean	8B1960075825FB17	GroupOptimization.TrimodularIP.Toolkit.recover_marked	lem:tu-round	HELPER	Unit-box integer output recovers subset
+TrimodularIP/Toolkit/SplitStep.lean	8B1960075825FB17	GroupOptimization.TrimodularIP.Toolkit.indicator_dot	lem:tu-round	HELPER	Indicator pairing counts marks
+TrimodularIP/Toolkit/SplitStep.lean	8B1960075825FB17	GroupOptimization.TrimodularIP.Toolkit.SplitInput.witness	lem:tu-round	HELPER	Balanced witness fits box
+TrimodularIP/Toolkit/SplitStep.lean	8B1960075825FB17	GroupOptimization.TrimodularIP.Toolkit.SplitInput.feasible	lem:tu-round	HELPER	Box feasible
+TrimodularIP/Toolkit/SplitStep.lean	8B1960075825FB17	GroupOptimization.TrimodularIP.Toolkit.SplitInput.point	lem:tu-round	HELPER	Choose integral optimum
+TrimodularIP/Toolkit/SplitStep.lean	8B1960075825FB17	GroupOptimization.TrimodularIP.Toolkit.SplitInput.part	lem:tu-round	HELPER	Extract marked set
+TrimodularIP/Toolkit/SplitStep.lean	8B1960075825FB17	GroupOptimization.TrimodularIP.Toolkit.SplitInput.part_spec	lem:tu-round	HELPER	Selected piece balanced and takes all when one copy remains
+TrimodularIP/Toolkit/SplitStep.lean	8B1960075825FB17	GroupOptimization.TrimodularIP.Toolkit.SplitInput.next_spec	lem:tu-round	HELPER	Remainder balance decrements exactly
+TrimodularIP/Toolkit/SplitTimed.lean	F61EAC6ACCD9BAE2	GroupOptimization.TrimodularIP.Toolkit.splitSource	lem:tu-round	HELPER	A, mark mask and p encoded by p unit fractions
+TrimodularIP/Toolkit/SplitTimed.lean	F61EAC6ACCD9BAE2	GroupOptimization.TrimodularIP.Toolkit.splitOutput	lem:tu-round	HELPER	Decode p masks and partition
+TrimodularIP/Toolkit/SplitTimed.lean	F61EAC6ACCD9BAE2	GroupOptimization.TrimodularIP.Toolkit.SplitRequest	lem:tu-round	HELPER	Promised TU split inputs
+TrimodularIP/Toolkit/SplitTimed.lean	F61EAC6ACCD9BAE2	GroupOptimization.TrimodularIP.Toolkit.timedSplit	lem:tu-round	PARTIAL	Uniform timed construction for 2.2(b) with p two or three, scaled marks integral
+TrimodularIP/Toolkit/Step.lean	F85477B88DCFEDE2	GroupOptimization.TrimodularIP.Toolkit.extract	lem:tu-basics	HELPER	Choose conforming direction or zero padding
+TrimodularIP/Toolkit/Step.lean	F85477B88DCFEDE2	GroupOptimization.TrimodularIP.Toolkit.extract_spec	lem:tu-basics	HELPER	Nonzero residual yields a conforming circuit
+TrimodularIP/Toolkit/Step.lean	F85477B88DCFEDE2	GroupOptimization.TrimodularIP.Toolkit.extract_null	lem:tu-basics	HELPER	Direction always belongs to kernel
+TrimodularIP/Toolkit/Step.lean	F85477B88DCFEDE2	GroupOptimization.TrimodularIP.Toolkit.First	lem:tu-basics	HELPER	Minimum absolute residual on direction support
+TrimodularIP/Toolkit/Step.lean	F85477B88DCFEDE2	GroupOptimization.TrimodularIP.Toolkit.first_exists	lem:tu-basics	HELPER	Pivot exists on nonzero support
+TrimodularIP/Toolkit/Step.lean	F85477B88DCFEDE2	GroupOptimization.TrimodularIP.Toolkit.amount	lem:tu-basics	HELPER	Step length with zero fallback
+TrimodularIP/Toolkit/Step.lean	F85477B88DCFEDE2	GroupOptimization.TrimodularIP.Toolkit.amount_spec	lem:tu-basics	HELPER	Positive-support minimum attained
+TrimodularIP/Toolkit/Step.lean	F85477B88DCFEDE2	GroupOptimization.TrimodularIP.Toolkit.after	lem:tu-basics	HELPER	Subtract scaled circuit
+TrimodularIP/Toolkit/Step.lean	F85477B88DCFEDE2	GroupOptimization.TrimodularIP.Toolkit.peel_entries	lem:tu-basics	HELPER	Support shrinks and order bounds survive
+TrimodularIP/Toolkit/StepCode.lean	DDE82D8B867A1473	GroupOptimization.TrimodularIP.Toolkit.extractProgram	lem:tu-basics	HELPER	Arithmetic circuit extraction
+TrimodularIP/Toolkit/StepCode.lean	DDE82D8B867A1473	GroupOptimization.TrimodularIP.Toolkit.absProgram	lem:tu-basics	HELPER	Absolute integer register
+TrimodularIP/Toolkit/StepCode.lean	DDE82D8B867A1473	GroupOptimization.TrimodularIP.Toolkit.firstProgram	lem:tu-basics	HELPER	Find bottleneck pivot
+TrimodularIP/Toolkit/StepCode.lean	DDE82D8B867A1473	GroupOptimization.TrimodularIP.Toolkit.amountProgram	lem:tu-basics	HELPER	Read step length
+TrimodularIP/Toolkit/StepCode.lean	DDE82D8B867A1473	GroupOptimization.TrimodularIP.Toolkit.afterProgram	lem:tu-basics	HELPER	Update residual
+TrimodularIP/Toolkit/Timed.lean	F99FC45EEEF165AA	GroupOptimization.TrimodularIP.Toolkit.encodedProgram	lem:tu-basics	HELPER	Program computes rational decomposition
+TrimodularIP/Toolkit/Timed.lean	F99FC45EEEF165AA	GroupOptimization.TrimodularIP.Toolkit.emptyEncoded	lem:tu-basics	HELPER	Empty dimension encoding
+TrimodularIP/Toolkit/Timed.lean	F99FC45EEEF165AA	GroupOptimization.TrimodularIP.Toolkit.encodedAct	lem:tu-basics	HELPER	Integral machine including empty dimension
+TrimodularIP/Toolkit/Timed.lean	F99FC45EEEF165AA	GroupOptimization.TrimodularIP.Toolkit.Request	lem:tu-basics	HELPER	TU input with rational null vector
+TrimodularIP/Toolkit/Timed.lean	F99FC45EEEF165AA	GroupOptimization.TrimodularIP.Toolkit.timedDecomposition	lem:tu-basics	PARTIAL	Timed rational conformal decomposition of 2.1(c) for all dimensions

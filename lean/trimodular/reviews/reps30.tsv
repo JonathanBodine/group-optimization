@@ -1,0 +1,37 @@
+File	SHA	Name	Label	Verdict	Scope
+TrimodularIP/RepresentativeCode/Kernel.lean	EE4F43243362C31D	GroupOptimization.TrimodularIP.RepresentativeCode.Instance	thm:rep	HELPER	Common TU equation instance with signed circuit bound and rational nonnegative position.
+TrimodularIP/RepresentativeCode/Kernel.lean	EE4F43243362C31D	GroupOptimization.TrimodularIP.RepresentativeCode.Instance.input	thm:rep	HELPER	Explicit machine input with optional auxiliary data.
+TrimodularIP/RepresentativeCode/Kernel.lean	EE4F43243362C31D	GroupOptimization.TrimodularIP.RepresentativeCode.Instance.Returns	thm:rep	HELPER	Integral row, whole lattice congruence and 1170 cost bound.
+TrimodularIP/RepresentativeCode/Kernel.lean	EE4F43243362C31D	GroupOptimization.TrimodularIP.RepresentativeCode.Instance.C	thm:rep	HELPER	Computed integral columns of the projection.
+TrimodularIP/RepresentativeCode/Kernel.lean	EE4F43243362C31D	GroupOptimization.TrimodularIP.RepresentativeCode.Instance.tuC	thm:rep	HELPER	Total unimodularity of the columns.
+TrimodularIP/RepresentativeCode/Kernel.lean	EE4F43243362C31D	GroupOptimization.TrimodularIP.RepresentativeCode.Instance.space	thm:rep	HELPER	Column image is the equation kernel.
+TrimodularIP/RepresentativeCode/Kernel.lean	EE4F43243362C31D	GroupOptimization.TrimodularIP.RepresentativeCode.Instance.column_bound	thm:rep	HELPER	Transport every signed circuit test.
+TrimodularIP/RepresentativeCode/Kernel.lean	EE4F43243362C31D	GroupOptimization.TrimodularIP.RepresentativeCode.Instance.in_space	thm:rep	HELPER	Transport membership.
+TrimodularIP/RepresentativeCode/Kernel.lean	EE4F43243362C31D	GroupOptimization.TrimodularIP.RepresentativeCode.Instance.empty	thm:rep	HELPER	Empty position reply.
+TrimodularIP/RepresentativeCode/Kernel.lean	EE4F43243362C31D	GroupOptimization.TrimodularIP.RepresentativeCode.Instance.basisCode	thm:rep	HELPER	Compute the generator and column count.
+TrimodularIP/RepresentativeCode/Kernel.lean	EE4F43243362C31D	GroupOptimization.TrimodularIP.RepresentativeCode.Instance.binary	thm:rep	HELPER	Execute on unseeded input including dimension zero.
+TrimodularIP/RepresentativeCode/Kernel.lean	EE4F43243362C31D	GroupOptimization.TrimodularIP.RepresentativeCode.Instance.size	thm:rep	HELPER	Dimension sum.
+TrimodularIP/RepresentativeCode/Kernel.lean	EE4F43243362C31D	GroupOptimization.TrimodularIP.RepresentativeCode.Instance.words	thm:rep	HELPER	Word count with bounded auxiliary payload.
+TrimodularIP/RepresentativeCode/Kernel.lean	EE4F43243362C31D	GroupOptimization.TrimodularIP.RepresentativeCode.Instance.finish	thm:rep	HELPER	Uniform integer machine with the two resource bounds.
+TrimodularIP/RepresentativeCode/Kernel.lean	EE4F43243362C31D	GroupOptimization.TrimodularIP.RepresentativeCode.Instance.fractionWords	thm:rep	HELPER	Word count of a fraction vector.
+TrimodularIP/RepresentativeCode/RationalSplit.lean	6EB841BA2BE0D68E	GroupOptimization.TrimodularIP.RepresentativeCode.SplitInput	prop:rep-from-split	HELPER	Rational split data with real budget.
+TrimodularIP/RepresentativeCode/RationalSplit.lean	6EB841BA2BE0D68E	GroupOptimization.TrimodularIP.RepresentativeCode.SplitInput.scale	prop:rep-from-split	HELPER	Positive clearing factor.
+TrimodularIP/RepresentativeCode/RationalSplit.lean	6EB841BA2BE0D68E	GroupOptimization.TrimodularIP.RepresentativeCode.SplitInput.pos	prop:rep-from-split	HELPER	Strict positivity.
+TrimodularIP/RepresentativeCode/RationalSplit.lean	6EB841BA2BE0D68E	GroupOptimization.TrimodularIP.RepresentativeCode.SplitInput.eq	prop:rep-from-split	HELPER	Clearing identity.
+TrimodularIP/RepresentativeCode/RationalSplit.lean	6EB841BA2BE0D68E	GroupOptimization.TrimodularIP.RepresentativeCode.SplitInput.nonneg	prop:rep-from-split	HELPER	Budget sign from residual cost.
+TrimodularIP/RepresentativeCode/RationalSplit.lean	6EB841BA2BE0D68E	GroupOptimization.TrimodularIP.RepresentativeCode.SplitInput.scaled	prop:rep-from-split	HELPER	Split after common scaling.
+TrimodularIP/RepresentativeCode/RationalSplit.lean	6EB841BA2BE0D68E	GroupOptimization.TrimodularIP.RepresentativeCode.SplitInput.scaled_budget	prop:rep-from-split	HELPER	Scaled exterior bound.
+TrimodularIP/RepresentativeCode/RationalSplit.lean	6EB841BA2BE0D68E	GroupOptimization.TrimodularIP.RepresentativeCode.SplitInput.data	prop:rep-from-split	HELPER	Form the integral-position request.
+TrimodularIP/RepresentativeCode/RationalSplit.lean	6EB841BA2BE0D68E	GroupOptimization.TrimodularIP.RepresentativeCode.SplitInput.D_eq	prop:rep-from-split	HELPER	Support union unchanged.
+TrimodularIP/RepresentativeCode/RationalSplit.lean	6EB841BA2BE0D68E	GroupOptimization.TrimodularIP.RepresentativeCode.SplitInput.unscale	prop:rep-from-split	HELPER	Unscale the resulting row bound.
+TrimodularIP/RepresentativeCode/RationalSplit.lean	6EB841BA2BE0D68E	GroupOptimization.TrimodularIP.RepresentativeCode.SplitInput.aux	prop:rep-from-split	HELPER	Split registers without a budget hint.
+TrimodularIP/RepresentativeCode/RationalSplit.lean	6EB841BA2BE0D68E	GroupOptimization.TrimodularIP.RepresentativeCode.SplitInput.program	prop:rep-from-split	HELPER	Compute from rational signed support data.
+TrimodularIP/RepresentativeCode/RationalSplit.lean	6EB841BA2BE0D68E	GroupOptimization.TrimodularIP.RepresentativeCode.SplitInput.words	prop:rep-from-split	HELPER	Auxiliary word bound.
+TrimodularIP/RepresentativeCode/RationalSplit.lean	6EB841BA2BE0D68E	GroupOptimization.TrimodularIP.RepresentativeCode.timedRepresentativeFromSplit	prop:rep-from-split	PARTIAL	Full rational input algorithm including intersecting supports and unencoded real bound W.
+TrimodularIP/RepresentativeCode/Timed.lean	033D22DBC21E0F2C	GroupOptimization.TrimodularIP.RepresentativeCode.Request	thm:rep	HELPER	Nonnegative covering price in fractions.
+TrimodularIP/RepresentativeCode/Timed.lean	033D22DBC21E0F2C	GroupOptimization.TrimodularIP.RepresentativeCode.Request.W	thm:rep	HELPER	Real total price.
+TrimodularIP/RepresentativeCode/Timed.lean	033D22DBC21E0F2C	GroupOptimization.TrimodularIP.RepresentativeCode.Request.nonneg	thm:rep	HELPER	Nonnegative budget.
+TrimodularIP/RepresentativeCode/Timed.lean	033D22DBC21E0F2C	GroupOptimization.TrimodularIP.RepresentativeCode.Request.src	thm:rep	HELPER	Input with prices.
+TrimodularIP/RepresentativeCode/Timed.lean	033D22DBC21E0F2C	GroupOptimization.TrimodularIP.RepresentativeCode.Request.ok	thm:rep	HELPER	Required output.
+TrimodularIP/RepresentativeCode/Timed.lean	033D22DBC21E0F2C	GroupOptimization.TrimodularIP.RepresentativeCode.Request.program	thm:rep	HELPER	Execute on computed TU columns.
+TrimodularIP/RepresentativeCode/Timed.lean	033D22DBC21E0F2C	GroupOptimization.TrimodularIP.RepresentativeCode.timedKernelRepresentative	thm:rep	PARTIAL	Full rational input algorithm on an arbitrary given TU equation matrix with whole lattice congruence and cost bound 1170.

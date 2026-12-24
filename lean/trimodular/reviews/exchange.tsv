@@ -1,0 +1,2 @@
+File	SHA	Name	Label	Verdict	Scope
+TrimodularIP/ExchangeRatio.lean	9C7A0D55781FF0DB	GroupOptimization.TrimodularIP.Representatives.exchangeSignRatio	lem:cancel	MATCH	Restrict ordinary positions to a connected component with a nontrivial descended character. Equality of nonzero exchange products implies sign equality for both circuit orientations.
