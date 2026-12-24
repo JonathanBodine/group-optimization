@@ -11,6 +11,10 @@
 \addbibresource{references.bib}
 \input{shared/preamble}
 \usepackage{flafter}
+% Preserve statement types on TeX Live versions that use the shared counter for references.
+\AddToHook{env/lemma/begin}{\crefalias{theorem}{lemma}}
+\AddToHook{env/proposition/begin}{\crefalias{theorem}{proposition}}
+\AddToHook{env/corollary/begin}{\crefalias{theorem}{corollary}}
 \renewcommand{\shorttitle}{Trimodular integer programming}
 \hypersetup{pdftitle={A Strongly Polynomial Algorithm for Trimodular Integer
 Programming}}
