@@ -1,0 +1,11 @@
+*.lean -text whitespace=cr-at-eol
+*.tsv -text whitespace=cr-at-eol
+*.py text eol=lf
+*.json text eol=lf
+*.jsonl text eol=lf
+*.log text eol=lf
+*.toml text eol=lf
+*.md text eol=lf
+lean-toolchain text eol=lf
+.gitignore text eol=lf
+.gitattributes text eol=lf

@@ -27,7 +27,7 @@ def prepare():
                           stderr=subprocess.DEVNULL).returncode:
             entries = git("ls-tree", "-z", "HEAD:lean").split(b"\0")
             base = b"".join(row + b"\0" for row in entries if row and
-                            row.split(b"\t", 1)[1] not in {b"trimodular", b"manuscripts"})
+                            row.split(b"\t", 1)[1] not in {b"trimodular", b"general-delta", b"manuscripts"})
             if git("mktree", "-z", data=base).decode().strip() != PUBLIC_TREE:
                 raise SystemExit("Missing base tree. Fetch commit 81410d5878dd4a30d6e603abf8ede797bd66f9ae.")
         git("read-tree", "--prefix=release/lean/", PUBLIC_TREE)

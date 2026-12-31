@@ -1,0 +1,19 @@
+name = "generalDelta"
+version = "0.1.0"
+defaultTargets = ["GeneralDeltaChallenges", "GeneralDeltaIP"]
+
+[[require]]
+name = "trimodular"
+path = "../trimodular"
+
+[[lean_lib]]
+name = "GeneralDeltaChallenges"
+globs = ["GeneralDeltaChallenges.+"]
+allowNonModules = true
+leanOptions = {autoImplicit = false, relaxedAutoImplicit = false}
+
+[[lean_lib]]
+name = "GeneralDeltaIP"
+globs = ["GeneralDeltaIP.+"]
+allowNonModules = true
+leanOptions = {autoImplicit = false, relaxedAutoImplicit = false}

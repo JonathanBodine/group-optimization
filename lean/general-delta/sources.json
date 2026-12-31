@@ -1,0 +1,549 @@
+{
+  "commit": "47f8d695bc6f4745e9f77fc7c26aa6b2c878c701",
+  "facts": {
+    "001da3e02a387b52": {
+      "sha256": "c0b47861c47aaa4bfbd6709246a2b3c27b5ac14cbe66775a8db0d21dd2e331ed",
+      "title": "Deterministic graphic approximation from an explicit binary basis on $N$ edge labels in bit time polynomial in $N+1$ for fixed $b$ (promised error at most $b$, output error at most $G_b$)"
+    },
+    "0292463b7de45845": {
+      "sha256": "2e9f522135483e50a284cb0856f7ee2021a9806f462452a060f72a0667806de8",
+      "title": "Freeing group parities off the pure positions preserves pair generation"
+    },
+    "031b97f566ba64f9": {
+      "sha256": "648f2fe91a94292ca28ce48eedb7cc083d75fa29e52ca314f152b9a70bf47147",
+      "title": "Gcd normalization of complementary maximal minors for full-rank integral kernel coordinates"
+    },
+    "03d84e6d968d51e8": {
+      "sha256": "dccb556290c00a22729bcec2fe01b84e97da6380c35d4f5d62c867cd0da0f3c1",
+      "title": "Constant transversals for positive sets of normalized supermodular functions on finite set lattices when every positive set fails some fixed-degree polynomial nonvanishing test, one per fixed distinct prime field and all passing at empty"
+    },
+    "05e1c24780005d2a": {
+      "sha256": "8d2b17fcbe00fabacb4d7b7f1c8e35ff5c0100cc166cafa0917f18c3771fdaaf",
+      "title": "In binary displays near saturated reductions of bounded-cap rational spaces projecting exactly onto subdivided wall gradients, with a fixed clique minor excluded in the reduction, physical pins leave bounded dimension $k$ if readings are injective both on one owned coordinate at each of $k$ distinct sites in the central half (rounded inward) of a square of consecutive rows and columns of sites wholly present in the wall and on the internal vertices of one wall path with both ends outside the square. Under the central diameter bound on summand activity outside boundedly many exceptional sites, such displays on large walls admit a patch with regular projection and section after summand refinement and a bounded-rank change to $P$"
+    },
+    "06a06473f48ffd73": {
+      "sha256": "982810589c15dc8bdb54a9e15740737af619b53f1021bc20f093a16819906046",
+      "title": "Bounded exterior repair and pair joins at bounded binary nonregular flag count in the stated deep polygonal disks or layered graphs with linked spoked grids"
+    },
+    "0b5f226bf32c624e": {
+      "sha256": "7edb5f291aef01ae473dd9a157d409896995fa6f377459f194322285dc5b3961",
+      "title": "Universal matrix obstructions to non-vanishing binary Schur responses — block-diagonal bound, homogeneous block-Toeplitz zero-response theorem, alternating-cycle DAG, and monochromatic four-row two-end peeling"
+    },
+    "0cd950cacba72db5": {
+      "sha256": "7768e8febeb7b1a98b4208eec3d0bb36d285a69dde86db5a0bb23409e4992d62",
+      "title": "Binary small-block partitions under cut orientations with small singletons and no three-set cover, with simplified centers of size at most three or three-connected at order one and internally four-connected at order two for three-connected inputs"
+    },
+    "0d281c0d96b3c1da": {
+      "sha256": "cfbc76c0ab177959a6da0b6114a70b97fe784effe89a60d2b63bec1ea3768f05",
+      "title": "Strongly polynomial localization on rational translates at bounded normalized minor cap and box optimization for coherent signed TU blocks of bounded component packing with bounded abelian labels"
+    },
+    "0dbfd1953f104aec": {
+      "sha256": "cac87d36f4583d5064e735d60893e69b6327d93c39770050d414c9226ed38c72",
+      "title": "A bounded disjoint packing of two-intervals gives a bounded hitting set"
+    },
+    "0fb6a692a7955117": {
+      "sha256": "d3e15c4fa49a26bf376fefa5868b93a1183bfdd2fdbb98664b08358932cb4605",
+      "title": "Binary TU kernel words of gain n·u split at a strict intermediate multiple of primitive u for n sufficiently large in terms of k ≥ 3 integral gain rows of full added rank and their common-basis determinant bound d"
+    },
+    "0ff30f94239354cf": {
+      "sha256": "077133b32e2272bc7c632f6eb40c9341b9c3a11f26cfd8875ae0261b3ff5b964",
+      "title": "Two-input compression at bounded triangular lift length, including simultaneous star-to-triangle conversion and a near pair-join criterion without local compatibility tests"
+    },
+    "109c321523cfdbd6": {
+      "sha256": "d61e83a03b6f62a05e2dc68461d74da1ad3e2810608654f1d014a959e5fb09f6",
+      "title": "Graphicness with a modular binary clique of rank at least three and a spanning side at every cut of order at most two, bounded regular distance for binary pair exports at bounded private distance and triangular length, and partial strong IP at fixed cap near such displays"
+    },
+    "1c29a409301fa7a7": {
+      "sha256": "f73d9373e7d0f3a8b562c7d4bdef7ac5cc7cac2d80d650c6c5be7e6d45968218",
+      "title": "At binary flag count ≤ k, bounded regular distance from bounded distances on internally four-connected minors, pair readings with bounded private distance, or distance ≤ t to a triangle display on small cells when exactly one shore of each cut of order ≤ w(k,t) is designated small, every small shore has a regular projection and no three small shores (repetitions allowed) cover the labels"
+    },
+    "225128f7621988ac": {
+      "sha256": "1a645f6234a4a88916d8352c90e0037b8a024f10899935145b7060dad951b96c",
+      "title": "Cut-space linear width exceeds integer W ≥ 0 for finite multigraphs with at least 2W+2 vertex-disjoint connected levels and W+2 vertex-disjoint paths from first to last meeting every level"
+    },
+    "25f445c8201a46af": {
+      "sha256": "4fa04dba67111b2c5ab5b5ba3c4423946023d48299c032670bbd5754d4e387fa",
+      "title": "Strongly polynomial algorithms on integral data for binary pricing with full-row-rank equations, bounded normalized maximal minors, bounded row-space $d_2$ and a prescribed label sum in a tabulated abelian group of bounded order, and for full-column-rank integer programming with bounded absolute maximal minors and bounded left-kernel $d_2$"
+    },
+    "2adcffdd0703a29d": {
+      "sha256": "b032f4d4746095ad73d6210809c379a31f6e864f0511b99d60d8cfc8e4dc36b8",
+      "title": "Active-gap descent for Bockstein list lengths, binary flag-nonregularity bound f(U) <= 2^(tau(U)+1) - 2 tight at tau = 1 with a cap-two witness, and cap-D reduction of bounded binary regular distance to finiteness of g(k)"
+    },
+    "2b586dafe770d7e7": {
+      "sha256": "9f273eade23493bbee96f7e35c11fc36d3f06def62f843129ce6f74641d22c60",
+      "title": "Finite exclusion of binary triple sequences under bounded rank edits implies bounded rank distance from laminar supports"
+    },
+    "30519e9b18a02b97": {
+      "sha256": "960b9c99d00d5d386cdfd7cf780137d8eedf9e2f1054361d5f06fbe2948526f9",
+      "title": "Bounded regular distance at bounded binary nonregular layer count is equivalent to one approximate pair join on growing sequences with bounded smaller shores, with a Fano packing version"
+    },
+    "307009b1bfcc0899": {
+      "sha256": "9f6082ad4bc41932a57301a69ee85fbb2b544af8c7dbfce63c74de6934448d97",
+      "title": "Binary minimum-cut exposure for spanning form lists, pair-generation preservation under output operations, distance monotonicity, and relation-to-display extraction"
+    },
+    "307644ec05dd0c45": {
+      "sha256": "0cea44c872a311595153fc5596eadd379c7d24b67a9eb7d954c4e964c83647de",
+      "title": "For finite binary matrices on at least m cyclic columns, bounded rank cost on every m-sublist forces bounded global cost for two-sparse successive differences alone or with a laminar-row alternative, for m sufficiently large in the local bound"
+    },
+    "30cf0068c35c12f5": {
+      "sha256": "c31828d411f4eadfa9887fefde8c7d3053d86e2c819f021917785cb19cfacfff",
+      "title": "Independent six-label groups from many disjoint triangles with order at least twice the minority count on whole-triple cuts in graphic spaces or cographic spaces with marked stars in a simple graph"
+    },
+    "327c5c229e4aa599": {
+      "sha256": "94109a9e2bfbd248489ee36c7d9f5f6937f51df4c56f01a212a2d99a1b95caa6",
+      "title": "Simultaneous maximal minor scaling and triangular list descent for rational lifts of binary minors using the disjoint pairing rank and omitted nonregular direct summands"
+    },
+    "38fba2301c2d0c1a": {
+      "sha256": "707bc0ade48991fdc0fa21242eed098059f00f9a71dbd4e9ff2ff9ec39778cd0",
+      "title": "Strongly polynomial construction of a bounded-distance rational direct sum of signed incidence spaces with TU blocks on at most three active vertices per block or their kernels, with bounded dyadic normalized minors and negative-cycle packing, at fixed input cap and binary regular distance"
+    },
+    "3a9b6f92d000eea0": {
+      "sha256": "2f406dcdb43c441ca091476c7b103aa2c2dd17c2f2ab810b0ca48853d09ec564",
+      "title": "Coupled TU kernels, cubic finite-box feasibility and simultaneous fixed-prime proximity on supplied rooted signed laminar 1-, 2- and 3-sum kernel realizations with unique real labels, disjoint separators, surjective traces determined by subtree real labels, directed-triangle separators in loopless graphic bags, coherent degree-three stars in connected loopless cographic bags, and only empty or singleton separators in at-most-ten-class TU bags"
+    },
+    "3c3fa9d82f1120de": {
+      "sha256": "ccd92169c6ea7aeac3ea43bdfa15df7ebbae56f689661843c3039f4c927931f4",
+      "title": "Regularity of binary direct sums, parallel extensions, edge gluing and triangle gluing"
+    },
+    "3d87cf9a3bc5b710": {
+      "sha256": "bfb700ec0c3555dad3f580a94ffed3a6a45da5fe35545dc8e736f53bf8d565c1",
+      "title": "Geelen–Gerards (JCTB 2009), Theorems 1.3 and 2.8 on labelled clique minors over finite abelian groups"
+    },
+    "3eb76beea09cabc0": {
+      "sha256": "64d359a938486b10140918643fa4b73f24084d5914b5374d79464f43ba7ab9de",
+      "title": "Equality of nonzero absolute full-minor sets under substitution of connected TU private charts of full physical row rank with zero, singleton or triangle ports into a full-row-rank integral matrix with triangle sums adjoined"
+    },
+    "3f38b8ba287c254a": {
+      "sha256": "500d19267d5deee153fbe7b6458c93e3507efab77dfbf12b11e9bb10c73ecdfe",
+      "title": "Bounded prefix connectivity for finite binary matroids with a unique realization of a labelled minor on $3\\le |S|\\le h$ elements"
+    },
+    "41378dd7fd127cf7": {
+      "sha256": "0432f763928a92e1e47112b08a5d4a4314d2784c5cb6976819b3bd6ea0dbf217",
+      "title": "Terminal connectivity, linking capacities and pruning homogeneous strands in the grid-exclusion class"
+    },
+    "41707c2dbea0f68b": {
+      "sha256": "3b1ab501df8d6835326922cfbc7a33e7263ae63a18bd26b5055ce3783cf9d1de",
+      "title": "Arbitrarily many flat dividing subwalls of growing height in a clique-excluding graph after bounded vertex deletion and wall restoration"
+    },
+    "424c04d2532434ff": {
+      "sha256": "89886e98278bf9637600264da6be17dcb06fb033af31b3df5e73dd31c36d7ef2",
+      "title": "Bounded linear width of binary identity charts when every nonempty invertible pivot gives a nonzero transfer between bounded borders"
+    },
+    "483e4386b756a451": {
+      "sha256": "054c71425b424e7252315061a1a7055a7e95a0a45284357f0ff0f395abc7f03c",
+      "title": "Linear size for simple matroids with grid, line and dual exclusions and exact d-strand restrictions at large corank for d ≥ 3 under these exclusions or their clique version (v,q ≥ 3)"
+    },
+    "4970cce357ec2835": {
+      "sha256": "d2ef2055db91ab6574a97b36968fed636469407a72797311a4bbcf11e891bf8c",
+      "title": "Uniform deterministic finite-box Potentials pricing for rational translates, integral boxes and profits, and tabulated abelian groups of order <= a_G, polynomial in binary input length and numerical width w+1 (equivalently H+1), with inherited caveats. Part 1 prices a+Z for fixed integers P,C,a_G >= 1 and r,q >= 0 with a hardwired existential period, a supplied grounded signed representation of U of packing <= q and cap <= P, and Z <= U of codimension r and cap <= C given by saturated basis or rational equations. Part 2 gives rho(X_1 cap X_2) <= binom(a_1+a_2,a_1)*rho(X_1)*rho(X_2) for rational spaces with a_i = dim(X_1+X_2)-dim X_i. For fixed integers d >= 0, 1 <= delta <= 4, a_G >= 1, a_G*delta <= 4, Part 3 prices a+Y from a supplied saturated basis of Y with rho(Y) <= delta in both cases, separating TU from non-TU signed factors via 0878af2bc420cd6d. It covers every supplied upper trial R containing Y passing f406730053e83ac3(1) at surplus <= d (<= (8H+1)^d totals or <= (2N+1)^d batches of <= (8w+1)^d, with counterexample to global (8w+1)^d) and every supplied two-sided comparison R' with finest TU or signed incidence factors and L = Y cap R' of codimension <= d in both Y and R' (rho(L) <= binom(2d,d)*delta*2^d)."
+    },
+    "49bee4623489d2de": {
+      "sha256": "7fbf6464b033cb7ac165848f524f623800db9fa3d02a10f8ba4d2aca8dc52ad6",
+      "title": "Duality and restriction for binary grid boundary extensions, four-fan minors, F_7 for crossings involving a noninterval on cornerless n x n grids (n >= 4), and regular three-column examples"
+    },
+    "49c1bc207c5416ff": {
+      "sha256": "f0d9d321587c059012b40a93add20dc839a8060c0a57efb51c47a96d0b5cd579",
+      "title": "Weighted reading pairs or a failure of alignment or proportionality from unbounded admissible paths with bounded compatible tracks and homogeneous acyclicity"
+    },
+    "4a9fa9feb7ba166b": {
+      "sha256": "c5d3ad303693880d849077b50fba769c33464c0df59afc0ebb43d7332772ea9e",
+      "title": "Binary-versus-lift gain-spectrum equality after bounded physical vertex deletion in finite loopless signed-pair multigraphs with at most $p$ pairwise vertex-disjoint negative simple cycles, and cycle-packing gain equality and the subgroup-transversal Erdős–Pósa theorem after bounded vertex deletion in finite directed multigraphs, for finite additive abelian gain groups of order $2\\le q\\le h$"
+    },
+    "4bad452c348a28b6": {
+      "sha256": "810c141e2a0cf3a2efea147596f22252d5b5f278288995941096bc8d5926c7eb",
+      "title": "All-label localization within bounded distance for exact rational gradient projections on sufficiently large subdivided walls (cap $\\le D$, no $K_p$ gradient minor in the saturated binary reduction, fixed $D\\ge2$, $p\\ge5$), with bounded exceptions and one shared vertex exemption near a corner for a regular central square"
+    },
+    "4d1f0effd577fcb1": {
+      "sha256": "f9a3769a43d22ccc7128920af741efa3052e1f8802fcedab5035eace4a288233",
+      "title": "Simultaneous pair repair for finite binary relations from bounded distances of pinned mark images to spaces generated in weight at most two"
+    },
+    "4f1b79d959a90e56": {
+      "sha256": "28fa2505f56ebe3eed115b855005859d46bf01daf641b7781779539a0a1143ba",
+      "title": "Certifying standard- and inequality-form LP in arithmetic steps polynomial in the explicit integral matrix length"
+    },
+    "50ebfa2a14f2a9af": {
+      "sha256": "f95818c8a58c3aafb72bedd238c9fd67bd95622282a898c3289aec2113312cb4",
+      "title": "Comparison of binary rank error and distance to totally unimodular row spaces"
+    },
+    "51e7861ac79337eb": {
+      "sha256": "5c83917c6ed26cc3ad338a962eb9a42ffb5d3377609f2c9d2f0191ed31c4b049",
+      "title": "Rooted $d$-column cylindrical grid on $t$ rings from $d\\ge3$ vertex-disjoint annular paths through $(d+2)t$ disjoint separating cycles, with binary square-grid minors for $4p$-gap samples when $d\\ge4p$, $p\\ge3$, $t=p+1$"
+    },
+    "54258164fb81a981": {
+      "sha256": "53211c3ebd75d9372c18d4c0516f540a19d23595befc898a150b6f75e73369da",
+      "title": "All uses of nonzero terminal-path packing in Geelen–Gerards Theorems 1.3 and 2.8 are covered by the two-size repair"
+    },
+    "55f5317eef12344d": {
+      "sha256": "7dc7445aa380cfc317bed5c3cbeddc5d4ffb4d923cd283a134ba01acc76997da",
+      "title": "Strongly polynomial minimization of explicit integral three-terminal exchange tables with signed balances on distinct placements, supplied one, bounded component negative-cycle packing and bounded abelian group order"
+    },
+    "589fbe2d56f05a48": {
+      "sha256": "eec3d35fc76eda26f17a569e6f94040762c508732aa6115fc05520bb41106f65",
+      "title": "A deterministic 2^2048 N^199 ceil(log_2 N)^48 step bound for all three exact rational inequality LP certificates"
+    },
+    "5c41fcb30847667d": {
+      "sha256": "4f754d4b03424132d9a03b2f6f080cd2d555f20a66cfcdb9cb32a8b4074b241c",
+      "title": "Strongly polynomial finite-box optimization on rational translates of signed potentials with the stated full-rank TU blocks on at most three terminals, at fixed abelian group and component negative-cycle packing bounds"
+    },
+    "5e82acfa2afed816": {
+      "sha256": "a647dfbc8a864c95d5883313b8d4d2444774e60ae7ac672de2cfa50e9f53acb1",
+      "title": "Rooted sets and \\(t\\) adjacent spares for \\(r\\) terminals in a finite simple graph with a \\(K_p\\) model, \\(r,t\\ge1\\), \\(p\\ge\\lfloor3r/2\\rfloor+t\\), and no separation of order below \\(r\\) having a side containing all terminals and missing a model set"
+    },
+    "5e987f30909656d4": {
+      "sha256": "4bf40f92a5ab9016bc41c27f696bab2c770d1be8b9f108be72ac66926d51bd0d",
+      "title": "Reduction of fixed-cap grid-free width to fully linked terminal sets with essential exterior, crossed tight cuts, bounded smaller shores and exact spectrum and flag tests on every wide minor"
+    },
+    "60d1f15092b65dfe": {
+      "sha256": "7fbd0add6d33b0fb9f4e69a6252a2de96f9aec80e84d32aa2ddd8854f5a460b7",
+      "title": "Cube extraction and composition for normalized supermodular rewards on finite set lattices with distinct-prime monochromatic tests under lower-degree hitting, thinning and tensor bounds, with single-prime zero-test hitting bounds and indicator lifting for bounded-indicator-degree summands in finite abelian groups"
+    },
+    "61cdd616858261d0": {
+      "sha256": "fec820c8bf364e2c86e9623fff140d0466e94a9ee56888b1a81f5bc73f32edd3",
+      "title": "For finite nonempty integral-cost three-terminal step-exchange tables on $W\\times G$ with finite additive abelian $G$, composition at allowed base and root-shifted entries when the two roots sum to zero or a root, and preservation under the centered half-$\\ell_1$ penalty $\\tfrac12\\|q-q^0\\|_1$. In uniform deterministic exact arithmetic, strongly polynomial binary signed-pair minimization and unbalanced-shore cut certificates via ternary LPs for finite loopless multigraphs with integral demands and costs. For fixed integers $h\\ge 2$ and $c_0\\ge 1$, strongly polynomial multiplicative-weights vertex tolls or a certificate of existence of a cheap arc subgraph retaining a nonzero-gain directed cycle after any deletion of up to $c_0$ vertices in finite loopless directed multigraphs with nonnegative rational arc weights, positive rational scale, and arc gains in a tabulated abelian group of order at most $h$"
+    },
+    "62094460a58e9461": {
+      "sha256": "ace4c0a53e295737a88ce7ca401af23499ee6c922df82f4bddc596b2441c86a8",
+      "title": "Existence of a parent partition in a quotient with kernel dimension at most $b$ under the stated clique repair hypothesis for minor-closed classes of finite labelled binary lists and the stated cell, gain and pin conditions for a specified clique minor and a $p$-clique model in a block, with $p$ sufficiently large in $k,z,b,m$"
+    },
+    "649bcbccfe437923": {
+      "sha256": "f3a8bd372579cfc45ff07fa915a36de92ec014815080a93ccc0a5b8751d08d74",
+      "title": "Polynomial-bit selection of a TU section on signed potential copies for small nonnegative lifts with an independent display, coherent TU private blocks, a pre-signing section containing ones with bounded binary packing, bounded negative-cycle packing and integral joint gains at bounded added rank and bounded full minors of the independent stack"
+    },
+    "66a15daa2253afa3": {
+      "sha256": "2727700771b655001994ee957f4f8f4326037d1a92147fd43369fa0374f844ee",
+      "title": "Bounded physical feedback in the signed lift of a loopless signed-pair multigraph with bounded degree, negative-cycle packing and edge-disjoint word packing"
+    },
+    "6727bf99e42a6194": {
+      "sha256": "3c20d31234e5a98d32b644d40a08d9373abe0fb145ee29b9416118f9c27653cb",
+      "title": "Deterministic polynomial-time linear-size signed laminar sum trees with disjoint separators, graphic directed triangles and cographic degree-three stars for explicit ternary TU matrices with at least one column"
+    },
+    "673fe9935ac51d77": {
+      "sha256": "9d09191a9acc1a3970277d2f53aedeb0a07279426281f0f6de8bdc1844780359",
+      "title": "Fractional packing of positive circuits of a totally unimodular kernel is bounded in terms of the disjoint packing number"
+    },
+    "6817c13bc70d56ad": {
+      "sha256": "2258fff30fef4ae704a426f05c661c51a8775a94d78167085b910aa59f88f3da",
+      "title": "Diverging integer width of the integral gain map on full-row-rank TU kernel boxes forces diverging fractional packing of positive circuits marked by any primitive row modulo a fixed prime above the cap, for fixed full added rank, stacked minor cap and positive margin"
+    },
+    "696d3f971f111525": {
+      "sha256": "90c5b946f0dc28532df0c6cd02c8b6cf126fdb462813942ae75f65e8a7a3cbea",
+      "title": "Simultaneous optimization lists for bounded signed pair systems with integer data, supplied 1, linear potential costs and gains, explicit three-terminal tables on sum-zero box slices (consistent signs on repeats, root inequalities for cheapest costs) and fixed bounds on vertex-disjoint negative cycles per component (including digons), abelian group order and arity of label terms on table selections"
+    },
+    "6b164578f2fd5c33": {
+      "sha256": "e5c9b75eb9663d01105262f81701181a772e20826f79c881e1b4c49d19882e3e",
+      "title": "Scalar packet bounds and cycle packing bounds at bounded zero-sum decomposition length for nonnegative integral circulations on loopless directed multigraphs with integral arc activities of fixed dimension and bounded common-forest determinants, and feedback at bounded directed cycle packing"
+    },
+    "722de37c2fa318e7": {
+      "sha256": "8996b6a2f918189fd096a7bd41314c4b1c9defc180716e9a17ba210a2dd290ec",
+      "title": "Unbounded linear width in binary bordered charts with bounded border dimensions and nonvanishing square pivot responses forces arbitrarily long homogeneous repeated induced path jumps"
+    },
+    "72704d8a4393e060": {
+      "sha256": "73a6827d0963cf1b02ab9237f7ee84d5c75bdb1ef4365c0d8280f23a253b56b4",
+      "title": "Residue-period interpolation for prescribed-label binary pricing under conformal splitting and a gain sublattice bound"
+    },
+    "75f4f19e0f24420a": {
+      "sha256": "91435e5542e9edc60a14cc5cce17bdfdab4909ae49065131192b17f46a52be09",
+      "title": "Binary cyclic boundary rank tests for pair generation, annular transport of even approximations and pair joins at a disk boundary"
+    },
+    "7717900e5695bb05": {
+      "sha256": "2ec5dd46732a2019056d7bc242a298b38b6bb44af54373067ce16411d103f4f6",
+      "title": "For fixed integers $D\\ge1,b\\ge0$, polynomial bit-time cap descent or pruning for full-row-rank integral $H$ of normalized cap $\\le D$ with a supplied TU comparator of symmetric binary error $\\le b$ and its tree of cut orders $\\le2$"
+    },
+    "797f88af868d169d": {
+      "sha256": "82c72b75f728ba275ecf2493c1106e88b90875a86e01742fa6fb07a9846aec68",
+      "title": "Bounded cost at bounded binary flag count for removing disjoint order-one blocks with regular projections and sections but nonregular boundary augmentations"
+    },
+    "7982c65a46aad06d": {
+      "sha256": "cfaeb17a9b52ce1c91a7e9100ae6bb15410637f9f08d63c75726da7a1d5bcc7e",
+      "title": "Uniform deterministic algorithms for polynomial-time explicit regular binary recovery with error bounded in terms of a fixed integer $a\\ge 0$ under the promise $d(V,W)\\le a$ for some regular $W$ and the qualifications of Part 1, and for polynomial-bit-time grounded signed incidence lifting on a subset of the supplied graph's vertices for fixed integers $D\\ge 1$ and $k\\ge 0$ with $\\rho(U)\\le D$ and $d(U_2,V_{\\mathrm{gr}})\\le k$, annihilating every listed rational relation of $U$ when each has nonloop support incident to at most three vertices, with vertex-disjoint negative-cycle packing, normalized minor cap, and rational row-space distance bounded in terms of $D,k$"
+    },
+    "7a2123a066145e9f": {
+      "sha256": "006384cf6ef564bd3334a7905bd034d331f49e519782ec371246f0368709244e",
+      "title": "Rural wall compasses with spokes and peripheral readings after polarity choice, bounded edits and one two-input compression on a subsequence of growing subdivided brick walls with exact rational projection, fixed normalized cap, uniform smaller-shore bound by order and two-sided binary clique exclusion"
+    },
+    "7ad1f34543c455c8": {
+      "sha256": "007e24c2cf3932e3083fd1b22d33b0290de83da61fea945f0089f4b5475e5c41",
+      "title": "Bounded fractional packing of positive circuits of nonzero value mod p on the specified signed TU sum trees with a fixed-margin point of trace bound 1+|G|, fixed finite abelian G, zero value on zero-label words and fixed prime p coprime to |G|"
+    },
+    "7c7a2176ef8ed44a": {
+      "sha256": "5a8a4861d5bcaf8966c52300a1a706bd817eec3867665586529527fa2c5ed3b1",
+      "title": "Bounded binary flag nonregularity bounds rank cost to row weights at most two for linear readings of top potentials relative to the common hub on square grids with all top spokes"
+    },
+    "7e6ff06d492eceee": {
+      "sha256": "cfeb6a2747fad11023e7839359f0849da46a35697bd8d3a3f894de092a5a9e5b",
+      "title": "Three disjoint output bases and rank distance to row weight at most two for even binary displays, with simultaneous pair repair"
+    },
+    "81e2086f36aea9e3": {
+      "sha256": "4f01df90ab5a41d1c35a0ceed591ef069a0b3f8c4cb0d7077a4565884a9f5806",
+      "title": "Existence of triangle cells for finite binary lists partitioned into parents independent modulo a common even-set space on at least four vertices, with pair-generated traces there for every parent sublist"
+    },
+    "82975ffa8d150672": {
+      "sha256": "5587021919219340c375dc088c468b81977ad9977f6c87abafa108085d6bafe4",
+      "title": "Polynomial-bit actual-vertex grounded signed incidence lift at fixed minor cap and fixed distance to a supplied graph cut space, preserving all three-vertex relations listed"
+    },
+    "84e101c8f6f31453": {
+      "sha256": "3cc0b4893a6d77009276da51237d973a3c775975fd1e580a552c1103eda90cac",
+      "title": "Enlargement of even-mark binary relations by at most three times the clean support maximum, and bounded modular quotient at an actual clique in binary minors of capped saturated reductions or duals"
+    },
+    "85d70e677f1bc9ad": {
+      "sha256": "e6a8b3c4e5d39f81dcc778a0e2b5443ea54c587459a91af976d3cfb05c9cfb3c",
+      "title": "Plane disk after one two-input compression or connected intermediate levels with a linked grid minor and spokes on a subsequence of growing even wall compasses with four-corner rural divisions, free binary potentials, one extra vertex and translation-invariant perimeter and extra-vertex readings plus private space"
+    },
+    "8714688ae8ac4533": {
+      "sha256": "6e15e437e81f59e8d77e287d6a90a1e948103e29fa8b632ddbc62aa00862facf",
+      "title": "Partial binary regular-distance bound at fixed normalized cap from bounded distance on represented minors internally four-connected over both fields with full spectrum preserved on one side through depth w≥3 for cuts of order ≤w in either field"
+    },
+    "8a037bc23723ef5a": {
+      "sha256": "ffd2e1e96a25dae0f1bb649b2d64b602e2a779c7baca804491c8ce79c5e21421",
+      "title": "Constant transversals on set lattices for normalized supermodular rewards with additive labels avoiding zero at positive reward or bounded-arity terms with individual uncrossing and normalized total label avoiding a forbidden set containing zero for every joint change leaving positive net reward, ordinary oracle reduction for additive-label submodular minimization, and strongly polynomial weighted optimization on explicit poset ideals and connected cographic bags with finite bounds and explicit finite-box TU-realizable three-terminal tables over fixed finite abelian groups"
+    },
+    "8a16f87a2c4fb4e0": {
+      "sha256": "1992b69ae8cccb1fac5511afcc6c5c22adcf56c12eca0fef3670902c7ec64325",
+      "title": "For fixed integers k>=0,h>=1,d>=0, exact binary signed centers with optional pins, TU wings exporting zero or terminal differences on circuits (0–3 distinct-vertex signed nonground terminals and optional single ground), componentwise link-pool packing <=k and tabulated abelian G of order <=h admit uniform deterministic strongly polynomial optimization or infeasibility up to an ordinary loopless signed-pair binary zero-demand missing-gain obstruction of total packing <=k robust through d vertex deletions outside every proper subgroup of an abelian K of order 2 to h, with no alternative for k<=1 or |G|<=2, subject to inherited model and literature caveats"
+    },
+    "8b2b9ab361263dee": {
+      "sha256": "6da086af9fdbc18bfb961a32dd35138a5f1e8e7b5df5b4d7dcb103b7b51e9c4e",
+      "title": "For $k$ disjoint tracks with no edges between tracks and an independent remainder, prefix–suffix linkage at most $b$ on every track subgraph gives a vertex order with prefix crossing covers of size at most $k(2b+1)$"
+    },
+    "8e85b3c047189bf6": {
+      "sha256": "3e6d91f9614757a991eaf15a0ce10c45f2f18f585b9eb601c727e416eece62ee",
+      "title": "Explicit grid, cone and one-apex thresholds for injective potential-wall projections up to duality at fixed normalized cap, and conditional binary regular-distance reduction"
+    },
+    "8eb034986983d9e2": {
+      "sha256": "4464418a1b6e41e2bc7ec4d9c2224b2c5dcbca21995b17ac9e688221d60e547f",
+      "title": "Every fixed integer Delta >= 1, full-column-rank integral A (m x n, m >= n >= 0, maximal minors bounded by Delta, original gcd g, normalized complement cap D <= floor(Delta/g)): uniform deterministic target-model strongly polynomial three-status reduction (oracle-relative infeasibility) via prime-selected Bezout left inverse LT = I to at most one binary replicated equation-and-group query (width <= 2n*Delta, group order g, structural search on original m labels before replication, sound DECLINE on oracle decline), using e5bbfb1ff87fb174, ef8d64d990dfc28d, 330323736c9dd952 and f191ad4f8eb3f3d5(1, 3) with inherited caveats"
+    },
+    "8fb83a34d99146b1": {
+      "sha256": "8479b49dae01d90e9fac04c8f5cdec7edf595eae9b426eaefe0a0ebe4976afa8",
+      "title": "Conformal gain splitting and exact congruence sections in products of signed TU blocks with unrestricted terminal lists at bounded section cap, codimension and label order"
+    },
+    "8fd48266f2277305": {
+      "sha256": "4e0d97e17aa972854bc1c1c3bf498ed172ba53c68e7207fc6766b799b844adaa",
+      "title": "Uniform bound on fully linked terminal sets in binary N-grid-free reductions (N ≥ 4) of rational spaces of bounded cap, with smaller shores bounded by a function of cut order, essential exterior labels with crossed tight cuts and rank increases on exactly one shore pair, fixed spectrum and flag count, and reduction compatibility, spectrum and flag preservation, rank agreement and TU projection and section on every wide minor"
+    },
+    "92396f0d593ba6fd": {
+      "sha256": "8f33319f5c83739a49c5caabd2388369f48581b91abfcbc0d5e1121e67be3cbf",
+      "title": "Linear width of binary charts with bounded borders and nonzero pivot transfers, three-base bounds and pair repair for even outputs, and square-grid perimeter and spoke rank bounds at bounded flag nonregularity"
+    },
+    "93f2a8fc7d79443c": {
+      "sha256": "82024292ee5b33c00d0626c6d0ddebd3d242a31c6a64a4041d629f90209f7f65",
+      "title": "Bounded regular distance at $\\tau\\le k$ for the stated binary constructions of depth at most $h$ (including bidirectional pair kernels) from spaces with $\\delta\\le a$ or leaf spaces passing the distance-$a$ pair-join test at every edge of a tree of maximum degree three and arbitrary depth (fixed $a,h,k$), with partial applications to fixed-cap integer optimization"
+    },
+    "9407e3302e9db7fb": {
+      "sha256": "60d2905b4a5bfd928bee003ad3c564031776c8a8c6317bff6f7c90467318e1bb",
+      "title": "Strongly polynomial signed-weight stable-set optimization on simple graphs at fixed odd-cycle packing bound with a prescribed sum in a tabulated abelian group of bounded order"
+    },
+    "9627e87152876f65": {
+      "sha256": "dcceb2b931ca8e11daf3b928b404ccce855373f3a93ed185643619a05b903e19",
+      "title": "Bounded site count for binary strips with nonzero pivot responses and approximate terminal pairing on forks or on paths with bounded pairing adjacency errors"
+    },
+    "965da393d6e43b97": {
+      "sha256": "2ed4bf77216d52fcca63f1d1ec5dd3068102396df509cd03ec2aa518e2fc0671",
+      "title": "Polynomial bit-time simultaneous signing from a connected TU private chart of full physical row rank with zero, singleton or triangle ports to a supplied nested TU pair with matching binary reductions"
+    },
+    "96c0c5cbac3e169e": {
+      "sha256": "927ef3a197d44531897ac1fdced35aa234f22eecdb82cfac4916f3aca8585c2e",
+      "title": "Normalized minor bounds for rational row spaces and binary realization of sufficiently divisible gains of small nonnegative kernel lifts for full-row-rank integral stacks with fixed gain rank, bounded absolute maximal minors and bounded deletions to a TU row space"
+    },
+    "973039b88b59315d": {
+      "sha256": "7bb6f30e1c7d324a32350b51cd4da26b80f12d2348b8cdf16171e3a9f195d9ca",
+      "title": "Compressing a binary device with two free inputs to its individually enforceable triangle readings preserves pinned mark images in both polarities and cannot increase the nonregular flag count"
+    },
+    "9746649fd6528328": {
+      "sha256": "f901767776efa662dadd2bd8d48e0f7dd8fa6d12ede3175e51e04436459f4441",
+      "title": "For n ≥ 5, binary lists excluding the n by n grid cycle matroid and its dual as minors have bounded families of disjoint circuits with spans in direct sum and sufficiently high pair connectivity after contracting all other listed circuits"
+    },
+    "97f21b1fef5f38c4": {
+      "sha256": "1129930c78acb3b13dd2637591de2986950464609409337268301c7b5e714c60",
+      "title": "Existence for fixed integers $D\\ge2,a\\ge0,m\\ge6$, $a_0=\\max(a,3),u=4a_0,c=\\lfloor\\log_2 D\\rfloor,s=2c+2u,k\\ge10(s+2)^2(m+1)$ on finite rational row spaces — (1) free-wing center transfer at $1<d=\\rho(L)\\le D$ with no strict descent below order $k$ (a TU projection-and-section side on every such cut), disjoint TU order-two wings of size at least three with private bases, $d_2(C_0)\\le a$, own exposed triangles for size at least four and two classes completed by an actual surviving supplier for triples, and $k$ jointly free wings (small block unions containing $j$ free wings have order $\\ge2j$) gives by signed copies and pruning $\\rho(C)\\le d,d_2(C)\\le a$ and $k$ disjoint binary-sum triples with majority cut bound $\\lambda_C\\ge2\\min(n_1,n_2)$, false allowing two-label wings even outside the free family — (2) any $\\rho(C)\\le D,d_2(C)\\le a_0$ with $k$ such disjoint triples summing to zero on $C_2$ and that majority bound admits a regular binary comparison $R$ satisfying all sums at distance $\\le u$ (intersection codimensions $\\le u,a_0$ in $C_2,R$) with a graphic or simple loopless three-edge-connected degree-three vertex-star cographic minor retaining $m$ designated triangles unmodified with exact $2j$ cut lower bound for $j$ whole triangles each way, retaining the published network-recognition reliance of 6727bf99e42a6194"
+    },
+    "98827562a3129724": {
+      "sha256": "0afe42c520620f41345f2cca4ec36d5975b8be5b3bbf8723fac9671cb40a11a2",
+      "title": "For binary \\(U\\) on finite nonempty \\(E\\) with a tangle of order \\(w>2t+10\\) (cuts \\(\\lambda_U<w\\), singletons small, no cover by at most three small shores), every regular \\(R\\) on \\(E\\) with \\(\\max(\\dim U,\\dim R)-\\dim(U\\cap R)\\le t\\) admits an exact graphic point list in one polarity via disjoint small shores (integers \\(t,w\\))"
+    },
+    "98c6ed174daf279d": {
+      "sha256": "e0074cc19cffd45dbf7b2c4805a4e0c4b23491e21dc90ad8dcdb04c84461c07d",
+      "title": "Bounded binary regular distance from flag count ≤ k and cleared-center distance ≤ A under a no-three-cover orientation with regular small projections and sections through a sufficiently large cut order L(k,A,h), for partitions into small blocks of order at most one (h=1) or three-connected spaces partitioned into small singletons and small order-two wings with all directions represented internally when bad and globally otherwise (h=2)"
+    },
+    "9e0a563e0a7abc2f": {
+      "sha256": "686c5065adafa864b900a0aeb2e1bee64b0c0e6df98a62b2410367a815a98aa8",
+      "title": "Polynomial-bit labelled binary optimization for full-row-rank integral systems at fixed normalized cap, fixed abelian group order bound (addition-table input), and fixed binary regular distance bound without a supplied comparison, strongly polynomial inequality IP for full-column-rank integral matrices at fixed absolute maximal-minor bound and fixed left-kernel binary regular distance bound (infeasibility relative to computed binary decision answers), and a tested-minor equivalence at fixed normalized cap bound $D\\ge2$ using circuit exports of 1-norm at most two"
+    },
+    "a012521217e24e94": {
+      "sha256": "e9265db7b61f30853ba2156e743a66f05bfb6d446580e4a9798ee4d0abb9fcb2",
+      "title": "Exchange of a proper mark subset along an elementary exterior"
+    },
+    "a33276ecb9e4e47d": {
+      "sha256": "cb6150483df43c0f24c103c8f4b75e6400a90f01b4aab54cb070e71857652b5d",
+      "title": "Laminar evaluations and fresh-mark summands of a maximal grouped section"
+    },
+    "a590f58fcafc01a3": {
+      "sha256": "e264aed313aa76caa7ede4d2205ce5ecdd3ad50b7544f60ede783de1f86bcf54",
+      "title": "Existence of a uniform deterministic strongly polynomial three-outcome integer optimization algorithm for every fixed maximal-minor cap on full-column-rank integral constraint matrices"
+    },
+    "a7f0adabc2672f75": {
+      "sha256": "481c8da63d7664ef27f3d94f830910c6322dbbd90a2928a58ddbac4febbee5b5",
+      "title": "\"Finite existence in finite loopless signed-pair multigraphs of total negative-cycle packing at most p >= 0 of a physically injective anchored alternating fence of any width c_0 >= 2 and height 2r_0 >= 4 from sufficiently many marks d on a physically simple directed path with d-l communicating in both readings after l < d deletions, with congestion <= 10 and <= 100l column loss through any fixed budget B_anch >= 1, via half-integral matching rounding, symmetric residual potentials, mate-free trimmed hulls, an adaptive-cut history union bound, greedy square-root intervals, d9a0267ba8897517 square-to-rectangular trim and two-round sparse elimination (no complexity claim)\""
+    },
+    "a99b5ad95b383cc5": {
+      "sha256": "02e43351b23e78c8d2379e0ac77cefdc70a9f3e2a059528398db262c8bb3e123",
+      "title": "Binary nonregular components and exact native pricing across two defective shores at bounded connectivity"
+    },
+    "ace49c9e3665779d": {
+      "sha256": "fa601a20eab6cc34b5eb379a9bad0e14cb7e6f3a4766b8a83a4bcbcea4492103",
+      "title": "Bounded rank of exchanged readings in minimal binary swaps past a weight-at-most-two rank threshold, uniform sparse-difference or laminar alternative from per-basis alternatives and binary joins with basis-dependent corrections for bounded-cap graph potentials with nonalternation and bounded-order routing"
+    },
+    "aea50c0bd3428af1": {
+      "sha256": "b7ba8e3a235880e4eaf7fd93da15f5b20daea991e7adc60552f283863a4b665a",
+      "title": "Strong fixed-cap integer optimization with replayable infeasibility or a binary minor and its rational counterpart beyond a prescribed regular distance"
+    },
+    "b1cbb840a7dc7317": {
+      "sha256": "7e5fcfded6a4e8db4cdd699466f40686893046117ddc42ae79d3ba9d4deb3ba9",
+      "title": "Planar three-terminal directed multigraphs represent bounded-box integer costs on the sum-zero plane by flows and tensions up to a constant under the root inequalities or lifted submodularity"
+    },
+    "b2d788c4b9fb8b26": {
+      "sha256": "cd923d02efeaa534943ac8bea36af9bc4b63e5761601d1cc07f46ac3d0d26add",
+      "title": "Uniform conformal splitting of nonzero gains $Wu$ for integral $u$ in a coordinate direct sum $U$ of TU kernels, grounded signed potentials and explicit coherent arity-at-most-3 TU-wing signed-flow kernels, with bounded total vertex-disjoint negative-cycle packings in potentials and flow links, $T$ a $\\mathbb Z$-basis of $U^\\perp\\cap\\mathbb Z^N$, a fixed number of integral gain rows $W$ independent modulo $\\operatorname{row}_{\\mathbb Q}T$, and bounded absolute maximal minors of $T$ and $\\binom{T}{W}$"
+    },
+    "b60f01630049dae8": {
+      "sha256": "d39917d112421a5cb25a67e805a955e605f8690f51f777f8b729f245a60247d5",
+      "title": "Uniform reduction of labelled binary pricing (fixed bounds on normalized maximal-minor cap and tabulated abelian group order) and Δ-modular IP (fixed Δ), both at bounded binary distance from an unsupplied regular space (saturated equation row space and left kernel, respectively), to explicit regular recovery, exact-relation lifting on the given graph and coherent TU-wing pricing of arity at most three with any fixed packing bound"
+    },
+    "b6a695effce9cf85": {
+      "sha256": "b8655d4c4012ee8d2cd3c0dfc133544f2d896e06fee3c51906785b350bd8eb74",
+      "title": "For fixed $D\\ge2$, the stated repair at large clique restrictions in all column minors of either $U$ or $U^\\perp$ for saturated binary reductions $U$ of rational spaces of normalized cap at most $D$ implies triangle cells in bounded-kernel quotients at large clique minors, bounded regular distance for caps $2$ to $D$ under the recursive spectrum and clique control tests, and partial strongly polynomial $D$-modular IP under the tested-minor promise"
+    },
+    "bb3d02e0cd8b4bb3": {
+      "sha256": "529990ce9ffa1db7ba6d5e8423ca1d0cfbfaa8be3fc1f8d83b90ea5fb9e09853",
+      "title": "Binary flag-nonregularity Lipschitz bound and unconditional universal order-w regular-side tangle reduction"
+    },
+    "bf92cd7b04c79e24": {
+      "sha256": "1057f11984fa4a1f951cd4b8aacd601a977961bda49c63a441238158cc5849ee",
+      "title": "Strongly polynomial weighted stable-set pricing at fixed odd-cycle packing bound k and a sparse 16k packing certificate for positive weights given by incident edge masses"
+    },
+    "c37a88316448e158": {
+      "sha256": "45d813bdd5dfd8dbe642022a1814b273a393ef63c9c1f20e0aa548cf2b364f80",
+      "title": "Conformal splitting of nonzero gains (allowing grounded signed kernels of packing at most one per component) and bounded-distance nonnegative small-lift rounding for sufficiently divisible gains (TU kernel and potential summands only) at fixed gain rank, absolute minor bounds and total potential packing"
+    },
+    "c388fcad589b5103": {
+      "sha256": "960eb8f5f84dc60e99e5fdcddb39e511e04367f01db8613ee6fde901faae651a",
+      "title": "Cap descent alternative and a fourfold bound on binary distance to regularity under nested compatible TU wing compressions of order at most two"
+    },
+    "c920ce9db5a07a20": {
+      "sha256": "f8d542d2f18c8b0dcf986aad0e47bf023601c73eb3e34df93956f91a130c0aed",
+      "title": "In finite binary lists excluding the $n\\times n$ grid matroid and its dual as minors ($n\\ge5$), $\\kappa(X,Y)\\ge t_n(b)$ permits contracting $d\\ge3$ whole strands chosen from a sufficiently large exterior bundle ($\\ge B_n(b,d)$ strands) while retaining $\\kappa(X,Y)\\ge b\\ge1$"
+    },
+    "c9bda9ed600fb6d0": {
+      "sha256": "93faf4f63716ac130710678e7311173e786da30c72fd36066389da762ec4bc79",
+      "title": "Bounded regular distance for saturated binary reductions at fixed normalized cap and uniform deterministic strongly polynomial integer optimization at fixed full-minor bound in full column rank"
+    },
+    "ca1729fc9f7fa12c": {
+      "sha256": "2fac635d2d9e47f549f84c524bde8f6ce8a7bc13ae6340216345dc407248d88e",
+      "title": "Diverging integer width of the full gain image implies diverging integer width of zero-residue word gains on full-row-rank TU kernel boxes with integral gain map and fixed modulus, full added rank, stacked determinant cap and positive interior margin"
+    },
+    "ca27ce7b84a742e3": {
+      "sha256": "45cf25582db44d85dce22d3a03e0b56810b047d9d4cf203ea319e1b11c62c674",
+      "title": "For fixed integers $D\\ge 1,a\\ge 0$, a uniform deterministic polynomial-bit-time algorithm for explicit full-row-rank TU regular binary approximation of saturated reductions with error at most a constant $K_1(D,a)$ (full-row-rank integral input with normalized cap $\\le D$, binary distance $\\le a$ to an unsupplied regular space, and the inherited qualifications of Part 1); and for fixed integers $D\\ge 1,k\\ge 0$, a uniform deterministic polynomial-bit-time algorithm for exact-relation actual-graph grounded signed incidence lifting on a vertex subset of a supplied multigraph with vertex-disjoint negative-cycle packing $\\le K_2(D,k)$, normalized cap $\\le 2^{K_2(D,k)}$, and rational row-space distance $\\le K_2(D,k)$ for a constant $K_2(D,k)$ (full-row-rank integral input with normalized cap $\\le D$, binary incidence distance $\\le k$, and listed rational relations annihilating the input row space each with support touching at most three vertices)"
+    },
+    "cf55cfa26d6f5871": {
+      "sha256": "e62c08349899b1a45429418f2a29fe4efd8e02e3639a367085f3f7c0cffcbdb3",
+      "title": "A cut of excess at most twice the group count for any fully grouped section minimizing pure positions in a finite binary space with even mark weights, $s>0$ and injective physical projection"
+    },
+    "d162560cf1a9ec9a": {
+      "sha256": "acb7f5b9312006ad2e60ee1d99d8814b9567056d5bd94e397c85f24e6d350813",
+      "title": "For sufficiently tall even wall compasses with a four-corner rural division and spokes, $\\tau(W)\\le k$ for the full binary reading space (edge differences, translation-invariant linear perimeter and hub readings, private subspace) yields one compression $C$ with a wide cut and a pair join near $C$ or $C^\\perp$"
+    },
+    "d47f1bbb24212c63": {
+      "sha256": "932d692a4a6f511c76dc18f492d3aad71a461165f9ddadf27009107174f3a0c5",
+      "title": "Rank cost of row sparsity from disjoint column bases over any field"
+    },
+    "d4d8dd50cb491165": {
+      "sha256": "6d2ec1a9fddfcd3eee172dc6e14c1877e3ab5cc07945152173ee1a37f3bcc1b5",
+      "title": "Quadratic compass cross or rural division for fixed even wall height"
+    },
+    "d5b46cb4fd52afc5": {
+      "sha256": "84dae191a5587bc73d03c12350944b0f816ae951316276e7e16d19a789498cf8",
+      "title": "From an explicit TU matrix on at least one label, polynomial bit-time construction of a tree with binary cut orders at most two and TU wings around a bounded-rank center or a graphic center allowing duality"
+    },
+    "d5d55a08595b44fd": {
+      "sha256": "76ac0e6983ea4dfd52026f2ba75ae757d6a849b82069a6aad44a27b9035c6844",
+      "title": "Valuation bounds for triangular lists of disjoint cycle and cocycle pairings, and a minor-monotone lower bound on binary distance to regularity"
+    },
+    "d649a9e2d7c89201": {
+      "sha256": "146b50cc7c3cf2441fde160277471b9d38e81b2f21ff7bbcdc64651354018409",
+      "title": "Bounded regular distance at bounded flag count or triangular length and bounded smaller shores given a near pair join with both shores wide after bounded edits, duals and two-input compressions, choosing width polarity per shore"
+    },
+    "dbd288d9da11b0cd": {
+      "sha256": "fefa75b2fc8b7a8067a812b1dbff3fae7e6885be7659db0c6c8aa88e5fd74bb6",
+      "title": "A height-500 unrooted cylindrical wall threshold for intersecting brambles in finite simple loopless digraphs, q ≥ 2"
+    },
+    "dc58fa6f3f33df78": {
+      "sha256": "938afbf502aec2a29abf5720f744e420c820bc430894b14e16ad69ccc041544e",
+      "title": "Strongly polynomial box optimization on rational translates of row spaces and kernels with TU blocks exporting signed terminal differences, at fixed abelian group and component negative-cycle packing bounds"
+    },
+    "df2bc06d374d7e93": {
+      "sha256": "fc6296f0b84f87099845f566d6ea575abd261898411157c747ebe5d60e1db329",
+      "title": "TU kernels via topological ordering of the lift after feedback deletion — at most f(s,c) zero pins after restricting coherent TU-wing signed-flow displays of arity ≤ 3 and link packing ≤ s to the union of supports of any c ≥ 1 parts of a maximum binary kernel word partition"
+    },
+    "e001c5d5dcba9a11": {
+      "sha256": "7d46b3e59b3d4dab26cd33bafa2436b3735129e699181c7a2bd009fc09fce594",
+      "title": "Binary rank loss and projection–section cap descent for rational row spaces"
+    },
+    "e4308bb9ec8de1c6": {
+      "sha256": "434bad1e9b920e0c4c701863cad2b38cefff2b2f53406a532ea2671edd6947bd",
+      "title": "Partial half-grid rounding-cube localization with existential fixed-group hit bound for explicit coherent signed-potential displays with m >= 1 integral bounded coordinates of total width B, nonempty identity-pivot TU private sites, cleared ternary couplings, at most three terminals on distinct nonground axes per site, exact attained-link lists, grounded or balanced active components, integral offsets and profits, and tabulated abelian marks of order at most fixed h >= 1, with axis-dependent total work and poly_h(m+B+1) post-gauge work in the quotient-and-remainder model"
+    },
+    "e4f09be066b21de7": {
+      "sha256": "eadc525fcdaf2ce7a18ef129f4f0dcbbc139e55b6fe840346e5112a897573d26",
+      "title": "Fixed-height wall or width certificate including small inputs, and clique models from sufficiently many disjoint wall paths with all ends separated or separated starts and clustered ends, or from binom(p,2) distinct-center stars with sufficiently many separated tips"
+    },
+    "e55682aab8178ec9": {
+      "sha256": "77e4d356319d8b1577d489f8c7f2ea3e0d6f96705d1b17580371103ce09fbfc7",
+      "title": "Strongly polynomial ordered partitions of finite loopless directed multigraphs with nonnegative rational lengths, small round-trip radii and $O(C^2\\log(2C))$ prefix crossing bounds for bounded lists of short simple paths and cycles"
+    },
+    "e627cf083bef6f0d": {
+      "sha256": "9f0b91ac984ac7a0d0e19e0c761891ed3ad1722936926d99e6fe416d4e79e8ce",
+      "title": "In binary minors of saturated reductions or their duals at fixed normalized cap, bounds on two-star charts, spanning clique identifications and affine dependence after merging equal points when each pair has its own difference label"
+    },
+    "e9417f2e9f05bbc7": {
+      "sha256": "1a91dc5628998a91c1100187fb036256cc6378904c35e77eb0d1d3eafc6b3d9f",
+      "title": "Polynomial-bit pricing of pinned binary readings in rational translates of grounded signed potential spaces with a fixed negative-cycle packing bound per component, integral prices and a prescribed label sum in a tabulated abelian group of bounded order"
+    },
+    "f01cac4fe85d985a": {
+      "sha256": "4ff745365c929c44c87e65f1fc56a8c67b6172a01fa879789c58d2cd2d20eba0",
+      "title": "A common balanced block with certified clique classes in a bounded-dimensional binary lift"
+    },
+    "f044918d380a58a8": {
+      "sha256": "42210b4582f89926c852b12feb91fb56e7e3f9a5a1e3fbdc486d992e2d3aa507",
+      "title": "Packing or hitting nonzero-gain terminal paths for the two prescribed size pairs in finite multigraphs with edge labels in a quotient of a finite abelian group"
+    },
+    "f21fd8bb0e0ca481": {
+      "sha256": "942a9bb2cb5f0b2681f44d78e21d68b30168392064cc83cc086f89728ddc9487",
+      "title": "Single-orbit stabilization of incomplete binary zero-demand gain spectra for finite loopless signed-pair multigraphs over finite abelian gain groups at packing p >= 0 when tau_J is unbounded (at least failing order 2 <= q <= 4 and smallest spectrum size, and conditionally for arbitrary order q >= 2 under bounded lower orders and bounded subgroup-spectrum reduction), yielding under single-orbit stabilization through 2F with tau_J > 2F + H_{1024}(1024(q+2)) via 2a873be45f6ed085 a nested intersecting self-mate family K_X of hitting number > F, and for any such self-mate family at packing <= p with F >= (p+1)2d(d+1) a physically simple directed lift path with d >= 1 robust marks via disjoint negative-cycle restarts off all saved segments giving d-l surviving marks under l < d deletions and m <= d state-disjoint paths (finite existence, no complexity claim)"
+    },
+    "f33636a399666d95": {
+      "sha256": "a47454c47b6e0efa8e086ed90d0c2b5e44557dbf08a2c90e8ae5f71bb3d5f77d",
+      "title": "Growing subdivided wall potential projections on a subsequence in one polarity from growing binary grid minors at bounded flag count with both clique exclusions"
+    },
+    "f35400e2dce7f4c1": {
+      "sha256": "0017a1d7b978872d80092b26a04b6f4a240f2809929abc593f0db5a173560548",
+      "title": "Bounded regular distance and one partition for all marked cuts at fixed normalized cap with bounded smaller shores and two clique exclusions"
+    },
+    "f3643ab20b20508c": {
+      "sha256": "2b6d57ef8d2530694a2d4185101b7ba73fe1c49e4db45d0837b896a073eecf66",
+      "title": "Uniform polynomial-bit binary pricing for full-row-rank integral $H$ and tabulated abelian $G$ given $R$ explicitly as a coordinate direct sum of a TU row space, grounded signed incidence kernels and a coherent arity-at-most-3 TU-wing signed-flow row space, with fixed bounds on $|G|$, $\\rho(\\operatorname{row} H)$, $\\rho(R)$, $d(\\operatorname{row} H,R)$ and negative-cycle packing per potential component and across all flow links"
+    },
+    "f3ce14c3d5be2631": {
+      "sha256": "76d3d55dfdf421e413e29bdfaf2a07bfe21459f37fd957d634e587d3d3384d8a",
+      "title": "Bound on designated bad blocks with internal triples in binary partitions of order at most two with direction representatives, bounded flag count and cleared regular distance, and order at least twice the minority mark count on block cuts"
+    },
+    "f6f423bc860a5432": {
+      "sha256": "bb0f8eb1569b0fb87c5f4c649659ad865fff044197466d877ab0b81a4f687888",
+      "title": "Partial (subdivision-level packing/cycle preservation, retained-object contraction after restriction): For b >= 0 and finite abelian |J| = q >= 2 with self-mate generating components, a physically injective rooted wall of compatible order Q gives a physically injective padded zero-gain fence with pre-cut inner-nail communication to K_X through <= P physical deletions and N separated usable boxes with exterior switches, and any physically injective padded zero-gain fence of the prescribed dimensions having both that <= P-deletion communication property and N separated usable boxes with exterior switches gives a split-port return network with j <= 2(q-1) disjoint paths with free pairing, monotone two-port exclusion and 16-case character detection under <= b physical deletions and <= b optional exclusions, also from a sufficiently large <= 100|X|-loss anchored physically injective fence via ca962452ab438d41 and dbd288d9da11b0cd (finite existence, no complexity claim)"
+    },
+    "ff814bdea25362f0": {
+      "sha256": "d8027ae565ba7605fcb331ddd6b5fe51e23977ed81b7065c102249b3b0526681",
+      "title": "Computable sparsity bounds for separated square-grid readings with boundedly many minor ratios near spaces excluding a fixed clique minor"
+    }
+  }
+}

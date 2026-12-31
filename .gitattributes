@@ -1,2 +1,3 @@
 lean/manuscripts/trimodular-ip/** -text
 trimodular-ip/source/** -text
+verify-general-delta.sh text eol=lf

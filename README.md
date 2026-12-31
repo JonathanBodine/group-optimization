@@ -1,6 +1,7 @@
 # Strongly polynomial algorithms for group-constrained submodular minimization and Δ-modular integer programming
 
-Three papers by Jonathan Bodine and Phillip Kerger, with a Lean 4 formalization of their results.
+Three papers by Jonathan Bodine and Phillip Kerger, their Lean 4 formalizations, and a
+[Lean proof for every fixed positive Δ](lean/general-delta).
 
 | Paper | PDF | Formal statements |
 |---|---|---|
@@ -12,6 +13,18 @@ Each paper's folder holds its PDF, its LaTeX sources (`source/`), a README with 
 `SCOPE.md`, which says what the Lean proves. `lean/` holds the formalization.
 
 ## Verifying the Lean proofs
+
+### Integer programming for every fixed Δ
+
+The [general-Δ project](lean/general-delta) builds on Papers I–III. For each fixed positive Δ,
+it proves that one deterministic strongly polynomial program solves all promised dimensions.
+See the [standalone challenge](lean/general-delta/challenge-general-delta.lean),
+[main proof](lean/general-delta/GeneralDeltaIP/Solution/Results.lean#L22) and
+[arbitrary-rank version with rational bounds and costs](lean/general-delta/GeneralDeltaChallenges/Fractional.lean).
+
+Run `./verify-general-delta.sh` with Git and Python 3.10 or later to check the
+[archived evidence](lean/general-delta/verification). For a fresh Lean kernel replay on Linux
+with Elan installed, run `./verify-general-delta.sh --replay`.
 
 ### Paper III
 

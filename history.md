@@ -1,5 +1,11 @@
 # History
 
+## 31 December 2026
+
+Added the [Lean formalization for every fixed positive Δ](lean/general-delta),
+its [standalone challenge](lean/general-delta/challenge-general-delta.lean)
+and [verification record](lean/general-delta/verification).
+
 ## 23 December 2026
 
 Added [Paper III](trimodular-ip), its [Lean formalization](lean/trimodular) and the [verification record](lean/trimodular/verification) for 57 numbered results and 15 lettered claims.
