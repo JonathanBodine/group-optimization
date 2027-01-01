@@ -1,0 +1,73 @@
+Number	Kind	Page	Title
+1.3	Theorem	5	Strongly polynomial Δ-modular integer programming
+1.5	Theorem	6	Labelled box optimization and least-modulus affine pricing
+2.3	Proposition	11	Duality, metric properties, and 2-adic calculus
+2.4	Theorem	13	Fraction-free Bareiss elimination, Cramer bordering, and Euclidean HNF
+2.5	Lemma	14	Short flag bases and surjective lattice equations
+2.6	Theorem	16	Common lattice quotient and intersection/sum cap bounds
+2.7	Theorem	17	Short-price rounding and certifying LP
+2.8	Lemma	19	Camion signing and constructive network recognition
+2.9	Lemma	20	Triangle unsplitting and signed TU factorization
+2.10	Lemma	21	Bounded-order pivot-closure cut search and TU recognition
+2.11	Lemma	22	Non-crossing 3-edge cuts and cographic star refinement
+2.12	Theorem	23	Linear-size signed laminar sum trees and coupled TU kernels
+3.1	Theorem	25	Bounded binary regular distance
+3.2	Theorem	26	2-adic flag-nonregularity bound and branch-width comparison
+3.3	Proposition	26	Linear regular-distance bound at bounded branch-width
+3.4	Lemma	27	Local comparison bound and exact finite-size replacement
+3.5	Corollary	28	Minimal counterexample cut concentration
+3.7	Proposition	29	Regular-piece attachment, internally 4-connected reduction, and compression stability
+3.8	Lemma	32	Spanning-clique structure and regular distance
+3.9	Lemma	33	Modular binary cliques and triangle-cell decomposition
+3.10	Corollary	34	Pair-join exclusion under compression stability
+3.11	Lemma	34	Two-disjoint-column-basis prediction
+3.12	Lemma	34	Rooted sets and adjacent spares in a clique model
+3.13	Lemma	35	Simultaneous pair repair for binary relations
+3.14	Theorem	36	Uniform triangle-display approximation and clique exclusion
+3.15	Lemma	37	Linear size, exact d-strand restrictions, and strand pruning under grid exclusions
+3.16	Theorem	38	Binary grid minors and exact rational subdivided-wall projections
+3.17	Lemma	41	Sparsity of separated square-grid readings
+3.18	Lemma	41	Polynomial-time simultaneous block decomposition
+3.19	Theorem	42	Localized binary display and proportional regular square patch
+3.20	Lemma	43	Flat dividing subwalls and rural divisions
+3.21	Theorem	45	From localized regular patch to Plane or Layered configurations
+3.22	Lemma	46	Two-interval hitting andk-track linear layouts
+3.23	Lemma	46	Bounded linear width for nonvanishing Schur-response charts
+3.24	Lemma	47	Laminar/sparse-difference interpolation and grid boundary rank bounds
+3.25	Theorem	49	Plane and Layered spaces lie near pair joins
+4.2	Theorem	51	Strongly polynomial structured rational approximation
+4.3	Lemma	51	Strongly polynomial basis shortening
+4.4	Lemma	51	Deterministic graphic binary approximation
+4.5	Theorem	52	Explicit regular binary recovery
+4.6	Lemma	53	Center–wing view of a TU sum tree
+4.7	Lemma	53	Cap descent or center pruning
+4.8	Lemma	54	Simultaneous signing of connected port-extended TU blocks
+4.9	Lemma	55	Exact minor-set invariance under connected TU-block substitution
+4.10	Theorem	55	Exact-relation grounded signed incidence lifting
+5.1	Theorem	59	Self-contained directed cylindrical wall theorem
+5.2	Lemma	60	Bramble quotient reduction for rooted walls
+5.3	Theorem	61	Subgroup-transversal Erdős–Pósa theorem for directed multigraphs
+5.4	Lemma	62	Pfaffian port-walk Erdős–Pósa lemma
+5.5	Theorem	63	Signed-pair binary-vs-lift gain-spectrum Erdős–Pósa theorem
+5.6	Lemma	65	Multi-prime tensor nonvanishing, common-value cubes, and group indicator lifting
+5.7	Theorem	66	Multi-prime set-lattice transversal theorem
+5.8	Theorem	66	Bounded-arity uncrossing set-lattice transversal theorem
+5.9	Lemma	67	Group-convolution submodularity of TU three-terminal tables
+6.1	Theorem	68	Localization and coherent signed TU block box oracles
+6.2	Lemma	69	Two-sided abelian-group constructive exchange and concave proximity
+6.3	Theorem	70	Exact arity reduction and negative-cycle minor spectrum
+6.4	Lemma	72	Step-exchange tables, local truncation, and potential/flow proximity
+6.5	Lemma	73	Planar three-terminal flow and tension realizations
+6.6	Lemma	73	Weighted stable-set pricing and simultaneous labelled stable-set lists
+6.7	Theorem	74	Simultaneous lists for signed-pair potential systems with three-terminal tables
+6.8	Lemma	75	Ternary-LP cut certificates, multiplicative-weights tolls, and ordered-partition DAGs
+6.9	Theorem	76	Strongly polynomial signed-balance three-terminal exchange solver
+6.10	Proposition	77	Strongly polynomial TU labelled box optimization
+7.1	Theorem	79	Priced box interpolation from bounded conformal splitting
+7.2	Lemma	80	Longest-partition conformal splitting test and zero-gain Graver bound
+7.3	Lemma	81	Elementary flatness and interior residue-lattice gain attainment
+7.4	Lemma	82	Fractional vs. integral packing of positive TU circuits
+7.5	Proposition	83	Zero-residue word-gain width transfer on TU kernel boxes
+7.6	Theorem	85	Binary rounding on TU sections and signed-copy conformal splitting
+7.7	Lemma	87	Bounded zero-pinning to a TU kernel on coherent signed TU kernel blocks
+7.8	Lemma	88	TU section selection on signed potential copies

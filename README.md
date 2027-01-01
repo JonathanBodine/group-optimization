@@ -1,20 +1,35 @@
 # Strongly polynomial algorithms for group-constrained submodular minimization and Δ-modular integer programming
 
-Three papers by Jonathan Bodine and Phillip Kerger, their Lean 4 formalizations, and a
-[Lean proof for every fixed positive Δ](lean/general-delta).
+Lean 4 formalizations of four papers by Jonathan Bodine and Phillip Kerger,
+including the [proof for every fixed positive Δ](lean/general-delta).
 
 | Paper | PDF | Formal statements |
 |---|---|---|
 | Paper I: Submodular Minimization under Congruence Constraints for Every Fixed Modulus | [PDF](congruency-submodular/congruency-submodular.pdf) | [scope](congruency-submodular/SCOPE.md) |
 | Paper II: Strongly Polynomial Algorithms for Integer Programming beyond Total Unimodularity | [PDF](group-constrained-ip/group-constrained-ip.pdf) | [scope](group-constrained-ip/SCOPE.md) |
 | Paper III: A Strongly Polynomial Algorithm for Trimodular Integer Programming | [PDF](trimodular-ip/trimodular-ip.pdf) | [scope](trimodular-ip/SCOPE.md) |
+| Paper IV: Strongly Polynomial Integer Linear Programming with Bounded Subdeterminants | — | [scope and numbered results](lean/general-delta/PAPER.md) |
 
-Each paper's folder holds its PDF, its LaTeX sources (`source/`), a README with its abstract and citation, and
-`SCOPE.md`, which says what the Lean proves. `lean/` holds the formalization.
+The folders for Papers I–III include the PDF, LaTeX sources, abstract,
+citation and scope of the Lean proofs. The formalizations of all four
+papers are in `lean/`.
 
 ## Verifying the Lean proofs
 
-### Integer programming for every fixed Δ
+### Paper IV · Integer programming for every fixed Δ
+
+> **Replay in progress.** The paper-matched Lean build, statement comparisons
+> and axiom checks passed. The archived reports at this commit still cover
+> the [previous version](https://github.com/JonathanBodine/group-optimization/tree/b3bf2c5281747f322e1173fa5a8e8a55df6ce5d1/lean/general-delta).
+> Until the reports are updated, check the new index with
+> `python3 -B audit.py --require-paper` from `lean/general-delta`.
+> `--check-record` will detect the different source hashes.
+
+The [index of 72 numbered results](lean/general-delta/PAPER.md) links the
+1 January 2027 manuscript to Lean statements and proofs. There are 70
+direct or stronger matches. Theorem 5.8 and Lemma 6.8(3) have
+[qualified statements and verified counterexamples](lean/general-delta/DIFFERENCES.md).
+The main theorem, Theorem 1.3, is proved independently of both qualifications.
 
 The [general-Δ project](lean/general-delta) builds on Papers I–III. For each fixed positive Δ,
 it proves that one deterministic strongly polynomial program solves all promised dimensions.
@@ -62,8 +77,8 @@ lot of memory; our runs used a virtual machine with 24 GB.
 ## How this work was produced
 
 The results and proofs in these papers were derived with the help of AI agents, which also assisted in drafting the manuscripts.
-The authors directed the work and take full responsibility for its content and all statements therein. All numbered results are formally verified
-in Lean 4, as described above.
+The authors directed the work and take full responsibility for its content and all statements therein.
+The scope links above specify exactly which statements Lean verifies for each paper.
 
 ## Corrections
 

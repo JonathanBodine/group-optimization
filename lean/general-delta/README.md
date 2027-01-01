@@ -1,11 +1,28 @@
 # General Δ integer programming in Lean
 
+> **Replay in progress.** The paper-matched Lean build, statement comparisons
+> and axiom checks passed. The archived reports at this commit still cover
+> the [previous version](https://github.com/JonathanBodine/group-optimization/tree/b3bf2c5281747f322e1173fa5a8e8a55df6ce5d1/lean/general-delta).
+> Until the reports are updated, check the new index with
+> `python3 -B audit.py --require-paper` from `lean/general-delta`.
+> `--check-record` will detect the different source hashes.
+
 **Lean proves the general theorem for every fixed positive Δ.**
 [The proof](GeneralDeltaIP/Solution/Results.lean#L22) has type
 [`GeneralDelta`](GeneralDeltaChallenges/Main.lean). The independent
 [challenge](challenge-general-delta.lean) expands the determinant promise,
 outcomes and resource bounds. Its equality to the public claim holds by
 definition. The proof requires no conjectural inputs.
+
+The [numbered result index](PAPER.md) follows *Strongly Polynomial Integer
+Linear Programming with Bounded Subdeterminants* (1 January 2027). Each
+entry links the paper statement to its Lean proposition and proof, with
+supporting results and scope notes. **Theorem 1.3** is the original
+standalone challenge. The proof does not rely on either of the two
+disputed inferences in [Theorem 5.8](PAPER.md#the-default-condition-in-theorem-58)
+and [Lemma 6.8(3)](PAPER.md#potentials-inside-a-piece-in-lemma-683).
+Both have explicit Lean proofs of the qualified claim and counterexamples
+to the unrestricted reading.
 
 For each fixed positive integer Δ, one deterministic program must maximize
 an integral linear objective on the integral points of `Ax ≤ b`. The integral
@@ -343,11 +360,9 @@ This Lake project follows [trimodular](../trimodular/README.md) and imports it
 as a sibling package. The shared namespace is
 `GroupOptimization.GeneralDeltaIP`. Public statements live in
 [`GeneralDeltaChallenges`](GeneralDeltaChallenges/). Those files can import
-other statements, Mathlib, and data from the earlier projects. The audit
-lists seven earlier modules for wall subdivisions, linkage contacts,
-joint coordinates, descendant sets, ring families, labelled tree paths
-and the uniform
-program interface (`Env` and `SP`). It rejects imports from the local
+other statements, Mathlib, and data from the earlier projects. The [audit](audit.py) names the permitted earlier modules for wall
+and linkage data, TU sums and their tree structure, labelled paths,
+and the machine and list interfaces. It rejects imports from the local
 proof tree. The standalone challenge has its own exact import check.
 Implementations live in
 [`GeneralDeltaIP`](GeneralDeltaIP/). Each entry in [results.tsv](results.tsv)
@@ -371,6 +386,9 @@ The generated [umbrella](GeneralDeltaIP/All.lean) imports all local modules,
 including alternate routes. [challenge-results.lean](challenge-results.lean)
 prints the registered propositions, theorem types and axiom dependencies.
 The audit compares the compiled proof types against the named propositions.
+For the paper mapping, run `python3 -B audit.py --require-paper --check-record`.
+An optional `--paper-pdf /path/to/delta-modular-IP.pdf` also checks the
+edition, page numbers, headings and PDF destinations with pypdf.
 
 ## Building
 

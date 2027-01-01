@@ -30,9 +30,15 @@ TRUSTED = {"propext", "Classical.choice", "Quot.sound"}
 # The standalone challenge has a separate, exact import check below.
 PAPER_DATA = {"GroupOptimization.Statements.BrambleWall",  # wall subdivisions
               "GroupOptimization.Statements.LinkageWall",  # linkages and common contacts
+              "GroupOptimization.Statements.RootedWall",  # ring vertices and SCCs after deletion
+              "GroupOptimization.Statements.SignedSums",  # TU factors and separation types
+              "GroupOptimization.Statements.TriangleSums",  # virtual triangle interface
+              "GroupOptimization.Statements.StarRefinement",  # signed star bags and links
+              "GroupOptimization.Statements.LaminarTrees",  # signed sum tree output
               "GroupOptimization.GroupConstrainedIP.Lemmas.Traces.Data",  # Joint
               "GroupOptimization.Assembly.Branch",  # Rooted.down
               "GroupOptimization.Minimization.Programs",  # Env and SP
+              "GroupOptimization.Minimization.Lists",  # Value.list encoding
               "GroupOptimization.Statements.TreePaths",  # labelled paths and endpoints
               "GroupOptimization.CongruencySubmodular.Data.Families"}  # RingFamily
 KINDS = {"theorem": "theorem", "lemma": "theorem", "def": "definition",
@@ -241,6 +247,7 @@ def report(rows, checks, refresh):
                    if rows[0]["Status"] == "OPEN" else
                    "**The registry includes a proof of the general theorem.** ")
     lines = ["# General Δ statement index", "",
+             "For the manuscript, start with the [numbered result index](PAPER.md).", "",
              status_text +
              "The [expanded challenge](challenge-general-delta.lean) is definitionally equal "
              "to `GeneralDelta`.", "",
@@ -258,7 +265,11 @@ def report(rows, checks, refresh):
         for r in rows:
             if r["Status"] != status:
                 continue
-            url = f"{REMOTE}/blob/{PIN}/facts/{r['Source']}.md"
+            if r["Statement"].startswith("Paper.S"):
+                section = r["Statement"].split(".")[1][1:]
+                url = f"PAPER.md#section-{section}"
+            else:
+                url = f"{REMOTE}/blob/{PIN}/facts/{r['Source']}.md"
             goal = link(r['Statement'], "GeneralDeltaChallenges", "definition")
             result = link(r['Proof'], "GeneralDeltaIP", "theorem")
             lines.append(f"| [{r['Result']}]({url}) | {goal} | {result} | {r['Scope']} |")
@@ -386,6 +397,9 @@ def verify(args, files, checks, rows, names):
 
 def main():
     parser = argparse.ArgumentParser(description=__doc__)
+    parser.add_argument("--paper-pdf", type=Path, help="check the inventory against the source PDF")
+    parser.add_argument("--require-paper", action="store_true",
+                        help="require all numbered matches and checked qualifications at 5.8 and 6.8(3)")
     parser.add_argument("--refresh", action="store_true", help="regenerate the public index and imports")
     parser.add_argument("--check-sources", action="store_true", help="read the pinned records from Git")
     parser.add_argument("--verify", action="store_true", help="check the compiled Lean development")
@@ -403,12 +417,17 @@ def main():
         require(not args.development and not args.record, "Check a saved replay separately")
     if hasattr(sys.stdout, "reconfigure"):
         sys.stdout.reconfigure(encoding="utf-8")
+    import paper
+    if args.paper_pdf:
+        paper.check_pdf(args.paper_pdf)
+    require(not (args.require_paper and args.development), "Full coverage needs strict checks")
     AUDIT.mkdir(parents=True, exist_ok=True)
     files = modules()
     sources(files)
     rows = registry()
     checked = {**files, STANDALONE: digest(HERE / STANDALONE)}
     checks = reviews(checked, args.development)
+    paper.check(rows, checks, args.refresh, args.development, args.require_paper)
     refs = {r["Source"] for r in rows} | {r["Label"] for r in checks.values()}
     names = generated(files, rows, refs, args.refresh)
     if args.check_sources:

@@ -20,7 +20,9 @@ OUTPUTS = ["Endpoints.json", "Signatures.jsonl", "Local.jsonl", "Imports.json", 
 def inputs():
     paths = {ALL, STANDALONE, "challenge-results.lean", "lakefile.toml", "lake-manifest.json",
              "lean-toolchain", "audit.py", "evidence.py", "bootstrap.py", "tools/Inspect.lean",
-             "tools/Replay.lean", "sources.json", "results.tsv", "STATEMENTS.md"}
+             "tools/Replay.lean", "sources.json", "results.tsv", "STATEMENTS.md",
+             "PAPER.md", "paper.py"}
+    paths.update(p.relative_to(HERE).as_posix() for p in (HERE / "paper").glob("*.tsv"))
     paths.update(p.relative_to(HERE).as_posix() for p in (HERE / "reviews").glob("*.tsv"))
     return {**modules(), **{p: digest(HERE / p) for p in paths}}
 
@@ -87,7 +89,9 @@ def check_log(log, names, rows):
 
 
 def summary(files, rows, checks, names):
+    import paper
     return dict(research_snapshot=PIN, lean=read(HERE / "lean-toolchain").strip(),
+                numbered_results=paper.summary(),
                 module_count=len(files), standalone=STANDALONE,
                 named_declarations=len(checks), endpoints=len(names),
                 results=dict(Counter(r["Status"] for r in rows)),

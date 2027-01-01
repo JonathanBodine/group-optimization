@@ -2,8 +2,9 @@
 
 The main theorem is [`generalDelta`](GeneralDeltaIP/Solution/Results.lean#L22).
 Its [statement](GeneralDeltaChallenges/Main.lean) depends only on Paper II.
-The following diagram shows mathematical dependencies. See
-[the index](STATEMENTS.md) for the individual results.
+The following diagram shows mathematical dependencies. See the
+[paper index](PAPER.md) for numbered results and [the full registry](STATEMENTS.md)
+for individual proof steps.
 
 ```mermaid
 flowchart TD

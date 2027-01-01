@@ -1,11 +1,35 @@
 # Reading the verification evidence
 
-**The main challenge is proved.** The checker compares each theorem
-with its exact public proposition. The [solution](../GeneralDeltaIP/Solution/Results.lean)
-discharges the hypotheses needed for the main theorem. Of the 4,001
-registered results, 3,748 are direct statements and 253 are implications.
-Every entry has a proof. The distinction describes what the theorem
-says, including alternative routes with explicit hypotheses.
+> **Replay in progress.** The paper-matched Lean build, statement comparisons
+> and axiom checks passed. The archived reports at this commit still cover
+> the [previous version](https://github.com/JonathanBodine/group-optimization/tree/b3bf2c5281747f322e1173fa5a8e8a55df6ce5d1/lean/general-delta).
+> Until the reports are updated, check the new index with
+> `python3 -B audit.py --require-paper` from `lean/general-delta`.
+> `--check-record` will detect the different source hashes.
+
+**Theorem 1.3 is proved.** Its [standalone challenge](../challenge-general-delta.lean)
+and [proof](../GeneralDeltaIP/Solution/Results.lean) are both in the replay.
+The [manuscript index](../PAPER.md) covers 72 numbered results. Of these,
+70 have direct or stronger proofs. Theorem 5.8 and Lemma 6.8(3) each have
+a qualified proof and a verified counterexample to the unrestricted reading.
+The assumptions in those two statements do not enter the main proof.
+
+The larger [registry](../STATEMENTS.md) includes intermediate results.
+It contains 4,089 checked statement and proof pairs, of which 3,836 are
+direct statements and 253 are implications. The checker compares every
+proof with its exact public proposition.
+
+## Checking the manuscript index
+
+From this project's directory, run `python3 -B audit.py --require-paper`
+to check the mapping against the pinned headings, registered theorem
+pairs and independent reviews. The optional command below also checks
+the PDF hash, all printed headings and the corresponding page destinations.
+It requires pypdf and the 1 January 2027 manuscript.
+
+```sh
+python3 -B audit.py --require-paper --paper-pdf /path/to/delta-modular-IP.pdf
+```
 
 ## Quick audit
 

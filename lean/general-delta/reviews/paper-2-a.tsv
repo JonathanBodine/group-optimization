@@ -1,0 +1,771 @@
+File	SHA	Name	Label	Verdict	Scope
+GeneralDeltaChallenges/Paper2Bareiss.lean	4EDA9F4C57ED1946	GroupOptimization.GeneralDeltaIP.Paper.S2.FractionFreeLinearAlgebra	a590f58fcafc01a3	MATCH	2.4 combines metered rank and adjugate, real bordering and fixed-row primitive completion.
+GeneralDeltaChallenges/Paper2BareissBorder.lean	4B8DE02C5C5373F3	GroupOptimization.GeneralDeltaIP.Paper.S2.Bareiss.border	a590f58fcafc01a3	HELPER	Appends the final real row.
+GeneralDeltaChallenges/Paper2BareissBorder.lean	4B8DE02C5C5373F3	GroupOptimization.GeneralDeltaIP.Paper.S2.Bareiss.cofactors	a590f58fcafc01a3	HELPER	Uses signed deleted-column determinants.
+GeneralDeltaChallenges/Paper2BareissBorder.lean	4B8DE02C5C5373F3	GroupOptimization.GeneralDeltaIP.Paper.S2.Bareiss.Bordering	a590f58fcafc01a3	HELPER	Includes empty minor, Laplace expansion, nullity, full-rank kernel span and TU ternarity.
+GeneralDeltaChallenges/Paper2BareissCost.lean	ABDAA999E296096B	GroupOptimization.GeneralDeltaIP.Paper.S2.Bareiss.Grid	a590f58fcafc01a3	HELPER	Rectangular integer arrays with finite indices.
+GeneralDeltaChallenges/Paper2BareissCost.lean	ABDAA999E296096B	GroupOptimization.GeneralDeltaIP.Paper.S2.Bareiss.Run	a590f58fcafc01a3	HELPER	Tracks value, operations, control, magnitude and legality.
+GeneralDeltaChallenges/Paper2BareissCost.lean	ABDAA999E296096B	GroupOptimization.GeneralDeltaIP.Paper.S2.Bareiss.Run.control	a590f58fcafc01a3	HELPER	Charges control alone.
+GeneralDeltaChallenges/Paper2BareissCost.lean	ABDAA999E296096B	GroupOptimization.GeneralDeltaIP.Paper.S2.Bareiss.Run.seq	a590f58fcafc01a3	HELPER	Adds time and takes peak magnitude across successive runs.
+GeneralDeltaChallenges/Paper2BareissCost.lean	ABDAA999E296096B	GroupOptimization.GeneralDeltaIP.Paper.S2.Bareiss.Run.load	a590f58fcafc01a3	HELPER	Charges loading an integer and records its magnitude.
+GeneralDeltaChallenges/Paper2BareissCost.lean	ABDAA999E296096B	GroupOptimization.GeneralDeltaIP.Paper.S2.Bareiss.Run.binary	a590f58fcafc01a3	HELPER	Counts a binary operation with both inputs and output.
+GeneralDeltaChallenges/Paper2BareissCost.lean	ABDAA999E296096B	GroupOptimization.GeneralDeltaIP.Paper.S2.Bareiss.Run.sub	a590f58fcafc01a3	HELPER	Meters integer subtraction.
+GeneralDeltaChallenges/Paper2BareissCost.lean	ABDAA999E296096B	GroupOptimization.GeneralDeltaIP.Paper.S2.Bareiss.Run.mul	a590f58fcafc01a3	HELPER	Meters integer multiplication.
+GeneralDeltaChallenges/Paper2BareissCost.lean	ABDAA999E296096B	GroupOptimization.GeneralDeltaIP.Paper.S2.Bareiss.Run.exactQuo	a590f58fcafc01a3	HELPER	Requires exact divisibility and nonzero divisor.
+GeneralDeltaChallenges/Paper2BareissCost.lean	ABDAA999E296096B	GroupOptimization.GeneralDeltaIP.Paper.S2.Bareiss.Run.divMod	a590f58fcafc01a3	HELPER	Returns quotient and remainder for positive divisor.
+GeneralDeltaChallenges/Paper2BareissCost.lean	ABDAA999E296096B	GroupOptimization.GeneralDeltaIP.Paper.S2.Bareiss.Run.lt	a590f58fcafc01a3	HELPER	Meters strict integer comparison.
+GeneralDeltaChallenges/Paper2BareissCost.lean	ABDAA999E296096B	GroupOptimization.GeneralDeltaIP.Paper.S2.Bareiss.Run.ne	a590f58fcafc01a3	HELPER	Charges two comparisons for inequality.
+GeneralDeltaChallenges/Paper2BareissCost.lean	ABDAA999E296096B	GroupOptimization.GeneralDeltaIP.Paper.S2.Bareiss.Run.tab	a590f58fcafc01a3	HELPER	Aggregates entry runs with loop overhead.
+GeneralDeltaChallenges/Paper2BareissCost.lean	ABDAA999E296096B	GroupOptimization.GeneralDeltaIP.Paper.S2.Bareiss.Run.dense	a590f58fcafc01a3	HELPER	Tabulates a dense rectangular result.
+GeneralDeltaChallenges/Paper2BareissCost.lean	ABDAA999E296096B	GroupOptimization.GeneralDeltaIP.Paper.S2.Bareiss.Run.bitCost	a590f58fcafc01a3	HELPER	Scales control words by index width.
+GeneralDeltaChallenges/Paper2BareissCost.lean	ABDAA999E296096B	GroupOptimization.GeneralDeltaIP.Paper.S2.Bareiss.Run.storage	a590f58fcafc01a3	HELPER	Counts signed bits at peak magnitude.
+GeneralDeltaChallenges/Paper2BareissCost.lean	ABDAA999E296096B	GroupOptimization.GeneralDeltaIP.Paper.S2.Bareiss.zeroOf	a590f58fcafc01a3	HELPER	Synthesizes zero by subtraction.
+GeneralDeltaChallenges/Paper2BareissCost.lean	ABDAA999E296096B	GroupOptimization.GeneralDeltaIP.Paper.S2.Bareiss.unitOf	a590f58fcafc01a3	HELPER	Synthesizes one by exact self-division.
+GeneralDeltaChallenges/Paper2BareissCost.lean	ABDAA999E296096B	GroupOptimization.GeneralDeltaIP.Paper.S2.Bareiss.identity	a590f58fcafc01a3	HELPER	Builds the identity from supplied constants.
+GeneralDeltaChallenges/Paper2BareissCost.lean	ABDAA999E296096B	GroupOptimization.GeneralDeltaIP.Paper.S2.Bareiss.length	a590f58fcafc01a3	HELPER	Counts dimension and signed entry bits.
+GeneralDeltaChallenges/Paper2BareissCost.lean	ABDAA999E296096B	GroupOptimization.GeneralDeltaIP.Paper.S2.Bareiss.height	a590f58fcafc01a3	HELPER	Takes the largest absolute entry.
+GeneralDeltaChallenges/Paper2BareissCost.lean	ABDAA999E296096B	GroupOptimization.GeneralDeltaIP.Paper.S2.Bareiss.scan	a590f58fcafc01a3	HELPER	Scans candidate positions excluding used rows.
+GeneralDeltaChallenges/Paper2BareissCost.lean	ABDAA999E296096B	GroupOptimization.GeneralDeltaIP.Paper.S2.Bareiss.search	a590f58fcafc01a3	HELPER	Searches the full Cartesian grid.
+GeneralDeltaChallenges/Paper2BareissHNF.lean	C8748BF616497738	GroupOptimization.GeneralDeltaIP.Paper.S2.Bareiss.Completion.State	a590f58fcafc01a3	HELPER	Pairs transformed input with accumulated multiplier.
+GeneralDeltaChallenges/Paper2BareissHNF.lean	C8748BF616497738	GroupOptimization.GeneralDeltaIP.Paper.S2.Bareiss.Completion.Op	a590f58fcafc01a3	HELPER	Specifies one metered row-coordinate operation.
+GeneralDeltaChallenges/Paper2BareissHNF.lean	C8748BF616497738	GroupOptimization.GeneralDeltaIP.Paper.S2.Bareiss.Completion.change	a590f58fcafc01a3	HELPER	Applies the same column action to both arrays.
+GeneralDeltaChallenges/Paper2BareissHNF.lean	C8748BF616497738	GroupOptimization.GeneralDeltaIP.Paper.S2.Bareiss.Completion.negate	a590f58fcafc01a3	HELPER	Negates one column.
+GeneralDeltaChallenges/Paper2BareissHNF.lean	C8748BF616497738	GroupOptimization.GeneralDeltaIP.Paper.S2.Bareiss.Completion.exchange	a590f58fcafc01a3	HELPER	Swaps columns with a quotient subtraction.
+GeneralDeltaChallenges/Paper2BareissHNF.lean	C8748BF616497738	GroupOptimization.GeneralDeltaIP.Paper.S2.Bareiss.Completion.shear	a590f58fcafc01a3	HELPER	Clears other columns using pivot multiples.
+GeneralDeltaChallenges/Paper2BareissHNF.lean	C8748BF616497738	GroupOptimization.GeneralDeltaIP.Paper.S2.Bareiss.Completion.normalize	a590f58fcafc01a3	HELPER	Changes a negative entry's column sign.
+GeneralDeltaChallenges/Paper2BareissHNF.lean	C8748BF616497738	GroupOptimization.GeneralDeltaIP.Paper.S2.Bareiss.Completion.euclid	a590f58fcafc01a3	HELPER	Iterates quotient exchanges until the divisor vanishes.
+GeneralDeltaChallenges/Paper2BareissHNF.lean	C8748BF616497738	GroupOptimization.GeneralDeltaIP.Paper.S2.Bareiss.Completion.merge	a590f58fcafc01a3	HELPER	Normalizes the second entry before Euclidean reduction.
+GeneralDeltaChallenges/Paper2BareissHNF.lean	C8748BF616497738	GroupOptimization.GeneralDeltaIP.Paper.S2.Bareiss.Completion.pass	a590f58fcafc01a3	HELPER	Merges only columns left of the pivot.
+GeneralDeltaChallenges/Paper2BareissHNF.lean	C8748BF616497738	GroupOptimization.GeneralDeltaIP.Paper.S2.Bareiss.Completion.sweep	a590f58fcafc01a3	HELPER	Executes passes over a column list.
+GeneralDeltaChallenges/Paper2BareissHNF.lean	C8748BF616497738	GroupOptimization.GeneralDeltaIP.Paper.S2.Bareiss.Completion.place	a590f58fcafc01a3	HELPER	Offsets the pivot into the trailing identity.
+GeneralDeltaChallenges/Paper2BareissHNF.lean	C8748BF616497738	GroupOptimization.GeneralDeltaIP.Paper.S2.Bareiss.Completion.stage	a590f58fcafc01a3	HELPER	Normalizes, sweeps and clears one row.
+GeneralDeltaChallenges/Paper2BareissHNF.lean	C8748BF616497738	GroupOptimization.GeneralDeltaIP.Paper.S2.Bareiss.Completion.stages	a590f58fcafc01a3	HELPER	Processes rows in reverse order.
+GeneralDeltaChallenges/Paper2BareissHNF.lean	C8748BF616497738	GroupOptimization.GeneralDeltaIP.Paper.S2.Bareiss.Completion.algorithm	a590f58fcafc01a3	HELPER	Initializes constants and returns the accumulated multiplier.
+GeneralDeltaChallenges/Paper2BareissHNF.lean	C8748BF616497738	GroupOptimization.GeneralDeltaIP.Paper.S2.Bareiss.Completion.target	a590f58fcafc01a3	HELPER	Places the identity in the last r columns.
+GeneralDeltaChallenges/Paper2BareissHNF.lean	C8748BF616497738	GroupOptimization.GeneralDeltaIP.Paper.S2.Bareiss.Completion.EuclideanHNF	a590f58fcafc01a3	HELPER	For fixed row bound requires legal polynomial work and storage and a unimodular multiplier reaching the target.
+GeneralDeltaChallenges/Paper2BareissRank.lean	5038D508D7B99DB4	GroupOptimization.GeneralDeltaIP.Paper.S2.Bareiss.Tableau	a590f58fcafc01a3	HELPER	Stores transformed blocks, denominator, used rows, permutation and sign.
+GeneralDeltaChallenges/Paper2BareissRank.lean	5038D508D7B99DB4	GroupOptimization.GeneralDeltaIP.Paper.S2.Bareiss.slot	a590f58fcafc01a3	HELPER	Uses the column permutation to assign row slots.
+GeneralDeltaChallenges/Paper2BareissRank.lean	5038D508D7B99DB4	GroupOptimization.GeneralDeltaIP.Paper.S2.Bareiss.initial	a590f58fcafc01a3	HELPER	Starts with empty pivots and identity order.
+GeneralDeltaChallenges/Paper2BareissRank.lean	5038D508D7B99DB4	GroupOptimization.GeneralDeltaIP.Paper.S2.Bareiss.cell	a590f58fcafc01a3	HELPER	Updates nonpivot rows by exact cross-product division.
+GeneralDeltaChallenges/Paper2BareissRank.lean	5038D508D7B99DB4	GroupOptimization.GeneralDeltaIP.Paper.S2.Bareiss.pivot	a590f58fcafc01a3	HELPER	Updates both blocks and exchanges column slots with parity tracking.
+GeneralDeltaChallenges/Paper2BareissRank.lean	5038D508D7B99DB4	GroupOptimization.GeneralDeltaIP.Paper.S2.Bareiss.eliminate	a590f58fcafc01a3	HELPER	Stops on failed search or exhausted fuel.
+GeneralDeltaChallenges/Paper2BareissRank.lean	5038D508D7B99DB4	GroupOptimization.GeneralDeltaIP.Paper.S2.Bareiss.core	a590f58fcafc01a3	HELPER	Handles zero input separately before identity initialization.
+GeneralDeltaChallenges/Paper2BareissRank.lean	5038D508D7B99DB4	GroupOptimization.GeneralDeltaIP.Paper.S2.Bareiss.Indices	a590f58fcafc01a3	HELPER	Stores rank and paired row and column selections.
+GeneralDeltaChallenges/Paper2BareissRank.lean	5038D508D7B99DB4	GroupOptimization.GeneralDeltaIP.Paper.S2.Bareiss.report	a590f58fcafc01a3	HELPER	Extracts selected rows and corresponding slots.
+GeneralDeltaChallenges/Paper2BareissRank.lean	5038D508D7B99DB4	GroupOptimization.GeneralDeltaIP.Paper.S2.Bareiss.basisOf	a590f58fcafc01a3	HELPER	Combines initialization, core and index report.
+GeneralDeltaChallenges/Paper2BareissRank.lean	5038D508D7B99DB4	GroupOptimization.GeneralDeltaIP.Paper.S2.Bareiss.rankBasis	a590f58fcafc01a3	HELPER	Transposes tall matrices and swaps returned selections.
+GeneralDeltaChallenges/Paper2BareissRank.lean	5038D508D7B99DB4	GroupOptimization.GeneralDeltaIP.Paper.S2.Bareiss.correctSign	a590f58fcafc01a3	HELPER	Applies the accumulated parity sign.
+GeneralDeltaChallenges/Paper2BareissRank.lean	5038D508D7B99DB4	GroupOptimization.GeneralDeltaIP.Paper.S2.Bareiss.recover	a590f58fcafc01a3	HELPER	Corrects determinant sign and untangles adjugate rows.
+GeneralDeltaChallenges/Paper2BareissRank.lean	5038D508D7B99DB4	GroupOptimization.GeneralDeltaIP.Paper.S2.Bareiss.square	a590f58fcafc01a3	HELPER	Runs square elimination and recovery.
+GeneralDeltaChallenges/Paper2BareissRank.lean	5038D508D7B99DB4	GroupOptimization.GeneralDeltaIP.Paper.S2.Bareiss.Indices.spec	a590f58fcafc01a3	HELPER	Checks rational rank and an injectively indexed nonsingular minor.
+GeneralDeltaChallenges/Paper2BareissRank.lean	5038D508D7B99DB4	GroupOptimization.GeneralDeltaIP.Paper.S2.Bareiss.BareissCost	a590f58fcafc01a3	HELPER	Requires legality, cubic-scale work, logarithmic control factor and both storage bounds.
+GeneralDeltaChallenges/Paper2BareissRank.lean	5038D508D7B99DB4	GroupOptimization.GeneralDeltaIP.Paper.S2.Bareiss.RankAndAdjugate	a590f58fcafc01a3	HELPER	Combines positive-dimensional rectangular rank and nonsingular square guarantees.
+GeneralDeltaChallenges/Paper2Prime.lean	5DEA707E5B1F3090	GroupOptimization.GeneralDeltaIP.Paper.S2.modP	a590f58fcafc01a3	HELPER	Reduces the integral points of the rational space modulo p.
+GeneralDeltaChallenges/Paper2Prime.lean	5DEA707E5B1F3090	GroupOptimization.GeneralDeltaIP.Paper.S2.PrimeChart.residue	a590f58fcafc01a3	HELPER	Maps numerator times inverse denominator into the residue field.
+GeneralDeltaChallenges/Paper2Prime.lean	5DEA707E5B1F3090	GroupOptimization.GeneralDeltaIP.Paper.S2.PrimeChart.input	a590f58fcafc01a3	HELPER	Supplies generators, width, dimension and prime.
+GeneralDeltaChallenges/Paper2Prime.lean	5DEA707E5B1F3090	GroupOptimization.GeneralDeltaIP.Paper.S2.PrimeChart.correct	a590f58fcafc01a3	HELPER	Requires a valid identity chart with coprime denominators spanning the saturated reduction.
+GeneralDeltaChallenges/Paper2Prime.lean	5DEA707E5B1F3090	GroupOptimization.GeneralDeltaIP.Paper.S2.PrimeChart.Program	a590f58fcafc01a3	HELPER	Quantifies a single program over all primes and independent integral inputs with binary size parameter.
+GeneralDeltaChallenges/Paper2Prime.lean	5DEA707E5B1F3090	GroupOptimization.GeneralDeltaIP.Paper.S2.DualityAndCharts	a590f58fcafc01a3	MATCH	2.3 combines metric, duality and valuation properties with uniform construction of a p-integral chart.
+GeneralDeltaChallenges/Paper2ShortFlag.lean	40FB1842DD7FFCEB	GroupOptimization.GeneralDeltaIP.Paper.S2.ShortFlag.small	a590f58fcafc01a3	HELPER	Bounds each absolute integer entry.
+GeneralDeltaChallenges/Paper2ShortFlag.lean	40FB1842DD7FFCEB	GroupOptimization.GeneralDeltaIP.Paper.S2.ShortFlag.Extends	a590f58fcafc01a3	HELPER	Extends every prescribed lattice basis by the same short rows with sharper zero-space bound.
+GeneralDeltaChallenges/Paper2ShortFlag.lean	40FB1842DD7FFCEB	GroupOptimization.GeneralDeltaIP.Paper.S2.ShortFlag.Equations	a590f58fcafc01a3	HELPER	Requires short defining equations, integral surjectivity and both directions of scaled congruence.
+GeneralDeltaChallenges/Paper2ShortFlag.lean	40FB1842DD7FFCEB	GroupOptimization.GeneralDeltaIP.Paper.S2.ShortFlag.Extension	a590f58fcafc01a3	HELPER	Uses precisely the rank difference for added rows.
+GeneralDeltaChallenges/Paper2ShortFlag.lean	40FB1842DD7FFCEB	GroupOptimization.GeneralDeltaIP.Paper.S2.ShortFlag.Surjection	a590f58fcafc01a3	HELPER	Uses precisely the codimension for equations.
+GeneralDeltaChallenges/Paper2ShortFlag.lean	40FB1842DD7FFCEB	GroupOptimization.GeneralDeltaIP.Paper.S2.ShortFlag.input	a590f58fcafc01a3	HELPER	Encodes both integral bases with ambient dimension.
+GeneralDeltaChallenges/Paper2ShortFlag.lean	40FB1842DD7FFCEB	GroupOptimization.GeneralDeltaIP.Paper.S2.ShortFlag.correct	a590f58fcafc01a3	HELPER	Checks the small initial lattice basis, extension and equations together.
+GeneralDeltaChallenges/Paper2ShortFlag.lean	40FB1842DD7FFCEB	GroupOptimization.GeneralDeltaIP.Paper.S2.ShortFlag.Program	a590f58fcafc01a3	HELPER	Uses fixed cap and dimensional running time with arbitrary codimension.
+GeneralDeltaChallenges/Paper2ShortFlag.lean	40FB1842DD7FFCEB	GroupOptimization.GeneralDeltaIP.Paper.S2.ShortFlag.ShortFlagBases	a590f58fcafc01a3	MATCH	2.5 combines universal basis extension, surjective equations with congruence and strong construction at fixed cap.
+GeneralDeltaChallenges/Paper2TUFactors.lean	E52A53D6E4E6B816	GroupOptimization.GeneralDeltaIP.Paper.S2.Greedy.Move	a590f58fcafc01a3	HELPER	Transfers a triangle's minority element in either orientation.
+GeneralDeltaChallenges/Paper2TUFactors.lean	E52A53D6E4E6B816	GroupOptimization.GeneralDeltaIP.Paper.S2.Greedy.remaining	a590f58fcafc01a3	HELPER	Collects split triples remaining at a partition.
+GeneralDeltaChallenges/Paper2TUFactors.lean	E52A53D6E4E6B816	GroupOptimization.GeneralDeltaIP.Paper.S2.Greedy.Unsplitting	a590f58fcafc01a3	HELPER	Requires one-separation unsplitting, reachable termination, rank preservation and strict decrease for every move.
+GeneralDeltaChallenges/Paper2TUFactors.lean	E52A53D6E4E6B816	GroupOptimization.GeneralDeltaIP.Paper.S2.factorEntries	a590f58fcafc01a3	HELPER	Flattens each factor in shore order followed by shared labels.
+GeneralDeltaChallenges/Paper2TUFactors.lean	E52A53D6E4E6B816	GroupOptimization.GeneralDeltaIP.Paper.S2.TernaryMatrixTape	a590f58fcafc01a3	HELPER	Checks ternary integral values on every numerical tape at every prefix.
+GeneralDeltaChallenges/Paper2TUFactors.lean	E52A53D6E4E6B816	GroupOptimization.GeneralDeltaIP.Paper.S2.ComputesFactors	a590f58fcafc01a3	HELPER	Requires polynomial total time, O(rm²) numerical events, explicit entries and full-rank TU postconditions.
+GeneralDeltaChallenges/Paper2TUFactors.lean	E52A53D6E4E6B816	GroupOptimization.GeneralDeltaIP.Paper.S2.SignedFactors	a590f58fcafc01a3	HELPER	Requests uniform oracle-free two- and three-sum programs with labelled sums and exact signed kernel gluing.
+GeneralDeltaChallenges/Paper2TUFactors.lean	E52A53D6E4E6B816	GroupOptimization.GeneralDeltaIP.Paper.S2.UnsplittingAndFactors	a590f58fcafc01a3	MATCH	2.9 combines greedy unsplitting and both signed factorizations, counting numerical tape arithmetic separately from polynomial bit work.
+GeneralDeltaChallenges/Paper2TUMinor.lean	63818E356C3E2FBE	GroupOptimization.GeneralDeltaIP.Paper.S2.Minor.Violation	a590f58fcafc01a3	HELPER	Identifies a square submatrix by injective masks and determinant magnitude above one.
+GeneralDeltaChallenges/Paper2TUMinor.lean	63818E356C3E2FBE	GroupOptimization.GeneralDeltaIP.Paper.S2.Minor.verdict	a590f58fcafc01a3	HELPER	Checks the TU decision and requires a violating minor on rejection.
+GeneralDeltaChallenges/Paper2TUMinor.lean	63818E356C3E2FBE	GroupOptimization.GeneralDeltaIP.Paper.S2.Minor.input	a590f58fcafc01a3	HELPER	Encodes dimensions and ternary matrix.
+GeneralDeltaChallenges/Paper2TUMinor.lean	63818E356C3E2FBE	GroupOptimization.GeneralDeltaIP.Paper.S2.Minor.rowInput	a590f58fcafc01a3	HELPER	Supplies the extra signed row separately.
+GeneralDeltaChallenges/Paper2TUMinor.lean	63818E356C3E2FBE	GroupOptimization.GeneralDeltaIP.Paper.S2.TUWithMinor	a590f58fcafc01a3	HELPER	Requires uniform certification programs for standalone matrices and row extensions.
+GeneralDeltaChallenges/Paper2TUPivots.lean	BC4EF1EF2B5F4195	GroupOptimization.GeneralDeltaIP.Paper.S2.PivotSearch.Chart	a590f58fcafc01a3	HELPER	Couples a field tableau with its basis indices.
+GeneralDeltaChallenges/Paper2TUPivots.lean	BC4EF1EF2B5F4195	GroupOptimization.GeneralDeltaIP.Paper.S2.PivotSearch.Family	a590f58fcafc01a3	HELPER	Stores the finite family of unsplittable sets.
+GeneralDeltaChallenges/Paper2TUPivots.lean	BC4EF1EF2B5F4195	GroupOptimization.GeneralDeltaIP.Paper.S2.PivotSearch.Pivot	a590f58fcafc01a3	HELPER	Pairs pivot row and incoming column.
+GeneralDeltaChallenges/Paper2TUPivots.lean	BC4EF1EF2B5F4195	GroupOptimization.GeneralDeltaIP.Paper.S2.PivotSearch.Plan	a590f58fcafc01a3	HELPER	Orders pivot choices with a side bit.
+GeneralDeltaChallenges/Paper2TUPivots.lean	BC4EF1EF2B5F4195	GroupOptimization.GeneralDeltaIP.Paper.S2.PivotSearch.side	a590f58fcafc01a3	HELPER	Extracts one side's ordered pivot sequence.
+GeneralDeltaChallenges/Paper2TUPivots.lean	BC4EF1EF2B5F4195	GroupOptimization.GeneralDeltaIP.Paper.S2.PivotSearch.letters	a590f58fcafc01a3	HELPER	Enumerates both sides and every position.
+GeneralDeltaChallenges/Paper2TUPivots.lean	BC4EF1EF2B5F4195	GroupOptimization.GeneralDeltaIP.Paper.S2.PivotSearch.plans	a590f58fcafc01a3	HELPER	Recursively lists all plans up to the threshold.
+GeneralDeltaChallenges/Paper2TUPivots.lean	BC4EF1EF2B5F4195	GroupOptimization.GeneralDeltaIP.Paper.S2.PivotSearch.Counted	a590f58fcafc01a3	HELPER	Pairs a computed value with field work.
+GeneralDeltaChallenges/Paper2TUPivots.lean	BC4EF1EF2B5F4195	GroupOptimization.GeneralDeltaIP.Paper.S2.PivotSearch.Counted.read	a590f58fcafc01a3	HELPER	Reading an entry costs no field operation.
+GeneralDeltaChallenges/Paper2TUPivots.lean	BC4EF1EF2B5F4195	GroupOptimization.GeneralDeltaIP.Paper.S2.PivotSearch.Counted.sub	a590f58fcafc01a3	HELPER	Adds one subtraction to operand work.
+GeneralDeltaChallenges/Paper2TUPivots.lean	BC4EF1EF2B5F4195	GroupOptimization.GeneralDeltaIP.Paper.S2.PivotSearch.Counted.mul	a590f58fcafc01a3	HELPER	Adds one multiplication to operand work.
+GeneralDeltaChallenges/Paper2TUPivots.lean	BC4EF1EF2B5F4195	GroupOptimization.GeneralDeltaIP.Paper.S2.PivotSearch.Counted.div	a590f58fcafc01a3	HELPER	Adds one division to operand work.
+GeneralDeltaChallenges/Paper2TUPivots.lean	BC4EF1EF2B5F4195	GroupOptimization.GeneralDeltaIP.Paper.S2.PivotSearch.Counted.nz	a590f58fcafc01a3	HELPER	Charges one nonzero test.
+GeneralDeltaChallenges/Paper2TUPivots.lean	BC4EF1EF2B5F4195	GroupOptimization.GeneralDeltaIP.Paper.S2.PivotSearch.Counted.dense	a590f58fcafc01a3	HELPER	Sums work across all tableau entries.
+GeneralDeltaChallenges/Paper2TUPivots.lean	BC4EF1EF2B5F4195	GroupOptimization.GeneralDeltaIP.Paper.S2.PivotSearch.Query	a590f58fcafc01a3	HELPER	Stores directed adjacency and additional anchors.
+GeneralDeltaChallenges/Paper2TUPivots.lean	BC4EF1EF2B5F4195	GroupOptimization.GeneralDeltaIP.Paper.S2.PivotSearch.Query.reached	a590f58fcafc01a3	HELPER	Closes left anchors and sources under directed paths.
+GeneralDeltaChallenges/Paper2TUPivots.lean	BC4EF1EF2B5F4195	GroupOptimization.GeneralDeltaIP.Paper.S2.PivotSearch.Query.accepts	a590f58fcafc01a3	HELPER	Requires reachability to avoid right anchors and targets.
+GeneralDeltaChallenges/Paper2TUPivots.lean	BC4EF1EF2B5F4195	GroupOptimization.GeneralDeltaIP.Paper.S2.PivotSearch.network	a590f58fcafc01a3	HELPER	Combines opposite exchange directions and within-family arcs with pivot anchors.
+GeneralDeltaChallenges/Paper2TUPivots.lean	BC4EF1EF2B5F4195	GroupOptimization.GeneralDeltaIP.Paper.S2.PivotSearch.Standard	a590f58fcafc01a3	HELPER	Requires identity on designated basis columns.
+GeneralDeltaChallenges/Paper2TUPivots.lean	BC4EF1EF2B5F4195	GroupOptimization.GeneralDeltaIP.Paper.S2.PivotSearch.update	a590f58fcafc01a3	HELPER	Performs normalized row elimination and replaces one basis position.
+GeneralDeltaChallenges/Paper2TUPivots.lean	BC4EF1EF2B5F4195	GroupOptimization.GeneralDeltaIP.Paper.S2.PivotSearch.run	a590f58fcafc01a3	HELPER	Stops with failure on a zero pivot.
+GeneralDeltaChallenges/Paper2TUPivots.lean	BC4EF1EF2B5F4195	GroupOptimization.GeneralDeltaIP.Paper.S2.PivotSearch.support	a590f58fcafc01a3	HELPER	Reads all nonzero positions with counted tests.
+GeneralDeltaChallenges/Paper2TUPivots.lean	BC4EF1EF2B5F4195	GroupOptimization.GeneralDeltaIP.Paper.S2.PivotSearch.trial	a590f58fcafc01a3	HELPER	Creates a query only after both pivot runs succeed.
+GeneralDeltaChallenges/Paper2TUPivots.lean	BC4EF1EF2B5F4195	GroupOptimization.GeneralDeltaIP.Paper.S2.PivotSearch.reduce	a590f58fcafc01a3	HELPER	Collects successful queries while charging all trials.
+GeneralDeltaChallenges/Paper2TUPivots.lean	BC4EF1EF2B5F4195	GroupOptimization.GeneralDeltaIP.Paper.S2.PivotSearch.shoreRank	a590f58fcafc01a3	HELPER	Takes rank of columns in the selected shore.
+GeneralDeltaChallenges/Paper2TUPivots.lean	BC4EF1EF2B5F4195	GroupOptimization.GeneralDeltaIP.Paper.S2.PivotSearch.Feasible	a590f58fcafc01a3	HELPER	Combines anchor inclusion, unsplit sets and connectivity threshold.
+GeneralDeltaChallenges/Paper2TUPivots.lean	BC4EF1EF2B5F4195	GroupOptimization.GeneralDeltaIP.Paper.S2.PivotSearch.TULift	a590f58fcafc01a3	HELPER	Requires an integral TU tableau reducing into the field.
+GeneralDeltaChallenges/Paper2TUPivots.lean	BC4EF1EF2B5F4195	GroupOptimization.GeneralDeltaIP.Paper.S2.PivotSearch.PivotClosure	a590f58fcafc01a3	HELPER	Bounds query count and field work, covers proper and unrestricted cuts and preserves TU lifts.
+GeneralDeltaChallenges/Paper2TUPivots.lean	BC4EF1EF2B5F4195	GroupOptimization.GeneralDeltaIP.Paper.S2.PivotClosureAndTU	a590f58fcafc01a3	MATCH	2.10 combines anchored pivot reachability with constructive TU certification including one-row extensions.
+GeneralDeltaChallenges/Paper2TURecognition.lean	D993DB4E71E913D0	GroupOptimization.GeneralDeltaIP.Paper.S2.UniqueTUSigning	a590f58fcafc01a3	HELPER	Requires two TU matrices agreeing modulo two to differ only by row and column units.
+GeneralDeltaChallenges/Paper2TURecognition.lean	D993DB4E71E913D0	GroupOptimization.GeneralDeltaIP.Paper.S2.PathAnswer	a590f58fcafc01a3	HELPER	Allows rejection only for nonrealizability and otherwise returns exact oriented endpoints.
+GeneralDeltaChallenges/Paper2TURecognition.lean	D993DB4E71E913D0	GroupOptimization.GeneralDeltaIP.Paper.S2.SignedTreePaths	a590f58fcafc01a3	HELPER	Requires a uniform polynomial-time bit machine for all ternary matrix dimensions.
+GeneralDeltaChallenges/Paper2TURecognition.lean	D993DB4E71E913D0	GroupOptimization.GeneralDeltaIP.Paper.S2.CamionAndNetwork	a590f58fcafc01a3	MATCH	2.8 combines construction and uniqueness of TU signings with signed tree-path recognition and explicit realization.
+GeneralDeltaChallenges/Paper2TUStars.lean	9C35E1307A0340F3	GroupOptimization.GeneralDeltaIP.Paper.S2.SeparatedCenters	a590f58fcafc01a3	HELPER	Requires distinct nonadjacent centers for all pairs of incident cographic stars.
+GeneralDeltaChallenges/Paper2TUStars.lean	9C35E1307A0340F3	GroupOptimization.GeneralDeltaIP.Paper.S2.refineInput	a590f58fcafc01a3	HELPER	Initializes the tape with the encoded tree and its length.
+GeneralDeltaChallenges/Paper2TUStars.lean	9C35E1307A0340F3	GroupOptimization.GeneralDeltaIP.Paper.S2.RefineStars	a590f58fcafc01a3	HELPER	Requires oracle-free polynomial refinement preserving decomposition, checkpoint conditions and center separation.
+GeneralDeltaChallenges/Paper2TUStars.lean	9C35E1307A0340F3	GroupOptimization.GeneralDeltaIP.Paper.S2.NoncrossingAndStars	a590f58fcafc01a3	MATCH	2.11 combines noncrossing three-edge cuts and the traced star refinement with separated centers.
+GeneralDeltaChallenges/Paper2TUTrees.lean	A481FD07BFF3F001	GroupOptimization.GeneralDeltaIP.Paper.S2.Assembly.Index	a590f58fcafc01a3	HELPER	Indexes all output bags.
+GeneralDeltaChallenges/Paper2TUTrees.lean	A481FD07BFF3F001	GroupOptimization.GeneralDeltaIP.Paper.S2.Assembly.bag	a590f58fcafc01a3	HELPER	Retrieves a bag by list position.
+GeneralDeltaChallenges/Paper2TUTrees.lean	A481FD07BFF3F001	GroupOptimization.GeneralDeltaIP.Paper.S2.Assembly.data	a590f58fcafc01a3	HELPER	Constructs the displayed block using its auxiliary data.
+GeneralDeltaChallenges/Paper2TUTrees.lean	A481FD07BFF3F001	GroupOptimization.GeneralDeltaIP.Paper.S2.Assembly.keys	a590f58fcafc01a3	HELPER	Pulls shared labels back to bag coordinates.
+GeneralDeltaChallenges/Paper2TUTrees.lean	A481FD07BFF3F001	GroupOptimization.GeneralDeltaIP.Paper.S2.Assembly.reading	a590f58fcafc01a3	HELPER	Applies local signs to shared assignments.
+GeneralDeltaChallenges/Paper2TUTrees.lean	A481FD07BFF3F001	GroupOptimization.GeneralDeltaIP.Paper.S2.Assembly.Opposition	a590f58fcafc01a3	HELPER	Requires one relative sign across every key of each link.
+GeneralDeltaChallenges/Paper2TUTrees.lean	A481FD07BFF3F001	GroupOptimization.GeneralDeltaIP.Paper.S2.Assembly.triples	a590f58fcafc01a3	HELPER	Collects incident links with three keys.
+GeneralDeltaChallenges/Paper2TUTrees.lean	A481FD07BFF3F001	GroupOptimization.GeneralDeltaIP.Paper.S2.Assembly.offset	a590f58fcafc01a3	HELPER	Adds one constant per incident triangle.
+GeneralDeltaChallenges/Paper2TUTrees.lean	A481FD07BFF3F001	GroupOptimization.GeneralDeltaIP.Paper.S2.Assembly.Exact	a590f58fcafc01a3	HELPER	Equates the original integer kernel with projection of the shifted local equations.
+GeneralDeltaChallenges/Paper2TUTrees.lean	A481FD07BFF3F001	GroupOptimization.GeneralDeltaIP.Paper.S2.Assembly.Presents	a590f58fcafc01a3	HELPER	Checks size limits, represented decomposition, bag types, separated centers and signed exactness.
+GeneralDeltaChallenges/Paper2TUTrees.lean	A481FD07BFF3F001	GroupOptimization.GeneralDeltaIP.Paper.S2.Assembly.labels	a590f58fcafc01a3	HELPER	Unions labels of the selected bags.
+GeneralDeltaChallenges/Paper2TUTrees.lean	A481FD07BFF3F001	GroupOptimization.GeneralDeltaIP.Paper.S2.Assembly.Rows	a590f58fcafc01a3	HELPER	Indexes stacked rows by selected bag and local row.
+GeneralDeltaChallenges/Paper2TUTrees.lean	A481FD07BFF3F001	GroupOptimization.GeneralDeltaIP.Paper.S2.Assembly.entry	a590f58fcafc01a3	HELPER	Sums signed local coefficients for one global label.
+GeneralDeltaChallenges/Paper2TUTrees.lean	A481FD07BFF3F001	GroupOptimization.GeneralDeltaIP.Paper.S2.Assembly.stack	a590f58fcafc01a3	HELPER	Forms the explicit matrix on shared labels.
+GeneralDeltaChallenges/Paper2TUTrees.lean	A481FD07BFF3F001	GroupOptimization.GeneralDeltaIP.Paper.S2.Assembly.column	a590f58fcafc01a3	HELPER	Maps local columns into the selected label union.
+GeneralDeltaChallenges/Paper2TUTrees.lean	A481FD07BFF3F001	GroupOptimization.GeneralDeltaIP.Paper.S2.Assembly.Coupled	a590f58fcafc01a3	HELPER	Identifies the stacked kernel with all signed local equations over the chosen ring.
+GeneralDeltaChallenges/Paper2TUTrees.lean	A481FD07BFF3F001	GroupOptimization.GeneralDeltaIP.Paper.S2.Assembly.AllKernels	a590f58fcafc01a3	HELPER	Requires TU and both integer and real kernels for every bag selection.
+GeneralDeltaChallenges/Paper2TUTrees.lean	A481FD07BFF3F001	GroupOptimization.GeneralDeltaIP.Paper.S2.SignedLaminarTrees	a590f58fcafc01a3	MATCH	2.12 constructs a polynomial-time signed decomposition within 10n bags and 61n occurrences with coupled TU kernels even for arbitrary bag subsets.
+GeneralDeltaIP/Paper2/BareissBasis.lean	FC5F62061988BE6E	GroupOptimization.GeneralDeltaIP.Paper.S2.Bareiss.basis	a590f58fcafc01a3	HELPER	Completes selected columns by identity columns.
+GeneralDeltaIP/Paper2/BareissBasis.lean	FC5F62061988BE6E	GroupOptimization.GeneralDeltaIP.Paper.S2.Bareiss.parity	a590f58fcafc01a3	HELPER	Converts the sign bit to a unit.
+GeneralDeltaIP/Paper2/BareissBasis.lean	FC5F62061988BE6E	GroupOptimization.GeneralDeltaIP.Paper.S2.Bareiss.Invariant	a590f58fcafc01a3	HELPER	Tracks determinant, adjugate, transformed matrix and permutation sign.
+GeneralDeltaIP/Paper2/BareissBasis.lean	FC5F62061988BE6E	GroupOptimization.GeneralDeltaIP.Paper.S2.Bareiss.inv_initial	a590f58fcafc01a3	HELPER	Initial tableau satisfies the completion invariant.
+GeneralDeltaIP/Paper2/BareissBasis.lean	FC5F62061988BE6E	GroupOptimization.GeneralDeltaIP.Paper.S2.Bareiss.slot_inj	a590f58fcafc01a3	HELPER	Different rows occupy distinct slots.
+GeneralDeltaIP/Paper2/BareissBasis.lean	FC5F62061988BE6E	GroupOptimization.GeneralDeltaIP.Paper.S2.Bareiss.Invariant.left	a590f58fcafc01a3	HELPER	The accumulated matrix inverts the basis up to determinant.
+GeneralDeltaIP/Paper2/BareissBasis.lean	FC5F62061988BE6E	GroupOptimization.GeneralDeltaIP.Paper.S2.Bareiss.Invariant.used	a590f58fcafc01a3	HELPER	Used slots give scaled identity columns.
+GeneralDeltaIP/Paper2/BareissBasis.lean	FC5F62061988BE6E	GroupOptimization.GeneralDeltaIP.Paper.S2.Bareiss.Invariant.unused	a590f58fcafc01a3	HELPER	Unused identity columns prescribe accumulator entries.
+GeneralDeltaIP/Paper2/BareissBasis.lean	FC5F62061988BE6E	GroupOptimization.GeneralDeltaIP.Paper.S2.Bareiss.Invariant.fresh	a590f58fcafc01a3	HELPER	A fresh pivot avoids every used slot.
+GeneralDeltaIP/Paper2/BareissBasis.lean	FC5F62061988BE6E	GroupOptimization.GeneralDeltaIP.Paper.S2.Bareiss.Invariant.exchange	a590f58fcafc01a3	HELPER	Pivoting changes one completed basis column.
+GeneralDeltaIP/Paper2/BareissBasis.lean	FC5F62061988BE6E	GroupOptimization.GeneralDeltaIP.Paper.S2.Bareiss.Invariant.det_next	a590f58fcafc01a3	HELPER	The chosen entry is the next determinant.
+GeneralDeltaIP/Paper2/BareissBasis.lean	FC5F62061988BE6E	GroupOptimization.GeneralDeltaIP.Paper.S2.Bareiss.raw	a590f58fcafc01a3	HELPER	Forms the undivided update with scaled pivot row.
+GeneralDeltaIP/Paper2/BareissBasis.lean	FC5F62061988BE6E	GroupOptimization.GeneralDeltaIP.Paper.S2.Bareiss.raw_mul	a590f58fcafc01a3	HELPER	Raw updating commutes with right multiplication.
+GeneralDeltaIP/Paper2/BareissBasis.lean	FC5F62061988BE6E	GroupOptimization.GeneralDeltaIP.Paper.S2.Bareiss.Invariant.raw_identity	a590f58fcafc01a3	HELPER	Raw accumulator times new basis gives the determinant product times identity.
+GeneralDeltaIP/Paper2/BareissBasis.lean	FC5F62061988BE6E	GroupOptimization.GeneralDeltaIP.Paper.S2.Bareiss.Invariant.raw_adj	a590f58fcafc01a3	HELPER	Raw accumulator equals the scaled next adjugate.
+GeneralDeltaIP/Paper2/BareissBasis.lean	FC5F62061988BE6E	GroupOptimization.GeneralDeltaIP.Paper.S2.Bareiss.Invariant.raw_block	a590f58fcafc01a3	HELPER	Raw data equal the scaled next transformed block.
+GeneralDeltaIP/Paper2/BareissBasis.lean	FC5F62061988BE6E	GroupOptimization.GeneralDeltaIP.Paper.S2.Bareiss.update_eq	a590f58fcafc01a3	HELPER	Exact cell updates recover a prescribed quotient matrix.
+GeneralDeltaIP/Paper2/BareissBasis.lean	FC5F62061988BE6E	GroupOptimization.GeneralDeltaIP.Paper.S2.Bareiss.Invariant.step	a590f58fcafc01a3	HELPER	A legal pivot preserves the completion invariant.
+GeneralDeltaIP/Paper2/BareissBorder.lean	031D79CBC07FA049	GroupOptimization.GeneralDeltaIP.Paper.S2.Bareiss.expand	a590f58fcafc01a3	HELPER	Expands the bordered determinant along its final row.
+GeneralDeltaIP/Paper2/BareissBorder.lean	031D79CBC07FA049	GroupOptimization.GeneralDeltaIP.Paper.S2.Bareiss.nullVector	a590f58fcafc01a3	HELPER	Signed cofactors lie in the kernel.
+GeneralDeltaIP/Paper2/BareissBorder.lean	031D79CBC07FA049	GroupOptimization.GeneralDeltaIP.Paper.S2.Bareiss.nonzero	a590f58fcafc01a3	HELPER	Full row rank makes the cofactor vector nonzero.
+GeneralDeltaIP/Paper2/BareissBorder.lean	031D79CBC07FA049	GroupOptimization.GeneralDeltaIP.Paper.S2.Bareiss.span_kernel	a590f58fcafc01a3	HELPER	The cofactor vector spans the full-rank kernel.
+GeneralDeltaIP/Paper2/BareissBorder.lean	031D79CBC07FA049	GroupOptimization.GeneralDeltaIP.Paper.S2.Bareiss.ternary	a590f58fcafc01a3	HELPER	TU forces signed cofactors into the ternary alphabet.
+GeneralDeltaIP/Paper2/BareissBorder.lean	031D79CBC07FA049	GroupOptimization.GeneralDeltaIP.Paper.S2.Bareiss.bordering	a590f58fcafc01a3	HELPER	Combines all bordering conclusions including dimension one.
+GeneralDeltaIP/Paper2/BareissColumnCost.lean	5396BC53DE6E64FB	GroupOptimization.GeneralDeltaIP.Paper.S2.Bareiss.Completion.work	a590f58fcafc01a3	HELPER	Budgets a full normalization step.
+GeneralDeltaIP/Paper2/BareissColumnCost.lean	5396BC53DE6E64FB	GroupOptimization.GeneralDeltaIP.Paper.S2.Bareiss.Completion.updateWork	a590f58fcafc01a3	HELPER	Budgets the simultaneous dense update.
+GeneralDeltaIP/Paper2/BareissColumnCost.lean	5396BC53DE6E64FB	GroupOptimization.GeneralDeltaIP.Paper.S2.Bareiss.Completion.work_min	a590f58fcafc01a3	HELPER	Reserves fixed control overhead.
+GeneralDeltaIP/Paper2/BareissColumnCost.lean	5396BC53DE6E64FB	GroupOptimization.GeneralDeltaIP.Paper.S2.Bareiss.Completion.pow_mono	a590f58fcafc01a3	HELPER	Powers of two preserve size inequalities.
+GeneralDeltaIP/Paper2/BareissColumnCost.lean	5396BC53DE6E64FB	GroupOptimization.GeneralDeltaIP.Paper.S2.Bareiss.Completion.RowBound	a590f58fcafc01a3	HELPER	Bounds absolute row entries exponentially.
+GeneralDeltaIP/Paper2/BareissColumnCost.lean	5396BC53DE6E64FB	GroupOptimization.GeneralDeltaIP.Paper.S2.Bareiss.Completion.Small	a590f58fcafc01a3	HELPER	Bounds data and multiplier at one exponent.
+GeneralDeltaIP/Paper2/BareissColumnCost.lean	5396BC53DE6E64FB	GroupOptimization.GeneralDeltaIP.Paper.S2.Bareiss.Completion.Small.mono	a590f58fcafc01a3	HELPER	Weakens the state size bound.
+GeneralDeltaIP/Paper2/BareissColumnCost.lean	5396BC53DE6E64FB	GroupOptimization.GeneralDeltaIP.Paper.S2.Bareiss.Completion.Advance	a590f58fcafc01a3	HELPER	Combines metered execution and output growth.
+GeneralDeltaIP/Paper2/BareissColumnCost.lean	5396BC53DE6E64FB	GroupOptimization.GeneralDeltaIP.Paper.S2.Bareiss.Completion.Advance.mono	a590f58fcafc01a3	HELPER	Allows a larger advance budget.
+GeneralDeltaIP/Paper2/BareissColumnCost.lean	5396BC53DE6E64FB	GroupOptimization.GeneralDeltaIP.Paper.S2.Bareiss.Completion.Advance.seq	a590f58fcafc01a3	HELPER	Adds budgets for consecutive updates.
+GeneralDeltaIP/Paper2/BareissColumnCost.lean	5396BC53DE6E64FB	GroupOptimization.GeneralDeltaIP.Paper.S2.Bareiss.Completion.Advance.pre	a590f58fcafc01a3	HELPER	Charges a preliminary run before the update.
+GeneralDeltaIP/Paper2/BareissColumnCost.lean	5396BC53DE6E64FB	GroupOptimization.GeneralDeltaIP.Paper.S2.Bareiss.Completion.Advance.skip	a590f58fcafc01a3	HELPER	Bounds a control-only step.
+GeneralDeltaIP/Paper2/BareissColumnCost.lean	5396BC53DE6E64FB	GroupOptimization.GeneralDeltaIP.Paper.S2.Bareiss.Completion.EntryCost	a590f58fcafc01a3	HELPER	Requires constant work and bounded growth per entry.
+GeneralDeltaIP/Paper2/BareissColumnCost.lean	5396BC53DE6E64FB	GroupOptimization.GeneralDeltaIP.Paper.S2.Bareiss.Completion.unchanged	a590f58fcafc01a3	HELPER	Unchanged entries fit the enlarged allowance.
+GeneralDeltaIP/Paper2/BareissColumnCost.lean	5396BC53DE6E64FB	GroupOptimization.GeneralDeltaIP.Paper.S2.Bareiss.Completion.negate_cost	a590f58fcafc01a3	HELPER	Bounds one column sign change.
+GeneralDeltaIP/Paper2/BareissColumnCost.lean	5396BC53DE6E64FB	GroupOptimization.GeneralDeltaIP.Paper.S2.Bareiss.Completion.mulSub_cost	a590f58fcafc01a3	HELPER	Bounds a multiply-subtract including intermediate magnitudes.
+GeneralDeltaIP/Paper2/BareissColumnCost.lean	5396BC53DE6E64FB	GroupOptimization.GeneralDeltaIP.Paper.S2.Bareiss.Completion.exchange_cost	a590f58fcafc01a3	HELPER	Bounds quotient exchange entries.
+GeneralDeltaIP/Paper2/BareissColumnCost.lean	5396BC53DE6E64FB	GroupOptimization.GeneralDeltaIP.Paper.S2.Bareiss.Completion.shear_cost	a590f58fcafc01a3	HELPER	Bounds pivot shear entries.
+GeneralDeltaIP/Paper2/BareissColumnCost.lean	5396BC53DE6E64FB	GroupOptimization.GeneralDeltaIP.Paper.S2.Bareiss.Completion.change_cost	a590f58fcafc01a3	HELPER	Aggregates entry costs over both matrices.
+GeneralDeltaIP/Paper2/BareissColumnCost.lean	5396BC53DE6E64FB	GroupOptimization.GeneralDeltaIP.Paper.S2.Bareiss.Completion.normalize_cost	a590f58fcafc01a3	HELPER	Bounds sign normalization including the test.
+GeneralDeltaIP/Paper2/BareissColumns.lean	5439531861309022	GroupOptimization.GeneralDeltaIP.Paper.S2.Bareiss.Completion.rank_full	a590f58fcafc01a3	HELPER	Primitive content implies full rational rank.
+GeneralDeltaIP/Paper2/BareissColumns.lean	5439531861309022	GroupOptimization.GeneralDeltaIP.Paper.S2.Bareiss.Completion.split_primitive	a590f58fcafc01a3	HELPER	Primitivity supplies an integral right inverse.
+GeneralDeltaIP/Paper2/BareissColumns.lean	5439531861309022	GroupOptimization.GeneralDeltaIP.Paper.S2.Bareiss.Completion.primitive_nonzero	a590f58fcafc01a3	HELPER	Positive-row primitive input cannot vanish.
+GeneralDeltaIP/Paper2/BareissColumns.lean	5439531861309022	GroupOptimization.GeneralDeltaIP.Paper.S2.Bareiss.Completion.applyRows	a590f58fcafc01a3	HELPER	Applies the chosen operation across all rows.
+GeneralDeltaIP/Paper2/BareissColumns.lean	5439531861309022	GroupOptimization.GeneralDeltaIP.Paper.S2.Bareiss.Completion.ColumnOp	a590f58fcafc01a3	HELPER	Requires compatibility with left multiplication.
+GeneralDeltaIP/Paper2/BareissColumns.lean	5439531861309022	GroupOptimization.GeneralDeltaIP.Paper.S2.Bareiss.Completion.Reversible	a590f58fcafc01a3	HELPER	Requires an invertible action on identity.
+GeneralDeltaIP/Paper2/BareissColumns.lean	5439531861309022	GroupOptimization.GeneralDeltaIP.Paper.S2.Bareiss.Completion.reversible_of_inverse	a590f58fcafc01a3	HELPER	A certified inverse gives reversibility.
+GeneralDeltaIP/Paper2/BareissColumns.lean	5439531861309022	GroupOptimization.GeneralDeltaIP.Paper.S2.Bareiss.Completion.negate_val	a590f58fcafc01a3	HELPER	Evaluates negation at each position.
+GeneralDeltaIP/Paper2/BareissColumns.lean	5439531861309022	GroupOptimization.GeneralDeltaIP.Paper.S2.Bareiss.Completion.exchange_val	a590f58fcafc01a3	HELPER	Evaluates quotient exchange at both indices and elsewhere.
+GeneralDeltaIP/Paper2/BareissColumns.lean	5439531861309022	GroupOptimization.GeneralDeltaIP.Paper.S2.Bareiss.Completion.shear_val	a590f58fcafc01a3	HELPER	Evaluates pivot shear away from the pivot.
+GeneralDeltaIP/Paper2/BareissColumns.lean	5439531861309022	GroupOptimization.GeneralDeltaIP.Paper.S2.Bareiss.Completion.applyRows_entry	a590f58fcafc01a3	HELPER	Unfolds one operated matrix entry.
+GeneralDeltaIP/Paper2/BareissColumns.lean	5439531861309022	GroupOptimization.GeneralDeltaIP.Paper.S2.Bareiss.Completion.col_negate	a590f58fcafc01a3	HELPER	Negation commutes with left multiplication.
+GeneralDeltaIP/Paper2/BareissColumns.lean	5439531861309022	GroupOptimization.GeneralDeltaIP.Paper.S2.Bareiss.Completion.col_exchange	a590f58fcafc01a3	HELPER	Exchange commutes with left multiplication.
+GeneralDeltaIP/Paper2/BareissColumns.lean	5439531861309022	GroupOptimization.GeneralDeltaIP.Paper.S2.Bareiss.Completion.col_shear	a590f58fcafc01a3	HELPER	Shear commutes with left multiplication.
+GeneralDeltaIP/Paper2/BareissColumns.lean	5439531861309022	GroupOptimization.GeneralDeltaIP.Paper.S2.Bareiss.Completion.rev_negate	a590f58fcafc01a3	HELPER	Negation is unimodular.
+GeneralDeltaIP/Paper2/BareissColumns.lean	5439531861309022	GroupOptimization.GeneralDeltaIP.Paper.S2.Bareiss.Completion.rev_exchange	a590f58fcafc01a3	HELPER	Distinct-column quotient exchange is unimodular.
+GeneralDeltaIP/Paper2/BareissColumns.lean	5439531861309022	GroupOptimization.GeneralDeltaIP.Paper.S2.Bareiss.Completion.rev_shear	a590f58fcafc01a3	HELPER	Pivot shear is unimodular.
+GeneralDeltaIP/Paper2/BareissColumns.lean	5439531861309022	GroupOptimization.GeneralDeltaIP.Paper.S2.Bareiss.Completion.Valid	a590f58fcafc01a3	HELPER	Requires a unit accumulator with the correct product.
+GeneralDeltaIP/Paper2/BareissColumns.lean	5439531861309022	GroupOptimization.GeneralDeltaIP.Paper.S2.Bareiss.Completion.Valid.split	a590f58fcafc01a3	HELPER	The transformed primitive matrix still splits.
+GeneralDeltaIP/Paper2/BareissColumns.lean	5439531861309022	GroupOptimization.GeneralDeltaIP.Paper.S2.Bareiss.Completion.Valid.step	a590f58fcafc01a3	HELPER	Reversible changes preserve product and unit.
+GeneralDeltaIP/Paper2/BareissColumns.lean	5439531861309022	GroupOptimization.GeneralDeltaIP.Paper.S2.Bareiss.Completion.Done	a590f58fcafc01a3	HELPER	Adds target equations for processed rows.
+GeneralDeltaIP/Paper2/BareissColumns.lean	5439531861309022	GroupOptimization.GeneralDeltaIP.Paper.S2.Bareiss.Completion.Done.step	a590f58fcafc01a3	HELPER	An action respecting completed rows preserves progress.
+GeneralDeltaIP/Paper2/BareissColumns.lean	5439531861309022	GroupOptimization.GeneralDeltaIP.Paper.S2.Bareiss.Completion.target_zero	a590f58fcafc01a3	HELPER	Off-pivot target entries vanish.
+GeneralDeltaIP/Paper2/BareissColumns.lean	5439531861309022	GroupOptimization.GeneralDeltaIP.Paper.S2.Bareiss.Completion.Done.negate	a590f58fcafc01a3	HELPER	Sign normalization preserves later rows.
+GeneralDeltaIP/Paper2/BareissColumns.lean	5439531861309022	GroupOptimization.GeneralDeltaIP.Paper.S2.Bareiss.Completion.Done.exchange	a590f58fcafc01a3	HELPER	Euclidean exchange preserves later rows.
+GeneralDeltaIP/Paper2/BareissColumns.lean	5439531861309022	GroupOptimization.GeneralDeltaIP.Paper.S2.Bareiss.Completion.Done.shear	a590f58fcafc01a3	HELPER	Clearing by the current pivot preserves later rows.
+GeneralDeltaIP/Paper2/BareissControl.lean	77EA499276E52240	GroupOptimization.GeneralDeltaIP.Paper.S2.Bareiss.product_bound	a590f58fcafc01a3	HELPER	Products of bounded entries fit the squared bound.
+GeneralDeltaIP/Paper2/BareissControl.lean	77EA499276E52240	GroupOptimization.GeneralDeltaIP.Paper.S2.Bareiss.cell_cost	a590f58fcafc01a3	HELPER	Bounds cell work, intermediates and exact division.
+GeneralDeltaIP/Paper2/BareissControl.lean	77EA499276E52240	GroupOptimization.GeneralDeltaIP.Paper.S2.Bareiss.pivot_cost	a590f58fcafc01a3	HELPER	Aggregates both block updates within linear area work.
+GeneralDeltaIP/Paper2/BareissControl.lean	77EA499276E52240	GroupOptimization.GeneralDeltaIP.Paper.S2.Bareiss.loop_correct	a590f58fcafc01a3	HELPER	Elimination maintains the invariant and stops within the fuel budget.
+GeneralDeltaIP/Paper2/BareissControl.lean	77EA499276E52240	GroupOptimization.GeneralDeltaIP.Paper.S2.Bareiss.Outcome	a590f58fcafc01a3	HELPER	Distinguishes a zero input from a stopped valid tableau.
+GeneralDeltaIP/Paper2/BareissControl.lean	77EA499276E52240	GroupOptimization.GeneralDeltaIP.Paper.S2.Bareiss.core_correct	a590f58fcafc01a3	HELPER	Bounds the core and proves its outcome.
+GeneralDeltaIP/Paper2/BareissControl.lean	77EA499276E52240	GroupOptimization.GeneralDeltaIP.Paper.S2.Bareiss.report_spec	a590f58fcafc01a3	HELPER	Either outcome yields a valid rank minor report.
+GeneralDeltaIP/Paper2/BareissControl.lean	77EA499276E52240	GroupOptimization.GeneralDeltaIP.Paper.S2.Bareiss.report_cost	a590f58fcafc01a3	HELPER	Bounds report cost linearly in rows.
+GeneralDeltaIP/Paper2/BareissControl.lean	77EA499276E52240	GroupOptimization.GeneralDeltaIP.Paper.S2.Bareiss.basis_correct	a590f58fcafc01a3	HELPER	Combines basis correctness and rectangular work on the shorter side.
+GeneralDeltaIP/Paper2/BareissCost.lean	675BCDAEFBD079DA	GroupOptimization.GeneralDeltaIP.Paper.S2.Bareiss.Fits	a590f58fcafc01a3	HELPER	Bounds every entry by a common magnitude.
+GeneralDeltaIP/Paper2/BareissCost.lean	675BCDAEFBD079DA	GroupOptimization.GeneralDeltaIP.Paper.S2.Bareiss.fits_height	a590f58fcafc01a3	HELPER	The maximum entry suffices.
+GeneralDeltaIP/Paper2/BareissCost.lean	675BCDAEFBD079DA	GroupOptimization.GeneralDeltaIP.Paper.S2.Bareiss.Fits.mono	a590f58fcafc01a3	HELPER	Enlarging magnitude preserves fit.
+GeneralDeltaIP/Paper2/BareissCost.lean	675BCDAEFBD079DA	GroupOptimization.GeneralDeltaIP.Paper.S2.Bareiss.height_transpose	a590f58fcafc01a3	HELPER	Transposition preserves height.
+GeneralDeltaIP/Paper2/BareissCost.lean	675BCDAEFBD079DA	GroupOptimization.GeneralDeltaIP.Paper.S2.Bareiss.height_size	a590f58fcafc01a3	HELPER	Height bit size fits the input encoding.
+GeneralDeltaIP/Paper2/BareissCost.lean	675BCDAEFBD079DA	GroupOptimization.GeneralDeltaIP.Paper.S2.Bareiss.area_le_length	a590f58fcafc01a3	HELPER	The input contains at least one bit per position.
+GeneralDeltaIP/Paper2/BareissCost.lean	675BCDAEFBD079DA	GroupOptimization.GeneralDeltaIP.Paper.S2.Bareiss.size_mul	a590f58fcafc01a3	HELPER	Product bit length is subadditive.
+GeneralDeltaIP/Paper2/BareissCost.lean	675BCDAEFBD079DA	GroupOptimization.GeneralDeltaIP.Paper.S2.Bareiss.size_le	a590f58fcafc01a3	HELPER	Natural bit length is at most the number.
+GeneralDeltaIP/Paper2/BareissCost.lean	675BCDAEFBD079DA	GroupOptimization.GeneralDeltaIP.Paper.S2.Bareiss.Run.Within	a590f58fcafc01a3	HELPER	Jointly bounds work, words and peak and requires legality.
+GeneralDeltaIP/Paper2/BareissCost.lean	675BCDAEFBD079DA	GroupOptimization.GeneralDeltaIP.Paper.S2.Bareiss.Run.Within.mono	a590f58fcafc01a3	HELPER	Relaxes both resource bounds.
+GeneralDeltaIP/Paper2/BareissCost.lean	675BCDAEFBD079DA	GroupOptimization.GeneralDeltaIP.Paper.S2.Bareiss.Run.Within.time	a590f58fcafc01a3	HELPER	Relaxes time alone.
+GeneralDeltaIP/Paper2/BareissCost.lean	675BCDAEFBD079DA	GroupOptimization.GeneralDeltaIP.Paper.S2.Bareiss.Run.Within.space	a590f58fcafc01a3	HELPER	Relaxes magnitude alone.
+GeneralDeltaIP/Paper2/BareissCost.lean	675BCDAEFBD079DA	GroupOptimization.GeneralDeltaIP.Paper.S2.Bareiss.Run.Within.seq	a590f58fcafc01a3	HELPER	Sequential bounds add time at fixed peak.
+GeneralDeltaIP/Paper2/BareissCost.lean	675BCDAEFBD079DA	GroupOptimization.GeneralDeltaIP.Paper.S2.Bareiss.Run.control_cost	a590f58fcafc01a3	HELPER	Charges the specified control words.
+GeneralDeltaIP/Paper2/BareissCost.lean	675BCDAEFBD079DA	GroupOptimization.GeneralDeltaIP.Paper.S2.Bareiss.Run.load_cost	a590f58fcafc01a3	HELPER	Loading stays within three words.
+GeneralDeltaIP/Paper2/BareissCost.lean	675BCDAEFBD079DA	GroupOptimization.GeneralDeltaIP.Paper.S2.Bareiss.Run.sub_cost	a590f58fcafc01a3	HELPER	Subtraction fits eight words.
+GeneralDeltaIP/Paper2/BareissCost.lean	675BCDAEFBD079DA	GroupOptimization.GeneralDeltaIP.Paper.S2.Bareiss.Run.mul_cost	a590f58fcafc01a3	HELPER	Multiplication fits eight words.
+GeneralDeltaIP/Paper2/BareissCost.lean	675BCDAEFBD079DA	GroupOptimization.GeneralDeltaIP.Paper.S2.Bareiss.Run.exact_cost	a590f58fcafc01a3	HELPER	Legal exact division fits eight words.
+GeneralDeltaIP/Paper2/BareissCost.lean	675BCDAEFBD079DA	GroupOptimization.GeneralDeltaIP.Paper.S2.Bareiss.Run.lt_cost	a590f58fcafc01a3	HELPER	Strict comparison fits eight words.
+GeneralDeltaIP/Paper2/BareissCost.lean	675BCDAEFBD079DA	GroupOptimization.GeneralDeltaIP.Paper.S2.Bareiss.Run.ne_cost	a590f58fcafc01a3	HELPER	Inequality fits sixteen words.
+GeneralDeltaIP/Paper2/BareissCost.lean	675BCDAEFBD079DA	GroupOptimization.GeneralDeltaIP.Paper.S2.Bareiss.Run.tab_cost	a590f58fcafc01a3	HELPER	Combines uniform entry costs over one index.
+GeneralDeltaIP/Paper2/BareissCost.lean	675BCDAEFBD079DA	GroupOptimization.GeneralDeltaIP.Paper.S2.Bareiss.Run.dense_cost	a590f58fcafc01a3	HELPER	Combines uniform cell costs over a rectangle.
+GeneralDeltaIP/Paper2/BareissCost.lean	675BCDAEFBD079DA	GroupOptimization.GeneralDeltaIP.Paper.S2.Bareiss.Run.dense_val	a590f58fcafc01a3	HELPER	Dense evaluation returns each computed value.
+GeneralDeltaIP/Paper2/BareissCost.lean	675BCDAEFBD079DA	GroupOptimization.GeneralDeltaIP.Paper.S2.Bareiss.zero_val	a590f58fcafc01a3	HELPER	Subtraction initialization returns zero.
+GeneralDeltaIP/Paper2/BareissCost.lean	675BCDAEFBD079DA	GroupOptimization.GeneralDeltaIP.Paper.S2.Bareiss.zero_cost	a590f58fcafc01a3	HELPER	Bounds zero initialization.
+GeneralDeltaIP/Paper2/BareissCost.lean	675BCDAEFBD079DA	GroupOptimization.GeneralDeltaIP.Paper.S2.Bareiss.unit_val	a590f58fcafc01a3	HELPER	Nonzero self-division gives one.
+GeneralDeltaIP/Paper2/BareissCost.lean	675BCDAEFBD079DA	GroupOptimization.GeneralDeltaIP.Paper.S2.Bareiss.unit_cost	a590f58fcafc01a3	HELPER	Bounds unit initialization with legality.
+GeneralDeltaIP/Paper2/BareissCost.lean	675BCDAEFBD079DA	GroupOptimization.GeneralDeltaIP.Paper.S2.Bareiss.identity_val	a590f58fcafc01a3	HELPER	The constructed matrix is identity.
+GeneralDeltaIP/Paper2/BareissCost.lean	675BCDAEFBD079DA	GroupOptimization.GeneralDeltaIP.Paper.S2.Bareiss.identity_cost	a590f58fcafc01a3	HELPER	Bounds quadratic identity construction.
+GeneralDeltaIP/Paper2/BareissCost.lean	675BCDAEFBD079DA	GroupOptimization.GeneralDeltaIP.Paper.S2.Bareiss.Found	a590f58fcafc01a3	HELPER	Requires nonzero entry on an unused row.
+GeneralDeltaIP/Paper2/BareissCost.lean	675BCDAEFBD079DA	GroupOptimization.GeneralDeltaIP.Paper.S2.Bareiss.scan_spec	a590f58fcafc01a3	HELPER	Scanning succeeds soundly or exhausts all listed candidates.
+GeneralDeltaIP/Paper2/BareissCost.lean	675BCDAEFBD079DA	GroupOptimization.GeneralDeltaIP.Paper.S2.Bareiss.search_some	a590f58fcafc01a3	HELPER	Full search success certifies eligibility.
+GeneralDeltaIP/Paper2/BareissCost.lean	675BCDAEFBD079DA	GroupOptimization.GeneralDeltaIP.Paper.S2.Bareiss.search_none	a590f58fcafc01a3	HELPER	Failed search implies unused rows vanish.
+GeneralDeltaIP/Paper2/BareissCost.lean	675BCDAEFBD079DA	GroupOptimization.GeneralDeltaIP.Paper.S2.Bareiss.scan_cost	a590f58fcafc01a3	HELPER	Scan cost grows linearly with candidate count.
+GeneralDeltaIP/Paper2/BareissCost.lean	675BCDAEFBD079DA	GroupOptimization.GeneralDeltaIP.Paper.S2.Bareiss.search_cost	a590f58fcafc01a3	HELPER	Full search costs linear area.
+GeneralDeltaIP/Paper2/BareissEuclidLoop.lean	2839A8F5755221A3	GroupOptimization.GeneralDeltaIP.Paper.S2.Bareiss.Completion.Cleared	a590f58fcafc01a3	HELPER	Requires live invariants, cleared entry and unaffected other columns.
+GeneralDeltaIP/Paper2/BareissEuclidLoop.lean	2839A8F5755221A3	GroupOptimization.GeneralDeltaIP.Paper.S2.Bareiss.Completion.euclid_ok	a590f58fcafc01a3	HELPER	The Euclidean loop clears its entry within a potential-dependent bound.
+GeneralDeltaIP/Paper2/BareissEuclidLoop.lean	2839A8F5755221A3	GroupOptimization.GeneralDeltaIP.Paper.S2.Bareiss.Completion.merge_ok	a590f58fcafc01a3	HELPER	Normalization and reduction together meet the per-merge bound.
+GeneralDeltaIP/Paper2/BareissEuclidean.lean	8C8FF83F9FA381FB	GroupOptimization.GeneralDeltaIP.Paper.S2.Bareiss.Completion.potential	a590f58fcafc01a3	HELPER	Sums two bit lengths and an ordering correction.
+GeneralDeltaIP/Paper2/BareissEuclidean.lean	8C8FF83F9FA381FB	GroupOptimization.GeneralDeltaIP.Paper.S2.Bareiss.Completion.size_drop	a590f58fcafc01a3	HELPER	Halving gives strict bit-size descent.
+GeneralDeltaIP/Paper2/BareissEuclidean.lean	8C8FF83F9FA381FB	GroupOptimization.GeneralDeltaIP.Paper.S2.Bareiss.Completion.descent	a590f58fcafc01a3	HELPER	A positive-divisor Euclidean step strictly lowers potential.
+GeneralDeltaIP/Paper2/BareissEuclidean.lean	8C8FF83F9FA381FB	GroupOptimization.GeneralDeltaIP.Paper.S2.Bareiss.Completion.potential_le	a590f58fcafc01a3	HELPER	Bounds potential in terms of the entry exponent.
+GeneralDeltaIP/Paper2/BareissEuclidean.lean	8C8FF83F9FA381FB	GroupOptimization.GeneralDeltaIP.Paper.S2.Bareiss.Completion.div_cost	a590f58fcafc01a3	HELPER	Bounds positive division with remainder.
+GeneralDeltaIP/Paper2/BareissEuclidean.lean	8C8FF83F9FA381FB	GroupOptimization.GeneralDeltaIP.Paper.S2.Bareiss.Completion.change_entry	a590f58fcafc01a3	HELPER	Evaluates one entry after simultaneous change.
+GeneralDeltaIP/Paper2/BareissEuclidean.lean	8C8FF83F9FA381FB	GroupOptimization.GeneralDeltaIP.Paper.S2.Bareiss.Completion.norm_spec	a590f58fcafc01a3	HELPER	Normalization preserves completed rows and absolute values and fixes the sign.
+GeneralDeltaIP/Paper2/BareissEuclidean.lean	8C8FF83F9FA381FB	GroupOptimization.GeneralDeltaIP.Paper.S2.Bareiss.Completion.Live	a590f58fcafc01a3	HELPER	Requires completed later rows, nonnegative pivot and bounded active row.
+GeneralDeltaIP/Paper2/BareissEuclidean.lean	8C8FF83F9FA381FB	GroupOptimization.GeneralDeltaIP.Paper.S2.Bareiss.Completion.live_start	a590f58fcafc01a3	HELPER	Pivot normalization starts a live state.
+GeneralDeltaIP/Paper2/BareissEuclidean.lean	8C8FF83F9FA381FB	GroupOptimization.GeneralDeltaIP.Paper.S2.Bareiss.Completion.Live.norm	a590f58fcafc01a3	HELPER	Normalizing another column preserves liveness.
+GeneralDeltaIP/Paper2/BareissEuclidean.lean	8C8FF83F9FA381FB	GroupOptimization.GeneralDeltaIP.Paper.S2.Bareiss.Completion.Live.rotate	a590f58fcafc01a3	HELPER	A quotient exchange installs divisor and remainder while preserving liveness.
+GeneralDeltaIP/Paper2/BareissHNF.lean	64C6D4FF98BF7C54	GroupOptimization.GeneralDeltaIP.Paper.S2.Bareiss.Completion.complete	a590f58fcafc01a3	HELPER	Completion reaches the target by a unit within explicit resource bounds.
+GeneralDeltaIP/Paper2/BareissHNF.lean	64C6D4FF98BF7C54	GroupOptimization.GeneralDeltaIP.Paper.S2.Bareiss.Completion.within_polynomial	a590f58fcafc01a3	HELPER	Converts work and peak estimates to polynomial bit bounds.
+GeneralDeltaIP/Paper2/BareissHNF.lean	64C6D4FF98BF7C54	GroupOptimization.GeneralDeltaIP.Paper.S2.Bareiss.Completion.euclideanHNF	a590f58fcafc01a3	HELPER	Obtains one polynomial degree per fixed row limit.
+GeneralDeltaIP/Paper2/BareissHeight.lean	4CDE88D7B538B5C8	GroupOptimization.GeneralDeltaIP.Paper.S2.Bareiss.minorBound	a590f58fcafc01a3	HELPER	Uses the determinant bound (pK)^p.
+GeneralDeltaIP/Paper2/BareissHeight.lean	4CDE88D7B538B5C8	GroupOptimization.GeneralDeltaIP.Paper.S2.Bareiss.space	a590f58fcafc01a3	HELPER	Allows twice the squared minor bound.
+GeneralDeltaIP/Paper2/BareissHeight.lean	4CDE88D7B538B5C8	GroupOptimization.GeneralDeltaIP.Paper.S2.Bareiss.minorBound_le	a590f58fcafc01a3	HELPER	Minor magnitudes fit intermediate storage.
+GeneralDeltaIP/Paper2/BareissHeight.lean	4CDE88D7B538B5C8	GroupOptimization.GeneralDeltaIP.Paper.S2.Bareiss.height_le_minorBound	a590f58fcafc01a3	HELPER	Input height fits the determinant bound.
+GeneralDeltaIP/Paper2/BareissHeight.lean	4CDE88D7B538B5C8	GroupOptimization.GeneralDeltaIP.Paper.S2.Bareiss.height_le_space	a590f58fcafc01a3	HELPER	Input height fits intermediate storage.
+GeneralDeltaIP/Paper2/BareissHeight.lean	4CDE88D7B538B5C8	GroupOptimization.GeneralDeltaIP.Paper.S2.Bareiss.Fits.det	a590f58fcafc01a3	HELPER	Bounds determinants of bounded square matrices.
+GeneralDeltaIP/Paper2/BareissHeight.lean	4CDE88D7B538B5C8	GroupOptimization.GeneralDeltaIP.Paper.S2.Bareiss.Fits.cramer	a590f58fcafc01a3	HELPER	Bounds adjugate products by replacement determinants.
+GeneralDeltaIP/Paper2/BareissHeight.lean	4CDE88D7B538B5C8	GroupOptimization.GeneralDeltaIP.Paper.S2.Bareiss.fits_one	a590f58fcafc01a3	HELPER	Identity entries fit positive height.
+GeneralDeltaIP/Paper2/BareissHeight.lean	4CDE88D7B538B5C8	GroupOptimization.GeneralDeltaIP.Paper.S2.Bareiss.fits_basis	a590f58fcafc01a3	HELPER	Completed bases fit the input allowance.
+GeneralDeltaIP/Paper2/BareissHeight.lean	4CDE88D7B538B5C8	GroupOptimization.GeneralDeltaIP.Paper.S2.Bareiss.Invariant.fits_d	a590f58fcafc01a3	HELPER	The pivot determinant fits the minor bound.
+GeneralDeltaIP/Paper2/BareissHeight.lean	4CDE88D7B538B5C8	GroupOptimization.GeneralDeltaIP.Paper.S2.Bareiss.Invariant.fits_U	a590f58fcafc01a3	HELPER	Accumulator entries fit the minor bound.
+GeneralDeltaIP/Paper2/BareissHeight.lean	4CDE88D7B538B5C8	GroupOptimization.GeneralDeltaIP.Paper.S2.Bareiss.Invariant.fits_B	a590f58fcafc01a3	HELPER	Transformed data fit the minor bound.
+GeneralDeltaIP/Paper2/BareissHeight.lean	4CDE88D7B538B5C8	GroupOptimization.GeneralDeltaIP.Paper.S2.Bareiss.size_pow	a590f58fcafc01a3	HELPER	Bounds bit size of an integer power.
+GeneralDeltaIP/Paper2/BareissHeight.lean	4CDE88D7B538B5C8	GroupOptimization.GeneralDeltaIP.Paper.S2.Bareiss.space_bits	a590f58fcafc01a3	HELPER	Converts intermediate magnitude to the displayed logarithmic bound.
+GeneralDeltaIP/Paper2/BareissHeight.lean	4CDE88D7B538B5C8	GroupOptimization.GeneralDeltaIP.Paper.S2.Bareiss.input_bits	a590f58fcafc01a3	HELPER	Bounds the logarithmic allowance quadratically in input length.
+GeneralDeltaIP/Paper2/BareissHeight.lean	4CDE88D7B538B5C8	GroupOptimization.GeneralDeltaIP.Paper.S2.Bareiss.bareiss_cost	a590f58fcafc01a3	HELPER	Derives the complete metered Bareiss estimate.
+GeneralDeltaIP/Paper2/BareissOutput.lean	7D1916679580052B	GroupOptimization.GeneralDeltaIP.Paper.S2.Bareiss.rank_basis	a590f58fcafc01a3	HELPER	Handles both aspect ratios with the same rank and cost guarantees.
+GeneralDeltaIP/Paper2/BareissOutput.lean	7D1916679580052B	GroupOptimization.GeneralDeltaIP.Paper.S2.Bareiss.correctSign_cost	a590f58fcafc01a3	HELPER	Bounds conditional sign correction.
+GeneralDeltaIP/Paper2/BareissOutput.lean	7D1916679580052B	GroupOptimization.GeneralDeltaIP.Paper.S2.Bareiss.recover_cost	a590f58fcafc01a3	HELPER	Bounds quadratic square recovery.
+GeneralDeltaIP/Paper2/BareissOutput.lean	7D1916679580052B	GroupOptimization.GeneralDeltaIP.Paper.S2.Bareiss.square_correct	a590f58fcafc01a3	HELPER	Certifies cost and nonsingular determinant and adjugate results.
+GeneralDeltaIP/Paper2/BareissOutput.lean	7D1916679580052B	GroupOptimization.GeneralDeltaIP.Paper.S2.Bareiss.rankAndAdjugate	a590f58fcafc01a3	HELPER	Packages rank and square algorithms together.
+GeneralDeltaIP/Paper2/BareissRank.lean	380C54EA09F2DDFD	GroupOptimization.GeneralDeltaIP.Paper.S2.Bareiss.cast_det_ne	a590f58fcafc01a3	HELPER	Rational casting preserves a nonzero determinant.
+GeneralDeltaIP/Paper2/BareissRank.lean	380C54EA09F2DDFD	GroupOptimization.GeneralDeltaIP.Paper.S2.Bareiss.stopped	a590f58fcafc01a3	HELPER	Stopping means all unselected rows vanish.
+GeneralDeltaIP/Paper2/BareissRank.lean	380C54EA09F2DDFD	GroupOptimization.GeneralDeltaIP.Paper.S2.Bareiss.rank_upper	a590f58fcafc01a3	HELPER	Stopped tableaux bound rank by selected row count.
+GeneralDeltaIP/Paper2/BareissRank.lean	380C54EA09F2DDFD	GroupOptimization.GeneralDeltaIP.Paper.S2.Bareiss.minor_product	a590f58fcafc01a3	HELPER	The selected blocks multiply to a scaled identity.
+GeneralDeltaIP/Paper2/BareissRank.lean	380C54EA09F2DDFD	GroupOptimization.GeneralDeltaIP.Paper.S2.Bareiss.minor_nz	a590f58fcafc01a3	HELPER	The selected minor is nonsingular.
+GeneralDeltaIP/Paper2/BareissRank.lean	380C54EA09F2DDFD	GroupOptimization.GeneralDeltaIP.Paper.S2.Bareiss.rank_eq	a590f58fcafc01a3	HELPER	The selected row count equals rational rank.
+GeneralDeltaIP/Paper2/BareissRank.lean	380C54EA09F2DDFD	GroupOptimization.GeneralDeltaIP.Paper.S2.Bareiss.report_some	a590f58fcafc01a3	HELPER	A stopped valid tableau certifies the index report.
+GeneralDeltaIP/Paper2/BareissRank.lean	380C54EA09F2DDFD	GroupOptimization.GeneralDeltaIP.Paper.S2.Bareiss.report_none	a590f58fcafc01a3	HELPER	The empty report works for zero input.
+GeneralDeltaIP/Paper2/BareissRank.lean	380C54EA09F2DDFD	GroupOptimization.GeneralDeltaIP.Paper.S2.Bareiss.Indices.spec_flip	a590f58fcafc01a3	HELPER	Transposition exchanges row and column witnesses.
+GeneralDeltaIP/Paper2/BareissRank.lean	380C54EA09F2DDFD	GroupOptimization.GeneralDeltaIP.Paper.S2.Bareiss.correctSign_val	a590f58fcafc01a3	HELPER	Sign correction multiplies by parity.
+GeneralDeltaIP/Paper2/BareissRank.lean	380C54EA09F2DDFD	GroupOptimization.GeneralDeltaIP.Paper.S2.Bareiss.parity_sq	a590f58fcafc01a3	HELPER	Parity squares to one.
+GeneralDeltaIP/Paper2/BareissRank.lean	380C54EA09F2DDFD	GroupOptimization.GeneralDeltaIP.Paper.S2.Bareiss.basis_perm	a590f58fcafc01a3	HELPER	A full square completion is the permuted input.
+GeneralDeltaIP/Paper2/BareissRank.lean	380C54EA09F2DDFD	GroupOptimization.GeneralDeltaIP.Paper.S2.Bareiss.det_correct	a590f58fcafc01a3	HELPER	Sign recovery returns the original determinant.
+GeneralDeltaIP/Paper2/BareissRank.lean	380C54EA09F2DDFD	GroupOptimization.GeneralDeltaIP.Paper.S2.Bareiss.recovered_matrix	a590f58fcafc01a3	HELPER	Describes the recovered matrix by inverse permutation and sign.
+GeneralDeltaIP/Paper2/BareissRank.lean	380C54EA09F2DDFD	GroupOptimization.GeneralDeltaIP.Paper.S2.Bareiss.recovered_inverse	a590f58fcafc01a3	HELPER	The recovered matrix satisfies the scaled inverse identity.
+GeneralDeltaIP/Paper2/BareissRank.lean	380C54EA09F2DDFD	GroupOptimization.GeneralDeltaIP.Paper.S2.Bareiss.recover_correct	a590f58fcafc01a3	HELPER	Recovery returns both exact determinant and adjugate.
+GeneralDeltaIP/Paper2/BareissResults.lean	F4174291BCD48D27	GroupOptimization.GeneralDeltaIP.Paper.S2.fractionFreeLinearAlgebra	a590f58fcafc01a3	MATCH	2.4 proves the rank and adjugate bounds, bordering identities and fixed-row Euclidean completion.
+GeneralDeltaIP/Paper2/BareissStages.lean	347A6CA4CAB1F7DA	GroupOptimization.GeneralDeltaIP.Paper.S2.Bareiss.Completion.allowance	a590f58fcafc01a3	HELPER	Allows a polynomial degree depending on stage count.
+GeneralDeltaIP/Paper2/BareissStages.lean	347A6CA4CAB1F7DA	GroupOptimization.GeneralDeltaIP.Paper.S2.Bareiss.Completion.allowance_succ	a590f58fcafc01a3	HELPER	One stage raises the allowance to power twenty.
+GeneralDeltaIP/Paper2/BareissStages.lean	347A6CA4CAB1F7DA	GroupOptimization.GeneralDeltaIP.Paper.S2.Bareiss.Completion.allowance_mono	a590f58fcafc01a3	HELPER	Later stages have larger allowances.
+GeneralDeltaIP/Paper2/BareissStages.lean	347A6CA4CAB1F7DA	GroupOptimization.GeneralDeltaIP.Paper.S2.Bareiss.Completion.allowance_min	a590f58fcafc01a3	HELPER	Allowance dominates dimension plus input bits.
+GeneralDeltaIP/Paper2/BareissStages.lean	347A6CA4CAB1F7DA	GroupOptimization.GeneralDeltaIP.Paper.S2.Bareiss.Completion.allowance_four	a590f58fcafc01a3	HELPER	Allowance absorbs small fixed overhead.
+GeneralDeltaIP/Paper2/BareissStages.lean	347A6CA4CAB1F7DA	GroupOptimization.GeneralDeltaIP.Paper.S2.Bareiss.Completion.growth	a590f58fcafc01a3	HELPER	The next allowance covers stage work and bookkeeping.
+GeneralDeltaIP/Paper2/BareissStages.lean	347A6CA4CAB1F7DA	GroupOptimization.GeneralDeltaIP.Paper.S2.Bareiss.Completion.input_small	a590f58fcafc01a3	HELPER	Input and identity fit the initial bounds.
+GeneralDeltaIP/Paper2/BareissStages.lean	347A6CA4CAB1F7DA	GroupOptimization.GeneralDeltaIP.Paper.S2.Bareiss.Completion.stages_ok	a590f58fcafc01a3	HELPER	Repeated stages certify completed rows and cumulative time and magnitude bounds.
+GeneralDeltaIP/Paper2/BareissSweep.lean	DD738A84F51A65DD	GroupOptimization.GeneralDeltaIP.Paper.S2.Bareiss.Completion.perColumn	a590f58fcafc01a3	HELPER	Combines Euclidean work and iteration bounds per column.
+GeneralDeltaIP/Paper2/BareissSweep.lean	DD738A84F51A65DD	GroupOptimization.GeneralDeltaIP.Paper.S2.Bareiss.Completion.stageWork	a590f58fcafc01a3	HELPER	Budgets all column passes and the final shear.
+GeneralDeltaIP/Paper2/BareissSweep.lean	DD738A84F51A65DD	GroupOptimization.GeneralDeltaIP.Paper.S2.Bareiss.Completion.pass_ok	a590f58fcafc01a3	HELPER	One pass clears its eligible entry and preserves earlier others.
+GeneralDeltaIP/Paper2/BareissSweep.lean	DD738A84F51A65DD	GroupOptimization.GeneralDeltaIP.Paper.S2.Bareiss.Completion.sweep_ok	a590f58fcafc01a3	HELPER	The sweep clears the listed earlier columns within linear aggregate cost.
+GeneralDeltaIP/Paper2/BareissSweep.lean	DD738A84F51A65DD	GroupOptimization.GeneralDeltaIP.Paper.S2.Bareiss.Completion.later_rows	a590f58fcafc01a3	HELPER	Later target rows force right-inverse zeros.
+GeneralDeltaIP/Paper2/BareissSweep.lean	DD738A84F51A65DD	GroupOptimization.GeneralDeltaIP.Paper.S2.Bareiss.Completion.pivot_one	a590f58fcafc01a3	HELPER	Primitivity and the cleared row force a unit pivot.
+GeneralDeltaIP/Paper2/BareissSweep.lean	DD738A84F51A65DD	GroupOptimization.GeneralDeltaIP.Paper.S2.Bareiss.Completion.finish_row	a590f58fcafc01a3	HELPER	The final shear completes the active target row.
+GeneralDeltaIP/Paper2/BareissSweep.lean	DD738A84F51A65DD	GroupOptimization.GeneralDeltaIP.Paper.S2.Bareiss.Completion.stage_ok	a590f58fcafc01a3	HELPER	One stage advances the completed suffix within its allowance.
+GeneralDeltaIP/Paper2/FlagAlgorithm.lean	1B51411D401EF42E	GroupOptimization.GeneralDeltaIP.Paper.S2.ShortFlag.independent_rows	a590f58fcafc01a3	HELPER	Computes independent generators for an integral row space.
+GeneralDeltaIP/Paper2/FlagAlgorithm.lean	1B51411D401EF42E	GroupOptimization.GeneralDeltaIP.Paper.S2.ShortFlag.dual_rows	a590f58fcafc01a3	HELPER	Computes independent integral rows presenting the orthogonal space.
+GeneralDeltaIP/Paper2/FlagAlgorithm.lean	1B51411D401EF42E	GroupOptimization.GeneralDeltaIP.Paper.S2.ShortFlag.extend_code	a590f58fcafc01a3	HELPER	Computes the prescribed number of universal extension rows.
+GeneralDeltaIP/Paper2/FlagAlgorithm.lean	1B51411D401EF42E	GroupOptimization.GeneralDeltaIP.Paper.S2.ShortFlag.equation_code	a590f58fcafc01a3	HELPER	Computes the surjective defining matrix.
+GeneralDeltaIP/Paper2/FlagAlgorithm.lean	1B51411D401EF42E	GroupOptimization.GeneralDeltaIP.Paper.S2.ShortFlag.zero_presents	a590f58fcafc01a3	HELPER	The empty matrix presents the zero space.
+GeneralDeltaIP/Paper2/FlagAlgorithm.lean	1B51411D401EF42E	GroupOptimization.GeneralDeltaIP.Paper.S2.ShortFlag.initial	a590f58fcafc01a3	HELPER	Extension from zero yields a short integral basis.
+GeneralDeltaIP/Paper2/FlagAlgorithm.lean	1B51411D401EF42E	GroupOptimization.GeneralDeltaIP.Paper.S2.ShortFlag.basis_code	a590f58fcafc01a3	HELPER	Computes a basis bounded by the initial cap.
+GeneralDeltaIP/Paper2/FlagBounds.lean	DEF0B20EF44F0DBD	GroupOptimization.GeneralDeltaIP.Paper.S2.ShortFlag.Frame.estimate	a590f58fcafc01a3	HELPER	Bounds a weighted row combination by mass and scaled entry bounds.
+GeneralDeltaIP/Paper2/FlagBounds.lean	DEF0B20EF44F0DBD	GroupOptimization.GeneralDeltaIP.Paper.S2.ShortFlag.Frame.of_counts	a590f58fcafc01a3	HELPER	Nonnegative counts control rational absolute mass.
+GeneralDeltaIP/Paper2/FlagBounds.lean	DEF0B20EF44F0DBD	GroupOptimization.GeneralDeltaIP.Paper.S2.ShortFlag.Frame.short_first	a590f58fcafc01a3	HELPER	The base lift costs at most the smaller cap minus one.
+GeneralDeltaIP/Paper2/FlagBounds.lean	DEF0B20EF44F0DBD	GroupOptimization.GeneralDeltaIP.Paper.S2.ShortFlag.Frame.short_second	a590f58fcafc01a3	HELPER	The tail costs at most codimension times larger-space cap.
+GeneralDeltaIP/Paper2/FlagBounds.lean	DEF0B20EF44F0DBD	GroupOptimization.GeneralDeltaIP.Paper.S2.ShortFlag.Frame.short_zero	a590f58fcafc01a3	HELPER	A trivial base gives the sharper single-cap estimate.
+GeneralDeltaIP/Paper2/FlagBounds.lean	DEF0B20EF44F0DBD	GroupOptimization.GeneralDeltaIP.Paper.S2.ShortFlag.Frame.short_general	a590f58fcafc01a3	HELPER	Adds both contributions to the printed extension bound.
+GeneralDeltaIP/Paper2/FlagChart.lean	3FD1041EE0B46528	GroupOptimization.GeneralDeltaIP.Paper.S2.ShortFlag.Chart	a590f58fcafc01a3	HELPER	Stores identity pivot positions and rational spanning rows.
+GeneralDeltaIP/Paper2/FlagChart.lean	3FD1041EE0B46528	GroupOptimization.GeneralDeltaIP.Paper.S2.ShortFlag.Chart.ofPivot	a590f58fcafc01a3	HELPER	Builds a chart from a valid column choice.
+GeneralDeltaIP/Paper2/FlagChart.lean	3FD1041EE0B46528	GroupOptimization.GeneralDeltaIP.Paper.S2.ShortFlag.Chart.independent	a590f58fcafc01a3	HELPER	Identity pivots certify row independence.
+GeneralDeltaIP/Paper2/FlagChart.lean	3FD1041EE0B46528	GroupOptimization.GeneralDeltaIP.Paper.S2.ShortFlag.Chart.dim	a590f58fcafc01a3	HELPER	Chart row count equals dimension.
+GeneralDeltaIP/Paper2/FlagChart.lean	3FD1041EE0B46528	GroupOptimization.GeneralDeltaIP.Paper.S2.ShortFlag.Chart.row	a590f58fcafc01a3	HELPER	Each chart row belongs to its space.
+GeneralDeltaIP/Paper2/FlagChart.lean	3FD1041EE0B46528	GroupOptimization.GeneralDeltaIP.Paper.S2.ShortFlag.Chart.mem	a590f58fcafc01a3	HELPER	Every row combination belongs to the chart space.
+GeneralDeltaIP/Paper2/FlagChart.lean	3FD1041EE0B46528	GroupOptimization.GeneralDeltaIP.Paper.S2.ShortFlag.Chart.read	a590f58fcafc01a3	HELPER	Pivot restriction recovers the coefficients.
+GeneralDeltaIP/Paper2/FlagChart.lean	3FD1041EE0B46528	GroupOptimization.GeneralDeltaIP.Paper.S2.ShortFlag.Chart.expand	a590f58fcafc01a3	HELPER	Reading pivots and multiplying reconstructs space vectors.
+GeneralDeltaIP/Paper2/FlagChart.lean	3FD1041EE0B46528	GroupOptimization.GeneralDeltaIP.Paper.S2.ShortFlag.Chart.recover	a590f58fcafc01a3	HELPER	Pivot agreement determines a space vector.
+GeneralDeltaIP/Paper2/FlagChart.lean	3FD1041EE0B46528	GroupOptimization.GeneralDeltaIP.Paper.S2.ShortFlag.Chart.factor	a590f58fcafc01a3	HELPER	Factors integral generators through their pivot columns.
+GeneralDeltaIP/Paper2/FlagChart.lean	3FD1041EE0B46528	GroupOptimization.GeneralDeltaIP.Paper.S2.ShortFlag.Chart.valid	a590f58fcafc01a3	HELPER	Chart positions give a nonsingular generator minor.
+GeneralDeltaIP/Paper2/FlagChart.lean	3FD1041EE0B46528	GroupOptimization.GeneralDeltaIP.Paper.S2.ShortFlag.Chart.asChart	a590f58fcafc01a3	HELPER	Normalization at those positions returns the chart.
+GeneralDeltaIP/Paper2/FlagChoice.lean	A6DC917B295A3773	GroupOptimization.GeneralDeltaIP.Paper.S2.ShortFlag.Frame.Better	a590f58fcafc01a3	HELPER	Orders leading coordinates first and maximum magnitude on ties.
+GeneralDeltaIP/Paper2/FlagChoice.lean	A6DC917B295A3773	GroupOptimization.GeneralDeltaIP.Paper.S2.ShortFlag.Frame.Wins	a590f58fcafc01a3	HELPER	Requires an integral leading option beating all eligible alternatives.
+GeneralDeltaIP/Paper2/FlagChoice.lean	A6DC917B295A3773	GroupOptimization.GeneralDeltaIP.Paper.S2.ShortFlag.Frame.Bound	a590f58fcafc01a3	HELPER	Bounds both space caps by one parameter.
+GeneralDeltaIP/Paper2/FlagChoice.lean	A6DC917B295A3773	GroupOptimization.GeneralDeltaIP.Paper.S2.ShortFlag.Frame.exists_winner	a590f58fcafc01a3	HELPER	A winning option exists for every pivot.
+GeneralDeltaIP/Paper2/FlagChoice.lean	A6DC917B295A3773	GroupOptimization.GeneralDeltaIP.Paper.S2.ShortFlag.Frame.winner	a590f58fcafc01a3	HELPER	Selects a certified winning index.
+GeneralDeltaIP/Paper2/FlagChoice.lean	A6DC917B295A3773	GroupOptimization.GeneralDeltaIP.Paper.S2.ShortFlag.Frame.chosen	a590f58fcafc01a3	HELPER	Extracts the winning rational vector.
+GeneralDeltaIP/Paper2/FlagChoice.lean	A6DC917B295A3773	GroupOptimization.GeneralDeltaIP.Paper.S2.ShortFlag.Frame.wins	a590f58fcafc01a3	HELPER	The selected index satisfies optimality and eligibility.
+GeneralDeltaIP/Paper2/FlagChoice.lean	A6DC917B295A3773	GroupOptimization.GeneralDeltaIP.Paper.S2.ShortFlag.Frame.U	a590f58fcafc01a3	HELPER	Chooses integer representatives row by row.
+GeneralDeltaIP/Paper2/FlagChoice.lean	A6DC917B295A3773	GroupOptimization.GeneralDeltaIP.Paper.S2.ShortFlag.Frame.cast_U	a590f58fcafc01a3	HELPER	Casting the integer rows recovers the chosen options.
+GeneralDeltaIP/Paper2/FlagChoice.lean	A6DC917B295A3773	GroupOptimization.GeneralDeltaIP.Paper.S2.ShortFlag.Frame.in_space	a590f58fcafc01a3	HELPER	Winning vectors lie in the larger space.
+GeneralDeltaIP/Paper2/FlagChoice.lean	A6DC917B295A3773	GroupOptimization.GeneralDeltaIP.Paper.S2.ShortFlag.Frame.minimal	a590f58fcafc01a3	HELPER	The winning pivot is minimal even among eligible lattice vectors.
+GeneralDeltaIP/Paper2/FlagChoice.lean	A6DC917B295A3773	GroupOptimization.GeneralDeltaIP.Paper.S2.ShortFlag.Frame.norm	a590f58fcafc01a3	HELPER	Every selected entry satisfies general and zero-base bounds.
+GeneralDeltaIP/Paper2/FlagChooseCode.lean	46523735862F3232	GroupOptimization.GeneralDeltaIP.Paper.S2.ShortFlag.leads_code	a590f58fcafc01a3	HELPER	Decides triangular leading-coordinate conditions.
+GeneralDeltaIP/Paper2/FlagChooseCode.lean	46523735862F3232	GroupOptimization.GeneralDeltaIP.Paper.S2.ShortFlag.Below	a590f58fcafc01a3	HELPER	Compares one magnitude with a witness coordinate.
+GeneralDeltaIP/Paper2/FlagChooseCode.lean	46523735862F3232	GroupOptimization.GeneralDeltaIP.Paper.S2.ShortFlag.below_code	a590f58fcafc01a3	HELPER	Computes the single-coordinate comparison.
+GeneralDeltaIP/Paper2/FlagChooseCode.lean	46523735862F3232	GroupOptimization.GeneralDeltaIP.Paper.S2.ShortFlag.Within	a590f58fcafc01a3	HELPER	Expresses maximum comparison by coordinate witnesses.
+GeneralDeltaIP/Paper2/FlagChooseCode.lean	46523735862F3232	GroupOptimization.GeneralDeltaIP.Paper.S2.ShortFlag.within_code	a590f58fcafc01a3	HELPER	Decides the full magnitude comparison.
+GeneralDeltaIP/Paper2/FlagChooseCode.lean	46523735862F3232	GroupOptimization.GeneralDeltaIP.Paper.S2.ShortFlag.better_code	a590f58fcafc01a3	HELPER	Computes the leading-value and norm tie-break test.
+GeneralDeltaIP/Paper2/FlagChooseCode.lean	46523735862F3232	GroupOptimization.GeneralDeltaIP.Paper.S2.ShortFlag.eligible_code	a590f58fcafc01a3	HELPER	Decides integrality and leading eligibility together.
+GeneralDeltaIP/Paper2/FlagChooseCode.lean	46523735862F3232	GroupOptimization.GeneralDeltaIP.Paper.S2.ShortFlag.Compare	a590f58fcafc01a3	HELPER	Conditions preference on eligibility of a rival.
+GeneralDeltaIP/Paper2/FlagChooseCode.lean	46523735862F3232	GroupOptimization.GeneralDeltaIP.Paper.S2.ShortFlag.compare_one	a590f58fcafc01a3	HELPER	Tests against one indexed alternative.
+GeneralDeltaIP/Paper2/FlagChooseCode.lean	46523735862F3232	GroupOptimization.GeneralDeltaIP.Paper.S2.ShortFlag.CompareAll	a590f58fcafc01a3	HELPER	Quantifies preference over the full option pool.
+GeneralDeltaIP/Paper2/FlagChooseCode.lean	46523735862F3232	GroupOptimization.GeneralDeltaIP.Paper.S2.ShortFlag.compare_code	a590f58fcafc01a3	HELPER	Computes all-rivals preference.
+GeneralDeltaIP/Paper2/FlagChooseCode.lean	46523735862F3232	GroupOptimization.GeneralDeltaIP.Paper.S2.ShortFlag.winner_test	a590f58fcafc01a3	HELPER	Decides the complete winner predicate.
+GeneralDeltaIP/Paper2/FlagChooseCode.lean	46523735862F3232	GroupOptimization.GeneralDeltaIP.Paper.S2.ShortFlag.choice_code	a590f58fcafc01a3	HELPER	Computes all selected integer extension rows.
+GeneralDeltaIP/Paper2/FlagClasses.lean	E302C67DA2904633	GroupOptimization.GeneralDeltaIP.Paper.S2.ShortFlag.Whole	a590f58fcafc01a3	HELPER	Expresses integrality by a single integer lift.
+GeneralDeltaIP/Paper2/FlagClasses.lean	E302C67DA2904633	GroupOptimization.GeneralDeltaIP.Paper.S2.ShortFlag.whole_iff	a590f58fcafc01a3	HELPER	Equates vector integrality with coordinate witnesses.
+GeneralDeltaIP/Paper2/FlagClasses.lean	E302C67DA2904633	GroupOptimization.GeneralDeltaIP.Paper.S2.ShortFlag.Whole.add	a590f58fcafc01a3	HELPER	Integrality is closed under addition.
+GeneralDeltaIP/Paper2/FlagClasses.lean	E302C67DA2904633	GroupOptimization.GeneralDeltaIP.Paper.S2.ShortFlag.Whole.sub	a590f58fcafc01a3	HELPER	Integrality is closed under subtraction.
+GeneralDeltaIP/Paper2/FlagClasses.lean	E302C67DA2904633	GroupOptimization.GeneralDeltaIP.Paper.S2.ShortFlag.Chart.basis	a590f58fcafc01a3	HELPER	Chooses a saturated lattice basis of chart size.
+GeneralDeltaIP/Paper2/FlagClasses.lean	E302C67DA2904633	GroupOptimization.GeneralDeltaIP.Paper.S2.ShortFlag.Chart.M	a590f58fcafc01a3	HELPER	Restricts the lattice basis to pivot columns.
+GeneralDeltaIP/Paper2/FlagClasses.lean	E302C67DA2904633	GroupOptimization.GeneralDeltaIP.Paper.S2.ShortFlag.Chart.s	a590f58fcafc01a3	HELPER	Takes the absolute pivot determinant.
+GeneralDeltaIP/Paper2/FlagClasses.lean	E302C67DA2904633	GroupOptimization.GeneralDeltaIP.Paper.S2.ShortFlag.Chart.pos	a590f58fcafc01a3	HELPER	The pivot determinant magnitude is positive.
+GeneralDeltaIP/Paper2/FlagClasses.lean	E302C67DA2904633	GroupOptimization.GeneralDeltaIP.Paper.S2.ShortFlag.Chart.le	a590f58fcafc01a3	HELPER	The pivot determinant magnitude is bounded by cap.
+GeneralDeltaIP/Paper2/FlagClasses.lean	E302C67DA2904633	GroupOptimization.GeneralDeltaIP.Paper.S2.ShortFlag.Chart.scaled	a590f58fcafc01a3	HELPER	Determinant-scaled chart entries are bounded by cap.
+GeneralDeltaIP/Paper2/FlagClasses.lean	E302C67DA2904633	GroupOptimization.GeneralDeltaIP.Paper.S2.ShortFlag.Chart.entry	a590f58fcafc01a3	HELPER	Unscaled chart entries also obey cap.
+GeneralDeltaIP/Paper2/FlagClasses.lean	E302C67DA2904633	GroupOptimization.GeneralDeltaIP.Paper.S2.ShortFlag.Chart.Group	a590f58fcafc01a3	HELPER	Uses lattice labels of the transposed pivot block.
+GeneralDeltaIP/Paper2/FlagClasses.lean	E302C67DA2904633	GroupOptimization.GeneralDeltaIP.Paper.S2.ShortFlag.Chart.label	a590f58fcafc01a3	HELPER	Reads the additive class of integer coefficients.
+GeneralDeltaIP/Paper2/FlagClasses.lean	E302C67DA2904633	GroupOptimization.GeneralDeltaIP.Paper.S2.ShortFlag.Chart.card	a590f58fcafc01a3	HELPER	The label group order is the pivot magnitude.
+GeneralDeltaIP/Paper2/FlagClasses.lean	E302C67DA2904633	GroupOptimization.GeneralDeltaIP.Paper.S2.ShortFlag.Chart.finite	a590f58fcafc01a3	HELPER	The label group is finite.
+GeneralDeltaIP/Paper2/FlagClasses.lean	E302C67DA2904633	GroupOptimization.GeneralDeltaIP.Paper.S2.ShortFlag.Chart.lift	a590f58fcafc01a3	HELPER	Multiplies integer coefficients through the chart.
+GeneralDeltaIP/Paper2/FlagClasses.lean	E302C67DA2904633	GroupOptimization.GeneralDeltaIP.Paper.S2.ShortFlag.Chart.lift_mem	a590f58fcafc01a3	HELPER	The lifted combination belongs to the space.
+GeneralDeltaIP/Paper2/FlagClasses.lean	E302C67DA2904633	GroupOptimization.GeneralDeltaIP.Paper.S2.ShortFlag.Chart.lift_sub	a590f58fcafc01a3	HELPER	Lifting commutes with subtraction.
+GeneralDeltaIP/Paper2/FlagClasses.lean	E302C67DA2904633	GroupOptimization.GeneralDeltaIP.Paper.S2.ShortFlag.Chart.lift_zero	a590f58fcafc01a3	HELPER	Zero coefficients lift to zero.
+GeneralDeltaIP/Paper2/FlagClasses.lean	E302C67DA2904633	GroupOptimization.GeneralDeltaIP.Paper.S2.ShortFlag.Chart.integral	a590f58fcafc01a3	HELPER	Zero label guarantees an integral lift.
+GeneralDeltaIP/Paper2/FlagDigitsCode.lean	763D6DB55B604EE5	GroupOptimization.GeneralDeltaIP.Paper.S2.ShortFlag.digits_code	a590f58fcafc01a3	HELPER	Computes the bounded count vector for an option index.
+GeneralDeltaIP/Paper2/FlagDigitsCode.lean	763D6DB55B604EE5	GroupOptimization.GeneralDeltaIP.Paper.S2.ShortFlag.floor_code	a590f58fcafc01a3	HELPER	Computes the floor of a bounded rational scalar.
+GeneralDeltaIP/Paper2/FlagDigitsCode.lean	763D6DB55B604EE5	GroupOptimization.GeneralDeltaIP.Paper.S2.ShortFlag.whole_code	a590f58fcafc01a3	HELPER	Tests every coordinate for integrality.
+GeneralDeltaIP/Paper2/FlagEquations.lean	63AC2FCB5EADD389	GroupOptimization.GeneralDeltaIP.Paper.S2.ShortFlag.cast_vec	a590f58fcafc01a3	HELPER	Integer matrix action commutes with rational casting.
+GeneralDeltaIP/Paper2/FlagEquations.lean	63AC2FCB5EADD389	GroupOptimization.GeneralDeltaIP.Paper.S2.ShortFlag.equations	a590f58fcafc01a3	HELPER	Dual extension yields kernel, surjectivity and congruence guarantees.
+GeneralDeltaIP/Paper2/FlagEquations.lean	63AC2FCB5EADD389	GroupOptimization.GeneralDeltaIP.Paper.S2.ShortFlag.dual_difference	a590f58fcafc01a3	HELPER	Dualizing reverses the dimension difference.
+GeneralDeltaIP/Paper2/FlagEquations.lean	63AC2FCB5EADD389	GroupOptimization.GeneralDeltaIP.Paper.S2.ShortFlag.surjection	a590f58fcafc01a3	HELPER	Constructs bounded surjective equations for every inclusion.
+GeneralDeltaIP/Paper2/FlagExtension.lean	927B274CDE0EC80B	GroupOptimization.GeneralDeltaIP.Paper.S2.ShortFlag.extension	a590f58fcafc01a3	HELPER	Establishes universal short extension for nested rational spaces.
+GeneralDeltaIP/Paper2/FlagExtension.lean	927B274CDE0EC80B	GroupOptimization.GeneralDeltaIP.Paper.S2.ShortFlag.dot_basis	a590f58fcafc01a3	HELPER	Integral basis dot products characterize the rational annihilator.
+GeneralDeltaIP/Paper2/FlagExtension.lean	927B274CDE0EC80B	GroupOptimization.GeneralDeltaIP.Paper.S2.ShortFlag.prescribe	a590f58fcafc01a3	HELPER	A saturated basis allows arbitrary integer dot-product prescriptions.
+GeneralDeltaIP/Paper2/FlagFrame.lean	99A27925B4F20272	GroupOptimization.GeneralDeltaIP.Paper.S2.ShortFlag.Frame	a590f58fcafc01a3	HELPER	Combines nested charts with disjoint exhaustive new pivot indices.
+GeneralDeltaIP/Paper2/FlagFrame.lean	99A27925B4F20272	GroupOptimization.GeneralDeltaIP.Paper.S2.ShortFlag.Frame.col	a590f58fcafc01a3	HELPER	Locates an added pivot in ambient coordinates.
+GeneralDeltaIP/Paper2/FlagFrame.lean	99A27925B4F20272	GroupOptimization.GeneralDeltaIP.Paper.S2.ShortFlag.Frame.T	a590f58fcafc01a3	HELPER	Selects the complementary chart rows.
+GeneralDeltaIP/Paper2/FlagFrame.lean	99A27925B4F20272	GroupOptimization.GeneralDeltaIP.Paper.S2.ShortFlag.Frame.base	a590f58fcafc01a3	HELPER	Reconstructs the smaller component using its pivots.
+GeneralDeltaIP/Paper2/FlagFrame.lean	99A27925B4F20272	GroupOptimization.GeneralDeltaIP.Paper.S2.ShortFlag.Frame.coord	a590f58fcafc01a3	HELPER	Reads the residual at each added pivot.
+GeneralDeltaIP/Paper2/FlagFrame.lean	99A27925B4F20272	GroupOptimization.GeneralDeltaIP.Paper.S2.ShortFlag.Frame.base_mem	a590f58fcafc01a3	HELPER	The base component lies in the smaller space.
+GeneralDeltaIP/Paper2/FlagFrame.lean	99A27925B4F20272	GroupOptimization.GeneralDeltaIP.Paper.S2.ShortFlag.Frame.base_fixed	a590f58fcafc01a3	HELPER	Base reconstruction fixes the smaller space.
+GeneralDeltaIP/Paper2/FlagFrame.lean	99A27925B4F20272	GroupOptimization.GeneralDeltaIP.Paper.S2.ShortFlag.Frame.base_read	a590f58fcafc01a3	HELPER	Base reconstruction matches all old pivots.
+GeneralDeltaIP/Paper2/FlagFrame.lean	99A27925B4F20272	GroupOptimization.GeneralDeltaIP.Paper.S2.ShortFlag.Frame.tail_mem	a590f58fcafc01a3	HELPER	Tail combinations lie in the larger space.
+GeneralDeltaIP/Paper2/FlagFrame.lean	99A27925B4F20272	GroupOptimization.GeneralDeltaIP.Paper.S2.ShortFlag.Frame.tail_at	a590f58fcafc01a3	HELPER	Evaluates tail combinations at all larger pivots.
+GeneralDeltaIP/Paper2/FlagFrame.lean	99A27925B4F20272	GroupOptimization.GeneralDeltaIP.Paper.S2.ShortFlag.Frame.tail_zero	a590f58fcafc01a3	HELPER	Tail combinations vanish at old pivots.
+GeneralDeltaIP/Paper2/FlagFrame.lean	99A27925B4F20272	GroupOptimization.GeneralDeltaIP.Paper.S2.ShortFlag.Frame.tail_read	a590f58fcafc01a3	HELPER	Added pivots recover tail coefficients.
+GeneralDeltaIP/Paper2/FlagFrame.lean	99A27925B4F20272	GroupOptimization.GeneralDeltaIP.Paper.S2.ShortFlag.Frame.decompose	a590f58fcafc01a3	HELPER	Base plus residual tail reconstructs every larger-space vector.
+GeneralDeltaIP/Paper2/FlagFrame.lean	99A27925B4F20272	GroupOptimization.GeneralDeltaIP.Paper.S2.ShortFlag.Frame.coord_sub	a590f58fcafc01a3	HELPER	Residual coordinates preserve subtraction.
+GeneralDeltaIP/Paper2/FlagFrame.lean	99A27925B4F20272	GroupOptimization.GeneralDeltaIP.Paper.S2.ShortFlag.Frame.coord_smul	a590f58fcafc01a3	HELPER	Residual coordinates preserve scalar multiplication.
+GeneralDeltaIP/Paper2/FlagFrame.lean	99A27925B4F20272	GroupOptimization.GeneralDeltaIP.Paper.S2.ShortFlag.Frame.zero_iff	a590f58fcafc01a3	HELPER	Vanishing residual characterizes smaller-space membership.
+GeneralDeltaIP/Paper2/FlagImage.lean	DF234E2D0B18CD5F	GroupOptimization.GeneralDeltaIP.Paper.S2.ShortFlag.Frame.includeRows	a590f58fcafc01a3	HELPER	Embeds tail coefficients in larger-chart row positions.
+GeneralDeltaIP/Paper2/FlagImage.lean	DF234E2D0B18CD5F	GroupOptimization.GeneralDeltaIP.Paper.S2.ShortFlag.Frame.charge	a590f58fcafc01a3	HELPER	Reads the embedded coefficient class.
+GeneralDeltaIP/Paper2/FlagImage.lean	DF234E2D0B18CD5F	GroupOptimization.GeneralDeltaIP.Paper.S2.ShortFlag.Frame.integral	a590f58fcafc01a3	HELPER	Zero charge makes the tail integral.
+GeneralDeltaIP/Paper2/FlagImage.lean	DF234E2D0B18CD5F	GroupOptimization.GeneralDeltaIP.Paper.S2.ShortFlag.Frame.mult	a590f58fcafc01a3	HELPER	Scaling by the group order ensures integrality.
+GeneralDeltaIP/Paper2/FlagImage.lean	DF234E2D0B18CD5F	GroupOptimization.GeneralDeltaIP.Paper.S2.ShortFlag.Frame.Leads	a590f58fcafc01a3	HELPER	Requires earlier coordinates zero and current coordinate positive.
+GeneralDeltaIP/Paper2/FlagImage.lean	DF234E2D0B18CD5F	GroupOptimization.GeneralDeltaIP.Paper.S2.ShortFlag.Frame.coord_tail	a590f58fcafc01a3	HELPER	Residual coordinates invert the tail combination.
+GeneralDeltaIP/Paper2/FlagImage.lean	DF234E2D0B18CD5F	GroupOptimization.GeneralDeltaIP.Paper.S2.ShortFlag.Frame.exists_lead	a590f58fcafc01a3	HELPER	Every pivot admits an integral leading vector.
+GeneralDeltaIP/Paper2/FlagImage.lean	DF234E2D0B18CD5F	GroupOptimization.GeneralDeltaIP.Paper.S2.ShortFlag.Frame.increment	a590f58fcafc01a3	HELPER	Corrects integer tail choices by fractional base entries.
+GeneralDeltaIP/Paper2/FlagImage.lean	DF234E2D0B18CD5F	GroupOptimization.GeneralDeltaIP.Paper.S2.ShortFlag.Frame.candidate	a590f58fcafc01a3	HELPER	Adds a base lift and a corrected tail.
+GeneralDeltaIP/Paper2/FlagImage.lean	DF234E2D0B18CD5F	GroupOptimization.GeneralDeltaIP.Paper.S2.ShortFlag.Frame.member	a590f58fcafc01a3	HELPER	Every candidate lies in the larger space.
+GeneralDeltaIP/Paper2/FlagImage.lean	DF234E2D0B18CD5F	GroupOptimization.GeneralDeltaIP.Paper.S2.ShortFlag.Frame.coord_candidate	a590f58fcafc01a3	HELPER	Candidate residual coordinates are its increments.
+GeneralDeltaIP/Paper2/FlagImage.lean	DF234E2D0B18CD5F	GroupOptimization.GeneralDeltaIP.Paper.S2.ShortFlag.Frame.change_second	a590f58fcafc01a3	HELPER	Changing the second choice at equal charge preserves integrality.
+GeneralDeltaIP/Paper2/FlagInputCode.lean	A482C380A03F157D	GroupOptimization.GeneralDeltaIP.Paper.S2.ShortFlag.Frame.data	a590f58fcafc01a3	HELPER	Serializes base chart and complementary tail with pivots.
+GeneralDeltaIP/Paper2/FlagInputCode.lean	A482C380A03F157D	GroupOptimization.GeneralDeltaIP.Paper.S2.ShortFlag.pins_code	a590f58fcafc01a3	HELPER	Computes the chart pivot mask.
+GeneralDeltaIP/Paper2/FlagInputCode.lean	A482C380A03F157D	GroupOptimization.GeneralDeltaIP.Paper.S2.ShortFlag.frame_code	a590f58fcafc01a3	HELPER	Computes nested frame data from the two presentations.
+GeneralDeltaIP/Paper2/FlagOptionCode.lean	425CD86E0431E5D2	GroupOptimization.GeneralDeltaIP.Paper.S2.ShortFlag.rowSum	a590f58fcafc01a3	HELPER	Computes a rational row combination.
+GeneralDeltaIP/Paper2/FlagOptionCode.lean	425CD86E0431E5D2	GroupOptimization.GeneralDeltaIP.Paper.S2.ShortFlag.read_at	a590f58fcafc01a3	HELPER	Extracts rational entries at specified indices.
+GeneralDeltaIP/Paper2/FlagOptionCode.lean	425CD86E0431E5D2	GroupOptimization.GeneralDeltaIP.Paper.S2.ShortFlag.coord_code	a590f58fcafc01a3	HELPER	Computes residual coordinates.
+GeneralDeltaIP/Paper2/FlagOptionCode.lean	425CD86E0431E5D2	GroupOptimization.GeneralDeltaIP.Paper.S2.ShortFlag.candidate_code	a590f58fcafc01a3	HELPER	Computes the corrected candidate vector.
+GeneralDeltaIP/Paper2/FlagOptionCode.lean	425CD86E0431E5D2	GroupOptimization.GeneralDeltaIP.Paper.S2.ShortFlag.option_count	a590f58fcafc01a3	HELPER	Computes the product pool size at fixed cap.
+GeneralDeltaIP/Paper2/FlagOptionCode.lean	425CD86E0431E5D2	GroupOptimization.GeneralDeltaIP.Paper.S2.ShortFlag.option_code	a590f58fcafc01a3	HELPER	Computes an indexed option from its two digit lists.
+GeneralDeltaIP/Paper2/FlagPivots.lean	2E2C43D938F85634	GroupOptimization.GeneralDeltaIP.Paper.S2.ShortFlag.Chart.make	a590f58fcafc01a3	HELPER	Builds a chart for a presented space at valid columns.
+GeneralDeltaIP/Paper2/FlagPivots.lean	2E2C43D938F85634	GroupOptimization.GeneralDeltaIP.Paper.S2.ShortFlag.Chart.start	a590f58fcafc01a3	HELPER	Uses the normal column selection as initial chart.
+GeneralDeltaIP/Paper2/FlagPivots.lean	2E2C43D938F85634	GroupOptimization.GeneralDeltaIP.Paper.S2.ShortFlag.Chart.unit	a590f58fcafc01a3	HELPER	Pivot entries form an identity matrix.
+GeneralDeltaIP/Paper2/FlagPivots.lean	2E2C43D938F85634	GroupOptimization.GeneralDeltaIP.Paper.S2.ShortFlag.Chart.inj	a590f58fcafc01a3	HELPER	Pivot column indices are injective.
+GeneralDeltaIP/Paper2/FlagPivots.lean	2E2C43D938F85634	GroupOptimization.GeneralDeltaIP.Paper.S2.ShortFlag.Chart.pins	a590f58fcafc01a3	HELPER	Collects the old pivot positions.
+GeneralDeltaIP/Paper2/FlagPivots.lean	2E2C43D938F85634	GroupOptimization.GeneralDeltaIP.Paper.S2.ShortFlag.Chart.mem_pins	a590f58fcafc01a3	HELPER	Characterizes pivot membership by its preimage.
+GeneralDeltaIP/Paper2/FlagPivots.lean	2E2C43D938F85634	GroupOptimization.GeneralDeltaIP.Paper.S2.ShortFlag.Chart.card_pins	a590f58fcafc01a3	HELPER	Counts distinct old pivots.
+GeneralDeltaIP/Paper2/FlagPivots.lean	2E2C43D938F85634	GroupOptimization.GeneralDeltaIP.Paper.S2.ShortFlag.Chart.extendCols	a590f58fcafc01a3	HELPER	Greedily completes old pivots in the larger presentation.
+GeneralDeltaIP/Paper2/FlagPivots.lean	2E2C43D938F85634	GroupOptimization.GeneralDeltaIP.Paper.S2.ShortFlag.Chart.extend_ok	a590f58fcafc01a3	HELPER	Completed columns give a nonsingular minor.
+GeneralDeltaIP/Paper2/FlagPivots.lean	2E2C43D938F85634	GroupOptimization.GeneralDeltaIP.Paper.S2.ShortFlag.Chart.second	a590f58fcafc01a3	HELPER	Normalizes the larger chart at completed columns.
+GeneralDeltaIP/Paper2/FlagPivots.lean	2E2C43D938F85634	GroupOptimization.GeneralDeltaIP.Paper.S2.ShortFlag.Chart.included	a590f58fcafc01a3	HELPER	Every old pivot appears in the second chart.
+GeneralDeltaIP/Paper2/FlagPivots.lean	2E2C43D938F85634	GroupOptimization.GeneralDeltaIP.Paper.S2.ShortFlag.Chart.rest	a590f58fcafc01a3	HELPER	Selects the second chart positions outside old pivots.
+GeneralDeltaIP/Paper2/FlagPivots.lean	2E2C43D938F85634	GroupOptimization.GeneralDeltaIP.Paper.S2.ShortFlag.Chart.card_rest	a590f58fcafc01a3	HELPER	The remaining count is exactly the rank difference.
+GeneralDeltaIP/Paper2/FlagPivots.lean	2E2C43D938F85634	GroupOptimization.GeneralDeltaIP.Paper.S2.ShortFlag.Chart.build	a590f58fcafc01a3	HELPER	Orders remaining positions to build the nested frame.
+GeneralDeltaIP/Paper2/FlagPool.lean	20B0459F7FF1A959	GroupOptimization.GeneralDeltaIP.Paper.S2.ShortFlag.bump	a590f58fcafc01a3	HELPER	Encodes a digit as a unit increment or padding.
+GeneralDeltaIP/Paper2/FlagPool.lean	20B0459F7FF1A959	GroupOptimization.GeneralDeltaIP.Paper.S2.ShortFlag.bump_last	a590f58fcafc01a3	HELPER	Last digit gives no increment.
+GeneralDeltaIP/Paper2/FlagPool.lean	20B0459F7FF1A959	GroupOptimization.GeneralDeltaIP.Paper.S2.ShortFlag.bump_eq	a590f58fcafc01a3	HELPER	Ordinary digits give coordinate unit vectors.
+GeneralDeltaIP/Paper2/FlagPool.lean	20B0459F7FF1A959	GroupOptimization.GeneralDeltaIP.Paper.S2.ShortFlag.digits	a590f58fcafc01a3	HELPER	Decodes a fixed length list into coordinate counts.
+GeneralDeltaIP/Paper2/FlagPool.lean	20B0459F7FF1A959	GroupOptimization.GeneralDeltaIP.Paper.S2.ShortFlag.digit_bound	a590f58fcafc01a3	HELPER	Decoded mass is bounded by list length.
+GeneralDeltaIP/Paper2/FlagPool.lean	20B0459F7FF1A959	GroupOptimization.GeneralDeltaIP.Paper.S2.ShortFlag.digit_surjective	a590f58fcafc01a3	HELPER	Every admissible count vector has an index.
+GeneralDeltaIP/Paper2/FlagPool.lean	20B0459F7FF1A959	GroupOptimization.GeneralDeltaIP.Paper.S2.ShortFlag.OptionCount	a590f58fcafc01a3	HELPER	Multiplies the two padded list sizes.
+GeneralDeltaIP/Paper2/FlagPool.lean	20B0459F7FF1A959	GroupOptimization.GeneralDeltaIP.Paper.S2.ShortFlag.Frame.option	a590f58fcafc01a3	HELPER	Pairs two decoded counts in a candidate.
+GeneralDeltaIP/Paper2/FlagPool.lean	20B0459F7FF1A959	GroupOptimization.GeneralDeltaIP.Paper.S2.ShortFlag.Frame.listed	a590f58fcafc01a3	HELPER	The pool contains every candidate within both budgets.
+GeneralDeltaIP/Paper2/FlagProgram.lean	78A980BCF9EA1F20	GroupOptimization.GeneralDeltaIP.Paper.S2.ShortFlag.Task	a590f58fcafc01a3	HELPER	Packages independent nested generators and both cap promises.
+GeneralDeltaIP/Paper2/FlagProgram.lean	78A980BCF9EA1F20	GroupOptimization.GeneralDeltaIP.Paper.S2.ShortFlag.Task.size	a590f58fcafc01a3	HELPER	Measures work by the sum of dimensions.
+GeneralDeltaIP/Paper2/FlagProgram.lean	78A980BCF9EA1F20	GroupOptimization.GeneralDeltaIP.Paper.S2.ShortFlag.Task.src	a590f58fcafc01a3	HELPER	Uses the common two-matrix encoding.
+GeneralDeltaIP/Paper2/FlagProgram.lean	78A980BCF9EA1F20	GroupOptimization.GeneralDeltaIP.Paper.S2.ShortFlag.Task.accept	a590f58fcafc01a3	HELPER	Checks basis, extension and equations on the task.
+GeneralDeltaIP/Paper2/FlagProgram.lean	78A980BCF9EA1F20	GroupOptimization.GeneralDeltaIP.Paper.S2.ShortFlag.Task.words	a590f58fcafc01a3	HELPER	Input word count is polynomial in dimensions.
+GeneralDeltaIP/Paper2/FlagProgram.lean	78A980BCF9EA1F20	GroupOptimization.GeneralDeltaIP.Paper.S2.ShortFlag.program	a590f58fcafc01a3	HELPER	Assembles all outputs uniformly at fixed cap.
+GeneralDeltaIP/Paper2/FlagProgram.lean	78A980BCF9EA1F20	GroupOptimization.GeneralDeltaIP.Paper.S2.ShortFlag.shortFlagBases	a590f58fcafc01a3	MATCH	2.5 proves both existence statements and strong construction including the zero-space and congruence clauses.
+GeneralDeltaIP/Paper2/FlagRepresentative.lean	6A946047255DEC47	GroupOptimization.GeneralDeltaIP.Paper.S2.ShortFlag.Frame.first	a590f58fcafc01a3	HELPER	Shortens base counts while preserving integrality and residual coordinates.
+GeneralDeltaIP/Paper2/FlagRepresentative.lean	6A946047255DEC47	GroupOptimization.GeneralDeltaIP.Paper.S2.ShortFlag.Frame.shorten	a590f58fcafc01a3	HELPER	Bounds both count lists while preserving eligibility and never increasing the pivot.
+GeneralDeltaIP/Paper2/FlagShorten.lean	103CE7657511F04A	GroupOptimization.GeneralDeltaIP.Paper.S2.ShortFlag.Counts	a590f58fcafc01a3	HELPER	Requires nonnegative integer counts of bounded total mass.
+GeneralDeltaIP/Paper2/FlagShorten.lean	103CE7657511F04A	GroupOptimization.GeneralDeltaIP.Paper.S2.ShortFlag.Counts.mono	a590f58fcafc01a3	HELPER	Enlarging the mass bound preserves feasibility.
+GeneralDeltaIP/Paper2/FlagShorten.lean	103CE7657511F04A	GroupOptimization.GeneralDeltaIP.Paper.S2.ShortFlag.Counts.entry	a590f58fcafc01a3	HELPER	A single count cannot exceed total allowance.
+GeneralDeltaIP/Paper2/FlagShorten.lean	103CE7657511F04A	GroupOptimization.GeneralDeltaIP.Paper.S2.ShortFlag.Counts.add_one	a590f58fcafc01a3	HELPER	One coordinate increment costs one mass unit.
+GeneralDeltaIP/Paper2/FlagShorten.lean	103CE7657511F04A	GroupOptimization.GeneralDeltaIP.Paper.S2.ShortFlag.compress	a590f58fcafc01a3	HELPER	Compresses a finite-group representative below group order preserving class and nonnegative-coordinate bounds.
+GeneralDeltaIP/Paper2/FlagSpan.lean	1E31825CBACDCA0B	GroupOptimization.GeneralDeltaIP.Paper.S2.ShortFlag.int_of_row	a590f58fcafc01a3	HELPER	Ambient basis rows span precisely the integral points.
+GeneralDeltaIP/Paper2/FlagSpan.lean	1E31825CBACDCA0B	GroupOptimization.GeneralDeltaIP.Paper.S2.ShortFlag.basis_of_int	a590f58fcafc01a3	HELPER	Promotes a generating family of correct size to a lattice basis.
+GeneralDeltaIP/Paper2/FlagSpan.lean	1E31825CBACDCA0B	GroupOptimization.GeneralDeltaIP.Paper.S2.ShortFlag.Frame.row_mem	a590f58fcafc01a3	HELPER	All selected rows are integral points of the larger space.
+GeneralDeltaIP/Paper2/FlagSpan.lean	1E31825CBACDCA0B	GroupOptimization.GeneralDeltaIP.Paper.S2.ShortFlag.Frame.erase_step	a590f58fcafc01a3	HELPER	An integer multiple clears the next coordinate without disturbing earlier zeros.
+GeneralDeltaIP/Paper2/FlagSpan.lean	1E31825CBACDCA0B	GroupOptimization.GeneralDeltaIP.Paper.S2.ShortFlag.Frame.generate	a590f58fcafc01a3	HELPER	Any submodule containing the base lattice and selected rows contains the larger lattice.
+GeneralDeltaIP/Paper2/FlagSpan.lean	1E31825CBACDCA0B	GroupOptimization.GeneralDeltaIP.Paper.S2.ShortFlag.Frame.extends_all	a590f58fcafc01a3	HELPER	The chosen rows extend every given base lattice basis.
+GeneralDeltaIP/Paper2/FlagTestBound.lean	B7DB1DA85ADACEF6	GroupOptimization.GeneralDeltaIP.Paper.S2.ShortFlag.Frame.left_bound	a590f58fcafc01a3	HELPER	Bounds the tested base lift by D squared.
+GeneralDeltaIP/Paper2/FlagTestBound.lean	B7DB1DA85ADACEF6	GroupOptimization.GeneralDeltaIP.Paper.S2.ShortFlag.Frame.bound_candidate	a590f58fcafc01a3	HELPER	Bounds all candidate entries before testing integrality.
+GeneralDeltaIP/Paper2/ModP.lean	DCF093CF16C1598E	GroupOptimization.GeneralDeltaIP.Paper.S2.primeReduction	a590f58fcafc01a3	HELPER	Defines additive reduction on saturated integral points.
+GeneralDeltaIP/Paper2/ModP.lean	DCF093CF16C1598E	GroupOptimization.GeneralDeltaIP.Paper.S2.primeReduction_apply	a590f58fcafc01a3	HELPER	Evaluates reduction by casting each coordinate.
+GeneralDeltaIP/Paper2/ModP.lean	DCF093CF16C1598E	GroupOptimization.GeneralDeltaIP.Paper.S2.primeReduction_surjective	a590f58fcafc01a3	HELPER	All saturated residues have integral lifts.
+GeneralDeltaIP/Paper2/ModP.lean	DCF093CF16C1598E	GroupOptimization.GeneralDeltaIP.Paper.S2.primeReduction_eq_zero_iff	a590f58fcafc01a3	HELPER	The kernel consists of p multiples within the lattice.
+GeneralDeltaIP/Paper2/ModP.lean	DCF093CF16C1598E	GroupOptimization.GeneralDeltaIP.Paper.S2.modPEquiv	a590f58fcafc01a3	HELPER	Identifies the quotient lattice with the reduced subspace.
+GeneralDeltaIP/Paper2/ModP.lean	DCF093CF16C1598E	GroupOptimization.GeneralDeltaIP.Paper.S2.modPEquiv_mkQ	a590f58fcafc01a3	HELPER	The quotient identification sends classes to coordinate reductions.
+GeneralDeltaIP/Paper2/ModP.lean	DCF093CF16C1598E	GroupOptimization.GeneralDeltaIP.Paper.S2.primeBasis	a590f58fcafc01a3	HELPER	Transports an integral basis to a residue basis.
+GeneralDeltaIP/Paper2/ModP.lean	DCF093CF16C1598E	GroupOptimization.GeneralDeltaIP.Paper.S2.primeBasis_apply	a590f58fcafc01a3	HELPER	Transported basis entries are the original reductions.
+GeneralDeltaIP/Paper2/ModP.lean	DCF093CF16C1598E	GroupOptimization.GeneralDeltaIP.Paper.S2.finrank_modP	a590f58fcafc01a3	HELPER	Saturated reduction preserves rational dimension.
+GeneralDeltaIP/Paper2/PrimeAdvance.lean	7A58B30DFFF298EF	GroupOptimization.GeneralDeltaIP.Paper.S2.PrimeChart.count_code	a590f58fcafc01a3	HELPER	Computes the determinant valuation iteration bound plus one.
+GeneralDeltaIP/Paper2/PrimeAdvance.lean	7A58B30DFFF298EF	GroupOptimization.GeneralDeltaIP.Paper.S2.PrimeChart.flag_code	a590f58fcafc01a3	HELPER	Computes a single denominator failure flag.
+GeneralDeltaIP/Paper2/PrimeAdvance.lean	7A58B30DFFF298EF	GroupOptimization.GeneralDeltaIP.Paper.S2.PrimeChart.advance_code	a590f58fcafc01a3	HELPER	Computes the next pivot indices from failure flags.
+GeneralDeltaIP/Paper2/PrimeCode.lean	B88149B8BE347E98	GroupOptimization.GeneralDeltaIP.Paper.S2.PrimeChart.det_code	a590f58fcafc01a3	HELPER	Computes a selected integral determinant.
+GeneralDeltaIP/Paper2/PrimeCode.lean	B88149B8BE347E98	GroupOptimization.GeneralDeltaIP.Paper.S2.PrimeChart.update_code	a590f58fcafc01a3	HELPER	Computes a single pivot-index replacement.
+GeneralDeltaIP/Paper2/PrimeCode.lean	B88149B8BE347E98	GroupOptimization.GeneralDeltaIP.Paper.S2.PrimeChart.powers	a590f58fcafc01a3	HELPER	Tests bounded prime powers separating divisibility of two integers.
+GeneralDeltaIP/Paper2/PrimePivot.lean	BD33C482517CE3E4	GroupOptimization.GeneralDeltaIP.Paper.S2.PrimeChart.fuel	a590f58fcafc01a3	HELPER	Budgets pivots by row count and input width.
+GeneralDeltaIP/Paper2/PrimePivot.lean	BD33C482517CE3E4	GroupOptimization.GeneralDeltaIP.Paper.S2.PrimeChart.magnitude_bound	a590f58fcafc01a3	HELPER	Bounds determinant magnitude by two to the fuel.
+GeneralDeltaIP/Paper2/PrimePivot.lean	BD33C482517CE3E4	GroupOptimization.GeneralDeltaIP.Paper.S2.PrimeChart.raw_ne_zero	a590f58fcafc01a3	HELPER	Column validity means nonzero determinant magnitude.
+GeneralDeltaIP/Paper2/PrimePivot.lean	BD33C482517CE3E4	GroupOptimization.GeneralDeltaIP.Paper.S2.PrimeChart.raw_ratio	a590f58fcafc01a3	HELPER	Relates adjacent determinant magnitudes by the reduced chart ratio.
+GeneralDeltaIP/Paper2/PrimePivot.lean	BD33C482517CE3E4	GroupOptimization.GeneralDeltaIP.Paper.S2.PrimeChart.bound	a590f58fcafc01a3	HELPER	Initial prime valuation fits the fuel.
+GeneralDeltaIP/Paper2/PrimePivot.lean	BD33C482517CE3E4	GroupOptimization.GeneralDeltaIP.Paper.S2.PrimeChart.valuation_drop	a590f58fcafc01a3	HELPER	A denominator prime forces a smaller valuation and nonzero successor.
+GeneralDeltaIP/Paper2/PrimePivot.lean	BD33C482517CE3E4	GroupOptimization.GeneralDeltaIP.Paper.S2.PrimeChart.decrease	a590f58fcafc01a3	HELPER	Replacing a bad denominator pivot preserves validity and drops valuation.
+GeneralDeltaIP/Paper2/PrimePivot.lean	BD33C482517CE3E4	GroupOptimization.GeneralDeltaIP.Paper.S2.PrimeChart.test	a590f58fcafc01a3	HELPER	Detects bad denominators by bounded powers dividing only the original determinant.
+GeneralDeltaIP/Paper2/PrimeProgram.lean	8243F5C5CF1240C6	GroupOptimization.GeneralDeltaIP.Paper.S2.PrimeChart.Task	a590f58fcafc01a3	HELPER	Bundles prime input and independent generators.
+GeneralDeltaIP/Paper2/PrimeProgram.lean	8243F5C5CF1240C6	GroupOptimization.GeneralDeltaIP.Paper.S2.PrimeChart.src	a590f58fcafc01a3	HELPER	Uses the joint prime and matrix encoding.
+GeneralDeltaIP/Paper2/PrimeProgram.lean	8243F5C5CF1240C6	GroupOptimization.GeneralDeltaIP.Paper.S2.PrimeChart.steps	a590f58fcafc01a3	HELPER	Allows one extra iteration beyond fuel.
+GeneralDeltaIP/Paper2/PrimeProgram.lean	8243F5C5CF1240C6	GroupOptimization.GeneralDeltaIP.Paper.S2.PrimeChart.pivot	a590f58fcafc01a3	HELPER	Starts the flagged walk at normal columns.
+GeneralDeltaIP/Paper2/PrimeProgram.lean	8243F5C5CF1240C6	GroupOptimization.GeneralDeltaIP.Paper.S2.PrimeChart.valid_at	a590f58fcafc01a3	HELPER	All intermediate column choices remain valid.
+GeneralDeltaIP/Paper2/PrimeProgram.lean	8243F5C5CF1240C6	GroupOptimization.GeneralDeltaIP.Paper.S2.PrimeChart.data	a590f58fcafc01a3	HELPER	Makes the input available in binary time.
+GeneralDeltaIP/Paper2/PrimeProgram.lean	8243F5C5CF1240C6	GroupOptimization.GeneralDeltaIP.Paper.S2.PrimeChart.seed	a590f58fcafc01a3	HELPER	Extracts the fixed true seed.
+GeneralDeltaIP/Paper2/PrimeProgram.lean	8243F5C5CF1240C6	GroupOptimization.GeneralDeltaIP.Paper.S2.PrimeChart.initial	a590f58fcafc01a3	HELPER	Computes initial pivot indices.
+GeneralDeltaIP/Paper2/PrimeProgram.lean	8243F5C5CF1240C6	GroupOptimization.GeneralDeltaIP.Paper.S2.PrimeChart.storage	a590f58fcafc01a3	HELPER	Bounds encoded indices uniformly along the walk.
+GeneralDeltaIP/Paper2/PrimeProgram.lean	8243F5C5CF1240C6	GroupOptimization.GeneralDeltaIP.Paper.S2.PrimeChart.run	a590f58fcafc01a3	HELPER	Computes final indices after the prescribed steps.
+GeneralDeltaIP/Paper2/PrimeProgram.lean	8243F5C5CF1240C6	GroupOptimization.GeneralDeltaIP.Paper.S2.PrimeChart.program	a590f58fcafc01a3	HELPER	Builds a uniform correct chart program for arbitrary prime input.
+GeneralDeltaIP/Paper2/PrimeProgram.lean	8243F5C5CF1240C6	GroupOptimization.GeneralDeltaIP.Paper.S2.dualityAndCharts	a590f58fcafc01a3	MATCH	2.3 assembles the metric and valuation results with prime-integral identity chart computation.
+GeneralDeltaIP/Paper2/PrimeReduce.lean	298E9063DE22BA72	GroupOptimization.GeneralDeltaIP.Paper.S2.PrimeChart.reduce_row	a590f58fcafc01a3	HELPER	A p-integral row in the space reduces into its saturated image.
+GeneralDeltaIP/Paper2/PrimeReduce.lean	298E9063DE22BA72	GroupOptimization.GeneralDeltaIP.Paper.S2.PrimeChart.reduce_ok	a590f58fcafc01a3	HELPER	Valid coprime-denominator charts meet the full output contract.
+GeneralDeltaIP/Paper2/PrimeSteps.lean	3D5B0491021E068D	GroupOptimization.GeneralDeltaIP.Paper.S2.PrimeChart.step_cases	a590f58fcafc01a3	HELPER	One step either fixes a ready chart or updates a bad position.
+GeneralDeltaIP/Paper2/PrimeSteps.lean	3D5B0491021E068D	GroupOptimization.GeneralDeltaIP.Paper.S2.PrimeChart.flag	a590f58fcafc01a3	HELPER	Encodes denominator divisibility as a half or zero.
+GeneralDeltaIP/Paper2/PrimeSteps.lean	3D5B0491021E068D	GroupOptimization.GeneralDeltaIP.Paper.S2.PrimeChart.flag_iff	a590f58fcafc01a3	HELPER	The bad flag is equivalent to denominator divisibility.
+GeneralDeltaIP/Paper2/PrimeSteps.lean	3D5B0491021E068D	GroupOptimization.GeneralDeltaIP.Paper.S2.PrimeChart.flags	a590f58fcafc01a3	HELPER	Applies the flag test to every chart entry.
+GeneralDeltaIP/Paper2/PrimeSteps.lean	3D5B0491021E068D	GroupOptimization.GeneralDeltaIP.Paper.S2.PrimeChart.walk	a590f58fcafc01a3	HELPER	Iterates flagged pivot replacements.
+GeneralDeltaIP/Paper2/PrimeSteps.lean	3D5B0491021E068D	GroupOptimization.GeneralDeltaIP.Paper.S2.PrimeChart.progress	a590f58fcafc01a3	HELPER	Every iterate remains valid and is ready or has lost at least the elapsed valuation.
+GeneralDeltaIP/Paper2/PrimeSteps.lean	3D5B0491021E068D	GroupOptimization.GeneralDeltaIP.Paper.S2.PrimeChart.finish	a590f58fcafc01a3	HELPER	After fuel plus one steps the output meets the chart contract.
+GeneralDeltaIP/Paper2/TUAlignment.lean	DC6B576A1D540919	GroupOptimization.GeneralDeltaIP.Paper.S2.Assembly.Valid.slot	a590f58fcafc01a3	HELPER	Every incident shared label occurs in the bag.
+GeneralDeltaIP/Paper2/TUAlignment.lean	DC6B576A1D540919	GroupOptimization.GeneralDeltaIP.Paper.S2.Assembly.Valid.arity	a590f58fcafc01a3	HELPER	Link length is at most one or exactly three.
+GeneralDeltaIP/Paper2/TUAlignment.lean	DC6B576A1D540919	GroupOptimization.GeneralDeltaIP.Paper.S2.Assembly.axis	a590f58fcafc01a3	HELPER	Forms a signed unit assignment supported on one link.
+GeneralDeltaIP/Paper2/TUAlignment.lean	DC6B576A1D540919	GroupOptimization.GeneralDeltaIP.Paper.S2.Assembly.Valid.axis_on	a590f58fcafc01a3	HELPER	Evaluates the assignment at a local shared label.
+GeneralDeltaIP/Paper2/TUAlignment.lean	DC6B576A1D540919	GroupOptimization.GeneralDeltaIP.Paper.S2.Assembly.Valid.axis_unit	a590f58fcafc01a3	HELPER	Shared coordinates carry unit signs.
+GeneralDeltaIP/Paper2/TUAlignment.lean	DC6B576A1D540919	GroupOptimization.GeneralDeltaIP.Paper.S2.Assembly.Valid.annihilate	a590f58fcafc01a3	HELPER	The triangle assignment annihilates both incident blocks.
+GeneralDeltaIP/Paper2/TUAlignment.lean	DC6B576A1D540919	GroupOptimization.GeneralDeltaIP.Paper.S2.Assembly.short_eq	a590f58fcafc01a3	HELPER	Short links cannot contain two distinct keys.
+GeneralDeltaIP/Paper2/TUAlignment.lean	DC6B576A1D540919	GroupOptimization.GeneralDeltaIP.Paper.S2.Assembly.common	a590f58fcafc01a3	HELPER	The opposite bag reads a common value on all shared keys.
+GeneralDeltaIP/Paper2/TUAlignment.lean	DC6B576A1D540919	GroupOptimization.GeneralDeltaIP.Paper.S2.Assembly.Valid.opposition	a590f58fcafc01a3	HELPER	Establishes one consistent relative orientation per link.
+GeneralDeltaIP/Paper2/TUBalance.lean	54EB2719687BD16C	GroupOptimization.GeneralDeltaIP.Paper.S2.Assembly.UnitSign	a590f58fcafc01a3	HELPER	Recognizes the two integer signs.
+GeneralDeltaIP/Paper2/TUBalance.lean	54EB2719687BD16C	GroupOptimization.GeneralDeltaIP.Paper.S2.Assembly.ternary_iff	a590f58fcafc01a3	HELPER	Ternarity is the integer interval from minus one to one.
+GeneralDeltaIP/Paper2/TUBalance.lean	54EB2719687BD16C	GroupOptimization.GeneralDeltaIP.Paper.S2.Assembly.three_signs	a590f58fcafc01a3	HELPER	Two zero-sum ternary triples admit either componentwise sum or difference.
+GeneralDeltaIP/Paper2/TUBalance.lean	54EB2719687BD16C	GroupOptimization.GeneralDeltaIP.Paper.S2.Assembly.plain_signs	a590f58fcafc01a3	HELPER	Chooses a common relative sign for short links and balanced triples.
+GeneralDeltaIP/Paper2/TUBalance.lean	54EB2719687BD16C	GroupOptimization.GeneralDeltaIP.Paper.S2.Assembly.pair_signs	a590f58fcafc01a3	HELPER	Extends the sign choice to weighted zero sums with unit weights.
+GeneralDeltaIP/Paper2/TUBalance.lean	54EB2719687BD16C	GroupOptimization.GeneralDeltaIP.Paper.S2.Assembly.UnitSign.mul	a590f58fcafc01a3	HELPER	Products of unit signs remain unit signs.
+GeneralDeltaIP/Paper2/TUBalance.lean	54EB2719687BD16C	GroupOptimization.GeneralDeltaIP.Paper.S2.Assembly.synchronize	a590f58fcafc01a3	HELPER	Propagates prescribed relative signs consistently through the tree.
+GeneralDeltaIP/Paper2/TUDisplays.lean	D1EB891783ABFA5C	GroupOptimization.GeneralDeltaIP.Paper.S2.Assembly.Valid	a590f58fcafc01a3	HELPER	Combines proper tree structure and local bag specifications.
+GeneralDeltaIP/Paper2/TUDisplays.lean	D1EB891783ABFA5C	GroupOptimization.GeneralDeltaIP.Paper.S2.Assembly.bag_mem	a590f58fcafc01a3	HELPER	Indexed bags lie in the tree list.
+GeneralDeltaIP/Paper2/TUDisplays.lean	D1EB891783ABFA5C	GroupOptimization.GeneralDeltaIP.Paper.S2.Assembly.Valid.injective	a590f58fcafc01a3	HELPER	Labels within each bag are injective.
+GeneralDeltaIP/Paper2/TUDisplays.lean	D1EB891783ABFA5C	GroupOptimization.GeneralDeltaIP.Paper.S2.Assembly.Valid.tu	a590f58fcafc01a3	HELPER	Every displayed local matrix is TU.
+GeneralDeltaIP/Paper2/TUDisplays.lean	D1EB891783ABFA5C	GroupOptimization.GeneralDeltaIP.Paper.S2.Assembly.displayed	a590f58fcafc01a3	HELPER	Translates allowed assignments into explicit signed block equations.
+GeneralDeltaIP/Paper2/TUDisplays.lean	D1EB891783ABFA5C	GroupOptimization.GeneralDeltaIP.Paper.S2.Assembly.Valid.allows	a590f58fcafc01a3	HELPER	Specializes the block equation to an indexed bag.
+GeneralDeltaIP/Paper2/TUDisplays.lean	D1EB891783ABFA5C	GroupOptimization.GeneralDeltaIP.Paper.S2.Assembly.star_vector	a590f58fcafc01a3	HELPER	Realizes a coherent star indicator as potential differences.
+GeneralDeltaIP/Paper2/TUDisplays.lean	D1EB891783ABFA5C	GroupOptimization.GeneralDeltaIP.Paper.S2.Assembly.display_triangle	a590f58fcafc01a3	HELPER	An incident triangle indicator lies in the displayed kernel.
+GeneralDeltaIP/Paper2/TUDisplays.lean	D1EB891783ABFA5C	GroupOptimization.GeneralDeltaIP.Paper.S2.Assembly.Valid.positive	a590f58fcafc01a3	HELPER	The shared triple has positive circuit vector in each local block.
+GeneralDeltaIP/Paper2/TUDisplays.lean	D1EB891783ABFA5C	GroupOptimization.GeneralDeltaIP.Paper.S2.Assembly.Valid.offset_zero	a590f58fcafc01a3	HELPER	Independent triangle offsets preserve local equations.
+GeneralDeltaIP/Paper2/TUDisplays.lean	D1EB891783ABFA5C	GroupOptimization.GeneralDeltaIP.Paper.S2.Assembly.Valid.exact	a590f58fcafc01a3	HELPER	The signed equations with offsets recover exactly the original kernel.
+GeneralDeltaIP/Paper2/TUFactorTape.lean	EF71CD4A600102A2	GroupOptimization.GeneralDeltaIP.Paper.S2.FactorTape.small_ternary	a590f58fcafc01a3	HELPER	Rational size at most three forces an integral ternary value.
+GeneralDeltaIP/Paper2/TUFactorTape.lean	EF71CD4A600102A2	GroupOptimization.GeneralDeltaIP.Paper.S2.FactorTape.prefix_ternary	a590f58fcafc01a3	HELPER	Small initial cells and writes imply ternarity along every execution prefix.
+GeneralDeltaIP/Paper2/TUFactorTape.lean	EF71CD4A600102A2	GroupOptimization.GeneralDeltaIP.Paper.S2.FactorTape.compile	a590f58fcafc01a3	HELPER	Compiles bit computation with no numerical operations and preserved numerical and output tapes.
+GeneralDeltaIP/Paper2/TUFactorTape.lean	EF71CD4A600102A2	GroupOptimization.GeneralDeltaIP.Paper.S2.FactorTape.flag	a590f58fcafc01a3	HELPER	Updates only the store flag.
+GeneralDeltaIP/Paper2/TUFactorTape.lean	EF71CD4A600102A2	GroupOptimization.GeneralDeltaIP.Paper.S2.FactorTape.lane	a590f58fcafc01a3	HELPER	Selects the row or column header lane.
+GeneralDeltaIP/Paper2/TUFactorTape.lean	EF71CD4A600102A2	GroupOptimization.GeneralDeltaIP.Paper.S2.FactorTape.view	a590f58fcafc01a3	HELPER	Models two dimension tracks and two origin tracks.
+GeneralDeltaIP/Paper2/TUFactorTape.lean	EF71CD4A600102A2	GroupOptimization.GeneralDeltaIP.Paper.S2.FactorTape.index	a590f58fcafc01a3	HELPER	Updates one tracked head position.
+GeneralDeltaIP/Paper2/TUFactorTape.lean	EF71CD4A600102A2	GroupOptimization.GeneralDeltaIP.Paper.S2.FactorTape.moveBit	a590f58fcafc01a3	HELPER	Moves a designated bit tape head.
+GeneralDeltaIP/Paper2/TUFactorTape.lean	EF71CD4A600102A2	GroupOptimization.GeneralDeltaIP.Paper.S2.FactorTape.bit_tick	a590f58fcafc01a3	HELPER	Certifies a single nonarithmetic bit step.
+GeneralDeltaIP/Paper2/TUFactorTape.lean	EF71CD4A600102A2	GroupOptimization.GeneralDeltaIP.Paper.S2.FactorTape.shiftBoth	a590f58fcafc01a3	HELPER	Moves a dimension head and its origin marker head together.
+GeneralDeltaIP/Paper2/TUFactorTape.lean	EF71CD4A600102A2	GroupOptimization.GeneralDeltaIP.Paper.S2.FactorTape.nextPos	a590f58fcafc01a3	HELPER	Computes the directed successor position.
+GeneralDeltaIP/Paper2/TUFactorTape.lean	EF71CD4A600102A2	GroupOptimization.GeneralDeltaIP.Paper.S2.FactorTape.shift_spec	a590f58fcafc01a3	HELPER	Paired shifts preserve the modeled tape view.
+GeneralDeltaIP/Paper2/TUFactorTape.lean	EF71CD4A600102A2	GroupOptimization.GeneralDeltaIP.Paper.S2.FactorTape.readHeader	a590f58fcafc01a3	HELPER	Header reading tests whether the position is below dimension.
+GeneralDeltaIP/Paper2/TUFactorTape.lean	EF71CD4A600102A2	GroupOptimization.GeneralDeltaIP.Paper.S2.FactorTape.flipFlag	a590f58fcafc01a3	HELPER	Branches to complement the flag.
+GeneralDeltaIP/Paper2/TUFactorTape.lean	EF71CD4A600102A2	GroupOptimization.GeneralDeltaIP.Paper.S2.FactorTape.flip_spec	a590f58fcafc01a3	HELPER	Flag complement takes two steps without arithmetic.
+GeneralDeltaIP/Paper2/TUFactorTape.lean	EF71CD4A600102A2	GroupOptimization.GeneralDeltaIP.Paper.S2.FactorTape.notAtOrigin	a590f58fcafc01a3	HELPER	Tests displacement by reading the origin marker.
+GeneralDeltaIP/Paper2/TUFactorTape.lean	EF71CD4A600102A2	GroupOptimization.GeneralDeltaIP.Paper.S2.FactorTape.test_origin	a590f58fcafc01a3	HELPER	Origin test detects exactly nonzero positions.
+GeneralDeltaIP/Paper2/TUFactorTape.lean	EF71CD4A600102A2	GroupOptimization.GeneralDeltaIP.Paper.S2.FactorTape.forward	a590f58fcafc01a3	HELPER	Advances both heads and reads the header.
+GeneralDeltaIP/Paper2/TUFactorTape.lean	EF71CD4A600102A2	GroupOptimization.GeneralDeltaIP.Paper.S2.FactorTape.backward	a590f58fcafc01a3	HELPER	Retreats both heads and checks origin.
+GeneralDeltaIP/Paper2/TUFactorTape.lean	EF71CD4A600102A2	GroupOptimization.GeneralDeltaIP.Paper.S2.FactorTape.go_right	a590f58fcafc01a3	HELPER	A forward step updates the boundary test.
+GeneralDeltaIP/Paper2/TUFactorTape.lean	EF71CD4A600102A2	GroupOptimization.GeneralDeltaIP.Paper.S2.FactorTape.go_left	a590f58fcafc01a3	HELPER	A backward step updates the displacement test.
+GeneralDeltaIP/Paper2/TUFactorTape.lean	EF71CD4A600102A2	GroupOptimization.GeneralDeltaIP.Paper.S2.FactorTape.back_loop	a590f58fcafc01a3	HELPER	Rewinds to origin in linear bit time.
+GeneralDeltaIP/Paper2/TUFactorTape.lean	EF71CD4A600102A2	GroupOptimization.GeneralDeltaIP.Paper.S2.FactorTape.forHeader	a590f58fcafc01a3	HELPER	Loops over a dimension then restores its heads.
+GeneralDeltaIP/Paper2/TUFactorTape.lean	EF71CD4A600102A2	GroupOptimization.GeneralDeltaIP.Paper.S2.FactorTape.Carries	a590f58fcafc01a3	HELPER	Allows arbitrary incoming flags while tracking time and arithmetic.
+GeneralDeltaIP/Paper2/TUFactorTape.lean	EF71CD4A600102A2	GroupOptimization.GeneralDeltaIP.Paper.S2.FactorTape.carries_seq	a590f58fcafc01a3	HELPER	Sequential carrying adds both costs and sequencing overhead.
+GeneralDeltaIP/Paper2/TUFactorTape.lean	EF71CD4A600102A2	GroupOptimization.GeneralDeltaIP.Paper.S2.FactorTape.header_loop	a590f58fcafc01a3	HELPER	Bounds the forward header loop over remaining positions.
+GeneralDeltaIP/Paper2/TUFactorTape.lean	EF71CD4A600102A2	GroupOptimization.GeneralDeltaIP.Paper.S2.FactorTape.for_spec	a590f58fcafc01a3	HELPER	Bounds a full dimension loop including rewind.
+GeneralDeltaIP/Paper2/TUFactorTape.lean	EF71CD4A600102A2	GroupOptimization.GeneralDeltaIP.Paper.S2.FactorTape.stage	a590f58fcafc01a3	HELPER	Models matrix and mask heads with reversed pending bits.
+GeneralDeltaIP/Paper2/TUFactorTape.lean	EF71CD4A600102A2	GroupOptimization.GeneralDeltaIP.Paper.S2.FactorTape.markOrigins	a590f58fcafc01a3	HELPER	Writes origin markers to both auxiliary tracks.
+GeneralDeltaIP/Paper2/TUFactorTape.lean	EF71CD4A600102A2	GroupOptimization.GeneralDeltaIP.Paper.S2.FactorTape.sizes	a590f58fcafc01a3	HELPER	Assigns the two dimensions to their Boolean lanes.
+GeneralDeltaIP/Paper2/TUFactorTape.lean	EF71CD4A600102A2	GroupOptimization.GeneralDeltaIP.Paper.S2.FactorTape.mark_spec	a590f58fcafc01a3	HELPER	Initializes the dimension view at both origins.
+GeneralDeltaIP/Paper2/TUFactorTape.lean	EF71CD4A600102A2	GroupOptimization.GeneralDeltaIP.Paper.S2.FactorTape.pushConst	a590f58fcafc01a3	HELPER	Sets and pushes one fixed bit.
+GeneralDeltaIP/Paper2/TUFactorTape.lean	EF71CD4A600102A2	GroupOptimization.GeneralDeltaIP.Paper.S2.FactorTape.push_bit	a590f58fcafc01a3	HELPER	Pushing prepends the current flag to reversed query data.
+GeneralDeltaIP/Paper2/TUFactorTape.lean	EF71CD4A600102A2	GroupOptimization.GeneralDeltaIP.Paper.S2.FactorTape.const_spec	a590f58fcafc01a3	HELPER	Constant push appends one logical bit in three steps.
+GeneralDeltaIP/Paper2/TUFactorTape.lean	EF71CD4A600102A2	GroupOptimization.GeneralDeltaIP.Paper.S2.FactorTape.dimWord	a590f58fcafc01a3	HELPER	Encodes a dimension by repeated true pairs.
+GeneralDeltaIP/Paper2/TUFactorTape.lean	EF71CD4A600102A2	GroupOptimization.GeneralDeltaIP.Paper.S2.FactorTape.dimWord_frame	a590f58fcafc01a3	HELPER	Appending false completes framed unary encoding.
+GeneralDeltaIP/Paper2/TUFactorTape.lean	EF71CD4A600102A2	GroupOptimization.GeneralDeltaIP.Paper.S2.FactorTape.pushDim	a590f58fcafc01a3	HELPER	Emits a framed dimension by looping over its header.
+GeneralDeltaIP/Paper2/TUFactorTape.lean	EF71CD4A600102A2	GroupOptimization.GeneralDeltaIP.Paper.S2.FactorTape.dim_spec	a590f58fcafc01a3	HELPER	Dimension emission has linear bit cost and zero arithmetic.
+GeneralDeltaIP/Paper2/TUFactorTape.lean	EF71CD4A600102A2	GroupOptimization.GeneralDeltaIP.Paper.S2.FactorTape.pushTest	a590f58fcafc01a3	HELPER	Pushes a strict numerical comparison.
+GeneralDeltaIP/Paper2/TUFactorTape.lean	EF71CD4A600102A2	GroupOptimization.GeneralDeltaIP.Paper.S2.FactorTape.test_spec	a590f58fcafc01a3	HELPER	Appends the comparison bit with one numerical event.
+GeneralDeltaIP/Paper2/TUFactorTape.lean	EF71CD4A600102A2	GroupOptimization.GeneralDeltaIP.Paper.S2.FactorTape.rat_move_spec	a590f58fcafc01a3	HELPER	Moves the selected numerical head while preserving the other.
+GeneralDeltaIP/Paper2/TUFactorTape.lean	EF71CD4A600102A2	GroupOptimization.GeneralDeltaIP.Paper.S2.FactorTape.maskCell	a590f58fcafc01a3	HELPER	Serializes a mask entry and advances its head.
+GeneralDeltaIP/Paper2/TUFactorTape.lean	EF71CD4A600102A2	GroupOptimization.GeneralDeltaIP.Paper.S2.FactorTape.matrixCell	a590f58fcafc01a3	HELPER	Serializes a matrix entry by its two signs.
+GeneralDeltaIP/Paper2/TUFactorTape.lean	EF71CD4A600102A2	GroupOptimization.GeneralDeltaIP.Paper.S2.FactorTape.mask_cell	a590f58fcafc01a3	HELPER	One mask entry costs one numerical comparison.
+GeneralDeltaIP/Paper2/TUFactorTape.lean	EF71CD4A600102A2	GroupOptimization.GeneralDeltaIP.Paper.S2.FactorTape.data_cell	a590f58fcafc01a3	HELPER	One matrix entry costs two numerical comparisons.
+GeneralDeltaIP/Paper2/TUFactorTape.lean	EF71CD4A600102A2	GroupOptimization.GeneralDeltaIP.Paper.S2.FactorTape.maskPrefix	a590f58fcafc01a3	HELPER	Collects framed mask bits before termination.
+GeneralDeltaIP/Paper2/TUFactorTape.lean	EF71CD4A600102A2	GroupOptimization.GeneralDeltaIP.Paper.S2.FactorTape.packetWord	a590f58fcafc01a3	HELPER	Concatenates dimensions, delimited mask and matrix bits.
+GeneralDeltaIP/Paper2/TUFactorTape.lean	EF71CD4A600102A2	GroupOptimization.GeneralDeltaIP.Paper.S2.FactorTape.maskCode	a590f58fcafc01a3	HELPER	Loops over mask cells then adds a delimiter.
+GeneralDeltaIP/Paper2/TUFactorTape.lean	EF71CD4A600102A2	GroupOptimization.GeneralDeltaIP.Paper.S2.FactorTape.matrixCode	a590f58fcafc01a3	HELPER	Uses nested header loops for the matrix.
+GeneralDeltaIP/Paper2/TUFactorTape.lean	EF71CD4A600102A2	GroupOptimization.GeneralDeltaIP.Paper.S2.FactorTape.rewindMatrix	a590f58fcafc01a3	HELPER	Rewinds the matrix head by the full area.
+GeneralDeltaIP/Paper2/TUFactorTape.lean	EF71CD4A600102A2	GroupOptimization.GeneralDeltaIP.Paper.S2.FactorTape.readCode	a590f58fcafc01a3	HELPER	Combines origin setup, dimension output, data scan and rewind.
+GeneralDeltaIP/Paper2/TUFactorTape.lean	EF71CD4A600102A2	GroupOptimization.GeneralDeltaIP.Paper.S2.FactorTape.mask_spec	a590f58fcafc01a3	HELPER	Mask serialization charges one comparison per column.
+GeneralDeltaIP/Paper2/TUFactorTape.lean	EF71CD4A600102A2	GroupOptimization.GeneralDeltaIP.Paper.S2.FactorTape.matrix_spec	a590f58fcafc01a3	HELPER	Matrix serialization charges two comparisons per entry.
+GeneralDeltaIP/Paper2/TUFactorTape.lean	EF71CD4A600102A2	GroupOptimization.GeneralDeltaIP.Paper.S2.FactorTape.rewind_spec	a590f58fcafc01a3	HELPER	Rewinding resets the matrix head without arithmetic.
+GeneralDeltaIP/Paper2/TUFactorTape.lean	EF71CD4A600102A2	GroupOptimization.GeneralDeltaIP.Paper.S2.FactorTape.read_free	a590f58fcafc01a3	HELPER	Input serialization requires no oracle.
+GeneralDeltaIP/Paper2/TUFactorTape.lean	EF71CD4A600102A2	GroupOptimization.GeneralDeltaIP.Paper.S2.FactorTape.read_spec	a590f58fcafc01a3	HELPER	Bounds serialization by rectangular work and m+2mr comparisons with fresh scratch tapes.
+GeneralDeltaIP/Paper2/TUFactorTape.lean	EF71CD4A600102A2	GroupOptimization.GeneralDeltaIP.Paper.S2.FactorTape.Cmd	a590f58fcafc01a3	HELPER	Separates tag bits from ternary literals.
+GeneralDeltaIP/Paper2/TUFactorTape.lean	EF71CD4A600102A2	GroupOptimization.GeneralDeltaIP.Paper.S2.FactorTape.cmdWord	a590f58fcafc01a3	HELPER	Uses distinguishable bit words for tags and literals.
+GeneralDeltaIP/Paper2/TUFactorTape.lean	EF71CD4A600102A2	GroupOptimization.GeneralDeltaIP.Paper.S2.FactorTape.cmdTags	a590f58fcafc01a3	HELPER	Filters commands to their tag subsequence.
+GeneralDeltaIP/Paper2/TUFactorTape.lean	EF71CD4A600102A2	GroupOptimization.GeneralDeltaIP.Paper.S2.FactorTape.cmdEntries	a590f58fcafc01a3	HELPER	Filters commands to their numerical literal values.
+GeneralDeltaIP/Paper2/TUFactorTape.lean	EF71CD4A600102A2	GroupOptimization.GeneralDeltaIP.Paper.S2.FactorTape.loadLiteral	a590f58fcafc01a3	HELPER	Decodes the remaining bits of a ternary literal.
+GeneralDeltaIP/Paper2/TUFactorTape.lean	EF71CD4A600102A2	GroupOptimization.GeneralDeltaIP.Paper.S2.FactorTape.outputOne	a590f58fcafc01a3	HELPER	Emits either one tag or one literal and advances the numerical output head.
+GeneralDeltaIP/Paper2/TUFactorTape.lean	EF71CD4A600102A2	GroupOptimization.GeneralDeltaIP.Paper.S2.FactorTape.writeCode	a590f58fcafc01a3	HELPER	Processes commands while pending bits remain.
+GeneralDeltaIP/Paper2/TUFactorTape.lean	EF71CD4A600102A2	GroupOptimization.GeneralDeltaIP.Paper.S2.FactorTape.write_free	a590f58fcafc01a3	HELPER	Output decoding requires no oracle.
+GeneralDeltaIP/Paper2/TUFactorTape.lean	EF71CD4A600102A2	GroupOptimization.GeneralDeltaIP.Paper.S2.FactorTape.painted	a590f58fcafc01a3	HELPER	Models accumulated tags, numerical output and overwritten cells.
+GeneralDeltaIP/Paper2/TUFactorTape.lean	EF71CD4A600102A2	GroupOptimization.GeneralDeltaIP.Paper.S2.FactorTape.pop_run	a590f58fcafc01a3	HELPER	Popping updates the flag and removes the first pending bit.
+GeneralDeltaIP/Paper2/TUFactorTape.lean	EF71CD4A600102A2	GroupOptimization.GeneralDeltaIP.Paper.S2.FactorTape.lit_run	a590f58fcafc01a3	HELPER	Writing a literal replaces the current numerical cell.
+GeneralDeltaIP/Paper2/TUFactorTape.lean	EF71CD4A600102A2	GroupOptimization.GeneralDeltaIP.Paper.S2.FactorTape.tag_run	a590f58fcafc01a3	HELPER	Tag emission records the current flag.
+GeneralDeltaIP/Paper2/TUFactorTape.lean	EF71CD4A600102A2	GroupOptimization.GeneralDeltaIP.Paper.S2.FactorTape.popped	a590f58fcafc01a3	HELPER	Models the state after a pending-bit pop.
+GeneralDeltaIP/Paper2/TUFactorTape.lean	EF71CD4A600102A2	GroupOptimization.GeneralDeltaIP.Paper.S2.FactorTape.load_run	a590f58fcafc01a3	HELPER	Literal decoding writes the selected value within seven steps.
+GeneralDeltaIP/Paper2/TUFactorTape.lean	EF71CD4A600102A2	GroupOptimization.GeneralDeltaIP.Paper.S2.FactorTape.finish_literal	a590f58fcafc01a3	HELPER	Emission and movement append a literal in three steps.
+GeneralDeltaIP/Paper2/TUFactorTape.lean	EF71CD4A600102A2	GroupOptimization.GeneralDeltaIP.Paper.S2.FactorTape.one_run	a590f58fcafc01a3	HELPER	One command consumes its word and appends the correct outputs.
+GeneralDeltaIP/Paper2/TUFactorTape.lean	EF71CD4A600102A2	GroupOptimization.GeneralDeltaIP.Paper.S2.FactorTape.pending_run	a590f58fcafc01a3	HELPER	Pending test sets the flag according to buffer nonemptiness.
+GeneralDeltaIP/Paper2/TUFactorTape.lean	EF71CD4A600102A2	GroupOptimization.GeneralDeltaIP.Paper.S2.FactorTape.write_loop	a590f58fcafc01a3	HELPER	The command loop appends both streams in linear time without arithmetic.
+GeneralDeltaIP/Paper2/TUFactorTape.lean	EF71CD4A600102A2	GroupOptimization.GeneralDeltaIP.Paper.S2.FactorTape.write_spec	a590f58fcafc01a3	HELPER	Decoding returns both streams and leaves entries on numerical tape zero.
+GeneralDeltaIP/Paper2/TUFactorTape.lean	EF71CD4A600102A2	GroupOptimization.GeneralDeltaIP.Paper.S2.FactorTape.packetEnc	a590f58fcafc01a3	HELPER	Encodes two unary dimensions and two bit sequences.
+GeneralDeltaIP/Paper2/TUFactorTape.lean	EF71CD4A600102A2	GroupOptimization.GeneralDeltaIP.Paper.S2.FactorTape.packet_eq	a590f58fcafc01a3	HELPER	The abstract packet coincides with the tape serialization.
+GeneralDeltaIP/Paper2/TUFactorTape.lean	EF71CD4A600102A2	GroupOptimization.GeneralDeltaIP.Paper.S2.FactorTape.packet_size	a590f58fcafc01a3	HELPER	Packet bit length is quadratic in the dimension sum.
+GeneralDeltaIP/Paper2/TUFactorTape.lean	EF71CD4A600102A2	GroupOptimization.GeneralDeltaIP.Paper.S2.FactorTape.input_fits	a590f58fcafc01a3	HELPER	Initial TU input fits the ternary numerical width.
+GeneralDeltaIP/Paper2/TUFactorTape.lean	EF71CD4A600102A2	GroupOptimization.GeneralDeltaIP.Paper.S2.FactorTape.revEnc	a590f58fcafc01a3	HELPER	Reversal gives another injective word encoding.
+GeneralDeltaIP/Paper2/TUFactorTape.lean	EF71CD4A600102A2	GroupOptimization.GeneralDeltaIP.Paper.S2.FactorTape.reverse_input	a590f58fcafc01a3	HELPER	Reversed input preserves tidy polynomial computability.
+GeneralDeltaIP/Paper2/TUFactorTape.lean	EF71CD4A600102A2	GroupOptimization.GeneralDeltaIP.Paper.S2.FactorTape.factors_program	a590f58fcafc01a3	HELPER	Lifts a bit-computable command stream to a metered oracle-free factor program with ternary tapes.
+GeneralDeltaIP/Paper2/TUFactors.lean	B1A2324260385722	GroupOptimization.GeneralDeltaIP.Paper.S2.FactorTape.entries_eq	a590f58fcafc01a3	HELPER	Flattened factor rows agree with the public entry order.
+GeneralDeltaIP/Paper2/TUFactors.lean	B1A2324260385722	GroupOptimization.GeneralDeltaIP.Paper.S2.FactorTape.literal	a590f58fcafc01a3	HELPER	Maps two sign bits to a ternary literal.
+GeneralDeltaIP/Paper2/TUFactors.lean	B1A2324260385722	GroupOptimization.GeneralDeltaIP.Paper.S2.FactorTape.literal_value	a590f58fcafc01a3	HELPER	The selected literal denotes the encoded rational value.
+GeneralDeltaIP/Paper2/TUFactors.lean	B1A2324260385722	GroupOptimization.GeneralDeltaIP.Paper.S2.FactorTape.tagWord	a590f58fcafc01a3	HELPER	Encodes both factor heights with a false separator.
+GeneralDeltaIP/Paper2/TUFactors.lean	B1A2324260385722	GroupOptimization.GeneralDeltaIP.Paper.S2.FactorTape.commands	a590f58fcafc01a3	HELPER	Lists row-count tags before the two flattened factor arrays.
+GeneralDeltaIP/Paper2/TUFactors.lean	B1A2324260385722	GroupOptimization.GeneralDeltaIP.Paper.S2.FactorTape.emitData	a590f58fcafc01a3	HELPER	Encodes one factor entry as a literal command.
+GeneralDeltaIP/Paper2/TUFactors.lean	B1A2324260385722	GroupOptimization.GeneralDeltaIP.Paper.S2.FactorTape.encodeGrids	a590f58fcafc01a3	HELPER	Serializes both grids as tags followed by numerical commands.
+GeneralDeltaIP/Paper2/TUFactors.lean	B1A2324260385722	GroupOptimization.GeneralDeltaIP.Paper.S2.FactorTape.fast_encode	a590f58fcafc01a3	HELPER	Grid serialization is efficiently computable.
+GeneralDeltaIP/Paper2/TUFactors.lean	B1A2324260385722	GroupOptimization.GeneralDeltaIP.Paper.S2.FactorTape.encoded_cmds	a590f58fcafc01a3	HELPER	Grid serialization agrees exactly with the command words.
+GeneralDeltaIP/Paper2/TUFactors.lean	B1A2324260385722	GroupOptimization.GeneralDeltaIP.Paper.S2.FactorTape.command_output	a590f58fcafc01a3	HELPER	Decoded tags and entries match both factor outputs.
+GeneralDeltaIP/Paper2/TUFactors.lean	B1A2324260385722	GroupOptimization.GeneralDeltaIP.Paper.S2.FactorTape.packet_convert	a590f58fcafc01a3	HELPER	Converts the input packet to the factor algorithm's wire encoding.
+GeneralDeltaIP/Paper2/TUFactors.lean	B1A2324260385722	GroupOptimization.GeneralDeltaIP.Paper.S2.FactorTape.wire_output	a590f58fcafc01a3	HELPER	Composes wire computation with efficient output serialization.
+GeneralDeltaIP/Paper2/TUFactors.lean	B1A2324260385722	GroupOptimization.GeneralDeltaIP.Paper.S2.FactorTape.positive_rows	a590f58fcafc01a3	HELPER	The separation promises force positive row count.
+GeneralDeltaIP/Paper2/TUFactors.lean	B1A2324260385722	GroupOptimization.GeneralDeltaIP.Paper.S2.FactorTape.two_program	a590f58fcafc01a3	HELPER	Builds the two-sum program with exact singleton kernel cancellation.
+GeneralDeltaIP/Paper2/TUFactors.lean	B1A2324260385722	GroupOptimization.GeneralDeltaIP.Paper.S2.FactorTape.trace_iff	a590f58fcafc01a3	HELPER	Opposite partial traces mean coordinate sums share one integer constant.
+GeneralDeltaIP/Paper2/TUFactors.lean	B1A2324260385722	GroupOptimization.GeneralDeltaIP.Paper.S2.FactorTape.three_program	a590f58fcafc01a3	HELPER	Builds the three-sum program with positive triangles and exact kernel gluing.
+GeneralDeltaIP/Paper2/TUFactors.lean	B1A2324260385722	GroupOptimization.GeneralDeltaIP.Paper.S2.increase_bounds	a590f58fcafc01a3	HELPER	Larger shared time constants preserve the factor guarantee.
+GeneralDeltaIP/Paper2/TUFactors.lean	B1A2324260385722	GroupOptimization.GeneralDeltaIP.Paper.S2.signedFactors	a590f58fcafc01a3	HELPER	Combines both oracle-free routines under common bounds.
+GeneralDeltaIP/Paper2/TUFactors.lean	B1A2324260385722	GroupOptimization.GeneralDeltaIP.Paper.S2.unsplittingAndFactors	a590f58fcafc01a3	MATCH	2.9 proves rank-preserving unsplitting and signed factor programs with O(rm²) numerical events and separately polynomial bit time.
+GeneralDeltaIP/Paper2/TUGreedy.lean	D610C2F6161FAD4C	GroupOptimization.GeneralDeltaIP.Paper.S2.Greedy.shrink	a590f58fcafc01a3	HELPER	One minority transfer strictly shrinks the split family.
+GeneralDeltaIP/Paper2/TUGreedy.lean	D610C2F6161FAD4C	GroupOptimization.GeneralDeltaIP.Paper.S2.Greedy.swap_remaining	a590f58fcafc01a3	HELPER	Reversing shores preserves the split family.
+GeneralDeltaIP/Paper2/TUGreedy.lean	D610C2F6161FAD4C	GroupOptimization.GeneralDeltaIP.Paper.S2.Greedy.decreases	a590f58fcafc01a3	HELPER	Any legal transfer lowers the split count.
+GeneralDeltaIP/Paper2/TUGreedy.lean	D610C2F6161FAD4C	GroupOptimization.GeneralDeltaIP.Paper.S2.Greedy.terminal	a590f58fcafc01a3	HELPER	No available move characterizes an unsplit partition.
+GeneralDeltaIP/Paper2/TUGreedy.lean	D610C2F6161FAD4C	GroupOptimization.GeneralDeltaIP.Paper.S2.Greedy.transfer	a590f58fcafc01a3	HELPER	A minority transfer preserves both ranks and the two-cut property.
+GeneralDeltaIP/Paper2/TUGreedy.lean	D610C2F6161FAD4C	GroupOptimization.GeneralDeltaIP.Paper.S2.Greedy.invariant	a590f58fcafc01a3	HELPER	Every reachable state retains the original ranks and separation.
+GeneralDeltaIP/Paper2/TUGreedy.lean	D610C2F6161FAD4C	GroupOptimization.GeneralDeltaIP.Paper.S2.Greedy.unsplitting	a590f58fcafc01a3	HELPER	Establishes the full greedy unsplitting guarantee.
+GeneralDeltaIP/Paper2/TUKernels.lean	4222DD280E2A016F	GroupOptimization.GeneralDeltaIP.Paper.S2.Assembly.entry_dot	a590f58fcafc01a3	HELPER	Global signed row evaluation equals local matrix evaluation.
+GeneralDeltaIP/Paper2/TUKernels.lean	4222DD280E2A016F	GroupOptimization.GeneralDeltaIP.Paper.S2.Assembly.coupled	a590f58fcafc01a3	HELPER	Identifies stacked and local kernels over the chosen ring.
+GeneralDeltaIP/Paper2/TUKernels.lean	4222DD280E2A016F	GroupOptimization.GeneralDeltaIP.Paper.S2.Assembly.response	a590f58fcafc01a3	HELPER	Forms a weighted local response to a global label.
+GeneralDeltaIP/Paper2/TUKernels.lean	4222DD280E2A016F	GroupOptimization.GeneralDeltaIP.Paper.S2.Assembly.response_zero	a590f58fcafc01a3	HELPER	Absent labels have zero response.
+GeneralDeltaIP/Paper2/TUKernels.lean	4222DD280E2A016F	GroupOptimization.GeneralDeltaIP.Paper.S2.Assembly.Valid.response_signed	a590f58fcafc01a3	HELPER	Local response equals signed column activity.
+GeneralDeltaIP/Paper2/TUKernels.lean	4222DD280E2A016F	GroupOptimization.GeneralDeltaIP.Paper.S2.Assembly.Valid.response_ternary	a590f58fcafc01a3	HELPER	Bounded local activity yields ternary responses.
+GeneralDeltaIP/Paper2/TUKernels.lean	4222DD280E2A016F	GroupOptimization.GeneralDeltaIP.Paper.S2.Assembly.response_orthogonal	a590f58fcafc01a3	HELPER	A kernel assignment annihilates the associated link response.
+GeneralDeltaIP/Paper2/TUMinor.lean	E9431D5E54F08CC3	GroupOptimization.GeneralDeltaIP.Paper.S2.Minor.bad_iff	a590f58fcafc01a3	HELPER	Failure of TU is equivalent to a violating square.
+GeneralDeltaIP/Paper2/TUMinor.lean	E9431D5E54F08CC3	GroupOptimization.GeneralDeltaIP.Paper.S2.Minor.Violation.transpose	a590f58fcafc01a3	HELPER	Transposition exchanges the certificate masks.
+GeneralDeltaIP/Paper2/TUMinor.lean	E9431D5E54F08CC3	GroupOptimization.GeneralDeltaIP.Paper.S2.Minor.rows	a590f58fcafc01a3	HELPER	Zeros rows outside a chosen set.
+GeneralDeltaIP/Paper2/TUMinor.lean	E9431D5E54F08CC3	GroupOptimization.GeneralDeltaIP.Paper.S2.Minor.restrict	a590f58fcafc01a3	HELPER	A supported submatrix survives row masking.
+GeneralDeltaIP/Paper2/TUMinor.lean	E9431D5E54F08CC3	GroupOptimization.GeneralDeltaIP.Paper.S2.Minor.rows_iff	a590f58fcafc01a3	HELPER	Violations after masking are exactly supported original violations.
+GeneralDeltaIP/Paper2/TUMinor.lean	E9431D5E54F08CC3	GroupOptimization.GeneralDeltaIP.Paper.S2.Minor.scan	a590f58fcafc01a3	HELPER	Greedily removes each row whose deletion preserves failure.
+GeneralDeltaIP/Paper2/TUMinor.lean	E9431D5E54F08CC3	GroupOptimization.GeneralDeltaIP.Paper.S2.Minor.scan_bad	a590f58fcafc01a3	HELPER	Every scan prefix retains a TU violation.
+GeneralDeltaIP/Paper2/TUMinor.lean	E9431D5E54F08CC3	GroupOptimization.GeneralDeltaIP.Paper.S2.Minor.essential	a590f58fcafc01a3	HELPER	Each retained processed row is essential to any surviving witness.
+GeneralDeltaIP/Paper2/TUMinor.lean	E9431D5E54F08CC3	GroupOptimization.GeneralDeltaIP.Paper.S2.Minor.recover	a590f58fcafc01a3	HELPER	Final violations use exactly the retained rows.
+GeneralDeltaIP/Paper2/TUMinor.lean	E9431D5E54F08CC3	GroupOptimization.GeneralDeltaIP.Paper.S2.Minor.keep	a590f58fcafc01a3	HELPER	Takes the full row scan result.
+GeneralDeltaIP/Paper2/TUMinor.lean	E9431D5E54F08CC3	GroupOptimization.GeneralDeltaIP.Paper.S2.Minor.other	a590f58fcafc01a3	HELPER	Transposes the surviving matrix for column selection.
+GeneralDeltaIP/Paper2/TUMinor.lean	E9431D5E54F08CC3	GroupOptimization.GeneralDeltaIP.Paper.S2.Minor.answer	a590f58fcafc01a3	HELPER	Packages the TU bit and both greedy masks.
+GeneralDeltaIP/Paper2/TUMinor.lean	E9431D5E54F08CC3	GroupOptimization.GeneralDeltaIP.Paper.S2.Minor.certificate	a590f58fcafc01a3	HELPER	The two scans give a valid rejection certificate.
+GeneralDeltaIP/Paper2/TUMinorCode.lean	407E49836AFF7A90	GroupOptimization.GeneralDeltaIP.Paper.S2.Minor.rowsCode	a590f58fcafc01a3	HELPER	Computes the masked integer matrix.
+GeneralDeltaIP/Paper2/TUMinorCode.lean	407E49836AFF7A90	GroupOptimization.GeneralDeltaIP.Paper.S2.Minor.keepCode	a590f58fcafc01a3	HELPER	Computes the final row mask.
+GeneralDeltaIP/Paper2/TUMinorCode.lean	407E49836AFF7A90	GroupOptimization.GeneralDeltaIP.Paper.S2.Minor.answerCode	a590f58fcafc01a3	HELPER	Computes decision bit and both certificate masks.
+GeneralDeltaIP/Paper2/TUMinorCode.lean	407E49836AFF7A90	GroupOptimization.GeneralDeltaIP.Paper.S2.Minor.launch	a590f58fcafc01a3	HELPER	Produces a dimension-bounded program from encoded data.
+GeneralDeltaIP/Paper2/TUMinorCode.lean	407E49836AFF7A90	GroupOptimization.GeneralDeltaIP.Paper.S2.Minor.inputTime	a590f58fcafc01a3	HELPER	Bounds the size of the framed instance.
+GeneralDeltaIP/Paper2/TUMinorCode.lean	407E49836AFF7A90	GroupOptimization.GeneralDeltaIP.Paper.S2.Minor.Job	a590f58fcafc01a3	HELPER	Packages standalone ternary input.
+GeneralDeltaIP/Paper2/TUMinorCode.lean	407E49836AFF7A90	GroupOptimization.GeneralDeltaIP.Paper.S2.Minor.WithRow	a590f58fcafc01a3	HELPER	Packages a TU matrix and an extra ternary row.
+GeneralDeltaIP/Paper2/TUMinorCode.lean	407E49836AFF7A90	GroupOptimization.GeneralDeltaIP.Paper.S2.Minor.ternary_bound	a590f58fcafc01a3	HELPER	Ternary magnitude is at most one.
+GeneralDeltaIP/Paper2/TUMinorCode.lean	407E49836AFF7A90	GroupOptimization.GeneralDeltaIP.Paper.S2.Minor.standalone	a590f58fcafc01a3	HELPER	Implements standalone certification with dimensional time.
+GeneralDeltaIP/Paper2/TUMinorCode.lean	407E49836AFF7A90	GroupOptimization.GeneralDeltaIP.Paper.S2.Minor.attached	a590f58fcafc01a3	HELPER	Implements certification after attaching the supplied row.
+GeneralDeltaIP/Paper2/TUMinorCode.lean	407E49836AFF7A90	GroupOptimization.GeneralDeltaIP.Paper.S2.tuWithMinor	a590f58fcafc01a3	HELPER	Combines both TU certification programs.
+GeneralDeltaIP/Paper2/TUPivotCost.lean	1EF34F405913F049	GroupOptimization.GeneralDeltaIP.Paper.S2.PivotSearch.mem_letters	a590f58fcafc01a3	HELPER	Every tagged pivot appears in the alphabet.
+GeneralDeltaIP/Paper2/TUPivotCost.lean	1EF34F405913F049	GroupOptimization.GeneralDeltaIP.Paper.S2.PivotSearch.letters_length	a590f58fcafc01a3	HELPER	Counts exactly two choices per entry.
+GeneralDeltaIP/Paper2/TUPivotCost.lean	1EF34F405913F049	GroupOptimization.GeneralDeltaIP.Paper.S2.PivotSearch.mem_plans	a590f58fcafc01a3	HELPER	Enumerated plans are exactly those within the length limit.
+GeneralDeltaIP/Paper2/TUPivotCost.lean	1EF34F405913F049	GroupOptimization.GeneralDeltaIP.Paper.S2.PivotSearch.sum_bound	a590f58fcafc01a3	HELPER	Bounds a sum by count times uniform maximum.
+GeneralDeltaIP/Paper2/TUPivotCost.lean	1EF34F405913F049	GroupOptimization.GeneralDeltaIP.Paper.S2.PivotSearch.plan_count	a590f58fcafc01a3	HELPER	Bounds the number of plans geometrically.
+GeneralDeltaIP/Paper2/TUPivotCost.lean	1EF34F405913F049	GroupOptimization.GeneralDeltaIP.Paper.S2.PivotSearch.side_lengths	a590f58fcafc01a3	HELPER	Side subsequences partition the total length.
+GeneralDeltaIP/Paper2/TUPivotCost.lean	1EF34F405913F049	GroupOptimization.GeneralDeltaIP.Paper.S2.PivotSearch.update_work	a590f58fcafc01a3	HELPER	One update costs at most three operations per entry.
+GeneralDeltaIP/Paper2/TUPivotCost.lean	1EF34F405913F049	GroupOptimization.GeneralDeltaIP.Paper.S2.PivotSearch.run_work	a590f58fcafc01a3	HELPER	A pivot run costs at most one test and a dense update per letter.
+GeneralDeltaIP/Paper2/TUPivotCost.lean	1EF34F405913F049	GroupOptimization.GeneralDeltaIP.Paper.S2.PivotSearch.support_work	a590f58fcafc01a3	HELPER	A support scan costs exactly one test per entry.
+GeneralDeltaIP/Paper2/TUPivotCost.lean	1EF34F405913F049	GroupOptimization.GeneralDeltaIP.Paper.S2.PivotSearch.trial_work	a590f58fcafc01a3	HELPER	Charges both runs and both support scans per trial.
+GeneralDeltaIP/Paper2/TUPivotCost.lean	1EF34F405913F049	GroupOptimization.GeneralDeltaIP.Paper.S2.PivotSearch.budget	a590f58fcafc01a3	HELPER	Bounds query count and total work across plans.
+GeneralDeltaIP/Paper2/TUPivotCost.lean	1EF34F405913F049	GroupOptimization.GeneralDeltaIP.Paper.S2.PivotSearch.polynomial	a590f58fcafc01a3	HELPER	Derives the n^(2t+4) field-work estimate.
+GeneralDeltaIP/Paper2/TUPivotRank.lean	A774E4D8E1FCE55F	GroupOptimization.GeneralDeltaIP.Paper.S2.PivotSearch.positions	a590f58fcafc01a3	HELPER	Collects basis positions belonging to a shore.
+GeneralDeltaIP/Paper2/TUPivotRank.lean	A774E4D8E1FCE55F	GroupOptimization.GeneralDeltaIP.Paper.S2.PivotSearch.mem_positions	a590f58fcafc01a3	HELPER	Position membership means the basis label lies on the shore.
+GeneralDeltaIP/Paper2/TUPivotRank.lean	A774E4D8E1FCE55F	GroupOptimization.GeneralDeltaIP.Paper.S2.PivotSearch.total	a590f58fcafc01a3	HELPER	Complementary position counts sum to the row count.
+GeneralDeltaIP/Paper2/TUPivotRank.lean	A774E4D8E1FCE55F	GroupOptimization.GeneralDeltaIP.Paper.S2.PivotSearch.Standard.identity	a590f58fcafc01a3	HELPER	Standard basis columns form identity.
+GeneralDeltaIP/Paper2/TUPivotRank.lean	A774E4D8E1FCE55F	GroupOptimization.GeneralDeltaIP.Paper.S2.PivotSearch.Standard.full	a590f58fcafc01a3	HELPER	Standard tableaux have full row rank.
+GeneralDeltaIP/Paper2/TUPivotRank.lean	A774E4D8E1FCE55F	GroupOptimization.GeneralDeltaIP.Paper.S2.PivotSearch.Standard.size	a590f58fcafc01a3	HELPER	Rows cannot outnumber columns in standard form.
+GeneralDeltaIP/Paper2/TUPivotRank.lean	A774E4D8E1FCE55F	GroupOptimization.GeneralDeltaIP.Paper.S2.PivotSearch.Standard.lower	a590f58fcafc01a3	HELPER	Shore basis count lower-bounds shore rank.
+GeneralDeltaIP/Paper2/TUPivotRank.lean	A774E4D8E1FCE55F	GroupOptimization.GeneralDeltaIP.Paper.S2.PivotSearch.Closed	a590f58fcafc01a3	HELPER	Defines closure under nonzero entries toward their basis labels.
+GeneralDeltaIP/Paper2/TUPivotRank.lean	A774E4D8E1FCE55F	GroupOptimization.GeneralDeltaIP.Paper.S2.PivotSearch.Closed.upper	a590f58fcafc01a3	HELPER	Closure gives the reverse shore rank inequality.
+GeneralDeltaIP/Paper2/TUPivotRank.lean	A774E4D8E1FCE55F	GroupOptimization.GeneralDeltaIP.Paper.S2.PivotSearch.update_entry	a590f58fcafc01a3	HELPER	Evaluates a normalized pivot row and all eliminated rows.
+GeneralDeltaIP/Paper2/TUPivotRank.lean	A774E4D8E1FCE55F	GroupOptimization.GeneralDeltaIP.Paper.S2.PivotSearch.update_base	a590f58fcafc01a3	HELPER	Only the pivot's basis index changes.
+GeneralDeltaIP/Paper2/TUPivotRank.lean	A774E4D8E1FCE55F	GroupOptimization.GeneralDeltaIP.Paper.S2.PivotSearch.Standard.step	a590f58fcafc01a3	HELPER	A nonzero pivot preserves standard form.
+GeneralDeltaIP/Paper2/TUPivotRank.lean	A774E4D8E1FCE55F	GroupOptimization.GeneralDeltaIP.Paper.S2.PivotSearch.action	a590f58fcafc01a3	HELPER	Constructs the elementary row transformation.
+GeneralDeltaIP/Paper2/TUPivotRank.lean	A774E4D8E1FCE55F	GroupOptimization.GeneralDeltaIP.Paper.S2.PivotSearch.as_product	a590f58fcafc01a3	HELPER	The updated tableau is the left product by that transformation.
+GeneralDeltaIP/Paper2/TUPivotRank.lean	A774E4D8E1FCE55F	GroupOptimization.GeneralDeltaIP.Paper.S2.PivotSearch.right_inverse	a590f58fcafc01a3	HELPER	New basis columns form a right inverse of the transformation.
+GeneralDeltaIP/Paper2/TUPivotRank.lean	A774E4D8E1FCE55F	GroupOptimization.GeneralDeltaIP.Paper.S2.PivotSearch.Standard.preserve	a590f58fcafc01a3	HELPER	Pivoting preserves every shore rank.
+GeneralDeltaIP/Paper2/TUPivotRank.lean	A774E4D8E1FCE55F	GroupOptimization.GeneralDeltaIP.Paper.S2.PivotSearch.Standard.preserve_tu	a590f58fcafc01a3	HELPER	Valid pivots preserve integral TU liftability.
+GeneralDeltaIP/Paper2/TUPivotReach.lean	20A9AB44891BAC2F	GroupOptimization.GeneralDeltaIP.Paper.S2.PivotSearch.GraphClosed	a590f58fcafc01a3	HELPER	Requires forward closure along every query arc.
+GeneralDeltaIP/Paper2/TUPivotReach.lean	20A9AB44891BAC2F	GroupOptimization.GeneralDeltaIP.Paper.S2.PivotSearch.reached_closed	a590f58fcafc01a3	HELPER	Reachable vertices form a closed set.
+GeneralDeltaIP/Paper2/TUPivotReach.lean	20A9AB44891BAC2F	GroupOptimization.GeneralDeltaIP.Paper.S2.PivotSearch.Query.subset	a590f58fcafc01a3	HELPER	Accepted queries place both anchors on the correct sides.
+GeneralDeltaIP/Paper2/TUPivotReach.lean	20A9AB44891BAC2F	GroupOptimization.GeneralDeltaIP.Paper.S2.PivotSearch.Query.of_closed	a590f58fcafc01a3	HELPER	A closed separating shore implies acceptance.
+GeneralDeltaIP/Paper2/TUPivotReach.lean	20A9AB44891BAC2F	GroupOptimization.GeneralDeltaIP.Paper.S2.PivotSearch.graph	a590f58fcafc01a3	HELPER	Builds the query using both pivoted supports.
+GeneralDeltaIP/Paper2/TUPivotReach.lean	20A9AB44891BAC2F	GroupOptimization.GeneralDeltaIP.Paper.S2.PivotSearch.graph_arc	a590f58fcafc01a3	HELPER	Characterizes both exchange directions and family arcs.
+GeneralDeltaIP/Paper2/TUPivotReach.lean	20A9AB44891BAC2F	GroupOptimization.GeneralDeltaIP.Paper.S2.PivotSearch.graph_iff	a590f58fcafc01a3	HELPER	Graph closure is equivalent to two shore closures and unsplit groups.
+GeneralDeltaIP/Paper2/TUPivotReach.lean	20A9AB44891BAC2F	GroupOptimization.GeneralDeltaIP.Paper.S2.PivotSearch.combine	a590f58fcafc01a3	HELPER	Concatenates pivot lists with opposite side tags.
+GeneralDeltaIP/Paper2/TUPivotReach.lean	20A9AB44891BAC2F	GroupOptimization.GeneralDeltaIP.Paper.S2.PivotSearch.combine_side	a590f58fcafc01a3	HELPER	The two side projections recover their respective lists.
+GeneralDeltaIP/Paper2/TUPivotReach.lean	20A9AB44891BAC2F	GroupOptimization.GeneralDeltaIP.Paper.S2.PivotSearch.combine_anchors	a590f58fcafc01a3	HELPER	Across-shore plans place sources and targets on opposite shores.
+GeneralDeltaIP/Paper2/TUPivotRun.lean	8D699B9178DB4F38	GroupOptimization.GeneralDeltaIP.Paper.S2.PivotSearch.growth	a590f58fcafc01a3	HELPER	One pivot increases shore basis count by at most one.
+GeneralDeltaIP/Paper2/TUPivotRun.lean	8D699B9178DB4F38	GroupOptimization.GeneralDeltaIP.Paper.S2.PivotSearch.increase	a590f58fcafc01a3	HELPER	An incoming shore pivot from outside increases the count by one.
+GeneralDeltaIP/Paper2/TUPivotRun.lean	8D699B9178DB4F38	GroupOptimization.GeneralDeltaIP.Paper.S2.PivotSearch.run_nil	a590f58fcafc01a3	HELPER	Empty runs return the initial chart.
+GeneralDeltaIP/Paper2/TUPivotRun.lean	8D699B9178DB4F38	GroupOptimization.GeneralDeltaIP.Paper.S2.PivotSearch.run_cons	a590f58fcafc01a3	HELPER	A nonempty run tests the first pivot before recursing.
+GeneralDeltaIP/Paper2/TUPivotRun.lean	8D699B9178DB4F38	GroupOptimization.GeneralDeltaIP.Paper.S2.PivotSearch.Standard.success	a590f58fcafc01a3	HELPER	Successful runs preserve standard form, ranks and TU lifts with bounded position growth.
+GeneralDeltaIP/Paper2/TUPivotRun.lean	8D699B9178DB4F38	GroupOptimization.GeneralDeltaIP.Paper.S2.PivotSearch.Across	a590f58fcafc01a3	HELPER	Requires pivots from outside a shore to inside it.
+GeneralDeltaIP/Paper2/TUPivotRun.lean	8D699B9178DB4F38	GroupOptimization.GeneralDeltaIP.Paper.S2.PivotSearch.eliminate	a590f58fcafc01a3	HELPER	Constructs a closing pivot sequence within the shore rank deficit.
+GeneralDeltaIP/Paper2/TUPivots.lean	FB5F80EDD7A0B144	GroupOptimization.GeneralDeltaIP.Paper.S2.PivotSearch.generated	a590f58fcafc01a3	HELPER	Generated queries correspond exactly to short successful paired runs.
+GeneralDeltaIP/Paper2/TUPivots.lean	FB5F80EDD7A0B144	GroupOptimization.GeneralDeltaIP.Paper.S2.PivotSearch.sound	a590f58fcafc01a3	HELPER	An accepting query yields a feasible reachable shore.
+GeneralDeltaIP/Paper2/TUPivots.lean	FB5F80EDD7A0B144	GroupOptimization.GeneralDeltaIP.Paper.S2.PivotSearch.complete	a590f58fcafc01a3	HELPER	A feasible shore yields an accepting generated query.
+GeneralDeltaIP/Paper2/TUPivots.lean	FB5F80EDD7A0B144	GroupOptimization.GeneralDeltaIP.Paper.S2.PivotSearch.decide_cut	a590f58fcafc01a3	HELPER	Equates cut existence and acceptance without nonemptiness constraints.
+GeneralDeltaIP/Paper2/TUPivots.lean	FB5F80EDD7A0B144	GroupOptimization.GeneralDeltaIP.Paper.S2.PivotSearch.decide_proper	a590f58fcafc01a3	HELPER	Extra opposite anchors encode the proper-cut convention.
+GeneralDeltaIP/Paper2/TUPivots.lean	FB5F80EDD7A0B144	GroupOptimization.GeneralDeltaIP.Paper.S2.PivotSearch.pivotClosure	a590f58fcafc01a3	HELPER	Packages field-work bounds, reachability correctness and TU preservation.
+GeneralDeltaIP/Paper2/TUPivots.lean	FB5F80EDD7A0B144	GroupOptimization.GeneralDeltaIP.Paper.S2.pivotClosureAndTU	a590f58fcafc01a3	MATCH	2.10 proves bounded search for both shore conventions and uniform certified TU recognition.
+GeneralDeltaIP/Paper2/TURecognition.lean	5F9F81EA84C40E15	GroupOptimization.GeneralDeltaIP.Paper.S2.reduction_zero	a590f58fcafc01a3	HELPER	Binary reduction detects zeros on ternary entries.
+GeneralDeltaIP/Paper2/TURecognition.lean	5F9F81EA84C40E15	GroupOptimization.GeneralDeltaIP.Paper.S2.uniqueTUSigning	a590f58fcafc01a3	HELPER	TU signings differ by row and column signs.
+GeneralDeltaIP/Paper2/TURecognition.lean	5F9F81EA84C40E15	GroupOptimization.GeneralDeltaIP.Paper.S2.signedTreePaths	a590f58fcafc01a3	HELPER	Implements constructive signed path recognition on bits.
+GeneralDeltaIP/Paper2/TURecognition.lean	5F9F81EA84C40E15	GroupOptimization.GeneralDeltaIP.Paper.S2.camionAndNetwork	a590f58fcafc01a3	MATCH	2.8 proves signing construction and uniqueness together with polynomial bit recognition and endpoint output.
+GeneralDeltaIP/Paper2/TUStars.lean	D0D6B28DF3AD342B	GroupOptimization.GeneralDeltaIP.Paper.S2.separatedCenters	a590f58fcafc01a3	HELPER	Distinct incident star centers are unequal and nonadjacent.
+GeneralDeltaIP/Paper2/TUStars.lean	D0D6B28DF3AD342B	GroupOptimization.GeneralDeltaIP.Paper.S2.refineStars	a590f58fcafc01a3	HELPER	Supplies the traced refinement program and output guarantees.
+GeneralDeltaIP/Paper2/TUStars.lean	D0D6B28DF3AD342B	GroupOptimization.GeneralDeltaIP.Paper.S2.noncrossingAndStars	a590f58fcafc01a3	MATCH	2.11 proves noncrossing and polynomial cographic refinement with the stated structural and size conditions.
+GeneralDeltaIP/Paper2/TUTrees.lean	21BAE54901BFA6A2	GroupOptimization.GeneralDeltaIP.Paper.S2.Assembly.Valid.bag_inj	a590f58fcafc01a3	HELPER	Different list positions identify different bags.
+GeneralDeltaIP/Paper2/TUTrees.lean	21BAE54901BFA6A2	GroupOptimization.GeneralDeltaIP.Paper.S2.Assembly.Valid.id_inj	a590f58fcafc01a3	HELPER	Matching bag identifiers force equal indices.
+GeneralDeltaIP/Paper2/TUTrees.lean	21BAE54901BFA6A2	GroupOptimization.GeneralDeltaIP.Paper.S2.Assembly.Valid.ends	a590f58fcafc01a3	HELPER	Every link joins two distinct indexed bags.
+GeneralDeltaIP/Paper2/TUTrees.lean	21BAE54901BFA6A2	GroupOptimization.GeneralDeltaIP.Paper.S2.Assembly.Valid.link_sign	a590f58fcafc01a3	HELPER	One relative sign makes both incident responses jointly ternary on the entire link.
+GeneralDeltaIP/Paper2/TUTrees.lean	21BAE54901BFA6A2	GroupOptimization.GeneralDeltaIP.Paper.S2.Assembly.Valid.aligned	a590f58fcafc01a3	HELPER	Synchronizes bag signs to bound every global response.
+GeneralDeltaIP/Paper2/TUTrees.lean	21BAE54901BFA6A2	GroupOptimization.GeneralDeltaIP.Paper.S2.Assembly.whole	a590f58fcafc01a3	HELPER	Stacks every bag on a chosen label indexing.
+GeneralDeltaIP/Paper2/TUTrees.lean	21BAE54901BFA6A2	GroupOptimization.GeneralDeltaIP.Paper.S2.Assembly.Valid.whole_tu	a590f58fcafc01a3	HELPER	The complete stacked matrix is TU.
+GeneralDeltaIP/Paper2/TUTrees.lean	21BAE54901BFA6A2	GroupOptimization.GeneralDeltaIP.Paper.S2.Assembly.Valid.allKernels	a590f58fcafc01a3	HELPER	All selected stacks are TU with exact integer and real kernels.
+GeneralDeltaIP/Paper2/TUTrees.lean	21BAE54901BFA6A2	GroupOptimization.GeneralDeltaIP.Paper.S2.signedLaminarTrees	a590f58fcafc01a3	MATCH	2.12 proves the uniform signed tree construction and coupled TU realizations including every rooted subtree.

@@ -10,7 +10,7 @@ fi
 "$PYTHON" -B ../trimodular/bootstrap/prepare.py
 "$PYTHON" -B bootstrap.py --check
 "$PYTHON" -B ../trimodular/low_memory.py --check
-"$PYTHON" -B audit.py --check-record
+"$PYTHON" -B audit.py --require-paper --check-record
 if [ "$#" -eq 0 ]; then
     echo "Archived evidence checked. Use --replay for a new Lean run."
     exit 0
@@ -34,4 +34,4 @@ cd "$work/general-delta"
 echo "Working in $PWD"
 export LEAN_NUM_THREADS=${LEAN_NUM_THREADS:-2}
 lake exe cache get
-"$PYTHON" -B audit.py --replay
+"$PYTHON" -B audit.py --require-paper --replay

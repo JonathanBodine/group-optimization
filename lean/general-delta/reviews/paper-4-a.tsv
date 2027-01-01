@@ -1,0 +1,228 @@
+File	SHA	Name	Label	Verdict	Scope
+GeneralDeltaChallenges/Paper4Center.lean	14D2BB02489D6BBB	GroupOptimization.GeneralDeltaIP.Paper.S4.Center.count	a590f58fcafc01a3	HELPER	Active port count for each cut rank.
+GeneralDeltaChallenges/Paper4Center.lean	14D2BB02489D6BBB	GroupOptimization.GeneralDeltaIP.Paper.S4.Center.allowed	a590f58fcafc01a3	HELPER	Allowed padded triples impose even parity at rank two.
+GeneralDeltaChallenges/Paper4Center.lean	14D2BB02489D6BBB	GroupOptimization.GeneralDeltaIP.Paper.S4.Center.Wing	a590f58fcafc01a3	HELPER	Wing data combine rank, row count and signed chart.
+GeneralDeltaChallenges/Paper4Center.lean	14D2BB02489D6BBB	GroupOptimization.GeneralDeltaIP.Paper.S4.Center.Port	a590f58fcafc01a3	HELPER	Active slots form a subtype of three indices.
+GeneralDeltaChallenges/Paper4Center.lean	14D2BB02489D6BBB	GroupOptimization.GeneralDeltaIP.Paper.S4.Center.Wing.block	a590f58fcafc01a3	HELPER	Restricts the chart extension to actual ports.
+GeneralDeltaChallenges/Paper4Center.lean	14D2BB02489D6BBB	GroupOptimization.GeneralDeltaIP.Paper.S4.Center.Wing.encode	a590f58fcafc01a3	HELPER	Encodes rank and integral chart.
+GeneralDeltaChallenges/Paper4Center.lean	14D2BB02489D6BBB	GroupOptimization.GeneralDeltaIP.Paper.S4.Center.Wing.reads	a590f58fcafc01a3	HELPER	Reads by binary row membership with inactive slots zero.
+GeneralDeltaChallenges/Paper4Center.lean	14D2BB02489D6BBB	GroupOptimization.GeneralDeltaIP.Paper.S4.Center.Valid	a590f58fcafc01a3	HELPER	Certifies cut order, TU, projection, zero fiber, uniqueness and exact range.
+GeneralDeltaChallenges/Paper4Center.lean	14D2BB02489D6BBB	GroupOptimization.GeneralDeltaIP.Paper.S4.Center.mode	a590f58fcafc01a3	HELPER	Selects primal or dual binary space.
+GeneralDeltaChallenges/Paper4Center.lean	14D2BB02489D6BBB	GroupOptimization.GeneralDeltaIP.Paper.S4.Center.Sites	a590f58fcafc01a3	HELPER	Reserves native coordinates and three slots per edge.
+GeneralDeltaChallenges/Paper4Center.lean	14D2BB02489D6BBB	GroupOptimization.GeneralDeltaIP.Paper.S4.Center.label	a590f58fcafc01a3	HELPER	Embeds original labels in the first segment.
+GeneralDeltaChallenges/Paper4Center.lean	14D2BB02489D6BBB	GroupOptimization.GeneralDeltaIP.Paper.S4.Center.slot	a590f58fcafc01a3	HELPER	Locates the three coordinates of a given edge.
+GeneralDeltaChallenges/Paper4Center.lean	14D2BB02489D6BBB	GroupOptimization.GeneralDeltaIP.Paper.S4.Center.native	a590f58fcafc01a3	HELPER	Selects labels owned by the node.
+GeneralDeltaChallenges/Paper4Center.lean	14D2BB02489D6BBB	GroupOptimization.GeneralDeltaIP.Paper.S4.Center.Bundle	a590f58fcafc01a3	HELPER	Assigns each away side a chart of matching size.
+GeneralDeltaChallenges/Paper4Center.lean	14D2BB02489D6BBB	GroupOptimization.GeneralDeltaIP.Paper.S4.Center.agrees	a590f58fcafc01a3	HELPER	Requires native agreement, wing readings and inactive zeros.
+GeneralDeltaChallenges/Paper4Center.lean	14D2BB02489D6BBB	GroupOptimization.GeneralDeltaIP.Paper.S4.Center.View	a590f58fcafc01a3	HELPER	Demands valid incident wings and gluing in both directions.
+GeneralDeltaChallenges/Paper4Center.lean	14D2BB02489D6BBB	GroupOptimization.GeneralDeltaIP.Paper.S4.Center.network	a590f58fcafc01a3	HELPER	Requires singleton nonloops and triangular triples.
+GeneralDeltaChallenges/Paper4Center.lean	14D2BB02489D6BBB	GroupOptimization.GeneralDeltaIP.Paper.S4.Center.encoded	a590f58fcafc01a3	HELPER	Packages native mask, polarity, wing data and center output.
+GeneralDeltaChallenges/Paper4Center.lean	14D2BB02489D6BBB	GroupOptimization.GeneralDeltaIP.Paper.S4.Center.answer	a590f58fcafc01a3	HELPER	Allows a primal rank-five matrix or a graphic view in either polarity.
+GeneralDeltaChallenges/Paper4Center.lean	14D2BB02489D6BBB	GroupOptimization.GeneralDeltaIP.Paper.S4.Center.Input	a590f58fcafc01a3	HELPER	Assumes TU with nonempty ground set.
+GeneralDeltaChallenges/Paper4Center.lean	14D2BB02489D6BBB	GroupOptimization.GeneralDeltaIP.Paper.S4.Center.Input.source	a590f58fcafc01a3	HELPER	Supplies dimensions and integral comparator.
+GeneralDeltaChallenges/Paper4Center.lean	14D2BB02489D6BBB	GroupOptimization.GeneralDeltaIP.Paper.S4.Center.Input.accept	a590f58fcafc01a3	HELPER	Requires one linear-size width-two tree with answers at every node.
+GeneralDeltaChallenges/Paper4Center.lean	14D2BB02489D6BBB	GroupOptimization.GeneralDeltaIP.Paper.S4.CenterWingView	a590f58fcafc01a3	MATCH	4.6 computes all centers with exact TU wing readings and both gluing directions, including the two graphic polarities and the primal rank bound.
+GeneralDeltaChallenges/Paper4Ports.lean	FC636EF5737FE2B4	GroupOptimization.GeneralDeltaIP.Paper.S4.Connected	a590f58fcafc01a3	HELPER	Requires an identity basis with connected support witnessed by spanning.
+GeneralDeltaChallenges/Paper4Ports.lean	FC636EF5737FE2B4	GroupOptimization.GeneralDeltaIP.Paper.S4.SimultaneousSigns	a590f58fcafc01a3	MATCH	4.8 returns one sign mask for both nested TU spaces with matching reductions, allowing padded reading rows.
+GeneralDeltaChallenges/Paper4Ports.lean	FC636EF5737FE2B4	GroupOptimization.GeneralDeltaIP.Paper.S4.original	a590f58fcafc01a3	HELPER	Drops summed port columns before testing independence.
+GeneralDeltaChallenges/Paper4Ports.lean	FC636EF5737FE2B4	GroupOptimization.GeneralDeltaIP.Paper.S4.Substitution	a590f58fcafc01a3	MATCH	4.9 covers primitive circuit images, full rank, exact nonzero minor magnitudes and equal caps with rational coefficients.
+GeneralDeltaChallenges/Paper4Pruning.lean	F8358ECA7DD3A964	GroupOptimization.GeneralDeltaIP.Paper.S4.Pruning.width	a590f58fcafc01a3	HELPER	Implements w with the doubled logarithmic loss.
+GeneralDeltaChallenges/Paper4Pruning.lean	F8358ECA7DD3A964	GroupOptimization.GeneralDeltaIP.Paper.S4.Pruning.limit	a590f58fcafc01a3	HELPER	Implements t including the squared logarithm.
+GeneralDeltaChallenges/Paper4Pruning.lean	F8358ECA7DD3A964	GroupOptimization.GeneralDeltaIP.Paper.S4.Pruning.Tree	a590f58fcafc01a3	HELPER	Assigns every coordinate a home on a rooted tree.
+GeneralDeltaChallenges/Paper4Pruning.lean	F8358ECA7DD3A964	GroupOptimization.GeneralDeltaIP.Paper.S4.Pruning.Tree.side	a590f58fcafc01a3	HELPER	Collects labels below the edge.
+GeneralDeltaChallenges/Paper4Pruning.lean	F8358ECA7DD3A964	GroupOptimization.GeneralDeltaIP.Paper.S4.Pruning.Tree.meets	a590f58fcafc01a3	HELPER	Tests incidence at either endpoint.
+GeneralDeltaChallenges/Paper4Pruning.lean	F8358ECA7DD3A964	GroupOptimization.GeneralDeltaIP.Paper.S4.Pruning.Tree.away	a590f58fcafc01a3	HELPER	Selects the shore facing away from the center.
+GeneralDeltaChallenges/Paper4Pruning.lean	F8358ECA7DD3A964	GroupOptimization.GeneralDeltaIP.Paper.S4.Pruning.Tree.encode	a590f58fcafc01a3	HELPER	Stores the node count, endpoints and side masks.
+GeneralDeltaChallenges/Paper4Pruning.lean	F8358ECA7DD3A964	GroupOptimization.GeneralDeltaIP.Paper.S4.Pruning.Tree.center	a590f58fcafc01a3	HELPER	Requires unit cap on each incident wing section.
+GeneralDeltaChallenges/Paper4Pruning.lean	F8358ECA7DD3A964	GroupOptimization.GeneralDeltaIP.Paper.S4.Pruning.Actions	a590f58fcafc01a3	HELPER	Records edge indices and pin choices.
+GeneralDeltaChallenges/Paper4Pruning.lean	F8358ECA7DD3A964	GroupOptimization.GeneralDeltaIP.Paper.S4.Pruning.record	a590f58fcafc01a3	HELPER	Serializes removals in execution order.
+GeneralDeltaChallenges/Paper4Pruning.lean	F8358ECA7DD3A964	GroupOptimization.GeneralDeltaIP.Paper.S4.Pruning.remove	a590f58fcafc01a3	HELPER	Zero-pads the complement minor after removal.
+GeneralDeltaChallenges/Paper4Pruning.lean	F8358ECA7DD3A964	GroupOptimization.GeneralDeltaIP.Paper.S4.Pruning.Tree.follow	a590f58fcafc01a3	HELPER	Applies successive removals to a space over either field.
+GeneralDeltaChallenges/Paper4Pruning.lean	F8358ECA7DD3A964	GroupOptimization.GeneralDeltaIP.Paper.S4.Pruning.Tree.lives	a590f58fcafc01a3	HELPER	Identifies coordinates untouched by every action.
+GeneralDeltaChallenges/Paper4Pruning.lean	F8358ECA7DD3A964	GroupOptimization.GeneralDeltaIP.Paper.S4.Pruning.Tree.restored	a590f58fcafc01a3	HELPER	Characterizes the direct sum of original sections with the live minor.
+GeneralDeltaChallenges/Paper4Pruning.lean	F8358ECA7DD3A964	GroupOptimization.GeneralDeltaIP.Paper.S4.Pruning.Tree.pruned	a590f58fcafc01a3	HELPER	Checks center, removal budget, simultaneous minors, clean wings and restoration distance.
+GeneralDeltaChallenges/Paper4Pruning.lean	F8358ECA7DD3A964	GroupOptimization.GeneralDeltaIP.Paper.S4.Pruning.reduced	a590f58fcafc01a3	HELPER	Tests half cap and discrepancy at most b+c.
+GeneralDeltaChallenges/Paper4Pruning.lean	F8358ECA7DD3A964	GroupOptimization.GeneralDeltaIP.Paper.S4.Pruning.descent	a590f58fcafc01a3	HELPER	Requires bounded order and reduction on both shores.
+GeneralDeltaChallenges/Paper4Pruning.lean	F8358ECA7DD3A964	GroupOptimization.GeneralDeltaIP.Paper.S4.Pruning.Tree.answer	a590f58fcafc01a3	HELPER	Distinguishes edge output from center, action log and final matrices.
+GeneralDeltaChallenges/Paper4Pruning.lean	F8358ECA7DD3A964	GroupOptimization.GeneralDeltaIP.Paper.S4.Pruning.Input	a590f58fcafc01a3	HELPER	Packages cap, TU comparator, discrepancy and width promises.
+GeneralDeltaChallenges/Paper4Pruning.lean	F8358ECA7DD3A964	GroupOptimization.GeneralDeltaIP.Paper.S4.Pruning.Input.source	a590f58fcafc01a3	HELPER	Pairs rational generators with comparator and tree.
+GeneralDeltaChallenges/Paper4Pruning.lean	F8358ECA7DD3A964	GroupOptimization.GeneralDeltaIP.Paper.S4.Pruning.Input.accept	a590f58fcafc01a3	HELPER	Checks the encoded answer against the input spaces.
+GeneralDeltaChallenges/Paper4Pruning.lean	F8358ECA7DD3A964	GroupOptimization.GeneralDeltaIP.Paper.S4.CapDescentOrPruning	a590f58fcafc01a3	MATCH	4.7 provides a bit algorithm for either two-sided cap descent or at most t removals with discrepancy b+c² and restoration distance 2tw.
+GeneralDeltaChallenges/Paper4Recovery.lean	E96DBB6239CE2402	GroupOptimization.GeneralDeltaIP.Paper.S4.ShortBasis	a590f58fcafc01a3	MATCH	4.3 preserves shape, independence and rational span with D!D entries, quadratic word count and fixed width.
+GeneralDeltaChallenges/Paper4Recovery.lean	E96DBB6239CE2402	GroupOptimization.GeneralDeltaIP.Paper.S4.RegularRecovery	a590f58fcafc01a3	MATCH	4.5 combines regular recovery from binary rows and from bounded-cap integral generators.
+GeneralDeltaIP/Paper4/Alternatives.lean	0BEE6BD7D49872ED	GroupOptimization.GeneralDeltaIP.Paper.S4.Center.graphic	a590f58fcafc01a3	HELPER	Visibility transfers graphicity to the observed center.
+GeneralDeltaIP/Paper4/Alternatives.lean	0BEE6BD7D49872ED	GroupOptimization.GeneralDeltaIP.Paper.S4.Center.small	a590f58fcafc01a3	HELPER	Low primal bags give observed rank at most five.
+GeneralDeltaIP/Paper4/Alternatives.lean	0BEE6BD7D49872ED	GroupOptimization.GeneralDeltaIP.Paper.S4.Center.alternatives	a590f58fcafc01a3	HELPER	Combines both graphic options with the primal rank alternative.
+GeneralDeltaIP/Paper4/Center.lean	E1171329585D1869	GroupOptimization.GeneralDeltaIP.Paper.S4.Center.encodeTree	a590f58fcafc01a3	HELPER	Computes the layout encoding from ownership and tree data.
+GeneralDeltaIP/Paper4/Center.lean	E1171329585D1869	GroupOptimization.GeneralDeltaIP.Paper.S4.Center.nativeCode	a590f58fcafc01a3	HELPER	Computes a specified node's native mask.
+GeneralDeltaIP/Paper4/Center.lean	E1171329585D1869	GroupOptimization.GeneralDeltaIP.Paper.S4.Center.allNodes	a590f58fcafc01a3	HELPER	Produces simultaneous certified outputs for every node.
+GeneralDeltaIP/Paper4/Center.lean	E1171329585D1869	GroupOptimization.GeneralDeltaIP.Paper.S4.Center.assemble	a590f58fcafc01a3	HELPER	Assembles the uniform bit procedure with a linear tree bound.
+GeneralDeltaIP/Paper4/Center.lean	E1171329585D1869	GroupOptimization.GeneralDeltaIP.Paper.S4.centerWingView	a590f58fcafc01a3	MATCH	4.6 proves the all-node center and wing construction for each nonempty TU input.
+GeneralDeltaIP/Paper4/CenterChoice.lean	4A27097AFD56FFF8	GroupOptimization.GeneralDeltaIP.Paper.S4.Center.graphChoice	a590f58fcafc01a3	HELPER	Translates recognition output to a graph or eligible low-rank fallback.
+GeneralDeltaIP/Paper4/CenterChoice.lean	4A27097AFD56FFF8	GroupOptimization.GeneralDeltaIP.Paper.S4.Center.offer	a590f58fcafc01a3	HELPER	Computes a graphicity flag and conditional answer in one polarity.
+GeneralDeltaIP/Paper4/CenterChoice.lean	4A27097AFD56FFF8	GroupOptimization.GeneralDeltaIP.Paper.S4.Center.atNode	a590f58fcafc01a3	HELPER	Selects a certified answer at a given center using both polarities.
+GeneralDeltaIP/Paper4/CenterData.lean	AA94749DE3548343	GroupOptimization.GeneralDeltaIP.Paper.S4.Center.tablesCode	a590f58fcafc01a3	HELPER	Computes section and projection generator tables on a masked shore.
+GeneralDeltaIP/Paper4/CenterData.lean	AA94749DE3548343	GroupOptimization.GeneralDeltaIP.Paper.S4.Center.meetCode	a590f58fcafc01a3	HELPER	Computes the node-edge incidence bit.
+GeneralDeltaIP/Paper4/CenterData.lean	AA94749DE3548343	GroupOptimization.GeneralDeltaIP.Paper.S4.Center.tables	a590f58fcafc01a3	HELPER	Builds sound chart families under incident shore promises.
+GeneralDeltaIP/Paper4/CenterData.lean	AA94749DE3548343	GroupOptimization.GeneralDeltaIP.Paper.S4.Center.blocks	a590f58fcafc01a3	HELPER	Packages each away mask with its wing.
+GeneralDeltaIP/Paper4/CenterData.lean	AA94749DE3548343	GroupOptimization.GeneralDeltaIP.Paper.S4.Center.blocksCode	a590f58fcafc01a3	HELPER	Extracts output blocks from computed chart facts.
+GeneralDeltaIP/Paper4/CenterRows.lean	4C5E668BB640F1FC	GroupOptimization.GeneralDeltaIP.Paper.S4.Center.facts	a590f58fcafc01a3	HELPER	Stores incidence, shore mask and raw tables per edge.
+GeneralDeltaIP/Paper4/CenterRows.lean	4C5E668BB640F1FC	GroupOptimization.GeneralDeltaIP.Paper.S4.Center.rows	a590f58fcafc01a3	HELPER	Applies observation to every generator.
+GeneralDeltaIP/Paper4/CenterRows.lean	4C5E668BB640F1FC	GroupOptimization.GeneralDeltaIP.Paper.S4.Center.span_rows	a590f58fcafc01a3	HELPER	Observed rows span exactly the center image.
+GeneralDeltaIP/Paper4/CenterRows.lean	4C5E668BB640F1FC	GroupOptimization.GeneralDeltaIP.Paper.S4.Center.observe_append	a590f58fcafc01a3	HELPER	Expands observation into four concatenated vectors.
+GeneralDeltaIP/Paper4/CenterRows.lean	4C5E668BB640F1FC	GroupOptimization.GeneralDeltaIP.Paper.S4.Center.append	a590f58fcafc01a3	HELPER	Implements binary vector concatenation.
+GeneralDeltaIP/Paper4/CenterRows.lean	4C5E668BB640F1FC	GroupOptimization.GeneralDeltaIP.Paper.S4.Center.select	a590f58fcafc01a3	HELPER	Extracts masked coordinates in increasing order.
+GeneralDeltaIP/Paper4/CenterRows.lean	4C5E668BB640F1FC	GroupOptimization.GeneralDeltaIP.Paper.S4.Center.portCode	a590f58fcafc01a3	HELPER	Computes one reading component across edges.
+GeneralDeltaIP/Paper4/CenterRows.lean	4C5E668BB640F1FC	GroupOptimization.GeneralDeltaIP.Paper.S4.Center.observeCode	a590f58fcafc01a3	HELPER	Computes all native and port coordinates of one observation.
+GeneralDeltaIP/Paper4/CenterRows.lean	4C5E668BB640F1FC	GroupOptimization.GeneralDeltaIP.Paper.S4.Center.centerCode	a590f58fcafc01a3	HELPER	Outputs observed generators in binary signing format.
+GeneralDeltaIP/Paper4/Geometry.lean	C15486FE37DCC53A	GroupOptimization.GeneralDeltaIP.Paper.S4.Center.View.range	a590f58fcafc01a3	HELPER	Characterizes attainable triples at each incident edge.
+GeneralDeltaIP/Paper4/Geometry.lean	C15486FE37DCC53A	GroupOptimization.GeneralDeltaIP.Paper.S4.Center.View.triangle	a590f58fcafc01a3	HELPER	Rank two gives a binary triangle.
+GeneralDeltaIP/Paper4/Geometry.lean	C15486FE37DCC53A	GroupOptimization.GeneralDeltaIP.Paper.S4.Center.View.geometry	a590f58fcafc01a3	HELPER	Every representing graph satisfies the required port geometry.
+GeneralDeltaIP/Paper4/Gluing.lean	B637CA8A05FA26DF	GroupOptimization.GeneralDeltaIP.Paper.S4.Center.Family	a590f58fcafc01a3	HELPER	Indexes tables by away-side sizes.
+GeneralDeltaIP/Paper4/Gluing.lean	B637CA8A05FA26DF	GroupOptimization.GeneralDeltaIP.Paper.S4.Center.bundled	a590f58fcafc01a3	HELPER	Extracts the wing of each table.
+GeneralDeltaIP/Paper4/Gluing.lean	B637CA8A05FA26DF	GroupOptimization.GeneralDeltaIP.Paper.S4.Center.sound	a590f58fcafc01a3	HELPER	Requires presentations only on incident edges.
+GeneralDeltaIP/Paper4/Gluing.lean	B637CA8A05FA26DF	GroupOptimization.GeneralDeltaIP.Paper.S4.Center.localRead	a590f58fcafc01a3	HELPER	Reads restricted coordinates linearly or returns zero off incidence.
+GeneralDeltaIP/Paper4/Gluing.lean	B637CA8A05FA26DF	GroupOptimization.GeneralDeltaIP.Paper.S4.Center.observe	a590f58fcafc01a3	HELPER	Combines native projections and three port segments linearly.
+GeneralDeltaIP/Paper4/Gluing.lean	B637CA8A05FA26DF	GroupOptimization.GeneralDeltaIP.Paper.S4.Center.seen	a590f58fcafc01a3	HELPER	Defines the observed image of the chosen space.
+GeneralDeltaIP/Paper4/Gluing.lean	B637CA8A05FA26DF	GroupOptimization.GeneralDeltaIP.Paper.S4.Center.observe_native	a590f58fcafc01a3	HELPER	Evaluates native coordinates with zero padding.
+GeneralDeltaIP/Paper4/Gluing.lean	B637CA8A05FA26DF	GroupOptimization.GeneralDeltaIP.Paper.S4.Center.observe_port	a590f58fcafc01a3	HELPER	Recovers local readings from port slots.
+GeneralDeltaIP/Paper4/Gluing.lean	B637CA8A05FA26DF	GroupOptimization.GeneralDeltaIP.Paper.S4.Center.sites	a590f58fcafc01a3	HELPER	Exhausts sites by labels and slots.
+GeneralDeltaIP/Paper4/Gluing.lean	B637CA8A05FA26DF	GroupOptimization.GeneralDeltaIP.Paper.S4.Center.observe_iff	a590f58fcafc01a3	HELPER	On global vectors agreement means equality to observation.
+GeneralDeltaIP/Paper4/Gluing.lean	B637CA8A05FA26DF	GroupOptimization.GeneralDeltaIP.Paper.S4.Center.covers	a590f58fcafc01a3	HELPER	Each nonnative coordinate lies on an incident wing.
+GeneralDeltaIP/Paper4/Gluing.lean	B637CA8A05FA26DF	GroupOptimization.GeneralDeltaIP.Paper.S4.Center.avoid	a590f58fcafc01a3	HELPER	Native coordinates avoid incident wings.
+GeneralDeltaIP/Paper4/Gluing.lean	B637CA8A05FA26DF	GroupOptimization.GeneralDeltaIP.Paper.S4.Center.sectional	a590f58fcafc01a3	HELPER	Extends section vectors by zero into the global space.
+GeneralDeltaIP/Paper4/Gluing.lean	B637CA8A05FA26DF	GroupOptimization.GeneralDeltaIP.Paper.S4.Center.rebuild	a590f58fcafc01a3	HELPER	Reconstructs a global vector from sectional pieces vanishing on natives.
+GeneralDeltaIP/Paper4/Gluing.lean	B637CA8A05FA26DF	GroupOptimization.GeneralDeltaIP.Paper.S4.Center.represents	a590f58fcafc01a3	HELPER	Sound tables supply valid wings and bidirectional representation.
+GeneralDeltaIP/Paper4/Interfaces.lean	9AED914FDC6AB26A	GroupOptimization.GeneralDeltaIP.Paper.S4.Center.map_extended	a590f58fcafc01a3	HELPER	Binary reduction commutes with extension.
+GeneralDeltaIP/Paper4/Interfaces.lean	9AED914FDC6AB26A	GroupOptimization.GeneralDeltaIP.Paper.S4.Center.truncate	a590f58fcafc01a3	HELPER	Zeros slots beyond the active arity.
+GeneralDeltaIP/Paper4/Interfaces.lean	9AED914FDC6AB26A	GroupOptimization.GeneralDeltaIP.Paper.S4.Center.trunc_iff	a590f58fcafc01a3	HELPER	Characterizes truncation by active equality and inactive zeros.
+GeneralDeltaIP/Paper4/Interfaces.lean	9AED914FDC6AB26A	GroupOptimization.GeneralDeltaIP.Paper.S4.Center.Tables.truncate_eq	a590f58fcafc01a3	HELPER	Truncating the parity triple produces the table word.
+GeneralDeltaIP/Paper4/Interfaces.lean	9AED914FDC6AB26A	GroupOptimization.GeneralDeltaIP.Paper.S4.Center.Tables.copies	a590f58fcafc01a3	HELPER	Identifies the signed block reduction as selected copies of extended rows.
+GeneralDeltaIP/Paper4/Interfaces.lean	9AED914FDC6AB26A	GroupOptimization.GeneralDeltaIP.Paper.S4.Center.Tables.lift	a590f58fcafc01a3	HELPER	Describes readings by a section coset and coefficient word.
+GeneralDeltaIP/Paper4/Interfaces.lean	9AED914FDC6AB26A	GroupOptimization.GeneralDeltaIP.Paper.S4.Center.Tables.reads_iff	a590f58fcafc01a3	HELPER	Equates block readings with evaluation on the projection.
+GeneralDeltaIP/Paper4/Interfaces.lean	9AED914FDC6AB26A	GroupOptimization.GeneralDeltaIP.Paper.S4.Center.Tables.kernel_iff	a590f58fcafc01a3	HELPER	The section is precisely the zero fiber within the projection.
+GeneralDeltaIP/Paper4/Interfaces.lean	9AED914FDC6AB26A	GroupOptimization.GeneralDeltaIP.Paper.S4.Center.Tables.range_iff	a590f58fcafc01a3	HELPER	Attainable block readings equal the allowed triples.
+GeneralDeltaIP/Paper4/Interfaces.lean	9AED914FDC6AB26A	GroupOptimization.GeneralDeltaIP.Paper.S4.Center.Tables.Presents.rank	a590f58fcafc01a3	HELPER	Presentation dimension equals cut order.
+GeneralDeltaIP/Paper4/Interfaces.lean	9AED914FDC6AB26A	GroupOptimization.GeneralDeltaIP.Paper.S4.Center.Tables.Presents.valid	a590f58fcafc01a3	HELPER	A presenting table certifies the entire wing contract.
+GeneralDeltaIP/Paper4/Order.lean	9B3CF776C117400A	GroupOptimization.GeneralDeltaIP.Paper.S4.Pruning.rank_bound	a590f58fcafc01a3	HELPER	Bounds projected rank growth by codimension of the intersection.
+GeneralDeltaIP/Paper4/Order.lean	9B3CF776C117400A	GroupOptimization.GeneralDeltaIP.Paper.S4.Pruning.binary_order	a590f58fcafc01a3	HELPER	Binary cut order increases by at most symmetric discrepancy.
+GeneralDeltaIP/Paper4/Order.lean	9B3CF776C117400A	GroupOptimization.GeneralDeltaIP.Paper.S4.Pruning.low	a590f58fcafc01a3	HELPER	Transfers comparator width two to the rational bound w.
+GeneralDeltaIP/Paper4/Order.lean	9B3CF776C117400A	GroupOptimization.GeneralDeltaIP.Paper.S4.Pruning.split	a590f58fcafc01a3	HELPER	Detects two nonunit section caps.
+GeneralDeltaIP/Paper4/Order.lean	9B3CF776C117400A	GroupOptimization.GeneralDeltaIP.Paper.S4.Pruning.rho_match	a590f58fcafc01a3	HELPER	Transports projection cap across equal sets.
+GeneralDeltaIP/Paper4/Order.lean	9B3CF776C117400A	GroupOptimization.GeneralDeltaIP.Paper.S4.Pruning.half	a590f58fcafc01a3	HELPER	Opposite section failure implies half cap and the stated discrepancy.
+GeneralDeltaIP/Paper4/Order.lean	9B3CF776C117400A	GroupOptimization.GeneralDeltaIP.Paper.S4.Pruning.descend	a590f58fcafc01a3	HELPER	Both failed sections produce a descent certificate.
+GeneralDeltaIP/Paper4/Order.lean	9B3CF776C117400A	GroupOptimization.GeneralDeltaIP.Paper.S4.Pruning.Tree.from_parent	a590f58fcafc01a3	HELPER	The parent sees the stored shore.
+GeneralDeltaIP/Paper4/Order.lean	9B3CF776C117400A	GroupOptimization.GeneralDeltaIP.Paper.S4.Pruning.Tree.from_child	a590f58fcafc01a3	HELPER	The child sees its complement.
+GeneralDeltaIP/Paper4/Order.lean	9B3CF776C117400A	GroupOptimization.GeneralDeltaIP.Paper.S4.Pruning.has_center	a590f58fcafc01a3	HELPER	Absence of two-sided failure guarantees a center.
+GeneralDeltaIP/Paper4/Order.lean	9B3CF776C117400A	GroupOptimization.GeneralDeltaIP.Paper.S4.Pruning.away_order	a590f58fcafc01a3	HELPER	Bounds rational cut order in either orientation.
+GeneralDeltaIP/Paper4/Patch.lean	E3213AAE8184A5F6	GroupOptimization.GeneralDeltaIP.Paper.S4.Pruning.apart	a590f58fcafc01a3	HELPER	Different incident wings are disjoint.
+GeneralDeltaIP/Paper4/Patch.lean	E3213AAE8184A5F6	GroupOptimization.GeneralDeltaIP.Paper.S4.Pruning.slice_mem	a590f58fcafc01a3	HELPER	Characterizes complement slices by lifts with optional pinning.
+GeneralDeltaIP/Paper4/Patch.lean	E3213AAE8184A5F6	GroupOptimization.GeneralDeltaIP.Paper.S4.Pruning.remove_mem	a590f58fcafc01a3	HELPER	Adds zero padding to the complement lift criterion.
+GeneralDeltaIP/Paper4/Patch.lean	E3213AAE8184A5F6	GroupOptimization.GeneralDeltaIP.Paper.S4.Pruning.patch	a590f58fcafc01a3	HELPER	Replaces a wing by its original section.
+GeneralDeltaIP/Paper4/Patch.lean	E3213AAE8184A5F6	GroupOptimization.GeneralDeltaIP.Paper.S4.Pruning.patch_bound	a590f58fcafc01a3	HELPER	Patching costs at most twice the original cut order in discrepancy.
+GeneralDeltaIP/Paper4/Patch.lean	E3213AAE8184A5F6	GroupOptimization.GeneralDeltaIP.Paper.S4.Pruning.lives_append	a590f58fcafc01a3	HELPER	One extra removal excludes precisely its wing from live coordinates.
+GeneralDeltaIP/Paper4/Patch.lean	E3213AAE8184A5F6	GroupOptimization.GeneralDeltaIP.Paper.S4.Pruning.restored_empty	a590f58fcafc01a3	HELPER	Empty restoration leaves the original space unchanged.
+GeneralDeltaIP/Paper4/Patch.lean	E3213AAE8184A5F6	GroupOptimization.GeneralDeltaIP.Paper.S4.Pruning.restored_step	a590f58fcafc01a3	HELPER	Patching a live wing maintains the restoration predicate.
+GeneralDeltaIP/Paper4/Ports.lean	3DD4ED4B2E97831A	GroupOptimization.GeneralDeltaIP.Paper.S4.linked_of_chart	a590f58fcafc01a3	HELPER	Chart connectivity implies linked dual space.
+GeneralDeltaIP/Paper4/Ports.lean	3DD4ED4B2E97831A	GroupOptimization.GeneralDeltaIP.Paper.S4.of_dual_eq	a590f58fcafc01a3	HELPER	Dual equality recovers the original spaces.
+GeneralDeltaIP/Paper4/Ports.lean	3DD4ED4B2E97831A	GroupOptimization.GeneralDeltaIP.Paper.S4.silent_row	a590f58fcafc01a3	HELPER	Appending a zero row preserves rational span.
+GeneralDeltaIP/Paper4/Ports.lean	3DD4ED4B2E97831A	GroupOptimization.GeneralDeltaIP.Paper.S4.cap_pair	a590f58fcafc01a3	HELPER	Both the private and extended spaces have unit cap.
+GeneralDeltaIP/Paper4/Ports.lean	3DD4ED4B2E97831A	GroupOptimization.GeneralDeltaIP.Paper.S4.common	a590f58fcafc01a3	HELPER	One coordinate mask aligns both nested pairs.
+GeneralDeltaIP/Paper4/Ports.lean	3DD4ED4B2E97831A	GroupOptimization.GeneralDeltaIP.Paper.S4.simultaneousSigns	a590f58fcafc01a3	MATCH	4.8 implements simultaneous signing with a uniform program and a shared output mask.
+GeneralDeltaIP/Paper4/Ports.lean	3DD4ED4B2E97831A	GroupOptimization.GeneralDeltaIP.Paper.S4.substitution	a590f58fcafc01a3	MATCH	4.9 proves the circuit rule, independence, exact magnitude equality and cap identity for connected blocks.
+GeneralDeltaIP/Paper4/Pruning.lean	9A85AD5C0CE5D487	GroupOptimization.GeneralDeltaIP.Paper.S4.Pruning.atCenter	a590f58fcafc01a3	HELPER	Runs pruning after selecting a center.
+GeneralDeltaIP/Paper4/Pruning.lean	9A85AD5C0CE5D487	GroupOptimization.GeneralDeltaIP.Paper.S4.Pruning.program	a590f58fcafc01a3	HELPER	Combines split detection and the center procedure.
+GeneralDeltaIP/Paper4/Pruning.lean	9A85AD5C0CE5D487	GroupOptimization.GeneralDeltaIP.Paper.S4.capDescentOrPruning	a590f58fcafc01a3	MATCH	4.7 constructs the promised polynomial bit procedure at every positive fixed cap and discrepancy budget.
+GeneralDeltaIP/Paper4/Reading.lean	A0C8FEFED03D2E47	GroupOptimization.GeneralDeltaIP.Paper.S4.Center.Tables	a590f58fcafc01a3	HELPER	Stores binary section and projection matrices.
+GeneralDeltaIP/Paper4/Reading.lean	A0C8FEFED03D2E47	GroupOptimization.GeneralDeltaIP.Paper.S4.Center.Tables.d	a590f58fcafc01a3	HELPER	Counts independent residual pivots.
+GeneralDeltaIP/Paper4/Reading.lean	A0C8FEFED03D2E47	GroupOptimization.GeneralDeltaIP.Paper.S4.Center.Tables.base	a590f58fcafc01a3	HELPER	Constructs the unsigned chart from both matrices.
+GeneralDeltaIP/Paper4/Reading.lean	A0C8FEFED03D2E47	GroupOptimization.GeneralDeltaIP.Paper.S4.Center.Tables.wing	a590f58fcafc01a3	HELPER	Signs the chart for the output wing.
+GeneralDeltaIP/Paper4/Reading.lean	A0C8FEFED03D2E47	GroupOptimization.GeneralDeltaIP.Paper.S4.Center.Tables.Certified	a590f58fcafc01a3	HELPER	Requires the binary pair to be tagged.
+GeneralDeltaIP/Paper4/Reading.lean	A0C8FEFED03D2E47	GroupOptimization.GeneralDeltaIP.Paper.S4.Center.Tables.Presents	a590f58fcafc01a3	HELPER	Links a certified pair to the actual section and projection.
+GeneralDeltaIP/Paper4/Reading.lean	A0C8FEFED03D2E47	GroupOptimization.GeneralDeltaIP.Paper.S4.Center.Tables.width	a590f58fcafc01a3	HELPER	Certification bounds quotient dimension by two.
+GeneralDeltaIP/Paper4/Reading.lean	A0C8FEFED03D2E47	GroupOptimization.GeneralDeltaIP.Paper.S4.Center.Tables.signs	a590f58fcafc01a3	HELPER	Signing produces a signed chart reducing to the base.
+GeneralDeltaIP/Paper4/Reading.lean	A0C8FEFED03D2E47	GroupOptimization.GeneralDeltaIP.Paper.S4.Center.Tables.coordinate	a590f58fcafc01a3	HELPER	Reads one residual pivot linearly with zero padding.
+GeneralDeltaIP/Paper4/Reading.lean	A0C8FEFED03D2E47	GroupOptimization.GeneralDeltaIP.Paper.S4.Center.Tables.reading	a590f58fcafc01a3	HELPER	Combines two linear readings with the parity entry.
+GeneralDeltaIP/Paper4/Reading.lean	A0C8FEFED03D2E47	GroupOptimization.GeneralDeltaIP.Paper.S4.Center.Tables.pair	a590f58fcafc01a3	HELPER	Forms the selected quotient representative.
+GeneralDeltaIP/Paper4/Reading.lean	A0C8FEFED03D2E47	GroupOptimization.GeneralDeltaIP.Paper.S4.Center.Tables.word	a590f58fcafc01a3	HELPER	Builds a rank-dependent padded triple.
+GeneralDeltaIP/Paper4/Reading.lean	A0C8FEFED03D2E47	GroupOptimization.GeneralDeltaIP.Paper.S4.Center.Tables.permitted	a590f58fcafc01a3	HELPER	Every coefficient word satisfies the port constraints.
+GeneralDeltaIP/Paper4/Reading.lean	A0C8FEFED03D2E47	GroupOptimization.GeneralDeltaIP.Paper.S4.Center.Tables.read_zero	a590f58fcafc01a3	HELPER	Section vectors vanish at each residual coordinate.
+GeneralDeltaIP/Paper4/Reading.lean	A0C8FEFED03D2E47	GroupOptimization.GeneralDeltaIP.Paper.S4.Center.Tables.zero	a590f58fcafc01a3	HELPER	The entire reading vanishes on the section.
+GeneralDeltaIP/Paper4/Reading.lean	A0C8FEFED03D2E47	GroupOptimization.GeneralDeltaIP.Paper.S4.Center.Tables.residual_pair	a590f58fcafc01a3	HELPER	Section reduction fixes the representative.
+GeneralDeltaIP/Paper4/Reading.lean	A0C8FEFED03D2E47	GroupOptimization.GeneralDeltaIP.Paper.S4.Center.Tables.coord_pair	a590f58fcafc01a3	HELPER	Residual coordinates extract exactly the active coefficients.
+GeneralDeltaIP/Paper4/Reading.lean	A0C8FEFED03D2E47	GroupOptimization.GeneralDeltaIP.Paper.S4.Center.Tables.read_pair	a590f58fcafc01a3	HELPER	Representative readings produce their words.
+GeneralDeltaIP/Paper4/Reading.lean	A0C8FEFED03D2E47	GroupOptimization.GeneralDeltaIP.Paper.S4.Center.Tables.read_eq	a590f58fcafc01a3	HELPER	Readings are constant on representative cosets.
+GeneralDeltaIP/Paper4/Reading.lean	A0C8FEFED03D2E47	GroupOptimization.GeneralDeltaIP.Paper.S4.Center.Tables.project_iff	a590f58fcafc01a3	HELPER	Projection membership is representability modulo the section.
+GeneralDeltaIP/Paper4/Reading.lean	A0C8FEFED03D2E47	GroupOptimization.GeneralDeltaIP.Paper.S4.Center.Tables.normalize	a590f58fcafc01a3	HELPER	Dropping inactive coefficients preserves the representative.
+GeneralDeltaIP/Paper4/Reading.lean	A0C8FEFED03D2E47	GroupOptimization.GeneralDeltaIP.Paper.S4.Center.Tables.permitted_iff	a590f58fcafc01a3	HELPER	Allowed words are reconstructed from their first two slots.
+GeneralDeltaIP/Paper4/ReadingCode.lean	D8E02002A27B9851	GroupOptimization.GeneralDeltaIP.Paper.S4.Center.Tables.raw	a590f58fcafc01a3	HELPER	Encodes dimension and both binary matrices.
+GeneralDeltaIP/Paper4/ReadingCode.lean	D8E02002A27B9851	GroupOptimization.GeneralDeltaIP.Paper.S4.Center.Tables.pivotsCode	a590f58fcafc01a3	HELPER	Computes the ordered list of residual pivot positions.
+GeneralDeltaIP/Paper4/ReadingCode.lean	D8E02002A27B9851	GroupOptimization.GeneralDeltaIP.Paper.S4.Center.Tables.coordinateCode	a590f58fcafc01a3	HELPER	Extracts a residual coordinate bit.
+GeneralDeltaIP/Paper4/ReadingCode.lean	D8E02002A27B9851	GroupOptimization.GeneralDeltaIP.Paper.S4.Center.Tables.readingCode	a590f58fcafc01a3	HELPER	Computes a specified triple entry.
+GeneralDeltaIP/Paper4/ReadingCode.lean	D8E02002A27B9851	GroupOptimization.GeneralDeltaIP.Paper.S4.Center.Tables.wingCode	a590f58fcafc01a3	HELPER	Computes the signed wing encoding in binary time.
+GeneralDeltaIP/Paper4/Recovery.lean	BB7EA818E515BD33	GroupOptimization.GeneralDeltaIP.Paper.S4.Task	a590f58fcafc01a3	HELPER	Packages full-row-rank bounded-cap integral input.
+GeneralDeltaIP/Paper4/Recovery.lean	BB7EA818E515BD33	GroupOptimization.GeneralDeltaIP.Paper.S4.Task.dim	a590f58fcafc01a3	HELPER	Uses the sum of input dimensions for complexity.
+GeneralDeltaIP/Paper4/Recovery.lean	BB7EA818E515BD33	GroupOptimization.GeneralDeltaIP.Paper.S4.Task.src	a590f58fcafc01a3	HELPER	Serializes integral input with dimensions.
+GeneralDeltaIP/Paper4/Recovery.lean	BB7EA818E515BD33	GroupOptimization.GeneralDeltaIP.Paper.S4.Task.words	a590f58fcafc01a3	HELPER	Bounds source words polynomially in dimensions.
+GeneralDeltaIP/Paper4/Recovery.lean	BB7EA818E515BD33	GroupOptimization.GeneralDeltaIP.Paper.S4.Task.accept	a590f58fcafc01a3	HELPER	Tests rank, equality of spans, entry, word and width bounds.
+GeneralDeltaIP/Paper4/Recovery.lean	BB7EA818E515BD33	GroupOptimization.GeneralDeltaIP.Paper.S4.Task.ok	a590f58fcafc01a3	HELPER	The shortening output satisfies all acceptance conditions.
+GeneralDeltaIP/Paper4/Recovery.lean	BB7EA818E515BD33	GroupOptimization.GeneralDeltaIP.Paper.S4.shortBasis	a590f58fcafc01a3	MATCH	4.3 supplies the strong program returning explicit bounded integral generators of the same rank and shape.
+GeneralDeltaIP/Paper4/Recovery.lean	BB7EA818E515BD33	GroupOptimization.GeneralDeltaIP.Paper.S4.regularRecovery	a590f58fcafc01a3	MATCH	4.5 supplies both binary and integral input procedures with explicit TU output.
+GeneralDeltaIP/Paper4/Run.lean	D1ED267C0BABAFBF	GroupOptimization.GeneralDeltaIP.Paper.S4.Pruning.finished	a590f58fcafc01a3	HELPER	Requires a legal trace and matrices spanning the two final minors.
+GeneralDeltaIP/Paper4/Run.lean	D1ED267C0BABAFBF	GroupOptimization.GeneralDeltaIP.Paper.S4.Pruning.noCode	a590f58fcafc01a3	HELPER	Constructs a constant false termination marker.
+GeneralDeltaIP/Paper4/Run.lean	D1ED267C0BABAFBF	GroupOptimization.GeneralDeltaIP.Paper.S4.Pruning.stop	a590f58fcafc01a3	HELPER	Returns unchanged generators at a clean stopping state.
+GeneralDeltaIP/Paper4/Run.lean	D1ED267C0BABAFBF	GroupOptimization.GeneralDeltaIP.Paper.S4.Pruning.Can	a590f58fcafc01a3	HELPER	States uniform solvability under cap and score bounds.
+GeneralDeltaIP/Paper4/Run.lean	D1ED267C0BABAFBF	GroupOptimization.GeneralDeltaIP.Paper.S4.Pruning.resume	a590f58fcafc01a3	HELPER	Prepends an update to a recursive solution.
+GeneralDeltaIP/Paper4/Run.lean	D1ED267C0BABAFBF	GroupOptimization.GeneralDeltaIP.Paper.S4.Pruning.run	a590f58fcafc01a3	HELPER	Solves every fixed score budget at bounded cap.
+GeneralDeltaIP/Paper4/Run.lean	D1ED267C0BABAFBF	GroupOptimization.GeneralDeltaIP.Paper.S4.Pruning.comparator	a590f58fcafc01a3	HELPER	Computes binary generators of the integral comparator reduction.
+GeneralDeltaIP/Paper4/Score.lean	EFE6542093E4E2B8	GroupOptimization.GeneralDeltaIP.Paper.S4.Pruning.budget	a590f58fcafc01a3	HELPER	Weights log cap twice for strict progress.
+GeneralDeltaIP/Paper4/Score.lean	EFE6542093E4E2B8	GroupOptimization.GeneralDeltaIP.Paper.S4.Pruning.reserve	a590f58fcafc01a3	HELPER	Weights log cap once for the discrepancy bound.
+GeneralDeltaIP/Paper4/Score.lean	EFE6542093E4E2B8	GroupOptimization.GeneralDeltaIP.Paper.S4.Pruning.bad	a590f58fcafc01a3	HELPER	Tests failure on the slice opposite the removal choice.
+GeneralDeltaIP/Paper4/Score.lean	EFE6542093E4E2B8	GroupOptimization.GeneralDeltaIP.Paper.S4.Pruning.improve	a590f58fcafc01a3	HELPER	Derives weak and strict bounds for the two scores.
+GeneralDeltaIP/Paper4/Score.lean	EFE6542093E4E2B8	GroupOptimization.GeneralDeltaIP.Paper.S4.Pruning.improves	a590f58fcafc01a3	HELPER	Combines nonincreasing reserve and decreasing budget.
+GeneralDeltaIP/Paper4/Score.lean	EFE6542093E4E2B8	GroupOptimization.GeneralDeltaIP.Paper.S4.Pruning.imp_change	a590f58fcafc01a3	HELPER	Transports both score inequalities to equal shores.
+GeneralDeltaIP/Paper4/Score.lean	EFE6542093E4E2B8	GroupOptimization.GeneralDeltaIP.Paper.S4.Pruning.fail_change	a590f58fcafc01a3	HELPER	Transports failed exactness to equal shores.
+GeneralDeltaIP/Paper4/Score.lean	EFE6542093E4E2B8	GroupOptimization.GeneralDeltaIP.Paper.S4.Pruning.step	a590f58fcafc01a3	HELPER	Complementary slicing improves both scores in the required senses.
+GeneralDeltaIP/Paper4/Score.lean	EFE6542093E4E2B8	GroupOptimization.GeneralDeltaIP.Paper.S4.Pruning.decrease	a590f58fcafc01a3	HELPER	Padded removal preserves cap and reserve bounds and strictly drops budget.
+GeneralDeltaIP/Paper4/Search.lean	99EF3064F0560147	GroupOptimization.GeneralDeltaIP.Paper.S4.Pruning.unit	a590f58fcafc01a3	HELPER	Tests unit cap of the shore section.
+GeneralDeltaIP/Paper4/Search.lean	99EF3064F0560147	GroupOptimization.GeneralDeltaIP.Paper.S4.Pruning.tests	a590f58fcafc01a3	HELPER	Stores both oriented tests per edge.
+GeneralDeltaIP/Paper4/Search.lean	99EF3064F0560147	GroupOptimization.GeneralDeltaIP.Paper.S4.Pruning.incident	a590f58fcafc01a3	HELPER	Equates endpoint tests with the away-section requirement.
+GeneralDeltaIP/Paper4/Search.lean	99EF3064F0560147	GroupOptimization.GeneralDeltaIP.Paper.S4.Pruning.unitCodeAt	a590f58fcafc01a3	HELPER	Computes an individual section cap test.
+GeneralDeltaIP/Paper4/Search.lean	99EF3064F0560147	GroupOptimization.GeneralDeltaIP.Paper.S4.Pruning.testsCode	a590f58fcafc01a3	HELPER	Computes all oriented edge tests.
+GeneralDeltaIP/Paper4/Search.lean	99EF3064F0560147	GroupOptimization.GeneralDeltaIP.Paper.S4.Pruning.splitAt	a590f58fcafc01a3	HELPER	Decides a particular two-sided failure.
+GeneralDeltaIP/Paper4/Search.lean	99EF3064F0560147	GroupOptimization.GeneralDeltaIP.Paper.S4.Pruning.splitCode	a590f58fcafc01a3	HELPER	Tests existence of a descent edge.
+GeneralDeltaIP/Paper4/Search.lean	99EF3064F0560147	GroupOptimization.GeneralDeltaIP.Paper.S4.Pruning.chooseSplit	a590f58fcafc01a3	HELPER	Outputs a selected split index with its branch tag.
+GeneralDeltaIP/Paper4/Search.lean	99EF3064F0560147	GroupOptimization.GeneralDeltaIP.Paper.S4.Pruning.centerAt	a590f58fcafc01a3	HELPER	Decides the center predicate at one node.
+GeneralDeltaIP/Paper4/Search.lean	99EF3064F0560147	GroupOptimization.GeneralDeltaIP.Paper.S4.Pruning.chooseCenter	a590f58fcafc01a3	HELPER	Outputs a selected center index.
+GeneralDeltaIP/Paper4/Trace.lean	EB97BF2C58526BA7	GroupOptimization.GeneralDeltaIP.Paper.S4.Pruning.Trace	a590f58fcafc01a3	HELPER	Allows termination on clean wings or recursion after an incident failure.
+GeneralDeltaIP/Paper4/Trace.lean	EB97BF2C58526BA7	GroupOptimization.GeneralDeltaIP.Paper.S4.Pruning.Trace.bounds	a590f58fcafc01a3	HELPER	Controls length, cap, reserve and final cleanliness.
+GeneralDeltaIP/Paper4/Trace.lean	EB97BF2C58526BA7	GroupOptimization.GeneralDeltaIP.Paper.S4.Pruning.erased	a590f58fcafc01a3	HELPER	Requires zeros on all removed labels.
+GeneralDeltaIP/Paper4/Trace.lean	EB97BF2C58526BA7	GroupOptimization.GeneralDeltaIP.Paper.S4.Pruning.erased_step	a590f58fcafc01a3	HELPER	Extends erasure through one removal.
+GeneralDeltaIP/Paper4/Trace.lean	EB97BF2C58526BA7	GroupOptimization.GeneralDeltaIP.Paper.S4.Pruning.erased_slice	a590f58fcafc01a3	HELPER	Both slices on an erased wing are trivial.
+GeneralDeltaIP/Paper4/Trace.lean	EB97BF2C58526BA7	GroupOptimization.GeneralDeltaIP.Paper.S4.Pruning.History	a590f58fcafc01a3	HELPER	Tracks distinct incident removals, erasure and restoration cost.
+GeneralDeltaIP/Paper4/Trace.lean	EB97BF2C58526BA7	GroupOptimization.GeneralDeltaIP.Paper.S4.Pruning.History.start	a590f58fcafc01a3	HELPER	Initializes the history on the original space.
+GeneralDeltaIP/Paper4/Trace.lean	EB97BF2C58526BA7	GroupOptimization.GeneralDeltaIP.Paper.S4.Pruning.History.more	a590f58fcafc01a3	HELPER	Extends the history with a failed wing.
+GeneralDeltaIP/Paper4/Trace.lean	EB97BF2C58526BA7	GroupOptimization.GeneralDeltaIP.Paper.S4.Pruning.Trace.history	a590f58fcafc01a3	HELPER	Propagates a prior history through a complete trace.
+GeneralDeltaIP/Paper4/Trace.lean	EB97BF2C58526BA7	GroupOptimization.GeneralDeltaIP.Paper.S4.Pruning.square	a590f58fcafc01a3	HELPER	Bounds natural log-floor by its square.
+GeneralDeltaIP/Paper4/Trace.lean	EB97BF2C58526BA7	GroupOptimization.GeneralDeltaIP.Paper.S4.Pruning.enough	a590f58fcafc01a3	HELPER	The starting budget fits the stated removal limit.
+GeneralDeltaIP/Paper4/Trace.lean	EB97BF2C58526BA7	GroupOptimization.GeneralDeltaIP.Paper.S4.Pruning.Trace.sound	a590f58fcafc01a3	HELPER	Every trace from the chosen center satisfies the full pruning guarantee.
+GeneralDeltaIP/Paper4/Update.lean	AFEB857241936B3A	GroupOptimization.GeneralDeltaIP.Paper.S4.Pruning.sec_pad	a590f58fcafc01a3	HELPER	Sectioning the retained side cancels zero padding.
+GeneralDeltaIP/Paper4/Update.lean	AFEB857241936B3A	GroupOptimization.GeneralDeltaIP.Paper.S4.Pruning.pin_dual	a590f58fcafc01a3	HELPER	Implements pinning by duality and unpinned removal.
+GeneralDeltaIP/Paper4/Update.lean	AFEB857241936B3A	GroupOptimization.GeneralDeltaIP.Paper.S4.Pruning.rational_keep	a590f58fcafc01a3	HELPER	Computes the rational unpinned minor in original dimensions.
+GeneralDeltaIP/Paper4/Update.lean	AFEB857241936B3A	GroupOptimization.GeneralDeltaIP.Paper.S4.Pruning.rational_update	a590f58fcafc01a3	HELPER	Computes rational generators for either removal.
+GeneralDeltaIP/Paper4/Update.lean	AFEB857241936B3A	GroupOptimization.GeneralDeltaIP.Paper.S4.Pruning.binary_update	a590f58fcafc01a3	HELPER	Computes binary generators for either removal.
+GeneralDeltaIP/Paper4/Update.lean	AFEB857241936B3A	GroupOptimization.GeneralDeltaIP.Paper.S4.Pruning.update	a590f58fcafc01a3	HELPER	Updates both encoded matrices with the same mask and pin bit.
+GeneralDeltaIP/Paper4/Visible.lean	88D8BFF810773DD0	GroupOptimization.GeneralDeltaIP.Paper.S4.Center.layout	a590f58fcafc01a3	HELPER	Uses the signed tree and home map as a pruning layout.
+GeneralDeltaIP/Paper4/Visible.lean	88D8BFF810773DD0	GroupOptimization.GeneralDeltaIP.Paper.S4.Center.wing_eq	a590f58fcafc01a3	HELPER	Identifies incident away labels with display shores.
+GeneralDeltaIP/Paper4/Visible.lean	88D8BFF810773DD0	GroupOptimization.GeneralDeltaIP.Paper.S4.Center.reverse	a590f58fcafc01a3	HELPER	Transfers the shore marking to the dual.
+GeneralDeltaIP/Paper4/Visible.lean	88D8BFF810773DD0	GroupOptimization.GeneralDeltaIP.Paper.S4.Center.markers	a590f58fcafc01a3	HELPER	Both chosen polarities carry marked incident shores.
+GeneralDeltaIP/Paper4/Visible.lean	88D8BFF810773DD0	GroupOptimization.GeneralDeltaIP.Paper.S4.Center.by_port	a590f58fcafc01a3	HELPER	A qualifying wing functional is observable from its node.
+GeneralDeltaIP/Paper4/Visible.lean	88D8BFF810773DD0	GroupOptimization.GeneralDeltaIP.Paper.S4.Center.seen_by_node	a590f58fcafc01a3	HELPER	Every center coordinate is observable locally.
+GeneralDeltaIP/Paper4/Wing.lean	D686E1E5E64626F8	GroupOptimization.GeneralDeltaIP.Paper.S4.Pruning.marks	a590f58fcafc01a3	HELPER	Collects failure flags across away sides.
+GeneralDeltaIP/Paper4/Wing.lean	D686E1E5E64626F8	GroupOptimization.GeneralDeltaIP.Paper.S4.Pruning.trouble	a590f58fcafc01a3	HELPER	Requires incidence and failed cleanliness.
+GeneralDeltaIP/Paper4/Wing.lean	D686E1E5E64626F8	GroupOptimization.GeneralDeltaIP.Paper.S4.Pruning.choose_pin	a590f58fcafc01a3	HELPER	The selected pin addresses a failed slice.
+GeneralDeltaIP/Paper4/Wing.lean	D686E1E5E64626F8	GroupOptimization.GeneralDeltaIP.Paper.S4.Pruning.awayCode	a590f58fcafc01a3	HELPER	Computes the oriented shore mask.
+GeneralDeltaIP/Paper4/Wing.lean	D686E1E5E64626F8	GroupOptimization.GeneralDeltaIP.Paper.S4.Pruning.marksCode	a590f58fcafc01a3	HELPER	Computes the table of wing flags.
+GeneralDeltaIP/Paper4/Wing.lean	D686E1E5E64626F8	GroupOptimization.GeneralDeltaIP.Paper.S4.Pruning.troubleAt	a590f58fcafc01a3	HELPER	Decides a specific incident failure.
+GeneralDeltaIP/Paper4/Wing.lean	D686E1E5E64626F8	GroupOptimization.GeneralDeltaIP.Paper.S4.Pruning.troubleCode	a590f58fcafc01a3	HELPER	Tests whether any wing needs removal.
+GeneralDeltaIP/Paper4/Wing.lean	D686E1E5E64626F8	GroupOptimization.GeneralDeltaIP.Paper.S4.Pruning.chooseWing	a590f58fcafc01a3	HELPER	Computes an incident edge and pin witnessing failure.

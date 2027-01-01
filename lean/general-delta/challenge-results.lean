@@ -20006,3 +20006,443 @@ import GeneralDeltaIP.All
 #print GroupOptimization.GeneralDeltaIP.FractionalSolvers
 #check GroupOptimization.GeneralDeltaIP.fractionalSolvers
 #print axioms GroupOptimization.GeneralDeltaIP.fractionalSolvers
+
+-- Theorem 1.5 · Labelled box optimization and least-modulus affine pricing (PROVED)
+#print GroupOptimization.GeneralDeltaIP.Paper.S1.BoxAndPricing
+#check GroupOptimization.GeneralDeltaIP.Paper.S1.boxAndPricing
+#print axioms GroupOptimization.GeneralDeltaIP.Paper.S1.boxAndPricing
+
+-- Problem 1.4 · Labelled box optimization (PROVED)
+#print GroupOptimization.GeneralDeltaIP.Paper.S1.BoxSolver
+#check GroupOptimization.GeneralDeltaIP.Paper.S1.boxSolver
+#print axioms GroupOptimization.GeneralDeltaIP.Paper.S1.boxSolver
+
+-- Theorem 1.5 · Pricing on one slice (PROVED)
+#print GroupOptimization.GeneralDeltaIP.Paper.S1.Slice.LeastModulus
+#check GroupOptimization.GeneralDeltaIP.Paper.S1.Slice.leastModulus
+#print axioms GroupOptimization.GeneralDeltaIP.Paper.S1.Slice.leastModulus
+
+-- Proposition 2.3 · Duality, metric properties, and 2-adic calculus (PROVED)
+#print GroupOptimization.GeneralDeltaIP.Paper.S2.DualityAndCharts
+#check GroupOptimization.GeneralDeltaIP.Paper.S2.dualityAndCharts
+#print axioms GroupOptimization.GeneralDeltaIP.Paper.S2.dualityAndCharts
+
+-- Theorem 2.4 · Fraction-free Bareiss elimination, Cramer bordering, and Euclidean HNF (PROVED)
+#print GroupOptimization.GeneralDeltaIP.Paper.S2.FractionFreeLinearAlgebra
+#check GroupOptimization.GeneralDeltaIP.Paper.S2.fractionFreeLinearAlgebra
+#print axioms GroupOptimization.GeneralDeltaIP.Paper.S2.fractionFreeLinearAlgebra
+
+-- Lemma 2.5 · Short flag bases and surjective lattice equations (PROVED)
+#print GroupOptimization.GeneralDeltaIP.Paper.S2.ShortFlag.ShortFlagBases
+#check GroupOptimization.GeneralDeltaIP.Paper.S2.ShortFlag.shortFlagBases
+#print axioms GroupOptimization.GeneralDeltaIP.Paper.S2.ShortFlag.shortFlagBases
+
+-- Theorem 2.6 · Common lattice quotient and intersection/sum cap bounds (PROVED)
+#print GroupOptimization.GeneralDeltaIP.Paper.S2.Common.CommonLatticeQuotient
+#check GroupOptimization.GeneralDeltaIP.Paper.S2.Common.commonLatticeQuotient
+#print axioms GroupOptimization.GeneralDeltaIP.Paper.S2.Common.commonLatticeQuotient
+
+-- Theorem 2.7 · Short-price rounding and certifying LP (PROVED)
+#print GroupOptimization.GeneralDeltaIP.Paper.S2.RoundingAndLP
+#check GroupOptimization.GeneralDeltaIP.Paper.S2.roundingAndLP
+#print axioms GroupOptimization.GeneralDeltaIP.Paper.S2.roundingAndLP
+
+-- Lemma 2.8 · Camion signing and constructive network recognition (PROVED)
+#print GroupOptimization.GeneralDeltaIP.Paper.S2.CamionAndNetwork
+#check GroupOptimization.GeneralDeltaIP.Paper.S2.camionAndNetwork
+#print axioms GroupOptimization.GeneralDeltaIP.Paper.S2.camionAndNetwork
+
+-- Lemma 2.9 · Triangle unsplitting and signed TU factorization (PROVED)
+#print GroupOptimization.GeneralDeltaIP.Paper.S2.UnsplittingAndFactors
+#check GroupOptimization.GeneralDeltaIP.Paper.S2.unsplittingAndFactors
+#print axioms GroupOptimization.GeneralDeltaIP.Paper.S2.unsplittingAndFactors
+
+-- Lemma 2.10 · Bounded-order pivot-closure cut search and TU recognition (PROVED)
+#print GroupOptimization.GeneralDeltaIP.Paper.S2.PivotClosureAndTU
+#check GroupOptimization.GeneralDeltaIP.Paper.S2.pivotClosureAndTU
+#print axioms GroupOptimization.GeneralDeltaIP.Paper.S2.pivotClosureAndTU
+
+-- Lemma 2.11 · Non-crossing 3-edge cuts and cographic star refinement (PROVED)
+#print GroupOptimization.GeneralDeltaIP.Paper.S2.NoncrossingAndStars
+#check GroupOptimization.GeneralDeltaIP.Paper.S2.noncrossingAndStars
+#print axioms GroupOptimization.GeneralDeltaIP.Paper.S2.noncrossingAndStars
+
+-- Theorem 2.12 · Linear-size signed laminar sum trees and coupled TU kernels (PROVED)
+#print GroupOptimization.GeneralDeltaIP.Paper.S2.SignedLaminarTrees
+#check GroupOptimization.GeneralDeltaIP.Paper.S2.signedLaminarTrees
+#print axioms GroupOptimization.GeneralDeltaIP.Paper.S2.signedLaminarTrees
+
+-- Theorem 3.2 · 2-adic flag-nonregularity bound and branch-width comparison (PROVED)
+#print GroupOptimization.GeneralDeltaIP.Paper.S3.ValuationBounds
+#check GroupOptimization.GeneralDeltaIP.Paper.S3.valuationBounds
+#print axioms GroupOptimization.GeneralDeltaIP.Paper.S3.valuationBounds
+
+-- Proposition 3.3 · Linear regular-distance bound at bounded branch-width (PROVED)
+#print GroupOptimization.GeneralDeltaIP.Paper.S3.LinearDistance
+#check GroupOptimization.GeneralDeltaIP.Paper.S3.linearDistance
+#print axioms GroupOptimization.GeneralDeltaIP.Paper.S3.linearDistance
+
+-- Lemma 3.4 · Local comparison bound and exact finite-size replacement (PROVED)
+#print GroupOptimization.GeneralDeltaIP.Paper.S3.ComparisonReplacement
+#check GroupOptimization.GeneralDeltaIP.Paper.S3.comparisonReplacement
+#print axioms GroupOptimization.GeneralDeltaIP.Paper.S3.comparisonReplacement
+
+-- Corollary 3.5 · Minimal counterexample cut concentration (PROVED)
+#print GroupOptimization.GeneralDeltaIP.Paper.S3.Concentration
+#check GroupOptimization.GeneralDeltaIP.Paper.S3.concentration
+#print axioms GroupOptimization.GeneralDeltaIP.Paper.S3.concentration
+
+-- Proposition 3.7 · Regular-piece attachment, internally 4-connected reduction, and compression stability (PROVED)
+#print GroupOptimization.GeneralDeltaIP.Paper.S3.StructuralReductions
+#check GroupOptimization.GeneralDeltaIP.Paper.S3.structuralReductions
+#print axioms GroupOptimization.GeneralDeltaIP.Paper.S3.structuralReductions
+
+-- Lemma 3.8 · Spanning-clique structure and regular distance (PROVED)
+#print GroupOptimization.GeneralDeltaIP.Paper.S3.SpanningClique
+#check GroupOptimization.GeneralDeltaIP.Paper.S3.spanningClique
+#print axioms GroupOptimization.GeneralDeltaIP.Paper.S3.spanningClique
+
+-- Lemma 3.9 · Modular binary cliques and triangle-cell decomposition (PROVED)
+#print GroupOptimization.GeneralDeltaIP.Paper.S3.ModularCliques
+#check GroupOptimization.GeneralDeltaIP.Paper.S3.modularCliques
+#print axioms GroupOptimization.GeneralDeltaIP.Paper.S3.modularCliques
+
+-- Corollary 3.10 · Pair-join exclusion under compression stability (PROVED)
+#print GroupOptimization.GeneralDeltaIP.Paper.S3.ExcludeJoins
+#check GroupOptimization.GeneralDeltaIP.Paper.S3.excludeJoins
+#print axioms GroupOptimization.GeneralDeltaIP.Paper.S3.excludeJoins
+
+-- Lemma 3.11 · Two-disjoint-column-basis prediction (PROVED)
+#print GroupOptimization.GeneralDeltaIP.Paper.S3.Prediction
+#check GroupOptimization.GeneralDeltaIP.Paper.S3.prediction
+#print axioms GroupOptimization.GeneralDeltaIP.Paper.S3.prediction
+
+-- Lemma 3.12 · Rooted sets and adjacent spares in a clique model (PROVED)
+#print GroupOptimization.GeneralDeltaIP.Paper.S3.RootedSpares
+#check GroupOptimization.GeneralDeltaIP.Paper.S3.rootedSpares
+#print axioms GroupOptimization.GeneralDeltaIP.Paper.S3.rootedSpares
+
+-- Lemma 3.13 · Simultaneous pair repair for binary relations (PROVED)
+#print GroupOptimization.GeneralDeltaIP.Paper.S3.SimultaneousRepair
+#check GroupOptimization.GeneralDeltaIP.Paper.S3.simultaneousRepair
+#print axioms GroupOptimization.GeneralDeltaIP.Paper.S3.simultaneousRepair
+
+-- Theorem 3.14 · Uniform triangle-display approximation and clique exclusion (PROVED)
+#print GroupOptimization.GeneralDeltaIP.Paper.S3.UniformClique
+#check GroupOptimization.GeneralDeltaIP.Paper.S3.uniformClique
+#print axioms GroupOptimization.GeneralDeltaIP.Paper.S3.uniformClique
+
+-- Theorem 3.14 · Reduction to one improvement step (PROVED)
+#print GroupOptimization.GeneralDeltaIP.Paper.S3.UniformReduction
+#check GroupOptimization.GeneralDeltaIP.Paper.S3.uniformReduction
+#print axioms GroupOptimization.GeneralDeltaIP.Paper.S3.uniformReduction
+
+-- Lemma 3.15 · Linear size, exact d-strand restrictions, and strand pruning under grid exclusions (PROVED)
+#print GroupOptimization.GeneralDeltaIP.Paper.S3.GridExclusions
+#check GroupOptimization.GeneralDeltaIP.Paper.S3.gridExclusions
+#print axioms GroupOptimization.GeneralDeltaIP.Paper.S3.gridExclusions
+
+-- Theorem 3.16 · GridProjections (PROVED)
+#print GroupOptimization.GeneralDeltaIP.Paper.S3.GridProjections
+#check GroupOptimization.GeneralDeltaIP.Paper.S3.gridProjections
+#print axioms GroupOptimization.GeneralDeltaIP.Paper.S3.gridProjections
+
+-- Theorem 3.16 · UniformMenger (PROVED)
+#print GroupOptimization.GeneralDeltaIP.Paper.S3.Menger.UniformMenger
+#check GroupOptimization.GeneralDeltaIP.Paper.S3.Menger.uniformMenger
+#print axioms GroupOptimization.GeneralDeltaIP.Paper.S3.Menger.uniformMenger
+
+-- Theorem 3.16 · OrientationMachine (PROVED)
+#print GroupOptimization.GeneralDeltaIP.Paper.S3.Subwall.Program.OrientationMachine
+#check GroupOptimization.GeneralDeltaIP.Paper.S3.Subwall.Program.orientationMachine
+#print axioms GroupOptimization.GeneralDeltaIP.Paper.S3.Subwall.Program.orientationMachine
+
+-- Theorem 3.16 · ExtractionMachine (PROVED)
+#print GroupOptimization.GeneralDeltaIP.Paper.S3.Subwall.Program.Input.ExtractionMachine
+#check GroupOptimization.GeneralDeltaIP.Paper.S3.Subwall.Program.Input.extractionMachine
+#print axioms GroupOptimization.GeneralDeltaIP.Paper.S3.Subwall.Program.Input.extractionMachine
+
+-- Theorem 3.16 · Binary grid minors and exact rational subdivided-wall projections (PROVED)
+#print GroupOptimization.GeneralDeltaIP.Paper.S3.GridAndWallExtraction
+#check GroupOptimization.GeneralDeltaIP.Paper.S3.gridAndWallExtraction
+#print axioms GroupOptimization.GeneralDeltaIP.Paper.S3.gridAndWallExtraction
+
+-- Lemma 3.17 · Sparsity of separated square-grid readings (PROVED)
+#print GroupOptimization.GeneralDeltaIP.Paper.S3.Sparse.SeparatedReadings
+#check GroupOptimization.GeneralDeltaIP.Paper.S3.Sparse.separatedReadings
+#print axioms GroupOptimization.GeneralDeltaIP.Paper.S3.Sparse.separatedReadings
+
+-- Lemma 3.18 · Polynomial-time simultaneous block decomposition (PROVED)
+#print GroupOptimization.GeneralDeltaIP.Paper.S3.PolynomialBlocks
+#check GroupOptimization.GeneralDeltaIP.Paper.S3.polynomialBlocks
+#print axioms GroupOptimization.GeneralDeltaIP.Paper.S3.polynomialBlocks
+
+-- Theorem 3.19 · Localized binary display and proportional regular square patch (PROVED)
+#print GroupOptimization.GeneralDeltaIP.Paper.S3.Localization.LocalizedDisplay
+#check GroupOptimization.GeneralDeltaIP.Paper.S3.Localization.localizedDisplay
+#print axioms GroupOptimization.GeneralDeltaIP.Paper.S3.Localization.localizedDisplay
+
+-- Lemma 3.20 · Flat dividing subwalls and rural divisions (PROVED)
+#print GroupOptimization.GeneralDeltaIP.Paper.S3.FlatDividingWalls
+#check GroupOptimization.GeneralDeltaIP.Paper.S3.flatDividingWalls
+#print axioms GroupOptimization.GeneralDeltaIP.Paper.S3.flatDividingWalls
+
+-- Theorem 3.21 · From localized regular patch to Plane or Layered configurations (PROVED)
+#print GroupOptimization.GeneralDeltaIP.Paper.S3.FromLocalizedPatch
+#check GroupOptimization.GeneralDeltaIP.Paper.S3.fromLocalizedPatch
+#print axioms GroupOptimization.GeneralDeltaIP.Paper.S3.fromLocalizedPatch
+
+-- Lemma 3.22 · Two-interval hitting andk-track linear layouts (PROVED)
+#print GroupOptimization.GeneralDeltaIP.Paper.S3.HittingLayout
+#check GroupOptimization.GeneralDeltaIP.Paper.S3.hittingLayout
+#print axioms GroupOptimization.GeneralDeltaIP.Paper.S3.hittingLayout
+
+-- Lemma 3.24 · Laminar/sparse-difference interpolation and grid boundary rank bounds (PROVED)
+#print GroupOptimization.GeneralDeltaIP.Paper.S3.Boundary.InterpolationAndGrids
+#check GroupOptimization.GeneralDeltaIP.Paper.S3.Boundary.interpolationAndGrids
+#print axioms GroupOptimization.GeneralDeltaIP.Paper.S3.Boundary.interpolationAndGrids
+
+-- Theorem 3.25 · Plane and Layered spaces lie near pair joins (PROVED)
+#print GroupOptimization.GeneralDeltaIP.Paper.S3.PlaneOrLayered
+#check GroupOptimization.GeneralDeltaIP.Paper.S3.planeOrLayered
+#print axioms GroupOptimization.GeneralDeltaIP.Paper.S3.planeOrLayered
+
+-- Lemma 4.3 · Strongly polynomial basis shortening (PROVED)
+#print GroupOptimization.GeneralDeltaIP.Paper.S4.ShortBasis
+#check GroupOptimization.GeneralDeltaIP.Paper.S4.shortBasis
+#print axioms GroupOptimization.GeneralDeltaIP.Paper.S4.shortBasis
+
+-- Theorem 4.5 · Explicit regular binary recovery (PROVED)
+#print GroupOptimization.GeneralDeltaIP.Paper.S4.RegularRecovery
+#check GroupOptimization.GeneralDeltaIP.Paper.S4.regularRecovery
+#print axioms GroupOptimization.GeneralDeltaIP.Paper.S4.regularRecovery
+
+-- Lemma 4.6 · Center–wing view of a TU sum tree (PROVED)
+#print GroupOptimization.GeneralDeltaIP.Paper.S4.CenterWingView
+#check GroupOptimization.GeneralDeltaIP.Paper.S4.centerWingView
+#print axioms GroupOptimization.GeneralDeltaIP.Paper.S4.centerWingView
+
+-- Lemma 4.7 · Cap descent or center pruning (PROVED)
+#print GroupOptimization.GeneralDeltaIP.Paper.S4.CapDescentOrPruning
+#check GroupOptimization.GeneralDeltaIP.Paper.S4.capDescentOrPruning
+#print axioms GroupOptimization.GeneralDeltaIP.Paper.S4.capDescentOrPruning
+
+-- Lemma 4.8 · Simultaneous signing of connected port-extended TU blocks (PROVED)
+#print GroupOptimization.GeneralDeltaIP.Paper.S4.SimultaneousSigns
+#check GroupOptimization.GeneralDeltaIP.Paper.S4.simultaneousSigns
+#print axioms GroupOptimization.GeneralDeltaIP.Paper.S4.simultaneousSigns
+
+-- Lemma 4.9 · Exact minor-set invariance under connected TU-block substitution (PROVED)
+#print GroupOptimization.GeneralDeltaIP.Paper.S4.Substitution
+#check GroupOptimization.GeneralDeltaIP.Paper.S4.substitution
+#print axioms GroupOptimization.GeneralDeltaIP.Paper.S4.substitution
+
+-- Theorem 5.1 · Self-contained directed cylindrical wall theorem (PROVED)
+#print GroupOptimization.GeneralDeltaIP.Paper.S5.Cylindrical
+#check GroupOptimization.GeneralDeltaIP.Paper.S5.cylindrical
+#print axioms GroupOptimization.GeneralDeltaIP.Paper.S5.cylindrical
+
+-- Lemma 5.2 · Bramble quotient reduction for rooted walls (PROVED)
+#print GroupOptimization.GeneralDeltaIP.Paper.S5.Rooted
+#check GroupOptimization.GeneralDeltaIP.Paper.S5.rooted
+#print axioms GroupOptimization.GeneralDeltaIP.Paper.S5.rooted
+
+-- Theorem 5.3 · Subgroup-transversal Erdős–Pósa theorem for directed multigraphs (PROVED)
+#print GroupOptimization.GeneralDeltaIP.Paper.S5.DirectedGains
+#check GroupOptimization.GeneralDeltaIP.Paper.S5.directedGains
+#print axioms GroupOptimization.GeneralDeltaIP.Paper.S5.directedGains
+
+-- Lemma 5.4 · Pfaffian port-walk Erdős–Pósa lemma (PROVED)
+#print GroupOptimization.GeneralDeltaIP.Paper.S5.Ports
+#check GroupOptimization.GeneralDeltaIP.Paper.S5.ports
+#print axioms GroupOptimization.GeneralDeltaIP.Paper.S5.ports
+
+-- Theorem 5.5 · Signed-pair binary-vs-lift gain-spectrum Erdős–Pósa theorem (PROVED)
+#print GroupOptimization.GeneralDeltaIP.Paper.S5.Spectrum
+#check GroupOptimization.GeneralDeltaIP.Paper.S5.spectrum
+#print axioms GroupOptimization.GeneralDeltaIP.Paper.S5.spectrum
+
+-- Lemma 5.6 · Multi-prime tensor nonvanishing, common-value cubes, and group indicator lifting (PROVED)
+#print GroupOptimization.GeneralDeltaIP.Paper.S5.CubeTools
+#check GroupOptimization.GeneralDeltaIP.Paper.S5.cubeTools
+#print axioms GroupOptimization.GeneralDeltaIP.Paper.S5.cubeTools
+
+-- Theorem 5.7 · Multi-prime set-lattice transversal theorem (PROVED)
+#print GroupOptimization.GeneralDeltaIP.Paper.S5.PrimeTransversal
+#check GroupOptimization.GeneralDeltaIP.Paper.S5.primeTransversal
+#print axioms GroupOptimization.GeneralDeltaIP.Paper.S5.primeTransversal
+
+-- Theorem 5.8 · Bounded-arity uncrossing set-lattice transversal theorem (per-pattern defaults) (PROVED)
+#print GroupOptimization.GeneralDeltaIP.Paper.S5.DefaultTransversal
+#check GroupOptimization.GeneralDeltaIP.Paper.S5.defaultTransversal
+#print axioms GroupOptimization.GeneralDeltaIP.Paper.S5.defaultTransversal
+
+-- Theorem 5.8 · Counterexample under the empty-pattern-only reading (PROVED)
+#print GroupOptimization.GeneralDeltaIP.Paper.S5.EmptyOnlyFails
+#check GroupOptimization.GeneralDeltaIP.Paper.S5.emptyOnlyFails
+#print axioms GroupOptimization.GeneralDeltaIP.Paper.S5.emptyOnlyFails
+
+-- Lemma 5.9 · Group-convolution submodularity of TU three-terminal tables (PROVED)
+#print GroupOptimization.GeneralDeltaIP.Paper.S5.ChildConvolution
+#check GroupOptimization.GeneralDeltaIP.Paper.S5.childConvolution
+#print axioms GroupOptimization.GeneralDeltaIP.Paper.S5.childConvolution
+
+-- Theorem 6.1 · Localization and coherent signed TU block box oracles (PROVED)
+#print GroupOptimization.GeneralDeltaIP.Paper.S6.LocalizationAndOracles
+#check GroupOptimization.GeneralDeltaIP.Paper.S6.localizationAndOracles
+#print axioms GroupOptimization.GeneralDeltaIP.Paper.S6.localizationAndOracles
+
+-- Lemma 6.2 · Two-sided abelian-group constructive exchange and concave proximity (PROVED)
+#print GroupOptimization.GeneralDeltaIP.Paper.S6.ExchangeAndProximity
+#check GroupOptimization.GeneralDeltaIP.Paper.S6.exchangeAndProximity
+#print axioms GroupOptimization.GeneralDeltaIP.Paper.S6.exchangeAndProximity
+
+-- Theorem 6.3 · DenseInput (PROVED)
+#print GroupOptimization.GeneralDeltaIP.Paper.S6.Arity.Local.Splice.DenseInput
+#check GroupOptimization.GeneralDeltaIP.Paper.S6.Arity.Local.Splice.denseInput
+#print axioms GroupOptimization.GeneralDeltaIP.Paper.S6.Arity.Local.Splice.denseInput
+
+-- Theorem 6.3 · SparseInput (PROVED)
+#print GroupOptimization.GeneralDeltaIP.Paper.S6.Arity.Local.Splice.SparseInput
+#check GroupOptimization.GeneralDeltaIP.Paper.S6.Arity.Local.Splice.sparseInput
+#print axioms GroupOptimization.GeneralDeltaIP.Paper.S6.Arity.Local.Splice.sparseInput
+
+-- Theorem 6.3 · PartitionCode (PROVED)
+#print GroupOptimization.GeneralDeltaIP.Paper.S6.Arity.PartitionCode
+#check GroupOptimization.GeneralDeltaIP.Paper.S6.Arity.partitionCode
+#print axioms GroupOptimization.GeneralDeltaIP.Paper.S6.Arity.partitionCode
+
+-- Theorem 6.3 · WingCode (PROVED)
+#print GroupOptimization.GeneralDeltaIP.Paper.S6.Arity.Local.WingCode
+#check GroupOptimization.GeneralDeltaIP.Paper.S6.Arity.Local.wingCode
+#print axioms GroupOptimization.GeneralDeltaIP.Paper.S6.Arity.Local.wingCode
+
+-- Theorem 6.3 · Replacement (PROVED)
+#print GroupOptimization.GeneralDeltaIP.Paper.S6.Arity.Local.Replacement
+#check GroupOptimization.GeneralDeltaIP.Paper.S6.Arity.Local.replacement
+#print axioms GroupOptimization.GeneralDeltaIP.Paper.S6.Arity.Local.replacement
+
+-- Theorem 6.3 · RawCode (PROVED)
+#print GroupOptimization.GeneralDeltaIP.Paper.S6.Arity.Local.RawCode
+#check GroupOptimization.GeneralDeltaIP.Paper.S6.Arity.Local.rawCode
+#print axioms GroupOptimization.GeneralDeltaIP.Paper.S6.Arity.Local.rawCode
+
+-- Theorem 6.3 · NetworkCode (PROVED)
+#print GroupOptimization.GeneralDeltaIP.Paper.S6.Arity.Local.NetworkCode
+#check GroupOptimization.GeneralDeltaIP.Paper.S6.Arity.Local.networkCode
+#print axioms GroupOptimization.GeneralDeltaIP.Paper.S6.Arity.Local.networkCode
+
+-- Theorem 6.3 · BatchCode (PROVED)
+#print GroupOptimization.GeneralDeltaIP.Paper.S6.Arity.Local.BatchCode
+#check GroupOptimization.GeneralDeltaIP.Paper.S6.Arity.Local.batchCode
+#print axioms GroupOptimization.GeneralDeltaIP.Paper.S6.Arity.Local.batchCode
+
+-- Theorem 6.3 · ChartCode (PROVED)
+#print GroupOptimization.GeneralDeltaIP.Paper.S6.Arity.Local.Explicit.ChartCode
+#check GroupOptimization.GeneralDeltaIP.Paper.S6.Arity.Local.Explicit.chartCode
+#print axioms GroupOptimization.GeneralDeltaIP.Paper.S6.Arity.Local.Explicit.chartCode
+
+-- Theorem 6.3 · CompleteCode (PROVED)
+#print GroupOptimization.GeneralDeltaIP.Paper.S6.Arity.Local.Explicit.CompleteCode
+#check GroupOptimization.GeneralDeltaIP.Paper.S6.Arity.Local.Explicit.completeCode
+#print axioms GroupOptimization.GeneralDeltaIP.Paper.S6.Arity.Local.Explicit.completeCode
+
+-- Theorem 6.3 · Simultaneous (PROVED)
+#print GroupOptimization.GeneralDeltaIP.Paper.S6.Arity.Local.Splice.Simultaneous
+#check GroupOptimization.GeneralDeltaIP.Paper.S6.Arity.Local.Splice.simultaneous
+#print axioms GroupOptimization.GeneralDeltaIP.Paper.S6.Arity.Local.Splice.simultaneous
+
+-- Theorem 6.3 · Componentwise (PROVED)
+#print GroupOptimization.GeneralDeltaIP.Paper.S6.Arity.Local.Splice.Componentwise
+#check GroupOptimization.GeneralDeltaIP.Paper.S6.Arity.Local.Splice.componentwise
+#print axioms GroupOptimization.GeneralDeltaIP.Paper.S6.Arity.Local.Splice.componentwise
+
+-- Theorem 6.3 · Exact arity reduction and negative-cycle minor spectrum (PROVED)
+#print GroupOptimization.GeneralDeltaIP.Paper.S6.Arity.Local.ArityReduction
+#check GroupOptimization.GeneralDeltaIP.Paper.S6.Arity.Local.arityReduction
+#print axioms GroupOptimization.GeneralDeltaIP.Paper.S6.Arity.Local.arityReduction
+
+-- Lemma 6.4 · Step-exchange tables, local truncation, and potential/flow proximity (PROVED)
+#print GroupOptimization.GeneralDeltaIP.Paper.S6.Tables.ExchangeLemma
+#check GroupOptimization.GeneralDeltaIP.Paper.S6.Tables.exchangeLemma
+#print axioms GroupOptimization.GeneralDeltaIP.Paper.S6.Tables.exchangeLemma
+
+-- Lemma 6.5 · Planar three-terminal flow and tension realizations (PROVED)
+#print GroupOptimization.GeneralDeltaIP.Paper.S6.Planar.Realizations
+#check GroupOptimization.GeneralDeltaIP.Paper.S6.Planar.realizations
+#print axioms GroupOptimization.GeneralDeltaIP.Paper.S6.Planar.realizations
+
+-- Lemma 6.6 · Weighted stable-set pricing and simultaneous labelled stable-set lists (PROVED)
+#print GroupOptimization.GeneralDeltaIP.Paper.S6.WeightedAndLists
+#check GroupOptimization.GeneralDeltaIP.Paper.S6.weightedAndLists
+#print axioms GroupOptimization.GeneralDeltaIP.Paper.S6.weightedAndLists
+
+-- Theorem 6.7 · Simultaneous lists for signed-pair potential systems with three-terminal tables (PROVED)
+#print GroupOptimization.GeneralDeltaIP.Paper.S6.Potential.Simultaneous
+#check GroupOptimization.GeneralDeltaIP.Paper.S6.Potential.simultaneous
+#print axioms GroupOptimization.GeneralDeltaIP.Paper.S6.Potential.simultaneous
+
+-- Lemma 6.8(3) · Consistency on short arcs (PROVED)
+#print GroupOptimization.GeneralDeltaIP.Paper.S6.Orders.ShortPotentials
+#check GroupOptimization.GeneralDeltaIP.Paper.S6.Orders.shortPotentials
+#print axioms GroupOptimization.GeneralDeltaIP.Paper.S6.Orders.shortPotentials
+
+-- Lemma 6.8(3) · Counterexample for unrestricted arcs (PROVED)
+#print GroupOptimization.GeneralDeltaIP.Paper.S6.Orders.UnrestrictedFails
+#check GroupOptimization.GeneralDeltaIP.Paper.S6.Orders.unrestrictedFails
+#print axioms GroupOptimization.GeneralDeltaIP.Paper.S6.Orders.unrestrictedFails
+
+-- Lemma 6.8 · Ternary-LP cut certificates, multiplicative-weights tolls, and ordered-partition DAGs (short-arc consistency) (PROVED)
+#print GroupOptimization.GeneralDeltaIP.Paper.S6.Primitives
+#check GroupOptimization.GeneralDeltaIP.Paper.S6.primitives
+#print axioms GroupOptimization.GeneralDeltaIP.Paper.S6.primitives
+
+-- Theorem 6.9 · Strongly polynomial signed-balance three-terminal exchange solver (PROVED)
+#print GroupOptimization.GeneralDeltaIP.Paper.S6.Balance.StrongSolver
+#check GroupOptimization.GeneralDeltaIP.Paper.S6.Balance.strongSolver
+#print axioms GroupOptimization.GeneralDeltaIP.Paper.S6.Balance.strongSolver
+
+-- Proposition 6.10 · Strongly polynomial TU labelled box optimization (PROVED)
+#print GroupOptimization.GeneralDeltaIP.Paper.S6.SimultaneousTU
+#check GroupOptimization.GeneralDeltaIP.Paper.S6.simultaneousTU
+#print axioms GroupOptimization.GeneralDeltaIP.Paper.S6.simultaneousTU
+
+-- Theorem 7.1 · Priced box interpolation from bounded conformal splitting (PROVED)
+#print GroupOptimization.GeneralDeltaIP.Paper.S7.Priced
+#check GroupOptimization.GeneralDeltaIP.Paper.S7.priced
+#print axioms GroupOptimization.GeneralDeltaIP.Paper.S7.priced
+
+-- Lemma 7.2 · Longest-partition conformal splitting test and zero-gain Graver bound (PROVED)
+#print GroupOptimization.GeneralDeltaIP.Paper.S7.LongestSplitting
+#check GroupOptimization.GeneralDeltaIP.Paper.S7.longestSplitting
+#print axioms GroupOptimization.GeneralDeltaIP.Paper.S7.longestSplitting
+
+-- Lemma 7.3 · Elementary flatness and interior residue-lattice gain attainment (PROVED)
+#print GroupOptimization.GeneralDeltaIP.Paper.S7.FlatnessAndAttainment
+#check GroupOptimization.GeneralDeltaIP.Paper.S7.flatnessAndAttainment
+#print axioms GroupOptimization.GeneralDeltaIP.Paper.S7.flatnessAndAttainment
+
+-- Lemma 7.4 · Fractional vs. integral packing of positive TU circuits (PROVED)
+#print GroupOptimization.GeneralDeltaIP.Paper.S7.CircuitPacking
+#check GroupOptimization.GeneralDeltaIP.Paper.S7.circuitPacking
+#print axioms GroupOptimization.GeneralDeltaIP.Paper.S7.circuitPacking
+
+-- Proposition 7.5 · Zero-residue word-gain width transfer on TU kernel boxes (PROVED)
+#print GroupOptimization.GeneralDeltaIP.Paper.S7.WidthTransfer
+#check GroupOptimization.GeneralDeltaIP.Paper.S7.widthTransfer
+#print axioms GroupOptimization.GeneralDeltaIP.Paper.S7.widthTransfer
+
+-- Theorem 7.6 · Binary rounding on TU sections and signed-copy conformal splitting (PROVED)
+#print GroupOptimization.GeneralDeltaIP.Paper.S7.RoundingAndSplitting
+#check GroupOptimization.GeneralDeltaIP.Paper.S7.roundingAndSplitting
+#print axioms GroupOptimization.GeneralDeltaIP.Paper.S7.roundingAndSplitting
+
+-- Lemma 7.7 · Bounded zero-pinning to a TU kernel on coherent signed TU kernel blocks (PROVED)
+#print GroupOptimization.GeneralDeltaIP.Paper.S7.ZeroPinning
+#check GroupOptimization.GeneralDeltaIP.Paper.S7.zeroPinning
+#print axioms GroupOptimization.GeneralDeltaIP.Paper.S7.zeroPinning
+
+-- Lemma 7.8 · TU section selection on signed potential copies (PROVED)
+#print GroupOptimization.GeneralDeltaIP.Paper.S7.SectionSelection
+#check GroupOptimization.GeneralDeltaIP.Paper.S7.sectionSelection
+#print axioms GroupOptimization.GeneralDeltaIP.Paper.S7.sectionSelection

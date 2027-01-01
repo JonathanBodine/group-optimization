@@ -1,11 +1,105 @@
 # Scope and proof variations
 
-The research metadata is pinned in [sources.json](sources.json). The starting
-point is the [fixed-bound result](https://github.com/JonathanBodine/strongly-polynomial-lp/blob/314fc39a32930481696a0e547513b9f4892b1053/facts/a590f58fcafc01a3.md)
-and related accepted records. There was no general-Δ manuscript in this
-snapshot. Names below refer to records, so a new manuscript can change
-the numbering and outline without changing the Lean dependencies. These
-notes distinguish changes in proof from restrictions in the statements.
+The [paper index](PAPER.md) is keyed to the 1 January 2027 manuscript.
+Its links open the actual Lean statements and proofs. A proof can reuse
+an earlier theorem, prove a stronger version, or take a different route
+through the mathematics. The last column identifies those choices for
+each result. The notes below explain the ones most relevant to an audit.
+
+## Qualifications to the printed statements
+
+* **Theorem 5.8, pp. 66–67.** The proof needs a free label at **each**
+  pattern realized by a term. At the empty pattern that label must be zero.
+  This is the convention in Paper I. The sum of free labels then gives the
+  polynomial used in the [transversal proof](PAPER.md#section-5).
+  Under the reading that requires only a free zero label at the empty
+  pattern, use the trivial group, the full power set, reward `F(S) = |S|`
+  and one singleton term charging one per selected element. Uncrossing
+  holds with equality, and net reward is zero. The positive singletons
+  require an arbitrarily large transversal. Lean proves both claims
+  [separately](PAPER.md#the-default-condition-in-theorem-58).
+* **Lemma 6.8(3), pp. 75–77.** The diagram and crossing bounds hold.
+  The implication from radius to potential consistency needs a length
+  restriction. Routes through the centre together with an internal arc
+  of length below ½ form a closed walk of length below one. Such walks
+  have gain zero. [One potential](PAPER.md#potentials-inside-a-piece-in-lemma-683)
+  works simultaneously on these arcs. On a zero-length, zero-gain digon,
+  a parallel arc of length one and gain one modulo two meets the cycle
+  lower bound but makes global consistency impossible. Lean checks this
+  example as well. The [proof of Theorem 6.9](PAPER.md#section-6) uses
+  small-input pricing and does not need the unrestricted claim on p. 77.
+
+The proof of Theorem 1.3 imports neither of these statements. Its
+[challenge](challenge-general-delta.lean) remains unchanged.
+
+## Proofs that need a different step
+
+* **Theorem 2.12.** The [signed tree construction](PAPER.md#section-2)
+  from Paper I gives at most `2n` bags and `13n` occurrences. Counting
+  directly on proper trees avoids the final accounting step in the
+  manuscript and implies the advertised bounds of `10n` and `61n`.
+* **Lemma 3.11.** The two candidate row interpolants need not agree.
+  [The formal proof](PAPER.md#section-3) chooses the applicable
+  interpolant for each row, then corrects the two basis column sets.
+  Subtracting both interpolants in succession could change a row
+  that the first one already corrected.
+* **Theorem 3.14.** The proof counts one base price when bounding the
+  number of hubs. It allows `2^(2b+2)` marks in the intermediate
+  estimate. The resulting bound still gives the required uniform
+  exclusion. Greedy switches and disjoint tests give the covering
+  argument without sampling.
+* **Lemma 7.8, p. 88.** In the unmarked triangle with edge vectors
+  `e₁+e₂`, `e₂+e₃`, `e₃+e₁`, the binary word `(1,0,0)` is
+  indecomposable. Its heights are `(1/2,1/2,−1/2)`. The claim that
+  these heights must be integral can therefore fail. The
+  [formal proof](PAPER.md#section-7) uses symmetric truncations of
+  `(1+x)/2` and `(1−x)/2` to obtain the intermediate bound `2c+2`, which suffices for
+  the printed `H₀ = 3c+2`.
+
+## Algorithm and representation choices
+
+* **Theorems 1.5 and 6.1.** The independently proved box solver
+  supplies the centre of the clipped box in Section 1 and a singleton
+  optimum box in Section 6. Section 1 also constructs the pricing
+  transcript, with the original labels, target shift and strict
+  comparisons on the clipped box. The query count refers to the
+  transcript. Theorem 1.3 has its own proof and therefore does not
+  depend on this use of the solver.
+* **Theorem 3.16(3).** The [machine](GeneralDeltaChallenges/Paper3WallProgramResult.lean)
+  takes an explicit path list for the wall or grid. It derives the
+  initial grid model, uses binary elimination inside each branch set,
+  computes directed linkages and recovers physical labels and signs.
+  Its output mask also keeps all coordinates outside the given wall.
+  A separate proof bounds the number of abstract search calls for
+  every tie policy.
+* **Lemma 3.18.** The field algorithm uses a finite table with explicit
+  charges for scans, field arithmetic and tests. A scalar step over
+  the binary field costs a constant number of bit operations. The
+  proof counts visits without compiling this table to machine code.
+* **Planarity in 3.20–3.25 and 6.5.** The planarity arguments use finite
+  incidence data, including primal and dual edges, ordered boundary
+  contacts and path witnesses where required. For the planar networks
+  in Section 6 the certificate gives connected duals, the Euler counts
+  and equality of circulations and dual tensions in both directions.
+  The proofs do not construct coordinates for a planar drawing.
+* **Theorem 6.3.** The signed presentation treats ground as a terminal.
+  It clears unused site rows modulo private rows and removes padding
+  sites after reducing the arity. The same physical replacements work
+  on each closed input portion. The packing numbers in the minor formula
+  belong to the resulting graph on that portion. They can differ from
+  those in the original graph.
+* **Theorem 6.9.** Recentring, clipping, price compression and a
+  common integral dilation preserve the table exchange witnesses.
+  Lean applies the binary table algorithm to the resulting short
+  inputs. This avoids relying on the unrestricted potential inference
+  discussed above.
+
+## Research records
+
+The following notes refer to the accepted research records that preceded
+the manuscript. Their metadata is pinned in [sources.json](sources.json).
+The starting point was the [fixed-bound result](https://github.com/JonathanBodine/strongly-polynomial-lp/blob/314fc39a32930481696a0e547513b9f4892b1053/facts/a590f58fcafc01a3.md).
+Use [PAPER.md](PAPER.md) for the corresponding manuscript numbers.
 
 ## Input, output and computation
 
