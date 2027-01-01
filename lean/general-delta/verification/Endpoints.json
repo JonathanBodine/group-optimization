@@ -111390,5 +111390,2469 @@
     "module": "GeneralDeltaIP.Solution.Results",
     "name": "GroupOptimization.GeneralDeltaIP.fractionalSolvers",
     "signature": "GroupOptimization.GeneralDeltaIP.fractionalSolvers :\n  GroupOptimization.GeneralDeltaIP.FractionalSolvers"
+  },
+  {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "first_line": 111,
+    "kind": "definition",
+    "last_line": 118,
+    "line": 114,
+    "module": "GeneralDeltaChallenges.Paper1Slices",
+    "name": "GroupOptimization.GeneralDeltaIP.Paper.S1.BoxAndPricing",
+    "signature": "GroupOptimization.GeneralDeltaIP.Paper.S1.BoxAndPricing : Prop"
+  },
+  {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "first_line": 138,
+    "kind": "theorem",
+    "last_line": 145,
+    "line": 139,
+    "module": "GeneralDeltaIP.Paper1.Assembly",
+    "name": "GroupOptimization.GeneralDeltaIP.Paper.S1.boxAndPricing",
+    "signature": "GroupOptimization.GeneralDeltaIP.Paper.S1.boxAndPricing :\n  GroupOptimization.GeneralDeltaIP.Paper.S1.BoxAndPricing"
+  },
+  {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "first_line": 56,
+    "kind": "definition",
+    "last_line": 56,
+    "line": 56,
+    "module": "GeneralDeltaChallenges.Paper1",
+    "name": "GroupOptimization.GeneralDeltaIP.Paper.S1.BoxSolver",
+    "signature": "GroupOptimization.GeneralDeltaIP.Paper.S1.BoxSolver : Prop"
+  },
+  {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "first_line": 9,
+    "kind": "theorem",
+    "last_line": 15,
+    "line": 12,
+    "module": "GeneralDeltaIP.Paper1.Solver",
+    "name": "GroupOptimization.GeneralDeltaIP.Paper.S1.boxSolver",
+    "signature": "GroupOptimization.GeneralDeltaIP.Paper.S1.boxSolver :\n  GroupOptimization.GeneralDeltaIP.Paper.S1.BoxSolver"
+  },
+  {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "first_line": 34,
+    "kind": "definition",
+    "last_line": 37,
+    "line": 34,
+    "module": "GeneralDeltaChallenges.Paper1Modulus",
+    "name": "GroupOptimization.GeneralDeltaIP.Paper.S1.Slice.LeastModulus",
+    "signature": "GroupOptimization.GeneralDeltaIP.Paper.S1.Slice.LeastModulus : Prop"
+  },
+  {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "first_line": 99,
+    "kind": "theorem",
+    "last_line": 110,
+    "line": 100,
+    "module": "GeneralDeltaIP.Paper1.Modulus",
+    "name": "GroupOptimization.GeneralDeltaIP.Paper.S1.Slice.leastModulus",
+    "signature": "GroupOptimization.GeneralDeltaIP.Paper.S1.Slice.leastModulus :\n  GroupOptimization.GeneralDeltaIP.Paper.S1.Slice.LeastModulus"
+  },
+  {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "first_line": 53,
+    "kind": "definition",
+    "last_line": 54,
+    "line": 54,
+    "module": "GeneralDeltaChallenges.Paper2Prime",
+    "name": "GroupOptimization.GeneralDeltaIP.Paper.S2.DualityAndCharts",
+    "signature": "GroupOptimization.GeneralDeltaIP.Paper.S2.DualityAndCharts : Prop"
+  },
+  {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "first_line": 87,
+    "kind": "theorem",
+    "last_line": 87,
+    "line": 87,
+    "module": "GeneralDeltaIP.Paper2.PrimeProgram",
+    "name": "GroupOptimization.GeneralDeltaIP.Paper.S2.dualityAndCharts",
+    "signature": "GroupOptimization.GeneralDeltaIP.Paper.S2.dualityAndCharts :\n  GroupOptimization.GeneralDeltaIP.Paper.S2.DualityAndCharts"
+  },
+  {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "first_line": 9,
+    "kind": "definition",
+    "last_line": 10,
+    "line": 9,
+    "module": "GeneralDeltaChallenges.Paper2Bareiss",
+    "name": "GroupOptimization.GeneralDeltaIP.Paper.S2.FractionFreeLinearAlgebra",
+    "signature": "GroupOptimization.GeneralDeltaIP.Paper.S2.FractionFreeLinearAlgebra : Prop"
+  },
+  {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "first_line": 10,
+    "kind": "theorem",
+    "last_line": 11,
+    "line": 10,
+    "module": "GeneralDeltaIP.Paper2.BareissResults",
+    "name": "GroupOptimization.GeneralDeltaIP.Paper.S2.fractionFreeLinearAlgebra",
+    "signature": "GroupOptimization.GeneralDeltaIP.Paper.S2.fractionFreeLinearAlgebra :\n  GroupOptimization.GeneralDeltaIP.Paper.S2.FractionFreeLinearAlgebra"
+  },
+  {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "first_line": 63,
+    "kind": "definition",
+    "last_line": 63,
+    "line": 63,
+    "module": "GeneralDeltaChallenges.Paper2ShortFlag",
+    "name": "GroupOptimization.GeneralDeltaIP.Paper.S2.ShortFlag.ShortFlagBases",
+    "signature": "GroupOptimization.GeneralDeltaIP.Paper.S2.ShortFlag.ShortFlagBases : Prop"
+  },
+  {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "first_line": 68,
+    "kind": "theorem",
+    "last_line": 68,
+    "line": 68,
+    "module": "GeneralDeltaIP.Paper2.FlagProgram",
+    "name": "GroupOptimization.GeneralDeltaIP.Paper.S2.ShortFlag.shortFlagBases",
+    "signature": "GroupOptimization.GeneralDeltaIP.Paper.S2.ShortFlag.shortFlagBases :\n  GroupOptimization.GeneralDeltaIP.Paper.S2.ShortFlag.ShortFlagBases"
+  },
+  {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "first_line": 87,
+    "kind": "definition",
+    "last_line": 87,
+    "line": 87,
+    "module": "GeneralDeltaChallenges.Paper2Common",
+    "name": "GroupOptimization.GeneralDeltaIP.Paper.S2.Common.CommonLatticeQuotient",
+    "signature": "GroupOptimization.GeneralDeltaIP.Paper.S2.Common.CommonLatticeQuotient : Prop"
+  },
+  {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "first_line": 83,
+    "kind": "theorem",
+    "last_line": 84,
+    "line": 83,
+    "module": "GeneralDeltaIP.Paper2.CommonProgram",
+    "name": "GroupOptimization.GeneralDeltaIP.Paper.S2.Common.commonLatticeQuotient",
+    "signature": "GroupOptimization.GeneralDeltaIP.Paper.S2.Common.commonLatticeQuotient :\n  GroupOptimization.GeneralDeltaIP.Paper.S2.Common.CommonLatticeQuotient"
+  },
+  {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "first_line": 49,
+    "kind": "definition",
+    "last_line": 49,
+    "line": 49,
+    "module": "GeneralDeltaChallenges.Paper2Certifying",
+    "name": "GroupOptimization.GeneralDeltaIP.Paper.S2.RoundingAndLP",
+    "signature": "GroupOptimization.GeneralDeltaIP.Paper.S2.RoundingAndLP : Prop"
+  },
+  {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "first_line": 72,
+    "kind": "theorem",
+    "last_line": 72,
+    "line": 72,
+    "module": "GeneralDeltaIP.Paper2.LPProgram",
+    "name": "GroupOptimization.GeneralDeltaIP.Paper.S2.roundingAndLP",
+    "signature": "GroupOptimization.GeneralDeltaIP.Paper.S2.roundingAndLP :\n  GroupOptimization.GeneralDeltaIP.Paper.S2.RoundingAndLP"
+  },
+  {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "first_line": 37,
+    "kind": "definition",
+    "last_line": 39,
+    "line": 38,
+    "module": "GeneralDeltaChallenges.Paper2TURecognition",
+    "name": "GroupOptimization.GeneralDeltaIP.Paper.S2.CamionAndNetwork",
+    "signature": "GroupOptimization.GeneralDeltaIP.Paper.S2.CamionAndNetwork : Prop"
+  },
+  {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "first_line": 40,
+    "kind": "theorem",
+    "last_line": 41,
+    "line": 40,
+    "module": "GeneralDeltaIP.Paper2.TURecognition",
+    "name": "GroupOptimization.GeneralDeltaIP.Paper.S2.camionAndNetwork",
+    "signature": "GroupOptimization.GeneralDeltaIP.Paper.S2.camionAndNetwork :\n  GroupOptimization.GeneralDeltaIP.Paper.S2.CamionAndNetwork"
+  },
+  {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "first_line": 97,
+    "kind": "definition",
+    "last_line": 97,
+    "line": 97,
+    "module": "GeneralDeltaChallenges.Paper2TUFactors",
+    "name": "GroupOptimization.GeneralDeltaIP.Paper.S2.UnsplittingAndFactors",
+    "signature": "GroupOptimization.GeneralDeltaIP.Paper.S2.UnsplittingAndFactors : Prop"
+  },
+  {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "first_line": 144,
+    "kind": "theorem",
+    "last_line": 145,
+    "line": 144,
+    "module": "GeneralDeltaIP.Paper2.TUFactors",
+    "name": "GroupOptimization.GeneralDeltaIP.Paper.S2.unsplittingAndFactors",
+    "signature": "GroupOptimization.GeneralDeltaIP.Paper.S2.unsplittingAndFactors :\n  GroupOptimization.GeneralDeltaIP.Paper.S2.UnsplittingAndFactors"
+  },
+  {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "first_line": 156,
+    "kind": "definition",
+    "last_line": 156,
+    "line": 156,
+    "module": "GeneralDeltaChallenges.Paper2TUPivots",
+    "name": "GroupOptimization.GeneralDeltaIP.Paper.S2.PivotClosureAndTU",
+    "signature": "GroupOptimization.GeneralDeltaIP.Paper.S2.PivotClosureAndTU : Prop"
+  },
+  {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "first_line": 103,
+    "kind": "theorem",
+    "last_line": 103,
+    "line": 103,
+    "module": "GeneralDeltaIP.Paper2.TUPivots",
+    "name": "GroupOptimization.GeneralDeltaIP.Paper.S2.pivotClosureAndTU",
+    "signature": "GroupOptimization.GeneralDeltaIP.Paper.S2.pivotClosureAndTU :\n  GroupOptimization.GeneralDeltaIP.Paper.S2.PivotClosureAndTU"
+  },
+  {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "first_line": 39,
+    "kind": "definition",
+    "last_line": 39,
+    "line": 39,
+    "module": "GeneralDeltaChallenges.Paper2TUStars",
+    "name": "GroupOptimization.GeneralDeltaIP.Paper.S2.NoncrossingAndStars",
+    "signature": "GroupOptimization.GeneralDeltaIP.Paper.S2.NoncrossingAndStars : Prop"
+  },
+  {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "first_line": 37,
+    "kind": "theorem",
+    "last_line": 38,
+    "line": 37,
+    "module": "GeneralDeltaIP.Paper2.TUStars",
+    "name": "GroupOptimization.GeneralDeltaIP.Paper.S2.noncrossingAndStars",
+    "signature": "GroupOptimization.GeneralDeltaIP.Paper.S2.noncrossingAndStars :\n  GroupOptimization.GeneralDeltaIP.Paper.S2.NoncrossingAndStars"
+  },
+  {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "first_line": 101,
+    "kind": "definition",
+    "last_line": 107,
+    "line": 103,
+    "module": "GeneralDeltaChallenges.Paper2TUTrees",
+    "name": "GroupOptimization.GeneralDeltaIP.Paper.S2.SignedLaminarTrees",
+    "signature": "GroupOptimization.GeneralDeltaIP.Paper.S2.SignedLaminarTrees : Prop"
+  },
+  {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "first_line": 135,
+    "kind": "theorem",
+    "last_line": 148,
+    "line": 135,
+    "module": "GeneralDeltaIP.Paper2.TUTrees",
+    "name": "GroupOptimization.GeneralDeltaIP.Paper.S2.signedLaminarTrees",
+    "signature": "GroupOptimization.GeneralDeltaIP.Paper.S2.signedLaminarTrees :\n  GroupOptimization.GeneralDeltaIP.Paper.S2.SignedLaminarTrees"
+  },
+  {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "first_line": 12,
+    "kind": "definition",
+    "last_line": 20,
+    "line": 13,
+    "module": "GeneralDeltaChallenges.Paper3Width",
+    "name": "GroupOptimization.GeneralDeltaIP.Paper.S3.ValuationBounds",
+    "signature": "GroupOptimization.GeneralDeltaIP.Paper.S3.ValuationBounds : Prop"
+  },
+  {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "first_line": 139,
+    "kind": "theorem",
+    "last_line": 143,
+    "line": 139,
+    "module": "GeneralDeltaIP.Paper3.FlagWidth",
+    "name": "GroupOptimization.GeneralDeltaIP.Paper.S3.valuationBounds",
+    "signature": "GroupOptimization.GeneralDeltaIP.Paper.S3.valuationBounds :\n  GroupOptimization.GeneralDeltaIP.Paper.S3.ValuationBounds"
+  },
+  {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "first_line": 22,
+    "kind": "definition",
+    "last_line": 26,
+    "line": 23,
+    "module": "GeneralDeltaChallenges.Paper3Width",
+    "name": "GroupOptimization.GeneralDeltaIP.Paper.S3.LinearDistance",
+    "signature": "GroupOptimization.GeneralDeltaIP.Paper.S3.LinearDistance : Prop"
+  },
+  {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "first_line": 103,
+    "kind": "theorem",
+    "last_line": 108,
+    "line": 103,
+    "module": "GeneralDeltaIP.Paper3.LinearDistance",
+    "name": "GroupOptimization.GeneralDeltaIP.Paper.S3.linearDistance",
+    "signature": "GroupOptimization.GeneralDeltaIP.Paper.S3.linearDistance :\n  GroupOptimization.GeneralDeltaIP.Paper.S3.LinearDistance"
+  },
+  {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "first_line": 38,
+    "kind": "definition",
+    "last_line": 39,
+    "line": 39,
+    "module": "GeneralDeltaChallenges.Paper3Replacement",
+    "name": "GroupOptimization.GeneralDeltaIP.Paper.S3.ComparisonReplacement",
+    "signature": "GroupOptimization.GeneralDeltaIP.Paper.S3.ComparisonReplacement : Prop"
+  },
+  {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "first_line": 69,
+    "kind": "theorem",
+    "last_line": 69,
+    "line": 69,
+    "module": "GeneralDeltaIP.Paper3.Replacement",
+    "name": "GroupOptimization.GeneralDeltaIP.Paper.S3.comparisonReplacement",
+    "signature": "GroupOptimization.GeneralDeltaIP.Paper.S3.comparisonReplacement :\n  GroupOptimization.GeneralDeltaIP.Paper.S3.ComparisonReplacement"
+  },
+  {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "first_line": 48,
+    "kind": "definition",
+    "last_line": 60,
+    "line": 50,
+    "module": "GeneralDeltaChallenges.Paper3Replacement",
+    "name": "GroupOptimization.GeneralDeltaIP.Paper.S3.Concentration",
+    "signature": "GroupOptimization.GeneralDeltaIP.Paper.S3.Concentration : Prop"
+  },
+  {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "first_line": 14,
+    "kind": "theorem",
+    "last_line": 32,
+    "line": 14,
+    "module": "GeneralDeltaIP.Paper3.Concentration",
+    "name": "GroupOptimization.GeneralDeltaIP.Paper.S3.concentration",
+    "signature": "GroupOptimization.GeneralDeltaIP.Paper.S3.concentration :\n  GroupOptimization.GeneralDeltaIP.Paper.S3.Concentration"
+  },
+  {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "first_line": 49,
+    "kind": "definition",
+    "last_line": 50,
+    "line": 50,
+    "module": "GeneralDeltaChallenges.Paper3Attachment",
+    "name": "GroupOptimization.GeneralDeltaIP.Paper.S3.StructuralReductions",
+    "signature": "GroupOptimization.GeneralDeltaIP.Paper.S3.StructuralReductions : Prop"
+  },
+  {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "first_line": 57,
+    "kind": "theorem",
+    "last_line": 58,
+    "line": 57,
+    "module": "GeneralDeltaIP.Paper3.Attachment",
+    "name": "GroupOptimization.GeneralDeltaIP.Paper.S3.structuralReductions",
+    "signature": "GroupOptimization.GeneralDeltaIP.Paper.S3.structuralReductions :\n  GroupOptimization.GeneralDeltaIP.Paper.S3.StructuralReductions"
+  },
+  {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "first_line": 36,
+    "kind": "definition",
+    "last_line": 42,
+    "line": 36,
+    "module": "GeneralDeltaChallenges.Paper3Clique",
+    "name": "GroupOptimization.GeneralDeltaIP.Paper.S3.SpanningClique",
+    "signature": "GroupOptimization.GeneralDeltaIP.Paper.S3.SpanningClique : Prop"
+  },
+  {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "first_line": 60,
+    "kind": "theorem",
+    "last_line": 69,
+    "line": 60,
+    "module": "GeneralDeltaIP.Paper3.Clique",
+    "name": "GroupOptimization.GeneralDeltaIP.Paper.S3.spanningClique",
+    "signature": "GroupOptimization.GeneralDeltaIP.Paper.S3.spanningClique :\n  GroupOptimization.GeneralDeltaIP.Paper.S3.SpanningClique"
+  },
+  {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "first_line": 55,
+    "kind": "definition",
+    "last_line": 55,
+    "line": 55,
+    "module": "GeneralDeltaChallenges.Paper3Triangle",
+    "name": "GroupOptimization.GeneralDeltaIP.Paper.S3.ModularCliques",
+    "signature": "GroupOptimization.GeneralDeltaIP.Paper.S3.ModularCliques : Prop"
+  },
+  {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "first_line": 68,
+    "kind": "theorem",
+    "last_line": 68,
+    "line": 68,
+    "module": "GeneralDeltaIP.Paper3.Triangle",
+    "name": "GroupOptimization.GeneralDeltaIP.Paper.S3.modularCliques",
+    "signature": "GroupOptimization.GeneralDeltaIP.Paper.S3.modularCliques :\n  GroupOptimization.GeneralDeltaIP.Paper.S3.ModularCliques"
+  },
+  {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "first_line": 69,
+    "kind": "definition",
+    "last_line": 76,
+    "line": 71,
+    "module": "GeneralDeltaChallenges.Paper3Compression",
+    "name": "GroupOptimization.GeneralDeltaIP.Paper.S3.ExcludeJoins",
+    "signature": "GroupOptimization.GeneralDeltaIP.Paper.S3.ExcludeJoins : Prop"
+  },
+  {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "first_line": 112,
+    "kind": "theorem",
+    "last_line": 117,
+    "line": 112,
+    "module": "GeneralDeltaIP.Paper3.Steps",
+    "name": "GroupOptimization.GeneralDeltaIP.Paper.S3.excludeJoins",
+    "signature": "GroupOptimization.GeneralDeltaIP.Paper.S3.excludeJoins :\n  GroupOptimization.GeneralDeltaIP.Paper.S3.ExcludeJoins"
+  },
+  {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "first_line": 13,
+    "kind": "definition",
+    "last_line": 21,
+    "line": 15,
+    "module": "GeneralDeltaChallenges.Paper3Prediction",
+    "name": "GroupOptimization.GeneralDeltaIP.Paper.S3.Prediction",
+    "signature": "GroupOptimization.GeneralDeltaIP.Paper.S3.Prediction : Prop"
+  },
+  {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "first_line": 164,
+    "kind": "theorem",
+    "last_line": 168,
+    "line": 164,
+    "module": "GeneralDeltaIP.Paper3.Prediction",
+    "name": "GroupOptimization.GeneralDeltaIP.Paper.S3.prediction",
+    "signature": "GroupOptimization.GeneralDeltaIP.Paper.S3.prediction :\n  GroupOptimization.GeneralDeltaIP.Paper.S3.Prediction"
+  },
+  {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "first_line": 21,
+    "kind": "definition",
+    "last_line": 27,
+    "line": 23,
+    "module": "GeneralDeltaChallenges.Paper3Spares",
+    "name": "GroupOptimization.GeneralDeltaIP.Paper.S3.RootedSpares",
+    "signature": "GroupOptimization.GeneralDeltaIP.Paper.S3.RootedSpares : Prop"
+  },
+  {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "first_line": 43,
+    "kind": "theorem",
+    "last_line": 48,
+    "line": 43,
+    "module": "GeneralDeltaIP.Paper3.Spares",
+    "name": "GroupOptimization.GeneralDeltaIP.Paper.S3.rootedSpares",
+    "signature": "GroupOptimization.GeneralDeltaIP.Paper.S3.rootedSpares :\n  GroupOptimization.GeneralDeltaIP.Paper.S3.RootedSpares"
+  },
+  {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "first_line": 12,
+    "kind": "definition",
+    "last_line": 27,
+    "line": 15,
+    "module": "GeneralDeltaChallenges.Paper3Repair",
+    "name": "GroupOptimization.GeneralDeltaIP.Paper.S3.SimultaneousRepair",
+    "signature": "GroupOptimization.GeneralDeltaIP.Paper.S3.SimultaneousRepair : Prop"
+  },
+  {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "first_line": 58,
+    "kind": "theorem",
+    "last_line": 93,
+    "line": 58,
+    "module": "GeneralDeltaIP.Paper3.Repair",
+    "name": "GroupOptimization.GeneralDeltaIP.Paper.S3.simultaneousRepair",
+    "signature": "GroupOptimization.GeneralDeltaIP.Paper.S3.simultaneousRepair :\n  GroupOptimization.GeneralDeltaIP.Paper.S3.SimultaneousRepair"
+  },
+  {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "first_line": 35,
+    "kind": "definition",
+    "last_line": 35,
+    "line": 35,
+    "module": "GeneralDeltaChallenges.Paper3Uniform",
+    "name": "GroupOptimization.GeneralDeltaIP.Paper.S3.UniformClique",
+    "signature": "GroupOptimization.GeneralDeltaIP.Paper.S3.UniformClique : Prop"
+  },
+  {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "first_line": 10,
+    "kind": "theorem",
+    "last_line": 12,
+    "line": 10,
+    "module": "GeneralDeltaIP.Paper3.KpConclusion",
+    "name": "GroupOptimization.GeneralDeltaIP.Paper.S3.uniformClique",
+    "signature": "GroupOptimization.GeneralDeltaIP.Paper.S3.uniformClique :\n  GroupOptimization.GeneralDeltaIP.Paper.S3.UniformClique"
+  },
+  {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "first_line": 49,
+    "kind": "definition",
+    "last_line": 51,
+    "line": 49,
+    "module": "GeneralDeltaChallenges.Paper3Uniform",
+    "name": "GroupOptimization.GeneralDeltaIP.Paper.S3.UniformReduction",
+    "signature": "GroupOptimization.GeneralDeltaIP.Paper.S3.UniformReduction : Prop"
+  },
+  {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "first_line": 147,
+    "kind": "theorem",
+    "last_line": 157,
+    "line": 147,
+    "module": "GeneralDeltaIP.Paper3.Uniform",
+    "name": "GroupOptimization.GeneralDeltaIP.Paper.S3.uniformReduction",
+    "signature": "GroupOptimization.GeneralDeltaIP.Paper.S3.uniformReduction :\n  GroupOptimization.GeneralDeltaIP.Paper.S3.UniformReduction"
+  },
+  {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "first_line": 107,
+    "kind": "definition",
+    "last_line": 109,
+    "line": 107,
+    "module": "GeneralDeltaChallenges.Paper3Strands",
+    "name": "GroupOptimization.GeneralDeltaIP.Paper.S3.GridExclusions",
+    "signature": "GroupOptimization.GeneralDeltaIP.Paper.S3.GridExclusions : Prop"
+  },
+  {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "first_line": 102,
+    "kind": "theorem",
+    "last_line": 105,
+    "line": 103,
+    "module": "GeneralDeltaIP.Paper3.StrandsPrune",
+    "name": "GroupOptimization.GeneralDeltaIP.Paper.S3.gridExclusions",
+    "signature": "GroupOptimization.GeneralDeltaIP.Paper.S3.gridExclusions :\n  GroupOptimization.GeneralDeltaIP.Paper.S3.GridExclusions"
+  },
+  {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "first_line": 55,
+    "kind": "definition",
+    "last_line": 55,
+    "line": 55,
+    "module": "GeneralDeltaChallenges.Paper3WallAlgorithm",
+    "name": "GroupOptimization.GeneralDeltaIP.Paper.S3.GridProjections",
+    "signature": "GroupOptimization.GeneralDeltaIP.Paper.S3.GridProjections : Prop"
+  },
+  {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "first_line": 35,
+    "kind": "theorem",
+    "last_line": 36,
+    "line": 35,
+    "module": "GeneralDeltaIP.Paper3.SubwallResults",
+    "name": "GroupOptimization.GeneralDeltaIP.Paper.S3.gridProjections",
+    "signature": "GroupOptimization.GeneralDeltaIP.Paper.S3.gridProjections :\n  GroupOptimization.GeneralDeltaIP.Paper.S3.GridProjections"
+  },
+  {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "first_line": 54,
+    "kind": "definition",
+    "last_line": 54,
+    "line": 54,
+    "module": "GeneralDeltaChallenges.Paper3Menger",
+    "name": "GroupOptimization.GeneralDeltaIP.Paper.S3.Menger.UniformMenger",
+    "signature": "GroupOptimization.GeneralDeltaIP.Paper.S3.Menger.UniformMenger : Prop"
+  },
+  {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "first_line": 44,
+    "kind": "theorem",
+    "last_line": 44,
+    "line": 44,
+    "module": "GeneralDeltaIP.Paper3.Menger",
+    "name": "GroupOptimization.GeneralDeltaIP.Paper.S3.Menger.uniformMenger",
+    "signature": "GroupOptimization.GeneralDeltaIP.Paper.S3.Menger.uniformMenger :\n  GroupOptimization.GeneralDeltaIP.Paper.S3.Menger.UniformMenger"
+  },
+  {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "first_line": 29,
+    "kind": "definition",
+    "last_line": 32,
+    "line": 29,
+    "module": "GeneralDeltaChallenges.Paper3WallProgram",
+    "name": "GroupOptimization.GeneralDeltaIP.Paper.S3.Subwall.Program.OrientationMachine",
+    "signature": "GroupOptimization.GeneralDeltaIP.Paper.S3.Subwall.Program.OrientationMachine : Prop"
+  },
+  {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "first_line": 71,
+    "kind": "theorem",
+    "last_line": 80,
+    "line": 71,
+    "module": "GeneralDeltaIP.Paper3.WallProgram",
+    "name": "GroupOptimization.GeneralDeltaIP.Paper.S3.Subwall.Program.orientationMachine",
+    "signature": "GroupOptimization.GeneralDeltaIP.Paper.S3.Subwall.Program.orientationMachine :\n  GroupOptimization.GeneralDeltaIP.Paper.S3.Subwall.Program.OrientationMachine"
+  },
+  {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "first_line": 92,
+    "kind": "definition",
+    "last_line": 97,
+    "line": 92,
+    "module": "GeneralDeltaChallenges.Paper3WallProgramResult",
+    "name": "GroupOptimization.GeneralDeltaIP.Paper.S3.Subwall.Program.Input.ExtractionMachine",
+    "signature": "GroupOptimization.GeneralDeltaIP.Paper.S3.Subwall.Program.Input.ExtractionMachine : Prop"
+  },
+  {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "first_line": 63,
+    "kind": "theorem",
+    "last_line": 76,
+    "line": 63,
+    "module": "GeneralDeltaIP.Paper3.WallProgramResult",
+    "name": "GroupOptimization.GeneralDeltaIP.Paper.S3.Subwall.Program.Input.extractionMachine",
+    "signature": "GroupOptimization.GeneralDeltaIP.Paper.S3.Subwall.Program.Input.extractionMachine :\n  GroupOptimization.GeneralDeltaIP.Paper.S3.Subwall.Program.Input.ExtractionMachine"
+  },
+  {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "first_line": 7,
+    "kind": "definition",
+    "last_line": 10,
+    "line": 10,
+    "module": "GeneralDeltaChallenges.Paper3GridExtraction",
+    "name": "GroupOptimization.GeneralDeltaIP.Paper.S3.GridAndWallExtraction",
+    "signature": "GroupOptimization.GeneralDeltaIP.Paper.S3.GridAndWallExtraction : Prop"
+  },
+  {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "first_line": 9,
+    "kind": "theorem",
+    "last_line": 10,
+    "line": 9,
+    "module": "GeneralDeltaIP.Paper3.GridExtraction",
+    "name": "GroupOptimization.GeneralDeltaIP.Paper.S3.gridAndWallExtraction",
+    "signature": "GroupOptimization.GeneralDeltaIP.Paper.S3.gridAndWallExtraction :\n  GroupOptimization.GeneralDeltaIP.Paper.S3.GridAndWallExtraction"
+  },
+  {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "first_line": 75,
+    "kind": "definition",
+    "last_line": 88,
+    "line": 78,
+    "module": "GeneralDeltaChallenges.Paper3Sparse",
+    "name": "GroupOptimization.GeneralDeltaIP.Paper.S3.Sparse.SeparatedReadings",
+    "signature": "GroupOptimization.GeneralDeltaIP.Paper.S3.Sparse.SeparatedReadings : Prop"
+  },
+  {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "first_line": 31,
+    "kind": "theorem",
+    "last_line": 79,
+    "line": 31,
+    "module": "GeneralDeltaIP.Paper3.SparseResults",
+    "name": "GroupOptimization.GeneralDeltaIP.Paper.S3.Sparse.separatedReadings",
+    "signature": "GroupOptimization.GeneralDeltaIP.Paper.S3.Sparse.separatedReadings :\n  GroupOptimization.GeneralDeltaIP.Paper.S3.Sparse.SeparatedReadings"
+  },
+  {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "first_line": 117,
+    "kind": "definition",
+    "last_line": 125,
+    "line": 117,
+    "module": "GeneralDeltaChallenges.Paper3BlocksAlgorithm",
+    "name": "GroupOptimization.GeneralDeltaIP.Paper.S3.PolynomialBlocks",
+    "signature": "GroupOptimization.GeneralDeltaIP.Paper.S3.PolynomialBlocks : Prop"
+  },
+  {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "first_line": 20,
+    "kind": "theorem",
+    "last_line": 28,
+    "line": 20,
+    "module": "GeneralDeltaIP.Paper3.BlocksAlgorithm",
+    "name": "GroupOptimization.GeneralDeltaIP.Paper.S3.polynomialBlocks",
+    "signature": "GroupOptimization.GeneralDeltaIP.Paper.S3.polynomialBlocks :\n  GroupOptimization.GeneralDeltaIP.Paper.S3.PolynomialBlocks"
+  },
+  {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "first_line": 50,
+    "kind": "definition",
+    "last_line": 57,
+    "line": 52,
+    "module": "GeneralDeltaChallenges.Paper3Localization",
+    "name": "GroupOptimization.GeneralDeltaIP.Paper.S3.Localization.LocalizedDisplay",
+    "signature": "GroupOptimization.GeneralDeltaIP.Paper.S3.Localization.LocalizedDisplay : Prop"
+  },
+  {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "first_line": 68,
+    "kind": "theorem",
+    "last_line": 86,
+    "line": 68,
+    "module": "GeneralDeltaIP.Paper3.Localization",
+    "name": "GroupOptimization.GeneralDeltaIP.Paper.S3.Localization.localizedDisplay",
+    "signature": "GroupOptimization.GeneralDeltaIP.Paper.S3.Localization.localizedDisplay :\n  GroupOptimization.GeneralDeltaIP.Paper.S3.Localization.LocalizedDisplay"
+  },
+  {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "first_line": 67,
+    "kind": "definition",
+    "last_line": 68,
+    "line": 68,
+    "module": "GeneralDeltaChallenges.Paper3WallRural",
+    "name": "GroupOptimization.GeneralDeltaIP.Paper.S3.FlatDividingWalls",
+    "signature": "GroupOptimization.GeneralDeltaIP.Paper.S3.FlatDividingWalls : Prop"
+  },
+  {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "first_line": 61,
+    "kind": "theorem",
+    "last_line": 61,
+    "line": 61,
+    "module": "GeneralDeltaIP.Paper3.WallRural",
+    "name": "GroupOptimization.GeneralDeltaIP.Paper.S3.flatDividingWalls",
+    "signature": "GroupOptimization.GeneralDeltaIP.Paper.S3.flatDividingWalls :\n  GroupOptimization.GeneralDeltaIP.Paper.S3.FlatDividingWalls"
+  },
+  {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "first_line": 39,
+    "kind": "definition",
+    "last_line": 39,
+    "line": 39,
+    "module": "GeneralDeltaChallenges.Paper3WallReduction",
+    "name": "GroupOptimization.GeneralDeltaIP.Paper.S3.FromLocalizedPatch",
+    "signature": "GroupOptimization.GeneralDeltaIP.Paper.S3.FromLocalizedPatch : Prop"
+  },
+  {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "first_line": 62,
+    "kind": "theorem",
+    "last_line": 63,
+    "line": 62,
+    "module": "GeneralDeltaIP.Paper3.WallReduction",
+    "name": "GroupOptimization.GeneralDeltaIP.Paper.S3.fromLocalizedPatch",
+    "signature": "GroupOptimization.GeneralDeltaIP.Paper.S3.fromLocalizedPatch :\n  GroupOptimization.GeneralDeltaIP.Paper.S3.FromLocalizedPatch"
+  },
+  {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "first_line": 34,
+    "kind": "definition",
+    "last_line": 35,
+    "line": 35,
+    "module": "GeneralDeltaChallenges.Paper3Layout",
+    "name": "GroupOptimization.GeneralDeltaIP.Paper.S3.HittingLayout",
+    "signature": "GroupOptimization.GeneralDeltaIP.Paper.S3.HittingLayout : Prop"
+  },
+  {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "first_line": 45,
+    "kind": "theorem",
+    "last_line": 45,
+    "line": 45,
+    "module": "GeneralDeltaIP.Paper3.Layout",
+    "name": "GroupOptimization.GeneralDeltaIP.Paper.S3.hittingLayout",
+    "signature": "GroupOptimization.GeneralDeltaIP.Paper.S3.hittingLayout :\n  GroupOptimization.GeneralDeltaIP.Paper.S3.HittingLayout"
+  },
+  {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "first_line": 85,
+    "kind": "definition",
+    "last_line": 88,
+    "line": 86,
+    "module": "GeneralDeltaChallenges.Paper3Boundary",
+    "name": "GroupOptimization.GeneralDeltaIP.Paper.S3.Boundary.InterpolationAndGrids",
+    "signature": "GroupOptimization.GeneralDeltaIP.Paper.S3.Boundary.InterpolationAndGrids : Prop"
+  },
+  {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "first_line": 74,
+    "kind": "theorem",
+    "last_line": 76,
+    "line": 74,
+    "module": "GeneralDeltaIP.Paper3.BoundaryResults",
+    "name": "GroupOptimization.GeneralDeltaIP.Paper.S3.Boundary.interpolationAndGrids",
+    "signature": "GroupOptimization.GeneralDeltaIP.Paper.S3.Boundary.interpolationAndGrids :\n  GroupOptimization.GeneralDeltaIP.Paper.S3.Boundary.InterpolationAndGrids"
+  },
+  {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "first_line": 41,
+    "kind": "definition",
+    "last_line": 46,
+    "line": 42,
+    "module": "GeneralDeltaChallenges.Paper3Configurations",
+    "name": "GroupOptimization.GeneralDeltaIP.Paper.S3.PlaneOrLayered",
+    "signature": "GroupOptimization.GeneralDeltaIP.Paper.S3.PlaneOrLayered : Prop"
+  },
+  {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "first_line": 50,
+    "kind": "theorem",
+    "last_line": 59,
+    "line": 50,
+    "module": "GeneralDeltaIP.Paper3.Configurations",
+    "name": "GroupOptimization.GeneralDeltaIP.Paper.S3.planeOrLayered",
+    "signature": "GroupOptimization.GeneralDeltaIP.Paper.S3.planeOrLayered :\n  GroupOptimization.GeneralDeltaIP.Paper.S3.PlaneOrLayered"
+  },
+  {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "first_line": 15,
+    "kind": "definition",
+    "last_line": 23,
+    "line": 15,
+    "module": "GeneralDeltaChallenges.Paper4Recovery",
+    "name": "GroupOptimization.GeneralDeltaIP.Paper.S4.ShortBasis",
+    "signature": "GroupOptimization.GeneralDeltaIP.Paper.S4.ShortBasis : Prop"
+  },
+  {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "first_line": 59,
+    "kind": "theorem",
+    "last_line": 71,
+    "line": 59,
+    "module": "GeneralDeltaIP.Paper4.Recovery",
+    "name": "GroupOptimization.GeneralDeltaIP.Paper.S4.shortBasis",
+    "signature": "GroupOptimization.GeneralDeltaIP.Paper.S4.shortBasis :\n  GroupOptimization.GeneralDeltaIP.Paper.S4.ShortBasis"
+  },
+  {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "first_line": 25,
+    "kind": "definition",
+    "last_line": 28,
+    "line": 28,
+    "module": "GeneralDeltaChallenges.Paper4Recovery",
+    "name": "GroupOptimization.GeneralDeltaIP.Paper.S4.RegularRecovery",
+    "signature": "GroupOptimization.GeneralDeltaIP.Paper.S4.RegularRecovery : Prop"
+  },
+  {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "first_line": 73,
+    "kind": "theorem",
+    "last_line": 74,
+    "line": 73,
+    "module": "GeneralDeltaIP.Paper4.Recovery",
+    "name": "GroupOptimization.GeneralDeltaIP.Paper.S4.regularRecovery",
+    "signature": "GroupOptimization.GeneralDeltaIP.Paper.S4.regularRecovery :\n  GroupOptimization.GeneralDeltaIP.Paper.S4.RegularRecovery"
+  },
+  {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "first_line": 127,
+    "kind": "definition",
+    "last_line": 127,
+    "line": 127,
+    "module": "GeneralDeltaChallenges.Paper4Center",
+    "name": "GroupOptimization.GeneralDeltaIP.Paper.S4.CenterWingView",
+    "signature": "GroupOptimization.GeneralDeltaIP.Paper.S4.CenterWingView : Prop"
+  },
+  {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "first_line": 98,
+    "kind": "theorem",
+    "last_line": 98,
+    "line": 98,
+    "module": "GeneralDeltaIP.Paper4.Center",
+    "name": "GroupOptimization.GeneralDeltaIP.Paper.S4.centerWingView",
+    "signature": "GroupOptimization.GeneralDeltaIP.Paper.S4.centerWingView :\n  GroupOptimization.GeneralDeltaIP.Paper.S4.CenterWingView"
+  },
+  {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "first_line": 122,
+    "kind": "definition",
+    "last_line": 125,
+    "line": 124,
+    "module": "GeneralDeltaChallenges.Paper4Pruning",
+    "name": "GroupOptimization.GeneralDeltaIP.Paper.S4.CapDescentOrPruning",
+    "signature": "GroupOptimization.GeneralDeltaIP.Paper.S4.CapDescentOrPruning : Prop"
+  },
+  {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "first_line": 59,
+    "kind": "theorem",
+    "last_line": 60,
+    "line": 59,
+    "module": "GeneralDeltaIP.Paper4.Pruning",
+    "name": "GroupOptimization.GeneralDeltaIP.Paper.S4.capDescentOrPruning",
+    "signature": "GroupOptimization.GeneralDeltaIP.Paper.S4.capDescentOrPruning :\n  GroupOptimization.GeneralDeltaIP.Paper.S4.CapDescentOrPruning"
+  },
+  {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "first_line": 25,
+    "kind": "definition",
+    "last_line": 38,
+    "line": 28,
+    "module": "GeneralDeltaChallenges.Paper4Ports",
+    "name": "GroupOptimization.GeneralDeltaIP.Paper.S4.SimultaneousSigns",
+    "signature": "GroupOptimization.GeneralDeltaIP.Paper.S4.SimultaneousSigns : Prop"
+  },
+  {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "first_line": 68,
+    "kind": "theorem",
+    "last_line": 88,
+    "line": 68,
+    "module": "GeneralDeltaIP.Paper4.Ports",
+    "name": "GroupOptimization.GeneralDeltaIP.Paper.S4.simultaneousSigns",
+    "signature": "GroupOptimization.GeneralDeltaIP.Paper.S4.simultaneousSigns :\n  GroupOptimization.GeneralDeltaIP.Paper.S4.SimultaneousSigns"
+  },
+  {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "first_line": 46,
+    "kind": "definition",
+    "last_line": 59,
+    "line": 49,
+    "module": "GeneralDeltaChallenges.Paper4Ports",
+    "name": "GroupOptimization.GeneralDeltaIP.Paper.S4.Substitution",
+    "signature": "GroupOptimization.GeneralDeltaIP.Paper.S4.Substitution : Prop"
+  },
+  {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "first_line": 90,
+    "kind": "theorem",
+    "last_line": 98,
+    "line": 90,
+    "module": "GeneralDeltaIP.Paper4.Ports",
+    "name": "GroupOptimization.GeneralDeltaIP.Paper.S4.substitution",
+    "signature": "GroupOptimization.GeneralDeltaIP.Paper.S4.substitution :\n  GroupOptimization.GeneralDeltaIP.Paper.S4.Substitution"
+  },
+  {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "first_line": 20,
+    "kind": "definition",
+    "last_line": 25,
+    "line": 21,
+    "module": "GeneralDeltaChallenges.Paper5Walls",
+    "name": "GroupOptimization.GeneralDeltaIP.Paper.S5.Cylindrical",
+    "signature": "GroupOptimization.GeneralDeltaIP.Paper.S5.Cylindrical : Prop"
+  },
+  {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "first_line": 82,
+    "kind": "theorem",
+    "last_line": 88,
+    "line": 82,
+    "module": "GeneralDeltaIP.Paper5.Walls",
+    "name": "GroupOptimization.GeneralDeltaIP.Paper.S5.cylindrical",
+    "signature": "GroupOptimization.GeneralDeltaIP.Paper.S5.cylindrical :\n  GroupOptimization.GeneralDeltaIP.Paper.S5.Cylindrical"
+  },
+  {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "first_line": 27,
+    "kind": "definition",
+    "last_line": 36,
+    "line": 29,
+    "module": "GeneralDeltaChallenges.Paper5Walls",
+    "name": "GroupOptimization.GeneralDeltaIP.Paper.S5.Rooted",
+    "signature": "GroupOptimization.GeneralDeltaIP.Paper.S5.Rooted : Prop"
+  },
+  {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "first_line": 137,
+    "kind": "theorem",
+    "last_line": 144,
+    "line": 137,
+    "module": "GeneralDeltaIP.Paper5.Walls",
+    "name": "GroupOptimization.GeneralDeltaIP.Paper.S5.rooted",
+    "signature": "GroupOptimization.GeneralDeltaIP.Paper.S5.rooted : GroupOptimization.GeneralDeltaIP.Paper.S5.Rooted"
+  },
+  {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "first_line": 38,
+    "kind": "definition",
+    "last_line": 41,
+    "line": 40,
+    "module": "GeneralDeltaChallenges.Paper5Walls",
+    "name": "GroupOptimization.GeneralDeltaIP.Paper.S5.DirectedGains",
+    "signature": "GroupOptimization.GeneralDeltaIP.Paper.S5.DirectedGains : Prop"
+  },
+  {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "first_line": 8,
+    "kind": "theorem",
+    "last_line": 14,
+    "line": 8,
+    "module": "GeneralDeltaIP.Paper5.Gains",
+    "name": "GroupOptimization.GeneralDeltaIP.Paper.S5.directedGains",
+    "signature": "GroupOptimization.GeneralDeltaIP.Paper.S5.directedGains :\n  GroupOptimization.GeneralDeltaIP.Paper.S5.DirectedGains"
+  },
+  {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "first_line": 36,
+    "kind": "definition",
+    "last_line": 47,
+    "line": 38,
+    "module": "GeneralDeltaChallenges.Paper5Ports",
+    "name": "GroupOptimization.GeneralDeltaIP.Paper.S5.Ports",
+    "signature": "GroupOptimization.GeneralDeltaIP.Paper.S5.Ports : Prop"
+  },
+  {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "first_line": 14,
+    "kind": "theorem",
+    "last_line": 21,
+    "line": 14,
+    "module": "GeneralDeltaIP.Paper5.Ports",
+    "name": "GroupOptimization.GeneralDeltaIP.Paper.S5.ports",
+    "signature": "GroupOptimization.GeneralDeltaIP.Paper.S5.ports : GroupOptimization.GeneralDeltaIP.Paper.S5.Ports"
+  },
+  {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "first_line": 12,
+    "kind": "definition",
+    "last_line": 21,
+    "line": 15,
+    "module": "GeneralDeltaChallenges.Paper5Spectrum",
+    "name": "GroupOptimization.GeneralDeltaIP.Paper.S5.Spectrum",
+    "signature": "GroupOptimization.GeneralDeltaIP.Paper.S5.Spectrum : Prop"
+  },
+  {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "first_line": 69,
+    "kind": "theorem",
+    "last_line": 80,
+    "line": 69,
+    "module": "GeneralDeltaIP.Paper5.Spectrum",
+    "name": "GroupOptimization.GeneralDeltaIP.Paper.S5.spectrum",
+    "signature": "GroupOptimization.GeneralDeltaIP.Paper.S5.spectrum :\n  GroupOptimization.GeneralDeltaIP.Paper.S5.Spectrum"
+  },
+  {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "first_line": 54,
+    "kind": "definition",
+    "last_line": 54,
+    "line": 54,
+    "module": "GeneralDeltaChallenges.Paper5Cube",
+    "name": "GroupOptimization.GeneralDeltaIP.Paper.S5.CubeTools",
+    "signature": "GroupOptimization.GeneralDeltaIP.Paper.S5.CubeTools : Prop"
+  },
+  {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "first_line": 58,
+    "kind": "theorem",
+    "last_line": 58,
+    "line": 58,
+    "module": "GeneralDeltaIP.Paper5.CubeTools",
+    "name": "GroupOptimization.GeneralDeltaIP.Paper.S5.cubeTools",
+    "signature": "GroupOptimization.GeneralDeltaIP.Paper.S5.cubeTools :\n  GroupOptimization.GeneralDeltaIP.Paper.S5.CubeTools"
+  },
+  {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "first_line": 27,
+    "kind": "definition",
+    "last_line": 33,
+    "line": 28,
+    "module": "GeneralDeltaChallenges.Paper5Lattices",
+    "name": "GroupOptimization.GeneralDeltaIP.Paper.S5.PrimeTransversal",
+    "signature": "GroupOptimization.GeneralDeltaIP.Paper.S5.PrimeTransversal : Prop"
+  },
+  {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "first_line": 42,
+    "kind": "theorem",
+    "last_line": 53,
+    "line": 42,
+    "module": "GeneralDeltaIP.Paper5.Reward",
+    "name": "GroupOptimization.GeneralDeltaIP.Paper.S5.primeTransversal",
+    "signature": "GroupOptimization.GeneralDeltaIP.Paper.S5.primeTransversal :\n  GroupOptimization.GeneralDeltaIP.Paper.S5.PrimeTransversal"
+  },
+  {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "first_line": 55,
+    "kind": "definition",
+    "last_line": 55,
+    "line": 55,
+    "module": "GeneralDeltaChallenges.Paper5Penalties",
+    "name": "GroupOptimization.GeneralDeltaIP.Paper.S5.DefaultTransversal",
+    "signature": "GroupOptimization.GeneralDeltaIP.Paper.S5.DefaultTransversal : Prop"
+  },
+  {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "first_line": 38,
+    "kind": "theorem",
+    "last_line": 61,
+    "line": 38,
+    "module": "GeneralDeltaIP.Paper5.Defaults",
+    "name": "GroupOptimization.GeneralDeltaIP.Paper.S5.defaultTransversal",
+    "signature": "GroupOptimization.GeneralDeltaIP.Paper.S5.defaultTransversal :\n  GroupOptimization.GeneralDeltaIP.Paper.S5.DefaultTransversal"
+  },
+  {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "first_line": 53,
+    "kind": "definition",
+    "last_line": 53,
+    "line": 53,
+    "module": "GeneralDeltaChallenges.Paper5Penalties",
+    "name": "GroupOptimization.GeneralDeltaIP.Paper.S5.EmptyOnlyFails",
+    "signature": "GroupOptimization.GeneralDeltaIP.Paper.S5.EmptyOnlyFails : Prop"
+  },
+  {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "first_line": 73,
+    "kind": "theorem",
+    "last_line": 79,
+    "line": 73,
+    "module": "GeneralDeltaIP.Paper5.Fees",
+    "name": "GroupOptimization.GeneralDeltaIP.Paper.S5.emptyOnlyFails",
+    "signature": "GroupOptimization.GeneralDeltaIP.Paper.S5.emptyOnlyFails :\n  GroupOptimization.GeneralDeltaIP.Paper.S5.EmptyOnlyFails"
+  },
+  {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "first_line": 38,
+    "kind": "definition",
+    "last_line": 46,
+    "line": 40,
+    "module": "GeneralDeltaChallenges.Paper5Children",
+    "name": "GroupOptimization.GeneralDeltaIP.Paper.S5.ChildConvolution",
+    "signature": "GroupOptimization.GeneralDeltaIP.Paper.S5.ChildConvolution : Prop"
+  },
+  {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "first_line": 82,
+    "kind": "theorem",
+    "last_line": 94,
+    "line": 82,
+    "module": "GeneralDeltaIP.Paper5.Children",
+    "name": "GroupOptimization.GeneralDeltaIP.Paper.S5.childConvolution",
+    "signature": "GroupOptimization.GeneralDeltaIP.Paper.S5.childConvolution :\n  GroupOptimization.GeneralDeltaIP.Paper.S5.ChildConvolution"
+  },
+  {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "first_line": 43,
+    "kind": "definition",
+    "last_line": 43,
+    "line": 43,
+    "module": "GeneralDeltaChallenges.Paper6Components",
+    "name": "GroupOptimization.GeneralDeltaIP.Paper.S6.LocalizationAndOracles",
+    "signature": "GroupOptimization.GeneralDeltaIP.Paper.S6.LocalizationAndOracles : Prop"
+  },
+  {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "first_line": 77,
+    "kind": "theorem",
+    "last_line": 77,
+    "line": 77,
+    "module": "GeneralDeltaIP.Paper6.Oracles",
+    "name": "GroupOptimization.GeneralDeltaIP.Paper.S6.localizationAndOracles",
+    "signature": "GroupOptimization.GeneralDeltaIP.Paper.S6.localizationAndOracles :\n  GroupOptimization.GeneralDeltaIP.Paper.S6.LocalizationAndOracles"
+  },
+  {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "first_line": 97,
+    "kind": "definition",
+    "last_line": 98,
+    "line": 98,
+    "module": "GeneralDeltaChallenges.Paper6Exchange",
+    "name": "GroupOptimization.GeneralDeltaIP.Paper.S6.ExchangeAndProximity",
+    "signature": "GroupOptimization.GeneralDeltaIP.Paper.S6.ExchangeAndProximity : Prop"
+  },
+  {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "first_line": 104,
+    "kind": "theorem",
+    "last_line": 105,
+    "line": 104,
+    "module": "GeneralDeltaIP.Paper6.Rational",
+    "name": "GroupOptimization.GeneralDeltaIP.Paper.S6.exchangeAndProximity",
+    "signature": "GroupOptimization.GeneralDeltaIP.Paper.S6.exchangeAndProximity :\n  GroupOptimization.GeneralDeltaIP.Paper.S6.ExchangeAndProximity"
+  },
+  {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "first_line": 70,
+    "kind": "definition",
+    "last_line": 75,
+    "line": 70,
+    "module": "GeneralDeltaChallenges.Paper6ArityDense",
+    "name": "GroupOptimization.GeneralDeltaIP.Paper.S6.Arity.Local.Splice.DenseInput",
+    "signature": "GroupOptimization.GeneralDeltaIP.Paper.S6.Arity.Local.Splice.DenseInput : Prop"
+  },
+  {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "first_line": 42,
+    "kind": "theorem",
+    "last_line": 47,
+    "line": 42,
+    "module": "GeneralDeltaIP.Paper6.ArityDenseResults",
+    "name": "GroupOptimization.GeneralDeltaIP.Paper.S6.Arity.Local.Splice.denseInput",
+    "signature": "GroupOptimization.GeneralDeltaIP.Paper.S6.Arity.Local.Splice.denseInput :\n  GroupOptimization.GeneralDeltaIP.Paper.S6.Arity.Local.Splice.DenseInput"
+  },
+  {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "first_line": 47,
+    "kind": "definition",
+    "last_line": 54,
+    "line": 47,
+    "module": "GeneralDeltaChallenges.Paper6AritySparse",
+    "name": "GroupOptimization.GeneralDeltaIP.Paper.S6.Arity.Local.Splice.SparseInput",
+    "signature": "GroupOptimization.GeneralDeltaIP.Paper.S6.Arity.Local.Splice.SparseInput : Prop"
+  },
+  {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "first_line": 50,
+    "kind": "theorem",
+    "last_line": 65,
+    "line": 50,
+    "module": "GeneralDeltaIP.Paper6.AritySparse",
+    "name": "GroupOptimization.GeneralDeltaIP.Paper.S6.Arity.Local.Splice.sparseInput",
+    "signature": "GroupOptimization.GeneralDeltaIP.Paper.S6.Arity.Local.Splice.sparseInput :\n  GroupOptimization.GeneralDeltaIP.Paper.S6.Arity.Local.Splice.SparseInput"
+  },
+  {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "first_line": 22,
+    "kind": "definition",
+    "last_line": 28,
+    "line": 22,
+    "module": "GeneralDeltaChallenges.Paper6PartitionCode",
+    "name": "GroupOptimization.GeneralDeltaIP.Paper.S6.Arity.PartitionCode",
+    "signature": "GroupOptimization.GeneralDeltaIP.Paper.S6.Arity.PartitionCode : Prop"
+  },
+  {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "first_line": 14,
+    "kind": "theorem",
+    "last_line": 30,
+    "line": 14,
+    "module": "GeneralDeltaIP.Paper6.PartitionResults",
+    "name": "GroupOptimization.GeneralDeltaIP.Paper.S6.Arity.partitionCode",
+    "signature": "GroupOptimization.GeneralDeltaIP.Paper.S6.Arity.partitionCode :\n  GroupOptimization.GeneralDeltaIP.Paper.S6.Arity.PartitionCode"
+  },
+  {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "first_line": 31,
+    "kind": "definition",
+    "last_line": 47,
+    "line": 31,
+    "module": "GeneralDeltaChallenges.Paper6NetworkCode",
+    "name": "GroupOptimization.GeneralDeltaIP.Paper.S6.Arity.Local.WingCode",
+    "signature": "GroupOptimization.GeneralDeltaIP.Paper.S6.Arity.Local.WingCode : Prop"
+  },
+  {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "first_line": 18,
+    "kind": "theorem",
+    "last_line": 34,
+    "line": 18,
+    "module": "GeneralDeltaIP.Paper6.WingResults",
+    "name": "GroupOptimization.GeneralDeltaIP.Paper.S6.Arity.Local.wingCode",
+    "signature": "GroupOptimization.GeneralDeltaIP.Paper.S6.Arity.Local.wingCode :\n  GroupOptimization.GeneralDeltaIP.Paper.S6.Arity.Local.WingCode"
+  },
+  {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "first_line": 64,
+    "kind": "definition",
+    "last_line": 66,
+    "line": 64,
+    "module": "GeneralDeltaChallenges.Paper6Reduction",
+    "name": "GroupOptimization.GeneralDeltaIP.Paper.S6.Arity.Local.Replacement",
+    "signature": "GroupOptimization.GeneralDeltaIP.Paper.S6.Arity.Local.Replacement : Prop"
+  },
+  {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "first_line": 24,
+    "kind": "theorem",
+    "last_line": 26,
+    "line": 24,
+    "module": "GeneralDeltaIP.Paper6.ArityReplace",
+    "name": "GroupOptimization.GeneralDeltaIP.Paper.S6.Arity.Local.replacement",
+    "signature": "GroupOptimization.GeneralDeltaIP.Paper.S6.Arity.Local.replacement :\n  GroupOptimization.GeneralDeltaIP.Paper.S6.Arity.Local.Replacement"
+  },
+  {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "first_line": 36,
+    "kind": "definition",
+    "last_line": 41,
+    "line": 36,
+    "module": "GeneralDeltaChallenges.Paper6Raw",
+    "name": "GroupOptimization.GeneralDeltaIP.Paper.S6.Arity.Local.RawCode",
+    "signature": "GroupOptimization.GeneralDeltaIP.Paper.S6.Arity.Local.RawCode : Prop"
+  },
+  {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "first_line": 22,
+    "kind": "theorem",
+    "last_line": 38,
+    "line": 22,
+    "module": "GeneralDeltaIP.Paper6.RawResults",
+    "name": "GroupOptimization.GeneralDeltaIP.Paper.S6.Arity.Local.rawCode",
+    "signature": "GroupOptimization.GeneralDeltaIP.Paper.S6.Arity.Local.rawCode :\n  GroupOptimization.GeneralDeltaIP.Paper.S6.Arity.Local.RawCode"
+  },
+  {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "first_line": 49,
+    "kind": "definition",
+    "last_line": 54,
+    "line": 49,
+    "module": "GeneralDeltaChallenges.Paper6NetworkCode",
+    "name": "GroupOptimization.GeneralDeltaIP.Paper.S6.Arity.Local.NetworkCode",
+    "signature": "GroupOptimization.GeneralDeltaIP.Paper.S6.Arity.Local.NetworkCode : Prop"
+  },
+  {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "first_line": 16,
+    "kind": "theorem",
+    "last_line": 17,
+    "line": 16,
+    "module": "GeneralDeltaIP.Paper6.ArityResults",
+    "name": "GroupOptimization.GeneralDeltaIP.Paper.S6.Arity.Local.networkCode",
+    "signature": "GroupOptimization.GeneralDeltaIP.Paper.S6.Arity.Local.networkCode :\n  GroupOptimization.GeneralDeltaIP.Paper.S6.Arity.Local.NetworkCode"
+  },
+  {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "first_line": 28,
+    "kind": "definition",
+    "last_line": 39,
+    "line": 31,
+    "module": "GeneralDeltaChallenges.Paper6ArityBatch",
+    "name": "GroupOptimization.GeneralDeltaIP.Paper.S6.Arity.Local.BatchCode",
+    "signature": "GroupOptimization.GeneralDeltaIP.Paper.S6.Arity.Local.BatchCode : Prop"
+  },
+  {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "first_line": 19,
+    "kind": "theorem",
+    "last_line": 34,
+    "line": 19,
+    "module": "GeneralDeltaIP.Paper6.ArityBatch",
+    "name": "GroupOptimization.GeneralDeltaIP.Paper.S6.Arity.Local.batchCode",
+    "signature": "GroupOptimization.GeneralDeltaIP.Paper.S6.Arity.Local.batchCode :\n  GroupOptimization.GeneralDeltaIP.Paper.S6.Arity.Local.BatchCode"
+  },
+  {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "first_line": 32,
+    "kind": "definition",
+    "last_line": 39,
+    "line": 32,
+    "module": "GeneralDeltaChallenges.Paper6ArityCharts",
+    "name": "GroupOptimization.GeneralDeltaIP.Paper.S6.Arity.Local.Explicit.ChartCode",
+    "signature": "GroupOptimization.GeneralDeltaIP.Paper.S6.Arity.Local.Explicit.ChartCode : Prop"
+  },
+  {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "first_line": 54,
+    "kind": "theorem",
+    "last_line": 64,
+    "line": 54,
+    "module": "GeneralDeltaIP.Paper6.ArityKernelCode",
+    "name": "GroupOptimization.GeneralDeltaIP.Paper.S6.Arity.Local.Explicit.chartCode",
+    "signature": "GroupOptimization.GeneralDeltaIP.Paper.S6.Arity.Local.Explicit.chartCode :\n  GroupOptimization.GeneralDeltaIP.Paper.S6.Arity.Local.Explicit.ChartCode"
+  },
+  {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "first_line": 32,
+    "kind": "definition",
+    "last_line": 44,
+    "line": 35,
+    "module": "GeneralDeltaChallenges.Paper6ArityArchive",
+    "name": "GroupOptimization.GeneralDeltaIP.Paper.S6.Arity.Local.Explicit.CompleteCode",
+    "signature": "GroupOptimization.GeneralDeltaIP.Paper.S6.Arity.Local.Explicit.CompleteCode : Prop"
+  },
+  {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "first_line": 39,
+    "kind": "theorem",
+    "last_line": 52,
+    "line": 39,
+    "module": "GeneralDeltaIP.Paper6.ArityArchive",
+    "name": "GroupOptimization.GeneralDeltaIP.Paper.S6.Arity.Local.Explicit.completeCode",
+    "signature": "GroupOptimization.GeneralDeltaIP.Paper.S6.Arity.Local.Explicit.completeCode :\n  GroupOptimization.GeneralDeltaIP.Paper.S6.Arity.Local.Explicit.CompleteCode"
+  },
+  {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "first_line": 52,
+    "kind": "definition",
+    "last_line": 61,
+    "line": 55,
+    "module": "GeneralDeltaChallenges.Paper6ArityAssembly",
+    "name": "GroupOptimization.GeneralDeltaIP.Paper.S6.Arity.Local.Splice.Simultaneous",
+    "signature": "GroupOptimization.GeneralDeltaIP.Paper.S6.Arity.Local.Splice.Simultaneous : Prop"
+  },
+  {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "first_line": 50,
+    "kind": "theorem",
+    "last_line": 71,
+    "line": 50,
+    "module": "GeneralDeltaIP.Paper6.AritySimultaneous",
+    "name": "GroupOptimization.GeneralDeltaIP.Paper.S6.Arity.Local.Splice.simultaneous",
+    "signature": "GroupOptimization.GeneralDeltaIP.Paper.S6.Arity.Local.Splice.simultaneous :\n  GroupOptimization.GeneralDeltaIP.Paper.S6.Arity.Local.Splice.Simultaneous"
+  },
+  {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "first_line": 52,
+    "kind": "definition",
+    "last_line": 65,
+    "line": 55,
+    "module": "GeneralDeltaChallenges.Paper6AritySections",
+    "name": "GroupOptimization.GeneralDeltaIP.Paper.S6.Arity.Local.Splice.Componentwise",
+    "signature": "GroupOptimization.GeneralDeltaIP.Paper.S6.Arity.Local.Splice.Componentwise : Prop"
+  },
+  {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "first_line": 80,
+    "kind": "theorem",
+    "last_line": 82,
+    "line": 80,
+    "module": "GeneralDeltaIP.Paper6.ArityRestrict",
+    "name": "GroupOptimization.GeneralDeltaIP.Paper.S6.Arity.Local.Splice.componentwise",
+    "signature": "GroupOptimization.GeneralDeltaIP.Paper.S6.Arity.Local.Splice.componentwise :\n  GroupOptimization.GeneralDeltaIP.Paper.S6.Arity.Local.Splice.Componentwise"
+  },
+  {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "first_line": 18,
+    "kind": "definition",
+    "last_line": 27,
+    "line": 24,
+    "module": "GeneralDeltaChallenges.Paper6ArityTheorem",
+    "name": "GroupOptimization.GeneralDeltaIP.Paper.S6.Arity.Local.ArityReduction",
+    "signature": "GroupOptimization.GeneralDeltaIP.Paper.S6.Arity.Local.ArityReduction : Prop"
+  },
+  {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "first_line": 19,
+    "kind": "theorem",
+    "last_line": 21,
+    "line": 19,
+    "module": "GeneralDeltaIP.Paper6.ArityTheorem",
+    "name": "GroupOptimization.GeneralDeltaIP.Paper.S6.Arity.Local.arityReduction",
+    "signature": "GroupOptimization.GeneralDeltaIP.Paper.S6.Arity.Local.arityReduction :\n  GroupOptimization.GeneralDeltaIP.Paper.S6.Arity.Local.ArityReduction"
+  },
+  {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "first_line": 61,
+    "kind": "definition",
+    "last_line": 62,
+    "line": 61,
+    "module": "GeneralDeltaChallenges.Paper6Displacement",
+    "name": "GroupOptimization.GeneralDeltaIP.Paper.S6.Tables.ExchangeLemma",
+    "signature": "GroupOptimization.GeneralDeltaIP.Paper.S6.Tables.ExchangeLemma : Prop"
+  },
+  {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "first_line": 123,
+    "kind": "theorem",
+    "last_line": 124,
+    "line": 123,
+    "module": "GeneralDeltaIP.Paper6.TableFlow",
+    "name": "GroupOptimization.GeneralDeltaIP.Paper.S6.Tables.exchangeLemma",
+    "signature": "GroupOptimization.GeneralDeltaIP.Paper.S6.Tables.exchangeLemma :\n  GroupOptimization.GeneralDeltaIP.Paper.S6.Tables.ExchangeLemma"
+  },
+  {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "first_line": 160,
+    "kind": "definition",
+    "last_line": 162,
+    "line": 160,
+    "module": "GeneralDeltaChallenges.Paper6Planar",
+    "name": "GroupOptimization.GeneralDeltaIP.Paper.S6.Planar.Realizations",
+    "signature": "GroupOptimization.GeneralDeltaIP.Paper.S6.Planar.Realizations : Prop"
+  },
+  {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "first_line": 81,
+    "kind": "theorem",
+    "last_line": 90,
+    "line": 81,
+    "module": "GeneralDeltaIP.Paper6.PlanarSolve",
+    "name": "GroupOptimization.GeneralDeltaIP.Paper.S6.Planar.realizations",
+    "signature": "GroupOptimization.GeneralDeltaIP.Paper.S6.Planar.realizations :\n  GroupOptimization.GeneralDeltaIP.Paper.S6.Planar.Realizations"
+  },
+  {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "first_line": 72,
+    "kind": "definition",
+    "last_line": 72,
+    "line": 72,
+    "module": "GeneralDeltaChallenges.Paper6Packing",
+    "name": "GroupOptimization.GeneralDeltaIP.Paper.S6.WeightedAndLists",
+    "signature": "GroupOptimization.GeneralDeltaIP.Paper.S6.WeightedAndLists : Prop"
+  },
+  {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "first_line": 114,
+    "kind": "theorem",
+    "last_line": 115,
+    "line": 114,
+    "module": "GeneralDeltaIP.Paper6.PackingSolve",
+    "name": "GroupOptimization.GeneralDeltaIP.Paper.S6.weightedAndLists",
+    "signature": "GroupOptimization.GeneralDeltaIP.Paper.S6.weightedAndLists :\n  GroupOptimization.GeneralDeltaIP.Paper.S6.WeightedAndLists"
+  },
+  {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "first_line": 134,
+    "kind": "definition",
+    "last_line": 136,
+    "line": 134,
+    "module": "GeneralDeltaChallenges.Paper6Potential",
+    "name": "GroupOptimization.GeneralDeltaIP.Paper.S6.Potential.Simultaneous",
+    "signature": "GroupOptimization.GeneralDeltaIP.Paper.S6.Potential.Simultaneous : Prop"
+  },
+  {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "first_line": 77,
+    "kind": "theorem",
+    "last_line": 88,
+    "line": 77,
+    "module": "GeneralDeltaIP.Paper6.PotentialSolve",
+    "name": "GroupOptimization.GeneralDeltaIP.Paper.S6.Potential.simultaneous",
+    "signature": "GroupOptimization.GeneralDeltaIP.Paper.S6.Potential.simultaneous :\n  GroupOptimization.GeneralDeltaIP.Paper.S6.Potential.Simultaneous"
+  },
+  {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "first_line": 30,
+    "kind": "definition",
+    "last_line": 34,
+    "line": 30,
+    "module": "GeneralDeltaChallenges.Paper6Short",
+    "name": "GroupOptimization.GeneralDeltaIP.Paper.S6.Orders.ShortPotentials",
+    "signature": "GroupOptimization.GeneralDeltaIP.Paper.S6.Orders.ShortPotentials : Prop"
+  },
+  {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "first_line": 46,
+    "kind": "theorem",
+    "last_line": 72,
+    "line": 46,
+    "module": "GeneralDeltaIP.Paper6.Short",
+    "name": "GroupOptimization.GeneralDeltaIP.Paper.S6.Orders.shortPotentials",
+    "signature": "GroupOptimization.GeneralDeltaIP.Paper.S6.Orders.shortPotentials :\n  GroupOptimization.GeneralDeltaIP.Paper.S6.Orders.ShortPotentials"
+  },
+  {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "first_line": 36,
+    "kind": "definition",
+    "last_line": 39,
+    "line": 36,
+    "module": "GeneralDeltaChallenges.Paper6Short",
+    "name": "GroupOptimization.GeneralDeltaIP.Paper.S6.Orders.UnrestrictedFails",
+    "signature": "GroupOptimization.GeneralDeltaIP.Paper.S6.Orders.UnrestrictedFails : Prop"
+  },
+  {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "first_line": 102,
+    "kind": "theorem",
+    "last_line": 117,
+    "line": 102,
+    "module": "GeneralDeltaIP.Paper6.Short",
+    "name": "GroupOptimization.GeneralDeltaIP.Paper.S6.Orders.unrestrictedFails",
+    "signature": "GroupOptimization.GeneralDeltaIP.Paper.S6.Orders.unrestrictedFails :\n  GroupOptimization.GeneralDeltaIP.Paper.S6.Orders.UnrestrictedFails"
+  },
+  {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "first_line": 9,
+    "kind": "definition",
+    "last_line": 10,
+    "line": 9,
+    "module": "GeneralDeltaChallenges.Paper6Primitives",
+    "name": "GroupOptimization.GeneralDeltaIP.Paper.S6.Primitives",
+    "signature": "GroupOptimization.GeneralDeltaIP.Paper.S6.Primitives : Prop"
+  },
+  {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "first_line": 11,
+    "kind": "theorem",
+    "last_line": 11,
+    "line": 11,
+    "module": "GeneralDeltaIP.Paper6.Primitives",
+    "name": "GroupOptimization.GeneralDeltaIP.Paper.S6.primitives",
+    "signature": "GroupOptimization.GeneralDeltaIP.Paper.S6.primitives :\n  GroupOptimization.GeneralDeltaIP.Paper.S6.Primitives"
+  },
+  {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "first_line": 65,
+    "kind": "definition",
+    "last_line": 67,
+    "line": 65,
+    "module": "GeneralDeltaChallenges.Paper6Solver",
+    "name": "GroupOptimization.GeneralDeltaIP.Paper.S6.Balance.StrongSolver",
+    "signature": "GroupOptimization.GeneralDeltaIP.Paper.S6.Balance.StrongSolver : Prop"
+  },
+  {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "first_line": 84,
+    "kind": "theorem",
+    "last_line": 85,
+    "line": 84,
+    "module": "GeneralDeltaIP.Paper6.BalanceSolver",
+    "name": "GroupOptimization.GeneralDeltaIP.Paper.S6.Balance.strongSolver",
+    "signature": "GroupOptimization.GeneralDeltaIP.Paper.S6.Balance.strongSolver :\n  GroupOptimization.GeneralDeltaIP.Paper.S6.Balance.StrongSolver"
+  },
+  {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "first_line": 51,
+    "kind": "definition",
+    "last_line": 54,
+    "line": 52,
+    "module": "GeneralDeltaChallenges.Paper6TU",
+    "name": "GroupOptimization.GeneralDeltaIP.Paper.S6.SimultaneousTU",
+    "signature": "GroupOptimization.GeneralDeltaIP.Paper.S6.SimultaneousTU : Prop"
+  },
+  {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "first_line": 56,
+    "kind": "theorem",
+    "last_line": 87,
+    "line": 56,
+    "module": "GeneralDeltaIP.Paper6.TU",
+    "name": "GroupOptimization.GeneralDeltaIP.Paper.S6.simultaneousTU",
+    "signature": "GroupOptimization.GeneralDeltaIP.Paper.S6.simultaneousTU :\n  GroupOptimization.GeneralDeltaIP.Paper.S6.SimultaneousTU"
+  },
+  {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "first_line": 33,
+    "kind": "definition",
+    "last_line": 38,
+    "line": 34,
+    "module": "GeneralDeltaChallenges.Paper7Interpolation",
+    "name": "GroupOptimization.GeneralDeltaIP.Paper.S7.Priced",
+    "signature": "GroupOptimization.GeneralDeltaIP.Paper.S7.Priced : Prop"
+  },
+  {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "first_line": 10,
+    "kind": "theorem",
+    "last_line": 43,
+    "line": 10,
+    "module": "GeneralDeltaIP.Paper7.Interpolation",
+    "name": "GroupOptimization.GeneralDeltaIP.Paper.S7.priced",
+    "signature": "GroupOptimization.GeneralDeltaIP.Paper.S7.priced : GroupOptimization.GeneralDeltaIP.Paper.S7.Priced"
+  },
+  {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "first_line": 69,
+    "kind": "definition",
+    "last_line": 73,
+    "line": 69,
+    "module": "GeneralDeltaChallenges.Paper7Longest",
+    "name": "GroupOptimization.GeneralDeltaIP.Paper.S7.LongestSplitting",
+    "signature": "GroupOptimization.GeneralDeltaIP.Paper.S7.LongestSplitting : Prop"
+  },
+  {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "first_line": 123,
+    "kind": "theorem",
+    "last_line": 126,
+    "line": 123,
+    "module": "GeneralDeltaIP.Paper7.Longest",
+    "name": "GroupOptimization.GeneralDeltaIP.Paper.S7.longestSplitting",
+    "signature": "GroupOptimization.GeneralDeltaIP.Paper.S7.longestSplitting :\n  GroupOptimization.GeneralDeltaIP.Paper.S7.LongestSplitting"
+  },
+  {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "first_line": 55,
+    "kind": "definition",
+    "last_line": 55,
+    "line": 55,
+    "module": "GeneralDeltaChallenges.Paper7Flatness",
+    "name": "GroupOptimization.GeneralDeltaIP.Paper.S7.FlatnessAndAttainment",
+    "signature": "GroupOptimization.GeneralDeltaIP.Paper.S7.FlatnessAndAttainment : Prop"
+  },
+  {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "first_line": 70,
+    "kind": "theorem",
+    "last_line": 70,
+    "line": 70,
+    "module": "GeneralDeltaIP.Paper7.Flatness",
+    "name": "GroupOptimization.GeneralDeltaIP.Paper.S7.flatnessAndAttainment",
+    "signature": "GroupOptimization.GeneralDeltaIP.Paper.S7.flatnessAndAttainment :\n  GroupOptimization.GeneralDeltaIP.Paper.S7.FlatnessAndAttainment"
+  },
+  {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "first_line": 18,
+    "kind": "definition",
+    "last_line": 25,
+    "line": 20,
+    "module": "GeneralDeltaChallenges.Paper7Packing",
+    "name": "GroupOptimization.GeneralDeltaIP.Paper.S7.CircuitPacking",
+    "signature": "GroupOptimization.GeneralDeltaIP.Paper.S7.CircuitPacking : Prop"
+  },
+  {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "first_line": 44,
+    "kind": "theorem",
+    "last_line": 62,
+    "line": 44,
+    "module": "GeneralDeltaIP.Paper7.Packing",
+    "name": "GroupOptimization.GeneralDeltaIP.Paper.S7.circuitPacking",
+    "signature": "GroupOptimization.GeneralDeltaIP.Paper.S7.circuitPacking :\n  GroupOptimization.GeneralDeltaIP.Paper.S7.CircuitPacking"
+  },
+  {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "first_line": 14,
+    "kind": "definition",
+    "last_line": 22,
+    "line": 17,
+    "module": "GeneralDeltaChallenges.Paper7ResidueWidth",
+    "name": "GroupOptimization.GeneralDeltaIP.Paper.S7.WidthTransfer",
+    "signature": "GroupOptimization.GeneralDeltaIP.Paper.S7.WidthTransfer : Prop"
+  },
+  {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "first_line": 107,
+    "kind": "theorem",
+    "last_line": 137,
+    "line": 107,
+    "module": "GeneralDeltaIP.Paper7.ResidueWidth",
+    "name": "GroupOptimization.GeneralDeltaIP.Paper.S7.widthTransfer",
+    "signature": "GroupOptimization.GeneralDeltaIP.Paper.S7.widthTransfer :\n  GroupOptimization.GeneralDeltaIP.Paper.S7.WidthTransfer"
+  },
+  {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "first_line": 50,
+    "kind": "definition",
+    "last_line": 51,
+    "line": 51,
+    "module": "GeneralDeltaChallenges.Paper7Rounding",
+    "name": "GroupOptimization.GeneralDeltaIP.Paper.S7.RoundingAndSplitting",
+    "signature": "GroupOptimization.GeneralDeltaIP.Paper.S7.RoundingAndSplitting : Prop"
+  },
+  {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "first_line": 84,
+    "kind": "theorem",
+    "last_line": 85,
+    "line": 84,
+    "module": "GeneralDeltaIP.Paper7.Rounding",
+    "name": "GroupOptimization.GeneralDeltaIP.Paper.S7.roundingAndSplitting",
+    "signature": "GroupOptimization.GeneralDeltaIP.Paper.S7.roundingAndSplitting :\n  GroupOptimization.GeneralDeltaIP.Paper.S7.RoundingAndSplitting"
+  },
+  {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "first_line": 21,
+    "kind": "definition",
+    "last_line": 28,
+    "line": 21,
+    "module": "GeneralDeltaChallenges.Paper7Pinning",
+    "name": "GroupOptimization.GeneralDeltaIP.Paper.S7.ZeroPinning",
+    "signature": "GroupOptimization.GeneralDeltaIP.Paper.S7.ZeroPinning : Prop"
+  },
+  {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "first_line": 9,
+    "kind": "theorem",
+    "last_line": 17,
+    "line": 9,
+    "module": "GeneralDeltaIP.Paper7.Pinning",
+    "name": "GroupOptimization.GeneralDeltaIP.Paper.S7.zeroPinning",
+    "signature": "GroupOptimization.GeneralDeltaIP.Paper.S7.zeroPinning :\n  GroupOptimization.GeneralDeltaIP.Paper.S7.ZeroPinning"
+  },
+  {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "first_line": 39,
+    "kind": "definition",
+    "last_line": 60,
+    "line": 44,
+    "module": "GeneralDeltaChallenges.Paper7Selection",
+    "name": "GroupOptimization.GeneralDeltaIP.Paper.S7.SectionSelection",
+    "signature": "GroupOptimization.GeneralDeltaIP.Paper.S7.SectionSelection : Prop"
+  },
+  {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "first_line": 121,
+    "kind": "theorem",
+    "last_line": 126,
+    "line": 121,
+    "module": "GeneralDeltaIP.Paper7.Selection",
+    "name": "GroupOptimization.GeneralDeltaIP.Paper.S7.sectionSelection",
+    "signature": "GroupOptimization.GeneralDeltaIP.Paper.S7.sectionSelection :\n  GroupOptimization.GeneralDeltaIP.Paper.S7.SectionSelection"
   }
 ]

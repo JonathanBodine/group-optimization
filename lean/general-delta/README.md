@@ -1,12 +1,5 @@
 # General Δ integer programming in Lean
 
-> **Replay in progress.** The paper-matched Lean build, statement comparisons
-> and axiom checks passed. The archived reports at this commit still cover
-> the [previous version](https://github.com/JonathanBodine/group-optimization/tree/b3bf2c5281747f322e1173fa5a8e8a55df6ce5d1/lean/general-delta).
-> Until the reports are updated, check the new index with
-> `python3 -B audit.py --require-paper` from `lean/general-delta`.
-> `--check-record` will detect the different source hashes.
-
 **Lean proves the general theorem for every fixed positive Δ.**
 [The proof](GeneralDeltaIP/Solution/Results.lean#L22) has type
 [`GeneralDelta`](GeneralDeltaChallenges/Main.lean). The independent

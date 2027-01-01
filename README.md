@@ -18,13 +18,6 @@ papers are in `lean/`.
 
 ### Paper IV · Integer programming for every fixed Δ
 
-> **Replay in progress.** The paper-matched Lean build, statement comparisons
-> and axiom checks passed. The archived reports at this commit still cover
-> the [previous version](https://github.com/JonathanBodine/group-optimization/tree/b3bf2c5281747f322e1173fa5a8e8a55df6ce5d1/lean/general-delta).
-> Until the reports are updated, check the new index with
-> `python3 -B audit.py --require-paper` from `lean/general-delta`.
-> `--check-record` will detect the different source hashes.
-
 The [index of 72 numbered results](lean/general-delta/PAPER.md) links the
 1 January 2027 manuscript to Lean statements and proofs. There are 70
 direct or stronger matches. Theorem 5.8 and Lemma 6.8(3) have

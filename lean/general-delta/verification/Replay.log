@@ -4000,14 +4000,102 @@ Checked GroupOptimization.GeneralDeltaIP.Flow.Tables.fromOrder against GroupOpti
 Checked GroupOptimization.GeneralDeltaIP.Flow.Tables.orderPrice against GroupOptimization.GeneralDeltaIP.Flow.Tables.OrderPrice.
 Checked GroupOptimization.GeneralDeltaIP.replaySolvers against GroupOptimization.GeneralDeltaIP.ReplaySolvers.
 Checked GroupOptimization.GeneralDeltaIP.fractionalSolvers against GroupOptimization.GeneralDeltaIP.FractionalSolvers.
-Checked 4001 independent propositions (30499 dependencies).
+Checked GroupOptimization.GeneralDeltaIP.Paper.S1.boxAndPricing against GroupOptimization.GeneralDeltaIP.Paper.S1.BoxAndPricing.
+Checked GroupOptimization.GeneralDeltaIP.Paper.S1.boxSolver against GroupOptimization.GeneralDeltaIP.Paper.S1.BoxSolver.
+Checked GroupOptimization.GeneralDeltaIP.Paper.S1.Slice.leastModulus against GroupOptimization.GeneralDeltaIP.Paper.S1.Slice.LeastModulus.
+Checked GroupOptimization.GeneralDeltaIP.Paper.S2.dualityAndCharts against GroupOptimization.GeneralDeltaIP.Paper.S2.DualityAndCharts.
+Checked GroupOptimization.GeneralDeltaIP.Paper.S2.fractionFreeLinearAlgebra against GroupOptimization.GeneralDeltaIP.Paper.S2.FractionFreeLinearAlgebra.
+Checked GroupOptimization.GeneralDeltaIP.Paper.S2.ShortFlag.shortFlagBases against GroupOptimization.GeneralDeltaIP.Paper.S2.ShortFlag.ShortFlagBases.
+Checked GroupOptimization.GeneralDeltaIP.Paper.S2.Common.commonLatticeQuotient against GroupOptimization.GeneralDeltaIP.Paper.S2.Common.CommonLatticeQuotient.
+Checked GroupOptimization.GeneralDeltaIP.Paper.S2.roundingAndLP against GroupOptimization.GeneralDeltaIP.Paper.S2.RoundingAndLP.
+Checked GroupOptimization.GeneralDeltaIP.Paper.S2.camionAndNetwork against GroupOptimization.GeneralDeltaIP.Paper.S2.CamionAndNetwork.
+Checked GroupOptimization.GeneralDeltaIP.Paper.S2.unsplittingAndFactors against GroupOptimization.GeneralDeltaIP.Paper.S2.UnsplittingAndFactors.
+Checked GroupOptimization.GeneralDeltaIP.Paper.S2.pivotClosureAndTU against GroupOptimization.GeneralDeltaIP.Paper.S2.PivotClosureAndTU.
+Checked GroupOptimization.GeneralDeltaIP.Paper.S2.noncrossingAndStars against GroupOptimization.GeneralDeltaIP.Paper.S2.NoncrossingAndStars.
+Checked GroupOptimization.GeneralDeltaIP.Paper.S2.signedLaminarTrees against GroupOptimization.GeneralDeltaIP.Paper.S2.SignedLaminarTrees.
+Checked GroupOptimization.GeneralDeltaIP.Paper.S3.valuationBounds against GroupOptimization.GeneralDeltaIP.Paper.S3.ValuationBounds.
+Checked GroupOptimization.GeneralDeltaIP.Paper.S3.linearDistance against GroupOptimization.GeneralDeltaIP.Paper.S3.LinearDistance.
+Checked GroupOptimization.GeneralDeltaIP.Paper.S3.comparisonReplacement against GroupOptimization.GeneralDeltaIP.Paper.S3.ComparisonReplacement.
+Checked GroupOptimization.GeneralDeltaIP.Paper.S3.concentration against GroupOptimization.GeneralDeltaIP.Paper.S3.Concentration.
+Checked GroupOptimization.GeneralDeltaIP.Paper.S3.structuralReductions against GroupOptimization.GeneralDeltaIP.Paper.S3.StructuralReductions.
+Checked GroupOptimization.GeneralDeltaIP.Paper.S3.spanningClique against GroupOptimization.GeneralDeltaIP.Paper.S3.SpanningClique.
+Checked GroupOptimization.GeneralDeltaIP.Paper.S3.modularCliques against GroupOptimization.GeneralDeltaIP.Paper.S3.ModularCliques.
+Checked GroupOptimization.GeneralDeltaIP.Paper.S3.excludeJoins against GroupOptimization.GeneralDeltaIP.Paper.S3.ExcludeJoins.
+Checked GroupOptimization.GeneralDeltaIP.Paper.S3.prediction against GroupOptimization.GeneralDeltaIP.Paper.S3.Prediction.
+Checked GroupOptimization.GeneralDeltaIP.Paper.S3.rootedSpares against GroupOptimization.GeneralDeltaIP.Paper.S3.RootedSpares.
+Checked GroupOptimization.GeneralDeltaIP.Paper.S3.simultaneousRepair against GroupOptimization.GeneralDeltaIP.Paper.S3.SimultaneousRepair.
+Checked GroupOptimization.GeneralDeltaIP.Paper.S3.uniformClique against GroupOptimization.GeneralDeltaIP.Paper.S3.UniformClique.
+Checked GroupOptimization.GeneralDeltaIP.Paper.S3.uniformReduction against GroupOptimization.GeneralDeltaIP.Paper.S3.UniformReduction.
+Checked GroupOptimization.GeneralDeltaIP.Paper.S3.gridExclusions against GroupOptimization.GeneralDeltaIP.Paper.S3.GridExclusions.
+Checked GroupOptimization.GeneralDeltaIP.Paper.S3.gridProjections against GroupOptimization.GeneralDeltaIP.Paper.S3.GridProjections.
+Checked GroupOptimization.GeneralDeltaIP.Paper.S3.Menger.uniformMenger against GroupOptimization.GeneralDeltaIP.Paper.S3.Menger.UniformMenger.
+Checked GroupOptimization.GeneralDeltaIP.Paper.S3.Subwall.Program.orientationMachine against GroupOptimization.GeneralDeltaIP.Paper.S3.Subwall.Program.OrientationMachine.
+Checked GroupOptimization.GeneralDeltaIP.Paper.S3.Subwall.Program.Input.extractionMachine against GroupOptimization.GeneralDeltaIP.Paper.S3.Subwall.Program.Input.ExtractionMachine.
+Checked GroupOptimization.GeneralDeltaIP.Paper.S3.gridAndWallExtraction against GroupOptimization.GeneralDeltaIP.Paper.S3.GridAndWallExtraction.
+Checked GroupOptimization.GeneralDeltaIP.Paper.S3.Sparse.separatedReadings against GroupOptimization.GeneralDeltaIP.Paper.S3.Sparse.SeparatedReadings.
+Checked GroupOptimization.GeneralDeltaIP.Paper.S3.polynomialBlocks against GroupOptimization.GeneralDeltaIP.Paper.S3.PolynomialBlocks.
+Checked GroupOptimization.GeneralDeltaIP.Paper.S3.Localization.localizedDisplay against GroupOptimization.GeneralDeltaIP.Paper.S3.Localization.LocalizedDisplay.
+Checked GroupOptimization.GeneralDeltaIP.Paper.S3.flatDividingWalls against GroupOptimization.GeneralDeltaIP.Paper.S3.FlatDividingWalls.
+Checked GroupOptimization.GeneralDeltaIP.Paper.S3.fromLocalizedPatch against GroupOptimization.GeneralDeltaIP.Paper.S3.FromLocalizedPatch.
+Checked GroupOptimization.GeneralDeltaIP.Paper.S3.hittingLayout against GroupOptimization.GeneralDeltaIP.Paper.S3.HittingLayout.
+Checked GroupOptimization.GeneralDeltaIP.Paper.S3.Boundary.interpolationAndGrids against GroupOptimization.GeneralDeltaIP.Paper.S3.Boundary.InterpolationAndGrids.
+Checked GroupOptimization.GeneralDeltaIP.Paper.S3.planeOrLayered against GroupOptimization.GeneralDeltaIP.Paper.S3.PlaneOrLayered.
+Checked GroupOptimization.GeneralDeltaIP.Paper.S4.shortBasis against GroupOptimization.GeneralDeltaIP.Paper.S4.ShortBasis.
+Checked GroupOptimization.GeneralDeltaIP.Paper.S4.regularRecovery against GroupOptimization.GeneralDeltaIP.Paper.S4.RegularRecovery.
+Checked GroupOptimization.GeneralDeltaIP.Paper.S4.centerWingView against GroupOptimization.GeneralDeltaIP.Paper.S4.CenterWingView.
+Checked GroupOptimization.GeneralDeltaIP.Paper.S4.capDescentOrPruning against GroupOptimization.GeneralDeltaIP.Paper.S4.CapDescentOrPruning.
+Checked GroupOptimization.GeneralDeltaIP.Paper.S4.simultaneousSigns against GroupOptimization.GeneralDeltaIP.Paper.S4.SimultaneousSigns.
+Checked GroupOptimization.GeneralDeltaIP.Paper.S4.substitution against GroupOptimization.GeneralDeltaIP.Paper.S4.Substitution.
+Checked GroupOptimization.GeneralDeltaIP.Paper.S5.cylindrical against GroupOptimization.GeneralDeltaIP.Paper.S5.Cylindrical.
+Checked GroupOptimization.GeneralDeltaIP.Paper.S5.rooted against GroupOptimization.GeneralDeltaIP.Paper.S5.Rooted.
+Checked GroupOptimization.GeneralDeltaIP.Paper.S5.directedGains against GroupOptimization.GeneralDeltaIP.Paper.S5.DirectedGains.
+Checked GroupOptimization.GeneralDeltaIP.Paper.S5.ports against GroupOptimization.GeneralDeltaIP.Paper.S5.Ports.
+Checked GroupOptimization.GeneralDeltaIP.Paper.S5.spectrum against GroupOptimization.GeneralDeltaIP.Paper.S5.Spectrum.
+Checked GroupOptimization.GeneralDeltaIP.Paper.S5.cubeTools against GroupOptimization.GeneralDeltaIP.Paper.S5.CubeTools.
+Checked GroupOptimization.GeneralDeltaIP.Paper.S5.primeTransversal against GroupOptimization.GeneralDeltaIP.Paper.S5.PrimeTransversal.
+Checked GroupOptimization.GeneralDeltaIP.Paper.S5.defaultTransversal against GroupOptimization.GeneralDeltaIP.Paper.S5.DefaultTransversal.
+Checked GroupOptimization.GeneralDeltaIP.Paper.S5.emptyOnlyFails against GroupOptimization.GeneralDeltaIP.Paper.S5.EmptyOnlyFails.
+Checked GroupOptimization.GeneralDeltaIP.Paper.S5.childConvolution against GroupOptimization.GeneralDeltaIP.Paper.S5.ChildConvolution.
+Checked GroupOptimization.GeneralDeltaIP.Paper.S6.localizationAndOracles against GroupOptimization.GeneralDeltaIP.Paper.S6.LocalizationAndOracles.
+Checked GroupOptimization.GeneralDeltaIP.Paper.S6.exchangeAndProximity against GroupOptimization.GeneralDeltaIP.Paper.S6.ExchangeAndProximity.
+Checked GroupOptimization.GeneralDeltaIP.Paper.S6.Arity.Local.Splice.denseInput against GroupOptimization.GeneralDeltaIP.Paper.S6.Arity.Local.Splice.DenseInput.
+Checked GroupOptimization.GeneralDeltaIP.Paper.S6.Arity.Local.Splice.sparseInput against GroupOptimization.GeneralDeltaIP.Paper.S6.Arity.Local.Splice.SparseInput.
+Checked GroupOptimization.GeneralDeltaIP.Paper.S6.Arity.partitionCode against GroupOptimization.GeneralDeltaIP.Paper.S6.Arity.PartitionCode.
+Checked GroupOptimization.GeneralDeltaIP.Paper.S6.Arity.Local.wingCode against GroupOptimization.GeneralDeltaIP.Paper.S6.Arity.Local.WingCode.
+Checked GroupOptimization.GeneralDeltaIP.Paper.S6.Arity.Local.replacement against GroupOptimization.GeneralDeltaIP.Paper.S6.Arity.Local.Replacement.
+Checked GroupOptimization.GeneralDeltaIP.Paper.S6.Arity.Local.rawCode against GroupOptimization.GeneralDeltaIP.Paper.S6.Arity.Local.RawCode.
+Checked GroupOptimization.GeneralDeltaIP.Paper.S6.Arity.Local.networkCode against GroupOptimization.GeneralDeltaIP.Paper.S6.Arity.Local.NetworkCode.
+Checked GroupOptimization.GeneralDeltaIP.Paper.S6.Arity.Local.batchCode against GroupOptimization.GeneralDeltaIP.Paper.S6.Arity.Local.BatchCode.
+Checked GroupOptimization.GeneralDeltaIP.Paper.S6.Arity.Local.Explicit.chartCode against GroupOptimization.GeneralDeltaIP.Paper.S6.Arity.Local.Explicit.ChartCode.
+Checked GroupOptimization.GeneralDeltaIP.Paper.S6.Arity.Local.Explicit.completeCode against GroupOptimization.GeneralDeltaIP.Paper.S6.Arity.Local.Explicit.CompleteCode.
+Checked GroupOptimization.GeneralDeltaIP.Paper.S6.Arity.Local.Splice.simultaneous against GroupOptimization.GeneralDeltaIP.Paper.S6.Arity.Local.Splice.Simultaneous.
+Checked GroupOptimization.GeneralDeltaIP.Paper.S6.Arity.Local.Splice.componentwise against GroupOptimization.GeneralDeltaIP.Paper.S6.Arity.Local.Splice.Componentwise.
+Checked GroupOptimization.GeneralDeltaIP.Paper.S6.Arity.Local.arityReduction against GroupOptimization.GeneralDeltaIP.Paper.S6.Arity.Local.ArityReduction.
+Checked GroupOptimization.GeneralDeltaIP.Paper.S6.Tables.exchangeLemma against GroupOptimization.GeneralDeltaIP.Paper.S6.Tables.ExchangeLemma.
+Checked GroupOptimization.GeneralDeltaIP.Paper.S6.Planar.realizations against GroupOptimization.GeneralDeltaIP.Paper.S6.Planar.Realizations.
+Checked GroupOptimization.GeneralDeltaIP.Paper.S6.weightedAndLists against GroupOptimization.GeneralDeltaIP.Paper.S6.WeightedAndLists.
+Checked GroupOptimization.GeneralDeltaIP.Paper.S6.Potential.simultaneous against GroupOptimization.GeneralDeltaIP.Paper.S6.Potential.Simultaneous.
+Checked GroupOptimization.GeneralDeltaIP.Paper.S6.Orders.shortPotentials against GroupOptimization.GeneralDeltaIP.Paper.S6.Orders.ShortPotentials.
+Checked GroupOptimization.GeneralDeltaIP.Paper.S6.Orders.unrestrictedFails against GroupOptimization.GeneralDeltaIP.Paper.S6.Orders.UnrestrictedFails.
+Checked GroupOptimization.GeneralDeltaIP.Paper.S6.primitives against GroupOptimization.GeneralDeltaIP.Paper.S6.Primitives.
+Checked GroupOptimization.GeneralDeltaIP.Paper.S6.Balance.strongSolver against GroupOptimization.GeneralDeltaIP.Paper.S6.Balance.StrongSolver.
+Checked GroupOptimization.GeneralDeltaIP.Paper.S6.simultaneousTU against GroupOptimization.GeneralDeltaIP.Paper.S6.SimultaneousTU.
+Checked GroupOptimization.GeneralDeltaIP.Paper.S7.priced against GroupOptimization.GeneralDeltaIP.Paper.S7.Priced.
+Checked GroupOptimization.GeneralDeltaIP.Paper.S7.longestSplitting against GroupOptimization.GeneralDeltaIP.Paper.S7.LongestSplitting.
+Checked GroupOptimization.GeneralDeltaIP.Paper.S7.flatnessAndAttainment against GroupOptimization.GeneralDeltaIP.Paper.S7.FlatnessAndAttainment.
+Checked GroupOptimization.GeneralDeltaIP.Paper.S7.circuitPacking against GroupOptimization.GeneralDeltaIP.Paper.S7.CircuitPacking.
+Checked GroupOptimization.GeneralDeltaIP.Paper.S7.widthTransfer against GroupOptimization.GeneralDeltaIP.Paper.S7.WidthTransfer.
+Checked GroupOptimization.GeneralDeltaIP.Paper.S7.roundingAndSplitting against GroupOptimization.GeneralDeltaIP.Paper.S7.RoundingAndSplitting.
+Checked GroupOptimization.GeneralDeltaIP.Paper.S7.zeroPinning against GroupOptimization.GeneralDeltaIP.Paper.S7.ZeroPinning.
+Checked GroupOptimization.GeneralDeltaIP.Paper.S7.sectionSelection against GroupOptimization.GeneralDeltaIP.Paper.S7.SectionSelection.
+Checked 4089 independent propositions (33241 dependencies).
 axiom propext
 axiom Quot.sound
 axiom Classical.choice
-GeneralDeltaIP.All   189259 declarations for 8004 endpoints
-Full inventory: 46299 logical declarations, 29963 theorems, 39 runtime copies
-Repeated theorem occurrences: 1257. Alternate bodies: 4.
-Extended kernel replay: 196199 declarations
+GeneralDeltaIP.All   201837 declarations for 8180 endpoints
+Full inventory: 60035 logical declarations, 38980 theorems, 76 runtime copies
+Repeated theorem occurrences: 1365. Alternate bodies: 4.
+Extended kernel replay: 211551 declarations
 Matched 546 foundational declarations against Init.
 Alternate theorem bodies rechecked: 4.
 replayed challengeGeneralDelta
@@ -12014,3 +12102,179 @@ replayed GroupOptimization.GeneralDeltaIP.ReplaySolvers
 replayed GroupOptimization.GeneralDeltaIP.replaySolvers
 replayed GroupOptimization.GeneralDeltaIP.FractionalSolvers
 replayed GroupOptimization.GeneralDeltaIP.fractionalSolvers
+replayed GroupOptimization.GeneralDeltaIP.Paper.S1.BoxAndPricing
+replayed GroupOptimization.GeneralDeltaIP.Paper.S1.boxAndPricing
+replayed GroupOptimization.GeneralDeltaIP.Paper.S1.BoxSolver
+replayed GroupOptimization.GeneralDeltaIP.Paper.S1.boxSolver
+replayed GroupOptimization.GeneralDeltaIP.Paper.S1.Slice.LeastModulus
+replayed GroupOptimization.GeneralDeltaIP.Paper.S1.Slice.leastModulus
+replayed GroupOptimization.GeneralDeltaIP.Paper.S2.DualityAndCharts
+replayed GroupOptimization.GeneralDeltaIP.Paper.S2.dualityAndCharts
+replayed GroupOptimization.GeneralDeltaIP.Paper.S2.FractionFreeLinearAlgebra
+replayed GroupOptimization.GeneralDeltaIP.Paper.S2.fractionFreeLinearAlgebra
+replayed GroupOptimization.GeneralDeltaIP.Paper.S2.ShortFlag.ShortFlagBases
+replayed GroupOptimization.GeneralDeltaIP.Paper.S2.ShortFlag.shortFlagBases
+replayed GroupOptimization.GeneralDeltaIP.Paper.S2.Common.CommonLatticeQuotient
+replayed GroupOptimization.GeneralDeltaIP.Paper.S2.Common.commonLatticeQuotient
+replayed GroupOptimization.GeneralDeltaIP.Paper.S2.RoundingAndLP
+replayed GroupOptimization.GeneralDeltaIP.Paper.S2.roundingAndLP
+replayed GroupOptimization.GeneralDeltaIP.Paper.S2.CamionAndNetwork
+replayed GroupOptimization.GeneralDeltaIP.Paper.S2.camionAndNetwork
+replayed GroupOptimization.GeneralDeltaIP.Paper.S2.UnsplittingAndFactors
+replayed GroupOptimization.GeneralDeltaIP.Paper.S2.unsplittingAndFactors
+replayed GroupOptimization.GeneralDeltaIP.Paper.S2.PivotClosureAndTU
+replayed GroupOptimization.GeneralDeltaIP.Paper.S2.pivotClosureAndTU
+replayed GroupOptimization.GeneralDeltaIP.Paper.S2.NoncrossingAndStars
+replayed GroupOptimization.GeneralDeltaIP.Paper.S2.noncrossingAndStars
+replayed GroupOptimization.GeneralDeltaIP.Paper.S2.SignedLaminarTrees
+replayed GroupOptimization.GeneralDeltaIP.Paper.S2.signedLaminarTrees
+replayed GroupOptimization.GeneralDeltaIP.Paper.S3.ValuationBounds
+replayed GroupOptimization.GeneralDeltaIP.Paper.S3.valuationBounds
+replayed GroupOptimization.GeneralDeltaIP.Paper.S3.LinearDistance
+replayed GroupOptimization.GeneralDeltaIP.Paper.S3.linearDistance
+replayed GroupOptimization.GeneralDeltaIP.Paper.S3.ComparisonReplacement
+replayed GroupOptimization.GeneralDeltaIP.Paper.S3.comparisonReplacement
+replayed GroupOptimization.GeneralDeltaIP.Paper.S3.Concentration
+replayed GroupOptimization.GeneralDeltaIP.Paper.S3.concentration
+replayed GroupOptimization.GeneralDeltaIP.Paper.S3.StructuralReductions
+replayed GroupOptimization.GeneralDeltaIP.Paper.S3.structuralReductions
+replayed GroupOptimization.GeneralDeltaIP.Paper.S3.SpanningClique
+replayed GroupOptimization.GeneralDeltaIP.Paper.S3.spanningClique
+replayed GroupOptimization.GeneralDeltaIP.Paper.S3.ModularCliques
+replayed GroupOptimization.GeneralDeltaIP.Paper.S3.modularCliques
+replayed GroupOptimization.GeneralDeltaIP.Paper.S3.ExcludeJoins
+replayed GroupOptimization.GeneralDeltaIP.Paper.S3.excludeJoins
+replayed GroupOptimization.GeneralDeltaIP.Paper.S3.Prediction
+replayed GroupOptimization.GeneralDeltaIP.Paper.S3.prediction
+replayed GroupOptimization.GeneralDeltaIP.Paper.S3.RootedSpares
+replayed GroupOptimization.GeneralDeltaIP.Paper.S3.rootedSpares
+replayed GroupOptimization.GeneralDeltaIP.Paper.S3.SimultaneousRepair
+replayed GroupOptimization.GeneralDeltaIP.Paper.S3.simultaneousRepair
+replayed GroupOptimization.GeneralDeltaIP.Paper.S3.UniformClique
+replayed GroupOptimization.GeneralDeltaIP.Paper.S3.uniformClique
+replayed GroupOptimization.GeneralDeltaIP.Paper.S3.UniformReduction
+replayed GroupOptimization.GeneralDeltaIP.Paper.S3.uniformReduction
+replayed GroupOptimization.GeneralDeltaIP.Paper.S3.GridExclusions
+replayed GroupOptimization.GeneralDeltaIP.Paper.S3.gridExclusions
+replayed GroupOptimization.GeneralDeltaIP.Paper.S3.GridProjections
+replayed GroupOptimization.GeneralDeltaIP.Paper.S3.gridProjections
+replayed GroupOptimization.GeneralDeltaIP.Paper.S3.Menger.UniformMenger
+replayed GroupOptimization.GeneralDeltaIP.Paper.S3.Menger.uniformMenger
+replayed GroupOptimization.GeneralDeltaIP.Paper.S3.Subwall.Program.OrientationMachine
+replayed GroupOptimization.GeneralDeltaIP.Paper.S3.Subwall.Program.orientationMachine
+replayed GroupOptimization.GeneralDeltaIP.Paper.S3.Subwall.Program.Input.ExtractionMachine
+replayed GroupOptimization.GeneralDeltaIP.Paper.S3.Subwall.Program.Input.extractionMachine
+replayed GroupOptimization.GeneralDeltaIP.Paper.S3.GridAndWallExtraction
+replayed GroupOptimization.GeneralDeltaIP.Paper.S3.gridAndWallExtraction
+replayed GroupOptimization.GeneralDeltaIP.Paper.S3.Sparse.SeparatedReadings
+replayed GroupOptimization.GeneralDeltaIP.Paper.S3.Sparse.separatedReadings
+replayed GroupOptimization.GeneralDeltaIP.Paper.S3.PolynomialBlocks
+replayed GroupOptimization.GeneralDeltaIP.Paper.S3.polynomialBlocks
+replayed GroupOptimization.GeneralDeltaIP.Paper.S3.Localization.LocalizedDisplay
+replayed GroupOptimization.GeneralDeltaIP.Paper.S3.Localization.localizedDisplay
+replayed GroupOptimization.GeneralDeltaIP.Paper.S3.FlatDividingWalls
+replayed GroupOptimization.GeneralDeltaIP.Paper.S3.flatDividingWalls
+replayed GroupOptimization.GeneralDeltaIP.Paper.S3.FromLocalizedPatch
+replayed GroupOptimization.GeneralDeltaIP.Paper.S3.fromLocalizedPatch
+replayed GroupOptimization.GeneralDeltaIP.Paper.S3.HittingLayout
+replayed GroupOptimization.GeneralDeltaIP.Paper.S3.hittingLayout
+replayed GroupOptimization.GeneralDeltaIP.Paper.S3.Boundary.InterpolationAndGrids
+replayed GroupOptimization.GeneralDeltaIP.Paper.S3.Boundary.interpolationAndGrids
+replayed GroupOptimization.GeneralDeltaIP.Paper.S3.PlaneOrLayered
+replayed GroupOptimization.GeneralDeltaIP.Paper.S3.planeOrLayered
+replayed GroupOptimization.GeneralDeltaIP.Paper.S4.ShortBasis
+replayed GroupOptimization.GeneralDeltaIP.Paper.S4.shortBasis
+replayed GroupOptimization.GeneralDeltaIP.Paper.S4.RegularRecovery
+replayed GroupOptimization.GeneralDeltaIP.Paper.S4.regularRecovery
+replayed GroupOptimization.GeneralDeltaIP.Paper.S4.CenterWingView
+replayed GroupOptimization.GeneralDeltaIP.Paper.S4.centerWingView
+replayed GroupOptimization.GeneralDeltaIP.Paper.S4.CapDescentOrPruning
+replayed GroupOptimization.GeneralDeltaIP.Paper.S4.capDescentOrPruning
+replayed GroupOptimization.GeneralDeltaIP.Paper.S4.SimultaneousSigns
+replayed GroupOptimization.GeneralDeltaIP.Paper.S4.simultaneousSigns
+replayed GroupOptimization.GeneralDeltaIP.Paper.S4.Substitution
+replayed GroupOptimization.GeneralDeltaIP.Paper.S4.substitution
+replayed GroupOptimization.GeneralDeltaIP.Paper.S5.Cylindrical
+replayed GroupOptimization.GeneralDeltaIP.Paper.S5.cylindrical
+replayed GroupOptimization.GeneralDeltaIP.Paper.S5.Rooted
+replayed GroupOptimization.GeneralDeltaIP.Paper.S5.rooted
+replayed GroupOptimization.GeneralDeltaIP.Paper.S5.DirectedGains
+replayed GroupOptimization.GeneralDeltaIP.Paper.S5.directedGains
+replayed GroupOptimization.GeneralDeltaIP.Paper.S5.Ports
+replayed GroupOptimization.GeneralDeltaIP.Paper.S5.ports
+replayed GroupOptimization.GeneralDeltaIP.Paper.S5.Spectrum
+replayed GroupOptimization.GeneralDeltaIP.Paper.S5.spectrum
+replayed GroupOptimization.GeneralDeltaIP.Paper.S5.CubeTools
+replayed GroupOptimization.GeneralDeltaIP.Paper.S5.cubeTools
+replayed GroupOptimization.GeneralDeltaIP.Paper.S5.PrimeTransversal
+replayed GroupOptimization.GeneralDeltaIP.Paper.S5.primeTransversal
+replayed GroupOptimization.GeneralDeltaIP.Paper.S5.DefaultTransversal
+replayed GroupOptimization.GeneralDeltaIP.Paper.S5.defaultTransversal
+replayed GroupOptimization.GeneralDeltaIP.Paper.S5.EmptyOnlyFails
+replayed GroupOptimization.GeneralDeltaIP.Paper.S5.emptyOnlyFails
+replayed GroupOptimization.GeneralDeltaIP.Paper.S5.ChildConvolution
+replayed GroupOptimization.GeneralDeltaIP.Paper.S5.childConvolution
+replayed GroupOptimization.GeneralDeltaIP.Paper.S6.LocalizationAndOracles
+replayed GroupOptimization.GeneralDeltaIP.Paper.S6.localizationAndOracles
+replayed GroupOptimization.GeneralDeltaIP.Paper.S6.ExchangeAndProximity
+replayed GroupOptimization.GeneralDeltaIP.Paper.S6.exchangeAndProximity
+replayed GroupOptimization.GeneralDeltaIP.Paper.S6.Arity.Local.Splice.DenseInput
+replayed GroupOptimization.GeneralDeltaIP.Paper.S6.Arity.Local.Splice.denseInput
+replayed GroupOptimization.GeneralDeltaIP.Paper.S6.Arity.Local.Splice.SparseInput
+replayed GroupOptimization.GeneralDeltaIP.Paper.S6.Arity.Local.Splice.sparseInput
+replayed GroupOptimization.GeneralDeltaIP.Paper.S6.Arity.PartitionCode
+replayed GroupOptimization.GeneralDeltaIP.Paper.S6.Arity.partitionCode
+replayed GroupOptimization.GeneralDeltaIP.Paper.S6.Arity.Local.WingCode
+replayed GroupOptimization.GeneralDeltaIP.Paper.S6.Arity.Local.wingCode
+replayed GroupOptimization.GeneralDeltaIP.Paper.S6.Arity.Local.Replacement
+replayed GroupOptimization.GeneralDeltaIP.Paper.S6.Arity.Local.replacement
+replayed GroupOptimization.GeneralDeltaIP.Paper.S6.Arity.Local.RawCode
+replayed GroupOptimization.GeneralDeltaIP.Paper.S6.Arity.Local.rawCode
+replayed GroupOptimization.GeneralDeltaIP.Paper.S6.Arity.Local.NetworkCode
+replayed GroupOptimization.GeneralDeltaIP.Paper.S6.Arity.Local.networkCode
+replayed GroupOptimization.GeneralDeltaIP.Paper.S6.Arity.Local.BatchCode
+replayed GroupOptimization.GeneralDeltaIP.Paper.S6.Arity.Local.batchCode
+replayed GroupOptimization.GeneralDeltaIP.Paper.S6.Arity.Local.Explicit.ChartCode
+replayed GroupOptimization.GeneralDeltaIP.Paper.S6.Arity.Local.Explicit.chartCode
+replayed GroupOptimization.GeneralDeltaIP.Paper.S6.Arity.Local.Explicit.CompleteCode
+replayed GroupOptimization.GeneralDeltaIP.Paper.S6.Arity.Local.Explicit.completeCode
+replayed GroupOptimization.GeneralDeltaIP.Paper.S6.Arity.Local.Splice.Simultaneous
+replayed GroupOptimization.GeneralDeltaIP.Paper.S6.Arity.Local.Splice.simultaneous
+replayed GroupOptimization.GeneralDeltaIP.Paper.S6.Arity.Local.Splice.Componentwise
+replayed GroupOptimization.GeneralDeltaIP.Paper.S6.Arity.Local.Splice.componentwise
+replayed GroupOptimization.GeneralDeltaIP.Paper.S6.Arity.Local.ArityReduction
+replayed GroupOptimization.GeneralDeltaIP.Paper.S6.Arity.Local.arityReduction
+replayed GroupOptimization.GeneralDeltaIP.Paper.S6.Tables.ExchangeLemma
+replayed GroupOptimization.GeneralDeltaIP.Paper.S6.Tables.exchangeLemma
+replayed GroupOptimization.GeneralDeltaIP.Paper.S6.Planar.Realizations
+replayed GroupOptimization.GeneralDeltaIP.Paper.S6.Planar.realizations
+replayed GroupOptimization.GeneralDeltaIP.Paper.S6.WeightedAndLists
+replayed GroupOptimization.GeneralDeltaIP.Paper.S6.weightedAndLists
+replayed GroupOptimization.GeneralDeltaIP.Paper.S6.Potential.Simultaneous
+replayed GroupOptimization.GeneralDeltaIP.Paper.S6.Potential.simultaneous
+replayed GroupOptimization.GeneralDeltaIP.Paper.S6.Orders.ShortPotentials
+replayed GroupOptimization.GeneralDeltaIP.Paper.S6.Orders.shortPotentials
+replayed GroupOptimization.GeneralDeltaIP.Paper.S6.Orders.UnrestrictedFails
+replayed GroupOptimization.GeneralDeltaIP.Paper.S6.Orders.unrestrictedFails
+replayed GroupOptimization.GeneralDeltaIP.Paper.S6.Primitives
+replayed GroupOptimization.GeneralDeltaIP.Paper.S6.primitives
+replayed GroupOptimization.GeneralDeltaIP.Paper.S6.Balance.StrongSolver
+replayed GroupOptimization.GeneralDeltaIP.Paper.S6.Balance.strongSolver
+replayed GroupOptimization.GeneralDeltaIP.Paper.S6.SimultaneousTU
+replayed GroupOptimization.GeneralDeltaIP.Paper.S6.simultaneousTU
+replayed GroupOptimization.GeneralDeltaIP.Paper.S7.Priced
+replayed GroupOptimization.GeneralDeltaIP.Paper.S7.priced
+replayed GroupOptimization.GeneralDeltaIP.Paper.S7.LongestSplitting
+replayed GroupOptimization.GeneralDeltaIP.Paper.S7.longestSplitting
+replayed GroupOptimization.GeneralDeltaIP.Paper.S7.FlatnessAndAttainment
+replayed GroupOptimization.GeneralDeltaIP.Paper.S7.flatnessAndAttainment
+replayed GroupOptimization.GeneralDeltaIP.Paper.S7.CircuitPacking
+replayed GroupOptimization.GeneralDeltaIP.Paper.S7.circuitPacking
+replayed GroupOptimization.GeneralDeltaIP.Paper.S7.WidthTransfer
+replayed GroupOptimization.GeneralDeltaIP.Paper.S7.widthTransfer
+replayed GroupOptimization.GeneralDeltaIP.Paper.S7.RoundingAndSplitting
+replayed GroupOptimization.GeneralDeltaIP.Paper.S7.roundingAndSplitting
+replayed GroupOptimization.GeneralDeltaIP.Paper.S7.ZeroPinning
+replayed GroupOptimization.GeneralDeltaIP.Paper.S7.zeroPinning
+replayed GroupOptimization.GeneralDeltaIP.Paper.S7.SectionSelection
+replayed GroupOptimization.GeneralDeltaIP.Paper.S7.sectionSelection

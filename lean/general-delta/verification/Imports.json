@@ -2369,6 +2369,430 @@
   "GeneralDeltaChallenges.Panels": [
     "GeneralDeltaChallenges.RegularPricing"
   ],
+  "GeneralDeltaChallenges.Paper1": [
+    "GeneralDeltaChallenges.Cap",
+    "GeneralDeltaChallenges.Main"
+  ],
+  "GeneralDeltaChallenges.Paper1Modulus": [
+    "GeneralDeltaChallenges.Paper1Radix"
+  ],
+  "GeneralDeltaChallenges.Paper1Pricing": [
+    "GeneralDeltaChallenges.FiberCode",
+    "GeneralDeltaChallenges.Paper1",
+    "GeneralDeltaChallenges.Paper7Interpolation"
+  ],
+  "GeneralDeltaChallenges.Paper1Radix": [
+    "GeneralDeltaChallenges.Paper1Pricing"
+  ],
+  "GeneralDeltaChallenges.Paper1Slices": [
+    "GeneralDeltaChallenges.Panels",
+    "GeneralDeltaChallenges.Paper1Modulus",
+    "GeneralDeltaChallenges.TerminalProduct"
+  ],
+  "GeneralDeltaChallenges.Paper2Bareiss": [
+    "GeneralDeltaChallenges.Paper2BareissBorder",
+    "GeneralDeltaChallenges.Paper2BareissHNF",
+    "GeneralDeltaChallenges.Paper2BareissRank"
+  ],
+  "GeneralDeltaChallenges.Paper2BareissBorder": [],
+  "GeneralDeltaChallenges.Paper2BareissCost": [],
+  "GeneralDeltaChallenges.Paper2BareissHNF": [
+    "GeneralDeltaChallenges.Cap",
+    "GeneralDeltaChallenges.Paper2BareissCost"
+  ],
+  "GeneralDeltaChallenges.Paper2BareissRank": [
+    "GeneralDeltaChallenges.Paper2BareissCost"
+  ],
+  "GeneralDeltaChallenges.Paper2Certifying": [
+    "GeneralDeltaChallenges.Paper2Prices"
+  ],
+  "GeneralDeltaChallenges.Paper2Common": [
+    "GeneralDeltaChallenges.Lattice",
+    "GeneralDeltaChallenges.Paper2Prime",
+    "GeneralDeltaChallenges.Paper2ShortFlag"
+  ],
+  "GeneralDeltaChallenges.Paper2Metric": [
+    "GeneralDeltaChallenges.FlagLipschitz",
+    "GeneralDeltaChallenges.Paper3Valuation",
+    "GeneralDeltaChallenges.Spectral"
+  ],
+  "GeneralDeltaChallenges.Paper2Prices": [],
+  "GeneralDeltaChallenges.Paper2Prime": [
+    "GeneralDeltaChallenges.OddProgram",
+    "GeneralDeltaChallenges.Paper2Metric"
+  ],
+  "GeneralDeltaChallenges.Paper2ShortFlag": [
+    "GeneralDeltaChallenges.Nested",
+    "GeneralDeltaChallenges.OddProgram"
+  ],
+  "GeneralDeltaChallenges.Paper2TUFactors": [],
+  "GeneralDeltaChallenges.Paper2TUMinor": [
+    "GeneralDeltaChallenges.SignCode"
+  ],
+  "GeneralDeltaChallenges.Paper2TUPivots": [
+    "GeneralDeltaChallenges.Paper2TUMinor"
+  ],
+  "GeneralDeltaChallenges.Paper2TURecognition": [
+    "GeneralDeltaChallenges.SignProgram"
+  ],
+  "GeneralDeltaChallenges.Paper2TUStars": [],
+  "GeneralDeltaChallenges.Paper2TUTrees": [
+    "GeneralDeltaChallenges.Paper2TUStars"
+  ],
+  "GeneralDeltaChallenges.Paper3Attachment": [
+    "GeneralDeltaChallenges.Glue",
+    "GeneralDeltaChallenges.Paper3Cells",
+    "GeneralDeltaChallenges.Paper3Compression",
+    "GeneralDeltaChallenges.SparseRepair"
+  ],
+  "GeneralDeltaChallenges.Paper3Blocks": [
+    "GeneralDeltaChallenges.TableCluster"
+  ],
+  "GeneralDeltaChallenges.Paper3BlocksAlgorithm": [
+    "GeneralDeltaChallenges.Paper3BlocksTest",
+    "GeneralDeltaChallenges.TableCommon"
+  ],
+  "GeneralDeltaChallenges.Paper3BlocksSearch": [
+    "GeneralDeltaChallenges.Paper3Blocks"
+  ],
+  "GeneralDeltaChallenges.Paper3BlocksTest": [
+    "GeneralDeltaChallenges.Paper3BlocksSearch"
+  ],
+  "GeneralDeltaChallenges.Paper3Boundary": [
+    "GeneralDeltaChallenges.AngularTube",
+    "GeneralDeltaChallenges.GridBoundary",
+    "GeneralDeltaChallenges.LaminarCollapse"
+  ],
+  "GeneralDeltaChallenges.Paper3Cells": [
+    "GeneralDeltaChallenges.CellMinor",
+    "GeneralDeltaChallenges.FlagInternal",
+    "GeneralDeltaChallenges.Relations",
+    "GeneralDeltaChallenges.Width"
+  ],
+  "GeneralDeltaChallenges.Paper3Clique": [
+    "GeneralDeltaChallenges.CliqueBasis",
+    "GeneralDeltaChallenges.CliqueDisplay"
+  ],
+  "GeneralDeltaChallenges.Paper3Compression": [
+    "GeneralDeltaChallenges.DeviceCliqueLimit",
+    "GeneralDeltaChallenges.DeviceLimits"
+  ],
+  "GeneralDeltaChallenges.Paper3Configurations": [
+    "GeneralDeltaChallenges.TerraceLayered",
+    "GeneralDeltaChallenges.TiersLayers"
+  ],
+  "GeneralDeltaChallenges.Paper3GridExtraction": [
+    "GeneralDeltaChallenges.Paper3WallProgramResult"
+  ],
+  "GeneralDeltaChallenges.Paper3GridWall": [
+    "GeneralDeltaChallenges.Flags",
+    "GeneralDeltaChallenges.Shore",
+    "GeneralDeltaChallenges.WallGeometry"
+  ],
+  "GeneralDeltaChallenges.Paper3Layout": [
+    "GeneralDeltaChallenges.PiercingTwo",
+    "GeneralDeltaChallenges.TrackNetOrder"
+  ],
+  "GeneralDeltaChallenges.Paper3Localization": [
+    "GeneralDeltaChallenges.RationalWallOrientation"
+  ],
+  "GeneralDeltaChallenges.Paper3Menger": [
+    "GeneralDeltaChallenges.TrackNetCut"
+  ],
+  "GeneralDeltaChallenges.Paper3Prediction": [],
+  "GeneralDeltaChallenges.Paper3RationalSubwall": [
+    "GeneralDeltaChallenges.Paper3GridWall",
+    "GeneralDeltaChallenges.RationalWallOrientation",
+    "GeneralDeltaChallenges.WallGraphMap"
+  ],
+  "GeneralDeltaChallenges.Paper3Repair": [
+    "GeneralDeltaChallenges.RepairDisplay",
+    "GeneralDeltaChallenges.RepairMatrix"
+  ],
+  "GeneralDeltaChallenges.Paper3Replacement": [
+    "GeneralDeltaChallenges.Separation",
+    "GeneralDeltaChallenges.Shore"
+  ],
+  "GeneralDeltaChallenges.Paper3Spares": [
+    "GeneralDeltaChallenges.RouteCut"
+  ],
+  "GeneralDeltaChallenges.Paper3Sparse": [
+    "GeneralDeltaChallenges.Paper3Prediction",
+    "GeneralDeltaChallenges.PerimeterReady",
+    "GeneralDeltaChallenges.SwitchSeparated",
+    "GeneralDeltaChallenges.TrackMobile"
+  ],
+  "GeneralDeltaChallenges.Paper3Strands": [
+    "GeneralDeltaChallenges.Grid"
+  ],
+  "GeneralDeltaChallenges.Paper3Triangle": [
+    "GeneralDeltaChallenges.TerminalResult",
+    "GeneralDeltaChallenges.TerminalStage"
+  ],
+  "GeneralDeltaChallenges.Paper3Uniform": [
+    "GeneralDeltaChallenges.Paper3Cells",
+    "GeneralDeltaChallenges.Paper3Clique",
+    "GeneralDeltaChallenges.Shore"
+  ],
+  "GeneralDeltaChallenges.Paper3Valuation": [
+    "GeneralDeltaChallenges.Structural"
+  ],
+  "GeneralDeltaChallenges.Paper3WallAlgorithm": [
+    "GeneralDeltaChallenges.Paper3WallSearch"
+  ],
+  "GeneralDeltaChallenges.Paper3WallPacking": [
+    "GeneralDeltaChallenges.WallGraphSelect"
+  ],
+  "GeneralDeltaChallenges.Paper3WallPatch": [
+    "GeneralDeltaChallenges.Paper3Compression",
+    "GeneralDeltaChallenges.WallRegionFit"
+  ],
+  "GeneralDeltaChallenges.Paper3WallPlacement": [
+    "GeneralDeltaChallenges.FencesSetup",
+    "GeneralDeltaChallenges.Paper3Configurations",
+    "GeneralDeltaChallenges.Paper3WallPatch"
+  ],
+  "GeneralDeltaChallenges.Paper3WallProgram": [
+    "GeneralDeltaChallenges.Paper2ShortFlag",
+    "GeneralDeltaChallenges.Paper3WallSigns"
+  ],
+  "GeneralDeltaChallenges.Paper3WallProgramGraph": [
+    "GeneralDeltaChallenges.BinaryCode",
+    "GeneralDeltaChallenges.Paper3WallAlgorithm",
+    "GeneralDeltaChallenges.Paper3WallProgram"
+  ],
+  "GeneralDeltaChallenges.Paper3WallProgramResult": [
+    "GeneralDeltaChallenges.Paper3WallProgramGraph"
+  ],
+  "GeneralDeltaChallenges.Paper3WallReduction": [
+    "GeneralDeltaChallenges.Paper3WallPlacement"
+  ],
+  "GeneralDeltaChallenges.Paper3WallRural": [
+    "GeneralDeltaChallenges.FacesStitch",
+    "GeneralDeltaChallenges.Paper3WallPacking"
+  ],
+  "GeneralDeltaChallenges.Paper3WallSearch": [
+    "GeneralDeltaChallenges.Paper3WallSigns",
+    "GeneralDeltaChallenges.RegularFromCap"
+  ],
+  "GeneralDeltaChallenges.Paper3WallSigns": [
+    "GeneralDeltaChallenges.Paper3RationalSubwall"
+  ],
+  "GeneralDeltaChallenges.Paper3Width": [
+    "GeneralDeltaChallenges.Paper3Valuation",
+    "GeneralDeltaChallenges.Width"
+  ],
+  "GeneralDeltaChallenges.Paper4Center": [
+    "GeneralDeltaChallenges.MarkEnds",
+    "GeneralDeltaChallenges.Paper4Pruning",
+    "GeneralDeltaChallenges.PathGraphic",
+    "GeneralDeltaChallenges.PortEncode"
+  ],
+  "GeneralDeltaChallenges.Paper4Ports": [
+    "GeneralDeltaChallenges.PortConnected",
+    "GeneralDeltaChallenges.PortExport",
+    "GeneralDeltaChallenges.PortProgram"
+  ],
+  "GeneralDeltaChallenges.Paper4Pruning": [
+    "GeneralDeltaChallenges.DisplayReport"
+  ],
+  "GeneralDeltaChallenges.Paper4Recovery": [
+    "GeneralDeltaChallenges.RegularFromCap",
+    "GeneralDeltaChallenges.TerminalStrong"
+  ],
+  "GeneralDeltaChallenges.Paper5Children": [],
+  "GeneralDeltaChallenges.Paper5Cube": [
+    "GeneralDeltaChallenges.CubeDegree"
+  ],
+  "GeneralDeltaChallenges.Paper5Lattices": [
+    "GeneralDeltaChallenges.CubeDegree"
+  ],
+  "GeneralDeltaChallenges.Paper5Penalties": [
+    "GeneralDeltaChallenges.Paper5Lattices"
+  ],
+  "GeneralDeltaChallenges.Paper5Ports": [
+    "GeneralDeltaChallenges.FlowEqualityPorts"
+  ],
+  "GeneralDeltaChallenges.Paper5Spectrum": [
+    "GeneralDeltaChallenges.FlowEqualityCore"
+  ],
+  "GeneralDeltaChallenges.Paper5Walls": [],
+  "GeneralDeltaChallenges.Paper6Arity": [
+    "GeneralDeltaChallenges.Block",
+    "GeneralDeltaChallenges.Paper2TUPivots",
+    "GeneralDeltaChallenges.PortMarks",
+    "GeneralDeltaChallenges.TerminalStage"
+  ],
+  "GeneralDeltaChallenges.Paper6ArityArchive": [
+    "GeneralDeltaChallenges.Paper6ArityCharts"
+  ],
+  "GeneralDeltaChallenges.Paper6ArityAssembly": [
+    "GeneralDeltaChallenges.Paper6ArityBundle"
+  ],
+  "GeneralDeltaChallenges.Paper6ArityBatch": [
+    "GeneralDeltaChallenges.Paper6Raw",
+    "GeneralDeltaChallenges.Paper6Spectrum"
+  ],
+  "GeneralDeltaChallenges.Paper6ArityBundle": [
+    "GeneralDeltaChallenges.Paper6ArityLabels"
+  ],
+  "GeneralDeltaChallenges.Paper6ArityCharts": [
+    "GeneralDeltaChallenges.Paper6ArityBatch"
+  ],
+  "GeneralDeltaChallenges.Paper6ArityCode": [
+    "GeneralDeltaChallenges.PathGraphic",
+    "GeneralDeltaChallenges.ShoreRefine"
+  ],
+  "GeneralDeltaChallenges.Paper6ArityDense": [
+    "GeneralDeltaChallenges.Paper6ArityLabels"
+  ],
+  "GeneralDeltaChallenges.Paper6ArityLabels": [
+    "GeneralDeltaChallenges.Paper6ArityBatch"
+  ],
+  "GeneralDeltaChallenges.Paper6AritySections": [
+    "GeneralDeltaChallenges.Paper6ArityAssembly"
+  ],
+  "GeneralDeltaChallenges.Paper6AritySparse": [
+    "GeneralDeltaChallenges.Paper6AritySections"
+  ],
+  "GeneralDeltaChallenges.Paper6ArityTheorem": [
+    "GeneralDeltaChallenges.Paper6ArityArchive",
+    "GeneralDeltaChallenges.Paper6ArityDense",
+    "GeneralDeltaChallenges.Paper6AritySparse"
+  ],
+  "GeneralDeltaChallenges.Paper6ChartLift": [
+    "GeneralDeltaChallenges.Paper6Charts"
+  ],
+  "GeneralDeltaChallenges.Paper6Charts": [
+    "GeneralDeltaChallenges.PortReader"
+  ],
+  "GeneralDeltaChallenges.Paper6Closure": [
+    "GeneralDeltaChallenges.Paper6Tables"
+  ],
+  "GeneralDeltaChallenges.Paper6Components": [
+    "GeneralDeltaChallenges.Paper6Signed",
+    "GeneralDeltaChallenges.Replication"
+  ],
+  "GeneralDeltaChallenges.Paper6Displacement": [
+    "GeneralDeltaChallenges.FlowSeries",
+    "GeneralDeltaChallenges.Paper6Closure",
+    "GeneralDeltaChallenges.Paper6TablePotential"
+  ],
+  "GeneralDeltaChallenges.Paper6Exchange": [],
+  "GeneralDeltaChallenges.Paper6High": [
+    "GeneralDeltaChallenges.Paper6NetworkCode"
+  ],
+  "GeneralDeltaChallenges.Paper6Host": [
+    "GeneralDeltaChallenges.BlockGood",
+    "GeneralDeltaChallenges.Paper6Arity",
+    "GeneralDeltaChallenges.PortFundamental"
+  ],
+  "GeneralDeltaChallenges.Paper6Localization": [
+    "GeneralDeltaChallenges.Paper1"
+  ],
+  "GeneralDeltaChallenges.Paper6NetworkCode": [
+    "GeneralDeltaChallenges.Paper6Reduction"
+  ],
+  "GeneralDeltaChallenges.Paper6Order": [
+    "GeneralDeltaChallenges.FlowOrder"
+  ],
+  "GeneralDeltaChallenges.Paper6Packing": [
+    "GeneralDeltaChallenges.Paper6Stable",
+    "GeneralDeltaChallenges.PeelFlow"
+  ],
+  "GeneralDeltaChallenges.Paper6PartitionCode": [
+    "GeneralDeltaChallenges.BitPrograms",
+    "GeneralDeltaChallenges.Paper6Arity",
+    "GeneralDeltaChallenges.RegularCutCode"
+  ],
+  "GeneralDeltaChallenges.Paper6Planar": [
+    "GeneralDeltaChallenges.FlowScalar",
+    "GeneralDeltaChallenges.Paper6Tables"
+  ],
+  "GeneralDeltaChallenges.Paper6Potential": [
+    "GeneralDeltaChallenges.Paper6Planar",
+    "GeneralDeltaChallenges.Paper6Views"
+  ],
+  "GeneralDeltaChallenges.Paper6Primitives": [
+    "GeneralDeltaChallenges.Paper6Shore",
+    "GeneralDeltaChallenges.Paper6Short",
+    "GeneralDeltaChallenges.Paper6Tolls"
+  ],
+  "GeneralDeltaChallenges.Paper6Raw": [
+    "GeneralDeltaChallenges.Paper6NetworkCode"
+  ],
+  "GeneralDeltaChallenges.Paper6Reduction": [
+    "GeneralDeltaChallenges.Paper6ArityCode",
+    "GeneralDeltaChallenges.Paper6ChartLift",
+    "GeneralDeltaChallenges.Paper6Host"
+  ],
+  "GeneralDeltaChallenges.Paper6Shore": [
+    "GeneralDeltaChallenges.FlowCertificate",
+    "GeneralDeltaChallenges.FlowTariff",
+    "GeneralDeltaChallenges.GridDigits",
+    "GeneralDeltaChallenges.Penalty"
+  ],
+  "GeneralDeltaChallenges.Paper6Short": [
+    "GeneralDeltaChallenges.Paper6Order"
+  ],
+  "GeneralDeltaChallenges.Paper6Signed": [
+    "GeneralDeltaChallenges.Paper6Localization",
+    "GeneralDeltaChallenges.PortFundamental",
+    "GeneralDeltaChallenges.Readings"
+  ],
+  "GeneralDeltaChallenges.Paper6Solver": [
+    "GeneralDeltaChallenges.FlowTables"
+  ],
+  "GeneralDeltaChallenges.Paper6Spectrum": [
+    "GeneralDeltaChallenges.Paper6Signed",
+    "GeneralDeltaChallenges.PortMultiple"
+  ],
+  "GeneralDeltaChallenges.Paper6Stable": [
+    "GeneralDeltaChallenges.PolynomialStable"
+  ],
+  "GeneralDeltaChallenges.Paper6TU": [],
+  "GeneralDeltaChallenges.Paper6TablePotential": [
+    "GeneralDeltaChallenges.Paper6Tables"
+  ],
+  "GeneralDeltaChallenges.Paper6Tables": [
+    "GeneralDeltaChallenges.FlowPrivate"
+  ],
+  "GeneralDeltaChallenges.Paper6Tolls": [
+    "GeneralDeltaChallenges.FlowToll"
+  ],
+  "GeneralDeltaChallenges.Paper6Views": [
+    "GeneralDeltaChallenges.Numbering",
+    "GeneralDeltaChallenges.SignedBox"
+  ],
+  "GeneralDeltaChallenges.Paper7Flatness": [
+    "GeneralDeltaChallenges.GainHull",
+    "GeneralDeltaChallenges.Paper7Interpolation"
+  ],
+  "GeneralDeltaChallenges.Paper7Interpolation": [
+    "GeneralDeltaChallenges.Interpolation"
+  ],
+  "GeneralDeltaChallenges.Paper7Longest": [
+    "GeneralDeltaChallenges.WordParts"
+  ],
+  "GeneralDeltaChallenges.Paper7Packing": [
+    "GeneralDeltaChallenges.PositivePacking"
+  ],
+  "GeneralDeltaChallenges.Paper7Pinning": [
+    "GeneralDeltaChallenges.Binary",
+    "GeneralDeltaChallenges.Wings"
+  ],
+  "GeneralDeltaChallenges.Paper7ResidueWidth": [
+    "GeneralDeltaChallenges.Residual"
+  ],
+  "GeneralDeltaChallenges.Paper7Rounding": [
+    "GeneralDeltaChallenges.PartPinning",
+    "GeneralDeltaChallenges.PositivePacking"
+  ],
+  "GeneralDeltaChallenges.Paper7Selection": [
+    "GeneralDeltaChallenges.HeightTests",
+    "GeneralDeltaChallenges.Paper7Rounding",
+    "GeneralDeltaChallenges.Spectral"
+  ],
   "GeneralDeltaChallenges.Parallel": [
     "GeneralDeltaChallenges.CopyStep",
     "GeneralDeltaChallenges.Potential"
@@ -15387,6 +15811,3262 @@
   ],
   "GeneralDeltaIP.PanelTravel.Results": [
     "GeneralDeltaIP.PanelTravel.Leave"
+  ],
+  "GeneralDeltaIP.Paper1.Arrange": [
+    "GeneralDeltaIP.Paper1.Blocks"
+  ],
+  "GeneralDeltaIP.Paper1.Assembly": [
+    "GeneralDeltaIP.Paper1.Budget"
+  ],
+  "GeneralDeltaIP.Paper1.Blocks": [
+    "GeneralDeltaIP.HeightScheme.Results",
+    "GeneralDeltaIP.Neighborhood.Results",
+    "GeneralDeltaIP.Paper1.Branches",
+    "GeneralDeltaIP.ReadFrame.Results",
+    "GeneralDeltaIP.ReadProducts.Results",
+    "GeneralDeltaIP.TerminalBudget.Results",
+    "GeneralDeltaIP.TerminalFind.Results"
+  ],
+  "GeneralDeltaIP.Paper1.Branches": [
+    "GeneralDeltaIP.Binary.Duality",
+    "GeneralDeltaIP.PanelList.Results",
+    "GeneralDeltaIP.Paper1.Retain"
+  ],
+  "GeneralDeltaIP.Paper1.Budget": [
+    "GeneralDeltaIP.Paper1.WindowCode"
+  ],
+  "GeneralDeltaIP.Paper1.Call": [
+    "GeneralDeltaIP.FiberCode.Branch",
+    "GeneralDeltaIP.FiberCode.Iterate",
+    "GeneralDeltaIP.Paper1.ReadPoint"
+  ],
+  "GeneralDeltaIP.Paper1.Clip": [
+    "GeneralDeltaIP.Lattice.Replicate",
+    "GeneralDeltaIP.Paper1.Local"
+  ],
+  "GeneralDeltaIP.Paper1.ClipCode": [
+    "GeneralDeltaIP.Encoding.Shift",
+    "GeneralDeltaIP.Paper1.Clip",
+    "GeneralDeltaIP.Pricing.Replicate"
+  ],
+  "GeneralDeltaIP.Paper1.Core": [
+    "GeneralDeltaIP.Narrow.Strong",
+    "GeneralDeltaIP.Paper1.Decode",
+    "GeneralDeltaIP.Replication.Spectrum"
+  ],
+  "GeneralDeltaIP.Paper1.Decode": [
+    "GeneralDeltaIP.Paper1.ClipCode"
+  ],
+  "GeneralDeltaIP.Paper1.Equations": [
+    "GeneralDeltaChallenges.Paper1",
+    "GeneralDeltaIP.Cap.Duality",
+    "GeneralDeltaIP.Pivot.Program"
+  ],
+  "GeneralDeltaIP.Paper1.Filter": [
+    "GeneralDeltaIP.Paper1.Layout"
+  ],
+  "GeneralDeltaIP.Paper1.Fuel": [
+    "GeneralDeltaIP.Paper1.LPCode",
+    "GeneralDeltaIP.Paper1.Period"
+  ],
+  "GeneralDeltaIP.Paper1.Input": [
+    "GeneralDeltaIP.Paper1.Equations"
+  ],
+  "GeneralDeltaIP.Paper1.LPCode": [
+    "GeneralDeltaChallenges.Paper1Modulus",
+    "GeneralDeltaIP.Paper1.PriceCode"
+  ],
+  "GeneralDeltaIP.Paper1.Layout": [
+    "GeneralDeltaIP.DisplayTransfer.Build",
+    "GeneralDeltaIP.Paper1.Modulus",
+    "GeneralDeltaIP.Paper1.Readings"
+  ],
+  "GeneralDeltaIP.Paper1.Local": [
+    "GeneralDeltaIP.Paper1.Input"
+  ],
+  "GeneralDeltaIP.Paper1.Modulus": [
+    "GeneralDeltaIP.Paper1.Update"
+  ],
+  "GeneralDeltaIP.Paper1.Period": [
+    "GeneralDeltaChallenges.Paper1Modulus",
+    "GeneralDeltaIP.DualPrice.Basic",
+    "GeneralDeltaIP.Paper1.Search",
+    "GeneralDeltaIP.Paper7.Interpolation",
+    "GeneralDeltaIP.RegularPricing.Modulus"
+  ],
+  "GeneralDeltaIP.Paper1.PriceCode": [
+    "GeneralDeltaIP.Paper1.Restricted",
+    "GeneralDeltaIP.StepCode.Input"
+  ],
+  "GeneralDeltaIP.Paper1.Radix": [
+    "GeneralDeltaChallenges.Paper1Radix",
+    "GeneralDeltaIP.Paper1.Search"
+  ],
+  "GeneralDeltaIP.Paper1.ReadPoint": [
+    "GeneralDeltaIP.Paper1.Radix",
+    "GeneralDeltaIP.Paper1.Separation"
+  ],
+  "GeneralDeltaIP.Paper1.Readings": [
+    "GeneralDeltaChallenges.Paper1Slices",
+    "GeneralDeltaIP.PanelRead.Code"
+  ],
+  "GeneralDeltaIP.Paper1.Restricted": [
+    "GeneralDeltaIP.FiniteLP.Cert",
+    "GeneralDeltaIP.Paper1.Search"
+  ],
+  "GeneralDeltaIP.Paper1.Retain": [
+    "GeneralDeltaIP.Paper1.Filter"
+  ],
+  "GeneralDeltaIP.Paper1.Search": [
+    "GeneralDeltaChallenges.Paper1Pricing",
+    "GeneralDeltaIP.Cutting.Objective"
+  ],
+  "GeneralDeltaIP.Paper1.Separation": [
+    "GeneralDeltaIP.FactorTable.Results",
+    "GeneralDeltaIP.Paper1.Fuel",
+    "GeneralDeltaIP.Paper1.Solver"
+  ],
+  "GeneralDeltaIP.Paper1.Solver": [
+    "GeneralDeltaIP.Comparison.Results",
+    "GeneralDeltaIP.Paper1.Core",
+    "GeneralDeltaIP.Solution.Results"
+  ],
+  "GeneralDeltaIP.Paper1.Storage": [
+    "GeneralDeltaIP.Paper1.Test"
+  ],
+  "GeneralDeltaIP.Paper1.Test": [
+    "GeneralDeltaIP.Paper1.Call"
+  ],
+  "GeneralDeltaIP.Paper1.Translation": [
+    "GeneralDeltaIP.Paper1.Window"
+  ],
+  "GeneralDeltaIP.Paper1.Update": [
+    "GeneralDeltaIP.Paper1.Storage"
+  ],
+  "GeneralDeltaIP.Paper1.Window": [
+    "GeneralDeltaIP.Paper1.Arrange",
+    "GeneralDeltaIP.Pricing.WeightsCode",
+    "GeneralDeltaIP.TerminalProduct.Results"
+  ],
+  "GeneralDeltaIP.Paper1.WindowCode": [
+    "GeneralDeltaIP.Paper1.Translation"
+  ],
+  "GeneralDeltaIP.Paper2.BareissBasis": [
+    "GeneralDeltaChallenges.Paper2BareissRank",
+    "GeneralDeltaIP.Paper2.BareissCost"
+  ],
+  "GeneralDeltaIP.Paper2.BareissBorder": [
+    "GeneralDeltaChallenges.Paper2BareissBorder"
+  ],
+  "GeneralDeltaIP.Paper2.BareissColumnCost": [
+    "GeneralDeltaIP.Paper2.BareissColumns"
+  ],
+  "GeneralDeltaIP.Paper2.BareissColumns": [
+    "GeneralDeltaChallenges.Paper2BareissHNF",
+    "GeneralDeltaIP.Lattice.Minors",
+    "GeneralDeltaIP.Paper2.BareissRank"
+  ],
+  "GeneralDeltaIP.Paper2.BareissControl": [
+    "GeneralDeltaIP.Paper2.BareissRank"
+  ],
+  "GeneralDeltaIP.Paper2.BareissCost": [
+    "GeneralDeltaChallenges.Paper2BareissCost"
+  ],
+  "GeneralDeltaIP.Paper2.BareissEuclidLoop": [
+    "GeneralDeltaIP.Paper2.BareissEuclidean"
+  ],
+  "GeneralDeltaIP.Paper2.BareissEuclidean": [
+    "GeneralDeltaIP.Paper2.BareissColumnCost"
+  ],
+  "GeneralDeltaIP.Paper2.BareissHNF": [
+    "GeneralDeltaIP.Paper2.BareissStages"
+  ],
+  "GeneralDeltaIP.Paper2.BareissHeight": [
+    "GeneralDeltaIP.Paper2.BareissBasis"
+  ],
+  "GeneralDeltaIP.Paper2.BareissOutput": [
+    "GeneralDeltaIP.Paper2.BareissControl"
+  ],
+  "GeneralDeltaIP.Paper2.BareissRank": [
+    "GeneralDeltaIP.Paper2.BareissHeight"
+  ],
+  "GeneralDeltaIP.Paper2.BareissResults": [
+    "GeneralDeltaChallenges.Paper2Bareiss",
+    "GeneralDeltaIP.Paper2.BareissBorder",
+    "GeneralDeltaIP.Paper2.BareissHNF",
+    "GeneralDeltaIP.Paper2.BareissOutput"
+  ],
+  "GeneralDeltaIP.Paper2.BareissStages": [
+    "GeneralDeltaIP.Paper2.BareissSweep"
+  ],
+  "GeneralDeltaIP.Paper2.BareissSweep": [
+    "GeneralDeltaIP.Paper2.BareissEuclidLoop"
+  ],
+  "GeneralDeltaIP.Paper2.CommonCap": [
+    "GeneralDeltaIP.Paper2.CommonIndex"
+  ],
+  "GeneralDeltaIP.Paper2.CommonCoordinate": [
+    "GeneralDeltaIP.Paper2.CommonRank"
+  ],
+  "GeneralDeltaIP.Paper2.CommonDivisor": [
+    "GeneralDeltaIP.Binary.Projection",
+    "GeneralDeltaIP.Cap.Descent",
+    "GeneralDeltaIP.Paper2.CommonCoordinate"
+  ],
+  "GeneralDeltaIP.Paper2.CommonIndex": [
+    "GeneralDeltaIP.Paper2.CommonJoint"
+  ],
+  "GeneralDeltaIP.Paper2.CommonIso": [
+    "GeneralDeltaIP.Paper2.CommonMatrix"
+  ],
+  "GeneralDeltaIP.Paper2.CommonJoint": [
+    "GeneralDeltaChallenges.Paper2Common",
+    "GeneralDeltaIP.Intersection.Integral",
+    "GeneralDeltaIP.Paper2.ModP"
+  ],
+  "GeneralDeltaIP.Paper2.CommonMatrix": [
+    "GeneralDeltaIP.Paper2.CommonProjection",
+    "GeneralDeltaIP.Paper2.FlagProgram"
+  ],
+  "GeneralDeltaIP.Paper2.CommonProgram": [
+    "GeneralDeltaIP.Encoding.Table",
+    "GeneralDeltaIP.Paper2.CommonTask"
+  ],
+  "GeneralDeltaIP.Paper2.CommonProjection": [
+    "GeneralDeltaIP.Paper2.CommonDivisor"
+  ],
+  "GeneralDeltaIP.Paper2.CommonRank": [
+    "GeneralDeltaIP.Paper2.CommonReduction"
+  ],
+  "GeneralDeltaIP.Paper2.CommonReduction": [
+    "GeneralDeltaIP.Paper2.CommonCap"
+  ],
+  "GeneralDeltaIP.Paper2.CommonTask": [
+    "GeneralDeltaIP.Complement.Results",
+    "GeneralDeltaIP.PanelChart.Greedy",
+    "GeneralDeltaIP.Paper2.CommonIso"
+  ],
+  "GeneralDeltaIP.Paper2.FlagAlgorithm": [
+    "GeneralDeltaIP.Paper2.FlagChooseCode"
+  ],
+  "GeneralDeltaIP.Paper2.FlagBounds": [
+    "GeneralDeltaIP.Paper2.FlagRepresentative"
+  ],
+  "GeneralDeltaIP.Paper2.FlagChart": [
+    "GeneralDeltaChallenges.Paper2ShortFlag",
+    "GeneralDeltaIP.Intersection.Integral",
+    "GeneralDeltaIP.Paper2.PrimeProgram",
+    "GeneralDeltaIP.ScaledChart.Results"
+  ],
+  "GeneralDeltaIP.Paper2.FlagChoice": [
+    "GeneralDeltaIP.PanelBest.Results",
+    "GeneralDeltaIP.Paper2.FlagPool"
+  ],
+  "GeneralDeltaIP.Paper2.FlagChooseCode": [
+    "GeneralDeltaIP.Paper2.FlagOptionCode"
+  ],
+  "GeneralDeltaIP.Paper2.FlagClasses": [
+    "GeneralDeltaIP.Paper2.FlagChart"
+  ],
+  "GeneralDeltaIP.Paper2.FlagDigitsCode": [
+    "GeneralDeltaIP.Paper2.FlagInputCode",
+    "GeneralDeltaIP.Paper2.FlagTestBound"
+  ],
+  "GeneralDeltaIP.Paper2.FlagEquations": [
+    "GeneralDeltaIP.Paper2.FlagExtension"
+  ],
+  "GeneralDeltaIP.Paper2.FlagExtension": [
+    "GeneralDeltaIP.Paper2.FlagPivots"
+  ],
+  "GeneralDeltaIP.Paper2.FlagFrame": [
+    "GeneralDeltaIP.Paper2.FlagClasses"
+  ],
+  "GeneralDeltaIP.Paper2.FlagImage": [
+    "GeneralDeltaIP.Paper2.FlagFrame",
+    "GeneralDeltaIP.Paper2.FlagShorten"
+  ],
+  "GeneralDeltaIP.Paper2.FlagInputCode": [
+    "GeneralDeltaIP.DisplayRational.Results",
+    "GeneralDeltaIP.Paper2.FlagEquations",
+    "GeneralDeltaIP.StepCode.Input"
+  ],
+  "GeneralDeltaIP.Paper2.FlagOptionCode": [
+    "GeneralDeltaIP.Paper2.FlagDigitsCode"
+  ],
+  "GeneralDeltaIP.Paper2.FlagPivots": [
+    "GeneralDeltaIP.Paper2.FlagSpan"
+  ],
+  "GeneralDeltaIP.Paper2.FlagPool": [
+    "GeneralDeltaIP.Paper2.FlagBounds",
+    "GeneralDeltaIP.SlotRoster.Results"
+  ],
+  "GeneralDeltaIP.Paper2.FlagProgram": [
+    "GeneralDeltaIP.Paper2.FlagAlgorithm"
+  ],
+  "GeneralDeltaIP.Paper2.FlagRepresentative": [
+    "GeneralDeltaIP.Paper2.FlagImage"
+  ],
+  "GeneralDeltaIP.Paper2.FlagShorten": [
+    "GeneralDeltaIP.Paper2.FlagClasses"
+  ],
+  "GeneralDeltaIP.Paper2.FlagSpan": [
+    "GeneralDeltaIP.Paper2.FlagChoice"
+  ],
+  "GeneralDeltaIP.Paper2.FlagTestBound": [
+    "GeneralDeltaIP.Paper2.FlagChoice"
+  ],
+  "GeneralDeltaIP.Paper2.LPCode": [
+    "GeneralDeltaIP.Paper2.LPResponse"
+  ],
+  "GeneralDeltaIP.Paper2.LPProgram": [
+    "GeneralDeltaIP.Paper2.LPCode"
+  ],
+  "GeneralDeltaIP.Paper2.LPResponse": [
+    "GeneralDeltaIP.Paper2.LPStandard"
+  ],
+  "GeneralDeltaIP.Paper2.LPStandard": [
+    "GeneralDeltaChallenges.Paper2Certifying",
+    "GeneralDeltaIP.Paper2.PriceProgram"
+  ],
+  "GeneralDeltaIP.Paper2.Metric": [
+    "GeneralDeltaChallenges.Paper2Metric",
+    "GeneralDeltaIP.Cap.Duality",
+    "GeneralDeltaIP.FlagDual.Results",
+    "GeneralDeltaIP.FlagLipschitz.Results",
+    "GeneralDeltaIP.Paper3.Valuation",
+    "GeneralDeltaIP.Restore.Deficit",
+    "GeneralDeltaIP.Spectral.Basic",
+    "GeneralDeltaIP.Sum.Distance"
+  ],
+  "GeneralDeltaIP.Paper2.ModP": [
+    "GeneralDeltaChallenges.Paper2Prime",
+    "GeneralDeltaIP.Saturation.Basis"
+  ],
+  "GeneralDeltaIP.Paper2.PriceFaces": [
+    "GeneralDeltaIP.Paper2.PriceMachine"
+  ],
+  "GeneralDeltaIP.Paper2.PriceMachine": [
+    "GeneralDeltaChallenges.Paper2Prices"
+  ],
+  "GeneralDeltaIP.Paper2.PriceProgram": [
+    "GeneralDeltaIP.Paper2.PriceFaces"
+  ],
+  "GeneralDeltaIP.Paper2.PrimeAdvance": [
+    "GeneralDeltaIP.Paper2.PrimeCode"
+  ],
+  "GeneralDeltaIP.Paper2.PrimeCode": [
+    "GeneralDeltaIP.FiberCode.Iterate",
+    "GeneralDeltaIP.OddCompute.Results",
+    "GeneralDeltaIP.Paper2.PrimeSteps"
+  ],
+  "GeneralDeltaIP.Paper2.PrimePivot": [
+    "GeneralDeltaIP.OddProgress.Results",
+    "GeneralDeltaIP.Paper2.PrimeReduce"
+  ],
+  "GeneralDeltaIP.Paper2.PrimeProgram": [
+    "GeneralDeltaIP.Paper2.Metric",
+    "GeneralDeltaIP.Paper2.PrimeAdvance"
+  ],
+  "GeneralDeltaIP.Paper2.PrimeReduce": [
+    "GeneralDeltaIP.OddChart.Basic",
+    "GeneralDeltaIP.Paper2.ModP"
+  ],
+  "GeneralDeltaIP.Paper2.PrimeSteps": [
+    "GeneralDeltaIP.Paper2.PrimePivot"
+  ],
+  "GeneralDeltaIP.Paper2.TUAlignment": [
+    "GeneralDeltaIP.Paper2.TUDisplays"
+  ],
+  "GeneralDeltaIP.Paper2.TUBalance": [
+    "GeneralDeltaIP.Glue.Signing",
+    "GeneralDeltaIP.Paper2.TUAlignment"
+  ],
+  "GeneralDeltaIP.Paper2.TUDisplays": [
+    "GeneralDeltaChallenges.Paper2TUTrees",
+    "GeneralDeltaIP.Paper2.TUStars"
+  ],
+  "GeneralDeltaIP.Paper2.TUFactorTape": [
+    "GeneralDeltaChallenges.Paper2TUFactors"
+  ],
+  "GeneralDeltaIP.Paper2.TUFactors": [
+    "GeneralDeltaIP.Paper2.TUFactorTape",
+    "GeneralDeltaIP.Paper2.TUGreedy"
+  ],
+  "GeneralDeltaIP.Paper2.TUGreedy": [
+    "GeneralDeltaChallenges.Paper2TUFactors"
+  ],
+  "GeneralDeltaIP.Paper2.TUKernels": [
+    "GeneralDeltaIP.Glue.Signing",
+    "GeneralDeltaIP.Paper2.TUAlignment"
+  ],
+  "GeneralDeltaIP.Paper2.TUMinor": [
+    "GeneralDeltaChallenges.Paper2TUMinor"
+  ],
+  "GeneralDeltaIP.Paper2.TUMinorCode": [
+    "GeneralDeltaIP.Paper2.TUMinor",
+    "GeneralDeltaIP.SignFinish.Results"
+  ],
+  "GeneralDeltaIP.Paper2.TUPivotCost": [
+    "GeneralDeltaChallenges.Paper2TUPivots"
+  ],
+  "GeneralDeltaIP.Paper2.TUPivotRank": [
+    "GeneralDeltaChallenges.Paper2TUPivots"
+  ],
+  "GeneralDeltaIP.Paper2.TUPivotReach": [
+    "GeneralDeltaIP.Paper2.TUPivotRun"
+  ],
+  "GeneralDeltaIP.Paper2.TUPivotRun": [
+    "GeneralDeltaIP.Paper2.TUPivotRank"
+  ],
+  "GeneralDeltaIP.Paper2.TUPivots": [
+    "GeneralDeltaIP.Paper2.TUMinorCode",
+    "GeneralDeltaIP.Paper2.TUPivotCost",
+    "GeneralDeltaIP.Paper2.TUPivotReach"
+  ],
+  "GeneralDeltaIP.Paper2.TURecognition": [
+    "GeneralDeltaChallenges.Paper2TURecognition",
+    "GeneralDeltaIP.SignFinish.Results"
+  ],
+  "GeneralDeltaIP.Paper2.TUStars": [
+    "GeneralDeltaChallenges.Paper2TUStars"
+  ],
+  "GeneralDeltaIP.Paper2.TUTrees": [
+    "GeneralDeltaIP.Paper2.TUBalance",
+    "GeneralDeltaIP.Paper2.TUKernels"
+  ],
+  "GeneralDeltaIP.Paper3.Attachment": [
+    "GeneralDeltaIP.Paper3.AttachmentStep",
+    "GeneralDeltaIP.Paper3.Cells",
+    "GeneralDeltaIP.Paper3.Exclusion",
+    "GeneralDeltaIP.Paper3.Parity"
+  ],
+  "GeneralDeltaIP.Paper3.AttachmentStep": [
+    "GeneralDeltaIP.Paper3.Interfaces",
+    "GeneralDeltaIP.Replication.Read"
+  ],
+  "GeneralDeltaIP.Paper3.BinaryWall": [
+    "GeneralDeltaChallenges.Paper3GridWall",
+    "GeneralDeltaIP.FlagDual.Results",
+    "GeneralDeltaIP.GridMain.Results",
+    "GeneralDeltaIP.Paper3.RetainResults",
+    "GeneralDeltaIP.WallGeometry.Results",
+    "GeneralDeltaIP.Width.Minor"
+  ],
+  "GeneralDeltaIP.Paper3.Blocks": [
+    "GeneralDeltaIP.Paper3.BlocksGroups"
+  ],
+  "GeneralDeltaIP.Paper3.BlocksAlgorithm": [
+    "GeneralDeltaIP.Paper3.BlocksApply",
+    "GeneralDeltaIP.Paper3.BlocksCharges",
+    "GeneralDeltaIP.Paper3.BlocksProcess"
+  ],
+  "GeneralDeltaIP.Paper3.BlocksApply": [
+    "GeneralDeltaChallenges.Paper3BlocksAlgorithm",
+    "GeneralDeltaIP.Paper3.Blocks",
+    "GeneralDeltaIP.Paper3.BlocksSearch"
+  ],
+  "GeneralDeltaIP.Paper3.BlocksBasis": [
+    "GeneralDeltaChallenges.Paper3Blocks"
+  ],
+  "GeneralDeltaIP.Paper3.BlocksBatch": [
+    "GeneralDeltaIP.Paper3.BlocksClear"
+  ],
+  "GeneralDeltaIP.Paper3.BlocksCharges": [
+    "GeneralDeltaChallenges.Paper3BlocksAlgorithm"
+  ],
+  "GeneralDeltaIP.Paper3.BlocksClear": [
+    "GeneralDeltaIP.Paper3.BlocksEliminate"
+  ],
+  "GeneralDeltaIP.Paper3.BlocksCuts": [
+    "GeneralDeltaIP.Paper3.BlocksRectangle",
+    "GeneralDeltaIP.Paper3.BlocksTags"
+  ],
+  "GeneralDeltaIP.Paper3.BlocksEliminate": [
+    "GeneralDeltaIP.Paper3.BlocksPivot"
+  ],
+  "GeneralDeltaIP.Paper3.BlocksGauss": [
+    "GeneralDeltaChallenges.Paper3BlocksSearch",
+    "GeneralDeltaIP.Paper3.BlocksBasis",
+    "GeneralDeltaIP.Paper3.BlocksSearch"
+  ],
+  "GeneralDeltaIP.Paper3.BlocksGroups": [
+    "GeneralDeltaIP.Paper3.BlocksBatch"
+  ],
+  "GeneralDeltaIP.Paper3.BlocksPaths": [
+    "GeneralDeltaChallenges.Paper3Blocks"
+  ],
+  "GeneralDeltaIP.Paper3.BlocksPivot": [
+    "GeneralDeltaIP.Paper3.BlocksCuts"
+  ],
+  "GeneralDeltaIP.Paper3.BlocksProcess": [
+    "GeneralDeltaChallenges.Paper3BlocksAlgorithm",
+    "GeneralDeltaIP.Paper3.Blocks",
+    "GeneralDeltaIP.Paper3.BlocksGauss",
+    "GeneralDeltaIP.Paper3.BlocksShortest"
+  ],
+  "GeneralDeltaIP.Paper3.BlocksRectangle": [
+    "GeneralDeltaIP.FlowEquality.Restricted",
+    "GeneralDeltaIP.Paper3.BlocksBasis"
+  ],
+  "GeneralDeltaIP.Paper3.BlocksSearch": [
+    "GeneralDeltaChallenges.Paper3BlocksSearch",
+    "GeneralDeltaIP.Paper3.BlocksPaths"
+  ],
+  "GeneralDeltaIP.Paper3.BlocksShortest": [
+    "GeneralDeltaIP.Paper3.BlocksSearch"
+  ],
+  "GeneralDeltaIP.Paper3.BlocksSwap": [
+    "GeneralDeltaIP.Paper3.BlocksBasis",
+    "GeneralDeltaIP.Paper3.BlocksPaths"
+  ],
+  "GeneralDeltaIP.Paper3.BlocksTags": [
+    "GeneralDeltaChallenges.TableCommon",
+    "GeneralDeltaIP.Paper3.BlocksWitness"
+  ],
+  "GeneralDeltaIP.Paper3.BlocksWitness": [
+    "GeneralDeltaIP.Paper3.BlocksSwap",
+    "GeneralDeltaIP.TableSelect.Results"
+  ],
+  "GeneralDeltaIP.Paper3.BoundaryBasis": [
+    "GeneralDeltaChallenges.Paper3Boundary",
+    "GeneralDeltaIP.LinkedBoundary.Results",
+    "GeneralDeltaIP.RepairRows.Results"
+  ],
+  "GeneralDeltaIP.Paper3.BoundaryEdges": [
+    "GeneralDeltaIP.Paper3.BoundaryFlatten"
+  ],
+  "GeneralDeltaIP.Paper3.BoundaryFlatten": [
+    "GeneralDeltaChallenges.Paper3Boundary",
+    "GeneralDeltaIP.AngularFinish.Results",
+    "GeneralDeltaIP.CylinderTest.Results"
+  ],
+  "GeneralDeltaIP.Paper3.BoundaryInterpolation": [
+    "GeneralDeltaChallenges.Paper3Boundary",
+    "GeneralDeltaIP.CyclicSample.Results",
+    "GeneralDeltaIP.InterpolationTranspose.Results",
+    "GeneralDeltaIP.InterpolationUniform.Results",
+    "GeneralDeltaIP.LaminarCollapse.Results",
+    "GeneralDeltaIP.SquareTestFinish.Results"
+  ],
+  "GeneralDeltaIP.Paper3.BoundaryResults": [
+    "GeneralDeltaIP.GridRead.Results",
+    "GeneralDeltaIP.Paper3.BoundaryBasis",
+    "GeneralDeltaIP.Paper3.BoundaryEdges",
+    "GeneralDeltaIP.Paper3.BoundaryInterpolation"
+  ],
+  "GeneralDeltaIP.Paper3.Cells": [
+    "GeneralDeltaChallenges.Paper3Cells",
+    "GeneralDeltaIP.CellOrder.Cut",
+    "GeneralDeltaIP.DeviceCell.Results",
+    "GeneralDeltaIP.DeviceRestore.Results",
+    "GeneralDeltaIP.FlagDual.Results",
+    "GeneralDeltaIP.Paper3.LinearDistance"
+  ],
+  "GeneralDeltaIP.Paper3.Clique": [
+    "GeneralDeltaIP.Paper3.CliqueDistance",
+    "GeneralDeltaIP.Paper3.CliqueRoot"
+  ],
+  "GeneralDeltaIP.Paper3.CliqueBall": [
+    "GeneralDeltaIP.Paper3.CliqueDelete",
+    "GeneralDeltaIP.Paper3.CliqueWeight"
+  ],
+  "GeneralDeltaIP.Paper3.CliqueBase": [
+    "GeneralDeltaIP.Paper3.CliqueBall"
+  ],
+  "GeneralDeltaIP.Paper3.CliqueBound": [
+    "GeneralDeltaIP.Paper3.CliquePacking"
+  ],
+  "GeneralDeltaIP.Paper3.CliqueCenter": [
+    "GeneralDeltaChallenges.Paper3Clique",
+    "GeneralDeltaIP.CliqueGrade.Results",
+    "GeneralDeltaIP.Paper3.FlagWidth",
+    "GeneralDeltaIP.Sum.Regular"
+  ],
+  "GeneralDeltaIP.Paper3.CliqueDelete": [
+    "GeneralDeltaIP.Paper3.CliqueMap"
+  ],
+  "GeneralDeltaIP.Paper3.CliqueDistance": [
+    "GeneralDeltaIP.CellGraph.Graphic",
+    "GeneralDeltaIP.Paper3.CliqueBound"
+  ],
+  "GeneralDeltaIP.Paper3.CliqueForm": [
+    "GeneralDeltaIP.Paper3.CliqueBound"
+  ],
+  "GeneralDeltaIP.Paper3.CliqueMap": [
+    "GeneralDeltaIP.Paper3.CliqueCenter"
+  ],
+  "GeneralDeltaIP.Paper3.CliqueMatch": [
+    "GeneralDeltaIP.Paper3.CliqueBall"
+  ],
+  "GeneralDeltaIP.Paper3.CliquePacking": [
+    "GeneralDeltaIP.Paper3.CliqueBase",
+    "GeneralDeltaIP.Paper3.CliqueTests"
+  ],
+  "GeneralDeltaIP.Paper3.CliqueRoot": [
+    "GeneralDeltaIP.Pair.Cells",
+    "GeneralDeltaIP.Paper3.CliqueForm"
+  ],
+  "GeneralDeltaIP.Paper3.CliqueSelection": [
+    "GeneralDeltaIP.Paper3.CliqueMatch"
+  ],
+  "GeneralDeltaIP.Paper3.CliqueTests": [
+    "GeneralDeltaIP.Paper3.CliqueSelection"
+  ],
+  "GeneralDeltaIP.Paper3.CliqueWeight": [
+    "GeneralDeltaIP.Paper3.CliqueMap"
+  ],
+  "GeneralDeltaIP.Paper3.Compression": [
+    "GeneralDeltaChallenges.Paper3Compression",
+    "GeneralDeltaIP.DeviceExtract.Results",
+    "GeneralDeltaIP.DeviceFeed.Results",
+    "GeneralDeltaIP.DeviceRestore.Results",
+    "GeneralDeltaIP.Width.Minor"
+  ],
+  "GeneralDeltaIP.Paper3.Concentration": [
+    "GeneralDeltaChallenges.Paper3Replacement",
+    "GeneralDeltaIP.Minimum.Cut",
+    "GeneralDeltaIP.Minimum.Shore",
+    "GeneralDeltaIP.Paper3.FlagWidth"
+  ],
+  "GeneralDeltaIP.Paper3.Configurations": [
+    "GeneralDeltaChallenges.Paper3Configurations",
+    "GeneralDeltaIP.RingsJoins.Results",
+    "GeneralDeltaIP.TerraceJoins.Results",
+    "GeneralDeltaIP.TiersInstall.Results"
+  ],
+  "GeneralDeltaIP.Paper3.DiamondArrange": [
+    "GeneralDeltaIP.Paper3.DiamondBalance",
+    "GeneralDeltaIP.Paper3.DiamondTrack"
+  ],
+  "GeneralDeltaIP.Paper3.DiamondBalance": [
+    "GeneralDeltaIP.Paper3.DiamondImprove"
+  ],
+  "GeneralDeltaIP.Paper3.DiamondCross": [
+    "GeneralDeltaIP.Paper3.DiamondArrange"
+  ],
+  "GeneralDeltaIP.Paper3.DiamondCut": [
+    "GeneralDeltaIP.Paper3.DiamondLattice"
+  ],
+  "GeneralDeltaIP.Paper3.DiamondEmbed": [
+    "GeneralDeltaIP.Paper3.DiamondModel"
+  ],
+  "GeneralDeltaIP.Paper3.DiamondImprove": [
+    "GeneralDeltaIP.Paper3.DiamondCut"
+  ],
+  "GeneralDeltaIP.Paper3.DiamondLattice": [
+    "GeneralDeltaChallenges.PruneGrid",
+    "GeneralDeltaIP.TrackNetMenger.Results"
+  ],
+  "GeneralDeltaIP.Paper3.DiamondModel": [
+    "GeneralDeltaIP.Paper3.DiamondPlacement"
+  ],
+  "GeneralDeltaIP.Paper3.DiamondPlacement": [
+    "GeneralDeltaChallenges.WallGraphModel",
+    "GeneralDeltaIP.Paper3.DiamondCross",
+    "GeneralDeltaIP.WallGraphSector.Results"
+  ],
+  "GeneralDeltaIP.Paper3.DiamondThin": [
+    "GeneralDeltaIP.BoxBranchSets.Results",
+    "GeneralDeltaIP.GridBasis.Edges",
+    "GeneralDeltaIP.Paper3.DiamondEmbed",
+    "GeneralDeltaIP.PruneGrid.Results"
+  ],
+  "GeneralDeltaIP.Paper3.DiamondTrack": [
+    "GeneralDeltaIP.Paper3.DiamondImprove"
+  ],
+  "GeneralDeltaIP.Paper3.Exclusion": [
+    "GeneralDeltaIP.DeviceCliqueLimit.Results",
+    "GeneralDeltaIP.Paper3.Steps"
+  ],
+  "GeneralDeltaIP.Paper3.FlagWidth": [
+    "GeneralDeltaChallenges.Paper3Width",
+    "GeneralDeltaIP.FlagChain.Results",
+    "GeneralDeltaIP.Paper3.Valuation",
+    "GeneralDeltaIP.Width.Basic"
+  ],
+  "GeneralDeltaIP.Paper3.GridExtraction": [
+    "GeneralDeltaChallenges.Paper3GridExtraction",
+    "GeneralDeltaIP.Paper3.SubwallResults",
+    "GeneralDeltaIP.Paper3.WallProgramResult"
+  ],
+  "GeneralDeltaIP.Paper3.Interfaces": [
+    "GeneralDeltaChallenges.Paper3Attachment",
+    "GeneralDeltaIP.Glue.Results"
+  ],
+  "GeneralDeltaIP.Paper3.Join": [
+    "GeneralDeltaIP.Paper3.FlagWidth",
+    "GeneralDeltaIP.Profile.Replacement"
+  ],
+  "GeneralDeltaIP.Paper3.KpArrange": [
+    "GeneralDeltaIP.Paper3.KpReserve"
+  ],
+  "GeneralDeltaIP.Paper3.KpBalance": [
+    "GeneralDeltaIP.Paper3.KpSecond"
+  ],
+  "GeneralDeltaIP.Paper3.KpCharge": [
+    "GeneralDeltaIP.Paper3.KpChargeBridge",
+    "GeneralDeltaIP.Paper3.KpChargePlane",
+    "GeneralDeltaIP.Paper3.KpChargeSpoke"
+  ],
+  "GeneralDeltaIP.Paper3.KpChargeAtom": [
+    "GeneralDeltaIP.Paper3.KpChargeSteer"
+  ],
+  "GeneralDeltaIP.Paper3.KpChargeBody": [
+    "GeneralDeltaIP.Paper3.KpChargePartition",
+    "GeneralDeltaIP.SignedIntact.Results"
+  ],
+  "GeneralDeltaIP.Paper3.KpChargeBridge": [
+    "GeneralDeltaIP.Paper3.KpChargeAtom",
+    "GeneralDeltaIP.Paper3.KpChargeTriple"
+  ],
+  "GeneralDeltaIP.Paper3.KpChargeChoice": [
+    "GeneralDeltaIP.CliqueRelease.Results",
+    "GeneralDeltaIP.CliqueSection.Results",
+    "GeneralDeltaIP.CliqueSpokes.Results",
+    "GeneralDeltaIP.Paper3.KpMarks"
+  ],
+  "GeneralDeltaIP.Paper3.KpChargeCore": [
+    "GeneralDeltaIP.Paper3.KpChargeReduce"
+  ],
+  "GeneralDeltaIP.Paper3.KpChargeEdges": [
+    "GeneralDeltaIP.Paper3.KpChargeLegs"
+  ],
+  "GeneralDeltaIP.Paper3.KpChargeExpand": [
+    "GeneralDeltaIP.Paper3.KpChargeCore"
+  ],
+  "GeneralDeltaIP.Paper3.KpChargeInduced": [
+    "GeneralDeltaIP.Paper3.KpChargeSimultaneous",
+    "GeneralDeltaIP.Paper3.KpReady"
+  ],
+  "GeneralDeltaIP.Paper3.KpChargeLegs": [
+    "GeneralDeltaIP.Paper3.KpChargePlay"
+  ],
+  "GeneralDeltaIP.Paper3.KpChargeMarks": [
+    "GeneralDeltaIP.Paper3.KpCharge"
+  ],
+  "GeneralDeltaIP.Paper3.KpChargeModel": [
+    "GeneralDeltaIP.Paper3.KpChargeEdges"
+  ],
+  "GeneralDeltaIP.Paper3.KpChargePartition": [
+    "GeneralDeltaIP.GroupLaws.Basic",
+    "GeneralDeltaIP.Paper3.KpChargeInduced"
+  ],
+  "GeneralDeltaIP.Paper3.KpChargePhysical": [
+    "GeneralDeltaIP.Paper3.KpChargeRows"
+  ],
+  "GeneralDeltaIP.Paper3.KpChargePivot": [
+    "GeneralDeltaIP.DeviceWords.Basic",
+    "GeneralDeltaIP.Paper3.KpChargeChoice"
+  ],
+  "GeneralDeltaIP.Paper3.KpChargePlane": [
+    "GeneralDeltaIP.Paper3.KpChargeTriple"
+  ],
+  "GeneralDeltaIP.Paper3.KpChargePlay": [
+    "GeneralDeltaIP.Paper3.KpChargeBody"
+  ],
+  "GeneralDeltaIP.Paper3.KpChargeReduce": [
+    "GeneralDeltaIP.Paper3.KpChargePivot"
+  ],
+  "GeneralDeltaIP.Paper3.KpChargeRows": [
+    "GeneralDeltaIP.Paper3.KpChargeModel"
+  ],
+  "GeneralDeltaIP.Paper3.KpChargeSimultaneous": [
+    "GeneralDeltaIP.Paper3.KpChargeMarks",
+    "GeneralDeltaIP.Paper3.KpToggle"
+  ],
+  "GeneralDeltaIP.Paper3.KpChargeSpoke": [
+    "GeneralDeltaIP.Paper3.KpChargeAtom"
+  ],
+  "GeneralDeltaIP.Paper3.KpChargeStar": [
+    "GeneralDeltaIP.Paper3.KpChargeExpand"
+  ],
+  "GeneralDeltaIP.Paper3.KpChargeSteer": [
+    "GeneralDeltaIP.Paper3.KpChargeStar"
+  ],
+  "GeneralDeltaIP.Paper3.KpChargeTriple": [
+    "GeneralDeltaIP.Paper3.KpChargeSteer"
+  ],
+  "GeneralDeltaIP.Paper3.KpClose": [
+    "GeneralDeltaIP.CliqueParents.Results",
+    "GeneralDeltaIP.CliqueParentsRank.Results",
+    "GeneralDeltaIP.Paper3.KpPaste",
+    "GeneralDeltaIP.Paper3.Uniform",
+    "GeneralDeltaIP.TerminalResult.Core"
+  ],
+  "GeneralDeltaIP.Paper3.KpCollapse": [
+    "GeneralDeltaIP.GroupLaws.Basic",
+    "GeneralDeltaIP.Paper3.KpTheta",
+    "GeneralDeltaIP.Paper3.SparseCover"
+  ],
+  "GeneralDeltaIP.Paper3.KpConclusion": [
+    "GeneralDeltaIP.Paper3.KpBalance",
+    "GeneralDeltaIP.Paper3.KpLocalize"
+  ],
+  "GeneralDeltaIP.Paper3.KpCore": [
+    "GeneralDeltaIP.CliqueBalanced.Select",
+    "GeneralDeltaIP.Paper3.KpLow",
+    "GeneralDeltaIP.SignedClosed.Results"
+  ],
+  "GeneralDeltaIP.Paper3.KpDual": [
+    "GeneralDeltaIP.Paper3.KpJoin"
+  ],
+  "GeneralDeltaIP.Paper3.KpExterior": [
+    "GeneralDeltaIP.CliqueSeamRelation.Words",
+    "GeneralDeltaIP.PairPresent.Results",
+    "GeneralDeltaIP.Paper3.KpCollapse",
+    "GeneralDeltaIP.Paper3.KpVertices"
+  ],
+  "GeneralDeltaIP.Paper3.KpExtract": [
+    "GeneralDeltaIP.CliqueFoldList.Results",
+    "GeneralDeltaIP.Paper3.KpGainRegion"
+  ],
+  "GeneralDeltaIP.Paper3.KpExtractDomain": [
+    "GeneralDeltaIP.Paper3.KpExtractGroup"
+  ],
+  "GeneralDeltaIP.Paper3.KpExtractGroup": [
+    "GeneralDeltaIP.Paper3.KpExtract"
+  ],
+  "GeneralDeltaIP.Paper3.KpExtractPin": [
+    "GeneralDeltaIP.Paper3.KpExtractWires"
+  ],
+  "GeneralDeltaIP.Paper3.KpExtractResults": [
+    "GeneralDeltaIP.Paper3.KpExtractPin"
+  ],
+  "GeneralDeltaIP.Paper3.KpExtractRoot": [
+    "GeneralDeltaIP.CliqueForest.Results",
+    "GeneralDeltaIP.Paper3.KpExtractSelect"
+  ],
+  "GeneralDeltaIP.Paper3.KpExtractSelect": [
+    "GeneralDeltaIP.Paper3.KpExtractDomain"
+  ],
+  "GeneralDeltaIP.Paper3.KpExtractWires": [
+    "GeneralDeltaIP.Paper3.KpExtractRoot"
+  ],
+  "GeneralDeltaIP.Paper3.KpFirst": [
+    "GeneralDeltaIP.CliqueBalanced.Assembly",
+    "GeneralDeltaIP.Paper3.KpOfferResults",
+    "GeneralDeltaIP.Paper3.KpThin"
+  ],
+  "GeneralDeltaIP.Paper3.KpGain": [
+    "GeneralDeltaChallenges.CliqueArms",
+    "GeneralDeltaChallenges.CliqueChooseRegion",
+    "GeneralDeltaIP.CliqueChooseRegion.Results"
+  ],
+  "GeneralDeltaIP.Paper3.KpGainAssign": [
+    "GeneralDeltaIP.Paper3.KpGainValue"
+  ],
+  "GeneralDeltaIP.Paper3.KpGainBase": [
+    "GeneralDeltaIP.Paper3.KpGain",
+    "GeneralDeltaIP.SignedNormalize.Results"
+  ],
+  "GeneralDeltaIP.Paper3.KpGainClosure": [
+    "GeneralDeltaIP.Paper3.KpGainReserve"
+  ],
+  "GeneralDeltaIP.Paper3.KpGainCombine": [
+    "GeneralDeltaIP.Paper3.KpGainAssign"
+  ],
+  "GeneralDeltaIP.Paper3.KpGainForce": [
+    "GeneralDeltaIP.Paper3.KpGainLocal"
+  ],
+  "GeneralDeltaIP.Paper3.KpGainGrow": [
+    "GeneralDeltaIP.Paper3.KpGainLift"
+  ],
+  "GeneralDeltaIP.Paper3.KpGainLift": [
+    "GeneralDeltaIP.Paper3.KpGainPack"
+  ],
+  "GeneralDeltaIP.Paper3.KpGainLocal": [
+    "GeneralDeltaIP.Paper3.KpGainClosure"
+  ],
+  "GeneralDeltaIP.Paper3.KpGainMeeting": [
+    "GeneralDeltaIP.Paper3.KpGainForce"
+  ],
+  "GeneralDeltaIP.Paper3.KpGainPack": [
+    "GeneralDeltaIP.Paper3.KpGainBase",
+    "GeneralDeltaIP.SignedAlt.Results"
+  ],
+  "GeneralDeltaIP.Paper3.KpGainProbe": [
+    "GeneralDeltaIP.Paper3.KpGainCombine"
+  ],
+  "GeneralDeltaIP.Paper3.KpGainRank": [
+    "GeneralDeltaIP.CliqueEdges.Simple",
+    "GeneralDeltaIP.Paper3.KpTighten"
+  ],
+  "GeneralDeltaIP.Paper3.KpGainRecursion": [
+    "GeneralDeltaIP.Paper3.KpGainMeeting"
+  ],
+  "GeneralDeltaIP.Paper3.KpGainRegion": [
+    "GeneralDeltaIP.Paper3.KpGainRecursion"
+  ],
+  "GeneralDeltaIP.Paper3.KpGainReserve": [
+    "GeneralDeltaIP.Paper3.KpGainProbe"
+  ],
+  "GeneralDeltaIP.Paper3.KpGainValue": [
+    "GeneralDeltaIP.Paper3.KpGainGrow",
+    "GeneralDeltaIP.SignedClosed.Results",
+    "GeneralDeltaIP.SignedParallel.Results"
+  ],
+  "GeneralDeltaIP.Paper3.KpGauge": [
+    "GeneralDeltaIP.Paper3.KpTighten"
+  ],
+  "GeneralDeltaIP.Paper3.KpGraphRank": [
+    "GeneralDeltaIP.Paper3.KpQuad"
+  ],
+  "GeneralDeltaIP.Paper3.KpJoin": [
+    "GeneralDeltaIP.Paper3.KpExterior",
+    "GeneralDeltaIP.PortNear.Results"
+  ],
+  "GeneralDeltaIP.Paper3.KpLocal": [
+    "GeneralDeltaIP.CliquePhysical.Results",
+    "GeneralDeltaIP.Paper3.KpRestrict"
+  ],
+  "GeneralDeltaIP.Paper3.KpLocalize": [
+    "GeneralDeltaIP.Paper3.KpChargePhysical",
+    "GeneralDeltaIP.Paper3.KpTestRank",
+    "GeneralDeltaIP.RouteRare.Results"
+  ],
+  "GeneralDeltaIP.Paper3.KpLow": [
+    "GeneralDeltaIP.FlagLaws.Results",
+    "GeneralDeltaIP.Paper3.KpMarks"
+  ],
+  "GeneralDeltaIP.Paper3.KpMarks": [
+    "GeneralDeltaIP.CellGraph.Results",
+    "GeneralDeltaIP.Paper3.KpArrange"
+  ],
+  "GeneralDeltaIP.Paper3.KpOffer": [
+    "GeneralDeltaIP.CliqueArmLists.Results",
+    "GeneralDeltaIP.Paper3.KpExtractResults"
+  ],
+  "GeneralDeltaIP.Paper3.KpOfferLift": [
+    "GeneralDeltaIP.Paper3.KpOfferRelease"
+  ],
+  "GeneralDeltaIP.Paper3.KpOfferRelease": [
+    "GeneralDeltaIP.Paper3.KpOffer"
+  ],
+  "GeneralDeltaIP.Paper3.KpOfferResults": [
+    "GeneralDeltaIP.Paper3.KpOfferLift"
+  ],
+  "GeneralDeltaIP.Paper3.KpPaste": [
+    "GeneralDeltaIP.Paper3.KpDual"
+  ],
+  "GeneralDeltaIP.Paper3.KpPin": [
+    "GeneralDeltaIP.Paper3.CliqueCenter",
+    "GeneralDeltaIP.Paper3.KpSample",
+    "GeneralDeltaIP.Paper3.Repair"
+  ],
+  "GeneralDeltaIP.Paper3.KpQuad": [
+    "GeneralDeltaIP.Paper3.KpGainRank"
+  ],
+  "GeneralDeltaIP.Paper3.KpQuotient": [
+    "GeneralDeltaIP.Paper3.KpExtractResults",
+    "GeneralDeltaIP.Paper3.KpGraphRank"
+  ],
+  "GeneralDeltaIP.Paper3.KpReady": [
+    "GeneralDeltaIP.Paper3.KpTransfer"
+  ],
+  "GeneralDeltaIP.Paper3.KpReserve": [
+    "GeneralDeltaIP.CliqueArrange.Results",
+    "GeneralDeltaIP.Paper3.KpLocal"
+  ],
+  "GeneralDeltaIP.Paper3.KpRestrict": [
+    "GeneralDeltaIP.CliqueSeam.Results",
+    "GeneralDeltaIP.Paper3.KpClose"
+  ],
+  "GeneralDeltaIP.Paper3.KpRetraction": [
+    "GeneralDeltaIP.Paper3.KpGauge"
+  ],
+  "GeneralDeltaIP.Paper3.KpSample": [
+    "GeneralDeltaIP.CliqueRepairSample.Basic",
+    "GeneralDeltaIP.CliqueSeam.Free",
+    "GeneralDeltaIP.Paper3.Clique",
+    "GeneralDeltaIP.RepairMatrix.Results"
+  ],
+  "GeneralDeltaIP.Paper3.KpSecond": [
+    "GeneralDeltaIP.CliqueEliminate.Assembly",
+    "GeneralDeltaIP.Paper3.KpFirst",
+    "GeneralDeltaIP.Paper3.KpThrough"
+  ],
+  "GeneralDeltaIP.Paper3.KpTable": [
+    "GeneralDeltaIP.Paper3.KpPin"
+  ],
+  "GeneralDeltaIP.Paper3.KpTestRank": [
+    "GeneralDeltaIP.Paper3.KpRetraction"
+  ],
+  "GeneralDeltaIP.Paper3.KpTheta": [
+    "GeneralDeltaIP.GroupSplit.Results",
+    "GeneralDeltaIP.Paper3.KpSample"
+  ],
+  "GeneralDeltaIP.Paper3.KpThin": [
+    "GeneralDeltaIP.Paper3.KpQuotient"
+  ],
+  "GeneralDeltaIP.Paper3.KpThrough": [
+    "GeneralDeltaIP.Paper3.KpThroughBase"
+  ],
+  "GeneralDeltaIP.Paper3.KpThroughBase": [
+    "GeneralDeltaIP.CliqueThroughSlots.Results",
+    "GeneralDeltaIP.Paper3.KpExtract"
+  ],
+  "GeneralDeltaIP.Paper3.KpTighten": [
+    "GeneralDeltaIP.Paper3.KpReady"
+  ],
+  "GeneralDeltaIP.Paper3.KpToggle": [
+    "GeneralDeltaIP.Paper3.KpToggleAnchors",
+    "GeneralDeltaIP.Paper3.KpToggleOutcome"
+  ],
+  "GeneralDeltaIP.Paper3.KpToggleAnchors": [
+    "GeneralDeltaIP.Paper3.KpToggleBase"
+  ],
+  "GeneralDeltaIP.Paper3.KpToggleBase": [
+    "GeneralDeltaIP.RouteLargest.Results",
+    "GeneralDeltaIP.RouteMain.Results",
+    "GeneralDeltaIP.SignedTwins.Results"
+  ],
+  "GeneralDeltaIP.Paper3.KpToggleLinks": [
+    "GeneralDeltaIP.LinkagePaths.Results",
+    "GeneralDeltaIP.Paper3.KpToggleBase"
+  ],
+  "GeneralDeltaIP.Paper3.KpToggleMerge": [
+    "GeneralDeltaIP.Paper3.KpToggleSwitch"
+  ],
+  "GeneralDeltaIP.Paper3.KpToggleOutcome": [
+    "GeneralDeltaIP.Paper3.KpToggleMerge",
+    "GeneralDeltaIP.Paper3.KpToggleSelect"
+  ],
+  "GeneralDeltaIP.Paper3.KpTogglePiece": [
+    "GeneralDeltaIP.Paper3.KpToggleBase"
+  ],
+  "GeneralDeltaIP.Paper3.KpToggleSelect": [
+    "GeneralDeltaIP.Paper3.KpToggleBase"
+  ],
+  "GeneralDeltaIP.Paper3.KpToggleSplit": [
+    "GeneralDeltaIP.Paper3.KpToggleLinks",
+    "GeneralDeltaIP.Paper3.KpTogglePiece"
+  ],
+  "GeneralDeltaIP.Paper3.KpToggleSwitch": [
+    "GeneralDeltaIP.Paper3.KpToggleSplit"
+  ],
+  "GeneralDeltaIP.Paper3.KpTransfer": [
+    "GeneralDeltaIP.CliqueFolded.Results",
+    "GeneralDeltaIP.Paper3.KpCore"
+  ],
+  "GeneralDeltaIP.Paper3.KpVertices": [
+    "GeneralDeltaIP.Paper3.KpTable"
+  ],
+  "GeneralDeltaIP.Paper3.Layout": [
+    "GeneralDeltaChallenges.Paper3Layout",
+    "GeneralDeltaIP.PiercingTwo.Results",
+    "GeneralDeltaIP.TrackNetAdd.Results"
+  ],
+  "GeneralDeltaIP.Paper3.LinearDistance": [
+    "GeneralDeltaChallenges.Paper3Width",
+    "GeneralDeltaIP.Cost.Cut",
+    "GeneralDeltaIP.FlagTangle.Split",
+    "GeneralDeltaIP.Width.Minor"
+  ],
+  "GeneralDeltaIP.Paper3.Localization": [
+    "GeneralDeltaChallenges.Paper3Localization",
+    "GeneralDeltaIP.RationalWallOrient.Results",
+    "GeneralDeltaIP.TableEquations.Results"
+  ],
+  "GeneralDeltaIP.Paper3.Menger": [
+    "GeneralDeltaIP.Paper3.MengerCode"
+  ],
+  "GeneralDeltaIP.Paper3.MengerCode": [
+    "GeneralDeltaIP.Paper3.MengerHallCode",
+    "GeneralDeltaIP.Paper3.MengerPack",
+    "GeneralDeltaIP.ReachCode.VisitCode"
+  ],
+  "GeneralDeltaIP.Paper3.MengerCut": [
+    "GeneralDeltaChallenges.Paper3Menger",
+    "GeneralDeltaIP.Paper3.MengerHall"
+  ],
+  "GeneralDeltaIP.Paper3.MengerHall": [],
+  "GeneralDeltaIP.Paper3.MengerHallCode": [
+    "GeneralDeltaIP.Paper3.MengerHall"
+  ],
+  "GeneralDeltaIP.Paper3.MengerPack": [
+    "GeneralDeltaIP.Paper3.MengerCut"
+  ],
+  "GeneralDeltaIP.Paper3.Parity": [
+    "GeneralDeltaChallenges.Paper3Attachment",
+    "GeneralDeltaIP.SparseRepair.Basic"
+  ],
+  "GeneralDeltaIP.Paper3.PhysicalAffine": [
+    "GeneralDeltaIP.BinaryAdvance.Results",
+    "GeneralDeltaIP.BinaryAffine.Results",
+    "GeneralDeltaIP.Paper3.PhysicalData"
+  ],
+  "GeneralDeltaIP.Paper3.PhysicalBalance": [
+    "GeneralDeltaIP.Paper3.PhysicalUnion"
+  ],
+  "GeneralDeltaIP.Paper3.PhysicalBridge": [
+    "GeneralDeltaIP.Paper3.PhysicalPoints"
+  ],
+  "GeneralDeltaIP.Paper3.PhysicalCross": [
+    "GeneralDeltaIP.Paper3.PhysicalData"
+  ],
+  "GeneralDeltaIP.Paper3.PhysicalData": [
+    "GeneralDeltaChallenges.Paper3WallProgramGraph",
+    "GeneralDeltaIP.Paper3.SubwallGain"
+  ],
+  "GeneralDeltaIP.Paper3.PhysicalInternal": [
+    "GeneralDeltaIP.Paper3.PhysicalAffine",
+    "GeneralDeltaIP.Paper3.WallProgramSplit"
+  ],
+  "GeneralDeltaIP.Paper3.PhysicalJoin": [
+    "GeneralDeltaIP.Paper3.PhysicalTransfer"
+  ],
+  "GeneralDeltaIP.Paper3.PhysicalLane": [
+    "GeneralDeltaIP.Paper3.PhysicalCross",
+    "GeneralDeltaIP.Paper3.PhysicalPaint"
+  ],
+  "GeneralDeltaIP.Paper3.PhysicalLift": [
+    "GeneralDeltaIP.Paper3.PhysicalData"
+  ],
+  "GeneralDeltaIP.Paper3.PhysicalPaint": [
+    "GeneralDeltaIP.Paper3.PhysicalLift"
+  ],
+  "GeneralDeltaIP.Paper3.PhysicalPoints": [
+    "GeneralDeltaIP.Paper3.PhysicalInternal",
+    "GeneralDeltaIP.Paper3.PhysicalResults"
+  ],
+  "GeneralDeltaIP.Paper3.PhysicalResults": [
+    "GeneralDeltaIP.Paper3.PhysicalLane"
+  ],
+  "GeneralDeltaIP.Paper3.PhysicalTransfer": [
+    "GeneralDeltaIP.Paper3.PhysicalBridge"
+  ],
+  "GeneralDeltaIP.Paper3.PhysicalUnion": [
+    "GeneralDeltaIP.Paper3.PhysicalJoin"
+  ],
+  "GeneralDeltaIP.Paper3.Prediction": [
+    "GeneralDeltaChallenges.Paper3Prediction",
+    "GeneralDeltaIP.Binary.Projection"
+  ],
+  "GeneralDeltaIP.Paper3.Repair": [
+    "GeneralDeltaChallenges.Paper3Repair",
+    "GeneralDeltaIP.GroupLiteral.Basic",
+    "GeneralDeltaIP.RepairDisplay.Results",
+    "GeneralDeltaIP.RepairMatrix.Results",
+    "GeneralDeltaIP.RepairRank.Results"
+  ],
+  "GeneralDeltaIP.Paper3.Replacement": [
+    "GeneralDeltaChallenges.Paper3Replacement",
+    "GeneralDeltaIP.Cost.Local",
+    "GeneralDeltaIP.One.Reduction",
+    "GeneralDeltaIP.Paper3.Join",
+    "GeneralDeltaIP.Paper3.Representative",
+    "GeneralDeltaIP.Replication.Spectrum"
+  ],
+  "GeneralDeltaIP.Paper3.Representative": [
+    "GeneralDeltaIP.Paper3.WeightedRecords"
+  ],
+  "GeneralDeltaIP.Paper3.RetainExchange": [
+    "GeneralDeltaIP.Paper3.RetainThin",
+    "GeneralDeltaIP.Paper3.RetainWitness"
+  ],
+  "GeneralDeltaIP.Paper3.RetainResults": [
+    "GeneralDeltaIP.Paper3.RetainExchange"
+  ],
+  "GeneralDeltaIP.Paper3.RetainThin": [
+    "GeneralDeltaIP.Paper3.CliqueCenter",
+    "GeneralDeltaIP.PruneGrid.Results"
+  ],
+  "GeneralDeltaIP.Paper3.RetainWitness": [
+    "GeneralDeltaIP.Paper3.CliqueCenter",
+    "GeneralDeltaIP.Paper3.TutteTiny",
+    "GeneralDeltaIP.PruneGrid.Results"
+  ],
+  "GeneralDeltaIP.Paper3.SpareCount": [
+    "GeneralDeltaChallenges.Paper3Spares",
+    "GeneralDeltaIP.RouteFinish.Branches"
+  ],
+  "GeneralDeltaIP.Paper3.SpareFinish": [
+    "GeneralDeltaIP.Paper3.SpareCount"
+  ],
+  "GeneralDeltaIP.Paper3.SpareLift": [
+    "GeneralDeltaChallenges.Paper3Spares",
+    "GeneralDeltaIP.RouteContract.Results",
+    "GeneralDeltaIP.RouteCross.Results"
+  ],
+  "GeneralDeltaIP.Paper3.Spares": [
+    "GeneralDeltaIP.Paper3.SpareFinish",
+    "GeneralDeltaIP.Paper3.SpareLift",
+    "GeneralDeltaIP.RouteRestrict.Results"
+  ],
+  "GeneralDeltaIP.Paper3.SparseArrange": [
+    "GeneralDeltaIP.Paper3.SparseLift"
+  ],
+  "GeneralDeltaIP.Paper3.SparseAxis": [
+    "GeneralDeltaChallenges.Paper3Sparse"
+  ],
+  "GeneralDeltaIP.Paper3.SparseBorder": [
+    "GeneralDeltaIP.Paper3.SparsePin"
+  ],
+  "GeneralDeltaIP.Paper3.SparseColumns": [
+    "GeneralDeltaIP.Paper3.SparseCross",
+    "GeneralDeltaIP.Paper3.SparsePredict"
+  ],
+  "GeneralDeltaIP.Paper3.SparseContract": [
+    "GeneralDeltaIP.Paper3.SparseRows"
+  ],
+  "GeneralDeltaIP.Paper3.SparseCorners": [
+    "GeneralDeltaIP.Paper3.SparseArrange",
+    "GeneralDeltaIP.Paper3.SparseObstruction"
+  ],
+  "GeneralDeltaIP.Paper3.SparseCover": [
+    "GeneralDeltaIP.Paper3.Prediction",
+    "GeneralDeltaIP.Paper3.SparseInterior"
+  ],
+  "GeneralDeltaIP.Paper3.SparseCross": [
+    "GeneralDeltaIP.Paper3.SparseCover"
+  ],
+  "GeneralDeltaIP.Paper3.SparseDiagonal": [
+    "GeneralDeltaIP.Paper3.SparseFrame"
+  ],
+  "GeneralDeltaIP.Paper3.SparseFrame": [
+    "GeneralDeltaIP.Paper3.SparseStar"
+  ],
+  "GeneralDeltaIP.Paper3.SparseInterior": [
+    "GeneralDeltaIP.Paper3.SparseRectangle"
+  ],
+  "GeneralDeltaIP.Paper3.SparseLift": [
+    "GeneralDeltaIP.Paper3.SparseProtected"
+  ],
+  "GeneralDeltaIP.Paper3.SparseMinor": [
+    "GeneralDeltaChallenges.Paper3Sparse",
+    "GeneralDeltaIP.GridGood.Results",
+    "GeneralDeltaIP.GridRead.Results",
+    "GeneralDeltaIP.GridTransfer.Basic"
+  ],
+  "GeneralDeltaIP.Paper3.SparseModel": [
+    "GeneralDeltaIP.Paper3.SparseTrim"
+  ],
+  "GeneralDeltaIP.Paper3.SparseObstruction": [
+    "GeneralDeltaIP.Paper3.SparseBorder"
+  ],
+  "GeneralDeltaIP.Paper3.SparsePin": [
+    "GeneralDeltaIP.Paper3.SparseStrip"
+  ],
+  "GeneralDeltaIP.Paper3.SparsePredict": [
+    "GeneralDeltaIP.Paper3.SparseCover"
+  ],
+  "GeneralDeltaIP.Paper3.SparseProtected": [
+    "GeneralDeltaIP.Paper3.SparseModel",
+    "GeneralDeltaIP.PerimeterReady.Results"
+  ],
+  "GeneralDeltaIP.Paper3.SparseRectangle": [
+    "GeneralDeltaIP.Paper3.SparseDiagonal",
+    "GeneralDeltaIP.Paper3.SparseToggle"
+  ],
+  "GeneralDeltaIP.Paper3.SparseResults": [
+    "GeneralDeltaIP.Paper3.SparseCorners"
+  ],
+  "GeneralDeltaIP.Paper3.SparseRows": [
+    "GeneralDeltaIP.Paper3.SparseTransfer"
+  ],
+  "GeneralDeltaIP.Paper3.SparseSelect": [
+    "GeneralDeltaIP.Paper3.SparseUnits"
+  ],
+  "GeneralDeltaIP.Paper3.SparseStar": [
+    "GeneralDeltaIP.Paper3.SparseContract"
+  ],
+  "GeneralDeltaIP.Paper3.SparseStrip": [
+    "GeneralDeltaIP.Paper3.SparseColumns",
+    "GeneralDeltaIP.Paper3.SparseTriangle"
+  ],
+  "GeneralDeltaIP.Paper3.SparseTiles": [
+    "GeneralDeltaIP.Paper3.SparseAxis"
+  ],
+  "GeneralDeltaIP.Paper3.SparseToggle": [
+    "GeneralDeltaIP.Paper3.SparseSelect"
+  ],
+  "GeneralDeltaIP.Paper3.SparseTransfer": [
+    "GeneralDeltaIP.Paper3.SparseMinor"
+  ],
+  "GeneralDeltaIP.Paper3.SparseTriangle": [
+    "GeneralDeltaIP.Paper3.SparseCover"
+  ],
+  "GeneralDeltaIP.Paper3.SparseTrim": [
+    "GeneralDeltaIP.Paper3.SparseTiles"
+  ],
+  "GeneralDeltaIP.Paper3.SparseUnits": [
+    "GeneralDeltaIP.Paper3.SparseValues",
+    "GeneralDeltaIP.SwitchUnits.Results"
+  ],
+  "GeneralDeltaIP.Paper3.SparseValues": [
+    "GeneralDeltaIP.Paper3.SparseFrame"
+  ],
+  "GeneralDeltaIP.Paper3.Steps": [
+    "GeneralDeltaIP.DeviceLimits.Results",
+    "GeneralDeltaIP.Paper3.Compression"
+  ],
+  "GeneralDeltaIP.Paper3.StrandsBlocks": [
+    "GeneralDeltaIP.Paper3.StrandsOrder"
+  ],
+  "GeneralDeltaIP.Paper3.StrandsCircuit": [
+    "GeneralDeltaIP.Paper3.StrandsTall"
+  ],
+  "GeneralDeltaIP.Paper3.StrandsClass": [
+    "GeneralDeltaIP.Paper3.StrandsDual"
+  ],
+  "GeneralDeltaIP.Paper3.StrandsCo": [
+    "GeneralDeltaIP.Paper3.StrandsDensity"
+  ],
+  "GeneralDeltaIP.Paper3.StrandsDensity": [
+    "GeneralDeltaIP.Paper3.StrandsHeight"
+  ],
+  "GeneralDeltaIP.Paper3.StrandsDual": [
+    "GeneralDeltaIP.Paper3.StrandsRank"
+  ],
+  "GeneralDeltaIP.Paper3.StrandsGrid": [
+    "GeneralDeltaIP.GridBasis.Edges",
+    "GeneralDeltaIP.Paper3.StrandsLoss"
+  ],
+  "GeneralDeltaIP.Paper3.StrandsHeight": [
+    "GeneralDeltaIP.Paper3.StrandsGrid"
+  ],
+  "GeneralDeltaIP.Paper3.StrandsHomogeneous": [
+    "GeneralDeltaIP.Paper3.StrandsBlocks"
+  ],
+  "GeneralDeltaIP.Paper3.StrandsHull": [
+    "GeneralDeltaIP.Paper3.StrandsRank"
+  ],
+  "GeneralDeltaIP.Paper3.StrandsLink": [
+    "GeneralDeltaIP.Paper3.StrandsHomogeneous"
+  ],
+  "GeneralDeltaIP.Paper3.StrandsLoss": [
+    "GeneralDeltaIP.Paper3.StrandsReps"
+  ],
+  "GeneralDeltaIP.Paper3.StrandsOrder": [
+    "GeneralDeltaIP.Paper3.StrandsSuffix"
+  ],
+  "GeneralDeltaIP.Paper3.StrandsPrune": [
+    "GeneralDeltaIP.Paper3.StrandsLink",
+    "GeneralDeltaIP.Paper3.StrandsSeries"
+  ],
+  "GeneralDeltaIP.Paper3.StrandsRank": [
+    "GeneralDeltaChallenges.Paper3Strands"
+  ],
+  "GeneralDeltaIP.Paper3.StrandsReps": [
+    "GeneralDeltaIP.Paper3.StrandsClass",
+    "GeneralDeltaIP.Paper3.StrandsHull"
+  ],
+  "GeneralDeltaIP.Paper3.StrandsSeries": [
+    "GeneralDeltaIP.Paper3.StrandsHomogeneous"
+  ],
+  "GeneralDeltaIP.Paper3.StrandsSuffix": [
+    "GeneralDeltaIP.Paper3.StrandsCircuit"
+  ],
+  "GeneralDeltaIP.Paper3.StrandsTall": [
+    "GeneralDeltaIP.Paper3.StrandsCo"
+  ],
+  "GeneralDeltaIP.Paper3.SubwallBags": [
+    "GeneralDeltaIP.Paper3.SubwallLinear",
+    "GeneralDeltaIP.WingChart.Basic"
+  ],
+  "GeneralDeltaIP.Paper3.SubwallBudget": [
+    "GeneralDeltaIP.Cost.Basic",
+    "GeneralDeltaIP.Descent.Cap",
+    "GeneralDeltaIP.Minors.Step",
+    "GeneralDeltaIP.Paper3.DiamondThin",
+    "GeneralDeltaIP.Replication.Spectrum",
+    "GeneralDeltaIP.Restore.Deficit"
+  ],
+  "GeneralDeltaIP.Paper3.SubwallBuild": [
+    "GeneralDeltaChallenges.Paper3WallAlgorithm",
+    "GeneralDeltaIP.Paper3.SubwallGain",
+    "GeneralDeltaIP.Paper3.SubwallInstall"
+  ],
+  "GeneralDeltaIP.Paper3.SubwallCharges": [
+    "GeneralDeltaChallenges.Paper3WallAlgorithm"
+  ],
+  "GeneralDeltaIP.Paper3.SubwallCompose": [
+    "GeneralDeltaIP.Paper3.SubwallLinear"
+  ],
+  "GeneralDeltaIP.Paper3.SubwallGain": [
+    "GeneralDeltaIP.Paper3.SubwallBags",
+    "GeneralDeltaIP.Paper3.SubwallCompose"
+  ],
+  "GeneralDeltaIP.Paper3.SubwallIn": [
+    "GeneralDeltaIP.Paper3.SubwallPair",
+    "GeneralDeltaIP.PathRealize.Results",
+    "GeneralDeltaIP.WallGraphExtract.Results"
+  ],
+  "GeneralDeltaIP.Paper3.SubwallInstall": [
+    "GeneralDeltaIP.Paper3.SubwallCompose"
+  ],
+  "GeneralDeltaIP.Paper3.SubwallLinear": [
+    "GeneralDeltaIP.GridOpp.Results",
+    "GeneralDeltaIP.Paper3.SubwallOut"
+  ],
+  "GeneralDeltaIP.Paper3.SubwallMask": [
+    "GeneralDeltaChallenges.Paper3WallSigns"
+  ],
+  "GeneralDeltaIP.Paper3.SubwallOrientation": [
+    "GeneralDeltaIP.Paper3.SubwallMask"
+  ],
+  "GeneralDeltaIP.Paper3.SubwallOut": [
+    "GeneralDeltaChallenges.Paper3RationalSubwall",
+    "GeneralDeltaIP.Paper3.SubwallIn",
+    "GeneralDeltaIP.SignLift.Results",
+    "GeneralDeltaIP.TraceLocal.Relabel"
+  ],
+  "GeneralDeltaIP.Paper3.SubwallPair": [
+    "GeneralDeltaIP.Paper3.SubwallSplit",
+    "GeneralDeltaIP.WallGraphModel.Results"
+  ],
+  "GeneralDeltaIP.Paper3.SubwallReach": [
+    "GeneralDeltaIP.Paper3.SubwallBuild",
+    "GeneralDeltaIP.Paper3.SubwallOrientation"
+  ],
+  "GeneralDeltaIP.Paper3.SubwallResults": [
+    "GeneralDeltaIP.Paper3.BinaryWall",
+    "GeneralDeltaIP.Paper3.SubwallCharges",
+    "GeneralDeltaIP.Paper3.SubwallReach",
+    "GeneralDeltaIP.RegularFromCap.Saturated"
+  ],
+  "GeneralDeltaIP.Paper3.SubwallSplit": [
+    "GeneralDeltaIP.Paper3.SubwallBudget"
+  ],
+  "GeneralDeltaIP.Paper3.Triangle": [
+    "GeneralDeltaIP.Paper3.TriangleAux",
+    "GeneralDeltaIP.Paper3.TriangleMap"
+  ],
+  "GeneralDeltaIP.Paper3.TriangleAux": [
+    "GeneralDeltaChallenges.Paper3Triangle",
+    "GeneralDeltaIP.TerminalResult.Core",
+    "GeneralDeltaIP.TerminalResult.Full"
+  ],
+  "GeneralDeltaIP.Paper3.TriangleMap": [
+    "GeneralDeltaChallenges.Paper3Triangle",
+    "GeneralDeltaIP.TerminalResult.Core"
+  ],
+  "GeneralDeltaIP.Paper3.TutteAgree": [
+    "GeneralDeltaIP.Paper3.TutteWitness"
+  ],
+  "GeneralDeltaIP.Paper3.TutteBound": [
+    "GeneralDeltaIP.Paper3.TutteDetour"
+  ],
+  "GeneralDeltaIP.Paper3.TutteChart": [
+    "GeneralDeltaIP.GridRead.Results",
+    "GeneralDeltaIP.Paper3.TutteBound",
+    "GeneralDeltaIP.RankError.Chart",
+    "GeneralDeltaIP.TraceLocal.Relabel",
+    "GeneralDeltaIP.WingChart.Basic"
+  ],
+  "GeneralDeltaIP.Paper3.TutteChoose": [
+    "GeneralDeltaIP.Paper3.TuttePivot"
+  ],
+  "GeneralDeltaIP.Paper3.TutteColors": [
+    "GeneralDeltaIP.Paper3.TutteChoose"
+  ],
+  "GeneralDeltaIP.Paper3.TutteDetour": [
+    "GeneralDeltaIP.Paper3.TutteAgree"
+  ],
+  "GeneralDeltaIP.Paper3.TutteLabel": [
+    "GeneralDeltaIP.Paper3.TutteChart"
+  ],
+  "GeneralDeltaIP.Paper3.TuttePivot": [
+    "GeneralDeltaIP.Paper3.TutteSigns"
+  ],
+  "GeneralDeltaIP.Paper3.TutteRelabel": [
+    "GeneralDeltaIP.Components.Relabel",
+    "GeneralDeltaIP.Paper3.TutteChart"
+  ],
+  "GeneralDeltaIP.Paper3.TutteRemove": [
+    "GeneralDeltaIP.Paper3.TutteChart"
+  ],
+  "GeneralDeltaIP.Paper3.TutteSchur": [
+    "GeneralDeltaIP.Paper3.TuttePivot"
+  ],
+  "GeneralDeltaIP.Paper3.TutteSigns": [
+    "GeneralDeltaIP.Paper3.Clique",
+    "GeneralDeltaIP.SignExtend.Results"
+  ],
+  "GeneralDeltaIP.Paper3.TutteTiny": [
+    "GeneralDeltaIP.Paper3.TutteLabel",
+    "GeneralDeltaIP.Paper3.TutteRelabel",
+    "GeneralDeltaIP.Paper3.TutteRemove"
+  ],
+  "GeneralDeltaIP.Paper3.TutteWitness": [
+    "GeneralDeltaIP.Paper3.TutteColors",
+    "GeneralDeltaIP.Paper3.TutteSchur"
+  ],
+  "GeneralDeltaIP.Paper3.Uniform": [
+    "GeneralDeltaChallenges.Paper3Uniform",
+    "GeneralDeltaIP.CellOrder.Results",
+    "GeneralDeltaIP.CliqueUndo.Restore",
+    "GeneralDeltaIP.Minimum.Family",
+    "GeneralDeltaIP.Paper3.Cells",
+    "GeneralDeltaIP.Paper3.Clique"
+  ],
+  "GeneralDeltaIP.Paper3.Valuation": [
+    "GeneralDeltaChallenges.Paper3Valuation",
+    "GeneralDeltaIP.Spectral.Card",
+    "GeneralDeltaIP.Structural"
+  ],
+  "GeneralDeltaIP.Paper3.WallApex": [
+    "GeneralDeltaIP.Paper3.WallSmall"
+  ],
+  "GeneralDeltaIP.Paper3.WallArrange": [
+    "GeneralDeltaIP.Paper3.WallWindow",
+    "GeneralDeltaIP.WallRegionBands.Results",
+    "GeneralDeltaIP.WallRegionBarrier.Results",
+    "GeneralDeltaIP.WallRegionEvery.Results",
+    "GeneralDeltaIP.WallRegionSupports.Results"
+  ],
+  "GeneralDeltaIP.Paper3.WallArrays": [
+    "GeneralDeltaIP.Paper3.WallMinor",
+    "GeneralDeltaIP.Paper3.WallTests"
+  ],
+  "GeneralDeltaIP.Paper3.WallBoundary": [
+    "GeneralDeltaChallenges.Paper3WallRural",
+    "GeneralDeltaIP.Paper3.WallFlaps"
+  ],
+  "GeneralDeltaIP.Paper3.WallCatalog": [
+    "GeneralDeltaIP.DevicePins.Reading",
+    "GeneralDeltaIP.Paper3.WallChart"
+  ],
+  "GeneralDeltaIP.Paper3.WallChart": [
+    "GeneralDeltaIP.Paper3.WallRestrict",
+    "GeneralDeltaIP.RankError.Reindex",
+    "GeneralDeltaIP.RankError.Results"
+  ],
+  "GeneralDeltaIP.Paper3.WallClean": [
+    "GeneralDeltaChallenges.Paper3WallPlacement",
+    "GeneralDeltaIP.Paper3.WallInstall",
+    "GeneralDeltaIP.Paper3.WallLevels"
+  ],
+  "GeneralDeltaIP.Paper3.WallCone": [
+    "GeneralDeltaIP.Paper3.WallSmall"
+  ],
+  "GeneralDeltaIP.Paper3.WallDiskAll": [
+    "GeneralDeltaChallenges.Paper3WallRural",
+    "GeneralDeltaIP.Paper3.WallDiskEmpty",
+    "GeneralDeltaIP.Paper3.WallDiskPair"
+  ],
+  "GeneralDeltaIP.Paper3.WallDiskBase": [
+    "GeneralDeltaChallenges.Paper3WallRural",
+    "GeneralDeltaIP.FacesStitch.Results",
+    "GeneralDeltaIP.Paper3.WallBoundary"
+  ],
+  "GeneralDeltaIP.Paper3.WallDiskEmpty": [
+    "GeneralDeltaChallenges.Paper3WallRural",
+    "GeneralDeltaIP.Paper3.WallDiskFace"
+  ],
+  "GeneralDeltaIP.Paper3.WallDiskFace": [
+    "GeneralDeltaChallenges.Paper3WallRural",
+    "GeneralDeltaIP.Paper3.WallDiskTriple"
+  ],
+  "GeneralDeltaIP.Paper3.WallDiskOps": [
+    "GeneralDeltaChallenges.Paper3WallRural",
+    "GeneralDeltaIP.Paper3.WallDiskBase"
+  ],
+  "GeneralDeltaIP.Paper3.WallDiskPair": [
+    "GeneralDeltaChallenges.Paper3WallRural",
+    "GeneralDeltaIP.Paper3.WallDiskOps"
+  ],
+  "GeneralDeltaIP.Paper3.WallDiskTriple": [
+    "GeneralDeltaChallenges.Paper3WallRural",
+    "GeneralDeltaIP.Paper3.WallDiskOps"
+  ],
+  "GeneralDeltaIP.Paper3.WallFence": [
+    "GeneralDeltaChallenges.Paper3WallPlacement",
+    "GeneralDeltaIP.FencesPlace.Results"
+  ],
+  "GeneralDeltaIP.Paper3.WallFlaps": [
+    "GeneralDeltaChallenges.Paper3WallRural",
+    "GeneralDeltaIP.TorsoCore.Results"
+  ],
+  "GeneralDeltaIP.Paper3.WallFromLocal": [
+    "GeneralDeltaChallenges.Paper3Localization",
+    "GeneralDeltaChallenges.Paper3WallPatch",
+    "GeneralDeltaIP.RationalWallOrient.Results"
+  ],
+  "GeneralDeltaIP.Paper3.WallInstall": [
+    "GeneralDeltaChallenges.Paper3WallPlacement",
+    "GeneralDeltaIP.Paper3.Configurations",
+    "GeneralDeltaIP.Paper3.WallRimCycle",
+    "GeneralDeltaIP.Paper3.WallRimSizes"
+  ],
+  "GeneralDeltaIP.Paper3.WallLevels": [
+    "GeneralDeltaChallenges.Paper3WallPlacement",
+    "GeneralDeltaIP.BlocksSetup.Results",
+    "GeneralDeltaIP.Paper3.WallFence"
+  ],
+  "GeneralDeltaIP.Paper3.WallLinkage": [
+    "GeneralDeltaChallenges.Paper3WallRural",
+    "GeneralDeltaIP.Paper3.WallBoundary"
+  ],
+  "GeneralDeltaIP.Paper3.WallMinor": [
+    "GeneralDeltaChallenges.Paper3WallPacking",
+    "GeneralDeltaIP.WallGraphPair.Results"
+  ],
+  "GeneralDeltaIP.Paper3.WallPack": [
+    "GeneralDeltaIP.Paper3.WallApex",
+    "GeneralDeltaIP.Paper3.WallArrays"
+  ],
+  "GeneralDeltaIP.Paper3.WallPanel": [
+    "GeneralDeltaChallenges.Paper3WallPatch",
+    "GeneralDeltaIP.Paper3.WallArrange",
+    "GeneralDeltaIP.WallGraphFirst.Results"
+  ],
+  "GeneralDeltaIP.Paper3.WallProgram": [
+    "GeneralDeltaChallenges.Paper3WallProgram",
+    "GeneralDeltaIP.Paper2.FlagAlgorithm",
+    "GeneralDeltaIP.Paper3.WallProgramCode"
+  ],
+  "GeneralDeltaIP.Paper3.WallProgramArcs": [
+    "GeneralDeltaIP.Paper3.WallProgramTiles"
+  ],
+  "GeneralDeltaIP.Paper3.WallProgramBuild": [
+    "GeneralDeltaIP.Paper3.WallProgramFrame"
+  ],
+  "GeneralDeltaIP.Paper3.WallProgramCells": [
+    "GeneralDeltaIP.Paper3.WallProgramBuild"
+  ],
+  "GeneralDeltaIP.Paper3.WallProgramCode": [
+    "GeneralDeltaIP.ForestBallCode.Results",
+    "GeneralDeltaIP.Paper3.WallProgramSteps"
+  ],
+  "GeneralDeltaIP.Paper3.WallProgramCrop": [
+    "GeneralDeltaIP.Paper3.WallProgramRoute"
+  ],
+  "GeneralDeltaIP.Paper3.WallProgramExtract": [
+    "GeneralDeltaIP.Paper3.WallProgramPrune"
+  ],
+  "GeneralDeltaIP.Paper3.WallProgramFlat": [
+    "GeneralDeltaChallenges.Paper3Menger",
+    "GeneralDeltaIP.Paper3.PhysicalData",
+    "GeneralDeltaIP.Paper3.WallProgramPrune"
+  ],
+  "GeneralDeltaIP.Paper3.WallProgramFrame": [
+    "GeneralDeltaChallenges.Paper3WallProgramResult",
+    "GeneralDeltaIP.Paper3.WallProgramExtract"
+  ],
+  "GeneralDeltaIP.Paper3.WallProgramIndex": [
+    "GeneralDeltaChallenges.Paper3WallProgramGraph",
+    "GeneralDeltaIP.Paper3.SubwallResults",
+    "GeneralDeltaIP.Paper3.WallProgramOutside"
+  ],
+  "GeneralDeltaIP.Paper3.WallProgramJoins": [
+    "GeneralDeltaIP.Paper3.WallProgramLoop"
+  ],
+  "GeneralDeltaIP.Paper3.WallProgramLinear": [
+    "GeneralDeltaIP.Paper3.SubwallOrientation",
+    "GeneralDeltaIP.StarSpan.InRows"
+  ],
+  "GeneralDeltaIP.Paper3.WallProgramLines": [
+    "GeneralDeltaIP.Paper3.WallProgramOrder"
+  ],
+  "GeneralDeltaIP.Paper3.WallProgramLocks": [
+    "GeneralDeltaIP.Paper3.WallProgramSites"
+  ],
+  "GeneralDeltaIP.Paper3.WallProgramLoop": [
+    "GeneralDeltaIP.Paper3.WallProgramTick"
+  ],
+  "GeneralDeltaIP.Paper3.WallProgramMinimal": [
+    "GeneralDeltaIP.Paper3.WallProgramPortals"
+  ],
+  "GeneralDeltaIP.Paper3.WallProgramOrder": [
+    "GeneralDeltaIP.Paper3.WallProgramTracks"
+  ],
+  "GeneralDeltaIP.Paper3.WallProgramOutside": [
+    "GeneralDeltaIP.BinaryAlgebra.Results",
+    "GeneralDeltaIP.BinaryProduct.Results",
+    "GeneralDeltaIP.Paper3.WallProgramCode",
+    "GeneralDeltaIP.RegularFromCap.Saturated"
+  ],
+  "GeneralDeltaIP.Paper3.WallProgramPhysical": [
+    "GeneralDeltaIP.Paper3.Menger",
+    "GeneralDeltaIP.Paper3.PhysicalResults",
+    "GeneralDeltaIP.Paper3.WallProgramLines"
+  ],
+  "GeneralDeltaIP.Paper3.WallProgramPortals": [
+    "GeneralDeltaIP.Paper3.WallProgramWiring"
+  ],
+  "GeneralDeltaIP.Paper3.WallProgramProgress": [
+    "GeneralDeltaIP.Paper3.WallProgramCrop"
+  ],
+  "GeneralDeltaIP.Paper3.WallProgramPrune": [
+    "GeneralDeltaIP.Paper3.WallProgramViable"
+  ],
+  "GeneralDeltaIP.Paper3.WallProgramReach": [
+    "GeneralDeltaIP.Paper3.WallProgramMinimal"
+  ],
+  "GeneralDeltaIP.Paper3.WallProgramResult": [
+    "GeneralDeltaIP.Paper3.PhysicalBalance",
+    "GeneralDeltaIP.Paper3.WallProgramPhysical",
+    "GeneralDeltaIP.Paper3.WallProgramSearch",
+    "GeneralDeltaIP.Paper3.WallProgramWords"
+  ],
+  "GeneralDeltaIP.Paper3.WallProgramRoute": [
+    "GeneralDeltaIP.Paper3.WallProgram",
+    "GeneralDeltaIP.Paper3.WallProgramIndex"
+  ],
+  "GeneralDeltaIP.Paper3.WallProgramSearch": [
+    "GeneralDeltaIP.Paper3.WallProgramProgress",
+    "GeneralDeltaIP.Paper3.WallProgramSplit"
+  ],
+  "GeneralDeltaIP.Paper3.WallProgramSites": [
+    "GeneralDeltaIP.Paper3.WallProgramReach",
+    "GeneralDeltaIP.TrackWall.Results"
+  ],
+  "GeneralDeltaIP.Paper3.WallProgramSplit": [
+    "GeneralDeltaIP.Paper3.WallProgramCrop"
+  ],
+  "GeneralDeltaIP.Paper3.WallProgramSteps": [
+    "GeneralDeltaIP.Binary.Metric",
+    "GeneralDeltaIP.Paper3.WallProgramLinear"
+  ],
+  "GeneralDeltaIP.Paper3.WallProgramTick": [
+    "GeneralDeltaIP.Paper3.WallProgramArcs"
+  ],
+  "GeneralDeltaIP.Paper3.WallProgramTiles": [
+    "GeneralDeltaIP.Paper3.WallProgramFlat"
+  ],
+  "GeneralDeltaIP.Paper3.WallProgramTracks": [
+    "GeneralDeltaIP.Paper3.WallProgramJoins"
+  ],
+  "GeneralDeltaIP.Paper3.WallProgramViable": [
+    "GeneralDeltaIP.Paper3.WallProgramLocks"
+  ],
+  "GeneralDeltaIP.Paper3.WallProgramWiring": [
+    "GeneralDeltaIP.Paper3.WallProgramCrop",
+    "GeneralDeltaIP.WallGraphSector.Results"
+  ],
+  "GeneralDeltaIP.Paper3.WallProgramWords": [
+    "GeneralDeltaIP.Paper3.WallProgramCells"
+  ],
+  "GeneralDeltaIP.Paper3.WallReduction": [
+    "GeneralDeltaIP.Paper3.WallFromLocal",
+    "GeneralDeltaIP.Paper3.WallUniform"
+  ],
+  "GeneralDeltaIP.Paper3.WallRestrict": [
+    "GeneralDeltaIP.Paper3.WallWidthDelete"
+  ],
+  "GeneralDeltaIP.Paper3.WallRimCycle": [
+    "GeneralDeltaChallenges.Paper3WallPlacement",
+    "GeneralDeltaIP.Paper3.WallRimScene"
+  ],
+  "GeneralDeltaIP.Paper3.WallRimScene": [
+    "GeneralDeltaChallenges.Paper3WallPlacement",
+    "GeneralDeltaIP.RectangleClean.Results"
+  ],
+  "GeneralDeltaIP.Paper3.WallRimSizes": [
+    "GeneralDeltaChallenges.Paper3WallPlacement",
+    "GeneralDeltaIP.RectangleClean.Results"
+  ],
+  "GeneralDeltaIP.Paper3.WallRoute": [
+    "GeneralDeltaChallenges.Paper3WallPlacement",
+    "GeneralDeltaIP.Paper3.WallClean",
+    "GeneralDeltaIP.TorsoRoute.Results"
+  ],
+  "GeneralDeltaIP.Paper3.WallRural": [
+    "GeneralDeltaIP.Paper3.WallDiskAll",
+    "GeneralDeltaIP.Paper3.WallLinkage",
+    "GeneralDeltaIP.Paper3.WallPack",
+    "GeneralDeltaIP.Paper3.WallVertex",
+    "GeneralDeltaIP.TorsoCore.Results",
+    "GeneralDeltaIP.TorsoTrim.Results"
+  ],
+  "GeneralDeltaIP.Paper3.WallSmall": [
+    "GeneralDeltaChallenges.Paper3WallPacking",
+    "GeneralDeltaIP.WallGraphPair.Results"
+  ],
+  "GeneralDeltaIP.Paper3.WallTangle": [
+    "GeneralDeltaIP.BlockWidthRestrict.Results",
+    "GeneralDeltaIP.BrickHeight.Results"
+  ],
+  "GeneralDeltaIP.Paper3.WallTests": [
+    "GeneralDeltaIP.Paper3.WallSmall"
+  ],
+  "GeneralDeltaIP.Paper3.WallTurn": [
+    "GeneralDeltaIP.BlockWidthRestrict.Results",
+    "GeneralDeltaIP.Paper3.Compression"
+  ],
+  "GeneralDeltaIP.Paper3.WallUniform": [
+    "GeneralDeltaChallenges.Paper3WallReduction",
+    "GeneralDeltaIP.Paper3.WallCatalog",
+    "GeneralDeltaIP.Paper3.WallPanel",
+    "GeneralDeltaIP.Paper3.WallRoute"
+  ],
+  "GeneralDeltaIP.Paper3.WallVertex": [
+    "GeneralDeltaIP.Paper3.WallCone",
+    "GeneralDeltaIP.WallGraphExtract.Results",
+    "GeneralDeltaIP.Width.Relabel"
+  ],
+  "GeneralDeltaIP.Paper3.WallWidthDelete": [
+    "GeneralDeltaIP.GridCapacity.Basic",
+    "GeneralDeltaIP.Paper3.WallTurn"
+  ],
+  "GeneralDeltaIP.Paper3.WallWindow": [
+    "GeneralDeltaIP.Paper3.WallTangle",
+    "GeneralDeltaIP.Paper3.WallTurn",
+    "GeneralDeltaIP.WallRegionSupports.Results"
+  ],
+  "GeneralDeltaIP.Paper3.WeightedRecords": [
+    "GeneralDeltaIP.Profile.Finite",
+    "GeneralDeltaIP.Profile.Replacement"
+  ],
+  "GeneralDeltaIP.Paper4.Alternatives": [
+    "GeneralDeltaIP.Paper4.Visible"
+  ],
+  "GeneralDeltaIP.Paper4.Center": [
+    "GeneralDeltaIP.DisplaySingle.Results",
+    "GeneralDeltaIP.Paper4.CenterChoice",
+    "GeneralDeltaIP.Paper4.Run"
+  ],
+  "GeneralDeltaIP.Paper4.CenterChoice": [
+    "GeneralDeltaIP.Paper4.CenterData",
+    "GeneralDeltaIP.PathGraphic.Results"
+  ],
+  "GeneralDeltaIP.Paper4.CenterData": [
+    "GeneralDeltaIP.Paper4.CenterRows",
+    "GeneralDeltaIP.Paper4.Wing"
+  ],
+  "GeneralDeltaIP.Paper4.CenterRows": [
+    "GeneralDeltaIP.Paper4.ReadingCode"
+  ],
+  "GeneralDeltaIP.Paper4.Geometry": [
+    "GeneralDeltaIP.MarkCycle.Results",
+    "GeneralDeltaIP.Paper4.Gluing"
+  ],
+  "GeneralDeltaIP.Paper4.Gluing": [
+    "GeneralDeltaIP.Paper4.Interfaces",
+    "GeneralDeltaIP.Paper4.Patch"
+  ],
+  "GeneralDeltaIP.Paper4.Interfaces": [
+    "GeneralDeltaIP.Paper4.Reading",
+    "GeneralDeltaIP.TraceLocal.Relabel"
+  ],
+  "GeneralDeltaIP.Paper4.Order": [
+    "GeneralDeltaIP.Paper4.Score"
+  ],
+  "GeneralDeltaIP.Paper4.Patch": [
+    "GeneralDeltaIP.Paper4.Order"
+  ],
+  "GeneralDeltaIP.Paper4.Ports": [
+    "GeneralDeltaChallenges.Paper4Ports",
+    "GeneralDeltaIP.PortConnected.Results",
+    "GeneralDeltaIP.PortExport.Results",
+    "GeneralDeltaIP.PortIntegral.Results",
+    "GeneralDeltaIP.PortMultiple.Results",
+    "GeneralDeltaIP.PortProgram.Results"
+  ],
+  "GeneralDeltaIP.Paper4.Pruning": [
+    "GeneralDeltaIP.Paper4.Run"
+  ],
+  "GeneralDeltaIP.Paper4.Reading": [
+    "GeneralDeltaChallenges.Paper4Center",
+    "GeneralDeltaIP.PortSignCode.Results",
+    "GeneralDeltaIP.PortTagged.Results",
+    "GeneralDeltaIP.ShoreSubblock.Restrict"
+  ],
+  "GeneralDeltaIP.Paper4.ReadingCode": [
+    "GeneralDeltaIP.Paper4.Alternatives",
+    "GeneralDeltaIP.PortTabulate.Results"
+  ],
+  "GeneralDeltaIP.Paper4.Recovery": [
+    "GeneralDeltaChallenges.Paper4Recovery",
+    "GeneralDeltaIP.RegularFromCap.Results",
+    "GeneralDeltaIP.TerminalShorten.Results",
+    "GeneralDeltaIP.TerminalStrong.Results"
+  ],
+  "GeneralDeltaIP.Paper4.Run": [
+    "GeneralDeltaIP.Paper4.Wing",
+    "GeneralDeltaIP.Regularity.Lift"
+  ],
+  "GeneralDeltaIP.Paper4.Score": [
+    "GeneralDeltaChallenges.Paper4Pruning",
+    "GeneralDeltaIP.CliqueUnpin.Results",
+    "GeneralDeltaIP.DisplayOrient.Results"
+  ],
+  "GeneralDeltaIP.Paper4.Search": [
+    "GeneralDeltaIP.DisplayPivot.Results",
+    "GeneralDeltaIP.Paper4.Update"
+  ],
+  "GeneralDeltaIP.Paper4.Trace": [
+    "GeneralDeltaIP.Paper4.Patch"
+  ],
+  "GeneralDeltaIP.Paper4.Update": [
+    "GeneralDeltaIP.CutRows.Results",
+    "GeneralDeltaIP.DisplayReport.Results",
+    "GeneralDeltaIP.Paper4.Trace"
+  ],
+  "GeneralDeltaIP.Paper4.Visible": [
+    "GeneralDeltaIP.FabricCapture.Results",
+    "GeneralDeltaIP.FabricCover.Proofs",
+    "GeneralDeltaIP.Paper4.Geometry",
+    "GeneralDeltaIP.PartialDeviceAlign.Results",
+    "GeneralDeltaIP.ShoreDual.Results"
+  ],
+  "GeneralDeltaIP.Paper4.Wing": [
+    "GeneralDeltaIP.Paper4.Search"
+  ],
+  "GeneralDeltaIP.Paper5.Active": [
+    "GeneralDeltaIP.Paper5.Rare"
+  ],
+  "GeneralDeltaIP.Paper5.Balanced": [
+    "GeneralDeltaIP.Paper5.Walks"
+  ],
+  "GeneralDeltaIP.Paper5.Budget": [
+    "GeneralDeltaIP.Paper5.Cube"
+  ],
+  "GeneralDeltaIP.Paper5.Characters": [
+    "GeneralDeltaChallenges.Paper5Ports",
+    "GeneralDeltaIP.FlowEquality.Cut"
+  ],
+  "GeneralDeltaIP.Paper5.Children": [
+    "GeneralDeltaIP.Paper5.Trace"
+  ],
+  "GeneralDeltaIP.Paper5.ColoredPaths": [
+    "GeneralDeltaIP.Paper5.Paint",
+    "GeneralDeltaIP.SwitchPieces.Restriction"
+  ],
+  "GeneralDeltaIP.Paper5.Colors": [
+    "GeneralDeltaIP.Paper5.Characters"
+  ],
+  "GeneralDeltaIP.Paper5.Common": [
+    "GeneralDeltaIP.Paper5.Subcube"
+  ],
+  "GeneralDeltaIP.Paper5.Cube": [
+    "GeneralDeltaChallenges.Paper5Cube",
+    "GeneralDeltaIP.PrimeBit.Results"
+  ],
+  "GeneralDeltaIP.Paper5.CubeRank": [
+    "GeneralDeltaIP.Paper5.Fourier"
+  ],
+  "GeneralDeltaIP.Paper5.CubeTools": [
+    "GeneralDeltaIP.Paper5.Common",
+    "GeneralDeltaIP.Paper5.Indicators",
+    "GeneralDeltaIP.Paper5.TensorMany"
+  ],
+  "GeneralDeltaIP.Paper5.Defaults": [
+    "GeneralDeltaChallenges.Paper5Penalties",
+    "GeneralDeltaIP.Paper5.Reward"
+  ],
+  "GeneralDeltaIP.Paper5.Fees": [
+    "GeneralDeltaChallenges.Paper5Penalties",
+    "GeneralDeltaIP.Paper5.Reward"
+  ],
+  "GeneralDeltaIP.Paper5.Fourier": [
+    "GeneralDeltaIP.GroupLift.Results",
+    "GeneralDeltaIP.Paper5.Leading"
+  ],
+  "GeneralDeltaIP.Paper5.Freeze": [
+    "GeneralDeltaIP.Paper5.Small"
+  ],
+  "GeneralDeltaIP.Paper5.Gains": [
+    "GeneralDeltaChallenges.Paper5Walls"
+  ],
+  "GeneralDeltaIP.Paper5.Indicators": [
+    "GeneralDeltaIP.Paper5.Budget"
+  ],
+  "GeneralDeltaIP.Paper5.Leading": [
+    "GeneralDeltaIP.MixedDifference.Support",
+    "GeneralDeltaIP.Paper5.Small"
+  ],
+  "GeneralDeltaIP.Paper5.Move": [
+    "GeneralDeltaIP.Paper5.Paint"
+  ],
+  "GeneralDeltaIP.Paper5.Paint": [
+    "GeneralDeltaIP.Paper5.Walks"
+  ],
+  "GeneralDeltaIP.Paper5.Ports": [
+    "GeneralDeltaIP.Paper5.Balanced",
+    "GeneralDeltaIP.Paper5.Move",
+    "GeneralDeltaIP.Paper5.Sparse"
+  ],
+  "GeneralDeltaIP.Paper5.Rare": [
+    "GeneralDeltaIP.Paper5.CubeRank"
+  ],
+  "GeneralDeltaIP.Paper5.Real": [
+    "GeneralDeltaChallenges.Paper5Lattices",
+    "GeneralDeltaIP.PolynomialHits.Results"
+  ],
+  "GeneralDeltaIP.Paper5.Regions": [
+    "GeneralDeltaChallenges.Paper5Spectrum",
+    "GeneralDeltaIP.FlowEquality.Region"
+  ],
+  "GeneralDeltaIP.Paper5.Reward": [
+    "GeneralDeltaIP.Paper5.Real",
+    "GeneralDeltaIP.Paper5.TensorMany"
+  ],
+  "GeneralDeltaIP.Paper5.Sheets": [
+    "GeneralDeltaIP.FlowEquality.Sheet",
+    "GeneralDeltaIP.Paper5.Regions"
+  ],
+  "GeneralDeltaIP.Paper5.Slice": [
+    "GeneralDeltaIP.Paper5.Cube"
+  ],
+  "GeneralDeltaIP.Paper5.Small": [
+    "GeneralDeltaIP.Paper5.Cube"
+  ],
+  "GeneralDeltaIP.Paper5.Sparse": [
+    "GeneralDeltaIP.Paper5.ColoredPaths"
+  ],
+  "GeneralDeltaIP.Paper5.Spectrum": [
+    "GeneralDeltaIP.FlowEquality.Results",
+    "GeneralDeltaIP.Paper5.Sheets"
+  ],
+  "GeneralDeltaIP.Paper5.Subcube": [
+    "GeneralDeltaIP.Paper5.Freeze"
+  ],
+  "GeneralDeltaIP.Paper5.TensorMany": [
+    "GeneralDeltaIP.CubeReturn.Results",
+    "GeneralDeltaIP.Paper5.TensorTwo"
+  ],
+  "GeneralDeltaIP.Paper5.TensorTwo": [
+    "GeneralDeltaIP.Paper5.Slice",
+    "GeneralDeltaIP.Paper5.Weight"
+  ],
+  "GeneralDeltaIP.Paper5.Tests": [
+    "GeneralDeltaIP.Paper5.Colors"
+  ],
+  "GeneralDeltaIP.Paper5.Trace": [
+    "GeneralDeltaChallenges.Paper5Children"
+  ],
+  "GeneralDeltaIP.Paper5.Walks": [
+    "GeneralDeltaIP.FlowEquality.Sheet",
+    "GeneralDeltaIP.FlowEquality.Words",
+    "GeneralDeltaIP.Paper5.Tests"
+  ],
+  "GeneralDeltaIP.Paper5.Walls": [
+    "GeneralDeltaChallenges.Paper5Walls"
+  ],
+  "GeneralDeltaIP.Paper5.Weight": [
+    "GeneralDeltaIP.Paper5.Active"
+  ],
+  "GeneralDeltaIP.Paper6.AnchorLiftResults": [
+    "GeneralDeltaIP.Paper6.AnchorLiftStars"
+  ],
+  "GeneralDeltaIP.Paper6.AnchorLiftStars": [
+    "GeneralDeltaChallenges.Paper6Host"
+  ],
+  "GeneralDeltaIP.Paper6.ArityAgreement": [
+    "GeneralDeltaIP.Paper6.ArityOrient"
+  ],
+  "GeneralDeltaIP.Paper6.ArityAlign": [
+    "GeneralDeltaIP.Paper6.AritySeparate"
+  ],
+  "GeneralDeltaIP.Paper6.ArityAnchor": [
+    "GeneralDeltaIP.BlockOne.Results",
+    "GeneralDeltaIP.Paper6.ArityPartition"
+  ],
+  "GeneralDeltaIP.Paper6.ArityApart": [
+    "GeneralDeltaIP.Paper6.ArityAlign"
+  ],
+  "GeneralDeltaIP.Paper6.ArityArchive": [
+    "GeneralDeltaChallenges.Paper6ArityArchive",
+    "GeneralDeltaIP.Paper6.ArityKernelCode"
+  ],
+  "GeneralDeltaIP.Paper6.ArityArticulate": [
+    "GeneralDeltaChallenges.Paper6ArityCode",
+    "GeneralDeltaIP.Paper6.ArityGraphCode",
+    "GeneralDeltaIP.ShoreProgram.Results",
+    "GeneralDeltaIP.ShoreRefine.Results"
+  ],
+  "GeneralDeltaIP.Paper6.ArityAtoms": [
+    "GeneralDeltaIP.Paper6.ArityBoard",
+    "GeneralDeltaIP.Regularity.Lift",
+    "GeneralDeltaIP.Saturation.Duality",
+    "GeneralDeltaIP.Saturation.RankLoss"
+  ],
+  "GeneralDeltaIP.Paper6.ArityAttach": [
+    "GeneralDeltaIP.Paper6.ArityCost"
+  ],
+  "GeneralDeltaIP.Paper6.ArityAxes": [
+    "GeneralDeltaIP.Paper6.ArityJoin"
+  ],
+  "GeneralDeltaIP.Paper6.ArityBatch": [
+    "GeneralDeltaChallenges.Paper6ArityBatch",
+    "GeneralDeltaIP.Paper6.ArityResults"
+  ],
+  "GeneralDeltaIP.Paper6.ArityBoard": [
+    "GeneralDeltaIP.Paper6.ArityRoot"
+  ],
+  "GeneralDeltaIP.Paper6.ArityBoardCode": [
+    "GeneralDeltaIP.Paper6.ArityNamesCode"
+  ],
+  "GeneralDeltaIP.Paper6.ArityBoundary": [
+    "GeneralDeltaIP.Paper6.ArityDecompose"
+  ],
+  "GeneralDeltaIP.Paper6.ArityClique": [
+    "GeneralDeltaIP.Paper6.ArityPass"
+  ],
+  "GeneralDeltaIP.Paper6.ArityCollapse": [
+    "GeneralDeltaIP.Paper6.ArityLevel",
+    "GeneralDeltaIP.Paper6.ArityPad"
+  ],
+  "GeneralDeltaIP.Paper6.ArityConstruct": [
+    "GeneralDeltaIP.Paper6.ArityMasks"
+  ],
+  "GeneralDeltaIP.Paper6.ArityCore": [
+    "GeneralDeltaIP.Paper6.ArityFiber"
+  ],
+  "GeneralDeltaIP.Paper6.ArityCost": [
+    "GeneralDeltaChallenges.Paper6ArityBundle",
+    "GeneralDeltaIP.Paper6.Renders"
+  ],
+  "GeneralDeltaIP.Paper6.ArityDecompose": [
+    "GeneralDeltaIP.Paper6.ArityFrame"
+  ],
+  "GeneralDeltaIP.Paper6.ArityDense": [
+    "GeneralDeltaChallenges.Paper6ArityDense"
+  ],
+  "GeneralDeltaIP.Paper6.ArityDenseCode": [
+    "GeneralDeltaChallenges.Paper6ArityDense",
+    "GeneralDeltaIP.Paper6.ArityBatch"
+  ],
+  "GeneralDeltaIP.Paper6.ArityDenseResults": [
+    "GeneralDeltaIP.Paper6.ArityDense",
+    "GeneralDeltaIP.Paper6.ArityDenseCode"
+  ],
+  "GeneralDeltaIP.Paper6.ArityDetermine": [
+    "GeneralDeltaIP.Paper6.ArityRebuild"
+  ],
+  "GeneralDeltaIP.Paper6.ArityDouble": [
+    "GeneralDeltaIP.Paper6.ArityPairs"
+  ],
+  "GeneralDeltaIP.Paper6.ArityEquations": [
+    "GeneralDeltaIP.Paper6.ArityParity"
+  ],
+  "GeneralDeltaIP.Paper6.ArityExact": [
+    "GeneralDeltaIP.Paper6.ArityApart"
+  ],
+  "GeneralDeltaIP.Paper6.ArityExtend": [
+    "GeneralDeltaIP.Paper6.ArityEquations"
+  ],
+  "GeneralDeltaIP.Paper6.ArityFiber": [
+    "GeneralDeltaIP.Paper6.ArityAnchor"
+  ],
+  "GeneralDeltaIP.Paper6.ArityFlood": [
+    "GeneralDeltaIP.Paper6.ArityRank"
+  ],
+  "GeneralDeltaIP.Paper6.ArityFrame": [
+    "GeneralDeltaIP.Paper6.ArityRigid"
+  ],
+  "GeneralDeltaIP.Paper6.ArityGlobal": [
+    "GeneralDeltaIP.Paper6.ArityAttach",
+    "GeneralDeltaIP.Paper6.ArityOriginal"
+  ],
+  "GeneralDeltaIP.Paper6.ArityGraphCode": [
+    "GeneralDeltaIP.Paper6.AritySignCode"
+  ],
+  "GeneralDeltaIP.Paper6.ArityHighCode": [
+    "GeneralDeltaIP.Paper6.ArityRefit",
+    "GeneralDeltaIP.Paper6.ShrinkResults"
+  ],
+  "GeneralDeltaIP.Paper6.ArityJob": [
+    "GeneralDeltaIP.Paper6.ArityFlood"
+  ],
+  "GeneralDeltaIP.Paper6.ArityJoin": [
+    "GeneralDeltaIP.Paper6.ArityPhysical"
+  ],
+  "GeneralDeltaIP.Paper6.ArityKernelCode": [
+    "GeneralDeltaIP.Paper6.ArityRowsCode",
+    "GeneralDeltaIP.Paper6.ArityTraceCode"
+  ],
+  "GeneralDeltaIP.Paper6.ArityKey": [
+    "GeneralDeltaIP.Paper6.ArityView"
+  ],
+  "GeneralDeltaIP.Paper6.ArityLabelCode": [
+    "GeneralDeltaIP.Paper6.AritySiteCode",
+    "GeneralDeltaIP.Paper6.WingResults"
+  ],
+  "GeneralDeltaIP.Paper6.ArityLevel": [
+    "GeneralDeltaIP.Paper6.ArityNetwork"
+  ],
+  "GeneralDeltaIP.Paper6.ArityLevels": [
+    "GeneralDeltaIP.Paper6.ArityTrim",
+    "GeneralDeltaIP.TerminalPairs.Results",
+    "GeneralDeltaIP.TerminalThin.Results"
+  ],
+  "GeneralDeltaIP.Paper6.ArityMarks": [
+    "GeneralDeltaIP.Paper6.ArityShow"
+  ],
+  "GeneralDeltaIP.Paper6.ArityMasks": [
+    "GeneralDeltaIP.Paper6.ArityMembers"
+  ],
+  "GeneralDeltaIP.Paper6.ArityMeasure": [
+    "GeneralDeltaIP.Paper6.ArityRoute"
+  ],
+  "GeneralDeltaIP.Paper6.ArityMembers": [
+    "GeneralDeltaIP.Paper6.ArityBoardCode"
+  ],
+  "GeneralDeltaIP.Paper6.ArityMerge": [
+    "GeneralDeltaIP.Paper6.AritySearch"
+  ],
+  "GeneralDeltaIP.Paper6.ArityNamesCode": [
+    "GeneralDeltaIP.Paper6.ArityRename",
+    "GeneralDeltaIP.Paper6.PotentialEndpoints"
+  ],
+  "GeneralDeltaIP.Paper6.ArityNaming": [
+    "GeneralDeltaChallenges.Paper6NetworkCode",
+    "GeneralDeltaIP.Paper6.ArityReplace",
+    "GeneralDeltaIP.Paper6.PartitionResults"
+  ],
+  "GeneralDeltaIP.Paper6.ArityNetwork": [
+    "GeneralDeltaIP.Paper6.ArityAgreement"
+  ],
+  "GeneralDeltaIP.Paper6.ArityNumber": [
+    "GeneralDeltaIP.Paper6.ArityMeasure",
+    "GeneralDeltaIP.ShoreSubblock.Results"
+  ],
+  "GeneralDeltaIP.Paper6.ArityOmit": [
+    "GeneralDeltaChallenges.Paper6AritySparse",
+    "GeneralDeltaIP.Paper6.ArityBatch",
+    "GeneralDeltaIP.Paper6.ArityRestrict"
+  ],
+  "GeneralDeltaIP.Paper6.ArityOrient": [
+    "GeneralDeltaIP.Paper6.AnchorLiftResults",
+    "GeneralDeltaIP.Paper6.ArityAxes"
+  ],
+  "GeneralDeltaIP.Paper6.ArityOrientation": [
+    "GeneralDeltaIP.Paper6.ArityClique"
+  ],
+  "GeneralDeltaIP.Paper6.ArityOriginal": [
+    "GeneralDeltaIP.Paper6.ArityCost"
+  ],
+  "GeneralDeltaIP.Paper6.ArityPad": [
+    "GeneralDeltaIP.Paper6.ArityNetwork"
+  ],
+  "GeneralDeltaIP.Paper6.ArityPairs": [
+    "GeneralDeltaIP.Paper6.ArityExact"
+  ],
+  "GeneralDeltaIP.Paper6.ArityParity": [
+    "GeneralDeltaIP.Paper6.ArityAtoms",
+    "GeneralDeltaIP.PortRigidity.Vary",
+    "GeneralDeltaIP.Triangular.Pairing"
+  ],
+  "GeneralDeltaIP.Paper6.ArityPartition": [
+    "GeneralDeltaIP.Paper6.ArityMerge"
+  ],
+  "GeneralDeltaIP.Paper6.ArityPass": [
+    "GeneralDeltaIP.Paper6.ArityBoundary"
+  ],
+  "GeneralDeltaIP.Paper6.ArityPhase": [
+    "GeneralDeltaIP.Paper6.ArityConstruct"
+  ],
+  "GeneralDeltaIP.Paper6.ArityPhysical": [
+    "GeneralDeltaIP.Paper6.ArityPlan"
+  ],
+  "GeneralDeltaIP.Paper6.ArityPivotCode": [
+    "GeneralDeltaIP.Paper6.ArityPivots"
+  ],
+  "GeneralDeltaIP.Paper6.ArityPivots": [
+    "GeneralDeltaChallenges.Paper6ArityCharts",
+    "GeneralDeltaIP.Paper6.ArityBatch"
+  ],
+  "GeneralDeltaIP.Paper6.ArityPlan": [
+    "GeneralDeltaIP.Paper6.ArityPowers"
+  ],
+  "GeneralDeltaIP.Paper6.ArityPortCode": [
+    "GeneralDeltaIP.Paper6.ArityPhase"
+  ],
+  "GeneralDeltaIP.Paper6.ArityPowers": [
+    "GeneralDeltaChallenges.Paper6Reduction",
+    "GeneralDeltaIP.Paper6.ArityReach"
+  ],
+  "GeneralDeltaIP.Paper6.ArityPromise": [
+    "GeneralDeltaIP.Paper6.ArityNumber"
+  ],
+  "GeneralDeltaIP.Paper6.ArityRank": [
+    "GeneralDeltaChallenges.Paper6Arity",
+    "GeneralDeltaIP.Binary.CutOrder",
+    "GeneralDeltaIP.Paper2.TUPivots"
+  ],
+  "GeneralDeltaIP.Paper6.ArityReach": [
+    "GeneralDeltaIP.Paper6.ArityDetermine",
+    "GeneralDeltaIP.Paper6.ChartLiftResults"
+  ],
+  "GeneralDeltaIP.Paper6.ArityRead": [
+    "GeneralDeltaIP.CliquePinClasses.Results",
+    "GeneralDeltaIP.CliqueScalar.Basic",
+    "GeneralDeltaIP.Paper6.ArityReduce"
+  ],
+  "GeneralDeltaIP.Paper6.ArityReadAll": [
+    "GeneralDeltaChallenges.Paper6ArityAssembly",
+    "GeneralDeltaIP.Paper6.ArityGlobal",
+    "GeneralDeltaIP.Paper6.ArityWingPrice"
+  ],
+  "GeneralDeltaIP.Paper6.ArityRebuild": [
+    "GeneralDeltaChallenges.Paper6ChartLift",
+    "GeneralDeltaIP.Paper6.ArityArticulate"
+  ],
+  "GeneralDeltaIP.Paper6.ArityReduce": [
+    "GeneralDeltaIP.Paper6.ArityExtend"
+  ],
+  "GeneralDeltaIP.Paper6.ArityRefit": [
+    "GeneralDeltaIP.Paper6.ArityLabelCode"
+  ],
+  "GeneralDeltaIP.Paper6.ArityRename": [
+    "GeneralDeltaIP.Paper6.ArityNaming",
+    "GeneralDeltaIP.TraceLocal.Relabel"
+  ],
+  "GeneralDeltaIP.Paper6.ArityReorder": [
+    "GeneralDeltaChallenges.Paper6ArityAssembly",
+    "GeneralDeltaIP.Paper6.ArityGlobal",
+    "GeneralDeltaIP.Paper6.SignedOutput"
+  ],
+  "GeneralDeltaIP.Paper6.ArityReplace": [
+    "GeneralDeltaIP.Paper6.ArityShrink"
+  ],
+  "GeneralDeltaIP.Paper6.ArityResidual": [
+    "GeneralDeltaIP.Paper6.ArityCore",
+    "GeneralDeltaIP.WingCost.Basic",
+    "GeneralDeltaIP.WingExposure.Results"
+  ],
+  "GeneralDeltaIP.Paper6.ArityRestrict": [
+    "GeneralDeltaIP.Paper6.AritySections",
+    "GeneralDeltaIP.Paper6.AritySimultaneous"
+  ],
+  "GeneralDeltaIP.Paper6.ArityResults": [
+    "GeneralDeltaIP.Paper6.ArityHighCode",
+    "GeneralDeltaIP.Paper6.RawResults"
+  ],
+  "GeneralDeltaIP.Paper6.ArityRigid": [
+    "GeneralDeltaIP.Paper6.ArityDouble",
+    "GeneralDeltaIP.TerminalResult.Core"
+  ],
+  "GeneralDeltaIP.Paper6.ArityRoot": [
+    "GeneralDeltaChallenges.Paper6Host",
+    "GeneralDeltaIP.Paper6.ArityOrientation",
+    "GeneralDeltaIP.Paper6.SignedMinor",
+    "GeneralDeltaIP.Saturation.Chart"
+  ],
+  "GeneralDeltaIP.Paper6.ArityRoute": [
+    "GeneralDeltaIP.Paper6.ArityRead"
+  ],
+  "GeneralDeltaIP.Paper6.ArityRowsCode": [
+    "GeneralDeltaIP.Paper6.ArityPivotCode"
+  ],
+  "GeneralDeltaIP.Paper6.AritySearch": [
+    "GeneralDeltaIP.Paper6.ArityJob"
+  ],
+  "GeneralDeltaIP.Paper6.AritySections": [
+    "GeneralDeltaChallenges.Paper6AritySections",
+    "GeneralDeltaIP.Paper6.ArityGlobal"
+  ],
+  "GeneralDeltaIP.Paper6.AritySeparate": [
+    "GeneralDeltaIP.Paper6.ArityLevels"
+  ],
+  "GeneralDeltaIP.Paper6.ArityShow": [
+    "GeneralDeltaIP.Paper6.ArityResidual"
+  ],
+  "GeneralDeltaIP.Paper6.ArityShrink": [
+    "GeneralDeltaIP.Paper6.ArityCollapse"
+  ],
+  "GeneralDeltaIP.Paper6.AritySignCode": [
+    "GeneralDeltaIP.Paper6.ArityTension"
+  ],
+  "GeneralDeltaIP.Paper6.AritySimultaneous": [
+    "GeneralDeltaIP.Paper6.ArityReadAll",
+    "GeneralDeltaIP.Paper6.ArityReorder",
+    "GeneralDeltaIP.PortExport.Results"
+  ],
+  "GeneralDeltaIP.Paper6.AritySiteCode": [
+    "GeneralDeltaIP.Paper6.ArityStarCode"
+  ],
+  "GeneralDeltaIP.Paper6.AritySparse": [
+    "GeneralDeltaIP.Paper6.ArityOmit"
+  ],
+  "GeneralDeltaIP.Paper6.ArityStarCode": [
+    "GeneralDeltaIP.Paper6.ArityPortCode"
+  ],
+  "GeneralDeltaIP.Paper6.ArityTag": [
+    "GeneralDeltaIP.Paper6.ArityMarks",
+    "GeneralDeltaIP.Replication.Read"
+  ],
+  "GeneralDeltaIP.Paper6.ArityTension": [
+    "GeneralDeltaIP.Paper6.ArityKey",
+    "GeneralDeltaIP.PathGraphic.Results",
+    "GeneralDeltaIP.PortBlockProgram.Results",
+    "GeneralDeltaIP.ShoreSound.Results",
+    "GeneralDeltaIP.SignLift.Results"
+  ],
+  "GeneralDeltaIP.Paper6.ArityTheorem": [
+    "GeneralDeltaChallenges.Paper6ArityTheorem",
+    "GeneralDeltaIP.Paper6.ArityArchive",
+    "GeneralDeltaIP.Paper6.ArityDenseResults",
+    "GeneralDeltaIP.Paper6.AritySparse",
+    "GeneralDeltaIP.Paper6.ChartsBoth"
+  ],
+  "GeneralDeltaIP.Paper6.ArityTraceCode": [
+    "GeneralDeltaIP.Paper6.ArityPivotCode"
+  ],
+  "GeneralDeltaIP.Paper6.ArityTrim": [
+    "GeneralDeltaIP.Paper6.ArityTag"
+  ],
+  "GeneralDeltaIP.Paper6.ArityView": [
+    "GeneralDeltaIP.Paper6.ArityPromise"
+  ],
+  "GeneralDeltaIP.Paper6.ArityWingPart": [
+    "GeneralDeltaIP.Paper6.ArityCost"
+  ],
+  "GeneralDeltaIP.Paper6.ArityWingPrice": [
+    "GeneralDeltaIP.Paper6.ArityWingPart"
+  ],
+  "GeneralDeltaIP.Paper6.Assembly": [
+    "GeneralDeltaIP.Paper6.Assignment"
+  ],
+  "GeneralDeltaIP.Paper6.AssemblyCode": [
+    "GeneralDeltaIP.Paper6.Assembly"
+  ],
+  "GeneralDeltaIP.Paper6.AssemblyRun": [
+    "GeneralDeltaIP.Paper1.Core",
+    "GeneralDeltaIP.Paper6.AssemblyCode"
+  ],
+  "GeneralDeltaIP.Paper6.Assignment": [
+    "GeneralDeltaChallenges.Paper6Localization"
+  ],
+  "GeneralDeltaIP.Paper6.Axis": [
+    "GeneralDeltaIP.Paper6.Ratio",
+    "GeneralDeltaIP.Pivot.Basis"
+  ],
+  "GeneralDeltaIP.Paper6.AxisCode": [
+    "GeneralDeltaIP.Paper6.RatioCode"
+  ],
+  "GeneralDeltaIP.Paper6.BalanceBids": [
+    "GeneralDeltaIP.Paper6.BalanceMerge"
+  ],
+  "GeneralDeltaIP.Paper6.BalanceBidsCode": [
+    "GeneralDeltaIP.Paper6.BalancePartCode"
+  ],
+  "GeneralDeltaIP.Paper6.BalanceBounds": [
+    "GeneralDeltaIP.Paper6.BalanceShortCode"
+  ],
+  "GeneralDeltaIP.Paper6.BalanceBudget": [
+    "GeneralDeltaIP.Paper6.BalanceBounds"
+  ],
+  "GeneralDeltaIP.Paper6.BalanceClip": [
+    "GeneralDeltaIP.FlowRepair.Basic",
+    "GeneralDeltaIP.Paper6.BalancePrices"
+  ],
+  "GeneralDeltaIP.Paper6.BalanceFactors": [
+    "GeneralDeltaIP.Paper6.BalanceClip"
+  ],
+  "GeneralDeltaIP.Paper6.BalanceGlobal": [
+    "GeneralDeltaIP.FlowComplete.Results",
+    "GeneralDeltaIP.Paper6.BalanceBudget"
+  ],
+  "GeneralDeltaIP.Paper6.BalanceMerge": [
+    "GeneralDeltaIP.Paper6.BalancePart"
+  ],
+  "GeneralDeltaIP.Paper6.BalancePart": [
+    "GeneralDeltaIP.Paper6.BalanceSites"
+  ],
+  "GeneralDeltaIP.Paper6.BalancePartCode": [
+    "GeneralDeltaIP.Paper6.BalanceSiteCode"
+  ],
+  "GeneralDeltaIP.Paper6.BalancePriceCode": [
+    "GeneralDeltaIP.Paper6.BalanceFactors"
+  ],
+  "GeneralDeltaIP.Paper6.BalancePrices": [
+    "GeneralDeltaChallenges.Paper6Solver",
+    "GeneralDeltaIP.Paper6.CompactMenu",
+    "GeneralDeltaIP.Pricing.WeightsCode"
+  ],
+  "GeneralDeltaIP.Paper6.BalanceRecover": [
+    "GeneralDeltaIP.Paper6.BalanceBids"
+  ],
+  "GeneralDeltaIP.Paper6.BalanceShortCode": [
+    "GeneralDeltaIP.Paper6.BalancePriceCode"
+  ],
+  "GeneralDeltaIP.Paper6.BalanceSiteCode": [
+    "GeneralDeltaIP.Paper6.BalanceRecover"
+  ],
+  "GeneralDeltaIP.Paper6.BalanceSites": [
+    "GeneralDeltaIP.Paper6.BalanceGlobal",
+    "GeneralDeltaIP.Paper6.Cells"
+  ],
+  "GeneralDeltaIP.Paper6.BalanceSolver": [
+    "GeneralDeltaIP.Paper6.AssemblyRun",
+    "GeneralDeltaIP.Paper6.BalanceBidsCode"
+  ],
+  "GeneralDeltaIP.Paper6.Blocks": [
+    "GeneralDeltaChallenges.Paper6Exchange"
+  ],
+  "GeneralDeltaIP.Paper6.Cells": [
+    "GeneralDeltaChallenges.Paper6Components",
+    "GeneralDeltaIP.Paper6.Reach"
+  ],
+  "GeneralDeltaIP.Paper6.ChartLiftCases": [
+    "GeneralDeltaIP.Paper6.ChartLiftRows"
+  ],
+  "GeneralDeltaIP.Paper6.ChartLiftChain": [
+    "GeneralDeltaIP.Paper6.ChartLiftTwo"
+  ],
+  "GeneralDeltaIP.Paper6.ChartLiftOne": [
+    "GeneralDeltaIP.Paper6.ChartLiftPivot"
+  ],
+  "GeneralDeltaIP.Paper6.ChartLiftPivot": [
+    "GeneralDeltaChallenges.Paper6ChartLift",
+    "GeneralDeltaIP.PortIntegral.Results",
+    "GeneralDeltaIP.PortReader.Results",
+    "GeneralDeltaIP.Saturation.Chart"
+  ],
+  "GeneralDeltaIP.Paper6.ChartLiftResults": [
+    "GeneralDeltaIP.Paper6.ChartLiftCases"
+  ],
+  "GeneralDeltaIP.Paper6.ChartLiftRows": [
+    "GeneralDeltaIP.Paper6.ChartLiftChain"
+  ],
+  "GeneralDeltaIP.Paper6.ChartLiftTwo": [
+    "GeneralDeltaIP.Paper6.ChartLiftOne"
+  ],
+  "GeneralDeltaIP.Paper6.ChartsBoth": [
+    "GeneralDeltaIP.Paper6.ChartsStack"
+  ],
+  "GeneralDeltaIP.Paper6.ChartsKernel": [
+    "GeneralDeltaIP.Paper6.ChartsRows"
+  ],
+  "GeneralDeltaIP.Paper6.ChartsRows": [
+    "GeneralDeltaChallenges.Paper6Charts"
+  ],
+  "GeneralDeltaIP.Paper6.ChartsStack": [
+    "GeneralDeltaIP.FlowPrivate.TU",
+    "GeneralDeltaIP.Paper6.ChartsKernel",
+    "GeneralDeltaIP.PortReader.Results"
+  ],
+  "GeneralDeltaIP.Paper6.CompactElimination": [
+    "GeneralDeltaIP.Paper6.CompactInterval"
+  ],
+  "GeneralDeltaIP.Paper6.CompactInterval": [
+    "GeneralDeltaChallenges.Paper6Tables"
+  ],
+  "GeneralDeltaIP.Paper6.CompactMenu": [
+    "GeneralDeltaIP.Paper6.CompactRows",
+    "GeneralDeltaIP.Paper6.CompactSymmetry"
+  ],
+  "GeneralDeltaIP.Paper6.CompactRows": [
+    "GeneralDeltaIP.Paper6.CompactElimination"
+  ],
+  "GeneralDeltaIP.Paper6.CompactSteps": [
+    "GeneralDeltaIP.FlowAnchor.Marginal",
+    "GeneralDeltaIP.Paper6.TableScalar"
+  ],
+  "GeneralDeltaIP.Paper6.CompactSymmetry": [
+    "GeneralDeltaIP.Paper6.CompactSteps"
+  ],
+  "GeneralDeltaIP.Paper6.Concave": [
+    "GeneralDeltaIP.Paper6.Exchange"
+  ],
+  "GeneralDeltaIP.Paper6.Exchange": [
+    "GeneralDeltaIP.Paper6.Blocks"
+  ],
+  "GeneralDeltaIP.Paper6.ExchangeCorrect": [
+    "GeneralDeltaIP.Paper6.Round",
+    "GeneralDeltaIP.Paper6.SlotCode"
+  ],
+  "GeneralDeltaIP.Paper6.Heights": [
+    "GeneralDeltaIP.Paper6.Residual"
+  ],
+  "GeneralDeltaIP.Paper6.Inner": [
+    "GeneralDeltaIP.Paper6.Axis"
+  ],
+  "GeneralDeltaIP.Paper6.Localization": [
+    "GeneralDeltaIP.Paper1.Solver",
+    "GeneralDeltaIP.Paper6.AssemblyRun"
+  ],
+  "GeneralDeltaIP.Paper6.Masked": [
+    "GeneralDeltaChallenges.Paper6Components",
+    "GeneralDeltaIP.DisjointCap.Results",
+    "GeneralDeltaIP.Pivot.Equations"
+  ],
+  "GeneralDeltaIP.Paper6.Oracles": [
+    "GeneralDeltaIP.Paper6.SignedSum",
+    "GeneralDeltaIP.Paper6.SliceCode"
+  ],
+  "GeneralDeltaIP.Paper6.OrderBound": [
+    "GeneralDeltaChallenges.Paper6Order",
+    "GeneralDeltaIP.FlowOrder.Results"
+  ],
+  "GeneralDeltaIP.Paper6.OrderDAG": [
+    "GeneralDeltaIP.Paper6.OrderTrace"
+  ],
+  "GeneralDeltaIP.Paper6.OrderInside": [
+    "GeneralDeltaIP.Paper6.OrderBound"
+  ],
+  "GeneralDeltaIP.Paper6.OrderMedian": [
+    "GeneralDeltaIP.Paper6.OrderInside"
+  ],
+  "GeneralDeltaIP.Paper6.OrderSolve": [
+    "GeneralDeltaIP.Paper6.OrderDAG"
+  ],
+  "GeneralDeltaIP.Paper6.OrderTrace": [
+    "GeneralDeltaIP.Paper6.OrderMedian"
+  ],
+  "GeneralDeltaIP.Paper6.PackingCatalogue": [
+    "GeneralDeltaIP.Paper6.PackingFlow",
+    "GeneralDeltaIP.WalkGap.Results"
+  ],
+  "GeneralDeltaIP.Paper6.PackingCert": [
+    "GeneralDeltaIP.Paper6.PackingDecisions"
+  ],
+  "GeneralDeltaIP.Paper6.PackingDecisions": [
+    "GeneralDeltaIP.Paper6.PackingSupport",
+    "GeneralDeltaIP.StableValue.Basic"
+  ],
+  "GeneralDeltaIP.Paper6.PackingFlow": [
+    "GeneralDeltaIP.Paper6.PackingPrice",
+    "GeneralDeltaIP.PeelFlow.Results",
+    "GeneralDeltaIP.WalkDual.Results"
+  ],
+  "GeneralDeltaIP.Paper6.PackingLPCode": [
+    "GeneralDeltaIP.Paper6.PackingCert",
+    "GeneralDeltaIP.Paper6.PackingVisits"
+  ],
+  "GeneralDeltaIP.Paper6.PackingMenuCode": [
+    "GeneralDeltaIP.Paper6.PackingCatalogue",
+    "GeneralDeltaIP.Paper6.PackingScanCode",
+    "GeneralDeltaIP.PeelCode.Results",
+    "GeneralDeltaIP.WalkCode.Traffic"
+  ],
+  "GeneralDeltaIP.Paper6.PackingPrice": [
+    "GeneralDeltaIP.Paper6.PackingScan",
+    "GeneralDeltaIP.PeelFlow.Residual"
+  ],
+  "GeneralDeltaIP.Paper6.PackingRows": [
+    "GeneralDeltaIP.EdgeMass.Results",
+    "GeneralDeltaIP.FiniteLP.Results",
+    "GeneralDeltaIP.Paper6.PackingCatalogue"
+  ],
+  "GeneralDeltaIP.Paper6.PackingScan": [
+    "GeneralDeltaIP.Paper6.PackingThin",
+    "GeneralDeltaIP.PeelCode.Path"
+  ],
+  "GeneralDeltaIP.Paper6.PackingScanCode": [
+    "GeneralDeltaIP.Paper6.PackingScan"
+  ],
+  "GeneralDeltaIP.Paper6.PackingSolve": [
+    "GeneralDeltaIP.Paper6.PackingLPCode",
+    "GeneralDeltaIP.Paper6.StableStrong"
+  ],
+  "GeneralDeltaIP.Paper6.PackingSupport": [
+    "GeneralDeltaIP.Paper6.PackingRows"
+  ],
+  "GeneralDeltaIP.Paper6.PackingThin": [
+    "GeneralDeltaChallenges.Paper6Packing",
+    "GeneralDeltaIP.WalkUnit.Pulse"
+  ],
+  "GeneralDeltaIP.Paper6.PackingVisits": [
+    "GeneralDeltaIP.Paper6.PackingMenuCode"
+  ],
+  "GeneralDeltaIP.Paper6.PartitionCode": [
+    "GeneralDeltaIP.Paper6.PartitionLoop"
+  ],
+  "GeneralDeltaIP.Paper6.PartitionList": [
+    "GeneralDeltaIP.Paper6.PartitionLockCode"
+  ],
+  "GeneralDeltaIP.Paper6.PartitionLock": [
+    "GeneralDeltaChallenges.Paper6PartitionCode",
+    "GeneralDeltaIP.Paper6.ArityPartition",
+    "GeneralDeltaIP.RegularCuts.Results",
+    "GeneralDeltaIP.RegularMin.Results"
+  ],
+  "GeneralDeltaIP.Paper6.PartitionLockCode": [
+    "GeneralDeltaIP.Paper6.PartitionLock"
+  ],
+  "GeneralDeltaIP.Paper6.PartitionLoop": [
+    "GeneralDeltaIP.Paper6.PartitionMove"
+  ],
+  "GeneralDeltaIP.Paper6.PartitionMove": [
+    "GeneralDeltaIP.Paper6.PartitionTests"
+  ],
+  "GeneralDeltaIP.Paper6.PartitionResults": [
+    "GeneralDeltaIP.Paper6.PartitionCode"
+  ],
+  "GeneralDeltaIP.Paper6.PartitionTests": [
+    "GeneralDeltaIP.Paper6.PartitionList"
+  ],
+  "GeneralDeltaIP.Paper6.PeelStorage": [
+    "GeneralDeltaIP.Paper6.Heights"
+  ],
+  "GeneralDeltaIP.Paper6.PlanarBoundary": [
+    "GeneralDeltaIP.Paper6.PlanarIntegration"
+  ],
+  "GeneralDeltaIP.Paper6.PlanarConnected": [
+    "GeneralDeltaIP.Paper6.PlanarFlow"
+  ],
+  "GeneralDeltaIP.Paper6.PlanarDual": [
+    "GeneralDeltaChallenges.Paper6Planar"
+  ],
+  "GeneralDeltaIP.Paper6.PlanarEmbedding": [
+    "GeneralDeltaIP.Paper6.PlanarConnected"
+  ],
+  "GeneralDeltaIP.Paper6.PlanarFlow": [
+    "GeneralDeltaIP.Paper6.PlanarBoundary"
+  ],
+  "GeneralDeltaIP.Paper6.PlanarIntegration": [
+    "GeneralDeltaIP.Paper6.PlanarMesh"
+  ],
+  "GeneralDeltaIP.Paper6.PlanarLayout": [
+    "GeneralDeltaChallenges.Paper6Planar",
+    "GeneralDeltaIP.FlowScalar.Results",
+    "GeneralDeltaIP.Paper6.TableScalar"
+  ],
+  "GeneralDeltaIP.Paper6.PlanarMesh": [
+    "GeneralDeltaIP.Paper6.PlanarDual",
+    "GeneralDeltaIP.Paper6.PlanarLayout"
+  ],
+  "GeneralDeltaIP.Paper6.PlanarPrices": [
+    "GeneralDeltaIP.Paper6.PlanarRoots"
+  ],
+  "GeneralDeltaIP.Paper6.PlanarRoots": [
+    "GeneralDeltaIP.Paper6.PlanarLayout"
+  ],
+  "GeneralDeltaIP.Paper6.PlanarSolve": [
+    "GeneralDeltaIP.Paper6.PlanarPrices",
+    "GeneralDeltaIP.Paper6.PlanarTerms"
+  ],
+  "GeneralDeltaIP.Paper6.PlanarTerms": [
+    "GeneralDeltaIP.Paper6.PlanarEmbedding"
+  ],
+  "GeneralDeltaIP.Paper6.PotentialBatch": [
+    "GeneralDeltaIP.Paper6.PotentialPanel"
+  ],
+  "GeneralDeltaIP.Paper6.PotentialBox": [
+    "GeneralDeltaIP.Paper6.PotentialCenter",
+    "GeneralDeltaIP.Paper6.PotentialNarrow"
+  ],
+  "GeneralDeltaIP.Paper6.PotentialCenter": [
+    "GeneralDeltaIP.Paper6.PotentialLP"
+  ],
+  "GeneralDeltaIP.Paper6.PotentialClip": [
+    "GeneralDeltaIP.Batching.Blocks",
+    "GeneralDeltaIP.Paper6.PotentialShift",
+    "GeneralDeltaIP.Paper6.PotentialViews"
+  ],
+  "GeneralDeltaIP.Paper6.PotentialCluster": [
+    "GeneralDeltaIP.Paper6.PotentialTrial"
+  ],
+  "GeneralDeltaIP.Paper6.PotentialCorners": [
+    "GeneralDeltaIP.Paper6.PlanarSolve",
+    "GeneralDeltaIP.Paper6.PotentialPublic"
+  ],
+  "GeneralDeltaIP.Paper6.PotentialCover": [
+    "GeneralDeltaIP.BoxBranch.Search",
+    "GeneralDeltaIP.CubeDegree.Results",
+    "GeneralDeltaIP.PairPins.Results",
+    "GeneralDeltaIP.PolynomialHits.Results"
+  ],
+  "GeneralDeltaIP.Paper6.PotentialDefaults": [
+    "GeneralDeltaIP.Paper6.PotentialDrawing"
+  ],
+  "GeneralDeltaIP.Paper6.PotentialDrawing": [
+    "GeneralDeltaIP.Paper6.PotentialEndpoints",
+    "GeneralDeltaIP.Paper6.PotentialSource",
+    "GeneralDeltaIP.Paper6.PotentialTags"
+  ],
+  "GeneralDeltaIP.Paper6.PotentialEndpoints": [
+    "GeneralDeltaIP.Paper6.PotentialCorners",
+    "GeneralDeltaIP.Paper6.PotentialInterval"
+  ],
+  "GeneralDeltaIP.Paper6.PotentialExtend": [
+    "GeneralDeltaIP.Paper6.PotentialNetwork"
+  ],
+  "GeneralDeltaIP.Paper6.PotentialFix": [
+    "GeneralDeltaIP.Paper6.PotentialGuesses"
+  ],
+  "GeneralDeltaIP.Paper6.PotentialFixCode": [
+    "GeneralDeltaIP.Paper6.PotentialFix"
+  ],
+  "GeneralDeltaIP.Paper6.PotentialGuesses": [
+    "GeneralDeltaIP.Paper6.PotentialSwitch"
+  ],
+  "GeneralDeltaIP.Paper6.PotentialInterval": [
+    "GeneralDeltaIP.Paper6.PotentialSite"
+  ],
+  "GeneralDeltaIP.Paper6.PotentialLP": [
+    "GeneralDeltaChallenges.Paper6Views",
+    "GeneralDeltaIP.Paper6.PotentialStrong"
+  ],
+  "GeneralDeltaIP.Paper6.PotentialLayers": [
+    "GeneralDeltaIP.Paper6.PotentialCover"
+  ],
+  "GeneralDeltaIP.Paper6.PotentialLayout": [
+    "GeneralDeltaIP.Paper6.PotentialNetwork"
+  ],
+  "GeneralDeltaIP.Paper6.PotentialLeader": [
+    "GeneralDeltaIP.Paper6.PotentialCluster"
+  ],
+  "GeneralDeltaIP.Paper6.PotentialLift": [
+    "GeneralDeltaIP.Paper6.PotentialExtend",
+    "GeneralDeltaIP.Paper6.PotentialLayout"
+  ],
+  "GeneralDeltaIP.Paper6.PotentialLists": [
+    "GeneralDeltaIP.Paper6.PotentialRound"
+  ],
+  "GeneralDeltaIP.Paper6.PotentialMachine": [
+    "GeneralDeltaIP.Paper6.PotentialLists",
+    "GeneralDeltaIP.Paper6.PotentialRead"
+  ],
+  "GeneralDeltaIP.Paper6.PotentialNarrow": [
+    "GeneralDeltaIP.Paper6.PotentialLP"
+  ],
+  "GeneralDeltaIP.Paper6.PotentialNetwork": [
+    "GeneralDeltaIP.Paper6.PotentialCorners"
+  ],
+  "GeneralDeltaIP.Paper6.PotentialNormalize": [
+    "GeneralDeltaIP.Paper6.PotentialClip",
+    "GeneralDeltaIP.Paper6.PotentialMachine"
+  ],
+  "GeneralDeltaIP.Paper6.PotentialOutput": [
+    "GeneralDeltaIP.Paper6.PotentialLeader"
+  ],
+  "GeneralDeltaIP.Paper6.PotentialPanel": [
+    "GeneralDeltaChallenges.Paper6Potential",
+    "GeneralDeltaIP.Paper6.PotentialBox"
+  ],
+  "GeneralDeltaIP.Paper6.PotentialPublic": [
+    "GeneralDeltaIP.Paper6.PotentialTube"
+  ],
+  "GeneralDeltaIP.Paper6.PotentialRead": [
+    "GeneralDeltaIP.Paper6.PotentialRound"
+  ],
+  "GeneralDeltaIP.Paper6.PotentialRound": [
+    "GeneralDeltaIP.Paper6.PotentialCover",
+    "GeneralDeltaIP.Paper6.StableStrong"
+  ],
+  "GeneralDeltaIP.Paper6.PotentialShift": [
+    "GeneralDeltaIP.Paper6.PotentialLayers"
+  ],
+  "GeneralDeltaIP.Paper6.PotentialSite": [
+    "GeneralDeltaIP.Paper6.PotentialBatch",
+    "GeneralDeltaIP.Paper6.PotentialTube"
+  ],
+  "GeneralDeltaIP.Paper6.PotentialSolve": [
+    "GeneralDeltaIP.Paper6.PotentialWords"
+  ],
+  "GeneralDeltaIP.Paper6.PotentialSource": [
+    "GeneralDeltaIP.Paper6.PotentialInterval",
+    "GeneralDeltaIP.Paper6.PotentialPublic"
+  ],
+  "GeneralDeltaIP.Paper6.PotentialStrong": [
+    "GeneralDeltaIP.Paper6.PotentialNormalize"
+  ],
+  "GeneralDeltaIP.Paper6.PotentialSwitch": [
+    "GeneralDeltaIP.Paper6.PotentialDefaults"
+  ],
+  "GeneralDeltaIP.Paper6.PotentialTags": [
+    "GeneralDeltaIP.Paper6.PotentialLift"
+  ],
+  "GeneralDeltaIP.Paper6.PotentialTrial": [
+    "GeneralDeltaIP.Paper6.PotentialFixCode"
+  ],
+  "GeneralDeltaIP.Paper6.PotentialTube": [
+    "GeneralDeltaIP.Paper6.PotentialPanel"
+  ],
+  "GeneralDeltaIP.Paper6.PotentialViews": [
+    "GeneralDeltaChallenges.Paper6Views",
+    "GeneralDeltaIP.Paper6.PotentialLayers"
+  ],
+  "GeneralDeltaIP.Paper6.PotentialWords": [
+    "GeneralDeltaIP.Paper6.PotentialOutput"
+  ],
+  "GeneralDeltaIP.Paper6.Primitives": [
+    "GeneralDeltaChallenges.Paper6Primitives",
+    "GeneralDeltaIP.Paper6.OrderSolve",
+    "GeneralDeltaIP.Paper6.ShoreSolve",
+    "GeneralDeltaIP.Paper6.Short",
+    "GeneralDeltaIP.Paper6.Tolls"
+  ],
+  "GeneralDeltaIP.Paper6.Projection": [
+    "GeneralDeltaIP.Paper1.Input",
+    "GeneralDeltaIP.Paper6.Cells"
+  ],
+  "GeneralDeltaIP.Paper6.Prune": [
+    "GeneralDeltaChallenges.Paper6Exchange"
+  ],
+  "GeneralDeltaIP.Paper6.PruneCode": [
+    "GeneralDeltaIP.Paper6.Prune"
+  ],
+  "GeneralDeltaIP.Paper6.Ratio": [
+    "GeneralDeltaChallenges.Paper6Exchange"
+  ],
+  "GeneralDeltaIP.Paper6.RatioCode": [
+    "GeneralDeltaIP.Paper6.Heights",
+    "GeneralDeltaIP.Pivot.Program"
+  ],
+  "GeneralDeltaIP.Paper6.Rational": [
+    "GeneralDeltaIP.Paper6.Concave",
+    "GeneralDeltaIP.Paper6.ExchangeCorrect"
+  ],
+  "GeneralDeltaIP.Paper6.RawClear": [
+    "GeneralDeltaChallenges.Paper6Raw",
+    "GeneralDeltaIP.Cap.Duality",
+    "GeneralDeltaIP.Paper6.WingOutput"
+  ],
+  "GeneralDeltaIP.Paper6.RawResults": [
+    "GeneralDeltaIP.Paper6.RawClear"
+  ],
+  "GeneralDeltaIP.Paper6.Ray": [
+    "GeneralDeltaIP.Paper6.Blocks",
+    "GeneralDeltaIP.Paper6.Inner"
+  ],
+  "GeneralDeltaIP.Paper6.RayCode": [
+    "GeneralDeltaIP.Paper6.AxisCode",
+    "GeneralDeltaIP.Paper6.PeelStorage"
+  ],
+  "GeneralDeltaIP.Paper6.Reach": [
+    "GeneralDeltaIP.ReachCode.Visit"
+  ],
+  "GeneralDeltaIP.Paper6.Renders": [
+    "GeneralDeltaChallenges.Display",
+    "GeneralDeltaChallenges.PortMultiple",
+    "GeneralDeltaIP.Paper6.ArityPowers"
+  ],
+  "GeneralDeltaIP.Paper6.Residual": [
+    "GeneralDeltaIP.Paper6.Ray"
+  ],
+  "GeneralDeltaIP.Paper6.ResidualCode": [
+    "GeneralDeltaIP.Paper6.RayCode"
+  ],
+  "GeneralDeltaIP.Paper6.Round": [
+    "GeneralDeltaIP.Paper6.Exchange",
+    "GeneralDeltaIP.Paper6.ResidualCode",
+    "GeneralDeltaIP.Paper6.Slots"
+  ],
+  "GeneralDeltaIP.Paper6.ShoreBudget": [
+    "GeneralDeltaIP.Paper6.ShoreDouble"
+  ],
+  "GeneralDeltaIP.Paper6.ShoreCertificate": [
+    "GeneralDeltaChallenges.Paper6Shore",
+    "GeneralDeltaIP.FlowCertificate.Results",
+    "GeneralDeltaIP.FlowTariff.Results"
+  ],
+  "GeneralDeltaIP.Paper6.ShoreDouble": [
+    "GeneralDeltaIP.Paper6.ShoreCertificate"
+  ],
+  "GeneralDeltaIP.Paper6.ShoreFinal": [
+    "GeneralDeltaIP.Paper6.ShoreCertificate"
+  ],
+  "GeneralDeltaIP.Paper6.ShoreIterate": [
+    "GeneralDeltaIP.Paper6.ShoreSteps"
+  ],
+  "GeneralDeltaIP.Paper6.ShoreSolve": [
+    "GeneralDeltaIP.Paper6.ShoreFinal",
+    "GeneralDeltaIP.Paper6.ShoreIterate",
+    "GeneralDeltaIP.Pricing.WeightsCode"
+  ],
+  "GeneralDeltaIP.Paper6.ShoreSteps": [
+    "GeneralDeltaIP.Paper6.ShoreBudget"
+  ],
+  "GeneralDeltaIP.Paper6.Short": [
+    "GeneralDeltaChallenges.Paper6Short"
+  ],
+  "GeneralDeltaIP.Paper6.ShrinkPad": [
+    "GeneralDeltaChallenges.Paper6High",
+    "GeneralDeltaIP.BitPrograms.Results",
+    "GeneralDeltaIP.Paper1.PriceCode",
+    "GeneralDeltaIP.Paper6.ArityReplace"
+  ],
+  "GeneralDeltaIP.Paper6.ShrinkResults": [
+    "GeneralDeltaIP.Paper6.ShrinkPad"
+  ],
+  "GeneralDeltaIP.Paper6.SignedArtificial": [
+    "GeneralDeltaIP.Paper6.SignedExchange"
+  ],
+  "GeneralDeltaIP.Paper6.SignedComponent": [
+    "GeneralDeltaIP.Paper6.SignedLoss"
+  ],
+  "GeneralDeltaIP.Paper6.SignedExchange": [
+    "GeneralDeltaIP.Paper6.SignedMinimum"
+  ],
+  "GeneralDeltaIP.Paper6.SignedLoss": [
+    "GeneralDeltaIP.Paper6.SignedPartition"
+  ],
+  "GeneralDeltaIP.Paper6.SignedMaximum": [
+    "GeneralDeltaIP.Paper6.SignedArtificial",
+    "GeneralDeltaIP.ReadingProgram.Space"
+  ],
+  "GeneralDeltaIP.Paper6.SignedMinimum": [
+    "GeneralDeltaChallenges.Paper6Spectrum",
+    "GeneralDeltaIP.Paper6.SignedUpper",
+    "GeneralDeltaIP.Saturation.Basis"
+  ],
+  "GeneralDeltaIP.Paper6.SignedMinor": [
+    "GeneralDeltaIP.Cap.Duality",
+    "GeneralDeltaIP.Paper6.SignedUpper",
+    "GeneralDeltaIP.PortClear.Results",
+    "GeneralDeltaIP.PortFundamental.Results",
+    "GeneralDeltaIP.PortIntegral.Results",
+    "GeneralDeltaIP.PortSubstitute.Reduce",
+    "GeneralDeltaIP.PortVolumes.Results",
+    "GeneralDeltaIP.Schur.Selection"
+  ],
+  "GeneralDeltaIP.Paper6.SignedOutput": [
+    "GeneralDeltaIP.Paper6.SignedComponent",
+    "GeneralDeltaIP.PortMultiple.Results",
+    "GeneralDeltaIP.Replication.Spectrum"
+  ],
+  "GeneralDeltaIP.Paper6.SignedPartition": [
+    "GeneralDeltaIP.Paper6.SignedRaw"
+  ],
+  "GeneralDeltaIP.Paper6.SignedRaw": [
+    "GeneralDeltaIP.Paper6.SignedMaximum"
+  ],
+  "GeneralDeltaIP.Paper6.SignedSum": [
+    "GeneralDeltaIP.Paper6.Localization",
+    "GeneralDeltaIP.Paper6.SignedMinor"
+  ],
+  "GeneralDeltaIP.Paper6.SignedUpper": [
+    "GeneralDeltaChallenges.Paper6Signed",
+    "GeneralDeltaIP.ReadingBox.Results",
+    "GeneralDeltaIP.ThreePowers.Results"
+  ],
+  "GeneralDeltaIP.Paper6.SliceCode": [
+    "GeneralDeltaIP.Paper6.Slices"
+  ],
+  "GeneralDeltaIP.Paper6.Slices": [
+    "GeneralDeltaIP.Paper6.Masked",
+    "GeneralDeltaIP.Paper6.Projection"
+  ],
+  "GeneralDeltaIP.Paper6.SlotCode": [
+    "GeneralDeltaIP.Paper6.PruneCode",
+    "GeneralDeltaIP.Paper6.ResidualCode",
+    "GeneralDeltaIP.Paper6.Slots"
+  ],
+  "GeneralDeltaIP.Paper6.Slots": [
+    "GeneralDeltaIP.Paper6.Prune"
+  ],
+  "GeneralDeltaIP.Paper6.StableCut": [
+    "GeneralDeltaChallenges.Paper6Stable",
+    "GeneralDeltaIP.PolynomialStable.Results"
+  ],
+  "GeneralDeltaIP.Paper6.StableSearch": [
+    "GeneralDeltaIP.Paper6.StableCut"
+  ],
+  "GeneralDeltaIP.Paper6.StableStrong": [
+    "GeneralDeltaIP.Paper6.StableSearch",
+    "GeneralDeltaIP.Pricing.WeightsCode",
+    "GeneralDeltaIP.ValueRec.Results"
+  ],
+  "GeneralDeltaIP.Paper6.TU": [
+    "GeneralDeltaChallenges.Paper6TU"
+  ],
+  "GeneralDeltaIP.Paper6.TableCycles": [
+    "GeneralDeltaIP.Paper6.TableMoves"
+  ],
+  "GeneralDeltaIP.Paper6.TableFlow": [
+    "GeneralDeltaIP.Paper6.TableNative",
+    "GeneralDeltaIP.Paper6.TablePenalty",
+    "GeneralDeltaIP.Paper6.TablePotential",
+    "GeneralDeltaIP.Paper6.TableTraffic"
+  ],
+  "GeneralDeltaIP.Paper6.TableMoves": [
+    "GeneralDeltaChallenges.Paper6Displacement",
+    "GeneralDeltaIP.FlowSeries.Results"
+  ],
+  "GeneralDeltaIP.Paper6.TableNative": [
+    "GeneralDeltaChallenges.Paper6Displacement",
+    "GeneralDeltaIP.Paper6.TableProjection"
+  ],
+  "GeneralDeltaIP.Paper6.TablePenalty": [
+    "GeneralDeltaIP.Paper6.TableTransform",
+    "GeneralDeltaIP.Paper6.TableTruncation"
+  ],
+  "GeneralDeltaIP.Paper6.TablePotential": [
+    "GeneralDeltaChallenges.Paper6TablePotential",
+    "GeneralDeltaIP.FlowPrivate.Splitting"
+  ],
+  "GeneralDeltaIP.Paper6.TableProjection": [
+    "GeneralDeltaChallenges.Paper6Tables",
+    "GeneralDeltaIP.FlowPrivate.Exchange"
+  ],
+  "GeneralDeltaIP.Paper6.TableScalar": [
+    "GeneralDeltaChallenges.Paper6Tables",
+    "GeneralDeltaIP.FlowScalar.Layout"
+  ],
+  "GeneralDeltaIP.Paper6.TableTraffic": [
+    "GeneralDeltaIP.Paper6.TableCycles"
+  ],
+  "GeneralDeltaIP.Paper6.TableTransform": [
+    "GeneralDeltaChallenges.Paper6Closure",
+    "GeneralDeltaIP.FlowAnchor.Marginal",
+    "GeneralDeltaIP.Paper6.TableProjection",
+    "GeneralDeltaIP.Paper6.TableScalar"
+  ],
+  "GeneralDeltaIP.Paper6.TableTruncation": [
+    "GeneralDeltaChallenges.Paper6Closure",
+    "GeneralDeltaIP.FlowRestrict.Cut",
+    "GeneralDeltaIP.Paper6.TableProjection",
+    "GeneralDeltaIP.Paper6.TableScalar"
+  ],
+  "GeneralDeltaIP.Paper6.Tolls": [
+    "GeneralDeltaChallenges.Paper6Tolls",
+    "GeneralDeltaIP.FlowToll.Raw"
+  ],
+  "GeneralDeltaIP.Paper6.WingChart": [
+    "GeneralDeltaChallenges.Paper6NetworkCode",
+    "GeneralDeltaIP.BitPrograms.Results",
+    "GeneralDeltaIP.ChartCode.Results",
+    "GeneralDeltaIP.Paper6.ChartLiftResults"
+  ],
+  "GeneralDeltaIP.Paper6.WingOutput": [
+    "GeneralDeltaIP.Paper6.WingWipe"
+  ],
+  "GeneralDeltaIP.Paper6.WingResults": [
+    "GeneralDeltaIP.Paper6.WingOutput",
+    "GeneralDeltaIP.Paper6.WingValid"
+  ],
+  "GeneralDeltaIP.Paper6.WingValid": [
+    "GeneralDeltaIP.Paper6.WingChart"
+  ],
+  "GeneralDeltaIP.Paper6.WingWipe": [
+    "GeneralDeltaIP.Paper6.WingChart"
+  ],
+  "GeneralDeltaIP.Paper7.Batch": [
+    "GeneralDeltaChallenges.Paper7Interpolation",
+    "GeneralDeltaIP.Batching.Results",
+    "GeneralDeltaIP.Halving.Results"
+  ],
+  "GeneralDeltaIP.Paper7.Bounds": [
+    "GeneralDeltaChallenges.HeightErase",
+    "GeneralDeltaChallenges.Paper7Selection"
+  ],
+  "GeneralDeltaIP.Paper7.Choices": [
+    "GeneralDeltaIP.HeightScheme.Choices",
+    "GeneralDeltaIP.Paper7.Cuts",
+    "GeneralDeltaIP.Paper7.Short"
+  ],
+  "GeneralDeltaIP.Paper7.CopyLocal": [
+    "GeneralDeltaChallenges.Paper7Rounding",
+    "GeneralDeltaIP.ClassReduction.Binary",
+    "GeneralDeltaIP.LocalStep.Results",
+    "GeneralDeltaIP.Paper7.Sparse",
+    "GeneralDeltaIP.UnionPacking.Results"
+  ],
+  "GeneralDeltaIP.Paper7.Cuts": [
+    "GeneralDeltaIP.MirrorCuts.Results",
+    "GeneralDeltaIP.Paper7.Patches"
+  ],
+  "GeneralDeltaIP.Paper7.Display": [
+    "GeneralDeltaChallenges.Paper7Selection",
+    "GeneralDeltaIP.HeightCopies.Results",
+    "GeneralDeltaIP.HeightDisplay.Results"
+  ],
+  "GeneralDeltaIP.Paper7.Flatness": [
+    "GeneralDeltaIP.Paper7.Geometry",
+    "GeneralDeltaIP.Paper7.Move"
+  ],
+  "GeneralDeltaIP.Paper7.Gain": [
+    "GeneralDeltaIP.KeepGain.Results"
+  ],
+  "GeneralDeltaIP.Paper7.Geometry": [
+    "GeneralDeltaIP.FlatHits.Results",
+    "GeneralDeltaIP.InteriorHull.Support",
+    "GeneralDeltaIP.Paper7.Slice"
+  ],
+  "GeneralDeltaIP.Paper7.Height": [
+    "GeneralDeltaIP.HeightBound.Basic",
+    "GeneralDeltaIP.Paper7.Display"
+  ],
+  "GeneralDeltaIP.Paper7.Interpolation": [
+    "GeneralDeltaIP.Interpolation.Means",
+    "GeneralDeltaIP.Paper7.Price"
+  ],
+  "GeneralDeltaIP.Paper7.Longest": [
+    "GeneralDeltaIP.Batching.Blocks",
+    "GeneralDeltaIP.Batching.Lots",
+    "GeneralDeltaIP.Paper7.Threshold"
+  ],
+  "GeneralDeltaIP.Paper7.Move": [
+    "GeneralDeltaChallenges.Paper7Flatness",
+    "GeneralDeltaIP.Paper7.Interpolation"
+  ],
+  "GeneralDeltaIP.Paper7.Packing": [
+    "GeneralDeltaChallenges.Paper7Packing",
+    "GeneralDeltaIP.PinSystem.Results",
+    "GeneralDeltaIP.PortTree.Assembly",
+    "GeneralDeltaIP.PositiveCircuit.Results"
+  ],
+  "GeneralDeltaIP.Paper7.Parts": [
+    "GeneralDeltaChallenges.Paper7Longest",
+    "GeneralDeltaIP.CutEquivalence.Results",
+    "GeneralDeltaIP.Halving.Results",
+    "GeneralDeltaIP.WordExchange.Types"
+  ],
+  "GeneralDeltaIP.Paper7.Patches": [
+    "GeneralDeltaIP.PaddedCover.Results"
+  ],
+  "GeneralDeltaIP.Paper7.Pinning": [
+    "GeneralDeltaChallenges.Paper7Pinning",
+    "GeneralDeltaIP.Cap.Duality",
+    "GeneralDeltaIP.MixedSplitting.Results"
+  ],
+  "GeneralDeltaIP.Paper7.Price": [
+    "GeneralDeltaIP.Paper7.Reach"
+  ],
+  "GeneralDeltaIP.Paper7.Reach": [
+    "GeneralDeltaIP.Paper7.Site",
+    "GeneralDeltaIP.Penalty.Midpoint"
+  ],
+  "GeneralDeltaIP.Paper7.Reduction": [
+    "GeneralDeltaIP.Paper7.Parts",
+    "GeneralDeltaIP.Paper7.Sparse"
+  ],
+  "GeneralDeltaIP.Paper7.ResidueWidth": [
+    "GeneralDeltaChallenges.Paper7ResidueWidth",
+    "GeneralDeltaIP.AllGains.Results",
+    "GeneralDeltaIP.Paper7.Batch"
+  ],
+  "GeneralDeltaIP.Paper7.RoundTransfer": [
+    "GeneralDeltaChallenges.Paper7Rounding",
+    "GeneralDeltaIP.PartPinning.TU",
+    "GeneralDeltaIP.PinLift.Results"
+  ],
+  "GeneralDeltaIP.Paper7.Rounding": [
+    "GeneralDeltaIP.ClassReduction.Signed",
+    "GeneralDeltaIP.Paper7.CopyLocal",
+    "GeneralDeltaIP.Paper7.RoundTransfer"
+  ],
+  "GeneralDeltaIP.Paper7.Scale": [
+    "GeneralDeltaIP.FlexScheme.Results",
+    "GeneralDeltaIP.Paper7.Gain",
+    "GeneralDeltaIP.Paper7.Vertex"
+  ],
+  "GeneralDeltaIP.Paper7.Selection": [
+    "GeneralDeltaIP.FlexLift.Results",
+    "GeneralDeltaIP.Paper7.Bounds",
+    "GeneralDeltaIP.Paper7.Choices",
+    "GeneralDeltaIP.Paper7.Height",
+    "GeneralDeltaIP.Paper7.Scale",
+    "GeneralDeltaIP.Spectral.Basic"
+  ],
+  "GeneralDeltaIP.Paper7.Short": [
+    "GeneralDeltaIP.HeightScheme.Long"
+  ],
+  "GeneralDeltaIP.Paper7.Site": [
+    "GeneralDeltaIP.Paper7.Batch",
+    "GeneralDeltaIP.SiteConvexity.Reflect",
+    "GeneralDeltaIP.SiteConvexity.Sparse"
+  ],
+  "GeneralDeltaIP.Paper7.Slice": [
+    "GeneralDeltaIP.Paper7.Width"
+  ],
+  "GeneralDeltaIP.Paper7.Sparse": [
+    "GeneralDeltaChallenges.Paper7Longest"
+  ],
+  "GeneralDeltaIP.Paper7.Threshold": [
+    "GeneralDeltaIP.Paper7.Types",
+    "GeneralDeltaIP.WordApprox.Results",
+    "GeneralDeltaIP.WordQuota.Results",
+    "GeneralDeltaIP.WordTotals.Results"
+  ],
+  "GeneralDeltaIP.Paper7.Types": [
+    "GeneralDeltaIP.Paper7.Reduction"
+  ],
+  "GeneralDeltaIP.Paper7.Vertex": [
+    "GeneralDeltaChallenges.Flexible",
+    "GeneralDeltaIP.BasicBox.Results",
+    "GeneralDeltaIP.ThinLift.Divide"
+  ],
+  "GeneralDeltaIP.Paper7.Width": [
+    "GeneralDeltaChallenges.Paper7Flatness",
+    "GeneralDeltaIP.Flatness.Results"
   ],
   "GeneralDeltaIP.Parallel.Basis": [
     "GeneralDeltaChallenges.Parallel",

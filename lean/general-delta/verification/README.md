@@ -1,12 +1,5 @@
 # Reading the verification evidence
 
-> **Replay in progress.** The paper-matched Lean build, statement comparisons
-> and axiom checks passed. The archived reports at this commit still cover
-> the [previous version](https://github.com/JonathanBodine/group-optimization/tree/b3bf2c5281747f322e1173fa5a8e8a55df6ce5d1/lean/general-delta).
-> Until the reports are updated, check the new index with
-> `python3 -B audit.py --require-paper` from `lean/general-delta`.
-> `--check-record` will detect the different source hashes.
-
 **Theorem 1.3 is proved.** Its [standalone challenge](../challenge-general-delta.lean)
 and [proof](../GeneralDeltaIP/Solution/Results.lean) are both in the replay.
 The [manuscript index](../PAPER.md) covers 72 numbered results. Of these,
