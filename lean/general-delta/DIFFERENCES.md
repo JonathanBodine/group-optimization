@@ -1,98 +1,145 @@
 # Scope and proof variations
 
-The [paper index](PAPER.md) is keyed to the 1 January 2027 manuscript.
-Its links open the actual Lean statements and proofs. A proof can reuse
-an earlier theorem, prove a stronger version, or take a different route
-through the mathematics. The last column identifies those choices for
-each result. The notes below explain the ones most relevant to an audit.
+The [result index](PAPER.md) follows the revised 507-page manuscript in
+reading order. Each row gives the exact Lean proposition checked against
+its proof. The coverage column describes its hypotheses, encodings and
+any strengthening. The links on the status column lead to independent
+reviews of the statement. This note collects the main differences in
+proof strategy and dependency order.
 
-## Qualifications to the printed statements
+## Main results and their dependencies
 
-* **Theorem 5.8, pp. 66–67.** The proof needs a free label at **each**
-  pattern realized by a term. At the empty pattern that label must be zero.
-  This is the convention in Paper I. The sum of free labels then gives the
-  polynomial used in the [transversal proof](PAPER.md#section-5).
-  Under the reading that requires only a free zero label at the empty
-  pattern, use the trivial group, the full power set, reward `F(S) = |S|`
-  and one singleton term charging one per selected element. Uncrossing
-  holds with equality, and net reward is zero. The positive singletons
-  require an arbitrarily large transversal. Lean proves both claims
-  [separately](PAPER.md#the-default-condition-in-theorem-58).
-* **Lemma 6.8(3), pp. 75–77.** The diagram and crossing bounds hold.
-  The implication from radius to potential consistency needs a length
-  restriction. Routes through the centre together with an internal arc
-  of length below ½ form a closed walk of length below one. Such walks
-  have gain zero. [One potential](PAPER.md#potentials-inside-a-piece-in-lemma-683)
-  works simultaneously on these arcs. On a zero-length, zero-gain digon,
-  a parallel arc of length one and gain one modulo two meets the cycle
-  lower bound but makes global consistency impossible. Lean checks this
-  example as well. The [proof of Theorem 6.9](PAPER.md#section-6) uses
-  small-input pricing and does not need the unrestricted claim on p. 77.
+* **[Theorem 1.1](PAPER.md#result-1.1)** uses the [labelled box solver](GeneralDeltaIP/AstraMain/Theorem.lean)
+  already proved in this library. The proof applies Paper II, Lemma H.1,
+  to the negated rational objective to handle improving kernel directions.
+  It clears the reduced cost after this step. The pivot argument includes
+  the empty pivot. The challenge covers arbitrary rank and a prescribed
+  group label.
+* **[Theorems 1.2 and C](PAPER.md#result-C)** share that box solver.
+  The proof of 1.2 converts either form of input to the solver's format.
+  The proof of C specializes the solver to the supplied basis of the
+  subspace. The bound on its maximal-minor ratio already suffices.
+  The manuscript uses C to prove 1.2. In Lean the underlying solver has
+  an independent proof, so this reversal creates no circular dependency.
+* **[Theorem 1.3](PAPER.md#result-1.3)** uses a table of incidence slots
+  determined by the tree and the assignment of coordinates to leaves.
+  For finite endpoints the [counter test](GeneralDeltaIP/AstraTree/Counter.lean)
+  computes the width. With infinite endpoints the input provides the
+  circuit bound. The [scheduler](GeneralDeltaIP/AstraTree/Progress.lean)
+  chooses a ready join with the fewest input rows in total. A root that
+  minimizes the budget witnesses progress in the proof. The algorithm
+  needs neither a root nor a budget estimate and avoids doubling.
+  The infeasibility guarantee includes inverted intervals. In the
+  unbounded case the solver can optimize the original objective in the
+  clipped box before returning a feasible point and the saved direction.
+* **[Corollary 1.4](PAPER.md#result-1.4)** uses a box optimum as the
+  center for clipping. The solver shortens the objective and constructs
+  the slice transcripts with the original labels. It enumerates a
+  containing range of readings and [computes the radix](GeneralDeltaIP/AstraBoxes/Radix.lean)
+  as two plus the sum of the clipped widths. The bound on calls is for
+  the pricing search on each slice.
+* **[Theorems A and B](PAPER.md#result-A)** use the existing distance
+  and regular recovery results. The binary program for B follows each
+  coordinate from the root and recomputes its minor from the original
+  matrices. Each edge column has a singleton TU block from the start.
+  The star packing estimate uses the fixed parameter six. For bounded
+  maximal-minor ratio, input shortening precedes this program.
 
-The proof of Theorem 1.3 imports neither of these statements. Its
-[challenge](challenge-general-delta.lean) remains unchanged.
+## Structural arguments
 
-## Proofs that need a different step
+* **[Section 2](PAPER.md#section-2)** obtains the two small bases in
+  Lemma 2.4 by shortening flags. In Lemma 2.7 the program enumerates
+  bounded lists of coordinate additions and minimizes triangular pivots,
+  using finite-group shortening from Paper II for completeness.
+  Lemma 2.9 applies the verified LP routine to a basis presentation.
+* **[Sections 5–7](PAPER.md#section-5)** use finite uniform bounds in
+  several sequence arguments. In Theorem 5.6 the kernel evaluates all
+  3,432 minors by sparse Laplace expansion. The proof of 7.12 extends
+  the binary argument to arbitrary finite fields using projective
+  counts, weighted circuits and normalized paths. In 7.15 a large dual
+  clique yields a cone over a grid directly.
+* **[Sections 8–9](PAPER.md#section-8)** give both structural results
+  and the timed searches of Theorems 8.9 and 8.10. The latter use the
+  multigraph word-RAM programs of [Graph Minors XIII](vendor/README.md#graph-minors-xiii).
+  The data retain subdivisions, loops and parallel edges. The
+  [Jordan–Schönflies library](vendor/README.md#jordanschönflies-in-lean)
+  supplies the plane theorem used in 8.11. The argument moves the pole
+  by inversion and uses local connectedness at the rim. In 8.12 the
+  proof joins two rectangular parametrizations along common sides.
+  In 9.8 the finite incidence equations and cuts are derived from
+  the drawing.
+* **[Appendix D](PAPER.md#appendix-d)** uses explicit finite grids in
+  D.9 and all equalities within a connected block in D.36. The uniform
+  finite-path bound in D.38 depends on the border bound alone. It rules
+  out an induced two-way infinite path by restriction to finite segments.
+  The proof of D.41 therefore only needs to classify the empty family.
+  [Claim D.40](PAPER.md#result-D.40) has a separate proof using a finite
+  window around the interval.
+* **[Sections 10–11](PAPER.md#section-10)** use rank and circuit tests.
+  In 10.8 and E.C the argument separates the circuit pieces, then
+  applies the two-shore rigidity result to each level set of a rational
+  diagonal. The signing in E.B follows binary elimination with padding.
+  In 11.1 the proof uses a common circuit for two functionals and extends
+  the functional. In 11.3 the program takes a greedy basis, prioritizing
+  private rows, before applying the existing block replacement.
+* **[Section 12](PAPER.md#section-12)** draws on the table results of
+  Paper II. For 12.4, two active coordinates encode a native variable as
+  `(x, −x, 0)`. The proof clears the rational charges and restricts
+  each sublist to one table at a time to prove its cost bound. For
+  12.5 the algorithm uses mixed-difference prices. G.8 shows that they
+  differ from the horizontal prices by a potential vanishing at the slots.
 
-* **Theorem 2.12.** The [signed tree construction](PAPER.md#section-2)
-  from Paper I gives at most `2n` bags and `13n` occurrences. Counting
-  directly on proper trees avoids the final accounting step in the
-  manuscript and implies the advertised bounds of `10n` and `61n`.
-* **Lemma 3.11.** The two candidate row interpolants need not agree.
-  [The formal proof](PAPER.md#section-3) chooses the applicable
-  interpolant for each row, then corrects the two basis column sets.
-  Subtracting both interpolants in succession could change a row
-  that the first one already corrected.
-* **Theorem 3.14.** The proof counts one base price when bounding the
-  number of hubs. It allows `2^(2b+2)` marks in the intermediate
-  estimate. The resulting bound still gives the required uniform
-  exclusion. Greedy switches and disjoint tests give the covering
-  argument without sampling.
-* **Lemma 7.8, p. 88.** In the unmarked triangle with edge vectors
-  `e₁+e₂`, `e₂+e₃`, `e₃+e₁`, the binary word `(1,0,0)` is
-  indecomposable. Its heights are `(1/2,1/2,−1/2)`. The claim that
-  these heights must be integral can therefore fail. The
-  [formal proof](PAPER.md#section-7) uses symmetric truncations of
-  `(1+x)/2` and `(1−x)/2` to obtain the intermediate bound `2c+2`, which suffices for
-  the printed `H₀ = 3c+2`.
+## Optimization and pricing
 
-## Algorithm and representation choices
-
-* **Theorems 1.5 and 6.1.** The independently proved box solver
-  supplies the centre of the clipped box in Section 1 and a singleton
-  optimum box in Section 6. Section 1 also constructs the pricing
-  transcript, with the original labels, target shift and strict
-  comparisons on the clipped box. The query count refers to the
-  transcript. Theorem 1.3 has its own proof and therefore does not
-  depend on this use of the solver.
-* **Theorem 3.16(3).** The [machine](GeneralDeltaChallenges/Paper3WallProgramResult.lean)
-  takes an explicit path list for the wall or grid. It derives the
-  initial grid model, uses binary elimination inside each branch set,
-  computes directed linkages and recovers physical labels and signs.
-  Its output mask also keeps all coordinates outside the given wall.
-  A separate proof bounds the number of abstract search calls for
-  every tie policy.
-* **Lemma 3.18.** The field algorithm uses a finite table with explicit
-  charges for scans, field arithmetic and tests. A scalar step over
-  the binary field costs a constant number of bit operations. The
-  proof counts visits without compiling this table to machine code.
-* **Planarity in 3.20–3.25 and 6.5.** The planarity arguments use finite
-  incidence data, including primal and dual edges, ordered boundary
-  contacts and path witnesses where required. For the planar networks
-  in Section 6 the certificate gives connected duals, the Euler counts
-  and equality of circulations and dual tensions in both directions.
-  The proofs do not construct coordinates for a planar drawing.
-* **Theorem 6.3.** The signed presentation treats ground as a terminal.
-  It clears unused site rows modulo private rows and removes padding
-  sites after reducing the arity. The same physical replacements work
-  on each closed input portion. The packing numbers in the minor formula
-  belong to the resulting graph on that portion. They can differ from
-  those in the original graph.
-* **Theorem 6.9.** Recentring, clipping, price compression and a
-  common integral dilation preserve the table exchange witnesses.
-  Lean applies the binary table algorithm to the resulting short
-  inputs. This avoids relying on the unrestricted potential inference
-  discussed above.
+* **[Section 13](PAPER.md#section-13)** uses a lifted LP and
+  multiplicative weights in the strongly polynomial program for 13.9.
+  The separate proof of [M.5](PAPER.md#result-M.5) checks the round
+  count and the settled-set Dijkstra traces. M.3 uses a single perturbed
+  ternary LP. M.4 counts distinct sums of comparator changes. K.7
+  derives the stronger impossibility of the specified fence by
+  extracting disjoint negative returns.
+* **[Sections 14–15](PAPER.md#section-14)** use the transversal and
+  augmentation filtration results of Paper I. In 15.1 a rational
+  Farkas alternative preserves the required comparisons of real rewards.
+  The proof of 15.A uses the sparse certificate program. In 15.3 the
+  first program constructs the list independently of the label data.
+  A second program reads flattened function tables and the group data.
+* **[15.4](PAPER.md#result-15.4) and [16.1](PAPER.md#result-16.1)** use
+  component blocks with optional bounds on signed readings. The program
+  [computes a redundant coordinate bound](GeneralDeltaIP/AstraPotentials/LimitCode.lean)
+  from the input values. If a coordinate exceeded it, a
+  [gap between absolute values](GeneralDeltaIP/AstraPotentials/Gap.lean)
+  would allow an unbounded motion preserving feasibility. Lean checks
+  that inserting the bounds preserves both the signed graph and all
+  feasible points. Two-sided readings are lower endpoints and lengths.
+  The table solver
+  stores the terminals as `(−y₃, −y₁, −y₂)` and maximizes negated cost.
+  The proof derives intermediate feasibility from the trace box and
+  the inequalities on four finite values.
+* **[16.2](PAPER.md#result-16.2)** handles rational exchange charges
+  without requiring their denominators as input. Fixed-depth elimination
+  gives a computable common scale from the size and order bounds.
+  Clipping and compression then reduce the problem to the binary routine.
+* **[Section 17](PAPER.md#section-17)** proves the three properties in
+  17.10 and the higher-rank splitting conclusion using earlier lift and
+  splitting results. An integral grid and the combinatorial
+  Nullstellensatz give the width bounds without the margin condition.
+  The proof of 17.11 expresses divergence by uniform thresholds.
+* **[Theorem 17.3](PAPER.md#result-17.3)** uses induction on the sum
+  of the group order and the number of attainable labels. The
+  [cographic argument](GeneralDeltaIP/AstraPacking/CornerEstimate.lean)
+  orders the membership patterns of the packed cuts by inclusion.
+  This represents each terminal and private majority bit in one
+  finite poset. A [sweep of separated strips](GeneralDeltaIP/AstraPacking/Sweep.lean)
+  gives a uniform bound in place of the subsequence argument. The
+  [prime case](GeneralDeltaIP/AstraPacking/Prime.lean) follows from
+  the bound on words.
+* **[Section 18](PAPER.md#section-18)** removes dependent rows in 18.1
+  and recovers the component decomposition from the space in 18.2.
+  The proof of 18.A uses signed copies and the earlier rounding result.
+  The programs for 18.5 and 18.6 use fixed-depth Fourier–Motzkin
+  elimination in the restricted LPs. They track the calls, including
+  arbitrary choices among tied maximizers, as well as work between calls.
 
 ## Research records
 
@@ -103,13 +150,13 @@ Use [PAPER.md](PAPER.md) for the corresponding manuscript numbers.
 
 ## Input, output and computation
 
-* **Main statement.** The [independent expansion](challenge-general-delta.lean)
+* **Unlabelled special case.** [GeneralDelta](GeneralDeltaChallenges/Main.lean)
   is the integral maximization, full-column-rank version. The quantified
   tuple of row indices need not be injective. A repeated row contributes
   zero. An empty selection at rank zero has determinant one. The
   [rational equivalence](GeneralDeltaIP/Rational/Basic.lean) separately uses
   the trimodular rank-order convention, arbitrary rank and rational costs.
-* **Uniformity.** [The public contract](GeneralDeltaChallenges/Main.lean)
+* **Uniformity.** [The unlabelled contract](GeneralDeltaChallenges/Main.lean)
   uses Paper II's deterministic, literal-free integer machine. The operation
   bound has base `m+n+2` and the bit bound also includes the encoded input
   width. Fixed constants can be absorbed in the degrees. The program and

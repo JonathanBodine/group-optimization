@@ -21,7 +21,8 @@ def inputs():
     paths = {ALL, STANDALONE, "challenge-results.lean", "lakefile.toml", "lake-manifest.json",
              "lean-toolchain", "audit.py", "evidence.py", "bootstrap.py", "tools/Inspect.lean",
              "tools/Replay.lean", "sources.json", "results.tsv", "STATEMENTS.md",
-             "PAPER.md", "paper.py"}
+             "PAPER.md", "paper.py", "vendor/README.md", "vendor/LICENSE",
+             "vendor/GraphMinor-LICENSE"}
     paths.update(p.relative_to(HERE).as_posix() for p in (HERE / "paper").glob("*.tsv"))
     paths.update(p.relative_to(HERE).as_posix() for p in (HERE / "reviews").glob("*.tsv"))
     return {**modules(), **{p: digest(HERE / p) for p in paths}}
@@ -123,7 +124,8 @@ def archive(snapshot, files, rows, checks, names):
 
 
 def check(files, rows, checks, names):
-    from bootstrap import TRIM_REV, TRIM_TREES, RELEASE, ORIGINAL, PARTITION
+    from bootstrap import (check_topology, check_graph_minor, TRIM_REV, TRIM_TREES, RELEASE,
+                           ORIGINAL, PARTITION)
     require((DEST / "Replay.json").is_file(), "No recorded kernel replay in verification/")
     report = json.loads(read(DEST / "Replay.json"))
     require(report["inputs"] == inputs(), "Sources or checks differ from the recorded replay")
@@ -131,6 +133,8 @@ def check(files, rows, checks, names):
     require(all(report[k] == v for k, v in summary(files, rows, checks, names).items()),
             "Recorded totals do not agree with the current statement inventory")
     dep = report["dependencies"]
+    require(dep["graph_minor"] == check_graph_minor(), "Mismatch in Graph Minors sources")
+    require(dep["schoenflies"] == check_topology(), "Mismatch in Jordan–Schönflies sources")
     require((dep["trimodular"], dep["source_trees"], dep["papers"]) ==
             (TRIM_REV, TRIM_TREES, RELEASE) and dep["tree"] in {ORIGINAL, PARTITION},
             "Unknown dependency snapshot in replay record")

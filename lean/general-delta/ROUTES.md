@@ -1,10 +1,39 @@
-# Which arguments can change independently?
+# Proof dependencies
 
-The main theorem is [`generalDelta`](GeneralDeltaIP/Solution/Results.lean#L22).
+The [standalone challenge](challenge-general-delta.lean) states Theorem 1.1.
+The [named statement](GeneralDeltaChallenges/AstraMain.lean) imports
+only Paper II's definitions and the [proof](GeneralDeltaIP/AstraMain/Theorem.lean)
+is `Astra.labelledIP`. It uses the previously verified
+`Paper.S1.boxSolver` for labelled boxes.
+
+```mermaid
+flowchart TD
+  boxes["Paper.S1.boxSolver"] --> rank["Labelled.algorithm"]
+  rank --> challenge["Theorem 1.1 · Astra.labelledIP"]
+  boxes --> prep["Basis or equation input"]
+  prep --> box["Theorem 1.2 · Astra.boxOptimization"]
+  box --> signed["Theorem C · Astra.signedBox"]
+  boxes --> pricing["Corollary 1.4 · Astra.boxPricing"]
+  width["Finite endpoint test"] --> tree["Theorem 1.3 · Astra.Shore.spacesAlongTree"]
+  join["Unrooted tree solver and light-shore bound"] --> tree
+  recover["Bounded distance and regular recovery"] --> regular["Theorem A · Astra.nearRegular"]
+  approx["Theorem B · Astra.Approx.approximation"] --> conclusion["Corollary 3.2"]
+  regular --> conclusion
+```
+
+Follow the [paper index](PAPER.md) for the numbered results and the
+[proof notes](DIFFERENCES.md) for changes of argument. The
+[verification records](verification/README.md) give the exact dependencies
+of each declaration, including proofs outside the closure of Theorem 1.1.
+
+## Underlying solver and other routes
+
+The unlabelled, full-column-rank theorem is
+[`generalDelta`](GeneralDeltaIP/Solution/Results.lean#L22).
 Its [statement](GeneralDeltaChallenges/Main.lean) depends only on Paper II.
-The following diagram shows mathematical dependencies. See the
-[paper index](PAPER.md) for numbered results and [the full registry](STATEMENTS.md)
-for individual proof steps.
+The rest of these notes describes this route through the supporting
+library. The diagram shows mathematical dependencies. The
+[full registry](STATEMENTS.md) lists individual proof steps.
 
 ```mermaid
 flowchart TD
@@ -50,7 +79,7 @@ flowchart TD
   assembly --> rational["FractionalAt"]
 ```
 
-## Starting at the public claim
+## Starting at the unlabelled theorem
 
 [The final assembly](GeneralDeltaIP/Solution/Results.lean) discharges all
 hypotheses for the main route. [Main](GeneralDeltaIP/Main.lean) and
@@ -170,7 +199,7 @@ the program can still read those data and can map each new coordinate
 back to its original row. [Path subdivision](GeneralDeltaChallenges/Subdivision.lean)
 implements this for signed potential comparisons. [The pricing call](GeneralDeltaIP/ExtraCall/Results.lean)
 charges for the extra data, including register widths. [The assembly](GeneralDeltaIP/DisplayIP/Results.lean)
-returns to the dimension-only time bound of the IP challenge.
+returns to the dimension-only time bound for unlabelled IP.
 
 When at most k rows are exceptional, [the comparison finder](GeneralDeltaIP/CoreFind/Results.lean)
 tests the rows, selects independent columns of an orientation, and keeps
@@ -985,7 +1014,7 @@ with the edit bound.
    of a projection as a projection of the dual.
 7. [Combine with localization](GeneralDeltaIP/RationalWallStart/Results.lean).
    For either orientation of the entire problem and arbitrary signs
-   on its steps, all the original labels are retained. The challenge
+   on its steps, all the original labels are retained. The unlabelled theorem
    now follows from [the two compression arguments and pricing](GeneralDeltaIP/RationalWallRoute/Results.lean).
 
 ## From exact wall potentials to local summands
@@ -2432,7 +2461,7 @@ replaceable parts.
 With these proofs in place, `Terminals.afterPotential` takes only
 `FlowPricing` as input. Its first three conclusions give binary pricing,
 short-input pricing and the promised solver. The remaining conclusions
-give the challenge, replayable programs and the fractional extension.
+give the unlabelled theorem, replayable programs and the fractional extension.
 
 ## Pricing in the flow orientation
 

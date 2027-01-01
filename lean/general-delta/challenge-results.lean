@@ -2,7 +2,1547 @@ import GeneralDeltaIP.All
 
 /-! Public contracts. OPEN goals have no theorem counterpart. -/
 
--- Challenge (PROVED)
+-- Theorem 1.1 (PROVED)
+#print GroupOptimization.GeneralDeltaIP.Astra.LabelledIP
+#check GroupOptimization.GeneralDeltaIP.Astra.labelledIP
+#print axioms GroupOptimization.GeneralDeltaIP.Astra.labelledIP
+
+-- Theorem 1.2 (PROVED)
+#print GroupOptimization.GeneralDeltaIP.Astra.BoxOptimization
+#check GroupOptimization.GeneralDeltaIP.Astra.boxOptimization
+#print axioms GroupOptimization.GeneralDeltaIP.Astra.boxOptimization
+
+-- Theorem 1.3 (PROVED)
+#print GroupOptimization.GeneralDeltaIP.Astra.Shore.SpacesAlongTree
+#check GroupOptimization.GeneralDeltaIP.Astra.Shore.spacesAlongTree
+#print axioms GroupOptimization.GeneralDeltaIP.Astra.Shore.spacesAlongTree
+
+-- Corollary 1.4 (PROVED)
+#print GroupOptimization.GeneralDeltaIP.Astra.BoxPricing
+#check GroupOptimization.GeneralDeltaIP.Astra.boxPricing
+#print axioms GroupOptimization.GeneralDeltaIP.Astra.boxPricing
+
+-- Lemma 2.1 (PROVED)
+#print GroupOptimization.GeneralDeltaIP.Astra.Distances
+#check GroupOptimization.GeneralDeltaIP.Astra.distances
+#print axioms GroupOptimization.GeneralDeltaIP.Astra.distances
+
+-- Lemma 2.2 (PROVED)
+#print GroupOptimization.GeneralDeltaIP.Astra.RegularSpaces
+#check GroupOptimization.GeneralDeltaIP.Astra.regularSpaces
+#print axioms GroupOptimization.GeneralDeltaIP.Astra.regularSpaces
+
+-- Lemma 2.3 (PROVED)
+#print GroupOptimization.GeneralDeltaIP.Astra.LatticeDuality
+#check GroupOptimization.GeneralDeltaIP.Astra.latticeDuality
+#print axioms GroupOptimization.GeneralDeltaIP.Astra.latticeDuality
+
+-- Lemma 2.4 (PROVED)
+#print GroupOptimization.GeneralDeltaIP.Astra.Chart.Charts
+#check GroupOptimization.GeneralDeltaIP.Astra.Chart.charts
+#print axioms GroupOptimization.GeneralDeltaIP.Astra.Chart.charts
+
+-- Lemma 2.5 (PROVED)
+#print GroupOptimization.GeneralDeltaIP.Astra.ProjectionAndReduction
+#check GroupOptimization.GeneralDeltaIP.Astra.projectionAndReduction
+#print axioms GroupOptimization.GeneralDeltaIP.Astra.projectionAndReduction
+
+-- Lemma 2.6 (PROVED)
+#print GroupOptimization.GeneralDeltaIP.Paper.S2.Common.Magnitudes
+#check GroupOptimization.GeneralDeltaIP.Paper.S2.Common.magnitudes
+#print axioms GroupOptimization.GeneralDeltaIP.Paper.S2.Common.magnitudes
+
+-- Lemma 2.8 (PROVED)
+#print GroupOptimization.GeneralDeltaIP.Astra.NarrowBoxes
+#check GroupOptimization.GeneralDeltaIP.Astra.narrowBoxes
+#print axioms GroupOptimization.GeneralDeltaIP.Astra.narrowBoxes
+
+-- Lemma 2.9 (PROVED)
+#print GroupOptimization.GeneralDeltaIP.Astra.CircuitClipping
+#check GroupOptimization.GeneralDeltaIP.Astra.circuitClipping
+#print axioms GroupOptimization.GeneralDeltaIP.Astra.circuitClipping
+
+-- Theorem A (PROVED)
+#print GroupOptimization.GeneralDeltaIP.Astra.NearRegular
+#check GroupOptimization.GeneralDeltaIP.Astra.nearRegular
+#print axioms GroupOptimization.GeneralDeltaIP.Astra.nearRegular
+
+-- Theorem B (PROVED)
+#print GroupOptimization.GeneralDeltaIP.Astra.Approx.Approximation
+#check GroupOptimization.GeneralDeltaIP.Astra.Approx.approximation
+#print axioms GroupOptimization.GeneralDeltaIP.Astra.Approx.approximation
+
+-- Corollary 3.2 (PROVED)
+#print GroupOptimization.GeneralDeltaIP.Astra.Approx.Consequence
+#check GroupOptimization.GeneralDeltaIP.Astra.Approx.consequence
+#print axioms GroupOptimization.GeneralDeltaIP.Astra.Approx.consequence
+
+-- Theorem C (PROVED)
+#print GroupOptimization.GeneralDeltaIP.Astra.Systems.SignedBox
+#check GroupOptimization.GeneralDeltaIP.Astra.Systems.signedBox
+#print axioms GroupOptimization.GeneralDeltaIP.Astra.Systems.signedBox
+
+-- Lemma 3.3 (PROVED)
+#print GroupOptimization.GeneralDeltaIP.Astra.Systems.Interface
+#check GroupOptimization.GeneralDeltaIP.Astra.Systems.interface
+#print axioms GroupOptimization.GeneralDeltaIP.Astra.Systems.interface
+
+-- Lemma 4.1 (PROVED)
+#print GroupOptimization.GeneralDeltaIP.Astra.Shore.TableRule
+#check GroupOptimization.GeneralDeltaIP.Astra.Shore.tableRule
+#print axioms GroupOptimization.GeneralDeltaIP.Astra.Shore.tableRule
+
+-- Lemma 4.2 (PROVED)
+#print GroupOptimization.GeneralDeltaIP.Astra.Shore.Counting
+#check GroupOptimization.GeneralDeltaIP.Astra.Shore.counting
+#print axioms GroupOptimization.GeneralDeltaIP.Astra.Shore.counting
+
+-- Lemma 5.2 (PROVED)
+#print GroupOptimization.GeneralDeltaIP.Astra.Regular.Basic
+#check GroupOptimization.GeneralDeltaIP.Astra.Regular.basic
+#print axioms GroupOptimization.GeneralDeltaIP.Astra.Regular.basic
+
+-- Theorem 5.3 (PROVED)
+#print GroupOptimization.GeneralDeltaIP.Astra.Regular.Reduction
+#check GroupOptimization.GeneralDeltaIP.Astra.Regular.reduction
+#print axioms GroupOptimization.GeneralDeltaIP.Astra.Regular.reduction
+
+-- Lemma 5.4 (PROVED)
+#print GroupOptimization.GeneralDeltaIP.Astra.Regular.Drop
+#check GroupOptimization.GeneralDeltaIP.Astra.Regular.drop
+#print axioms GroupOptimization.GeneralDeltaIP.Astra.Regular.drop
+
+-- Lemma 5.5 (PROVED)
+#print GroupOptimization.GeneralDeltaIP.Astra.Regular.Lipschitz
+#check GroupOptimization.GeneralDeltaIP.Astra.Regular.lipschitz
+#print axioms GroupOptimization.GeneralDeltaIP.Astra.Regular.lipschitz
+
+-- Theorem 5.6 (PROVED)
+#print GroupOptimization.GeneralDeltaIP.Astra.Regular.SharpLayers
+#check GroupOptimization.GeneralDeltaIP.Astra.Regular.sharpLayers
+#print axioms GroupOptimization.GeneralDeltaIP.Astra.Regular.sharpLayers
+
+-- Corollary 5.8 (PROVED)
+#print GroupOptimization.GeneralDeltaIP.Astra.Regular.SharpDistance
+#check GroupOptimization.GeneralDeltaIP.Astra.Regular.sharpDistance
+#print axioms GroupOptimization.GeneralDeltaIP.Astra.Regular.sharpDistance
+
+-- Theorem 5.9 (PROVED)
+#print GroupOptimization.GeneralDeltaIP.Astra.Regular.Link.Linking
+#check GroupOptimization.GeneralDeltaIP.Astra.Regular.Link.linking
+#print axioms GroupOptimization.GeneralDeltaIP.Astra.Regular.Link.linking
+
+-- Corollary 5.10 (PROVED)
+#print GroupOptimization.GeneralDeltaIP.Astra.Regular.Exclusion
+#check GroupOptimization.GeneralDeltaIP.Astra.Regular.exclusion
+#print axioms GroupOptimization.GeneralDeltaIP.Astra.Regular.exclusion
+
+-- Theorem 5.11 (PROVED)
+#print GroupOptimization.GeneralDeltaIP.Astra.Regular.LayerPacking
+#check GroupOptimization.GeneralDeltaIP.Astra.Regular.layerPacking
+#print axioms GroupOptimization.GeneralDeltaIP.Astra.Regular.layerPacking
+
+-- Proposition 6.1 (PROVED)
+#print GroupOptimization.GeneralDeltaIP.Astra.Regular.Sums
+#check GroupOptimization.GeneralDeltaIP.Astra.Regular.sums
+#print axioms GroupOptimization.GeneralDeltaIP.Astra.Regular.sums
+
+-- Lemma 6.2 (PROVED)
+#print GroupOptimization.GeneralDeltaIP.Paper.S3.Attachment
+#check GroupOptimization.GeneralDeltaIP.Paper.S3.attachment
+#print axioms GroupOptimization.GeneralDeltaIP.Paper.S3.attachment
+
+-- Theorem 6.4 (PROVED)
+#print GroupOptimization.GeneralDeltaIP.Astra.Regular.SignedTrees
+#check GroupOptimization.GeneralDeltaIP.Astra.Regular.signedTrees
+#print axioms GroupOptimization.GeneralDeltaIP.Astra.Regular.signedTrees
+
+-- Corollary 6.5 (PROVED)
+#print GroupOptimization.GeneralDeltaIP.Astra.Regular.Tree.Sides
+#check GroupOptimization.GeneralDeltaIP.Astra.Regular.Tree.sides
+#print axioms GroupOptimization.GeneralDeltaIP.Astra.Regular.Tree.sides
+
+-- Lemma 6.7 (PROVED)
+#print GroupOptimization.GeneralDeltaIP.Astra.Regular.Readout.Calculus
+#check GroupOptimization.GeneralDeltaIP.Astra.Regular.Readout.calculus
+#print axioms GroupOptimization.GeneralDeltaIP.Astra.Regular.Readout.calculus
+
+-- Theorem 6.8 (PROVED)
+#print GroupOptimization.GeneralDeltaIP.Astra.Regular.Readout.GraphicReadout
+#check GroupOptimization.GeneralDeltaIP.Astra.Regular.Readout.graphicReadout
+#print axioms GroupOptimization.GeneralDeltaIP.Astra.Regular.Readout.graphicReadout
+
+-- Theorem 6.10 (PROVED)
+#print GroupOptimization.GeneralDeltaIP.Astra.Regular.DistanceReductions
+#check GroupOptimization.GeneralDeltaIP.Astra.Regular.distanceReductions
+#print axioms GroupOptimization.GeneralDeltaIP.Astra.Regular.distanceReductions
+
+-- Theorem 6.11 (PROVED)
+#print GroupOptimization.GeneralDeltaIP.Astra.Regular.Stability
+#check GroupOptimization.GeneralDeltaIP.Astra.Regular.stability
+#print axioms GroupOptimization.GeneralDeltaIP.Astra.Regular.stability
+
+-- Lemma 7.1 (PROVED)
+#print GroupOptimization.GeneralDeltaIP.Paper.S3.LocalComparison
+#check GroupOptimization.GeneralDeltaIP.Paper.S3.localComparison
+#print axioms GroupOptimization.GeneralDeltaIP.Paper.S3.localComparison
+
+-- Proposition 7.2 (PROVED)
+#print GroupOptimization.GeneralDeltaIP.Paper.S3.FiniteReplacement
+#check GroupOptimization.GeneralDeltaIP.Paper.S3.finiteReplacement
+#print axioms GroupOptimization.GeneralDeltaIP.Paper.S3.finiteReplacement
+
+-- Proposition 7.3 (PROVED)
+#print GroupOptimization.GeneralDeltaIP.Astra.Regular.MinimalSequence
+#check GroupOptimization.GeneralDeltaIP.Astra.Regular.minimalSequence
+#print axioms GroupOptimization.GeneralDeltaIP.Astra.Regular.minimalSequence
+
+-- Lemma 7.5 (PROVED)
+#print GroupOptimization.GeneralDeltaIP.Paper.S3.GraphicClique
+#check GroupOptimization.GeneralDeltaIP.Paper.S3.graphicClique
+#print axioms GroupOptimization.GeneralDeltaIP.Paper.S3.graphicClique
+
+-- Theorem 7.6 (PROVED)
+#print GroupOptimization.GeneralDeltaIP.Astra.Regular.Geelen.GainClique
+#check GroupOptimization.GeneralDeltaIP.Astra.Regular.Geelen.gainClique
+#print axioms GroupOptimization.GeneralDeltaIP.Astra.Regular.Geelen.gainClique
+
+-- Proposition 7.8 (PROVED)
+#print GroupOptimization.GeneralDeltaIP.Astra.Regular.GainBalance
+#check GroupOptimization.GeneralDeltaIP.Astra.Regular.gainBalance
+#print axioms GroupOptimization.GeneralDeltaIP.Astra.Regular.gainBalance
+
+-- Proposition 7.9 (PROVED)
+#print GroupOptimization.GeneralDeltaIP.Astra.Regular.HubLocalization
+#check GroupOptimization.GeneralDeltaIP.Astra.Regular.hubLocalization
+#print axioms GroupOptimization.GeneralDeltaIP.Astra.Regular.hubLocalization
+
+-- Theorem 7.10 (PROVED)
+#print GroupOptimization.GeneralDeltaIP.Astra.Regular.LargeCliques
+#check GroupOptimization.GeneralDeltaIP.Astra.Regular.largeCliques
+#print axioms GroupOptimization.GeneralDeltaIP.Astra.Regular.largeCliques
+
+-- Theorem 7.11 (PROVED)
+#print GroupOptimization.GeneralDeltaIP.Astra.Regular.NoClique
+#check GroupOptimization.GeneralDeltaIP.Astra.Regular.noClique
+#print axioms GroupOptimization.GeneralDeltaIP.Astra.Regular.noClique
+
+-- Theorem 7.12 (PROVED)
+#print GroupOptimization.GeneralDeltaIP.Astra.Regular.FiniteGrid.GridMinor
+#check GroupOptimization.GeneralDeltaIP.Astra.Regular.FiniteGrid.gridMinor
+#print axioms GroupOptimization.GeneralDeltaIP.Astra.Regular.FiniteGrid.gridMinor
+
+-- Lemma 7.13 (PROVED)
+#print GroupOptimization.GeneralDeltaIP.Astra.Regular.SmallSides
+#check GroupOptimization.GeneralDeltaIP.Astra.Regular.smallSides
+#print axioms GroupOptimization.GeneralDeltaIP.Astra.Regular.smallSides
+
+-- Corollary 7.14 (PROVED)
+#print GroupOptimization.GeneralDeltaIP.Astra.Regular.GridGrowth
+#check GroupOptimization.GeneralDeltaIP.Astra.Regular.gridGrowth
+#print axioms GroupOptimization.GeneralDeltaIP.Astra.Regular.gridGrowth
+
+-- Theorem 7.15 (PROVED)
+#print GroupOptimization.GeneralDeltaIP.Astra.Regular.Walls
+#check GroupOptimization.GeneralDeltaIP.Astra.Regular.walls
+#print axioms GroupOptimization.GeneralDeltaIP.Astra.Regular.walls
+
+-- Theorem 7.16 (PROVED)
+#print GroupOptimization.GeneralDeltaIP.Paper.S3.Subwall.LinearOrder
+#check GroupOptimization.GeneralDeltaIP.Paper.S3.Subwall.linearOrder
+#print axioms GroupOptimization.GeneralDeltaIP.Paper.S3.Subwall.linearOrder
+
+-- Proposition 7.17 (PROVED)
+#print GroupOptimization.GeneralDeltaIP.Astra.Regular.WallSequence
+#check GroupOptimization.GeneralDeltaIP.Astra.Regular.wallSequence
+#print axioms GroupOptimization.GeneralDeltaIP.Astra.Regular.wallSequence
+
+-- Lemma 8.2 (PROVED)
+#print GroupOptimization.GeneralDeltaIP.Astra.Disk.DisjointBlocks
+#check GroupOptimization.GeneralDeltaIP.Astra.Disk.disjointBlocks
+#print axioms GroupOptimization.GeneralDeltaIP.Astra.Disk.disjointBlocks
+
+-- Lemma 8.3 (PROVED)
+#print GroupOptimization.GeneralDeltaIP.Astra.Disk.TwoPointClusters
+#check GroupOptimization.GeneralDeltaIP.Astra.Disk.twoPointClusters
+#print axioms GroupOptimization.GeneralDeltaIP.Astra.Disk.twoPointClusters
+
+-- Lemma 8.4 (PROVED)
+#print GroupOptimization.GeneralDeltaIP.Astra.Disk.SparseReadings
+#check GroupOptimization.GeneralDeltaIP.Astra.Disk.sparseReadings
+#print axioms GroupOptimization.GeneralDeltaIP.Astra.Disk.sparseReadings
+
+-- Lemma 8.5 (PROVED)
+#print GroupOptimization.GeneralDeltaIP.Paper.S3.SimultaneousBlocks
+#check GroupOptimization.GeneralDeltaIP.Paper.S3.simultaneousBlocks
+#print axioms GroupOptimization.GeneralDeltaIP.Paper.S3.simultaneousBlocks
+
+-- Lemma 8.6 (PROVED)
+#print GroupOptimization.GeneralDeltaIP.Astra.Disk.BoundedPatch
+#check GroupOptimization.GeneralDeltaIP.Astra.Disk.boundedPatch
+#print axioms GroupOptimization.GeneralDeltaIP.Astra.Disk.boundedPatch
+
+-- Theorem 8.8 (PROVED)
+#print GroupOptimization.GeneralDeltaIP.Astra.Disk.WallsOrBounded
+#check GroupOptimization.GeneralDeltaIP.Astra.Disk.wallsOrBounded
+#print axioms GroupOptimization.GeneralDeltaIP.Astra.Disk.wallsOrBounded
+
+-- Theorem 8.9 (PROVED)
+#print GroupOptimization.GeneralDeltaIP.Astra.Disk.WallSearch
+#check GroupOptimization.GeneralDeltaIP.Astra.Disk.wallSearch
+#print axioms GroupOptimization.GeneralDeltaIP.Astra.Disk.wallSearch
+
+-- Theorem 8.10 (PROVED)
+#print GroupOptimization.GeneralDeltaIP.Astra.Disk.DivisionSearch
+#check GroupOptimization.GeneralDeltaIP.Astra.Disk.divisionSearch
+#print axioms GroupOptimization.GeneralDeltaIP.Astra.Disk.divisionSearch
+
+-- Lemma 8.11 (PROVED)
+#print GroupOptimization.GeneralDeltaIP.Astra.Disk.JordanCrosscuts
+#check GroupOptimization.GeneralDeltaIP.Astra.Disk.jordanCrosscuts
+#print axioms GroupOptimization.GeneralDeltaIP.Astra.Disk.jordanCrosscuts
+
+-- Lemma 8.12 (PROVED)
+#print GroupOptimization.GeneralDeltaIP.Astra.Disk.Annuli
+#check GroupOptimization.GeneralDeltaIP.Astra.Disk.annuli
+#print axioms GroupOptimization.GeneralDeltaIP.Astra.Disk.annuli
+
+-- Theorem 8.14 (PROVED)
+#print GroupOptimization.GeneralDeltaIP.Astra.Disk.DrawCompass
+#check GroupOptimization.GeneralDeltaIP.Astra.Disk.drawCompass
+#print axioms GroupOptimization.GeneralDeltaIP.Astra.Disk.drawCompass
+
+-- Theorem 8.16 (PROVED)
+#print GroupOptimization.GeneralDeltaIP.Astra.Disk.DrawConfiguration
+#check GroupOptimization.GeneralDeltaIP.Astra.Disk.drawConfiguration
+#print axioms GroupOptimization.GeneralDeltaIP.Astra.Disk.drawConfiguration
+
+-- Corollary 9.2 (PROVED)
+#print GroupOptimization.GeneralDeltaIP.Astra.Disk.UniquePartitions
+#check GroupOptimization.GeneralDeltaIP.Astra.Disk.uniquePartitions
+#print axioms GroupOptimization.GeneralDeltaIP.Astra.Disk.uniquePartitions
+
+-- Lemma 9.4 (PROVED)
+#print GroupOptimization.GeneralDeltaIP.Astra.Disk.AllBases
+#check GroupOptimization.GeneralDeltaIP.Astra.Disk.allBases
+#print axioms GroupOptimization.GeneralDeltaIP.Astra.Disk.allBases
+
+-- Lemma 9.5 (PROVED)
+#print GroupOptimization.GeneralDeltaIP.Astra.Disk.WholeChart
+#check GroupOptimization.GeneralDeltaIP.Astra.Disk.wholeChart
+#print axioms GroupOptimization.GeneralDeltaIP.Astra.Disk.wholeChart
+
+-- Lemma 9.6 (PROVED)
+#print GroupOptimization.GeneralDeltaIP.Astra.Disk.DualGrid
+#check GroupOptimization.GeneralDeltaIP.Astra.Disk.dualGrid
+#print axioms GroupOptimization.GeneralDeltaIP.Astra.Disk.dualGrid
+
+-- Theorem 9.7 (PROVED)
+#print GroupOptimization.GeneralDeltaIP.Astra.Disk.BoundaryTests
+#check GroupOptimization.GeneralDeltaIP.Astra.Disk.boundaryTests
+#print axioms GroupOptimization.GeneralDeltaIP.Astra.Disk.boundaryTests
+
+-- Lemma 9.8 (PROVED)
+#print GroupOptimization.GeneralDeltaIP.Astra.Disk.EmbeddedCylinder
+#check GroupOptimization.GeneralDeltaIP.Astra.Disk.embeddedCylinder
+#print axioms GroupOptimization.GeneralDeltaIP.Astra.Disk.embeddedCylinder
+
+-- Proposition 9.9 (PROVED)
+#print GroupOptimization.GeneralDeltaIP.Astra.Disk.EmbeddedTransport
+#check GroupOptimization.GeneralDeltaIP.Astra.Disk.embeddedTransport
+#print axioms GroupOptimization.GeneralDeltaIP.Astra.Disk.embeddedTransport
+
+-- Theorem 9.10 (PROVED)
+#print GroupOptimization.GeneralDeltaIP.Astra.Disk.EmbeddedConfigurations
+#check GroupOptimization.GeneralDeltaIP.Astra.Disk.embeddedConfigurations
+#print axioms GroupOptimization.GeneralDeltaIP.Astra.Disk.embeddedConfigurations
+
+-- Lemma 10.1 (PROVED)
+#print GroupOptimization.GeneralDeltaIP.Astra.Approx.SplitDistance
+#check GroupOptimization.GeneralDeltaIP.Astra.Approx.splitDistance
+#print axioms GroupOptimization.GeneralDeltaIP.Astra.Approx.splitDistance
+
+-- Lemma 10.3 (PROVED)
+#print GroupOptimization.GeneralDeltaIP.Astra.Approx.CapOneFacts
+#check GroupOptimization.GeneralDeltaIP.Astra.Approx.capOneFacts
+#print axioms GroupOptimization.GeneralDeltaIP.Astra.Approx.capOneFacts
+
+-- Lemma 10.4 (PROVED)
+#print GroupOptimization.GeneralDeltaIP.Astra.Approx.SplitDefect
+#check GroupOptimization.GeneralDeltaIP.Astra.Approx.splitDefect
+#print axioms GroupOptimization.GeneralDeltaIP.Astra.Approx.splitDefect
+
+-- Lemma 10.5 (PROVED)
+#print GroupOptimization.GeneralDeltaIP.Astra.Stars.Expose.Construction
+#check GroupOptimization.GeneralDeltaIP.Astra.Stars.Expose.construction
+#print axioms GroupOptimization.GeneralDeltaIP.Astra.Stars.Expose.construction
+
+-- Lemma 10.6 (PROVED)
+#print GroupOptimization.GeneralDeltaIP.Astra.Approx.Terminal.Test
+#check GroupOptimization.GeneralDeltaIP.Astra.Approx.Terminal.test
+#print axioms GroupOptimization.GeneralDeltaIP.Astra.Approx.Terminal.test
+
+-- Lemma 10.7 (PROVED)
+#print GroupOptimization.GeneralDeltaIP.Astra.Approx.Substituted
+#check GroupOptimization.GeneralDeltaIP.Astra.Approx.substituted
+#print axioms GroupOptimization.GeneralDeltaIP.Astra.Approx.substituted
+
+-- Lemma 10.8 (PROVED)
+#print GroupOptimization.GeneralDeltaIP.Astra.Approx.NestedSigning
+#check GroupOptimization.GeneralDeltaIP.Astra.Approx.nestedSigning
+#print axioms GroupOptimization.GeneralDeltaIP.Astra.Approx.nestedSigning
+
+-- Theorem 10.9 (PROVED)
+#print GroupOptimization.GeneralDeltaIP.Astra.Stars.SignedLift
+#check GroupOptimization.GeneralDeltaIP.Astra.Stars.signedLift
+#print axioms GroupOptimization.GeneralDeltaIP.Astra.Stars.signedLift
+
+-- Claim 10.A (PROVED)
+#print GroupOptimization.GeneralDeltaIP.Astra.Approx.Center.Absorb
+#check GroupOptimization.GeneralDeltaIP.Astra.Approx.Center.absorb
+#print axioms GroupOptimization.GeneralDeltaIP.Astra.Approx.Center.absorb
+
+-- Claim 10.B (PROVED)
+#print GroupOptimization.GeneralDeltaIP.Astra.Approx.Center.Components
+#check GroupOptimization.GeneralDeltaIP.Astra.Approx.Center.components
+#print axioms GroupOptimization.GeneralDeltaIP.Astra.Approx.Center.components
+
+-- Lemma 10.10 (PROVED)
+#print GroupOptimization.GeneralDeltaIP.Astra.Approx.SmallCharts
+#check GroupOptimization.GeneralDeltaIP.Astra.Approx.smallCharts
+#print axioms GroupOptimization.GeneralDeltaIP.Astra.Approx.smallCharts
+
+-- Lemma 11.1 (PROVED)
+#print GroupOptimization.GeneralDeltaIP.Astra.Endpoints.TerminalDifferences
+#check GroupOptimization.GeneralDeltaIP.Astra.Endpoints.terminalDifferences
+#print axioms GroupOptimization.GeneralDeltaIP.Astra.Endpoints.terminalDifferences
+
+-- Lemma 11.2 (PROVED)
+#print GroupOptimization.GeneralDeltaIP.Astra.Host.Split
+#check GroupOptimization.GeneralDeltaIP.Astra.Host.split
+#print axioms GroupOptimization.GeneralDeltaIP.Astra.Host.split
+
+-- Theorem 11.3 (PROVED)
+#print GroupOptimization.GeneralDeltaIP.Astra.Three.ThreeTerminals
+#check GroupOptimization.GeneralDeltaIP.Astra.Three.threeTerminals
+#print axioms GroupOptimization.GeneralDeltaIP.Astra.Three.threeTerminals
+
+-- Lemma 12.2 (PROVED)
+#print GroupOptimization.GeneralDeltaIP.Astra.Planar.ExchangeProperty
+#check GroupOptimization.GeneralDeltaIP.Astra.Planar.exchangeProperty
+#print axioms GroupOptimization.GeneralDeltaIP.Astra.Planar.exchangeProperty
+
+-- Lemma 12.3 (PROVED)
+#print GroupOptimization.GeneralDeltaIP.Astra.Planar.TwoTransfers
+#check GroupOptimization.GeneralDeltaIP.Astra.Planar.twoTransfers
+#print axioms GroupOptimization.GeneralDeltaIP.Astra.Planar.twoTransfers
+
+-- Lemma 12.4 (PROVED)
+#print GroupOptimization.GeneralDeltaIP.Astra.Planar.SignedProximity
+#check GroupOptimization.GeneralDeltaIP.Astra.Planar.signedProximity
+#print axioms GroupOptimization.GeneralDeltaIP.Astra.Planar.signedProximity
+
+-- Theorem 12.5 (PROVED)
+#print GroupOptimization.GeneralDeltaIP.Astra.Planar.Network.Realizations
+#check GroupOptimization.GeneralDeltaIP.Astra.Planar.Network.realizations
+#print axioms GroupOptimization.GeneralDeltaIP.Astra.Planar.Network.realizations
+
+-- Theorem 13.1 (PROVED)
+#print GroupOptimization.GeneralDeltaIP.AstraWalks.DirectedGrid
+#check GroupOptimization.GeneralDeltaIP.AstraWalks.directedGrid
+#print axioms GroupOptimization.GeneralDeltaIP.AstraWalks.directedGrid
+
+-- Lemma 13.2 (PROVED)
+#print GroupOptimization.GeneralDeltaIP.AstraWalks.RootedGrid
+#check GroupOptimization.GeneralDeltaIP.AstraWalks.rootedGrid
+#print axioms GroupOptimization.GeneralDeltaIP.AstraWalks.rootedGrid
+
+-- Theorem 13.4 (PROVED)
+#print GroupOptimization.GeneralDeltaIP.AstraWalks.CommonDeletion
+#check GroupOptimization.GeneralDeltaIP.AstraWalks.commonDeletion
+#print axioms GroupOptimization.GeneralDeltaIP.AstraWalks.commonDeletion
+
+-- Lemma 13.6 (PROVED)
+#print GroupOptimization.GeneralDeltaIP.Paper.S3.TrackLayout
+#check GroupOptimization.GeneralDeltaIP.Paper.S3.trackLayout
+#print axioms GroupOptimization.GeneralDeltaIP.Paper.S3.trackLayout
+
+-- Proposition 13.7 (PROVED)
+#print GroupOptimization.GeneralDeltaIP.AstraWalks.Trails.SignedEditing
+#check GroupOptimization.GeneralDeltaIP.AstraWalks.Trails.signedEditing
+#print axioms GroupOptimization.GeneralDeltaIP.AstraWalks.Trails.signedEditing
+
+-- Proposition 13.8 (PROVED)
+#print GroupOptimization.GeneralDeltaIP.Paper.S6.Shore.Minimization
+#check GroupOptimization.GeneralDeltaIP.Paper.S6.Shore.minimization
+#print axioms GroupOptimization.GeneralDeltaIP.Paper.S6.Shore.minimization
+
+-- Proposition 13.9 (PROVED)
+#print GroupOptimization.GeneralDeltaIP.AstraWalks.TollLists
+#check GroupOptimization.GeneralDeltaIP.AstraWalks.tollLists
+#print axioms GroupOptimization.GeneralDeltaIP.AstraWalks.tollLists
+
+-- Lemma 13.10 (PROVED)
+#print GroupOptimization.GeneralDeltaIP.AstraWalks.LabelledDiagrams
+#check GroupOptimization.GeneralDeltaIP.AstraWalks.labelledDiagrams
+#print axioms GroupOptimization.GeneralDeltaIP.AstraWalks.labelledDiagrams
+
+-- Theorem 14.1 (PROVED)
+#print GroupOptimization.GeneralDeltaIP.AstraWalks.PolynomialTransversal
+#check GroupOptimization.GeneralDeltaIP.AstraWalks.polynomialTransversal
+#print axioms GroupOptimization.GeneralDeltaIP.AstraWalks.polynomialTransversal
+
+-- Lemma 14.2 (PROVED)
+#print GroupOptimization.GeneralDeltaIP.AstraWalks.OnePolynomial
+#check GroupOptimization.GeneralDeltaIP.AstraWalks.onePolynomial
+#print axioms GroupOptimization.GeneralDeltaIP.AstraWalks.onePolynomial
+
+-- Lemma 14.3 (PROVED)
+#print GroupOptimization.GeneralDeltaIP.AstraWalks.GroupTests
+#check GroupOptimization.GeneralDeltaIP.AstraWalks.groupTests
+#print axioms GroupOptimization.GeneralDeltaIP.AstraWalks.groupTests
+
+-- Lemma 14.4 (PROVED)
+#print GroupOptimization.GeneralDeltaIP.Paper.S5.CommonValue
+#check GroupOptimization.GeneralDeltaIP.Paper.S5.commonValue
+#print axioms GroupOptimization.GeneralDeltaIP.Paper.S5.commonValue
+
+-- Lemma 14.5 (PROVED)
+#print GroupOptimization.GeneralDeltaIP.AstraWalks.TensorTests
+#check GroupOptimization.GeneralDeltaIP.AstraWalks.tensorTests
+#print axioms GroupOptimization.GeneralDeltaIP.AstraWalks.tensorTests
+
+-- Lemma 15.1 (PROVED)
+#print GroupOptimization.GeneralDeltaIP.Astra.StableSets.Blocking
+#check GroupOptimization.GeneralDeltaIP.Astra.StableSets.blocking
+#print axioms GroupOptimization.GeneralDeltaIP.Astra.StableSets.blocking
+
+-- Theorem 15.2 (PROVED)
+#print GroupOptimization.GeneralDeltaIP.Astra.StableSets.Weighted
+#check GroupOptimization.GeneralDeltaIP.Astra.StableSets.weighted
+#print axioms GroupOptimization.GeneralDeltaIP.Astra.StableSets.weighted
+
+-- Claim 15.A (PROVED)
+#print GroupOptimization.GeneralDeltaIP.Astra.StableSets.Carving
+#check GroupOptimization.GeneralDeltaIP.Astra.StableSets.carving
+#print axioms GroupOptimization.GeneralDeltaIP.Astra.StableSets.carving
+
+-- Theorem 15.3 (PROVED)
+#print GroupOptimization.GeneralDeltaIP.Astra.StableSets.Lists
+#check GroupOptimization.GeneralDeltaIP.Astra.StableSets.lists
+#print axioms GroupOptimization.GeneralDeltaIP.Astra.StableSets.lists
+
+-- Theorem 15.4 (PROVED)
+#print GroupOptimization.GeneralDeltaIP.Astra.Potentials.BoundedReadings
+#check GroupOptimization.GeneralDeltaIP.Astra.Potentials.boundedReadings
+#print axioms GroupOptimization.GeneralDeltaIP.Astra.Potentials.boundedReadings
+
+-- Theorem 16.1 (PROVED)
+#print GroupOptimization.GeneralDeltaIP.Astra.Potentials.BoundedPotentials
+#check GroupOptimization.GeneralDeltaIP.Astra.Potentials.boundedPotentials
+#print axioms GroupOptimization.GeneralDeltaIP.Astra.Potentials.boundedPotentials
+
+-- Theorem 16.2 (PROVED)
+#print GroupOptimization.GeneralDeltaIP.Astra.Balance.Balances
+#check GroupOptimization.GeneralDeltaIP.Astra.Balance.balances
+#print axioms GroupOptimization.GeneralDeltaIP.Astra.Balance.balances
+
+-- Lemma 17.1 (PROVED)
+#print GroupOptimization.GeneralDeltaIP.AstraPacking.Joins.Subtrees
+#check GroupOptimization.GeneralDeltaIP.AstraPacking.Joins.subtrees
+#print axioms GroupOptimization.GeneralDeltaIP.AstraPacking.Joins.subtrees
+
+-- Theorem 17.3 (PROVED)
+#print GroupOptimization.GeneralDeltaIP.AstraPacking.Words
+#check GroupOptimization.GeneralDeltaIP.AstraPacking.words
+#print axioms GroupOptimization.GeneralDeltaIP.AstraPacking.words
+
+-- Lemma 17.4 (PROVED)
+#print GroupOptimization.GeneralDeltaIP.Paper.S7.ElementaryFlat
+#check GroupOptimization.GeneralDeltaIP.Paper.S7.elementaryFlat
+#print axioms GroupOptimization.GeneralDeltaIP.Paper.S7.elementaryFlat
+
+-- Lemma 17.5 (PROVED)
+#print GroupOptimization.GeneralDeltaIP.AstraPacking.MarkedWidth
+#check GroupOptimization.GeneralDeltaIP.AstraPacking.markedWidth
+#print axioms GroupOptimization.GeneralDeltaIP.AstraPacking.markedWidth
+
+-- Lemma 17.6 (PROVED)
+#print GroupOptimization.GeneralDeltaIP.AstraPacking.Price
+#check GroupOptimization.GeneralDeltaIP.AstraPacking.price
+#print axioms GroupOptimization.GeneralDeltaIP.AstraPacking.price
+
+-- Lemma 17.7 (PROVED)
+#print GroupOptimization.GeneralDeltaIP.Paper.S7.ResidueAttainment
+#check GroupOptimization.GeneralDeltaIP.Paper.S7.residueAttainment
+#print axioms GroupOptimization.GeneralDeltaIP.Paper.S7.residueAttainment
+
+-- Lemma 17.9 (PROVED)
+#print GroupOptimization.GeneralDeltaIP.AstraPacking.Copies
+#check GroupOptimization.GeneralDeltaIP.AstraPacking.copies
+#print axioms GroupOptimization.GeneralDeltaIP.AstraPacking.copies
+
+-- Theorem 17.10 (PROVED)
+#print GroupOptimization.GeneralDeltaIP.AstraPacking.Equivalence
+#check GroupOptimization.GeneralDeltaIP.AstraPacking.equivalence
+#print axioms GroupOptimization.GeneralDeltaIP.AstraPacking.equivalence
+
+-- Theorem 17.11 (PROVED)
+#print GroupOptimization.GeneralDeltaIP.AstraPacking.Uniform
+#check GroupOptimization.GeneralDeltaIP.AstraPacking.uniform
+#print axioms GroupOptimization.GeneralDeltaIP.AstraPacking.uniform
+
+-- Corollary 17.12 (PROVED)
+#print GroupOptimization.GeneralDeltaIP.AstraPacking.Graver
+#check GroupOptimization.GeneralDeltaIP.AstraPacking.graver
+#print axioms GroupOptimization.GeneralDeltaIP.AstraPacking.graver
+
+-- Lemma 18.1 (PROVED)
+#print GroupOptimization.GeneralDeltaIP.Astra.Systems.MinorBound
+#check GroupOptimization.GeneralDeltaIP.Astra.Systems.minorBound
+#print axioms GroupOptimization.GeneralDeltaIP.Astra.Systems.minorBound
+
+-- Theorem 18.2 (PROVED)
+#print GroupOptimization.GeneralDeltaIP.Astra.Systems.Whole
+#check GroupOptimization.GeneralDeltaIP.Astra.Systems.whole
+#print axioms GroupOptimization.GeneralDeltaIP.Astra.Systems.whole
+
+-- Lemma 18.3 (PROVED)
+#print GroupOptimization.GeneralDeltaIP.Astra.Pins.FewPins
+#check GroupOptimization.GeneralDeltaIP.Astra.Pins.fewPins
+#print axioms GroupOptimization.GeneralDeltaIP.Astra.Pins.fewPins
+
+-- Lemma 18.5 (PROVED)
+#print GroupOptimization.GeneralDeltaIP.Astra.Pricing.ExactSlices
+#check GroupOptimization.GeneralDeltaIP.Astra.Pricing.exactSlices
+#print axioms GroupOptimization.GeneralDeltaIP.Astra.Pricing.exactSlices
+
+-- Proposition 18.6 (PROVED)
+#print GroupOptimization.GeneralDeltaIP.Astra.Pricing.LeastModulus
+#check GroupOptimization.GeneralDeltaIP.Astra.Pricing.leastModulus
+#print axioms GroupOptimization.GeneralDeltaIP.Astra.Pricing.leastModulus
+
+-- Claim 18.A (PROVED)
+#print GroupOptimization.GeneralDeltaIP.Astra.Levels.Conformal
+#check GroupOptimization.GeneralDeltaIP.Astra.Levels.conformal
+#print axioms GroupOptimization.GeneralDeltaIP.Astra.Levels.conformal
+
+-- Claim B.A (PROVED)
+#print GroupOptimization.GeneralDeltaIP.Astra.Regular.Link.Local.Representatives
+#check GroupOptimization.GeneralDeltaIP.Astra.Regular.Link.Local.representatives
+#print axioms GroupOptimization.GeneralDeltaIP.Astra.Regular.Link.Local.representatives
+
+-- Claim B.B (PROVED)
+#print GroupOptimization.GeneralDeltaIP.Astra.Regular.Link.Local.Change
+#check GroupOptimization.GeneralDeltaIP.Astra.Regular.Link.Local.change
+#print axioms GroupOptimization.GeneralDeltaIP.Astra.Regular.Link.Local.change
+
+-- Claim B.C (PROVED)
+#print GroupOptimization.GeneralDeltaIP.Astra.Regular.Link.Local.Rectangle
+#check GroupOptimization.GeneralDeltaIP.Astra.Regular.Link.Local.rectangle
+#print axioms GroupOptimization.GeneralDeltaIP.Astra.Regular.Link.Local.rectangle
+
+-- Lemma B.1 (PROVED)
+#print GroupOptimization.GeneralDeltaIP.Astra.Regular.SignedCriterion
+#check GroupOptimization.GeneralDeltaIP.Astra.Regular.signedCriterion
+#print axioms GroupOptimization.GeneralDeltaIP.Astra.Regular.signedCriterion
+
+-- Lemma B.2 (PROVED)
+#print GroupOptimization.GeneralDeltaIP.Astra.Regular.Expose.MinimumCut
+#check GroupOptimization.GeneralDeltaIP.Astra.Regular.Expose.minimumCut
+#print axioms GroupOptimization.GeneralDeltaIP.Astra.Regular.Expose.minimumCut
+
+-- Lemma B.3 (PROVED)
+#print GroupOptimization.GeneralDeltaIP.Astra.Regular.Parcels.Structure
+#check GroupOptimization.GeneralDeltaIP.Astra.Regular.Parcels.structureLaws
+#print axioms GroupOptimization.GeneralDeltaIP.Astra.Regular.Parcels.structureLaws
+
+-- Claim B.D (PROVED)
+#print GroupOptimization.GeneralDeltaIP.Astra.Regular.Parcels.Move
+#check GroupOptimization.GeneralDeltaIP.Astra.Regular.Parcels.move
+#print axioms GroupOptimization.GeneralDeltaIP.Astra.Regular.Parcels.move
+
+-- Lemma B.7 (PROVED)
+#print GroupOptimization.GeneralDeltaIP.Astra.Regular.Pins.Exchange
+#check GroupOptimization.GeneralDeltaIP.Astra.Regular.Pins.exchange
+#print axioms GroupOptimization.GeneralDeltaIP.Astra.Regular.Pins.exchange
+
+-- Lemma B.8 (PROVED)
+#print GroupOptimization.GeneralDeltaIP.Astra.Regular.Pins.Long
+#check GroupOptimization.GeneralDeltaIP.Astra.Regular.Pins.long
+#print axioms GroupOptimization.GeneralDeltaIP.Astra.Regular.Pins.long
+
+-- Lemma B.9 (PROVED)
+#print GroupOptimization.GeneralDeltaIP.Astra.Regular.Pins.LargeClean
+#check GroupOptimization.GeneralDeltaIP.Astra.Regular.Pins.largeClean
+#print axioms GroupOptimization.GeneralDeltaIP.Astra.Regular.Pins.largeClean
+
+-- Claim B.H (PROVED)
+#print GroupOptimization.GeneralDeltaIP.Astra.Regular.Pins.Predictions
+#check GroupOptimization.GeneralDeltaIP.Astra.Regular.Pins.predictions
+#print axioms GroupOptimization.GeneralDeltaIP.Astra.Regular.Pins.predictions
+
+-- Lemma B.10 (PROVED)
+#print GroupOptimization.GeneralDeltaIP.Astra.Regular.Blocks.PartitionLaws
+#check GroupOptimization.GeneralDeltaIP.Astra.Regular.Blocks.partitionLaws
+#print axioms GroupOptimization.GeneralDeltaIP.Astra.Regular.Blocks.partitionLaws
+
+-- Lemma B.11 (PROVED)
+#print GroupOptimization.GeneralDeltaIP.Astra.Regular.Blocks.FreeDetach
+#check GroupOptimization.GeneralDeltaIP.Astra.Regular.Blocks.freeDetach
+#print axioms GroupOptimization.GeneralDeltaIP.Astra.Regular.Blocks.freeDetach
+
+-- Lemma B.12 (PROVED)
+#print GroupOptimization.GeneralDeltaIP.Astra.Regular.Blocks.Six
+#check GroupOptimization.GeneralDeltaIP.Astra.Regular.Blocks.six
+#print axioms GroupOptimization.GeneralDeltaIP.Astra.Regular.Blocks.six
+
+-- Lemma B.13 (PROVED)
+#print GroupOptimization.GeneralDeltaIP.Astra.Regular.Blocks.Selected
+#check GroupOptimization.GeneralDeltaIP.Astra.Regular.Blocks.selected
+#print axioms GroupOptimization.GeneralDeltaIP.Astra.Regular.Blocks.selected
+
+-- Claim B.J (PROVED)
+#print GroupOptimization.GeneralDeltaIP.Astra.Regular.Blocks.SmallestLaws
+#check GroupOptimization.GeneralDeltaIP.Astra.Regular.Blocks.smallestLaws
+#print axioms GroupOptimization.GeneralDeltaIP.Astra.Regular.Blocks.smallestLaws
+
+-- Lemma B.14 (PROVED)
+#print GroupOptimization.GeneralDeltaIP.Paper.S3.TriangleCells
+#check GroupOptimization.GeneralDeltaIP.Paper.S3.triangleCells
+#print axioms GroupOptimization.GeneralDeltaIP.Paper.S3.triangleCells
+
+-- Lemma B.15 (PROVED)
+#print GroupOptimization.GeneralDeltaIP.Astra.Regular.Estimates
+#check GroupOptimization.GeneralDeltaIP.Astra.Regular.estimates
+#print axioms GroupOptimization.GeneralDeltaIP.Astra.Regular.estimates
+
+-- Claim B.K (PROVED)
+#print GroupOptimization.GeneralDeltaIP.Astra.Regular.SmallCuts
+#check GroupOptimization.GeneralDeltaIP.Astra.Regular.smallCuts
+#print axioms GroupOptimization.GeneralDeltaIP.Astra.Regular.smallCuts
+
+-- Claim B.L (PROVED)
+#print GroupOptimization.GeneralDeltaIP.Astra.Regular.Joint.Readings
+#check GroupOptimization.GeneralDeltaIP.Astra.Regular.Joint.readings
+#print axioms GroupOptimization.GeneralDeltaIP.Astra.Regular.Joint.readings
+
+-- Claim B.M (PROVED)
+#print GroupOptimization.GeneralDeltaIP.Astra.Regular.Gadget.Pins
+#check GroupOptimization.GeneralDeltaIP.Astra.Regular.Gadget.pins
+#print axioms GroupOptimization.GeneralDeltaIP.Astra.Regular.Gadget.pins
+
+-- Claim B.N (PROVED)
+#print GroupOptimization.GeneralDeltaIP.Astra.Regular.Gadget.Extraction
+#check GroupOptimization.GeneralDeltaIP.Astra.Regular.Gadget.extraction
+#print axioms GroupOptimization.GeneralDeltaIP.Astra.Regular.Gadget.extraction
+
+-- Lemma B.16 (PROVED)
+#print GroupOptimization.GeneralDeltaIP.Astra.Regular.Blocks.Amalgam
+#check GroupOptimization.GeneralDeltaIP.Astra.Regular.Blocks.amalgam
+#print axioms GroupOptimization.GeneralDeltaIP.Astra.Regular.Blocks.amalgam
+
+-- Lemma B.17 (PROVED)
+#print GroupOptimization.GeneralDeltaIP.Paper.S2.SignedFactors
+#check GroupOptimization.GeneralDeltaIP.Paper.S2.signedFactors
+#print axioms GroupOptimization.GeneralDeltaIP.Paper.S2.signedFactors
+
+-- Claim B.P (PROVED)
+#print GroupOptimization.GeneralDeltaIP.Astra.Regular.Lower.Expose
+#check GroupOptimization.GeneralDeltaIP.Astra.Regular.Lower.expose
+#print axioms GroupOptimization.GeneralDeltaIP.Astra.Regular.Lower.expose
+
+-- Lemma B.18 (PROVED)
+#print GroupOptimization.GeneralDeltaIP.Astra.Regular.Tree.Laws
+#check GroupOptimization.GeneralDeltaIP.Astra.Regular.Tree.laws
+#print axioms GroupOptimization.GeneralDeltaIP.Astra.Regular.Tree.laws
+
+-- Lemma B.19 (PROVED)
+#print GroupOptimization.GeneralDeltaIP.Astra.Regular.Stars
+#check GroupOptimization.GeneralDeltaIP.Astra.Regular.stars
+#print axioms GroupOptimization.GeneralDeltaIP.Astra.Regular.stars
+
+-- Lemma B.20 (PROVED)
+#print GroupOptimization.GeneralDeltaIP.Astra.Regular.Tree.Witness
+#check GroupOptimization.GeneralDeltaIP.Astra.Regular.Tree.witness
+#print axioms GroupOptimization.GeneralDeltaIP.Astra.Regular.Tree.witness
+
+-- Claim B.Q (PROVED)
+#print GroupOptimization.GeneralDeltaIP.Astra.Regular.AssemblyBound
+#check GroupOptimization.GeneralDeltaIP.Astra.Regular.assemblyBound
+#print axioms GroupOptimization.GeneralDeltaIP.Astra.Regular.assemblyBound
+
+-- Claim B.R (PROVED)
+#print GroupOptimization.GeneralDeltaIP.Astra.Regular.Gluing
+#check GroupOptimization.GeneralDeltaIP.Astra.Regular.gluing
+#print axioms GroupOptimization.GeneralDeltaIP.Astra.Regular.gluing
+
+-- Lemma C.1 (PROVED)
+#print GroupOptimization.GeneralDeltaIP.Astra.Regular.ElementaryWords
+#check GroupOptimization.GeneralDeltaIP.Astra.Regular.elementaryWords
+#print axioms GroupOptimization.GeneralDeltaIP.Astra.Regular.elementaryWords
+
+-- Lemma C.2 (PROVED)
+#print GroupOptimization.GeneralDeltaIP.Astra.Regular.TraceLines
+#check GroupOptimization.GeneralDeltaIP.Astra.Regular.traceLines
+#print axioms GroupOptimization.GeneralDeltaIP.Astra.Regular.traceLines
+
+-- Lemma C.3 (PROVED)
+#print GroupOptimization.GeneralDeltaIP.Astra.Regular.StarPlane
+#check GroupOptimization.GeneralDeltaIP.Astra.Regular.starPlane
+#print axioms GroupOptimization.GeneralDeltaIP.Astra.Regular.starPlane
+
+-- Lemma C.4 (PROVED)
+#print GroupOptimization.GeneralDeltaIP.Astra.Regular.Enclosures
+#check GroupOptimization.GeneralDeltaIP.Astra.Regular.enclosures
+#print axioms GroupOptimization.GeneralDeltaIP.Astra.Regular.enclosures
+
+-- Lemma C.5 (PROVED)
+#print GroupOptimization.GeneralDeltaIP.Astra.Regular.OddCells
+#check GroupOptimization.GeneralDeltaIP.Astra.Regular.oddCells
+#print axioms GroupOptimization.GeneralDeltaIP.Astra.Regular.oddCells
+
+-- Lemma C.6 (PROVED)
+#print GroupOptimization.GeneralDeltaIP.Astra.Regular.TripleReduction
+#check GroupOptimization.GeneralDeltaIP.Astra.Regular.tripleReduction
+#print axioms GroupOptimization.GeneralDeltaIP.Astra.Regular.tripleReduction
+
+-- Lemma D.1 (PROVED)
+#print GroupOptimization.GeneralDeltaIP.Astra.Disk.Extraction
+#check GroupOptimization.GeneralDeltaIP.Astra.Disk.extraction
+#print axioms GroupOptimization.GeneralDeltaIP.Astra.Disk.extraction
+
+-- Lemma D.2 (PROVED)
+#print GroupOptimization.GeneralDeltaIP.Astra.Disk.SwitchingSites
+#check GroupOptimization.GeneralDeltaIP.Astra.Disk.switchingSites
+#print axioms GroupOptimization.GeneralDeltaIP.Astra.Disk.switchingSites
+
+-- Lemma D.3 (PROVED)
+#print GroupOptimization.GeneralDeltaIP.Astra.Disk.AttachedReadings
+#check GroupOptimization.GeneralDeltaIP.Astra.Disk.attachedReadings
+#print axioms GroupOptimization.GeneralDeltaIP.Astra.Disk.attachedReadings
+
+-- Lemma D.4 (PROVED)
+#print GroupOptimization.GeneralDeltaIP.Astra.Disk.WallConnectivity
+#check GroupOptimization.GeneralDeltaIP.Astra.Disk.wallConnectivity
+#print axioms GroupOptimization.GeneralDeltaIP.Astra.Disk.wallConnectivity
+
+-- Lemma D.5 (PROVED)
+#print GroupOptimization.GeneralDeltaIP.Astra.Disk.ContractGrid
+#check GroupOptimization.GeneralDeltaIP.Astra.Disk.contractGrid
+#print axioms GroupOptimization.GeneralDeltaIP.Astra.Disk.contractGrid
+
+-- Lemma D.6 (PROVED)
+#print GroupOptimization.GeneralDeltaIP.Astra.Disk.MoveOwned
+#check GroupOptimization.GeneralDeltaIP.Astra.Disk.moveOwned
+#print axioms GroupOptimization.GeneralDeltaIP.Astra.Disk.moveOwned
+
+-- Lemma D.7 (PROVED)
+#print GroupOptimization.GeneralDeltaIP.Astra.Disk.RationalMinors
+#check GroupOptimization.GeneralDeltaIP.Astra.Disk.rationalMinors
+#print axioms GroupOptimization.GeneralDeltaIP.Astra.Disk.rationalMinors
+
+-- Lemma D.8 (PROVED)
+#print GroupOptimization.GeneralDeltaIP.Astra.Disk.ExposedVectors
+#check GroupOptimization.GeneralDeltaIP.Astra.Disk.exposedVectors
+#print axioms GroupOptimization.GeneralDeltaIP.Astra.Disk.exposedVectors
+
+-- Lemma D.9 (PROVED)
+#print GroupOptimization.GeneralDeltaIP.Astra.Disk.MoveWallVertex
+#check GroupOptimization.GeneralDeltaIP.Astra.Disk.moveWallVertex
+#print axioms GroupOptimization.GeneralDeltaIP.Astra.Disk.moveWallVertex
+
+-- Lemma D.10 (PROVED)
+#print GroupOptimization.GeneralDeltaIP.Astra.Disk.DrawingGeometry
+#check GroupOptimization.GeneralDeltaIP.Astra.Disk.drawingGeometry
+#print axioms GroupOptimization.GeneralDeltaIP.Astra.Disk.drawingGeometry
+
+-- Lemma D.11 (PROVED)
+#print GroupOptimization.GeneralDeltaIP.Astra.Disk.PolygonalPaths
+#check GroupOptimization.GeneralDeltaIP.Astra.Disk.polygonalPaths
+#print axioms GroupOptimization.GeneralDeltaIP.Astra.Disk.polygonalPaths
+
+-- Lemma D.12 (PROVED)
+#print GroupOptimization.GeneralDeltaIP.Astra.Disk.CrossParity
+#check GroupOptimization.GeneralDeltaIP.Astra.Disk.crossParity
+#print axioms GroupOptimization.GeneralDeltaIP.Astra.Disk.crossParity
+
+-- Lemma D.13 (PROVED)
+#print GroupOptimization.GeneralDeltaIP.Astra.Disk.Spokes
+#check GroupOptimization.GeneralDeltaIP.Astra.Disk.spokes
+#print axioms GroupOptimization.GeneralDeltaIP.Astra.Disk.spokes
+
+-- Lemma D.14 (PROVED)
+#print GroupOptimization.GeneralDeltaIP.Astra.Disk.PolygonalRedrawing
+#check GroupOptimization.GeneralDeltaIP.Astra.Disk.polygonalRedrawing
+#print axioms GroupOptimization.GeneralDeltaIP.Astra.Disk.polygonalRedrawing
+
+-- Lemma D.15 (PROVED)
+#print GroupOptimization.GeneralDeltaIP.Astra.Disk.MixedBricks
+#check GroupOptimization.GeneralDeltaIP.Astra.Disk.mixedBricks
+#print axioms GroupOptimization.GeneralDeltaIP.Astra.Disk.mixedBricks
+
+-- Lemma D.16 (PROVED)
+#print GroupOptimization.GeneralDeltaIP.Astra.Disk.ExposedForms
+#check GroupOptimization.GeneralDeltaIP.Astra.Disk.exposedForms
+#print axioms GroupOptimization.GeneralDeltaIP.Astra.Disk.exposedForms
+
+-- Lemma D.17 (PROVED)
+#print GroupOptimization.GeneralDeltaIP.Astra.Disk.TriangleTrees
+#check GroupOptimization.GeneralDeltaIP.Astra.Disk.triangleTrees
+#print axioms GroupOptimization.GeneralDeltaIP.Astra.Disk.triangleTrees
+
+-- Lemma D.18 (PROVED)
+#print GroupOptimization.GeneralDeltaIP.Astra.Disk.FlapsAndNodes
+#check GroupOptimization.GeneralDeltaIP.Astra.Disk.flapsAndNodes
+#print axioms GroupOptimization.GeneralDeltaIP.Astra.Disk.flapsAndNodes
+
+-- Lemma D.19 (PROVED)
+#print GroupOptimization.GeneralDeltaIP.Astra.Disk.ProjectionsAndHulls
+#check GroupOptimization.GeneralDeltaIP.Astra.Disk.projectionsAndHulls
+#print axioms GroupOptimization.GeneralDeltaIP.Astra.Disk.projectionsAndHulls
+
+-- Lemma D.20 (PROVED)
+#print GroupOptimization.GeneralDeltaIP.Astra.Disk.StraightRedraw
+#check GroupOptimization.GeneralDeltaIP.Astra.Disk.straightRedraw
+#print axioms GroupOptimization.GeneralDeltaIP.Astra.Disk.straightRedraw
+
+-- Lemma D.21 (PROVED)
+#print GroupOptimization.GeneralDeltaIP.Astra.Disk.NodeDrawing
+#check GroupOptimization.GeneralDeltaIP.Astra.Disk.nodeDrawing
+#print axioms GroupOptimization.GeneralDeltaIP.Astra.Disk.nodeDrawing
+
+-- Lemma D.22 (PROVED)
+#print GroupOptimization.GeneralDeltaIP.Astra.Disk.GridInNodeGraph
+#check GroupOptimization.GeneralDeltaIP.Astra.Disk.gridInNodeGraph
+#print axioms GroupOptimization.GeneralDeltaIP.Astra.Disk.gridInNodeGraph
+
+-- Lemma D.23 (PROVED)
+#print GroupOptimization.GeneralDeltaIP.Astra.Disk.SquareCycles
+#check GroupOptimization.GeneralDeltaIP.Astra.Disk.squareCycles
+#print axioms GroupOptimization.GeneralDeltaIP.Astra.Disk.squareCycles
+
+-- Lemma D.24 (PROVED)
+#print GroupOptimization.GeneralDeltaIP.Astra.Disk.CompassSeparation
+#check GroupOptimization.GeneralDeltaIP.Astra.Disk.compassSeparation
+#print axioms GroupOptimization.GeneralDeltaIP.Astra.Disk.compassSeparation
+
+-- Lemma D.27 (PROVED)
+#print GroupOptimization.GeneralDeltaIP.Astra.Disk.Responses
+#check GroupOptimization.GeneralDeltaIP.Astra.Disk.responses
+#print axioms GroupOptimization.GeneralDeltaIP.Astra.Disk.responses
+
+-- Lemma D.28 (PROVED)
+#print GroupOptimization.GeneralDeltaIP.Astra.Disk.UniqueCharts
+#check GroupOptimization.GeneralDeltaIP.Astra.Disk.uniqueCharts
+#print axioms GroupOptimization.GeneralDeltaIP.Astra.Disk.uniqueCharts
+
+-- Lemma D.30 (PROVED)
+#print GroupOptimization.GeneralDeltaIP.Astra.Disk.ForbiddenSystems
+#check GroupOptimization.GeneralDeltaIP.Astra.Disk.forbiddenSystems
+#print axioms GroupOptimization.GeneralDeltaIP.Astra.Disk.forbiddenSystems
+
+-- Corollary D.31 (PROVED)
+#print GroupOptimization.GeneralDeltaIP.Astra.Disk.ForbiddenProtocols
+#check GroupOptimization.GeneralDeltaIP.Astra.Disk.forbiddenProtocols
+#print axioms GroupOptimization.GeneralDeltaIP.Astra.Disk.forbiddenProtocols
+
+-- Observation D.32 (PROVED)
+#print GroupOptimization.GeneralDeltaIP.Astra.Disk.Bracketing
+#check GroupOptimization.GeneralDeltaIP.Astra.Disk.bracketing
+#print axioms GroupOptimization.GeneralDeltaIP.Astra.Disk.bracketing
+
+-- Corollary D.35 (PROVED)
+#print GroupOptimization.GeneralDeltaIP.Astra.Disk.AdmissiblePaths
+#check GroupOptimization.GeneralDeltaIP.Astra.Disk.admissiblePaths
+#print axioms GroupOptimization.GeneralDeltaIP.Astra.Disk.admissiblePaths
+
+-- Lemma D.36 (PROVED)
+#print GroupOptimization.GeneralDeltaIP.Astra.Disk.ForbiddenPartitions
+#check GroupOptimization.GeneralDeltaIP.Astra.Disk.forbiddenPartitions
+#print axioms GroupOptimization.GeneralDeltaIP.Astra.Disk.forbiddenPartitions
+
+-- Lemma D.39 (PROVED)
+#print GroupOptimization.GeneralDeltaIP.Astra.Disk.LocalTests
+#check GroupOptimization.GeneralDeltaIP.Astra.Disk.localTests
+#print axioms GroupOptimization.GeneralDeltaIP.Astra.Disk.localTests
+
+-- Claim D.40 (PROVED)
+#print GroupOptimization.GeneralDeltaIP.Astra.Disk.NoExchange
+#check GroupOptimization.GeneralDeltaIP.Astra.Disk.noExchange
+#print axioms GroupOptimization.GeneralDeltaIP.Astra.Disk.noExchange
+
+-- Lemma D.41 (PROVED)
+#print GroupOptimization.GeneralDeltaIP.Astra.Disk.LineClasses
+#check GroupOptimization.GeneralDeltaIP.Astra.Disk.lineClasses
+#print axioms GroupOptimization.GeneralDeltaIP.Astra.Disk.lineClasses
+
+-- Lemma D.42 (PROVED)
+#print GroupOptimization.GeneralDeltaIP.Astra.Disk.PairReadings
+#check GroupOptimization.GeneralDeltaIP.Astra.Disk.pairReadings
+#print axioms GroupOptimization.GeneralDeltaIP.Astra.Disk.pairReadings
+
+-- Lemma D.43 (PROVED)
+#print GroupOptimization.GeneralDeltaIP.Astra.Disk.Thinning
+#check GroupOptimization.GeneralDeltaIP.Astra.Disk.thinning
+#print axioms GroupOptimization.GeneralDeltaIP.Astra.Disk.thinning
+
+-- Lemma D.44 (PROVED)
+#print GroupOptimization.GeneralDeltaIP.Astra.Disk.ThreeCopies
+#check GroupOptimization.GeneralDeltaIP.Astra.Disk.threeCopies
+#print axioms GroupOptimization.GeneralDeltaIP.Astra.Disk.threeCopies
+
+-- Lemma D.46 (PROVED)
+#print GroupOptimization.GeneralDeltaIP.Astra.Disk.FanoGadgets
+#check GroupOptimization.GeneralDeltaIP.Astra.Disk.fanoGadgets
+#print axioms GroupOptimization.GeneralDeltaIP.Astra.Disk.fanoGadgets
+
+-- Lemma D.47 (PROVED)
+#print GroupOptimization.GeneralDeltaIP.Astra.Disk.TriangularLayers
+#check GroupOptimization.GeneralDeltaIP.Astra.Disk.triangularLayers
+#print axioms GroupOptimization.GeneralDeltaIP.Astra.Disk.triangularLayers
+
+-- Lemma D.48 (PROVED)
+#print GroupOptimization.GeneralDeltaIP.Astra.Disk.Lanes
+#check GroupOptimization.GeneralDeltaIP.Astra.Disk.lanes
+#print axioms GroupOptimization.GeneralDeltaIP.Astra.Disk.lanes
+
+-- Lemma D.50 (PROVED)
+#print GroupOptimization.GeneralDeltaIP.Astra.Disk.PlaneGradients
+#check GroupOptimization.GeneralDeltaIP.Astra.Disk.planeGradients
+#print axioms GroupOptimization.GeneralDeltaIP.Astra.Disk.planeGradients
+
+-- Lemma D.51 (PROVED)
+#print GroupOptimization.GeneralDeltaIP.Astra.Disk.FreeCoordinates
+#check GroupOptimization.GeneralDeltaIP.Astra.Disk.freeCoordinates
+#print axioms GroupOptimization.GeneralDeltaIP.Astra.Disk.freeCoordinates
+
+-- Lemma D.52 (PROVED)
+#print GroupOptimization.GeneralDeltaIP.Astra.Disk.VertexOperations
+#check GroupOptimization.GeneralDeltaIP.Astra.Disk.vertexOperations
+#print axioms GroupOptimization.GeneralDeltaIP.Astra.Disk.vertexOperations
+
+-- Lemma D.53 (PROVED)
+#print GroupOptimization.GeneralDeltaIP.Astra.Disk.EmbeddedBoundary
+#check GroupOptimization.GeneralDeltaIP.Astra.Disk.embeddedBoundary
+#print axioms GroupOptimization.GeneralDeltaIP.Astra.Disk.embeddedBoundary
+
+-- Lemma D.54 (PROVED)
+#print GroupOptimization.GeneralDeltaIP.Astra.Disk.GlueDisks
+#check GroupOptimization.GeneralDeltaIP.Astra.Disk.glueDisks
+#print axioms GroupOptimization.GeneralDeltaIP.Astra.Disk.glueDisks
+
+-- Lemma D.55 (PROVED)
+#print GroupOptimization.GeneralDeltaIP.Astra.Disk.ContractCycles
+#check GroupOptimization.GeneralDeltaIP.Astra.Disk.contractCycles
+#print axioms GroupOptimization.GeneralDeltaIP.Astra.Disk.contractCycles
+
+-- Lemma D.56 (PROVED)
+#print GroupOptimization.GeneralDeltaIP.Astra.Disk.ThickenPaths
+#check GroupOptimization.GeneralDeltaIP.Astra.Disk.thickenPaths
+#print axioms GroupOptimization.GeneralDeltaIP.Astra.Disk.thickenPaths
+
+-- Lemma D.57 (PROVED)
+#print GroupOptimization.GeneralDeltaIP.Astra.Disk.CrossingPaths
+#check GroupOptimization.GeneralDeltaIP.Astra.Disk.crossingPaths
+#print axioms GroupOptimization.GeneralDeltaIP.Astra.Disk.crossingPaths
+
+-- Claim E.A (PROVED)
+#print GroupOptimization.GeneralDeltaIP.Astra.Approx.Boundary.RowJoin
+#check GroupOptimization.GeneralDeltaIP.Astra.Approx.Boundary.rowJoin
+#print axioms GroupOptimization.GeneralDeltaIP.Astra.Approx.Boundary.rowJoin
+
+-- Claim E.B (PROVED)
+#print GroupOptimization.GeneralDeltaIP.Astra.Approx.Boundary.TUJoin
+#check GroupOptimization.GeneralDeltaIP.Astra.Approx.Boundary.tuJoin
+#print axioms GroupOptimization.GeneralDeltaIP.Astra.Approx.Boundary.tuJoin
+
+-- Claim E.C (PROVED)
+#print GroupOptimization.GeneralDeltaIP.Astra.Approx.DiagonalInvariant
+#check GroupOptimization.GeneralDeltaIP.Astra.Approx.diagonalInvariant
+#print axioms GroupOptimization.GeneralDeltaIP.Astra.Approx.diagonalInvariant
+
+-- Lemma F.1 (PROVED)
+#print GroupOptimization.GeneralDeltaIP.Astra.Host.Standard
+#check GroupOptimization.GeneralDeltaIP.Astra.Host.standard
+#print axioms GroupOptimization.GeneralDeltaIP.Astra.Host.standard
+
+-- Lemma F.3 (PROVED)
+#print GroupOptimization.GeneralDeltaIP.Astra.Host.First
+#check GroupOptimization.GeneralDeltaIP.Astra.Host.first
+#print axioms GroupOptimization.GeneralDeltaIP.Astra.Host.first
+
+-- Lemma F.4 (PROVED)
+#print GroupOptimization.GeneralDeltaIP.Astra.Host.Search
+#check GroupOptimization.GeneralDeltaIP.Astra.Host.search
+#print axioms GroupOptimization.GeneralDeltaIP.Astra.Host.search
+
+-- Lemma F.5 (PROVED)
+#print GroupOptimization.GeneralDeltaIP.Astra.Host.Coordinates
+#check GroupOptimization.GeneralDeltaIP.Astra.Host.coordinates
+#print axioms GroupOptimization.GeneralDeltaIP.Astra.Host.coordinates
+
+-- Lemma F.6 (PROVED)
+#print GroupOptimization.GeneralDeltaIP.Astra.Host.Absorb
+#check GroupOptimization.GeneralDeltaIP.Astra.Host.absorb
+#print axioms GroupOptimization.GeneralDeltaIP.Astra.Host.absorb
+
+-- Lemma F.7 (PROVED)
+#print GroupOptimization.GeneralDeltaIP.Astra.Host.Draw
+#check GroupOptimization.GeneralDeltaIP.Astra.Host.draw
+#print axioms GroupOptimization.GeneralDeltaIP.Astra.Host.draw
+
+-- Lemma G.1 (PROVED)
+#print GroupOptimization.GeneralDeltaIP.Astra.Planar.FourPoint
+#check GroupOptimization.GeneralDeltaIP.Astra.Planar.fourPoint
+#print axioms GroupOptimization.GeneralDeltaIP.Astra.Planar.fourPoint
+
+-- Lemma G.2 (PROVED)
+#print GroupOptimization.GeneralDeltaIP.Astra.Planar.Determine
+#check GroupOptimization.GeneralDeltaIP.Astra.Planar.determine
+#print axioms GroupOptimization.GeneralDeltaIP.Astra.Planar.determine
+
+-- Lemma G.3 (PROVED)
+#print GroupOptimization.GeneralDeltaIP.Astra.Planar.Corners.Heights
+#check GroupOptimization.GeneralDeltaIP.Astra.Planar.Corners.heights
+#print axioms GroupOptimization.GeneralDeltaIP.Astra.Planar.Corners.heights
+
+-- Lemma G.4 (PROVED)
+#print GroupOptimization.GeneralDeltaIP.Astra.Planar.Mesh.FlowSets
+#check GroupOptimization.GeneralDeltaIP.Astra.Planar.Mesh.flowSets
+#print axioms GroupOptimization.GeneralDeltaIP.Astra.Planar.Mesh.flowSets
+
+-- Lemma G.5 (PROVED)
+#print GroupOptimization.GeneralDeltaIP.Astra.Planar.Mesh.Nonalternation
+#check GroupOptimization.GeneralDeltaIP.Astra.Planar.Mesh.nonalternation
+#print axioms GroupOptimization.GeneralDeltaIP.Astra.Planar.Mesh.nonalternation
+
+-- Lemma G.6 (PROVED)
+#print GroupOptimization.GeneralDeltaIP.Astra.Planar.Mesh.LeastCosts
+#check GroupOptimization.GeneralDeltaIP.Astra.Planar.Mesh.leastCosts
+#print axioms GroupOptimization.GeneralDeltaIP.Astra.Planar.Mesh.leastCosts
+
+-- Lemma G.7 (PROVED)
+#print GroupOptimization.GeneralDeltaIP.Astra.Planar.Mesh.Forced
+#check GroupOptimization.GeneralDeltaIP.Astra.Planar.Mesh.forced
+#print axioms GroupOptimization.GeneralDeltaIP.Astra.Planar.Mesh.forced
+
+-- Lemma G.8 (PROVED)
+#print GroupOptimization.GeneralDeltaIP.Astra.Planar.Mesh.Pricing
+#check GroupOptimization.GeneralDeltaIP.Astra.Planar.Mesh.pricing
+#print axioms GroupOptimization.GeneralDeltaIP.Astra.Planar.Mesh.pricing
+
+-- Lemma H.1 (PROVED)
+#print GroupOptimization.GeneralDeltaIP.AstraWalks.Menger
+#check GroupOptimization.GeneralDeltaIP.AstraWalks.menger
+#print axioms GroupOptimization.GeneralDeltaIP.AstraWalks.menger
+
+-- Lemma H.2 (PROVED)
+#print GroupOptimization.GeneralDeltaIP.AstraWalks.Ordering
+#check GroupOptimization.GeneralDeltaIP.AstraWalks.ordering
+#print axioms GroupOptimization.GeneralDeltaIP.AstraWalks.ordering
+
+-- Lemma H.3 (PROVED)
+#print GroupOptimization.GeneralDeltaIP.AstraWalks.Traversals
+#check GroupOptimization.GeneralDeltaIP.AstraWalks.traversals
+#print axioms GroupOptimization.GeneralDeltaIP.AstraWalks.traversals
+
+-- Lemma H.4 (PROVED)
+#print GroupOptimization.GeneralDeltaIP.AstraWalks.CloseFence
+#check GroupOptimization.GeneralDeltaIP.AstraWalks.closeFence
+#print axioms GroupOptimization.GeneralDeltaIP.AstraWalks.closeFence
+
+-- Lemma H.5 (PROVED)
+#print GroupOptimization.GeneralDeltaIP.AstraWalks.LinkedEnds
+#check GroupOptimization.GeneralDeltaIP.AstraWalks.linkedEnds
+#print axioms GroupOptimization.GeneralDeltaIP.AstraWalks.linkedEnds
+
+-- Lemma H.6 (PROVED)
+#print GroupOptimization.GeneralDeltaIP.AstraWalks.Thirds
+#check GroupOptimization.GeneralDeltaIP.AstraWalks.thirds
+#print axioms GroupOptimization.GeneralDeltaIP.AstraWalks.thirds
+
+-- Lemma H.7 (PROVED)
+#print GroupOptimization.GeneralDeltaIP.AstraWalks.DoubledGrid
+#check GroupOptimization.GeneralDeltaIP.AstraWalks.doubledGrid
+#print axioms GroupOptimization.GeneralDeltaIP.AstraWalks.doubledGrid
+
+-- Lemma H.8 (PROVED)
+#print GroupOptimization.GeneralDeltaIP.AstraWalks.Dense
+#check GroupOptimization.GeneralDeltaIP.AstraWalks.dense
+#print axioms GroupOptimization.GeneralDeltaIP.AstraWalks.dense
+
+-- Lemma H.9 (PROVED)
+#print GroupOptimization.GeneralDeltaIP.AstraWalks.Dichotomy
+#check GroupOptimization.GeneralDeltaIP.AstraWalks.dichotomy
+#print axioms GroupOptimization.GeneralDeltaIP.AstraWalks.dichotomy
+
+-- Lemma I.1 (PROVED)
+#print GroupOptimization.GeneralDeltaIP.AstraWalks.Ports.Basics
+#check GroupOptimization.GeneralDeltaIP.AstraWalks.Ports.basics
+#print axioms GroupOptimization.GeneralDeltaIP.AstraWalks.Ports.basics
+
+-- Lemma I.2 (PROVED)
+#print GroupOptimization.GeneralDeltaIP.AstraWalks.Signs.Unbalanced
+#check GroupOptimization.GeneralDeltaIP.AstraWalks.Signs.unbalanced
+#print axioms GroupOptimization.GeneralDeltaIP.AstraWalks.Signs.unbalanced
+
+-- Lemma I.3 (PROVED)
+#print GroupOptimization.GeneralDeltaIP.AstraWalks.Ports.NodeMenger
+#check GroupOptimization.GeneralDeltaIP.AstraWalks.Ports.nodeMenger
+#print axioms GroupOptimization.GeneralDeltaIP.AstraWalks.Ports.nodeMenger
+
+-- Lemma I.4 (PROVED)
+#print GroupOptimization.GeneralDeltaIP.AstraWalks.Ports.Characters
+#check GroupOptimization.GeneralDeltaIP.AstraWalks.Ports.characters
+#print axioms GroupOptimization.GeneralDeltaIP.AstraWalks.Ports.characters
+
+-- Lemma I.5 (PROVED)
+#print GroupOptimization.GeneralDeltaIP.AstraWalks.Ports.Pfaffians
+#check GroupOptimization.GeneralDeltaIP.AstraWalks.Ports.pfaffians
+#print axioms GroupOptimization.GeneralDeltaIP.AstraWalks.Ports.pfaffians
+
+-- Lemma I.6 (PROVED)
+#print GroupOptimization.GeneralDeltaIP.AstraWalks.Rational.RationalFunctions
+#check GroupOptimization.GeneralDeltaIP.AstraWalks.Rational.rationalFunctions
+#print axioms GroupOptimization.GeneralDeltaIP.AstraWalks.Rational.rationalFunctions
+
+-- Lemma I.7 (PROVED)
+#print GroupOptimization.GeneralDeltaIP.AstraWalks.Ports.Matchings
+#check GroupOptimization.GeneralDeltaIP.AstraWalks.Ports.matchings
+#print axioms GroupOptimization.GeneralDeltaIP.AstraWalks.Ports.matchings
+
+-- Lemma I.8 (PROVED)
+#print GroupOptimization.GeneralDeltaIP.AstraWalks.Ports.Fourier
+#check GroupOptimization.GeneralDeltaIP.AstraWalks.Ports.fourier
+#print axioms GroupOptimization.GeneralDeltaIP.AstraWalks.Ports.fourier
+
+-- Lemma I.9 (PROVED)
+#print GroupOptimization.GeneralDeltaIP.AstraWalks.Ports.DeleteObjects
+#check GroupOptimization.GeneralDeltaIP.AstraWalks.Ports.deleteObjects
+#print axioms GroupOptimization.GeneralDeltaIP.AstraWalks.Ports.deleteObjects
+
+-- Lemma I.10 (PROVED)
+#print GroupOptimization.GeneralDeltaIP.AstraWalks.Ports.WalkExpansion
+#check GroupOptimization.GeneralDeltaIP.AstraWalks.Ports.walkExpansion
+#print axioms GroupOptimization.GeneralDeltaIP.AstraWalks.Ports.walkExpansion
+
+-- Lemma I.11 (PROVED)
+#print GroupOptimization.GeneralDeltaIP.AstraWalks.Ports.PathRank
+#check GroupOptimization.GeneralDeltaIP.AstraWalks.Ports.pathRank
+#print axioms GroupOptimization.GeneralDeltaIP.AstraWalks.Ports.pathRank
+
+-- Lemma I.12 (PROVED)
+#print GroupOptimization.GeneralDeltaIP.AstraWalks.Ports.RankRestriction
+#check GroupOptimization.GeneralDeltaIP.AstraWalks.Ports.rankRestriction
+#print axioms GroupOptimization.GeneralDeltaIP.AstraWalks.Ports.rankRestriction
+
+-- Lemma I.13 (PROVED)
+#print GroupOptimization.GeneralDeltaIP.AstraWalks.Ports.FailedTests
+#check GroupOptimization.GeneralDeltaIP.AstraWalks.Ports.failedTests
+#print axioms GroupOptimization.GeneralDeltaIP.AstraWalks.Ports.failedTests
+
+-- Proposition I.14 (PROVED)
+#print GroupOptimization.GeneralDeltaIP.AstraWalks.Ports.Difference
+#check GroupOptimization.GeneralDeltaIP.AstraWalks.Ports.difference
+#print axioms GroupOptimization.GeneralDeltaIP.AstraWalks.Ports.difference
+
+-- Proposition I.15 (PROVED)
+#print GroupOptimization.GeneralDeltaIP.AstraWalks.Ports.Dependent
+#check GroupOptimization.GeneralDeltaIP.AstraWalks.Ports.dependent
+#print axioms GroupOptimization.GeneralDeltaIP.AstraWalks.Ports.dependent
+
+-- Lemma I.16 (PROVED)
+#print GroupOptimization.GeneralDeltaIP.AstraWalks.Network.Blocking
+#check GroupOptimization.GeneralDeltaIP.AstraWalks.Network.blocking
+#print axioms GroupOptimization.GeneralDeltaIP.AstraWalks.Network.blocking
+
+-- Lemma I.17 (PROVED)
+#print GroupOptimization.GeneralDeltaIP.AstraWalks.Ports.Stabilize
+#check GroupOptimization.GeneralDeltaIP.AstraWalks.Ports.stabilize
+#print axioms GroupOptimization.GeneralDeltaIP.AstraWalks.Ports.stabilize
+
+-- Lemma I.18 (PROVED)
+#print GroupOptimization.GeneralDeltaIP.AstraWalks.Ports.Wedges
+#check GroupOptimization.GeneralDeltaIP.AstraWalks.Ports.wedges
+#print axioms GroupOptimization.GeneralDeltaIP.AstraWalks.Ports.wedges
+
+-- Lemma I.19 (PROVED)
+#print GroupOptimization.GeneralDeltaIP.AstraWalks.Ports.Variation
+#check GroupOptimization.GeneralDeltaIP.AstraWalks.Ports.variation_identity
+#print axioms GroupOptimization.GeneralDeltaIP.AstraWalks.Ports.variation_identity
+
+-- Lemma I.20 (PROVED)
+#print GroupOptimization.GeneralDeltaIP.AstraWalks.Ports.Theta
+#check GroupOptimization.GeneralDeltaIP.AstraWalks.Ports.theta
+#print axioms GroupOptimization.GeneralDeltaIP.AstraWalks.Ports.theta
+
+-- Lemma I.21 (PROVED)
+#print GroupOptimization.GeneralDeltaIP.AstraWalks.Ports.VertexSets
+#check GroupOptimization.GeneralDeltaIP.AstraWalks.Ports.vertexSets
+#print axioms GroupOptimization.GeneralDeltaIP.AstraWalks.Ports.vertexSets
+
+-- Lemma I.22 (PROVED)
+#print GroupOptimization.GeneralDeltaIP.AstraWalks.Ports.FewMixed
+#check GroupOptimization.GeneralDeltaIP.AstraWalks.Ports.fewMixed
+#print axioms GroupOptimization.GeneralDeltaIP.AstraWalks.Ports.fewMixed
+
+-- Lemma J.1 (PROVED)
+#print GroupOptimization.GeneralDeltaIP.AstraWalks.Returns.Shifts
+#check GroupOptimization.GeneralDeltaIP.AstraWalks.Returns.shifts
+#print axioms GroupOptimization.GeneralDeltaIP.AstraWalks.Returns.shifts
+
+-- Lemma J.2 (PROVED)
+#print GroupOptimization.GeneralDeltaIP.AstraWalks.Returns.Thinning
+#check GroupOptimization.GeneralDeltaIP.AstraWalks.Returns.thinning
+#print axioms GroupOptimization.GeneralDeltaIP.AstraWalks.Returns.thinning
+
+-- Lemma J.3 (PROVED)
+#print GroupOptimization.GeneralDeltaIP.AstraWalks.Returns.Atoms.Marking
+#check GroupOptimization.GeneralDeltaIP.AstraWalks.Returns.Atoms.marking
+#print axioms GroupOptimization.GeneralDeltaIP.AstraWalks.Returns.Atoms.marking
+
+-- Lemma J.4 (PROVED)
+#print GroupOptimization.GeneralDeltaIP.AstraWalks.Returns.Atoms.Damage
+#check GroupOptimization.GeneralDeltaIP.AstraWalks.Returns.Atoms.damage
+#print axioms GroupOptimization.GeneralDeltaIP.AstraWalks.Returns.Atoms.damage
+
+-- Lemma J.5 (PROVED)
+#print GroupOptimization.GeneralDeltaIP.AstraWalks.Returns.Sector
+#check GroupOptimization.GeneralDeltaIP.AstraWalks.Returns.sector
+#print axioms GroupOptimization.GeneralDeltaIP.AstraWalks.Returns.sector
+
+-- Lemma J.6 (PROVED)
+#print GroupOptimization.GeneralDeltaIP.AstraWalks.Returns.Cuts.ReturnNetwork
+#check GroupOptimization.GeneralDeltaIP.AstraWalks.Returns.Cuts.returnNetwork
+#print axioms GroupOptimization.GeneralDeltaIP.AstraWalks.Returns.Cuts.returnNetwork
+
+-- Lemma J.7 (PROVED)
+#print GroupOptimization.GeneralDeltaIP.AstraWalks.Returns.AnchoredFence
+#check GroupOptimization.GeneralDeltaIP.AstraWalks.Returns.anchoredFence
+#print axioms GroupOptimization.GeneralDeltaIP.AstraWalks.Returns.anchoredFence
+
+-- Lemma K.1 (PROVED)
+#print GroupOptimization.GeneralDeltaIP.AstraWalks.Signs.Projection
+#check GroupOptimization.GeneralDeltaIP.AstraWalks.Signs.projection
+#print axioms GroupOptimization.GeneralDeltaIP.AstraWalks.Signs.projection
+
+-- Lemma K.2 (PROVED)
+#print GroupOptimization.GeneralDeltaIP.AstraWalks.Marks.Linking
+#check GroupOptimization.GeneralDeltaIP.AstraWalks.Marks.linking
+#print axioms GroupOptimization.GeneralDeltaIP.AstraWalks.Marks.linking
+
+-- Lemma K.3 (PROVED)
+#print GroupOptimization.GeneralDeltaIP.AstraWalks.Marks.Losses
+#check GroupOptimization.GeneralDeltaIP.AstraWalks.Marks.losses
+#print axioms GroupOptimization.GeneralDeltaIP.AstraWalks.Marks.losses
+
+-- Lemma K.5 (PROVED)
+#print GroupOptimization.GeneralDeltaIP.AstraWalks.Contacts.DenseFence
+#check GroupOptimization.GeneralDeltaIP.AstraWalks.Contacts.denseFence
+#print axioms GroupOptimization.GeneralDeltaIP.AstraWalks.Contacts.denseFence
+
+-- Lemma K.6 (PROVED)
+#print GroupOptimization.GeneralDeltaIP.AstraWalks.Contacts.Representatives
+#check GroupOptimization.GeneralDeltaIP.AstraWalks.Contacts.representatives
+#print axioms GroupOptimization.GeneralDeltaIP.AstraWalks.Contacts.representatives
+
+-- Lemma K.7 (PROVED)
+#print GroupOptimization.GeneralDeltaIP.AstraWalks.Contacts.MarkCycles
+#check GroupOptimization.GeneralDeltaIP.AstraWalks.Contacts.markCycles
+#print axioms GroupOptimization.GeneralDeltaIP.AstraWalks.Contacts.markCycles
+
+-- Lemma K.8 (PROVED)
+#print GroupOptimization.GeneralDeltaIP.AstraWalks.Contacts.MarkFence
+#check GroupOptimization.GeneralDeltaIP.AstraWalks.Contacts.markFence
+#print axioms GroupOptimization.GeneralDeltaIP.AstraWalks.Contacts.markFence
+
+-- Lemma K.9 (PROVED)
+#print GroupOptimization.GeneralDeltaIP.AstraWalks.Orbits.OrbitsLaw
+#check GroupOptimization.GeneralDeltaIP.AstraWalks.Orbits.orbitsLaw
+#print axioms GroupOptimization.GeneralDeltaIP.AstraWalks.Orbits.orbitsLaw
+
+-- Lemma K.10 (PROVED)
+#print GroupOptimization.GeneralDeltaIP.AstraWalks.Orbits.Shift
+#check GroupOptimization.GeneralDeltaIP.AstraWalks.Orbits.shift
+#print axioms GroupOptimization.GeneralDeltaIP.AstraWalks.Orbits.shift
+
+-- Lemma K.11 (PROVED)
+#print GroupOptimization.GeneralDeltaIP.AstraWalks.Orbits.Paired
+#check GroupOptimization.GeneralDeltaIP.AstraWalks.Orbits.paired
+#print axioms GroupOptimization.GeneralDeltaIP.AstraWalks.Orbits.paired
+
+-- Lemma K.12 (PROVED)
+#print GroupOptimization.GeneralDeltaIP.AstraWalks.Marks.SelectMarks
+#check GroupOptimization.GeneralDeltaIP.AstraWalks.Marks.selectMarks
+#print axioms GroupOptimization.GeneralDeltaIP.AstraWalks.Marks.selectMarks
+
+-- Lemma L.1 (PROVED)
+#print GroupOptimization.GeneralDeltaIP.AstraWalks.Trails.Extension
+#check GroupOptimization.GeneralDeltaIP.AstraWalks.Trails.extension
+#print axioms GroupOptimization.GeneralDeltaIP.AstraWalks.Trails.extension
+
+-- Lemma L.2 (PROVED)
+#print GroupOptimization.GeneralDeltaIP.AstraWalks.Trails.Euler
+#check GroupOptimization.GeneralDeltaIP.AstraWalks.Trails.euler
+#print axioms GroupOptimization.GeneralDeltaIP.AstraWalks.Trails.euler
+
+-- Lemma L.3 (PROVED)
+#print GroupOptimization.GeneralDeltaIP.AstraWalks.Trails.Tour.DisjointWitnesses
+#check GroupOptimization.GeneralDeltaIP.AstraWalks.Trails.Tour.disjointWitnesses
+#print axioms GroupOptimization.GeneralDeltaIP.AstraWalks.Trails.Tour.disjointWitnesses
+
+-- Lemma L.4 (PROVED)
+#print GroupOptimization.GeneralDeltaIP.AstraWalks.Trails.Tour.OrderlyContacts
+#check GroupOptimization.GeneralDeltaIP.AstraWalks.Trails.Tour.orderlyContacts
+#print axioms GroupOptimization.GeneralDeltaIP.AstraWalks.Trails.Tour.orderlyContacts
+
+-- Lemma L.5 (PROVED)
+#print GroupOptimization.GeneralDeltaIP.AstraWalks.Trails.Tour.ParallelChains
+#check GroupOptimization.GeneralDeltaIP.AstraWalks.Trails.Tour.parallelChains
+#print axioms GroupOptimization.GeneralDeltaIP.AstraWalks.Trails.Tour.parallelChains
+
+-- Lemma L.6 (PROVED)
+#print GroupOptimization.GeneralDeltaIP.AstraWalks.Trails.Tour.ParallelReturns
+#check GroupOptimization.GeneralDeltaIP.AstraWalks.Trails.Tour.parallelReturns
+#print axioms GroupOptimization.GeneralDeltaIP.AstraWalks.Trails.Tour.parallelReturns
+
+-- Lemma L.7 (PROVED)
+#print GroupOptimization.GeneralDeltaIP.AstraWalks.Trails.Tour.LinkageBound
+#check GroupOptimization.GeneralDeltaIP.AstraWalks.Trails.Tour.linkageBound
+#print axioms GroupOptimization.GeneralDeltaIP.AstraWalks.Trails.Tour.linkageBound
+
+-- Lemma M.1 (PROVED)
+#print GroupOptimization.GeneralDeltaIP.AstraWalks.ChangesCone
+#check GroupOptimization.GeneralDeltaIP.AstraWalks.changesCone
+#print axioms GroupOptimization.GeneralDeltaIP.AstraWalks.changesCone
+
+-- Lemma M.2 (PROVED)
+#print GroupOptimization.GeneralDeltaIP.AstraWalks.Projection
+#check GroupOptimization.GeneralDeltaIP.AstraWalks.projection
+#print axioms GroupOptimization.GeneralDeltaIP.AstraWalks.projection
+
+-- Lemma M.3 (PROVED)
+#print GroupOptimization.GeneralDeltaIP.AstraWalks.Improvement
+#check GroupOptimization.GeneralDeltaIP.AstraWalks.improvement
+#print axioms GroupOptimization.GeneralDeltaIP.AstraWalks.improvement
+
+-- Lemma M.4 (PROVED)
+#print GroupOptimization.GeneralDeltaIP.AstraWalks.ImprovementCount
+#check GroupOptimization.GeneralDeltaIP.AstraWalks.improvementCount
+#print axioms GroupOptimization.GeneralDeltaIP.AstraWalks.improvementCount
+
+-- Lemma M.5 (PROVED)
+#print GroupOptimization.GeneralDeltaIP.AstraWalks.MW.Multiplicative
+#check GroupOptimization.GeneralDeltaIP.AstraWalks.MW.multiplicative
+#print axioms GroupOptimization.GeneralDeltaIP.AstraWalks.MW.multiplicative
+
+-- Lemma M.6 (PROVED)
+#print GroupOptimization.GeneralDeltaIP.AstraWalks.PathRounding
+#check GroupOptimization.GeneralDeltaIP.AstraWalks.pathRounding
+#print axioms GroupOptimization.GeneralDeltaIP.AstraWalks.pathRounding
+
+-- Lemma M.7 (PROVED)
+#print GroupOptimization.GeneralDeltaIP.AstraWalks.CheapSubgraph
+#check GroupOptimization.GeneralDeltaIP.AstraWalks.cheapSubgraph
+#print axioms GroupOptimization.GeneralDeltaIP.AstraWalks.cheapSubgraph
+
+-- Lemma N.1 (PROVED)
+#print GroupOptimization.GeneralDeltaIP.AstraWalks.Cells.ExactDiagram
+#check GroupOptimization.GeneralDeltaIP.AstraWalks.Cells.exactDiagram
+#print axioms GroupOptimization.GeneralDeltaIP.AstraWalks.Cells.exactDiagram
+
+-- Lemma N.2 (PROVED)
+#print GroupOptimization.GeneralDeltaIP.AstraWalks.CenterPotential
+#check GroupOptimization.GeneralDeltaIP.AstraWalks.centerPotential
+#print axioms GroupOptimization.GeneralDeltaIP.AstraWalks.centerPotential
+
+-- Lemma N.3 (PROVED)
+#print GroupOptimization.GeneralDeltaIP.AstraWalks.Cells.SparseCuts
+#check GroupOptimization.GeneralDeltaIP.AstraWalks.Cells.sparseCuts
+#print axioms GroupOptimization.GeneralDeltaIP.AstraWalks.Cells.sparseCuts
+
+-- Lemma N.4 (PROVED)
+#print GroupOptimization.GeneralDeltaIP.AstraWalks.Cells.Leaf.LeafData
+#check GroupOptimization.GeneralDeltaIP.AstraWalks.Cells.Leaf.leafData
+#print axioms GroupOptimization.GeneralDeltaIP.AstraWalks.Cells.Leaf.leafData
+
+-- Lemma N.5 (PROVED)
+#print GroupOptimization.GeneralDeltaIP.AstraWalks.Cells.Portions.GoodBalls
+#check GroupOptimization.GeneralDeltaIP.AstraWalks.Cells.Portions.goodBalls
+#print axioms GroupOptimization.GeneralDeltaIP.AstraWalks.Cells.Portions.goodBalls
+
+-- Lemma N.6 (PROVED)
+#print GroupOptimization.GeneralDeltaIP.AstraWalks.Cells.Portions.SelectedHeads
+#check GroupOptimization.GeneralDeltaIP.AstraWalks.Cells.Portions.selectedHeads
+#print axioms GroupOptimization.GeneralDeltaIP.AstraWalks.Cells.Portions.selectedHeads
+
+-- Lemma N.7 (PROVED)
+#print GroupOptimization.GeneralDeltaIP.AstraWalks.Cells.Portions.OneStep
+#check GroupOptimization.GeneralDeltaIP.AstraWalks.Cells.Portions.oneStep
+#print axioms GroupOptimization.GeneralDeltaIP.AstraWalks.Cells.Portions.oneStep
+
+-- Lemma N.8 (PROVED)
+#print GroupOptimization.GeneralDeltaIP.AstraWalks.Cells.Portions.EmptyLeaf
+#check GroupOptimization.GeneralDeltaIP.AstraWalks.Cells.Portions.emptyLeaf
+#print axioms GroupOptimization.GeneralDeltaIP.AstraWalks.Cells.Portions.emptyLeaf
+
+-- Lemma O.1 (PROVED)
+#print GroupOptimization.GeneralDeltaIP.AstraWalks.Density
+#check GroupOptimization.GeneralDeltaIP.AstraWalks.density
+#print axioms GroupOptimization.GeneralDeltaIP.AstraWalks.density
+
+-- Lemma O.2 (PROVED)
+#print GroupOptimization.GeneralDeltaIP.AstraWalks.LinearForms
+#check GroupOptimization.GeneralDeltaIP.AstraWalks.linearForms
+#print axioms GroupOptimization.GeneralDeltaIP.AstraWalks.linearForms
+
+-- Lemma O.3 (PROVED)
+#print GroupOptimization.GeneralDeltaIP.AstraWalks.OneTest
+#check GroupOptimization.GeneralDeltaIP.AstraWalks.oneTest
+#print axioms GroupOptimization.GeneralDeltaIP.AstraWalks.oneTest
+
+-- Lemma O.4 (PROVED)
+#print GroupOptimization.GeneralDeltaIP.AstraWalks.SeveralTests
+#check GroupOptimization.GeneralDeltaIP.AstraWalks.severalTests
+#print axioms GroupOptimization.GeneralDeltaIP.AstraWalks.severalTests
+
+-- Lemma P.1 (PROVED)
+#print GroupOptimization.GeneralDeltaIP.AstraWalks.Classes
+#check GroupOptimization.GeneralDeltaIP.AstraWalks.classes
+#print axioms GroupOptimization.GeneralDeltaIP.AstraWalks.classes
+
+-- Lemma P.2 (PROVED)
+#print GroupOptimization.GeneralDeltaIP.AstraWalks.Protect
+#check GroupOptimization.GeneralDeltaIP.AstraWalks.protect
+#print axioms GroupOptimization.GeneralDeltaIP.AstraWalks.protect
+
+-- Proposition P.3 (PROVED)
+#print GroupOptimization.GeneralDeltaIP.AstraWalks.PrimaryTest
+#check GroupOptimization.GeneralDeltaIP.AstraWalks.primaryTest
+#print axioms GroupOptimization.GeneralDeltaIP.AstraWalks.primaryTest
+
+-- Lemma P.5 (PROVED)
+#print GroupOptimization.GeneralDeltaIP.AstraWalks.ManyBlocks
+#check GroupOptimization.GeneralDeltaIP.AstraWalks.manyBlocks
+#print axioms GroupOptimization.GeneralDeltaIP.AstraWalks.manyBlocks
+
+-- Lemma P.6 (PROVED)
+#print GroupOptimization.GeneralDeltaIP.AstraWalks.OneBlock
+#check GroupOptimization.GeneralDeltaIP.AstraWalks.oneBlock
+#print axioms GroupOptimization.GeneralDeltaIP.AstraWalks.oneBlock
+
+-- Lemma P.7 (PROVED)
+#print GroupOptimization.GeneralDeltaIP.AstraWalks.LargeRewards
+#check GroupOptimization.GeneralDeltaIP.AstraWalks.largeRewards
+#print axioms GroupOptimization.GeneralDeltaIP.AstraWalks.largeRewards
+
+-- Lemma P.8 (PROVED)
+#print GroupOptimization.GeneralDeltaIP.AstraWalks.Shrinking
+#check GroupOptimization.GeneralDeltaIP.AstraWalks.shrinking
+#print axioms GroupOptimization.GeneralDeltaIP.AstraWalks.shrinking
+
+-- Full column rank special case (PROVED)
 #print GroupOptimization.GeneralDeltaIP.GeneralDelta
 #check GroupOptimization.GeneralDeltaIP.generalDelta
 #print axioms GroupOptimization.GeneralDeltaIP.generalDelta

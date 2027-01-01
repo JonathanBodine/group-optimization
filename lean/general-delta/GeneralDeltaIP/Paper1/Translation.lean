@@ -19,7 +19,7 @@ def shifted : Labelling.{0} I.N :=
   ⟨I.L.m,I.L.G,I.L.add,I.L.e,I.L.γ,I.L.r - evaluate I.L.γ a.lo⟩
 
 def source : Source I.N :=
-  ⟨a.B.p,a.B.H,a.B.H *ᵥ (a.x - a.lo),a.shifted,a.u,price D g a.w,radix D g I.N⟩
+  ⟨a.B.p,a.B.H,a.B.H *ᵥ (a.x - a.lo),a.shifted,a.u,price D g a.w,2 + ∑ i, (a.u i).toNat⟩
 
 theorem orth : Binary.dual (Cap.rowSpace a.B.H) = I.space := by
   rw [a.B.eq,Binary.dual_dual]
@@ -55,12 +55,15 @@ theorem nonneg : 0 ≤ a.u := a.inside.1.trans a.inside.2
 
 theorem valid_source (h : I.Promised D g) : a.source.Valid D g (constant D g) := by
   refine ⟨a.B.full,?_,h.2.2,a.nonneg,fun i ↦ (a.width i).trans (Int.ofNat_le.mpr (small ..)),
-    by change 2 ≤ radix D g I.N; unfold radix; omega,?_⟩
+    by change 2 ≤ 2 + ∑ i, (a.u i).toNat; omega,?_⟩
   · change Cap.rho (Cap.rowSpace a.B.H) ≤ D
     rw [a.B.eq,Cap.rho_dual]
     exact Cap.rho_le_iff.mpr h.2.1
   intro j
-  exact lt_of_le_of_lt (a.width j) (Int.ofNat_lt.mpr (by change _ < radix D g I.N; unfold radix; omega))
+  have b : (a.u j).toNat ≤ ∑ i, (a.u i).toNat :=
+    Finset.single_le_sum (f := fun i ↦ (a.u i).toNat) (fun _ _ ↦ Nat.zero_le _) (Finset.mem_univ j)
+  change a.u j < ((2 + ∑ i, (a.u i).toNat : ℕ) : ℤ)
+  omega
 
 theorem localized : I.localized D g a.x a.w a.lo a.source :=
   ⟨a.inside,a.nonneg,fun i ↦ (a.width i).trans_eq (by simp [delta,mul_assoc]),

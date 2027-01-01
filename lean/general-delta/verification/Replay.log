@@ -1,4 +1,312 @@
-Verified the independent challenge and equality (9311 declarations).
+Verified the independent challenge and equality (9333 declarations).
+Checked GroupOptimization.GeneralDeltaIP.Astra.labelledIP against GroupOptimization.GeneralDeltaIP.Astra.LabelledIP.
+Checked GroupOptimization.GeneralDeltaIP.Astra.boxOptimization against GroupOptimization.GeneralDeltaIP.Astra.BoxOptimization.
+Checked GroupOptimization.GeneralDeltaIP.Astra.Shore.spacesAlongTree against GroupOptimization.GeneralDeltaIP.Astra.Shore.SpacesAlongTree.
+Checked GroupOptimization.GeneralDeltaIP.Astra.boxPricing against GroupOptimization.GeneralDeltaIP.Astra.BoxPricing.
+Checked GroupOptimization.GeneralDeltaIP.Astra.distances against GroupOptimization.GeneralDeltaIP.Astra.Distances.
+Checked GroupOptimization.GeneralDeltaIP.Astra.regularSpaces against GroupOptimization.GeneralDeltaIP.Astra.RegularSpaces.
+Checked GroupOptimization.GeneralDeltaIP.Astra.latticeDuality against GroupOptimization.GeneralDeltaIP.Astra.LatticeDuality.
+Checked GroupOptimization.GeneralDeltaIP.Astra.Chart.charts against GroupOptimization.GeneralDeltaIP.Astra.Chart.Charts.
+Checked GroupOptimization.GeneralDeltaIP.Astra.projectionAndReduction against GroupOptimization.GeneralDeltaIP.Astra.ProjectionAndReduction.
+Checked GroupOptimization.GeneralDeltaIP.Paper.S2.Common.magnitudes against GroupOptimization.GeneralDeltaIP.Paper.S2.Common.Magnitudes.
+Checked GroupOptimization.GeneralDeltaIP.Astra.narrowBoxes against GroupOptimization.GeneralDeltaIP.Astra.NarrowBoxes.
+Checked GroupOptimization.GeneralDeltaIP.Astra.circuitClipping against GroupOptimization.GeneralDeltaIP.Astra.CircuitClipping.
+Checked GroupOptimization.GeneralDeltaIP.Astra.nearRegular against GroupOptimization.GeneralDeltaIP.Astra.NearRegular.
+Checked GroupOptimization.GeneralDeltaIP.Astra.Approx.approximation against GroupOptimization.GeneralDeltaIP.Astra.Approx.Approximation.
+Checked GroupOptimization.GeneralDeltaIP.Astra.Approx.consequence against GroupOptimization.GeneralDeltaIP.Astra.Approx.Consequence.
+Checked GroupOptimization.GeneralDeltaIP.Astra.Systems.signedBox against GroupOptimization.GeneralDeltaIP.Astra.Systems.SignedBox.
+Checked GroupOptimization.GeneralDeltaIP.Astra.Systems.interface against GroupOptimization.GeneralDeltaIP.Astra.Systems.Interface.
+Checked GroupOptimization.GeneralDeltaIP.Astra.Shore.tableRule against GroupOptimization.GeneralDeltaIP.Astra.Shore.TableRule.
+Checked GroupOptimization.GeneralDeltaIP.Astra.Shore.counting against GroupOptimization.GeneralDeltaIP.Astra.Shore.Counting.
+Checked GroupOptimization.GeneralDeltaIP.Astra.Regular.basic against GroupOptimization.GeneralDeltaIP.Astra.Regular.Basic.
+Checked GroupOptimization.GeneralDeltaIP.Astra.Regular.reduction against GroupOptimization.GeneralDeltaIP.Astra.Regular.Reduction.
+Checked GroupOptimization.GeneralDeltaIP.Astra.Regular.drop against GroupOptimization.GeneralDeltaIP.Astra.Regular.Drop.
+Checked GroupOptimization.GeneralDeltaIP.Astra.Regular.lipschitz against GroupOptimization.GeneralDeltaIP.Astra.Regular.Lipschitz.
+Checked GroupOptimization.GeneralDeltaIP.Astra.Regular.sharpLayers against GroupOptimization.GeneralDeltaIP.Astra.Regular.SharpLayers.
+Checked GroupOptimization.GeneralDeltaIP.Astra.Regular.sharpDistance against GroupOptimization.GeneralDeltaIP.Astra.Regular.SharpDistance.
+Checked GroupOptimization.GeneralDeltaIP.Astra.Regular.Link.linking against GroupOptimization.GeneralDeltaIP.Astra.Regular.Link.Linking.
+Checked GroupOptimization.GeneralDeltaIP.Astra.Regular.exclusion against GroupOptimization.GeneralDeltaIP.Astra.Regular.Exclusion.
+Checked GroupOptimization.GeneralDeltaIP.Astra.Regular.layerPacking against GroupOptimization.GeneralDeltaIP.Astra.Regular.LayerPacking.
+Checked GroupOptimization.GeneralDeltaIP.Astra.Regular.sums against GroupOptimization.GeneralDeltaIP.Astra.Regular.Sums.
+Checked GroupOptimization.GeneralDeltaIP.Paper.S3.attachment against GroupOptimization.GeneralDeltaIP.Paper.S3.Attachment.
+Checked GroupOptimization.GeneralDeltaIP.Astra.Regular.signedTrees against GroupOptimization.GeneralDeltaIP.Astra.Regular.SignedTrees.
+Checked GroupOptimization.GeneralDeltaIP.Astra.Regular.Tree.sides against GroupOptimization.GeneralDeltaIP.Astra.Regular.Tree.Sides.
+Checked GroupOptimization.GeneralDeltaIP.Astra.Regular.Readout.calculus against GroupOptimization.GeneralDeltaIP.Astra.Regular.Readout.Calculus.
+Checked GroupOptimization.GeneralDeltaIP.Astra.Regular.Readout.graphicReadout against GroupOptimization.GeneralDeltaIP.Astra.Regular.Readout.GraphicReadout.
+Checked GroupOptimization.GeneralDeltaIP.Astra.Regular.distanceReductions against GroupOptimization.GeneralDeltaIP.Astra.Regular.DistanceReductions.
+Checked GroupOptimization.GeneralDeltaIP.Astra.Regular.stability against GroupOptimization.GeneralDeltaIP.Astra.Regular.Stability.
+Checked GroupOptimization.GeneralDeltaIP.Paper.S3.localComparison against GroupOptimization.GeneralDeltaIP.Paper.S3.LocalComparison.
+Checked GroupOptimization.GeneralDeltaIP.Paper.S3.finiteReplacement against GroupOptimization.GeneralDeltaIP.Paper.S3.FiniteReplacement.
+Checked GroupOptimization.GeneralDeltaIP.Astra.Regular.minimalSequence against GroupOptimization.GeneralDeltaIP.Astra.Regular.MinimalSequence.
+Checked GroupOptimization.GeneralDeltaIP.Paper.S3.graphicClique against GroupOptimization.GeneralDeltaIP.Paper.S3.GraphicClique.
+Checked GroupOptimization.GeneralDeltaIP.Astra.Regular.Geelen.gainClique against GroupOptimization.GeneralDeltaIP.Astra.Regular.Geelen.GainClique.
+Checked GroupOptimization.GeneralDeltaIP.Astra.Regular.gainBalance against GroupOptimization.GeneralDeltaIP.Astra.Regular.GainBalance.
+Checked GroupOptimization.GeneralDeltaIP.Astra.Regular.hubLocalization against GroupOptimization.GeneralDeltaIP.Astra.Regular.HubLocalization.
+Checked GroupOptimization.GeneralDeltaIP.Astra.Regular.largeCliques against GroupOptimization.GeneralDeltaIP.Astra.Regular.LargeCliques.
+Checked GroupOptimization.GeneralDeltaIP.Astra.Regular.noClique against GroupOptimization.GeneralDeltaIP.Astra.Regular.NoClique.
+Checked GroupOptimization.GeneralDeltaIP.Astra.Regular.FiniteGrid.gridMinor against GroupOptimization.GeneralDeltaIP.Astra.Regular.FiniteGrid.GridMinor.
+Checked GroupOptimization.GeneralDeltaIP.Astra.Regular.smallSides against GroupOptimization.GeneralDeltaIP.Astra.Regular.SmallSides.
+Checked GroupOptimization.GeneralDeltaIP.Astra.Regular.gridGrowth against GroupOptimization.GeneralDeltaIP.Astra.Regular.GridGrowth.
+Checked GroupOptimization.GeneralDeltaIP.Astra.Regular.walls against GroupOptimization.GeneralDeltaIP.Astra.Regular.Walls.
+Checked GroupOptimization.GeneralDeltaIP.Paper.S3.Subwall.linearOrder against GroupOptimization.GeneralDeltaIP.Paper.S3.Subwall.LinearOrder.
+Checked GroupOptimization.GeneralDeltaIP.Astra.Regular.wallSequence against GroupOptimization.GeneralDeltaIP.Astra.Regular.WallSequence.
+Checked GroupOptimization.GeneralDeltaIP.Astra.Disk.disjointBlocks against GroupOptimization.GeneralDeltaIP.Astra.Disk.DisjointBlocks.
+Checked GroupOptimization.GeneralDeltaIP.Astra.Disk.twoPointClusters against GroupOptimization.GeneralDeltaIP.Astra.Disk.TwoPointClusters.
+Checked GroupOptimization.GeneralDeltaIP.Astra.Disk.sparseReadings against GroupOptimization.GeneralDeltaIP.Astra.Disk.SparseReadings.
+Checked GroupOptimization.GeneralDeltaIP.Paper.S3.simultaneousBlocks against GroupOptimization.GeneralDeltaIP.Paper.S3.SimultaneousBlocks.
+Checked GroupOptimization.GeneralDeltaIP.Astra.Disk.boundedPatch against GroupOptimization.GeneralDeltaIP.Astra.Disk.BoundedPatch.
+Checked GroupOptimization.GeneralDeltaIP.Astra.Disk.wallsOrBounded against GroupOptimization.GeneralDeltaIP.Astra.Disk.WallsOrBounded.
+Checked GroupOptimization.GeneralDeltaIP.Astra.Disk.wallSearch against GroupOptimization.GeneralDeltaIP.Astra.Disk.WallSearch.
+Checked GroupOptimization.GeneralDeltaIP.Astra.Disk.divisionSearch against GroupOptimization.GeneralDeltaIP.Astra.Disk.DivisionSearch.
+Checked GroupOptimization.GeneralDeltaIP.Astra.Disk.jordanCrosscuts against GroupOptimization.GeneralDeltaIP.Astra.Disk.JordanCrosscuts.
+Checked GroupOptimization.GeneralDeltaIP.Astra.Disk.annuli against GroupOptimization.GeneralDeltaIP.Astra.Disk.Annuli.
+Checked GroupOptimization.GeneralDeltaIP.Astra.Disk.drawCompass against GroupOptimization.GeneralDeltaIP.Astra.Disk.DrawCompass.
+Checked GroupOptimization.GeneralDeltaIP.Astra.Disk.drawConfiguration against GroupOptimization.GeneralDeltaIP.Astra.Disk.DrawConfiguration.
+Checked GroupOptimization.GeneralDeltaIP.Astra.Disk.uniquePartitions against GroupOptimization.GeneralDeltaIP.Astra.Disk.UniquePartitions.
+Checked GroupOptimization.GeneralDeltaIP.Astra.Disk.allBases against GroupOptimization.GeneralDeltaIP.Astra.Disk.AllBases.
+Checked GroupOptimization.GeneralDeltaIP.Astra.Disk.wholeChart against GroupOptimization.GeneralDeltaIP.Astra.Disk.WholeChart.
+Checked GroupOptimization.GeneralDeltaIP.Astra.Disk.dualGrid against GroupOptimization.GeneralDeltaIP.Astra.Disk.DualGrid.
+Checked GroupOptimization.GeneralDeltaIP.Astra.Disk.boundaryTests against GroupOptimization.GeneralDeltaIP.Astra.Disk.BoundaryTests.
+Checked GroupOptimization.GeneralDeltaIP.Astra.Disk.embeddedCylinder against GroupOptimization.GeneralDeltaIP.Astra.Disk.EmbeddedCylinder.
+Checked GroupOptimization.GeneralDeltaIP.Astra.Disk.embeddedTransport against GroupOptimization.GeneralDeltaIP.Astra.Disk.EmbeddedTransport.
+Checked GroupOptimization.GeneralDeltaIP.Astra.Disk.embeddedConfigurations against GroupOptimization.GeneralDeltaIP.Astra.Disk.EmbeddedConfigurations.
+Checked GroupOptimization.GeneralDeltaIP.Astra.Approx.splitDistance against GroupOptimization.GeneralDeltaIP.Astra.Approx.SplitDistance.
+Checked GroupOptimization.GeneralDeltaIP.Astra.Approx.capOneFacts against GroupOptimization.GeneralDeltaIP.Astra.Approx.CapOneFacts.
+Checked GroupOptimization.GeneralDeltaIP.Astra.Approx.splitDefect against GroupOptimization.GeneralDeltaIP.Astra.Approx.SplitDefect.
+Checked GroupOptimization.GeneralDeltaIP.Astra.Stars.Expose.construction against GroupOptimization.GeneralDeltaIP.Astra.Stars.Expose.Construction.
+Checked GroupOptimization.GeneralDeltaIP.Astra.Approx.Terminal.test against GroupOptimization.GeneralDeltaIP.Astra.Approx.Terminal.Test.
+Checked GroupOptimization.GeneralDeltaIP.Astra.Approx.substituted against GroupOptimization.GeneralDeltaIP.Astra.Approx.Substituted.
+Checked GroupOptimization.GeneralDeltaIP.Astra.Approx.nestedSigning against GroupOptimization.GeneralDeltaIP.Astra.Approx.NestedSigning.
+Checked GroupOptimization.GeneralDeltaIP.Astra.Stars.signedLift against GroupOptimization.GeneralDeltaIP.Astra.Stars.SignedLift.
+Checked GroupOptimization.GeneralDeltaIP.Astra.Approx.Center.absorb against GroupOptimization.GeneralDeltaIP.Astra.Approx.Center.Absorb.
+Checked GroupOptimization.GeneralDeltaIP.Astra.Approx.Center.components against GroupOptimization.GeneralDeltaIP.Astra.Approx.Center.Components.
+Checked GroupOptimization.GeneralDeltaIP.Astra.Approx.smallCharts against GroupOptimization.GeneralDeltaIP.Astra.Approx.SmallCharts.
+Checked GroupOptimization.GeneralDeltaIP.Astra.Endpoints.terminalDifferences against GroupOptimization.GeneralDeltaIP.Astra.Endpoints.TerminalDifferences.
+Checked GroupOptimization.GeneralDeltaIP.Astra.Host.split against GroupOptimization.GeneralDeltaIP.Astra.Host.Split.
+Checked GroupOptimization.GeneralDeltaIP.Astra.Three.threeTerminals against GroupOptimization.GeneralDeltaIP.Astra.Three.ThreeTerminals.
+Checked GroupOptimization.GeneralDeltaIP.Astra.Planar.exchangeProperty against GroupOptimization.GeneralDeltaIP.Astra.Planar.ExchangeProperty.
+Checked GroupOptimization.GeneralDeltaIP.Astra.Planar.twoTransfers against GroupOptimization.GeneralDeltaIP.Astra.Planar.TwoTransfers.
+Checked GroupOptimization.GeneralDeltaIP.Astra.Planar.signedProximity against GroupOptimization.GeneralDeltaIP.Astra.Planar.SignedProximity.
+Checked GroupOptimization.GeneralDeltaIP.Astra.Planar.Network.realizations against GroupOptimization.GeneralDeltaIP.Astra.Planar.Network.Realizations.
+Checked GroupOptimization.GeneralDeltaIP.AstraWalks.directedGrid against GroupOptimization.GeneralDeltaIP.AstraWalks.DirectedGrid.
+Checked GroupOptimization.GeneralDeltaIP.AstraWalks.rootedGrid against GroupOptimization.GeneralDeltaIP.AstraWalks.RootedGrid.
+Checked GroupOptimization.GeneralDeltaIP.AstraWalks.commonDeletion against GroupOptimization.GeneralDeltaIP.AstraWalks.CommonDeletion.
+Checked GroupOptimization.GeneralDeltaIP.Paper.S3.trackLayout against GroupOptimization.GeneralDeltaIP.Paper.S3.TrackLayout.
+Checked GroupOptimization.GeneralDeltaIP.AstraWalks.Trails.signedEditing against GroupOptimization.GeneralDeltaIP.AstraWalks.Trails.SignedEditing.
+Checked GroupOptimization.GeneralDeltaIP.Paper.S6.Shore.minimization against GroupOptimization.GeneralDeltaIP.Paper.S6.Shore.Minimization.
+Checked GroupOptimization.GeneralDeltaIP.AstraWalks.tollLists against GroupOptimization.GeneralDeltaIP.AstraWalks.TollLists.
+Checked GroupOptimization.GeneralDeltaIP.AstraWalks.labelledDiagrams against GroupOptimization.GeneralDeltaIP.AstraWalks.LabelledDiagrams.
+Checked GroupOptimization.GeneralDeltaIP.AstraWalks.polynomialTransversal against GroupOptimization.GeneralDeltaIP.AstraWalks.PolynomialTransversal.
+Checked GroupOptimization.GeneralDeltaIP.AstraWalks.onePolynomial against GroupOptimization.GeneralDeltaIP.AstraWalks.OnePolynomial.
+Checked GroupOptimization.GeneralDeltaIP.AstraWalks.groupTests against GroupOptimization.GeneralDeltaIP.AstraWalks.GroupTests.
+Checked GroupOptimization.GeneralDeltaIP.Paper.S5.commonValue against GroupOptimization.GeneralDeltaIP.Paper.S5.CommonValue.
+Checked GroupOptimization.GeneralDeltaIP.AstraWalks.tensorTests against GroupOptimization.GeneralDeltaIP.AstraWalks.TensorTests.
+Checked GroupOptimization.GeneralDeltaIP.Astra.StableSets.blocking against GroupOptimization.GeneralDeltaIP.Astra.StableSets.Blocking.
+Checked GroupOptimization.GeneralDeltaIP.Astra.StableSets.weighted against GroupOptimization.GeneralDeltaIP.Astra.StableSets.Weighted.
+Checked GroupOptimization.GeneralDeltaIP.Astra.StableSets.carving against GroupOptimization.GeneralDeltaIP.Astra.StableSets.Carving.
+Checked GroupOptimization.GeneralDeltaIP.Astra.StableSets.lists against GroupOptimization.GeneralDeltaIP.Astra.StableSets.Lists.
+Checked GroupOptimization.GeneralDeltaIP.Astra.Potentials.boundedReadings against GroupOptimization.GeneralDeltaIP.Astra.Potentials.BoundedReadings.
+Checked GroupOptimization.GeneralDeltaIP.Astra.Potentials.boundedPotentials against GroupOptimization.GeneralDeltaIP.Astra.Potentials.BoundedPotentials.
+Checked GroupOptimization.GeneralDeltaIP.Astra.Balance.balances against GroupOptimization.GeneralDeltaIP.Astra.Balance.Balances.
+Checked GroupOptimization.GeneralDeltaIP.AstraPacking.Joins.subtrees against GroupOptimization.GeneralDeltaIP.AstraPacking.Joins.Subtrees.
+Checked GroupOptimization.GeneralDeltaIP.AstraPacking.words against GroupOptimization.GeneralDeltaIP.AstraPacking.Words.
+Checked GroupOptimization.GeneralDeltaIP.Paper.S7.elementaryFlat against GroupOptimization.GeneralDeltaIP.Paper.S7.ElementaryFlat.
+Checked GroupOptimization.GeneralDeltaIP.AstraPacking.markedWidth against GroupOptimization.GeneralDeltaIP.AstraPacking.MarkedWidth.
+Checked GroupOptimization.GeneralDeltaIP.AstraPacking.price against GroupOptimization.GeneralDeltaIP.AstraPacking.Price.
+Checked GroupOptimization.GeneralDeltaIP.Paper.S7.residueAttainment against GroupOptimization.GeneralDeltaIP.Paper.S7.ResidueAttainment.
+Checked GroupOptimization.GeneralDeltaIP.AstraPacking.copies against GroupOptimization.GeneralDeltaIP.AstraPacking.Copies.
+Checked GroupOptimization.GeneralDeltaIP.AstraPacking.equivalence against GroupOptimization.GeneralDeltaIP.AstraPacking.Equivalence.
+Checked GroupOptimization.GeneralDeltaIP.AstraPacking.uniform against GroupOptimization.GeneralDeltaIP.AstraPacking.Uniform.
+Checked GroupOptimization.GeneralDeltaIP.AstraPacking.graver against GroupOptimization.GeneralDeltaIP.AstraPacking.Graver.
+Checked GroupOptimization.GeneralDeltaIP.Astra.Systems.minorBound against GroupOptimization.GeneralDeltaIP.Astra.Systems.MinorBound.
+Checked GroupOptimization.GeneralDeltaIP.Astra.Systems.whole against GroupOptimization.GeneralDeltaIP.Astra.Systems.Whole.
+Checked GroupOptimization.GeneralDeltaIP.Astra.Pins.fewPins against GroupOptimization.GeneralDeltaIP.Astra.Pins.FewPins.
+Checked GroupOptimization.GeneralDeltaIP.Astra.Pricing.exactSlices against GroupOptimization.GeneralDeltaIP.Astra.Pricing.ExactSlices.
+Checked GroupOptimization.GeneralDeltaIP.Astra.Pricing.leastModulus against GroupOptimization.GeneralDeltaIP.Astra.Pricing.LeastModulus.
+Checked GroupOptimization.GeneralDeltaIP.Astra.Levels.conformal against GroupOptimization.GeneralDeltaIP.Astra.Levels.Conformal.
+Checked GroupOptimization.GeneralDeltaIP.Astra.Regular.Link.Local.representatives against GroupOptimization.GeneralDeltaIP.Astra.Regular.Link.Local.Representatives.
+Checked GroupOptimization.GeneralDeltaIP.Astra.Regular.Link.Local.change against GroupOptimization.GeneralDeltaIP.Astra.Regular.Link.Local.Change.
+Checked GroupOptimization.GeneralDeltaIP.Astra.Regular.Link.Local.rectangle against GroupOptimization.GeneralDeltaIP.Astra.Regular.Link.Local.Rectangle.
+Checked GroupOptimization.GeneralDeltaIP.Astra.Regular.signedCriterion against GroupOptimization.GeneralDeltaIP.Astra.Regular.SignedCriterion.
+Checked GroupOptimization.GeneralDeltaIP.Astra.Regular.Expose.minimumCut against GroupOptimization.GeneralDeltaIP.Astra.Regular.Expose.MinimumCut.
+Checked GroupOptimization.GeneralDeltaIP.Astra.Regular.Parcels.structureLaws against GroupOptimization.GeneralDeltaIP.Astra.Regular.Parcels.Structure.
+Checked GroupOptimization.GeneralDeltaIP.Astra.Regular.Parcels.move against GroupOptimization.GeneralDeltaIP.Astra.Regular.Parcels.Move.
+Checked GroupOptimization.GeneralDeltaIP.Astra.Regular.Pins.exchange against GroupOptimization.GeneralDeltaIP.Astra.Regular.Pins.Exchange.
+Checked GroupOptimization.GeneralDeltaIP.Astra.Regular.Pins.long against GroupOptimization.GeneralDeltaIP.Astra.Regular.Pins.Long.
+Checked GroupOptimization.GeneralDeltaIP.Astra.Regular.Pins.largeClean against GroupOptimization.GeneralDeltaIP.Astra.Regular.Pins.LargeClean.
+Checked GroupOptimization.GeneralDeltaIP.Astra.Regular.Pins.predictions against GroupOptimization.GeneralDeltaIP.Astra.Regular.Pins.Predictions.
+Checked GroupOptimization.GeneralDeltaIP.Astra.Regular.Blocks.partitionLaws against GroupOptimization.GeneralDeltaIP.Astra.Regular.Blocks.PartitionLaws.
+Checked GroupOptimization.GeneralDeltaIP.Astra.Regular.Blocks.freeDetach against GroupOptimization.GeneralDeltaIP.Astra.Regular.Blocks.FreeDetach.
+Checked GroupOptimization.GeneralDeltaIP.Astra.Regular.Blocks.six against GroupOptimization.GeneralDeltaIP.Astra.Regular.Blocks.Six.
+Checked GroupOptimization.GeneralDeltaIP.Astra.Regular.Blocks.selected against GroupOptimization.GeneralDeltaIP.Astra.Regular.Blocks.Selected.
+Checked GroupOptimization.GeneralDeltaIP.Astra.Regular.Blocks.smallestLaws against GroupOptimization.GeneralDeltaIP.Astra.Regular.Blocks.SmallestLaws.
+Checked GroupOptimization.GeneralDeltaIP.Paper.S3.triangleCells against GroupOptimization.GeneralDeltaIP.Paper.S3.TriangleCells.
+Checked GroupOptimization.GeneralDeltaIP.Astra.Regular.estimates against GroupOptimization.GeneralDeltaIP.Astra.Regular.Estimates.
+Checked GroupOptimization.GeneralDeltaIP.Astra.Regular.smallCuts against GroupOptimization.GeneralDeltaIP.Astra.Regular.SmallCuts.
+Checked GroupOptimization.GeneralDeltaIP.Astra.Regular.Joint.readings against GroupOptimization.GeneralDeltaIP.Astra.Regular.Joint.Readings.
+Checked GroupOptimization.GeneralDeltaIP.Astra.Regular.Gadget.pins against GroupOptimization.GeneralDeltaIP.Astra.Regular.Gadget.Pins.
+Checked GroupOptimization.GeneralDeltaIP.Astra.Regular.Gadget.extraction against GroupOptimization.GeneralDeltaIP.Astra.Regular.Gadget.Extraction.
+Checked GroupOptimization.GeneralDeltaIP.Astra.Regular.Blocks.amalgam against GroupOptimization.GeneralDeltaIP.Astra.Regular.Blocks.Amalgam.
+Checked GroupOptimization.GeneralDeltaIP.Paper.S2.signedFactors against GroupOptimization.GeneralDeltaIP.Paper.S2.SignedFactors.
+Checked GroupOptimization.GeneralDeltaIP.Astra.Regular.Lower.expose against GroupOptimization.GeneralDeltaIP.Astra.Regular.Lower.Expose.
+Checked GroupOptimization.GeneralDeltaIP.Astra.Regular.Tree.laws against GroupOptimization.GeneralDeltaIP.Astra.Regular.Tree.Laws.
+Checked GroupOptimization.GeneralDeltaIP.Astra.Regular.stars against GroupOptimization.GeneralDeltaIP.Astra.Regular.Stars.
+Checked GroupOptimization.GeneralDeltaIP.Astra.Regular.Tree.witness against GroupOptimization.GeneralDeltaIP.Astra.Regular.Tree.Witness.
+Checked GroupOptimization.GeneralDeltaIP.Astra.Regular.assemblyBound against GroupOptimization.GeneralDeltaIP.Astra.Regular.AssemblyBound.
+Checked GroupOptimization.GeneralDeltaIP.Astra.Regular.gluing against GroupOptimization.GeneralDeltaIP.Astra.Regular.Gluing.
+Checked GroupOptimization.GeneralDeltaIP.Astra.Regular.elementaryWords against GroupOptimization.GeneralDeltaIP.Astra.Regular.ElementaryWords.
+Checked GroupOptimization.GeneralDeltaIP.Astra.Regular.traceLines against GroupOptimization.GeneralDeltaIP.Astra.Regular.TraceLines.
+Checked GroupOptimization.GeneralDeltaIP.Astra.Regular.starPlane against GroupOptimization.GeneralDeltaIP.Astra.Regular.StarPlane.
+Checked GroupOptimization.GeneralDeltaIP.Astra.Regular.enclosures against GroupOptimization.GeneralDeltaIP.Astra.Regular.Enclosures.
+Checked GroupOptimization.GeneralDeltaIP.Astra.Regular.oddCells against GroupOptimization.GeneralDeltaIP.Astra.Regular.OddCells.
+Checked GroupOptimization.GeneralDeltaIP.Astra.Regular.tripleReduction against GroupOptimization.GeneralDeltaIP.Astra.Regular.TripleReduction.
+Checked GroupOptimization.GeneralDeltaIP.Astra.Disk.extraction against GroupOptimization.GeneralDeltaIP.Astra.Disk.Extraction.
+Checked GroupOptimization.GeneralDeltaIP.Astra.Disk.switchingSites against GroupOptimization.GeneralDeltaIP.Astra.Disk.SwitchingSites.
+Checked GroupOptimization.GeneralDeltaIP.Astra.Disk.attachedReadings against GroupOptimization.GeneralDeltaIP.Astra.Disk.AttachedReadings.
+Checked GroupOptimization.GeneralDeltaIP.Astra.Disk.wallConnectivity against GroupOptimization.GeneralDeltaIP.Astra.Disk.WallConnectivity.
+Checked GroupOptimization.GeneralDeltaIP.Astra.Disk.contractGrid against GroupOptimization.GeneralDeltaIP.Astra.Disk.ContractGrid.
+Checked GroupOptimization.GeneralDeltaIP.Astra.Disk.moveOwned against GroupOptimization.GeneralDeltaIP.Astra.Disk.MoveOwned.
+Checked GroupOptimization.GeneralDeltaIP.Astra.Disk.rationalMinors against GroupOptimization.GeneralDeltaIP.Astra.Disk.RationalMinors.
+Checked GroupOptimization.GeneralDeltaIP.Astra.Disk.exposedVectors against GroupOptimization.GeneralDeltaIP.Astra.Disk.ExposedVectors.
+Checked GroupOptimization.GeneralDeltaIP.Astra.Disk.moveWallVertex against GroupOptimization.GeneralDeltaIP.Astra.Disk.MoveWallVertex.
+Checked GroupOptimization.GeneralDeltaIP.Astra.Disk.drawingGeometry against GroupOptimization.GeneralDeltaIP.Astra.Disk.DrawingGeometry.
+Checked GroupOptimization.GeneralDeltaIP.Astra.Disk.polygonalPaths against GroupOptimization.GeneralDeltaIP.Astra.Disk.PolygonalPaths.
+Checked GroupOptimization.GeneralDeltaIP.Astra.Disk.crossParity against GroupOptimization.GeneralDeltaIP.Astra.Disk.CrossParity.
+Checked GroupOptimization.GeneralDeltaIP.Astra.Disk.spokes against GroupOptimization.GeneralDeltaIP.Astra.Disk.Spokes.
+Checked GroupOptimization.GeneralDeltaIP.Astra.Disk.polygonalRedrawing against GroupOptimization.GeneralDeltaIP.Astra.Disk.PolygonalRedrawing.
+Checked GroupOptimization.GeneralDeltaIP.Astra.Disk.mixedBricks against GroupOptimization.GeneralDeltaIP.Astra.Disk.MixedBricks.
+Checked GroupOptimization.GeneralDeltaIP.Astra.Disk.exposedForms against GroupOptimization.GeneralDeltaIP.Astra.Disk.ExposedForms.
+Checked GroupOptimization.GeneralDeltaIP.Astra.Disk.triangleTrees against GroupOptimization.GeneralDeltaIP.Astra.Disk.TriangleTrees.
+Checked GroupOptimization.GeneralDeltaIP.Astra.Disk.flapsAndNodes against GroupOptimization.GeneralDeltaIP.Astra.Disk.FlapsAndNodes.
+Checked GroupOptimization.GeneralDeltaIP.Astra.Disk.projectionsAndHulls against GroupOptimization.GeneralDeltaIP.Astra.Disk.ProjectionsAndHulls.
+Checked GroupOptimization.GeneralDeltaIP.Astra.Disk.straightRedraw against GroupOptimization.GeneralDeltaIP.Astra.Disk.StraightRedraw.
+Checked GroupOptimization.GeneralDeltaIP.Astra.Disk.nodeDrawing against GroupOptimization.GeneralDeltaIP.Astra.Disk.NodeDrawing.
+Checked GroupOptimization.GeneralDeltaIP.Astra.Disk.gridInNodeGraph against GroupOptimization.GeneralDeltaIP.Astra.Disk.GridInNodeGraph.
+Checked GroupOptimization.GeneralDeltaIP.Astra.Disk.squareCycles against GroupOptimization.GeneralDeltaIP.Astra.Disk.SquareCycles.
+Checked GroupOptimization.GeneralDeltaIP.Astra.Disk.compassSeparation against GroupOptimization.GeneralDeltaIP.Astra.Disk.CompassSeparation.
+Checked GroupOptimization.GeneralDeltaIP.Astra.Disk.responses against GroupOptimization.GeneralDeltaIP.Astra.Disk.Responses.
+Checked GroupOptimization.GeneralDeltaIP.Astra.Disk.uniqueCharts against GroupOptimization.GeneralDeltaIP.Astra.Disk.UniqueCharts.
+Checked GroupOptimization.GeneralDeltaIP.Astra.Disk.forbiddenSystems against GroupOptimization.GeneralDeltaIP.Astra.Disk.ForbiddenSystems.
+Checked GroupOptimization.GeneralDeltaIP.Astra.Disk.forbiddenProtocols against GroupOptimization.GeneralDeltaIP.Astra.Disk.ForbiddenProtocols.
+Checked GroupOptimization.GeneralDeltaIP.Astra.Disk.bracketing against GroupOptimization.GeneralDeltaIP.Astra.Disk.Bracketing.
+Checked GroupOptimization.GeneralDeltaIP.Astra.Disk.admissiblePaths against GroupOptimization.GeneralDeltaIP.Astra.Disk.AdmissiblePaths.
+Checked GroupOptimization.GeneralDeltaIP.Astra.Disk.forbiddenPartitions against GroupOptimization.GeneralDeltaIP.Astra.Disk.ForbiddenPartitions.
+Checked GroupOptimization.GeneralDeltaIP.Astra.Disk.localTests against GroupOptimization.GeneralDeltaIP.Astra.Disk.LocalTests.
+Checked GroupOptimization.GeneralDeltaIP.Astra.Disk.noExchange against GroupOptimization.GeneralDeltaIP.Astra.Disk.NoExchange.
+Checked GroupOptimization.GeneralDeltaIP.Astra.Disk.lineClasses against GroupOptimization.GeneralDeltaIP.Astra.Disk.LineClasses.
+Checked GroupOptimization.GeneralDeltaIP.Astra.Disk.pairReadings against GroupOptimization.GeneralDeltaIP.Astra.Disk.PairReadings.
+Checked GroupOptimization.GeneralDeltaIP.Astra.Disk.thinning against GroupOptimization.GeneralDeltaIP.Astra.Disk.Thinning.
+Checked GroupOptimization.GeneralDeltaIP.Astra.Disk.threeCopies against GroupOptimization.GeneralDeltaIP.Astra.Disk.ThreeCopies.
+Checked GroupOptimization.GeneralDeltaIP.Astra.Disk.fanoGadgets against GroupOptimization.GeneralDeltaIP.Astra.Disk.FanoGadgets.
+Checked GroupOptimization.GeneralDeltaIP.Astra.Disk.triangularLayers against GroupOptimization.GeneralDeltaIP.Astra.Disk.TriangularLayers.
+Checked GroupOptimization.GeneralDeltaIP.Astra.Disk.lanes against GroupOptimization.GeneralDeltaIP.Astra.Disk.Lanes.
+Checked GroupOptimization.GeneralDeltaIP.Astra.Disk.planeGradients against GroupOptimization.GeneralDeltaIP.Astra.Disk.PlaneGradients.
+Checked GroupOptimization.GeneralDeltaIP.Astra.Disk.freeCoordinates against GroupOptimization.GeneralDeltaIP.Astra.Disk.FreeCoordinates.
+Checked GroupOptimization.GeneralDeltaIP.Astra.Disk.vertexOperations against GroupOptimization.GeneralDeltaIP.Astra.Disk.VertexOperations.
+Checked GroupOptimization.GeneralDeltaIP.Astra.Disk.embeddedBoundary against GroupOptimization.GeneralDeltaIP.Astra.Disk.EmbeddedBoundary.
+Checked GroupOptimization.GeneralDeltaIP.Astra.Disk.glueDisks against GroupOptimization.GeneralDeltaIP.Astra.Disk.GlueDisks.
+Checked GroupOptimization.GeneralDeltaIP.Astra.Disk.contractCycles against GroupOptimization.GeneralDeltaIP.Astra.Disk.ContractCycles.
+Checked GroupOptimization.GeneralDeltaIP.Astra.Disk.thickenPaths against GroupOptimization.GeneralDeltaIP.Astra.Disk.ThickenPaths.
+Checked GroupOptimization.GeneralDeltaIP.Astra.Disk.crossingPaths against GroupOptimization.GeneralDeltaIP.Astra.Disk.CrossingPaths.
+Checked GroupOptimization.GeneralDeltaIP.Astra.Approx.Boundary.rowJoin against GroupOptimization.GeneralDeltaIP.Astra.Approx.Boundary.RowJoin.
+Checked GroupOptimization.GeneralDeltaIP.Astra.Approx.Boundary.tuJoin against GroupOptimization.GeneralDeltaIP.Astra.Approx.Boundary.TUJoin.
+Checked GroupOptimization.GeneralDeltaIP.Astra.Approx.diagonalInvariant against GroupOptimization.GeneralDeltaIP.Astra.Approx.DiagonalInvariant.
+Checked GroupOptimization.GeneralDeltaIP.Astra.Host.standard against GroupOptimization.GeneralDeltaIP.Astra.Host.Standard.
+Checked GroupOptimization.GeneralDeltaIP.Astra.Host.first against GroupOptimization.GeneralDeltaIP.Astra.Host.First.
+Checked GroupOptimization.GeneralDeltaIP.Astra.Host.search against GroupOptimization.GeneralDeltaIP.Astra.Host.Search.
+Checked GroupOptimization.GeneralDeltaIP.Astra.Host.coordinates against GroupOptimization.GeneralDeltaIP.Astra.Host.Coordinates.
+Checked GroupOptimization.GeneralDeltaIP.Astra.Host.absorb against GroupOptimization.GeneralDeltaIP.Astra.Host.Absorb.
+Checked GroupOptimization.GeneralDeltaIP.Astra.Host.draw against GroupOptimization.GeneralDeltaIP.Astra.Host.Draw.
+Checked GroupOptimization.GeneralDeltaIP.Astra.Planar.fourPoint against GroupOptimization.GeneralDeltaIP.Astra.Planar.FourPoint.
+Checked GroupOptimization.GeneralDeltaIP.Astra.Planar.determine against GroupOptimization.GeneralDeltaIP.Astra.Planar.Determine.
+Checked GroupOptimization.GeneralDeltaIP.Astra.Planar.Corners.heights against GroupOptimization.GeneralDeltaIP.Astra.Planar.Corners.Heights.
+Checked GroupOptimization.GeneralDeltaIP.Astra.Planar.Mesh.flowSets against GroupOptimization.GeneralDeltaIP.Astra.Planar.Mesh.FlowSets.
+Checked GroupOptimization.GeneralDeltaIP.Astra.Planar.Mesh.nonalternation against GroupOptimization.GeneralDeltaIP.Astra.Planar.Mesh.Nonalternation.
+Checked GroupOptimization.GeneralDeltaIP.Astra.Planar.Mesh.leastCosts against GroupOptimization.GeneralDeltaIP.Astra.Planar.Mesh.LeastCosts.
+Checked GroupOptimization.GeneralDeltaIP.Astra.Planar.Mesh.forced against GroupOptimization.GeneralDeltaIP.Astra.Planar.Mesh.Forced.
+Checked GroupOptimization.GeneralDeltaIP.Astra.Planar.Mesh.pricing against GroupOptimization.GeneralDeltaIP.Astra.Planar.Mesh.Pricing.
+Checked GroupOptimization.GeneralDeltaIP.AstraWalks.menger against GroupOptimization.GeneralDeltaIP.AstraWalks.Menger.
+Checked GroupOptimization.GeneralDeltaIP.AstraWalks.ordering against GroupOptimization.GeneralDeltaIP.AstraWalks.Ordering.
+Checked GroupOptimization.GeneralDeltaIP.AstraWalks.traversals against GroupOptimization.GeneralDeltaIP.AstraWalks.Traversals.
+Checked GroupOptimization.GeneralDeltaIP.AstraWalks.closeFence against GroupOptimization.GeneralDeltaIP.AstraWalks.CloseFence.
+Checked GroupOptimization.GeneralDeltaIP.AstraWalks.linkedEnds against GroupOptimization.GeneralDeltaIP.AstraWalks.LinkedEnds.
+Checked GroupOptimization.GeneralDeltaIP.AstraWalks.thirds against GroupOptimization.GeneralDeltaIP.AstraWalks.Thirds.
+Checked GroupOptimization.GeneralDeltaIP.AstraWalks.doubledGrid against GroupOptimization.GeneralDeltaIP.AstraWalks.DoubledGrid.
+Checked GroupOptimization.GeneralDeltaIP.AstraWalks.dense against GroupOptimization.GeneralDeltaIP.AstraWalks.Dense.
+Checked GroupOptimization.GeneralDeltaIP.AstraWalks.dichotomy against GroupOptimization.GeneralDeltaIP.AstraWalks.Dichotomy.
+Checked GroupOptimization.GeneralDeltaIP.AstraWalks.Ports.basics against GroupOptimization.GeneralDeltaIP.AstraWalks.Ports.Basics.
+Checked GroupOptimization.GeneralDeltaIP.AstraWalks.Signs.unbalanced against GroupOptimization.GeneralDeltaIP.AstraWalks.Signs.Unbalanced.
+Checked GroupOptimization.GeneralDeltaIP.AstraWalks.Ports.nodeMenger against GroupOptimization.GeneralDeltaIP.AstraWalks.Ports.NodeMenger.
+Checked GroupOptimization.GeneralDeltaIP.AstraWalks.Ports.characters against GroupOptimization.GeneralDeltaIP.AstraWalks.Ports.Characters.
+Checked GroupOptimization.GeneralDeltaIP.AstraWalks.Ports.pfaffians against GroupOptimization.GeneralDeltaIP.AstraWalks.Ports.Pfaffians.
+Checked GroupOptimization.GeneralDeltaIP.AstraWalks.Rational.rationalFunctions against GroupOptimization.GeneralDeltaIP.AstraWalks.Rational.RationalFunctions.
+Checked GroupOptimization.GeneralDeltaIP.AstraWalks.Ports.matchings against GroupOptimization.GeneralDeltaIP.AstraWalks.Ports.Matchings.
+Checked GroupOptimization.GeneralDeltaIP.AstraWalks.Ports.fourier against GroupOptimization.GeneralDeltaIP.AstraWalks.Ports.Fourier.
+Checked GroupOptimization.GeneralDeltaIP.AstraWalks.Ports.deleteObjects against GroupOptimization.GeneralDeltaIP.AstraWalks.Ports.DeleteObjects.
+Checked GroupOptimization.GeneralDeltaIP.AstraWalks.Ports.walkExpansion against GroupOptimization.GeneralDeltaIP.AstraWalks.Ports.WalkExpansion.
+Checked GroupOptimization.GeneralDeltaIP.AstraWalks.Ports.pathRank against GroupOptimization.GeneralDeltaIP.AstraWalks.Ports.PathRank.
+Checked GroupOptimization.GeneralDeltaIP.AstraWalks.Ports.rankRestriction against GroupOptimization.GeneralDeltaIP.AstraWalks.Ports.RankRestriction.
+Checked GroupOptimization.GeneralDeltaIP.AstraWalks.Ports.failedTests against GroupOptimization.GeneralDeltaIP.AstraWalks.Ports.FailedTests.
+Checked GroupOptimization.GeneralDeltaIP.AstraWalks.Ports.difference against GroupOptimization.GeneralDeltaIP.AstraWalks.Ports.Difference.
+Checked GroupOptimization.GeneralDeltaIP.AstraWalks.Ports.dependent against GroupOptimization.GeneralDeltaIP.AstraWalks.Ports.Dependent.
+Checked GroupOptimization.GeneralDeltaIP.AstraWalks.Network.blocking against GroupOptimization.GeneralDeltaIP.AstraWalks.Network.Blocking.
+Checked GroupOptimization.GeneralDeltaIP.AstraWalks.Ports.stabilize against GroupOptimization.GeneralDeltaIP.AstraWalks.Ports.Stabilize.
+Checked GroupOptimization.GeneralDeltaIP.AstraWalks.Ports.wedges against GroupOptimization.GeneralDeltaIP.AstraWalks.Ports.Wedges.
+Checked GroupOptimization.GeneralDeltaIP.AstraWalks.Ports.variation_identity against GroupOptimization.GeneralDeltaIP.AstraWalks.Ports.Variation.
+Checked GroupOptimization.GeneralDeltaIP.AstraWalks.Ports.theta against GroupOptimization.GeneralDeltaIP.AstraWalks.Ports.Theta.
+Checked GroupOptimization.GeneralDeltaIP.AstraWalks.Ports.vertexSets against GroupOptimization.GeneralDeltaIP.AstraWalks.Ports.VertexSets.
+Checked GroupOptimization.GeneralDeltaIP.AstraWalks.Ports.fewMixed against GroupOptimization.GeneralDeltaIP.AstraWalks.Ports.FewMixed.
+Checked GroupOptimization.GeneralDeltaIP.AstraWalks.Returns.shifts against GroupOptimization.GeneralDeltaIP.AstraWalks.Returns.Shifts.
+Checked GroupOptimization.GeneralDeltaIP.AstraWalks.Returns.thinning against GroupOptimization.GeneralDeltaIP.AstraWalks.Returns.Thinning.
+Checked GroupOptimization.GeneralDeltaIP.AstraWalks.Returns.Atoms.marking against GroupOptimization.GeneralDeltaIP.AstraWalks.Returns.Atoms.Marking.
+Checked GroupOptimization.GeneralDeltaIP.AstraWalks.Returns.Atoms.damage against GroupOptimization.GeneralDeltaIP.AstraWalks.Returns.Atoms.Damage.
+Checked GroupOptimization.GeneralDeltaIP.AstraWalks.Returns.sector against GroupOptimization.GeneralDeltaIP.AstraWalks.Returns.Sector.
+Checked GroupOptimization.GeneralDeltaIP.AstraWalks.Returns.Cuts.returnNetwork against GroupOptimization.GeneralDeltaIP.AstraWalks.Returns.Cuts.ReturnNetwork.
+Checked GroupOptimization.GeneralDeltaIP.AstraWalks.Returns.anchoredFence against GroupOptimization.GeneralDeltaIP.AstraWalks.Returns.AnchoredFence.
+Checked GroupOptimization.GeneralDeltaIP.AstraWalks.Signs.projection against GroupOptimization.GeneralDeltaIP.AstraWalks.Signs.Projection.
+Checked GroupOptimization.GeneralDeltaIP.AstraWalks.Marks.linking against GroupOptimization.GeneralDeltaIP.AstraWalks.Marks.Linking.
+Checked GroupOptimization.GeneralDeltaIP.AstraWalks.Marks.losses against GroupOptimization.GeneralDeltaIP.AstraWalks.Marks.Losses.
+Checked GroupOptimization.GeneralDeltaIP.AstraWalks.Contacts.denseFence against GroupOptimization.GeneralDeltaIP.AstraWalks.Contacts.DenseFence.
+Checked GroupOptimization.GeneralDeltaIP.AstraWalks.Contacts.representatives against GroupOptimization.GeneralDeltaIP.AstraWalks.Contacts.Representatives.
+Checked GroupOptimization.GeneralDeltaIP.AstraWalks.Contacts.markCycles against GroupOptimization.GeneralDeltaIP.AstraWalks.Contacts.MarkCycles.
+Checked GroupOptimization.GeneralDeltaIP.AstraWalks.Contacts.markFence against GroupOptimization.GeneralDeltaIP.AstraWalks.Contacts.MarkFence.
+Checked GroupOptimization.GeneralDeltaIP.AstraWalks.Orbits.orbitsLaw against GroupOptimization.GeneralDeltaIP.AstraWalks.Orbits.OrbitsLaw.
+Checked GroupOptimization.GeneralDeltaIP.AstraWalks.Orbits.shift against GroupOptimization.GeneralDeltaIP.AstraWalks.Orbits.Shift.
+Checked GroupOptimization.GeneralDeltaIP.AstraWalks.Orbits.paired against GroupOptimization.GeneralDeltaIP.AstraWalks.Orbits.Paired.
+Checked GroupOptimization.GeneralDeltaIP.AstraWalks.Marks.selectMarks against GroupOptimization.GeneralDeltaIP.AstraWalks.Marks.SelectMarks.
+Checked GroupOptimization.GeneralDeltaIP.AstraWalks.Trails.extension against GroupOptimization.GeneralDeltaIP.AstraWalks.Trails.Extension.
+Checked GroupOptimization.GeneralDeltaIP.AstraWalks.Trails.euler against GroupOptimization.GeneralDeltaIP.AstraWalks.Trails.Euler.
+Checked GroupOptimization.GeneralDeltaIP.AstraWalks.Trails.Tour.disjointWitnesses against GroupOptimization.GeneralDeltaIP.AstraWalks.Trails.Tour.DisjointWitnesses.
+Checked GroupOptimization.GeneralDeltaIP.AstraWalks.Trails.Tour.orderlyContacts against GroupOptimization.GeneralDeltaIP.AstraWalks.Trails.Tour.OrderlyContacts.
+Checked GroupOptimization.GeneralDeltaIP.AstraWalks.Trails.Tour.parallelChains against GroupOptimization.GeneralDeltaIP.AstraWalks.Trails.Tour.ParallelChains.
+Checked GroupOptimization.GeneralDeltaIP.AstraWalks.Trails.Tour.parallelReturns against GroupOptimization.GeneralDeltaIP.AstraWalks.Trails.Tour.ParallelReturns.
+Checked GroupOptimization.GeneralDeltaIP.AstraWalks.Trails.Tour.linkageBound against GroupOptimization.GeneralDeltaIP.AstraWalks.Trails.Tour.LinkageBound.
+Checked GroupOptimization.GeneralDeltaIP.AstraWalks.changesCone against GroupOptimization.GeneralDeltaIP.AstraWalks.ChangesCone.
+Checked GroupOptimization.GeneralDeltaIP.AstraWalks.projection against GroupOptimization.GeneralDeltaIP.AstraWalks.Projection.
+Checked GroupOptimization.GeneralDeltaIP.AstraWalks.improvement against GroupOptimization.GeneralDeltaIP.AstraWalks.Improvement.
+Checked GroupOptimization.GeneralDeltaIP.AstraWalks.improvementCount against GroupOptimization.GeneralDeltaIP.AstraWalks.ImprovementCount.
+Checked GroupOptimization.GeneralDeltaIP.AstraWalks.MW.multiplicative against GroupOptimization.GeneralDeltaIP.AstraWalks.MW.Multiplicative.
+Checked GroupOptimization.GeneralDeltaIP.AstraWalks.pathRounding against GroupOptimization.GeneralDeltaIP.AstraWalks.PathRounding.
+Checked GroupOptimization.GeneralDeltaIP.AstraWalks.cheapSubgraph against GroupOptimization.GeneralDeltaIP.AstraWalks.CheapSubgraph.
+Checked GroupOptimization.GeneralDeltaIP.AstraWalks.Cells.exactDiagram against GroupOptimization.GeneralDeltaIP.AstraWalks.Cells.ExactDiagram.
+Checked GroupOptimization.GeneralDeltaIP.AstraWalks.centerPotential against GroupOptimization.GeneralDeltaIP.AstraWalks.CenterPotential.
+Checked GroupOptimization.GeneralDeltaIP.AstraWalks.Cells.sparseCuts against GroupOptimization.GeneralDeltaIP.AstraWalks.Cells.SparseCuts.
+Checked GroupOptimization.GeneralDeltaIP.AstraWalks.Cells.Leaf.leafData against GroupOptimization.GeneralDeltaIP.AstraWalks.Cells.Leaf.LeafData.
+Checked GroupOptimization.GeneralDeltaIP.AstraWalks.Cells.Portions.goodBalls against GroupOptimization.GeneralDeltaIP.AstraWalks.Cells.Portions.GoodBalls.
+Checked GroupOptimization.GeneralDeltaIP.AstraWalks.Cells.Portions.selectedHeads against GroupOptimization.GeneralDeltaIP.AstraWalks.Cells.Portions.SelectedHeads.
+Checked GroupOptimization.GeneralDeltaIP.AstraWalks.Cells.Portions.oneStep against GroupOptimization.GeneralDeltaIP.AstraWalks.Cells.Portions.OneStep.
+Checked GroupOptimization.GeneralDeltaIP.AstraWalks.Cells.Portions.emptyLeaf against GroupOptimization.GeneralDeltaIP.AstraWalks.Cells.Portions.EmptyLeaf.
+Checked GroupOptimization.GeneralDeltaIP.AstraWalks.density against GroupOptimization.GeneralDeltaIP.AstraWalks.Density.
+Checked GroupOptimization.GeneralDeltaIP.AstraWalks.linearForms against GroupOptimization.GeneralDeltaIP.AstraWalks.LinearForms.
+Checked GroupOptimization.GeneralDeltaIP.AstraWalks.oneTest against GroupOptimization.GeneralDeltaIP.AstraWalks.OneTest.
+Checked GroupOptimization.GeneralDeltaIP.AstraWalks.severalTests against GroupOptimization.GeneralDeltaIP.AstraWalks.SeveralTests.
+Checked GroupOptimization.GeneralDeltaIP.AstraWalks.classes against GroupOptimization.GeneralDeltaIP.AstraWalks.Classes.
+Checked GroupOptimization.GeneralDeltaIP.AstraWalks.protect against GroupOptimization.GeneralDeltaIP.AstraWalks.Protect.
+Checked GroupOptimization.GeneralDeltaIP.AstraWalks.primaryTest against GroupOptimization.GeneralDeltaIP.AstraWalks.PrimaryTest.
+Checked GroupOptimization.GeneralDeltaIP.AstraWalks.manyBlocks against GroupOptimization.GeneralDeltaIP.AstraWalks.ManyBlocks.
+Checked GroupOptimization.GeneralDeltaIP.AstraWalks.oneBlock against GroupOptimization.GeneralDeltaIP.AstraWalks.OneBlock.
+Checked GroupOptimization.GeneralDeltaIP.AstraWalks.largeRewards against GroupOptimization.GeneralDeltaIP.AstraWalks.LargeRewards.
+Checked GroupOptimization.GeneralDeltaIP.AstraWalks.shrinking against GroupOptimization.GeneralDeltaIP.AstraWalks.Shrinking.
 Checked GroupOptimization.GeneralDeltaIP.generalDelta against GroupOptimization.GeneralDeltaIP.GeneralDelta.
 Checked GroupOptimization.GeneralDeltaIP.boundedDistance against GroupOptimization.GeneralDeltaIP.BoundedDistance.
 Checked GroupOptimization.GeneralDeltaIP.Pricing.binarySolver against GroupOptimization.GeneralDeltaIP.Pricing.BinarySolver.
@@ -4088,18 +4396,634 @@ Checked GroupOptimization.GeneralDeltaIP.Paper.S7.widthTransfer against GroupOpt
 Checked GroupOptimization.GeneralDeltaIP.Paper.S7.roundingAndSplitting against GroupOptimization.GeneralDeltaIP.Paper.S7.RoundingAndSplitting.
 Checked GroupOptimization.GeneralDeltaIP.Paper.S7.zeroPinning against GroupOptimization.GeneralDeltaIP.Paper.S7.ZeroPinning.
 Checked GroupOptimization.GeneralDeltaIP.Paper.S7.sectionSelection against GroupOptimization.GeneralDeltaIP.Paper.S7.SectionSelection.
-Checked 4089 independent propositions (33241 dependencies).
+Checked 4397 independent propositions (49984 dependencies).
 axiom propext
 axiom Quot.sound
 axiom Classical.choice
-GeneralDeltaIP.All   201837 declarations for 8180 endpoints
-Full inventory: 60035 logical declarations, 38980 theorems, 76 runtime copies
-Repeated theorem occurrences: 1365. Alternate bodies: 4.
-Extended kernel replay: 211551 declarations
+GeneralDeltaIP.All   289745 declarations for 8796 endpoints
+Full inventory: 79388 logical declarations, 51798 theorems, 105 runtime copies
+Repeated theorem occurrences: 1537. Alternate bodies: 4.
+Extended kernel replay: 303164 declarations
 Matched 546 foundational declarations against Init.
 Alternate theorem bodies rechecked: 4.
 replayed challengeGeneralDelta
 replayed challengeGeneralDelta_eq
+replayed GroupOptimization.GeneralDeltaIP.Astra.LabelledIP
+replayed GroupOptimization.GeneralDeltaIP.Astra.labelledIP
+replayed GroupOptimization.GeneralDeltaIP.Astra.BoxOptimization
+replayed GroupOptimization.GeneralDeltaIP.Astra.boxOptimization
+replayed GroupOptimization.GeneralDeltaIP.Astra.Shore.SpacesAlongTree
+replayed GroupOptimization.GeneralDeltaIP.Astra.Shore.spacesAlongTree
+replayed GroupOptimization.GeneralDeltaIP.Astra.BoxPricing
+replayed GroupOptimization.GeneralDeltaIP.Astra.boxPricing
+replayed GroupOptimization.GeneralDeltaIP.Astra.Distances
+replayed GroupOptimization.GeneralDeltaIP.Astra.distances
+replayed GroupOptimization.GeneralDeltaIP.Astra.RegularSpaces
+replayed GroupOptimization.GeneralDeltaIP.Astra.regularSpaces
+replayed GroupOptimization.GeneralDeltaIP.Astra.LatticeDuality
+replayed GroupOptimization.GeneralDeltaIP.Astra.latticeDuality
+replayed GroupOptimization.GeneralDeltaIP.Astra.Chart.Charts
+replayed GroupOptimization.GeneralDeltaIP.Astra.Chart.charts
+replayed GroupOptimization.GeneralDeltaIP.Astra.ProjectionAndReduction
+replayed GroupOptimization.GeneralDeltaIP.Astra.projectionAndReduction
+replayed GroupOptimization.GeneralDeltaIP.Paper.S2.Common.Magnitudes
+replayed GroupOptimization.GeneralDeltaIP.Paper.S2.Common.magnitudes
+replayed GroupOptimization.GeneralDeltaIP.Astra.NarrowBoxes
+replayed GroupOptimization.GeneralDeltaIP.Astra.narrowBoxes
+replayed GroupOptimization.GeneralDeltaIP.Astra.CircuitClipping
+replayed GroupOptimization.GeneralDeltaIP.Astra.circuitClipping
+replayed GroupOptimization.GeneralDeltaIP.Astra.NearRegular
+replayed GroupOptimization.GeneralDeltaIP.Astra.nearRegular
+replayed GroupOptimization.GeneralDeltaIP.Astra.Approx.Approximation
+replayed GroupOptimization.GeneralDeltaIP.Astra.Approx.approximation
+replayed GroupOptimization.GeneralDeltaIP.Astra.Approx.Consequence
+replayed GroupOptimization.GeneralDeltaIP.Astra.Approx.consequence
+replayed GroupOptimization.GeneralDeltaIP.Astra.Systems.SignedBox
+replayed GroupOptimization.GeneralDeltaIP.Astra.Systems.signedBox
+replayed GroupOptimization.GeneralDeltaIP.Astra.Systems.Interface
+replayed GroupOptimization.GeneralDeltaIP.Astra.Systems.interface
+replayed GroupOptimization.GeneralDeltaIP.Astra.Shore.TableRule
+replayed GroupOptimization.GeneralDeltaIP.Astra.Shore.tableRule
+replayed GroupOptimization.GeneralDeltaIP.Astra.Shore.Counting
+replayed GroupOptimization.GeneralDeltaIP.Astra.Shore.counting
+replayed GroupOptimization.GeneralDeltaIP.Astra.Regular.Basic
+replayed GroupOptimization.GeneralDeltaIP.Astra.Regular.basic
+replayed GroupOptimization.GeneralDeltaIP.Astra.Regular.Reduction
+replayed GroupOptimization.GeneralDeltaIP.Astra.Regular.reduction
+replayed GroupOptimization.GeneralDeltaIP.Astra.Regular.Drop
+replayed GroupOptimization.GeneralDeltaIP.Astra.Regular.drop
+replayed GroupOptimization.GeneralDeltaIP.Astra.Regular.Lipschitz
+replayed GroupOptimization.GeneralDeltaIP.Astra.Regular.lipschitz
+replayed GroupOptimization.GeneralDeltaIP.Astra.Regular.SharpLayers
+replayed GroupOptimization.GeneralDeltaIP.Astra.Regular.sharpLayers
+replayed GroupOptimization.GeneralDeltaIP.Astra.Regular.SharpDistance
+replayed GroupOptimization.GeneralDeltaIP.Astra.Regular.sharpDistance
+replayed GroupOptimization.GeneralDeltaIP.Astra.Regular.Link.Linking
+replayed GroupOptimization.GeneralDeltaIP.Astra.Regular.Link.linking
+replayed GroupOptimization.GeneralDeltaIP.Astra.Regular.Exclusion
+replayed GroupOptimization.GeneralDeltaIP.Astra.Regular.exclusion
+replayed GroupOptimization.GeneralDeltaIP.Astra.Regular.LayerPacking
+replayed GroupOptimization.GeneralDeltaIP.Astra.Regular.layerPacking
+replayed GroupOptimization.GeneralDeltaIP.Astra.Regular.Sums
+replayed GroupOptimization.GeneralDeltaIP.Astra.Regular.sums
+replayed GroupOptimization.GeneralDeltaIP.Paper.S3.Attachment
+replayed GroupOptimization.GeneralDeltaIP.Paper.S3.attachment
+replayed GroupOptimization.GeneralDeltaIP.Astra.Regular.SignedTrees
+replayed GroupOptimization.GeneralDeltaIP.Astra.Regular.signedTrees
+replayed GroupOptimization.GeneralDeltaIP.Astra.Regular.Tree.Sides
+replayed GroupOptimization.GeneralDeltaIP.Astra.Regular.Tree.sides
+replayed GroupOptimization.GeneralDeltaIP.Astra.Regular.Readout.Calculus
+replayed GroupOptimization.GeneralDeltaIP.Astra.Regular.Readout.calculus
+replayed GroupOptimization.GeneralDeltaIP.Astra.Regular.Readout.GraphicReadout
+replayed GroupOptimization.GeneralDeltaIP.Astra.Regular.Readout.graphicReadout
+replayed GroupOptimization.GeneralDeltaIP.Astra.Regular.DistanceReductions
+replayed GroupOptimization.GeneralDeltaIP.Astra.Regular.distanceReductions
+replayed GroupOptimization.GeneralDeltaIP.Astra.Regular.Stability
+replayed GroupOptimization.GeneralDeltaIP.Astra.Regular.stability
+replayed GroupOptimization.GeneralDeltaIP.Paper.S3.LocalComparison
+replayed GroupOptimization.GeneralDeltaIP.Paper.S3.localComparison
+replayed GroupOptimization.GeneralDeltaIP.Paper.S3.FiniteReplacement
+replayed GroupOptimization.GeneralDeltaIP.Paper.S3.finiteReplacement
+replayed GroupOptimization.GeneralDeltaIP.Astra.Regular.MinimalSequence
+replayed GroupOptimization.GeneralDeltaIP.Astra.Regular.minimalSequence
+replayed GroupOptimization.GeneralDeltaIP.Paper.S3.GraphicClique
+replayed GroupOptimization.GeneralDeltaIP.Paper.S3.graphicClique
+replayed GroupOptimization.GeneralDeltaIP.Astra.Regular.Geelen.GainClique
+replayed GroupOptimization.GeneralDeltaIP.Astra.Regular.Geelen.gainClique
+replayed GroupOptimization.GeneralDeltaIP.Astra.Regular.GainBalance
+replayed GroupOptimization.GeneralDeltaIP.Astra.Regular.gainBalance
+replayed GroupOptimization.GeneralDeltaIP.Astra.Regular.HubLocalization
+replayed GroupOptimization.GeneralDeltaIP.Astra.Regular.hubLocalization
+replayed GroupOptimization.GeneralDeltaIP.Astra.Regular.LargeCliques
+replayed GroupOptimization.GeneralDeltaIP.Astra.Regular.largeCliques
+replayed GroupOptimization.GeneralDeltaIP.Astra.Regular.NoClique
+replayed GroupOptimization.GeneralDeltaIP.Astra.Regular.noClique
+replayed GroupOptimization.GeneralDeltaIP.Astra.Regular.FiniteGrid.GridMinor
+replayed GroupOptimization.GeneralDeltaIP.Astra.Regular.FiniteGrid.gridMinor
+replayed GroupOptimization.GeneralDeltaIP.Astra.Regular.SmallSides
+replayed GroupOptimization.GeneralDeltaIP.Astra.Regular.smallSides
+replayed GroupOptimization.GeneralDeltaIP.Astra.Regular.GridGrowth
+replayed GroupOptimization.GeneralDeltaIP.Astra.Regular.gridGrowth
+replayed GroupOptimization.GeneralDeltaIP.Astra.Regular.Walls
+replayed GroupOptimization.GeneralDeltaIP.Astra.Regular.walls
+replayed GroupOptimization.GeneralDeltaIP.Paper.S3.Subwall.LinearOrder
+replayed GroupOptimization.GeneralDeltaIP.Paper.S3.Subwall.linearOrder
+replayed GroupOptimization.GeneralDeltaIP.Astra.Regular.WallSequence
+replayed GroupOptimization.GeneralDeltaIP.Astra.Regular.wallSequence
+replayed GroupOptimization.GeneralDeltaIP.Astra.Disk.DisjointBlocks
+replayed GroupOptimization.GeneralDeltaIP.Astra.Disk.disjointBlocks
+replayed GroupOptimization.GeneralDeltaIP.Astra.Disk.TwoPointClusters
+replayed GroupOptimization.GeneralDeltaIP.Astra.Disk.twoPointClusters
+replayed GroupOptimization.GeneralDeltaIP.Astra.Disk.SparseReadings
+replayed GroupOptimization.GeneralDeltaIP.Astra.Disk.sparseReadings
+replayed GroupOptimization.GeneralDeltaIP.Paper.S3.SimultaneousBlocks
+replayed GroupOptimization.GeneralDeltaIP.Paper.S3.simultaneousBlocks
+replayed GroupOptimization.GeneralDeltaIP.Astra.Disk.BoundedPatch
+replayed GroupOptimization.GeneralDeltaIP.Astra.Disk.boundedPatch
+replayed GroupOptimization.GeneralDeltaIP.Astra.Disk.WallsOrBounded
+replayed GroupOptimization.GeneralDeltaIP.Astra.Disk.wallsOrBounded
+replayed GroupOptimization.GeneralDeltaIP.Astra.Disk.WallSearch
+replayed GroupOptimization.GeneralDeltaIP.Astra.Disk.wallSearch
+replayed GroupOptimization.GeneralDeltaIP.Astra.Disk.DivisionSearch
+replayed GroupOptimization.GeneralDeltaIP.Astra.Disk.divisionSearch
+replayed GroupOptimization.GeneralDeltaIP.Astra.Disk.JordanCrosscuts
+replayed GroupOptimization.GeneralDeltaIP.Astra.Disk.jordanCrosscuts
+replayed GroupOptimization.GeneralDeltaIP.Astra.Disk.Annuli
+replayed GroupOptimization.GeneralDeltaIP.Astra.Disk.annuli
+replayed GroupOptimization.GeneralDeltaIP.Astra.Disk.DrawCompass
+replayed GroupOptimization.GeneralDeltaIP.Astra.Disk.drawCompass
+replayed GroupOptimization.GeneralDeltaIP.Astra.Disk.DrawConfiguration
+replayed GroupOptimization.GeneralDeltaIP.Astra.Disk.drawConfiguration
+replayed GroupOptimization.GeneralDeltaIP.Astra.Disk.UniquePartitions
+replayed GroupOptimization.GeneralDeltaIP.Astra.Disk.uniquePartitions
+replayed GroupOptimization.GeneralDeltaIP.Astra.Disk.AllBases
+replayed GroupOptimization.GeneralDeltaIP.Astra.Disk.allBases
+replayed GroupOptimization.GeneralDeltaIP.Astra.Disk.WholeChart
+replayed GroupOptimization.GeneralDeltaIP.Astra.Disk.wholeChart
+replayed GroupOptimization.GeneralDeltaIP.Astra.Disk.DualGrid
+replayed GroupOptimization.GeneralDeltaIP.Astra.Disk.dualGrid
+replayed GroupOptimization.GeneralDeltaIP.Astra.Disk.BoundaryTests
+replayed GroupOptimization.GeneralDeltaIP.Astra.Disk.boundaryTests
+replayed GroupOptimization.GeneralDeltaIP.Astra.Disk.EmbeddedCylinder
+replayed GroupOptimization.GeneralDeltaIP.Astra.Disk.embeddedCylinder
+replayed GroupOptimization.GeneralDeltaIP.Astra.Disk.EmbeddedTransport
+replayed GroupOptimization.GeneralDeltaIP.Astra.Disk.embeddedTransport
+replayed GroupOptimization.GeneralDeltaIP.Astra.Disk.EmbeddedConfigurations
+replayed GroupOptimization.GeneralDeltaIP.Astra.Disk.embeddedConfigurations
+replayed GroupOptimization.GeneralDeltaIP.Astra.Approx.SplitDistance
+replayed GroupOptimization.GeneralDeltaIP.Astra.Approx.splitDistance
+replayed GroupOptimization.GeneralDeltaIP.Astra.Approx.CapOneFacts
+replayed GroupOptimization.GeneralDeltaIP.Astra.Approx.capOneFacts
+replayed GroupOptimization.GeneralDeltaIP.Astra.Approx.SplitDefect
+replayed GroupOptimization.GeneralDeltaIP.Astra.Approx.splitDefect
+replayed GroupOptimization.GeneralDeltaIP.Astra.Stars.Expose.Construction
+replayed GroupOptimization.GeneralDeltaIP.Astra.Stars.Expose.construction
+replayed GroupOptimization.GeneralDeltaIP.Astra.Approx.Terminal.Test
+replayed GroupOptimization.GeneralDeltaIP.Astra.Approx.Terminal.test
+replayed GroupOptimization.GeneralDeltaIP.Astra.Approx.Substituted
+replayed GroupOptimization.GeneralDeltaIP.Astra.Approx.substituted
+replayed GroupOptimization.GeneralDeltaIP.Astra.Approx.NestedSigning
+replayed GroupOptimization.GeneralDeltaIP.Astra.Approx.nestedSigning
+replayed GroupOptimization.GeneralDeltaIP.Astra.Stars.SignedLift
+replayed GroupOptimization.GeneralDeltaIP.Astra.Stars.signedLift
+replayed GroupOptimization.GeneralDeltaIP.Astra.Approx.Center.Absorb
+replayed GroupOptimization.GeneralDeltaIP.Astra.Approx.Center.absorb
+replayed GroupOptimization.GeneralDeltaIP.Astra.Approx.Center.Components
+replayed GroupOptimization.GeneralDeltaIP.Astra.Approx.Center.components
+replayed GroupOptimization.GeneralDeltaIP.Astra.Approx.SmallCharts
+replayed GroupOptimization.GeneralDeltaIP.Astra.Approx.smallCharts
+replayed GroupOptimization.GeneralDeltaIP.Astra.Endpoints.TerminalDifferences
+replayed GroupOptimization.GeneralDeltaIP.Astra.Endpoints.terminalDifferences
+replayed GroupOptimization.GeneralDeltaIP.Astra.Host.Split
+replayed GroupOptimization.GeneralDeltaIP.Astra.Host.split
+replayed GroupOptimization.GeneralDeltaIP.Astra.Three.ThreeTerminals
+replayed GroupOptimization.GeneralDeltaIP.Astra.Three.threeTerminals
+replayed GroupOptimization.GeneralDeltaIP.Astra.Planar.ExchangeProperty
+replayed GroupOptimization.GeneralDeltaIP.Astra.Planar.exchangeProperty
+replayed GroupOptimization.GeneralDeltaIP.Astra.Planar.TwoTransfers
+replayed GroupOptimization.GeneralDeltaIP.Astra.Planar.twoTransfers
+replayed GroupOptimization.GeneralDeltaIP.Astra.Planar.SignedProximity
+replayed GroupOptimization.GeneralDeltaIP.Astra.Planar.signedProximity
+replayed GroupOptimization.GeneralDeltaIP.Astra.Planar.Network.Realizations
+replayed GroupOptimization.GeneralDeltaIP.Astra.Planar.Network.realizations
+replayed GroupOptimization.GeneralDeltaIP.AstraWalks.DirectedGrid
+replayed GroupOptimization.GeneralDeltaIP.AstraWalks.directedGrid
+replayed GroupOptimization.GeneralDeltaIP.AstraWalks.RootedGrid
+replayed GroupOptimization.GeneralDeltaIP.AstraWalks.rootedGrid
+replayed GroupOptimization.GeneralDeltaIP.AstraWalks.CommonDeletion
+replayed GroupOptimization.GeneralDeltaIP.AstraWalks.commonDeletion
+replayed GroupOptimization.GeneralDeltaIP.Paper.S3.TrackLayout
+replayed GroupOptimization.GeneralDeltaIP.Paper.S3.trackLayout
+replayed GroupOptimization.GeneralDeltaIP.AstraWalks.Trails.SignedEditing
+replayed GroupOptimization.GeneralDeltaIP.AstraWalks.Trails.signedEditing
+replayed GroupOptimization.GeneralDeltaIP.Paper.S6.Shore.Minimization
+replayed GroupOptimization.GeneralDeltaIP.Paper.S6.Shore.minimization
+replayed GroupOptimization.GeneralDeltaIP.AstraWalks.TollLists
+replayed GroupOptimization.GeneralDeltaIP.AstraWalks.tollLists
+replayed GroupOptimization.GeneralDeltaIP.AstraWalks.LabelledDiagrams
+replayed GroupOptimization.GeneralDeltaIP.AstraWalks.labelledDiagrams
+replayed GroupOptimization.GeneralDeltaIP.AstraWalks.PolynomialTransversal
+replayed GroupOptimization.GeneralDeltaIP.AstraWalks.polynomialTransversal
+replayed GroupOptimization.GeneralDeltaIP.AstraWalks.OnePolynomial
+replayed GroupOptimization.GeneralDeltaIP.AstraWalks.onePolynomial
+replayed GroupOptimization.GeneralDeltaIP.AstraWalks.GroupTests
+replayed GroupOptimization.GeneralDeltaIP.AstraWalks.groupTests
+replayed GroupOptimization.GeneralDeltaIP.Paper.S5.CommonValue
+replayed GroupOptimization.GeneralDeltaIP.Paper.S5.commonValue
+replayed GroupOptimization.GeneralDeltaIP.AstraWalks.TensorTests
+replayed GroupOptimization.GeneralDeltaIP.AstraWalks.tensorTests
+replayed GroupOptimization.GeneralDeltaIP.Astra.StableSets.Blocking
+replayed GroupOptimization.GeneralDeltaIP.Astra.StableSets.blocking
+replayed GroupOptimization.GeneralDeltaIP.Astra.StableSets.Weighted
+replayed GroupOptimization.GeneralDeltaIP.Astra.StableSets.weighted
+replayed GroupOptimization.GeneralDeltaIP.Astra.StableSets.Carving
+replayed GroupOptimization.GeneralDeltaIP.Astra.StableSets.carving
+replayed GroupOptimization.GeneralDeltaIP.Astra.StableSets.Lists
+replayed GroupOptimization.GeneralDeltaIP.Astra.StableSets.lists
+replayed GroupOptimization.GeneralDeltaIP.Astra.Potentials.BoundedReadings
+replayed GroupOptimization.GeneralDeltaIP.Astra.Potentials.boundedReadings
+replayed GroupOptimization.GeneralDeltaIP.Astra.Potentials.BoundedPotentials
+replayed GroupOptimization.GeneralDeltaIP.Astra.Potentials.boundedPotentials
+replayed GroupOptimization.GeneralDeltaIP.Astra.Balance.Balances
+replayed GroupOptimization.GeneralDeltaIP.Astra.Balance.balances
+replayed GroupOptimization.GeneralDeltaIP.AstraPacking.Joins.Subtrees
+replayed GroupOptimization.GeneralDeltaIP.AstraPacking.Joins.subtrees
+replayed GroupOptimization.GeneralDeltaIP.AstraPacking.Words
+replayed GroupOptimization.GeneralDeltaIP.AstraPacking.words
+replayed GroupOptimization.GeneralDeltaIP.Paper.S7.ElementaryFlat
+replayed GroupOptimization.GeneralDeltaIP.Paper.S7.elementaryFlat
+replayed GroupOptimization.GeneralDeltaIP.AstraPacking.MarkedWidth
+replayed GroupOptimization.GeneralDeltaIP.AstraPacking.markedWidth
+replayed GroupOptimization.GeneralDeltaIP.AstraPacking.Price
+replayed GroupOptimization.GeneralDeltaIP.AstraPacking.price
+replayed GroupOptimization.GeneralDeltaIP.Paper.S7.ResidueAttainment
+replayed GroupOptimization.GeneralDeltaIP.Paper.S7.residueAttainment
+replayed GroupOptimization.GeneralDeltaIP.AstraPacking.Copies
+replayed GroupOptimization.GeneralDeltaIP.AstraPacking.copies
+replayed GroupOptimization.GeneralDeltaIP.AstraPacking.Equivalence
+replayed GroupOptimization.GeneralDeltaIP.AstraPacking.equivalence
+replayed GroupOptimization.GeneralDeltaIP.AstraPacking.Uniform
+replayed GroupOptimization.GeneralDeltaIP.AstraPacking.uniform
+replayed GroupOptimization.GeneralDeltaIP.AstraPacking.Graver
+replayed GroupOptimization.GeneralDeltaIP.AstraPacking.graver
+replayed GroupOptimization.GeneralDeltaIP.Astra.Systems.MinorBound
+replayed GroupOptimization.GeneralDeltaIP.Astra.Systems.minorBound
+replayed GroupOptimization.GeneralDeltaIP.Astra.Systems.Whole
+replayed GroupOptimization.GeneralDeltaIP.Astra.Systems.whole
+replayed GroupOptimization.GeneralDeltaIP.Astra.Pins.FewPins
+replayed GroupOptimization.GeneralDeltaIP.Astra.Pins.fewPins
+replayed GroupOptimization.GeneralDeltaIP.Astra.Pricing.ExactSlices
+replayed GroupOptimization.GeneralDeltaIP.Astra.Pricing.exactSlices
+replayed GroupOptimization.GeneralDeltaIP.Astra.Pricing.LeastModulus
+replayed GroupOptimization.GeneralDeltaIP.Astra.Pricing.leastModulus
+replayed GroupOptimization.GeneralDeltaIP.Astra.Levels.Conformal
+replayed GroupOptimization.GeneralDeltaIP.Astra.Levels.conformal
+replayed GroupOptimization.GeneralDeltaIP.Astra.Regular.Link.Local.Representatives
+replayed GroupOptimization.GeneralDeltaIP.Astra.Regular.Link.Local.representatives
+replayed GroupOptimization.GeneralDeltaIP.Astra.Regular.Link.Local.Change
+replayed GroupOptimization.GeneralDeltaIP.Astra.Regular.Link.Local.change
+replayed GroupOptimization.GeneralDeltaIP.Astra.Regular.Link.Local.Rectangle
+replayed GroupOptimization.GeneralDeltaIP.Astra.Regular.Link.Local.rectangle
+replayed GroupOptimization.GeneralDeltaIP.Astra.Regular.SignedCriterion
+replayed GroupOptimization.GeneralDeltaIP.Astra.Regular.signedCriterion
+replayed GroupOptimization.GeneralDeltaIP.Astra.Regular.Expose.MinimumCut
+replayed GroupOptimization.GeneralDeltaIP.Astra.Regular.Expose.minimumCut
+replayed GroupOptimization.GeneralDeltaIP.Astra.Regular.Parcels.Structure
+replayed GroupOptimization.GeneralDeltaIP.Astra.Regular.Parcels.structureLaws
+replayed GroupOptimization.GeneralDeltaIP.Astra.Regular.Parcels.Move
+replayed GroupOptimization.GeneralDeltaIP.Astra.Regular.Parcels.move
+replayed GroupOptimization.GeneralDeltaIP.Astra.Regular.Pins.Exchange
+replayed GroupOptimization.GeneralDeltaIP.Astra.Regular.Pins.exchange
+replayed GroupOptimization.GeneralDeltaIP.Astra.Regular.Pins.Long
+replayed GroupOptimization.GeneralDeltaIP.Astra.Regular.Pins.long
+replayed GroupOptimization.GeneralDeltaIP.Astra.Regular.Pins.LargeClean
+replayed GroupOptimization.GeneralDeltaIP.Astra.Regular.Pins.largeClean
+replayed GroupOptimization.GeneralDeltaIP.Astra.Regular.Pins.Predictions
+replayed GroupOptimization.GeneralDeltaIP.Astra.Regular.Pins.predictions
+replayed GroupOptimization.GeneralDeltaIP.Astra.Regular.Blocks.PartitionLaws
+replayed GroupOptimization.GeneralDeltaIP.Astra.Regular.Blocks.partitionLaws
+replayed GroupOptimization.GeneralDeltaIP.Astra.Regular.Blocks.FreeDetach
+replayed GroupOptimization.GeneralDeltaIP.Astra.Regular.Blocks.freeDetach
+replayed GroupOptimization.GeneralDeltaIP.Astra.Regular.Blocks.Six
+replayed GroupOptimization.GeneralDeltaIP.Astra.Regular.Blocks.six
+replayed GroupOptimization.GeneralDeltaIP.Astra.Regular.Blocks.Selected
+replayed GroupOptimization.GeneralDeltaIP.Astra.Regular.Blocks.selected
+replayed GroupOptimization.GeneralDeltaIP.Astra.Regular.Blocks.SmallestLaws
+replayed GroupOptimization.GeneralDeltaIP.Astra.Regular.Blocks.smallestLaws
+replayed GroupOptimization.GeneralDeltaIP.Paper.S3.TriangleCells
+replayed GroupOptimization.GeneralDeltaIP.Paper.S3.triangleCells
+replayed GroupOptimization.GeneralDeltaIP.Astra.Regular.Estimates
+replayed GroupOptimization.GeneralDeltaIP.Astra.Regular.estimates
+replayed GroupOptimization.GeneralDeltaIP.Astra.Regular.SmallCuts
+replayed GroupOptimization.GeneralDeltaIP.Astra.Regular.smallCuts
+replayed GroupOptimization.GeneralDeltaIP.Astra.Regular.Joint.Readings
+replayed GroupOptimization.GeneralDeltaIP.Astra.Regular.Joint.readings
+replayed GroupOptimization.GeneralDeltaIP.Astra.Regular.Gadget.Pins
+replayed GroupOptimization.GeneralDeltaIP.Astra.Regular.Gadget.pins
+replayed GroupOptimization.GeneralDeltaIP.Astra.Regular.Gadget.Extraction
+replayed GroupOptimization.GeneralDeltaIP.Astra.Regular.Gadget.extraction
+replayed GroupOptimization.GeneralDeltaIP.Astra.Regular.Blocks.Amalgam
+replayed GroupOptimization.GeneralDeltaIP.Astra.Regular.Blocks.amalgam
+replayed GroupOptimization.GeneralDeltaIP.Paper.S2.SignedFactors
+replayed GroupOptimization.GeneralDeltaIP.Paper.S2.signedFactors
+replayed GroupOptimization.GeneralDeltaIP.Astra.Regular.Lower.Expose
+replayed GroupOptimization.GeneralDeltaIP.Astra.Regular.Lower.expose
+replayed GroupOptimization.GeneralDeltaIP.Astra.Regular.Tree.Laws
+replayed GroupOptimization.GeneralDeltaIP.Astra.Regular.Tree.laws
+replayed GroupOptimization.GeneralDeltaIP.Astra.Regular.Stars
+replayed GroupOptimization.GeneralDeltaIP.Astra.Regular.stars
+replayed GroupOptimization.GeneralDeltaIP.Astra.Regular.Tree.Witness
+replayed GroupOptimization.GeneralDeltaIP.Astra.Regular.Tree.witness
+replayed GroupOptimization.GeneralDeltaIP.Astra.Regular.AssemblyBound
+replayed GroupOptimization.GeneralDeltaIP.Astra.Regular.assemblyBound
+replayed GroupOptimization.GeneralDeltaIP.Astra.Regular.Gluing
+replayed GroupOptimization.GeneralDeltaIP.Astra.Regular.gluing
+replayed GroupOptimization.GeneralDeltaIP.Astra.Regular.ElementaryWords
+replayed GroupOptimization.GeneralDeltaIP.Astra.Regular.elementaryWords
+replayed GroupOptimization.GeneralDeltaIP.Astra.Regular.TraceLines
+replayed GroupOptimization.GeneralDeltaIP.Astra.Regular.traceLines
+replayed GroupOptimization.GeneralDeltaIP.Astra.Regular.StarPlane
+replayed GroupOptimization.GeneralDeltaIP.Astra.Regular.starPlane
+replayed GroupOptimization.GeneralDeltaIP.Astra.Regular.Enclosures
+replayed GroupOptimization.GeneralDeltaIP.Astra.Regular.enclosures
+replayed GroupOptimization.GeneralDeltaIP.Astra.Regular.OddCells
+replayed GroupOptimization.GeneralDeltaIP.Astra.Regular.oddCells
+replayed GroupOptimization.GeneralDeltaIP.Astra.Regular.TripleReduction
+replayed GroupOptimization.GeneralDeltaIP.Astra.Regular.tripleReduction
+replayed GroupOptimization.GeneralDeltaIP.Astra.Disk.Extraction
+replayed GroupOptimization.GeneralDeltaIP.Astra.Disk.extraction
+replayed GroupOptimization.GeneralDeltaIP.Astra.Disk.SwitchingSites
+replayed GroupOptimization.GeneralDeltaIP.Astra.Disk.switchingSites
+replayed GroupOptimization.GeneralDeltaIP.Astra.Disk.AttachedReadings
+replayed GroupOptimization.GeneralDeltaIP.Astra.Disk.attachedReadings
+replayed GroupOptimization.GeneralDeltaIP.Astra.Disk.WallConnectivity
+replayed GroupOptimization.GeneralDeltaIP.Astra.Disk.wallConnectivity
+replayed GroupOptimization.GeneralDeltaIP.Astra.Disk.ContractGrid
+replayed GroupOptimization.GeneralDeltaIP.Astra.Disk.contractGrid
+replayed GroupOptimization.GeneralDeltaIP.Astra.Disk.MoveOwned
+replayed GroupOptimization.GeneralDeltaIP.Astra.Disk.moveOwned
+replayed GroupOptimization.GeneralDeltaIP.Astra.Disk.RationalMinors
+replayed GroupOptimization.GeneralDeltaIP.Astra.Disk.rationalMinors
+replayed GroupOptimization.GeneralDeltaIP.Astra.Disk.ExposedVectors
+replayed GroupOptimization.GeneralDeltaIP.Astra.Disk.exposedVectors
+replayed GroupOptimization.GeneralDeltaIP.Astra.Disk.MoveWallVertex
+replayed GroupOptimization.GeneralDeltaIP.Astra.Disk.moveWallVertex
+replayed GroupOptimization.GeneralDeltaIP.Astra.Disk.DrawingGeometry
+replayed GroupOptimization.GeneralDeltaIP.Astra.Disk.drawingGeometry
+replayed GroupOptimization.GeneralDeltaIP.Astra.Disk.PolygonalPaths
+replayed GroupOptimization.GeneralDeltaIP.Astra.Disk.polygonalPaths
+replayed GroupOptimization.GeneralDeltaIP.Astra.Disk.CrossParity
+replayed GroupOptimization.GeneralDeltaIP.Astra.Disk.crossParity
+replayed GroupOptimization.GeneralDeltaIP.Astra.Disk.Spokes
+replayed GroupOptimization.GeneralDeltaIP.Astra.Disk.spokes
+replayed GroupOptimization.GeneralDeltaIP.Astra.Disk.PolygonalRedrawing
+replayed GroupOptimization.GeneralDeltaIP.Astra.Disk.polygonalRedrawing
+replayed GroupOptimization.GeneralDeltaIP.Astra.Disk.MixedBricks
+replayed GroupOptimization.GeneralDeltaIP.Astra.Disk.mixedBricks
+replayed GroupOptimization.GeneralDeltaIP.Astra.Disk.ExposedForms
+replayed GroupOptimization.GeneralDeltaIP.Astra.Disk.exposedForms
+replayed GroupOptimization.GeneralDeltaIP.Astra.Disk.TriangleTrees
+replayed GroupOptimization.GeneralDeltaIP.Astra.Disk.triangleTrees
+replayed GroupOptimization.GeneralDeltaIP.Astra.Disk.FlapsAndNodes
+replayed GroupOptimization.GeneralDeltaIP.Astra.Disk.flapsAndNodes
+replayed GroupOptimization.GeneralDeltaIP.Astra.Disk.ProjectionsAndHulls
+replayed GroupOptimization.GeneralDeltaIP.Astra.Disk.projectionsAndHulls
+replayed GroupOptimization.GeneralDeltaIP.Astra.Disk.StraightRedraw
+replayed GroupOptimization.GeneralDeltaIP.Astra.Disk.straightRedraw
+replayed GroupOptimization.GeneralDeltaIP.Astra.Disk.NodeDrawing
+replayed GroupOptimization.GeneralDeltaIP.Astra.Disk.nodeDrawing
+replayed GroupOptimization.GeneralDeltaIP.Astra.Disk.GridInNodeGraph
+replayed GroupOptimization.GeneralDeltaIP.Astra.Disk.gridInNodeGraph
+replayed GroupOptimization.GeneralDeltaIP.Astra.Disk.SquareCycles
+replayed GroupOptimization.GeneralDeltaIP.Astra.Disk.squareCycles
+replayed GroupOptimization.GeneralDeltaIP.Astra.Disk.CompassSeparation
+replayed GroupOptimization.GeneralDeltaIP.Astra.Disk.compassSeparation
+replayed GroupOptimization.GeneralDeltaIP.Astra.Disk.Responses
+replayed GroupOptimization.GeneralDeltaIP.Astra.Disk.responses
+replayed GroupOptimization.GeneralDeltaIP.Astra.Disk.UniqueCharts
+replayed GroupOptimization.GeneralDeltaIP.Astra.Disk.uniqueCharts
+replayed GroupOptimization.GeneralDeltaIP.Astra.Disk.ForbiddenSystems
+replayed GroupOptimization.GeneralDeltaIP.Astra.Disk.forbiddenSystems
+replayed GroupOptimization.GeneralDeltaIP.Astra.Disk.ForbiddenProtocols
+replayed GroupOptimization.GeneralDeltaIP.Astra.Disk.forbiddenProtocols
+replayed GroupOptimization.GeneralDeltaIP.Astra.Disk.Bracketing
+replayed GroupOptimization.GeneralDeltaIP.Astra.Disk.bracketing
+replayed GroupOptimization.GeneralDeltaIP.Astra.Disk.AdmissiblePaths
+replayed GroupOptimization.GeneralDeltaIP.Astra.Disk.admissiblePaths
+replayed GroupOptimization.GeneralDeltaIP.Astra.Disk.ForbiddenPartitions
+replayed GroupOptimization.GeneralDeltaIP.Astra.Disk.forbiddenPartitions
+replayed GroupOptimization.GeneralDeltaIP.Astra.Disk.LocalTests
+replayed GroupOptimization.GeneralDeltaIP.Astra.Disk.localTests
+replayed GroupOptimization.GeneralDeltaIP.Astra.Disk.NoExchange
+replayed GroupOptimization.GeneralDeltaIP.Astra.Disk.noExchange
+replayed GroupOptimization.GeneralDeltaIP.Astra.Disk.LineClasses
+replayed GroupOptimization.GeneralDeltaIP.Astra.Disk.lineClasses
+replayed GroupOptimization.GeneralDeltaIP.Astra.Disk.PairReadings
+replayed GroupOptimization.GeneralDeltaIP.Astra.Disk.pairReadings
+replayed GroupOptimization.GeneralDeltaIP.Astra.Disk.Thinning
+replayed GroupOptimization.GeneralDeltaIP.Astra.Disk.thinning
+replayed GroupOptimization.GeneralDeltaIP.Astra.Disk.ThreeCopies
+replayed GroupOptimization.GeneralDeltaIP.Astra.Disk.threeCopies
+replayed GroupOptimization.GeneralDeltaIP.Astra.Disk.FanoGadgets
+replayed GroupOptimization.GeneralDeltaIP.Astra.Disk.fanoGadgets
+replayed GroupOptimization.GeneralDeltaIP.Astra.Disk.TriangularLayers
+replayed GroupOptimization.GeneralDeltaIP.Astra.Disk.triangularLayers
+replayed GroupOptimization.GeneralDeltaIP.Astra.Disk.Lanes
+replayed GroupOptimization.GeneralDeltaIP.Astra.Disk.lanes
+replayed GroupOptimization.GeneralDeltaIP.Astra.Disk.PlaneGradients
+replayed GroupOptimization.GeneralDeltaIP.Astra.Disk.planeGradients
+replayed GroupOptimization.GeneralDeltaIP.Astra.Disk.FreeCoordinates
+replayed GroupOptimization.GeneralDeltaIP.Astra.Disk.freeCoordinates
+replayed GroupOptimization.GeneralDeltaIP.Astra.Disk.VertexOperations
+replayed GroupOptimization.GeneralDeltaIP.Astra.Disk.vertexOperations
+replayed GroupOptimization.GeneralDeltaIP.Astra.Disk.EmbeddedBoundary
+replayed GroupOptimization.GeneralDeltaIP.Astra.Disk.embeddedBoundary
+replayed GroupOptimization.GeneralDeltaIP.Astra.Disk.GlueDisks
+replayed GroupOptimization.GeneralDeltaIP.Astra.Disk.glueDisks
+replayed GroupOptimization.GeneralDeltaIP.Astra.Disk.ContractCycles
+replayed GroupOptimization.GeneralDeltaIP.Astra.Disk.contractCycles
+replayed GroupOptimization.GeneralDeltaIP.Astra.Disk.ThickenPaths
+replayed GroupOptimization.GeneralDeltaIP.Astra.Disk.thickenPaths
+replayed GroupOptimization.GeneralDeltaIP.Astra.Disk.CrossingPaths
+replayed GroupOptimization.GeneralDeltaIP.Astra.Disk.crossingPaths
+replayed GroupOptimization.GeneralDeltaIP.Astra.Approx.Boundary.RowJoin
+replayed GroupOptimization.GeneralDeltaIP.Astra.Approx.Boundary.rowJoin
+replayed GroupOptimization.GeneralDeltaIP.Astra.Approx.Boundary.TUJoin
+replayed GroupOptimization.GeneralDeltaIP.Astra.Approx.Boundary.tuJoin
+replayed GroupOptimization.GeneralDeltaIP.Astra.Approx.DiagonalInvariant
+replayed GroupOptimization.GeneralDeltaIP.Astra.Approx.diagonalInvariant
+replayed GroupOptimization.GeneralDeltaIP.Astra.Host.Standard
+replayed GroupOptimization.GeneralDeltaIP.Astra.Host.standard
+replayed GroupOptimization.GeneralDeltaIP.Astra.Host.First
+replayed GroupOptimization.GeneralDeltaIP.Astra.Host.first
+replayed GroupOptimization.GeneralDeltaIP.Astra.Host.Search
+replayed GroupOptimization.GeneralDeltaIP.Astra.Host.search
+replayed GroupOptimization.GeneralDeltaIP.Astra.Host.Coordinates
+replayed GroupOptimization.GeneralDeltaIP.Astra.Host.coordinates
+replayed GroupOptimization.GeneralDeltaIP.Astra.Host.Absorb
+replayed GroupOptimization.GeneralDeltaIP.Astra.Host.absorb
+replayed GroupOptimization.GeneralDeltaIP.Astra.Host.Draw
+replayed GroupOptimization.GeneralDeltaIP.Astra.Host.draw
+replayed GroupOptimization.GeneralDeltaIP.Astra.Planar.FourPoint
+replayed GroupOptimization.GeneralDeltaIP.Astra.Planar.fourPoint
+replayed GroupOptimization.GeneralDeltaIP.Astra.Planar.Determine
+replayed GroupOptimization.GeneralDeltaIP.Astra.Planar.determine
+replayed GroupOptimization.GeneralDeltaIP.Astra.Planar.Corners.Heights
+replayed GroupOptimization.GeneralDeltaIP.Astra.Planar.Corners.heights
+replayed GroupOptimization.GeneralDeltaIP.Astra.Planar.Mesh.FlowSets
+replayed GroupOptimization.GeneralDeltaIP.Astra.Planar.Mesh.flowSets
+replayed GroupOptimization.GeneralDeltaIP.Astra.Planar.Mesh.Nonalternation
+replayed GroupOptimization.GeneralDeltaIP.Astra.Planar.Mesh.nonalternation
+replayed GroupOptimization.GeneralDeltaIP.Astra.Planar.Mesh.LeastCosts
+replayed GroupOptimization.GeneralDeltaIP.Astra.Planar.Mesh.leastCosts
+replayed GroupOptimization.GeneralDeltaIP.Astra.Planar.Mesh.Forced
+replayed GroupOptimization.GeneralDeltaIP.Astra.Planar.Mesh.forced
+replayed GroupOptimization.GeneralDeltaIP.Astra.Planar.Mesh.Pricing
+replayed GroupOptimization.GeneralDeltaIP.Astra.Planar.Mesh.pricing
+replayed GroupOptimization.GeneralDeltaIP.AstraWalks.Menger
+replayed GroupOptimization.GeneralDeltaIP.AstraWalks.menger
+replayed GroupOptimization.GeneralDeltaIP.AstraWalks.Ordering
+replayed GroupOptimization.GeneralDeltaIP.AstraWalks.ordering
+replayed GroupOptimization.GeneralDeltaIP.AstraWalks.Traversals
+replayed GroupOptimization.GeneralDeltaIP.AstraWalks.traversals
+replayed GroupOptimization.GeneralDeltaIP.AstraWalks.CloseFence
+replayed GroupOptimization.GeneralDeltaIP.AstraWalks.closeFence
+replayed GroupOptimization.GeneralDeltaIP.AstraWalks.LinkedEnds
+replayed GroupOptimization.GeneralDeltaIP.AstraWalks.linkedEnds
+replayed GroupOptimization.GeneralDeltaIP.AstraWalks.Thirds
+replayed GroupOptimization.GeneralDeltaIP.AstraWalks.thirds
+replayed GroupOptimization.GeneralDeltaIP.AstraWalks.DoubledGrid
+replayed GroupOptimization.GeneralDeltaIP.AstraWalks.doubledGrid
+replayed GroupOptimization.GeneralDeltaIP.AstraWalks.Dense
+replayed GroupOptimization.GeneralDeltaIP.AstraWalks.dense
+replayed GroupOptimization.GeneralDeltaIP.AstraWalks.Dichotomy
+replayed GroupOptimization.GeneralDeltaIP.AstraWalks.dichotomy
+replayed GroupOptimization.GeneralDeltaIP.AstraWalks.Ports.Basics
+replayed GroupOptimization.GeneralDeltaIP.AstraWalks.Ports.basics
+replayed GroupOptimization.GeneralDeltaIP.AstraWalks.Signs.Unbalanced
+replayed GroupOptimization.GeneralDeltaIP.AstraWalks.Signs.unbalanced
+replayed GroupOptimization.GeneralDeltaIP.AstraWalks.Ports.NodeMenger
+replayed GroupOptimization.GeneralDeltaIP.AstraWalks.Ports.nodeMenger
+replayed GroupOptimization.GeneralDeltaIP.AstraWalks.Ports.Characters
+replayed GroupOptimization.GeneralDeltaIP.AstraWalks.Ports.characters
+replayed GroupOptimization.GeneralDeltaIP.AstraWalks.Ports.Pfaffians
+replayed GroupOptimization.GeneralDeltaIP.AstraWalks.Ports.pfaffians
+replayed GroupOptimization.GeneralDeltaIP.AstraWalks.Rational.RationalFunctions
+replayed GroupOptimization.GeneralDeltaIP.AstraWalks.Rational.rationalFunctions
+replayed GroupOptimization.GeneralDeltaIP.AstraWalks.Ports.Matchings
+replayed GroupOptimization.GeneralDeltaIP.AstraWalks.Ports.matchings
+replayed GroupOptimization.GeneralDeltaIP.AstraWalks.Ports.Fourier
+replayed GroupOptimization.GeneralDeltaIP.AstraWalks.Ports.fourier
+replayed GroupOptimization.GeneralDeltaIP.AstraWalks.Ports.DeleteObjects
+replayed GroupOptimization.GeneralDeltaIP.AstraWalks.Ports.deleteObjects
+replayed GroupOptimization.GeneralDeltaIP.AstraWalks.Ports.WalkExpansion
+replayed GroupOptimization.GeneralDeltaIP.AstraWalks.Ports.walkExpansion
+replayed GroupOptimization.GeneralDeltaIP.AstraWalks.Ports.PathRank
+replayed GroupOptimization.GeneralDeltaIP.AstraWalks.Ports.pathRank
+replayed GroupOptimization.GeneralDeltaIP.AstraWalks.Ports.RankRestriction
+replayed GroupOptimization.GeneralDeltaIP.AstraWalks.Ports.rankRestriction
+replayed GroupOptimization.GeneralDeltaIP.AstraWalks.Ports.FailedTests
+replayed GroupOptimization.GeneralDeltaIP.AstraWalks.Ports.failedTests
+replayed GroupOptimization.GeneralDeltaIP.AstraWalks.Ports.Difference
+replayed GroupOptimization.GeneralDeltaIP.AstraWalks.Ports.difference
+replayed GroupOptimization.GeneralDeltaIP.AstraWalks.Ports.Dependent
+replayed GroupOptimization.GeneralDeltaIP.AstraWalks.Ports.dependent
+replayed GroupOptimization.GeneralDeltaIP.AstraWalks.Network.Blocking
+replayed GroupOptimization.GeneralDeltaIP.AstraWalks.Network.blocking
+replayed GroupOptimization.GeneralDeltaIP.AstraWalks.Ports.Stabilize
+replayed GroupOptimization.GeneralDeltaIP.AstraWalks.Ports.stabilize
+replayed GroupOptimization.GeneralDeltaIP.AstraWalks.Ports.Wedges
+replayed GroupOptimization.GeneralDeltaIP.AstraWalks.Ports.wedges
+replayed GroupOptimization.GeneralDeltaIP.AstraWalks.Ports.Variation
+replayed GroupOptimization.GeneralDeltaIP.AstraWalks.Ports.variation_identity
+replayed GroupOptimization.GeneralDeltaIP.AstraWalks.Ports.Theta
+replayed GroupOptimization.GeneralDeltaIP.AstraWalks.Ports.theta
+replayed GroupOptimization.GeneralDeltaIP.AstraWalks.Ports.VertexSets
+replayed GroupOptimization.GeneralDeltaIP.AstraWalks.Ports.vertexSets
+replayed GroupOptimization.GeneralDeltaIP.AstraWalks.Ports.FewMixed
+replayed GroupOptimization.GeneralDeltaIP.AstraWalks.Ports.fewMixed
+replayed GroupOptimization.GeneralDeltaIP.AstraWalks.Returns.Shifts
+replayed GroupOptimization.GeneralDeltaIP.AstraWalks.Returns.shifts
+replayed GroupOptimization.GeneralDeltaIP.AstraWalks.Returns.Thinning
+replayed GroupOptimization.GeneralDeltaIP.AstraWalks.Returns.thinning
+replayed GroupOptimization.GeneralDeltaIP.AstraWalks.Returns.Atoms.Marking
+replayed GroupOptimization.GeneralDeltaIP.AstraWalks.Returns.Atoms.marking
+replayed GroupOptimization.GeneralDeltaIP.AstraWalks.Returns.Atoms.Damage
+replayed GroupOptimization.GeneralDeltaIP.AstraWalks.Returns.Atoms.damage
+replayed GroupOptimization.GeneralDeltaIP.AstraWalks.Returns.Sector
+replayed GroupOptimization.GeneralDeltaIP.AstraWalks.Returns.sector
+replayed GroupOptimization.GeneralDeltaIP.AstraWalks.Returns.Cuts.ReturnNetwork
+replayed GroupOptimization.GeneralDeltaIP.AstraWalks.Returns.Cuts.returnNetwork
+replayed GroupOptimization.GeneralDeltaIP.AstraWalks.Returns.AnchoredFence
+replayed GroupOptimization.GeneralDeltaIP.AstraWalks.Returns.anchoredFence
+replayed GroupOptimization.GeneralDeltaIP.AstraWalks.Signs.Projection
+replayed GroupOptimization.GeneralDeltaIP.AstraWalks.Signs.projection
+replayed GroupOptimization.GeneralDeltaIP.AstraWalks.Marks.Linking
+replayed GroupOptimization.GeneralDeltaIP.AstraWalks.Marks.linking
+replayed GroupOptimization.GeneralDeltaIP.AstraWalks.Marks.Losses
+replayed GroupOptimization.GeneralDeltaIP.AstraWalks.Marks.losses
+replayed GroupOptimization.GeneralDeltaIP.AstraWalks.Contacts.DenseFence
+replayed GroupOptimization.GeneralDeltaIP.AstraWalks.Contacts.denseFence
+replayed GroupOptimization.GeneralDeltaIP.AstraWalks.Contacts.Representatives
+replayed GroupOptimization.GeneralDeltaIP.AstraWalks.Contacts.representatives
+replayed GroupOptimization.GeneralDeltaIP.AstraWalks.Contacts.MarkCycles
+replayed GroupOptimization.GeneralDeltaIP.AstraWalks.Contacts.markCycles
+replayed GroupOptimization.GeneralDeltaIP.AstraWalks.Contacts.MarkFence
+replayed GroupOptimization.GeneralDeltaIP.AstraWalks.Contacts.markFence
+replayed GroupOptimization.GeneralDeltaIP.AstraWalks.Orbits.OrbitsLaw
+replayed GroupOptimization.GeneralDeltaIP.AstraWalks.Orbits.orbitsLaw
+replayed GroupOptimization.GeneralDeltaIP.AstraWalks.Orbits.Shift
+replayed GroupOptimization.GeneralDeltaIP.AstraWalks.Orbits.shift
+replayed GroupOptimization.GeneralDeltaIP.AstraWalks.Orbits.Paired
+replayed GroupOptimization.GeneralDeltaIP.AstraWalks.Orbits.paired
+replayed GroupOptimization.GeneralDeltaIP.AstraWalks.Marks.SelectMarks
+replayed GroupOptimization.GeneralDeltaIP.AstraWalks.Marks.selectMarks
+replayed GroupOptimization.GeneralDeltaIP.AstraWalks.Trails.Extension
+replayed GroupOptimization.GeneralDeltaIP.AstraWalks.Trails.extension
+replayed GroupOptimization.GeneralDeltaIP.AstraWalks.Trails.Euler
+replayed GroupOptimization.GeneralDeltaIP.AstraWalks.Trails.euler
+replayed GroupOptimization.GeneralDeltaIP.AstraWalks.Trails.Tour.DisjointWitnesses
+replayed GroupOptimization.GeneralDeltaIP.AstraWalks.Trails.Tour.disjointWitnesses
+replayed GroupOptimization.GeneralDeltaIP.AstraWalks.Trails.Tour.OrderlyContacts
+replayed GroupOptimization.GeneralDeltaIP.AstraWalks.Trails.Tour.orderlyContacts
+replayed GroupOptimization.GeneralDeltaIP.AstraWalks.Trails.Tour.ParallelChains
+replayed GroupOptimization.GeneralDeltaIP.AstraWalks.Trails.Tour.parallelChains
+replayed GroupOptimization.GeneralDeltaIP.AstraWalks.Trails.Tour.ParallelReturns
+replayed GroupOptimization.GeneralDeltaIP.AstraWalks.Trails.Tour.parallelReturns
+replayed GroupOptimization.GeneralDeltaIP.AstraWalks.Trails.Tour.LinkageBound
+replayed GroupOptimization.GeneralDeltaIP.AstraWalks.Trails.Tour.linkageBound
+replayed GroupOptimization.GeneralDeltaIP.AstraWalks.ChangesCone
+replayed GroupOptimization.GeneralDeltaIP.AstraWalks.changesCone
+replayed GroupOptimization.GeneralDeltaIP.AstraWalks.Projection
+replayed GroupOptimization.GeneralDeltaIP.AstraWalks.projection
+replayed GroupOptimization.GeneralDeltaIP.AstraWalks.Improvement
+replayed GroupOptimization.GeneralDeltaIP.AstraWalks.improvement
+replayed GroupOptimization.GeneralDeltaIP.AstraWalks.ImprovementCount
+replayed GroupOptimization.GeneralDeltaIP.AstraWalks.improvementCount
+replayed GroupOptimization.GeneralDeltaIP.AstraWalks.MW.Multiplicative
+replayed GroupOptimization.GeneralDeltaIP.AstraWalks.MW.multiplicative
+replayed GroupOptimization.GeneralDeltaIP.AstraWalks.PathRounding
+replayed GroupOptimization.GeneralDeltaIP.AstraWalks.pathRounding
+replayed GroupOptimization.GeneralDeltaIP.AstraWalks.CheapSubgraph
+replayed GroupOptimization.GeneralDeltaIP.AstraWalks.cheapSubgraph
+replayed GroupOptimization.GeneralDeltaIP.AstraWalks.Cells.ExactDiagram
+replayed GroupOptimization.GeneralDeltaIP.AstraWalks.Cells.exactDiagram
+replayed GroupOptimization.GeneralDeltaIP.AstraWalks.CenterPotential
+replayed GroupOptimization.GeneralDeltaIP.AstraWalks.centerPotential
+replayed GroupOptimization.GeneralDeltaIP.AstraWalks.Cells.SparseCuts
+replayed GroupOptimization.GeneralDeltaIP.AstraWalks.Cells.sparseCuts
+replayed GroupOptimization.GeneralDeltaIP.AstraWalks.Cells.Leaf.LeafData
+replayed GroupOptimization.GeneralDeltaIP.AstraWalks.Cells.Leaf.leafData
+replayed GroupOptimization.GeneralDeltaIP.AstraWalks.Cells.Portions.GoodBalls
+replayed GroupOptimization.GeneralDeltaIP.AstraWalks.Cells.Portions.goodBalls
+replayed GroupOptimization.GeneralDeltaIP.AstraWalks.Cells.Portions.SelectedHeads
+replayed GroupOptimization.GeneralDeltaIP.AstraWalks.Cells.Portions.selectedHeads
+replayed GroupOptimization.GeneralDeltaIP.AstraWalks.Cells.Portions.OneStep
+replayed GroupOptimization.GeneralDeltaIP.AstraWalks.Cells.Portions.oneStep
+replayed GroupOptimization.GeneralDeltaIP.AstraWalks.Cells.Portions.EmptyLeaf
+replayed GroupOptimization.GeneralDeltaIP.AstraWalks.Cells.Portions.emptyLeaf
+replayed GroupOptimization.GeneralDeltaIP.AstraWalks.Density
+replayed GroupOptimization.GeneralDeltaIP.AstraWalks.density
+replayed GroupOptimization.GeneralDeltaIP.AstraWalks.LinearForms
+replayed GroupOptimization.GeneralDeltaIP.AstraWalks.linearForms
+replayed GroupOptimization.GeneralDeltaIP.AstraWalks.OneTest
+replayed GroupOptimization.GeneralDeltaIP.AstraWalks.oneTest
+replayed GroupOptimization.GeneralDeltaIP.AstraWalks.SeveralTests
+replayed GroupOptimization.GeneralDeltaIP.AstraWalks.severalTests
+replayed GroupOptimization.GeneralDeltaIP.AstraWalks.Classes
+replayed GroupOptimization.GeneralDeltaIP.AstraWalks.classes
+replayed GroupOptimization.GeneralDeltaIP.AstraWalks.Protect
+replayed GroupOptimization.GeneralDeltaIP.AstraWalks.protect
+replayed GroupOptimization.GeneralDeltaIP.AstraWalks.PrimaryTest
+replayed GroupOptimization.GeneralDeltaIP.AstraWalks.primaryTest
+replayed GroupOptimization.GeneralDeltaIP.AstraWalks.ManyBlocks
+replayed GroupOptimization.GeneralDeltaIP.AstraWalks.manyBlocks
+replayed GroupOptimization.GeneralDeltaIP.AstraWalks.OneBlock
+replayed GroupOptimization.GeneralDeltaIP.AstraWalks.oneBlock
+replayed GroupOptimization.GeneralDeltaIP.AstraWalks.LargeRewards
+replayed GroupOptimization.GeneralDeltaIP.AstraWalks.largeRewards
+replayed GroupOptimization.GeneralDeltaIP.AstraWalks.Shrinking
+replayed GroupOptimization.GeneralDeltaIP.AstraWalks.shrinking
 replayed GroupOptimization.GeneralDeltaIP.GeneralDelta
 replayed GroupOptimization.GeneralDeltaIP.generalDelta
 replayed GroupOptimization.GeneralDeltaIP.BoundedDistance

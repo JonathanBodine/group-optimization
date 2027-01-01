@@ -97,7 +97,7 @@ def localized (D g : ℕ) (x c : Vec ℤ I.N) (l : Vec ℤ I.N) (S : Source I.N)
 def certificate (D g R L Z M : ℕ) (x c : Vec ℤ I.N) (v : Value) : Prop :=
   ∃ (l : Vec ℤ I.N) (S : Source I.N) (a : Value),
     v = .pair (.integerVector l) (.pair S.input a) ∧ I.localized D g x c l S ∧
-      S.report R L Z M a
+      S.Q = 2 + ∑ i, (S.u i).toNat ∧ S.report R L Z M a
 
 def combined (D g R L Z M : ℕ) (out : Value) : Prop :=
   ∃ (a : Answer I.N) (v : Value), out = .pair (.ipAnswer a) v ∧ I.Correct a ∧

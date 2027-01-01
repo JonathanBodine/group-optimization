@@ -1,4 +1,4 @@
-import GeneralDeltaIP.Paper1.Translation
+import GeneralDeltaIP.AstraBoxes.Radix
 
 /-! # Strongly polynomial localization and coefficient reduction -/
 
@@ -83,7 +83,7 @@ theorem act (arg : Act E fun i ↦ (I i).input) (x : Act E fun i ↦ .integerVec
     exact (h.fst.both (h.snd.fst.both
       (h.labellingGroup.groupSub (a := fun i ↦ (I i).L.r)
         (b := fun i ↦ evaluate (I i).L.γ (a i).lo) h.snd.snd z))).integer (r.silent hs)
-  have rad := ((Run.const F 2).mul (delta_code D g y.len)).add (Run.const F 2)
+  have rad := Astra.radixCode a (u.subHeights l) (delta_code D g y.len)
   have cost := price_code D g t.snd.snd.fst
   exact (l.integer hs).pair ((t.fst.fst.integer hs).pair
     ((H.both (H.matrixVecZ (y.subHeights l))).integer hs |>.pair

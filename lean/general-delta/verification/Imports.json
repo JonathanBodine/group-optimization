@@ -93,6 +93,730 @@
     "GeneralDeltaChallenges.Narrow",
     "GeneralDeltaChallenges.Replay"
   ],
+  "GeneralDeltaChallenges.AstraAbsorb": [
+    "GeneralDeltaChallenges.AstraBoundary"
+  ],
+  "GeneralDeltaChallenges.AstraApproximation": [
+    "GeneralDeltaChallenges.AstraDefect",
+    "GeneralDeltaChallenges.AstraRecovery",
+    "GeneralDeltaChallenges.TerminalProduct"
+  ],
+  "GeneralDeltaChallenges.AstraBalance": [
+    "GeneralDeltaChallenges.AstraCharges",
+    "GeneralDeltaChallenges.Paper6Solver"
+  ],
+  "GeneralDeltaChallenges.AstraBasics": [
+    "GeneralDeltaChallenges.Nested",
+    "GeneralDeltaChallenges.Paper2Metric"
+  ],
+  "GeneralDeltaChallenges.AstraBlocking": [
+    "GeneralDeltaChallenges.PolynomialHits"
+  ],
+  "GeneralDeltaChallenges.AstraBoundary": [
+    "GeneralDeltaChallenges.Glue",
+    "GeneralDeltaChallenges.PortMarks",
+    "GeneralDeltaChallenges.SignRegular"
+  ],
+  "GeneralDeltaChallenges.AstraBoxes": [
+    "GeneralDeltaChallenges.Paper1Slices"
+  ],
+  "GeneralDeltaChallenges.AstraCharges": [
+    "GeneralDeltaChallenges.FlowPrivate"
+  ],
+  "GeneralDeltaChallenges.AstraCharts": [
+    "GeneralDeltaChallenges.AstraBoxes",
+    "GeneralDeltaChallenges.Paper2ShortFlag"
+  ],
+  "GeneralDeltaChallenges.AstraComponents": [
+    "GeneralDeltaChallenges.AstraAbsorb"
+  ],
+  "GeneralDeltaChallenges.AstraConsequence": [
+    "GeneralDeltaChallenges.AstraApproximation"
+  ],
+  "GeneralDeltaChallenges.AstraDefect": [
+    "GeneralDeltaChallenges.Paper4Pruning"
+  ],
+  "GeneralDeltaChallenges.AstraDiskAnnular": [
+    "GeneralDeltaChallenges.AstraDiskMaps",
+    "GeneralDeltaChallenges.Faces"
+  ],
+  "GeneralDeltaChallenges.AstraDiskApex": [
+    "GeneralDeltaChallenges.AstraDiskRooms"
+  ],
+  "GeneralDeltaChallenges.AstraDiskBand": [
+    "GeneralDeltaChallenges.BorderArcs",
+    "GeneralDeltaChallenges.BorderDiagonal"
+  ],
+  "GeneralDeltaChallenges.AstraDiskBlocks": [
+    "GeneralDeltaChallenges.Paper3Prediction"
+  ],
+  "GeneralDeltaChallenges.AstraDiskBoundaries": [
+    "GeneralDeltaChallenges.AstraDiskOperations",
+    "GeneralDeltaChallenges.ExteriorCost",
+    "GeneralDeltaChallenges.LaminarConverse",
+    "GeneralDeltaChallenges.Paper3Boundary",
+    "GeneralDeltaChallenges.Paper3Configurations",
+    "GeneralDeltaChallenges.TransportSphere"
+  ],
+  "GeneralDeltaChallenges.AstraDiskBoxMove": [
+    "GeneralDeltaChallenges.AstraDiskContract",
+    "GeneralDeltaChallenges.Paper3Sparse",
+    "GeneralDeltaChallenges.PerimeterSide"
+  ],
+  "GeneralDeltaChallenges.AstraDiskClasses": [
+    "GeneralDeltaChallenges.BlockWidth",
+    "GeneralDeltaChallenges.Width"
+  ],
+  "GeneralDeltaChallenges.AstraDiskClusters": [
+    "GeneralDeltaChallenges.AstraDiskFaces",
+    "GeneralDeltaChallenges.Paper3Sparse"
+  ],
+  "GeneralDeltaChallenges.AstraDiskCompass": [
+    "GeneralDeltaChallenges.Paper3WallReduction",
+    "GeneralDeltaChallenges.Paper3WallRural"
+  ],
+  "GeneralDeltaChallenges.AstraDiskContract": [
+    "GeneralDeltaChallenges.GridBoundary",
+    "GeneralDeltaChallenges.SwitchContract",
+    "GeneralDeltaChallenges.TrackMarks"
+  ],
+  "GeneralDeltaChallenges.AstraDiskCoordinates": [
+    "GeneralDeltaChallenges.Paper3Boundary"
+  ],
+  "GeneralDeltaChallenges.AstraDiskCrossParity": [
+    "GeneralDeltaChallenges.AstraDiskLocal"
+  ],
+  "GeneralDeltaChallenges.AstraDiskDeep": [
+    "GeneralDeltaChallenges.AstraDiskCompass"
+  ],
+  "GeneralDeltaChallenges.AstraDiskDrawing": [
+    "GeneralDeltaChallenges.AstraDiskSphere"
+  ],
+  "GeneralDeltaChallenges.AstraDiskFaces": [
+    "GeneralDeltaChallenges.AstraDiskLocal",
+    "GeneralDeltaChallenges.AstraDiskSpokes"
+  ],
+  "GeneralDeltaChallenges.AstraDiskFlaps": [
+    "GeneralDeltaChallenges.Paper3WallRural"
+  ],
+  "GeneralDeltaChallenges.AstraDiskForms": [
+    "GeneralDeltaChallenges.CliqueComponents",
+    "GeneralDeltaChallenges.RepairRows"
+  ],
+  "GeneralDeltaChallenges.AstraDiskLanes": [],
+  "GeneralDeltaChallenges.AstraDiskLayers": [
+    "GeneralDeltaChallenges.ReadoutSeven"
+  ],
+  "GeneralDeltaChallenges.AstraDiskLines": [
+    "GeneralDeltaChallenges.AstraDiskUnique",
+    "GeneralDeltaChallenges.ExchangeLine"
+  ],
+  "GeneralDeltaChallenges.AstraDiskLocal": [
+    "GeneralDeltaChallenges.AstraDiskPolygon"
+  ],
+  "GeneralDeltaChallenges.AstraDiskMaps": [
+    "GeneralDeltaChallenges.AstraDiskBoundaries",
+    "GeneralDeltaChallenges.AstraDiskFaces"
+  ],
+  "GeneralDeltaChallenges.AstraDiskNodeDraw": [
+    "GeneralDeltaChallenges.AstraDiskFaces"
+  ],
+  "GeneralDeltaChallenges.AstraDiskOperations": [
+    "GeneralDeltaChallenges.ExteriorVertex",
+    "GeneralDeltaChallenges.TransportPairs"
+  ],
+  "GeneralDeltaChallenges.AstraDiskPacking": [
+    "GeneralDeltaChallenges.Paper3WallPacking"
+  ],
+  "GeneralDeltaChallenges.AstraDiskPatch": [
+    "GeneralDeltaChallenges.ExchangeWindow",
+    "GeneralDeltaChallenges.RationalWallInput"
+  ],
+  "GeneralDeltaChallenges.AstraDiskPolygon": [
+    "GeneralDeltaChallenges.AstraDiskDrawing"
+  ],
+  "GeneralDeltaChallenges.AstraDiskRational": [
+    "GeneralDeltaChallenges.AstraDiskSparse"
+  ],
+  "GeneralDeltaChallenges.AstraDiskReadings": [],
+  "GeneralDeltaChallenges.AstraDiskReal": [
+    "GeneralDeltaChallenges.AstraDiskApex",
+    "GeneralDeltaChallenges.AstraDiskDeep",
+    "GeneralDeltaChallenges.AstraDiskSheet"
+  ],
+  "GeneralDeltaChallenges.AstraDiskRedraw": [
+    "GeneralDeltaChallenges.AstraDiskFaces"
+  ],
+  "GeneralDeltaChallenges.AstraDiskRoomTiles": [
+    "GeneralDeltaChallenges.AstraDiskFlaps",
+    "GeneralDeltaChallenges.WallGraphCloth"
+  ],
+  "GeneralDeltaChallenges.AstraDiskRooms": [
+    "GeneralDeltaChallenges.AstraDiskAnnular"
+  ],
+  "GeneralDeltaChallenges.AstraDiskRural": [
+    "GeneralDeltaChallenges.AstraDiskVillage"
+  ],
+  "GeneralDeltaChallenges.AstraDiskSearch": [
+    "GeneralDeltaChallenges.AstraDiskPacking",
+    "GeneralDeltaChallenges.AstraDiskRural"
+  ],
+  "GeneralDeltaChallenges.AstraDiskSheet": [
+    "GeneralDeltaChallenges.AstraDiskRooms",
+    "GeneralDeltaChallenges.Paper3WallPlacement"
+  ],
+  "GeneralDeltaChallenges.AstraDiskShrink": [
+    "GeneralDeltaChallenges.AstraDiskFaces"
+  ],
+  "GeneralDeltaChallenges.AstraDiskSites": [
+    "GeneralDeltaChallenges.Paper3Sparse"
+  ],
+  "GeneralDeltaChallenges.AstraDiskSparse": [
+    "GeneralDeltaChallenges.Paper3Sparse"
+  ],
+  "GeneralDeltaChallenges.AstraDiskSphere": [],
+  "GeneralDeltaChallenges.AstraDiskSpokes": [
+    "GeneralDeltaChallenges.AstraDiskPolygon"
+  ],
+  "GeneralDeltaChallenges.AstraDiskSquare": [
+    "GeneralDeltaChallenges.AstraDiskFaces",
+    "GeneralDeltaChallenges.AstraDiskRoomTiles"
+  ],
+  "GeneralDeltaChallenges.AstraDiskStars": [
+    "GeneralDeltaChallenges.AstraDiskFaces"
+  ],
+  "GeneralDeltaChallenges.AstraDiskSystems": [
+    "GeneralDeltaChallenges.SignalEnds"
+  ],
+  "GeneralDeltaChallenges.AstraDiskTables": [
+    "GeneralDeltaChallenges.Paper3Boundary",
+    "GeneralDeltaChallenges.Paper3Repair",
+    "GeneralDeltaChallenges.RepairFinish",
+    "GeneralDeltaChallenges.RepairTable",
+    "GeneralDeltaChallenges.SquareTestFaces"
+  ],
+  "GeneralDeltaChallenges.AstraDiskThicken": [
+    "GeneralDeltaChallenges.AstraDiskSpokes"
+  ],
+  "GeneralDeltaChallenges.AstraDiskTwo": [
+    "GeneralDeltaChallenges.AstraDiskClusters"
+  ],
+  "GeneralDeltaChallenges.AstraDiskUnique": [
+    "GeneralDeltaChallenges.AlignmentLocal",
+    "GeneralDeltaChallenges.BorderPivot",
+    "GeneralDeltaChallenges.PairDualBound"
+  ],
+  "GeneralDeltaChallenges.AstraDiskVillage": [
+    "GeneralDeltaChallenges.AstraDiskFlaps",
+    "GeneralDeltaChallenges.AstraDiskReal"
+  ],
+  "GeneralDeltaChallenges.AstraDiskWall": [
+    "GeneralDeltaChallenges.BrickWall"
+  ],
+  "GeneralDeltaChallenges.AstraDiskWalls": [
+    "GeneralDeltaChallenges.BrickHeight",
+    "GeneralDeltaChallenges.Paper3WallPacking"
+  ],
+  "GeneralDeltaChallenges.AstraDiskWidth": [
+    "GeneralDeltaChallenges.LinkageBarrier"
+  ],
+  "GeneralDeltaChallenges.AstraEndpoints": [
+    "GeneralDeltaChallenges.AstraSystems",
+    "GeneralDeltaChallenges.PortConnected",
+    "GeneralDeltaChallenges.PortFundamental"
+  ],
+  "GeneralDeltaChallenges.AstraHostAbsorb": [
+    "GeneralDeltaChallenges.AstraHostConfig"
+  ],
+  "GeneralDeltaChallenges.AstraHostBoard": [
+    "GeneralDeltaChallenges.AstraHostStandard"
+  ],
+  "GeneralDeltaChallenges.AstraHostConfig": [
+    "GeneralDeltaChallenges.AstraHostCoordinate",
+    "GeneralDeltaChallenges.AstraHostJoin"
+  ],
+  "GeneralDeltaChallenges.AstraHostCoordinate": [
+    "GeneralDeltaChallenges.AstraHostBoard"
+  ],
+  "GeneralDeltaChallenges.AstraHostCut": [
+    "GeneralDeltaChallenges.BitPrograms",
+    "GeneralDeltaChallenges.TerminalFrame"
+  ],
+  "GeneralDeltaChallenges.AstraHostFamily": [
+    "GeneralDeltaChallenges.AstraHostConfig"
+  ],
+  "GeneralDeltaChallenges.AstraHostJoin": [
+    "GeneralDeltaChallenges.AstraHostBoard"
+  ],
+  "GeneralDeltaChallenges.AstraHostNetwork": [
+    "GeneralDeltaChallenges.AstraHostConfig"
+  ],
+  "GeneralDeltaChallenges.AstraHostStandard": [
+    "GeneralDeltaChallenges.AstraHostCut"
+  ],
+  "GeneralDeltaChallenges.AstraHostSystem": [
+    "GeneralDeltaChallenges.AstraHostFamily"
+  ],
+  "GeneralDeltaChallenges.AstraInterface": [
+    "GeneralDeltaChallenges.AstraApproximation",
+    "GeneralDeltaChallenges.AstraSystems"
+  ],
+  "GeneralDeltaChallenges.AstraLevels": [
+    "GeneralDeltaChallenges.AstraSystems",
+    "GeneralDeltaChallenges.Paper7Selection"
+  ],
+  "GeneralDeltaChallenges.AstraLimits": [
+    "GeneralDeltaChallenges.AstraPotentials",
+    "GeneralDeltaChallenges.AstraReadings"
+  ],
+  "GeneralDeltaChallenges.AstraLists": [
+    "GeneralDeltaChallenges.Paper6Stable"
+  ],
+  "GeneralDeltaChallenges.AstraMain": [],
+  "GeneralDeltaChallenges.AstraMeasure": [
+    "GeneralDeltaChallenges.AstraTree"
+  ],
+  "GeneralDeltaChallenges.AstraNarrow": [
+    "GeneralDeltaChallenges.AstraBasics",
+    "GeneralDeltaChallenges.AstraBoxes"
+  ],
+  "GeneralDeltaChallenges.AstraPackingCopies": [
+    "GeneralDeltaChallenges.Paper7Longest",
+    "GeneralDeltaChallenges.Paper7Rounding"
+  ],
+  "GeneralDeltaChallenges.AstraPackingEquivalence": [
+    "GeneralDeltaChallenges.AstraPackingUniform"
+  ],
+  "GeneralDeltaChallenges.AstraPackingGraver": [
+    "GeneralDeltaChallenges.AstraPackingCopies"
+  ],
+  "GeneralDeltaChallenges.AstraPackingInterpolation": [
+    "GeneralDeltaChallenges.Paper7Interpolation"
+  ],
+  "GeneralDeltaChallenges.AstraPackingMarked": [
+    "GeneralDeltaChallenges.AstraPackingUniform",
+    "GeneralDeltaChallenges.SingleGain"
+  ],
+  "GeneralDeltaChallenges.AstraPackingSubtrees": [
+    "GeneralDeltaChallenges.Paper2TUTrees"
+  ],
+  "GeneralDeltaChallenges.AstraPackingUniform": [
+    "GeneralDeltaChallenges.Paper7ResidueWidth"
+  ],
+  "GeneralDeltaChallenges.AstraPackingWords": [
+    "GeneralDeltaChallenges.Paper7Packing"
+  ],
+  "GeneralDeltaChallenges.AstraPins": [
+    "GeneralDeltaChallenges.AstraSystems",
+    "GeneralDeltaChallenges.Paper6Spectrum",
+    "GeneralDeltaChallenges.Paper7Rounding",
+    "GeneralDeltaChallenges.Spectral"
+  ],
+  "GeneralDeltaChallenges.AstraPlanarCorners": [
+    "GeneralDeltaChallenges.FlowScalarNetwork"
+  ],
+  "GeneralDeltaChallenges.AstraPlanarGrid": [
+    "GeneralDeltaChallenges.FlowScalarNetwork"
+  ],
+  "GeneralDeltaChallenges.AstraPlanarMoves": [
+    "GeneralDeltaChallenges.AstraCharges",
+    "GeneralDeltaChallenges.Paper6Displacement"
+  ],
+  "GeneralDeltaChallenges.AstraPlanarNetworks": [
+    "GeneralDeltaChallenges.AstraPlanarSlots"
+  ],
+  "GeneralDeltaChallenges.AstraPlanarPricing": [
+    "GeneralDeltaChallenges.AstraPlanarGrid",
+    "GeneralDeltaChallenges.AstraPlanarSlots"
+  ],
+  "GeneralDeltaChallenges.AstraPlanarSlots": [
+    "GeneralDeltaChallenges.Paper6Planar"
+  ],
+  "GeneralDeltaChallenges.AstraPlanarTables": [
+    "GeneralDeltaChallenges.Paper6Closure"
+  ],
+  "GeneralDeltaChallenges.AstraPotentials": [
+    "GeneralDeltaChallenges.Paper6Potential"
+  ],
+  "GeneralDeltaChallenges.AstraPrepare": [
+    "GeneralDeltaChallenges.AstraSystems",
+    "GeneralDeltaChallenges.Paper6ArityTheorem"
+  ],
+  "GeneralDeltaChallenges.AstraPricing": [
+    "GeneralDeltaChallenges.Paper1Pricing"
+  ],
+  "GeneralDeltaChallenges.AstraProjection": [
+    "GeneralDeltaChallenges.Paper2Common"
+  ],
+  "GeneralDeltaChallenges.AstraReadings": [
+    "GeneralDeltaChallenges.Paper6Potential"
+  ],
+  "GeneralDeltaChallenges.AstraRecovery": [
+    "GeneralDeltaChallenges.Models",
+    "GeneralDeltaChallenges.Paper4Recovery"
+  ],
+  "GeneralDeltaChallenges.AstraRegions": [
+    "GeneralDeltaChallenges.Paper6Spectrum"
+  ],
+  "GeneralDeltaChallenges.AstraRegularAssembly": [
+    "GeneralDeltaChallenges.EnvelopeRecovery",
+    "GeneralDeltaChallenges.PathPlacement"
+  ],
+  "GeneralDeltaChallenges.AstraRegularBalance": [
+    "GeneralDeltaChallenges.CliqueRegion",
+    "GeneralDeltaChallenges.Paper3Clique"
+  ],
+  "GeneralDeltaChallenges.AstraRegularBasic": [
+    "GeneralDeltaChallenges.FlagConcat",
+    "GeneralDeltaChallenges.FlagDual",
+    "GeneralDeltaChallenges.Glue",
+    "GeneralDeltaChallenges.Paper2Metric",
+    "GeneralDeltaChallenges.TangleClosure"
+  ],
+  "GeneralDeltaChallenges.AstraRegularBlocks": [
+    "GeneralDeltaChallenges.BlockDetach",
+    "GeneralDeltaChallenges.BlockOne",
+    "GeneralDeltaChallenges.MarkNetwork",
+    "GeneralDeltaChallenges.MarkStop",
+    "GeneralDeltaChallenges.PairRefine"
+  ],
+  "GeneralDeltaChallenges.AstraRegularComponents": [
+    "GeneralDeltaChallenges.CliqueComponents",
+    "GeneralDeltaChallenges.RepairRows"
+  ],
+  "GeneralDeltaChallenges.AstraRegularCount": [
+    "GeneralDeltaChallenges.Paper2TUTrees"
+  ],
+  "GeneralDeltaChallenges.AstraRegularCut": [
+    "GeneralDeltaChallenges.MarkLink",
+    "GeneralDeltaChallenges.RepairChart"
+  ],
+  "GeneralDeltaChallenges.AstraRegularDevice": [
+    "GeneralDeltaChallenges.DeviceInputs"
+  ],
+  "GeneralDeltaChallenges.AstraRegularDistance": [
+    "GeneralDeltaChallenges.Paper3Cells",
+    "GeneralDeltaChallenges.Paper3Width"
+  ],
+  "GeneralDeltaChallenges.AstraRegularFano": [
+    "GeneralDeltaChallenges.AstraRegularBasic",
+    "GeneralDeltaChallenges.CliqueFano",
+    "GeneralDeltaChallenges.Models",
+    "GeneralDeltaChallenges.Relations"
+  ],
+  "GeneralDeltaChallenges.AstraRegularGPaths": [
+    "GeneralDeltaChallenges.OddPathPacking"
+  ],
+  "GeneralDeltaChallenges.AstraRegularGeelen": [
+    "GeneralDeltaChallenges.AstraRegularGPaths"
+  ],
+  "GeneralDeltaChallenges.AstraRegularGluing": [
+    "GeneralDeltaChallenges.PathMarks"
+  ],
+  "GeneralDeltaChallenges.AstraRegularGrid": [
+    "GeneralDeltaChallenges.GridReduction"
+  ],
+  "GeneralDeltaChallenges.AstraRegularHub": [
+    "GeneralDeltaChallenges.AstraRegularBalance",
+    "GeneralDeltaChallenges.CliqueSpokes",
+    "GeneralDeltaChallenges.RouteEnclose"
+  ],
+  "GeneralDeltaChallenges.AstraRegularJoint": [
+    "GeneralDeltaChallenges.Relations",
+    "GeneralDeltaChallenges.WingRebuild"
+  ],
+  "GeneralDeltaChallenges.AstraRegularLink": [
+    "GeneralDeltaChallenges.AstraRegularPacking"
+  ],
+  "GeneralDeltaChallenges.AstraRegularLocal": [
+    "GeneralDeltaChallenges.AstraRegularLink"
+  ],
+  "GeneralDeltaChallenges.AstraRegularPacking": [
+    "GeneralDeltaChallenges.AstraRegularFano",
+    "GeneralDeltaChallenges.Packing"
+  ],
+  "GeneralDeltaChallenges.AstraRegularParcels": [
+    "GeneralDeltaChallenges.BlockGood",
+    "GeneralDeltaChallenges.CliqueComponents",
+    "GeneralDeltaChallenges.RelationOpening"
+  ],
+  "GeneralDeltaChallenges.AstraRegularPins": [
+    "GeneralDeltaChallenges.RepairFinish"
+  ],
+  "GeneralDeltaChallenges.AstraRegularPivot": [],
+  "GeneralDeltaChallenges.AstraRegularPlane": [
+    "GeneralDeltaChallenges.CliquePlane",
+    "GeneralDeltaChallenges.TerminalCore"
+  ],
+  "GeneralDeltaChallenges.AstraRegularReadout": [
+    "GeneralDeltaChallenges.Paper3Repair",
+    "GeneralDeltaChallenges.RelationGroups"
+  ],
+  "GeneralDeltaChallenges.AstraRegularSelected": [
+    "GeneralDeltaChallenges.MarkCount"
+  ],
+  "GeneralDeltaChallenges.AstraRegularSequence": [
+    "GeneralDeltaChallenges.AstraRegularWall",
+    "GeneralDeltaChallenges.Paper3Uniform",
+    "GeneralDeltaChallenges.Paper3Valuation",
+    "GeneralDeltaChallenges.RationalWallLabelled"
+  ],
+  "GeneralDeltaChallenges.AstraRegularSharp": [
+    "GeneralDeltaChallenges.AstraRegularPacking",
+    "GeneralDeltaChallenges.Paper3Width"
+  ],
+  "GeneralDeltaChallenges.AstraRegularSigning": [
+    "GeneralDeltaChallenges.AstraRegularBasic",
+    "GeneralDeltaChallenges.Relations"
+  ],
+  "GeneralDeltaChallenges.AstraRegularStability": [
+    "GeneralDeltaChallenges.Paper3Compression"
+  ],
+  "GeneralDeltaChallenges.AstraRegularStars": [
+    "GeneralDeltaChallenges.AstraRegularCount"
+  ],
+  "GeneralDeltaChallenges.AstraRegularTraces": [
+    "GeneralDeltaChallenges.RouteEnclose",
+    "GeneralDeltaChallenges.TerminalBlock",
+    "GeneralDeltaChallenges.TerminalBranch",
+    "GeneralDeltaChallenges.TerminalWitness"
+  ],
+  "GeneralDeltaChallenges.AstraRegularTree": [
+    "GeneralDeltaChallenges.Paper2TUFactors"
+  ],
+  "GeneralDeltaChallenges.AstraRegularWall": [
+    "GeneralDeltaChallenges.Paper3GridWall",
+    "GeneralDeltaChallenges.Width"
+  ],
+  "GeneralDeltaChallenges.AstraShore": [
+    "GeneralDeltaChallenges.AstraBoxes",
+    "GeneralDeltaChallenges.Sum"
+  ],
+  "GeneralDeltaChallenges.AstraStable": [
+    "GeneralDeltaChallenges.Paper6Packing"
+  ],
+  "GeneralDeltaChallenges.AstraStars": [
+    "GeneralDeltaChallenges.ActualProgram",
+    "GeneralDeltaChallenges.AstraDefect"
+  ],
+  "GeneralDeltaChallenges.AstraStarsCenter": [
+    "GeneralDeltaChallenges.Paper2TUTrees",
+    "GeneralDeltaChallenges.Paper4Center"
+  ],
+  "GeneralDeltaChallenges.AstraSystems": [
+    "GeneralDeltaChallenges.AstraBoxes",
+    "GeneralDeltaChallenges.TerminalFrame"
+  ],
+  "GeneralDeltaChallenges.AstraTUJoin": [
+    "GeneralDeltaChallenges.AstraBoundary"
+  ],
+  "GeneralDeltaChallenges.AstraTerminals": [
+    "GeneralDeltaChallenges.Paper4Ports"
+  ],
+  "GeneralDeltaChallenges.AstraTest": [
+    "GeneralDeltaChallenges.Paper4Ports"
+  ],
+  "GeneralDeltaChallenges.AstraThree": [
+    "GeneralDeltaChallenges.AstraPrepare",
+    "GeneralDeltaChallenges.AstraRegions",
+    "GeneralDeltaChallenges.AstraTraceBases"
+  ],
+  "GeneralDeltaChallenges.AstraTraceBases": [
+    "GeneralDeltaChallenges.Paper6ArityTheorem"
+  ],
+  "GeneralDeltaChallenges.AstraTree": [
+    "GeneralDeltaChallenges.AstraNarrow",
+    "GeneralDeltaChallenges.AstraShore"
+  ],
+  "GeneralDeltaChallenges.AstraUnits": [
+    "GeneralDeltaChallenges.AstraTerminals",
+    "GeneralDeltaChallenges.Paper4Recovery"
+  ],
+  "GeneralDeltaChallenges.AstraWalksActive": [
+    "GeneralDeltaChallenges.AstraWalksTheta"
+  ],
+  "GeneralDeltaChallenges.AstraWalksAlternating": [
+    "GeneralDeltaChallenges.FlowEqualityBorder",
+    "GeneralDeltaChallenges.FlowEqualitySkew"
+  ],
+  "GeneralDeltaChallenges.AstraWalksAtoms": [
+    "GeneralDeltaChallenges.AstraWalksShifts"
+  ],
+  "GeneralDeltaChallenges.AstraWalksBalance": [
+    "GeneralDeltaChallenges.AstraWalksWidth",
+    "GeneralDeltaChallenges.BitPrograms"
+  ],
+  "GeneralDeltaChallenges.AstraWalksBlocks": [
+    "GeneralDeltaChallenges.AstraWalksCost",
+    "GeneralDeltaChallenges.DifferenceBlocks",
+    "GeneralDeltaChallenges.Paper5Cube"
+  ],
+  "GeneralDeltaChallenges.AstraWalksCells": [
+    "GeneralDeltaChallenges.Paper6Order"
+  ],
+  "GeneralDeltaChallenges.AstraWalksChains": [
+    "GeneralDeltaChallenges.AstraWalksOrderly"
+  ],
+  "GeneralDeltaChallenges.AstraWalksCheap": [
+    "GeneralDeltaChallenges.AstraWalksPaths"
+  ],
+  "GeneralDeltaChallenges.AstraWalksCone": [
+    "GeneralDeltaChallenges.FlowCone"
+  ],
+  "GeneralDeltaChallenges.AstraWalksConsume": [
+    "GeneralDeltaChallenges.AstraWalksPortions"
+  ],
+  "GeneralDeltaChallenges.AstraWalksContacts": [
+    "GeneralDeltaChallenges.AstraWalksGrid",
+    "GeneralDeltaChallenges.AstraWalksOrbits",
+    "GeneralDeltaChallenges.Segments"
+  ],
+  "GeneralDeltaChallenges.AstraWalksCost": [
+    "GeneralDeltaChallenges.Paper5Lattices",
+    "GeneralDeltaChallenges.ProtectValue",
+    "GeneralDeltaChallenges.ScaleHit"
+  ],
+  "GeneralDeltaChallenges.AstraWalksDeletion": [
+    "GeneralDeltaChallenges.Paper5Spectrum",
+    "GeneralDeltaChallenges.Paper5Walls"
+  ],
+  "GeneralDeltaChallenges.AstraWalksDependent": [
+    "GeneralDeltaChallenges.AstraWalksDifference",
+    "GeneralDeltaChallenges.FlowEqualityPlane"
+  ],
+  "GeneralDeltaChallenges.AstraWalksDifference": [
+    "GeneralDeltaChallenges.AstraWalksSpecial",
+    "GeneralDeltaChallenges.AstraWalksTests"
+  ],
+  "GeneralDeltaChallenges.AstraWalksEdits": [
+    "GeneralDeltaChallenges.AstraWalksBalance"
+  ],
+  "GeneralDeltaChallenges.AstraWalksEmptyLeaf": [
+    "GeneralDeltaChallenges.AstraWalksConsume"
+  ],
+  "GeneralDeltaChallenges.AstraWalksEnds": [
+    "GeneralDeltaChallenges.SignedPairs"
+  ],
+  "GeneralDeltaChallenges.AstraWalksFragments": [
+    "GeneralDeltaChallenges.AstraWalksCells"
+  ],
+  "GeneralDeltaChallenges.AstraWalksGrid": [
+    "GeneralDeltaChallenges.Paper5Walls"
+  ],
+  "GeneralDeltaChallenges.AstraWalksImprove": [
+    "GeneralDeltaChallenges.Paper6Shore"
+  ],
+  "GeneralDeltaChallenges.AstraWalksIncision": [
+    "GeneralDeltaChallenges.AstraWalksAlternating",
+    "GeneralDeltaChallenges.AstraWalksSplitPorts"
+  ],
+  "GeneralDeltaChallenges.AstraWalksJourney": [
+    "GeneralDeltaChallenges.AstraWalksMosaic"
+  ],
+  "GeneralDeltaChallenges.AstraWalksLift": [
+    "GeneralDeltaChallenges.AstraWalksCone"
+  ],
+  "GeneralDeltaChallenges.AstraWalksLinkage": [
+    "GeneralDeltaChallenges.AstraWalksChains",
+    "GeneralDeltaChallenges.Paper3Layout"
+  ],
+  "GeneralDeltaChallenges.AstraWalksLinks": [
+    "GeneralDeltaChallenges.AstraWalksPairings",
+    "GeneralDeltaChallenges.AstraWalksPorts",
+    "GeneralDeltaChallenges.FlowEqualityVariation"
+  ],
+  "GeneralDeltaChallenges.AstraWalksMarks": [
+    "GeneralDeltaChallenges.LoosePorts"
+  ],
+  "GeneralDeltaChallenges.AstraWalksMosaic": [
+    "GeneralDeltaChallenges.AstraWalksAtoms"
+  ],
+  "GeneralDeltaChallenges.AstraWalksNetwork": [
+    "GeneralDeltaChallenges.FlowEqualityGuard"
+  ],
+  "GeneralDeltaChallenges.AstraWalksOrbits": [
+    "GeneralDeltaChallenges.AstraWalksMarks",
+    "GeneralDeltaChallenges.AstraWalksSigns",
+    "GeneralDeltaChallenges.FlowEqualityCore"
+  ],
+  "GeneralDeltaChallenges.AstraWalksOrderly": [
+    "GeneralDeltaChallenges.AstraWalksWitnesses"
+  ],
+  "GeneralDeltaChallenges.AstraWalksOrders": [
+    "GeneralDeltaChallenges.Paper6Short"
+  ],
+  "GeneralDeltaChallenges.AstraWalksPairings": [
+    "GeneralDeltaChallenges.AstraWalksAlternating"
+  ],
+  "GeneralDeltaChallenges.AstraWalksPathRank": [
+    "GeneralDeltaChallenges.AstraWalksLinks",
+    "GeneralDeltaChallenges.FlowEqualityLink"
+  ],
+  "GeneralDeltaChallenges.AstraWalksPaths": [],
+  "GeneralDeltaChallenges.AstraWalksPortions": [
+    "GeneralDeltaChallenges.AstraWalksCells"
+  ],
+  "GeneralDeltaChallenges.AstraWalksPorts": [
+    "GeneralDeltaChallenges.AstraWalksSigns"
+  ],
+  "GeneralDeltaChallenges.AstraWalksRadii": [
+    "GeneralDeltaChallenges.AstraWalksCells"
+  ],
+  "GeneralDeltaChallenges.AstraWalksRational": [
+    "GeneralDeltaChallenges.FlowEqualitySkew"
+  ],
+  "GeneralDeltaChallenges.AstraWalksSector": [
+    "GeneralDeltaChallenges.AstraWalksMosaic"
+  ],
+  "GeneralDeltaChallenges.AstraWalksShifts": [
+    "GeneralDeltaChallenges.AstraWalksGrid",
+    "GeneralDeltaChallenges.AstraWalksOrbits"
+  ],
+  "GeneralDeltaChallenges.AstraWalksSigns": [
+    "GeneralDeltaChallenges.AstraWalksEnds",
+    "GeneralDeltaChallenges.FlowEquality"
+  ],
+  "GeneralDeltaChallenges.AstraWalksSpecial": [
+    "GeneralDeltaChallenges.AstraWalksLinks",
+    "GeneralDeltaChallenges.AstraWalksRational",
+    "GeneralDeltaChallenges.FlowEqualityLoss"
+  ],
+  "GeneralDeltaChallenges.AstraWalksSplitPorts": [
+    "GeneralDeltaChallenges.AstraWalksJourney"
+  ],
+  "GeneralDeltaChallenges.AstraWalksTensor": [
+    "GeneralDeltaChallenges.Paper5Cube"
+  ],
+  "GeneralDeltaChallenges.AstraWalksTests": [
+    "GeneralDeltaChallenges.AstraWalksLinks"
+  ],
+  "GeneralDeltaChallenges.AstraWalksTheta": [
+    "GeneralDeltaChallenges.AstraWalksVariation"
+  ],
+  "GeneralDeltaChallenges.AstraWalksTolls": [
+    "GeneralDeltaChallenges.AstraWalksCheap",
+    "GeneralDeltaChallenges.Paper6Tolls"
+  ],
+  "GeneralDeltaChallenges.AstraWalksTransversal": [
+    "GeneralDeltaChallenges.Paper5Cube",
+    "GeneralDeltaChallenges.Paper5Lattices"
+  ],
+  "GeneralDeltaChallenges.AstraWalksVariation": [
+    "GeneralDeltaChallenges.AstraWalksDependent",
+    "GeneralDeltaChallenges.AstraWalksWedges"
+  ],
+  "GeneralDeltaChallenges.AstraWalksWedges": [
+    "GeneralDeltaChallenges.FlowEqualityStock"
+  ],
+  "GeneralDeltaChallenges.AstraWalksWidth": [
+    "GeneralDeltaChallenges.AstraWalksLinkage"
+  ],
+  "GeneralDeltaChallenges.AstraWalksWitnesses": [
+    "GeneralDeltaChallenges.AstraWalksEnds"
+  ],
+  "GeneralDeltaChallenges.AstraWhole": [
+    "GeneralDeltaChallenges.AstraSystems"
+  ],
   "GeneralDeltaChallenges.Atoms": [
     "GeneralDeltaChallenges.Coupled"
   ],
@@ -5582,6 +6306,4417 @@
   ],
   "GeneralDeltaIP.Assignment.Tight": [
     "GeneralDeltaIP.Assignment.Dual"
+  ],
+  "GeneralDeltaIP.AstraApprox.Absorb": [
+    "GeneralDeltaChallenges.AstraAbsorb"
+  ],
+  "GeneralDeltaIP.AstraApprox.Agreement": [
+    "GeneralDeltaIP.AstraApprox.Budget",
+    "GeneralDeltaIP.AstraApprox.Loop"
+  ],
+  "GeneralDeltaIP.AstraApprox.Budget": [
+    "GeneralDeltaIP.AstraApprox.Center",
+    "GeneralDeltaIP.Binary.Duality",
+    "GeneralDeltaIP.DisplayJoin.Results",
+    "GeneralDeltaIP.ShoreSpectrum.Results"
+  ],
+  "GeneralDeltaIP.AstraApprox.Center": [
+    "GeneralDeltaIP.AstraApprox.Orientation"
+  ],
+  "GeneralDeltaIP.AstraApprox.Choose": [
+    "GeneralDeltaIP.AstraApprox.Cuts",
+    "GeneralDeltaIP.AstraApprox.Flags"
+  ],
+  "GeneralDeltaIP.AstraApprox.Compare": [
+    "GeneralDeltaIP.AstraApprox.Plot",
+    "GeneralDeltaIP.PortStart.Results",
+    "GeneralDeltaIP.ShoreSound.Results"
+  ],
+  "GeneralDeltaIP.AstraApprox.Components": [
+    "GeneralDeltaChallenges.AstraComponents"
+  ],
+  "GeneralDeltaIP.AstraApprox.Consequence": [
+    "GeneralDeltaChallenges.AstraConsequence",
+    "GeneralDeltaIP.AstraApprox.Corollary",
+    "GeneralDeltaIP.AstraApprox.Theorem"
+  ],
+  "GeneralDeltaIP.AstraApprox.Corollary": [
+    "GeneralDeltaChallenges.AstraApproximation",
+    "GeneralDeltaIP.AstraApprox.Recovery",
+    "GeneralDeltaIP.RegularFromCap.Results"
+  ],
+  "GeneralDeltaIP.AstraApprox.Cuts": [
+    "GeneralDeltaIP.AstraApprox.Defect",
+    "GeneralDeltaIP.DisplayBinary.Results",
+    "GeneralDeltaIP.DisplayPivot.Results"
+  ],
+  "GeneralDeltaIP.AstraApprox.Defect": [
+    "GeneralDeltaChallenges.AstraDefect",
+    "GeneralDeltaIP.Paper4.Score"
+  ],
+  "GeneralDeltaIP.AstraApprox.Eliminate": [
+    "GeneralDeltaChallenges.AstraTest",
+    "GeneralDeltaIP.Paper4.Ports"
+  ],
+  "GeneralDeltaIP.AstraApprox.Exact": [
+    "GeneralDeltaIP.AstraApprox.Signs",
+    "GeneralDeltaIP.AstraApprox.Units",
+    "GeneralDeltaIP.Paper2.TUPivots"
+  ],
+  "GeneralDeltaIP.AstraApprox.Fixed": [
+    "GeneralDeltaChallenges.AstraApproximation",
+    "GeneralDeltaIP.SignSize.Results",
+    "GeneralDeltaIP.TerminalShorten.Results",
+    "GeneralDeltaIP.TerminalStrong.Results"
+  ],
+  "GeneralDeltaIP.AstraApprox.Flags": [
+    "GeneralDeltaChallenges.TerminalProduct",
+    "GeneralDeltaIP.AstraApprox.Exact",
+    "GeneralDeltaIP.DisplayReport.Results"
+  ],
+  "GeneralDeltaIP.AstraApprox.Frame": [
+    "GeneralDeltaIP.AstraApprox.Parity",
+    "GeneralDeltaIP.ShoreProgram.Results"
+  ],
+  "GeneralDeltaIP.AstraApprox.Frames": [
+    "GeneralDeltaIP.AstraApprox.Residual"
+  ],
+  "GeneralDeltaIP.AstraApprox.Intervals": [
+    "GeneralDeltaIP.AstraApprox.Eliminate"
+  ],
+  "GeneralDeltaIP.AstraApprox.Join": [
+    "GeneralDeltaChallenges.AstraBoundary",
+    "GeneralDeltaIP.Glue.Section",
+    "GeneralDeltaIP.Trace.Basic",
+    "GeneralDeltaIP.TransportPlug.Results"
+  ],
+  "GeneralDeltaIP.AstraApprox.Lift": [
+    "GeneralDeltaIP.AstraApprox.Compare",
+    "GeneralDeltaIP.AstraStars.Family",
+    "GeneralDeltaIP.TerminalReport.Results",
+    "GeneralDeltaIP.ThreeRead.Results"
+  ],
+  "GeneralDeltaIP.AstraApprox.Loop": [
+    "GeneralDeltaIP.AstraApprox.Movement"
+  ],
+  "GeneralDeltaIP.AstraApprox.Movement": [
+    "GeneralDeltaIP.AstraApprox.Turn"
+  ],
+  "GeneralDeltaIP.AstraApprox.Orientation": [
+    "GeneralDeltaIP.AstraApprox.Frame",
+    "GeneralDeltaIP.DisplaySingle.Results"
+  ],
+  "GeneralDeltaIP.AstraApprox.Pad": [
+    "GeneralDeltaChallenges.AstraTUJoin",
+    "GeneralDeltaIP.AstraApprox.Join",
+    "GeneralDeltaIP.Glue.Results",
+    "GeneralDeltaIP.PortJoin.Results",
+    "GeneralDeltaIP.RegularShoreCode.Results",
+    "GeneralDeltaIP.Sum.Regular"
+  ],
+  "GeneralDeltaIP.AstraApprox.Parity": [
+    "GeneralDeltaIP.AstraApprox.Rebuild",
+    "GeneralDeltaIP.BoxClauseCode.Basic",
+    "GeneralDeltaIP.PathGraphic.Results"
+  ],
+  "GeneralDeltaIP.AstraApprox.Pieces": [
+    "GeneralDeltaChallenges.AstraTerminals",
+    "GeneralDeltaIP.Paper4.Ports"
+  ],
+  "GeneralDeltaIP.AstraApprox.Plot": [
+    "GeneralDeltaChallenges.AstraApproximation",
+    "GeneralDeltaIP.FabricCover.Results",
+    "GeneralDeltaIP.ShoreCompatible.Results",
+    "GeneralDeltaIP.ShoreRefine.Results",
+    "GeneralDeltaIP.ShoreSupply.Results"
+  ],
+  "GeneralDeltaIP.AstraApprox.Position": [
+    "GeneralDeltaIP.AstraApprox.Step"
+  ],
+  "GeneralDeltaIP.AstraApprox.Rebuild": [
+    "GeneralDeltaIP.AstraApprox.Lift"
+  ],
+  "GeneralDeltaIP.AstraApprox.Recovery": [
+    "GeneralDeltaChallenges.AstraRecovery",
+    "GeneralDeltaIP.Comparison.Results",
+    "GeneralDeltaIP.Minors.Basic",
+    "GeneralDeltaIP.Paper4.Recovery",
+    "GeneralDeltaIP.Replication.Read"
+  ],
+  "GeneralDeltaIP.AstraApprox.Residual": [
+    "GeneralDeltaIP.AstraApprox.Pieces"
+  ],
+  "GeneralDeltaIP.AstraApprox.Restrict": [
+    "GeneralDeltaIP.AstraApprox.Position"
+  ],
+  "GeneralDeltaIP.AstraApprox.Run": [
+    "GeneralDeltaIP.AstraApprox.Loop"
+  ],
+  "GeneralDeltaIP.AstraApprox.Signs": [
+    "GeneralDeltaIP.AstraApprox.Frames"
+  ],
+  "GeneralDeltaIP.AstraApprox.Single": [
+    "GeneralDeltaIP.AstraApprox.Center",
+    "GeneralDeltaIP.AstraApprox.Exact"
+  ],
+  "GeneralDeltaIP.AstraApprox.Small": [
+    "GeneralDeltaChallenges.AstraUnits",
+    "GeneralDeltaIP.OddCompute.Results"
+  ],
+  "GeneralDeltaIP.AstraApprox.Step": [
+    "GeneralDeltaIP.AstraApprox.Choose",
+    "GeneralDeltaIP.AstraApprox.Single"
+  ],
+  "GeneralDeltaIP.AstraApprox.TUJoin": [
+    "GeneralDeltaIP.AstraApprox.Pad",
+    "GeneralDeltaIP.PathSize.Results",
+    "GeneralDeltaIP.SignFinish.Results"
+  ],
+  "GeneralDeltaIP.AstraApprox.Test": [
+    "GeneralDeltaIP.AstraApprox.Intervals"
+  ],
+  "GeneralDeltaIP.AstraApprox.Theorem": [
+    "GeneralDeltaIP.AstraApprox.Agreement",
+    "GeneralDeltaIP.AstraApprox.Fixed",
+    "GeneralDeltaIP.AstraApprox.Run"
+  ],
+  "GeneralDeltaIP.AstraApprox.Turn": [
+    "GeneralDeltaIP.AstraApprox.Restrict"
+  ],
+  "GeneralDeltaIP.AstraApprox.Units": [
+    "GeneralDeltaChallenges.AstraUnits",
+    "GeneralDeltaIP.DisplayReport.Results",
+    "GeneralDeltaIP.Saturation.RankLoss"
+  ],
+  "GeneralDeltaIP.AstraBalance.Charges": [
+    "GeneralDeltaChallenges.AstraCharges",
+    "GeneralDeltaIP.Paper6.CompactMenu"
+  ],
+  "GeneralDeltaIP.AstraBalance.Scale": [
+    "GeneralDeltaChallenges.AstraBalance",
+    "GeneralDeltaIP.AstraBalance.Charges",
+    "GeneralDeltaIP.Paper6.BalanceSolver"
+  ],
+  "GeneralDeltaIP.AstraBalance.Solver": [
+    "GeneralDeltaChallenges.AstraBalance",
+    "GeneralDeltaIP.AstraBalance.Scale"
+  ],
+  "GeneralDeltaIP.AstraBasics.Chart": [
+    "GeneralDeltaChallenges.AstraCharts",
+    "GeneralDeltaIP.CutEquivalence.Primitive",
+    "GeneralDeltaIP.Nested.Results",
+    "GeneralDeltaIP.ScaledChart.Shape"
+  ],
+  "GeneralDeltaIP.AstraBasics.Metric": [
+    "GeneralDeltaChallenges.AstraBasics",
+    "GeneralDeltaIP.Nested.Results",
+    "GeneralDeltaIP.Paper2.Metric",
+    "GeneralDeltaIP.Regularity.Closure"
+  ],
+  "GeneralDeltaIP.AstraBasics.Narrow": [
+    "GeneralDeltaIP.AstraBasics.Metric",
+    "GeneralDeltaIP.AstraBasics.Radius"
+  ],
+  "GeneralDeltaIP.AstraBasics.Projection": [
+    "GeneralDeltaChallenges.AstraProjection",
+    "GeneralDeltaIP.Paper2.CommonProjection",
+    "GeneralDeltaIP.Paper2.PrimeProgram",
+    "GeneralDeltaIP.Regularity.Closure"
+  ],
+  "GeneralDeltaIP.AstraBasics.Proximity": [
+    "GeneralDeltaChallenges.AstraNarrow",
+    "GeneralDeltaIP.AstraBoxes.Theorem",
+    "GeneralDeltaIP.Paper1.Local"
+  ],
+  "GeneralDeltaIP.AstraBasics.Radius": [
+    "GeneralDeltaIP.AstraBasics.Proximity"
+  ],
+  "GeneralDeltaIP.AstraBasics.Small": [
+    "GeneralDeltaIP.AstraBasics.Chart",
+    "GeneralDeltaIP.AstraBoxes.Format",
+    "GeneralDeltaIP.Paper2.FlagProgram",
+    "GeneralDeltaIP.Rational.Basic"
+  ],
+  "GeneralDeltaIP.AstraBoxes.Format": [
+    "GeneralDeltaChallenges.AstraBoxes",
+    "GeneralDeltaIP.Paper1.Assembly",
+    "GeneralDeltaIP.Paper6.Masked"
+  ],
+  "GeneralDeltaIP.AstraBoxes.Radix": [
+    "GeneralDeltaIP.Paper1.Translation"
+  ],
+  "GeneralDeltaIP.AstraBoxes.Theorem": [
+    "GeneralDeltaIP.AstraBoxes.Format"
+  ],
+  "GeneralDeltaIP.AstraDisk.Access": [
+    "GeneralDeltaIP.AstraDisk.GeneralArcs",
+    "GeneralDeltaIP.AstraDisk.Side"
+  ],
+  "GeneralDeltaIP.AstraDisk.Advance": [
+    "GeneralDeltaIP.AstraDisk.Lines"
+  ],
+  "GeneralDeltaIP.AstraDisk.Allow": [
+    "GeneralDeltaIP.AstraDisk.Triangle"
+  ],
+  "GeneralDeltaIP.AstraDisk.Annular": [
+    "GeneralDeltaChallenges.AstraDiskAnnular",
+    "GeneralDeltaIP.AstraDisk.Boundaries",
+    "GeneralDeltaIP.AstraDisk.Nested"
+  ],
+  "GeneralDeltaIP.AstraDisk.Annulus": [
+    "GeneralDeltaIP.AstraDisk.FrameRect"
+  ],
+  "GeneralDeltaIP.AstraDisk.AnnulusCut": [
+    "GeneralDeltaIP.AstraDisk.Gates"
+  ],
+  "GeneralDeltaIP.AstraDisk.ApexLevels": [
+    "GeneralDeltaIP.AstraDisk.Uncontract"
+  ],
+  "GeneralDeltaIP.AstraDisk.ApexPaths": [
+    "GeneralDeltaIP.AstraDisk.ApexLevels"
+  ],
+  "GeneralDeltaIP.AstraDisk.ApexPlacement": [
+    "GeneralDeltaIP.AstraDisk.ApexPaths"
+  ],
+  "GeneralDeltaIP.AstraDisk.ArcReach": [
+    "GeneralDeltaIP.AstraDisk.ShortArc"
+  ],
+  "GeneralDeltaIP.AstraDisk.ArcSplit": [
+    "GeneralDeltaIP.AstraDisk.PolyCut"
+  ],
+  "GeneralDeltaIP.AstraDisk.ArcTools": [
+    "GeneralDeltaIP.AstraDisk.Arcs"
+  ],
+  "GeneralDeltaIP.AstraDisk.Arcs": [
+    "GeneralDeltaIP.AstraDisk.Jordan"
+  ],
+  "GeneralDeltaIP.AstraDisk.Arm": [
+    "GeneralDeltaIP.AstraDisk.Draw"
+  ],
+  "GeneralDeltaIP.AstraDisk.AroundPole": [
+    "GeneralDeltaIP.AstraDisk.GapSides"
+  ],
+  "GeneralDeltaIP.AstraDisk.Arrange": [
+    "GeneralDeltaIP.AstraDisk.LatticeTags",
+    "GeneralDeltaIP.AstraDisk.LocalRay"
+  ],
+  "GeneralDeltaIP.AstraDisk.Attach": [
+    "GeneralDeltaIP.AstraDisk.Cluster"
+  ],
+  "GeneralDeltaIP.AstraDisk.AttachTriangle": [
+    "GeneralDeltaIP.AstraDisk.Domain"
+  ],
+  "GeneralDeltaIP.AstraDisk.Band": [
+    "GeneralDeltaChallenges.AstraDiskBand",
+    "GeneralDeltaIP.BorderArcs.Results",
+    "GeneralDeltaIP.BorderDiagonal.Results"
+  ],
+  "GeneralDeltaIP.AstraDisk.Beads": [
+    "GeneralDeltaIP.AstraDisk.Necklace"
+  ],
+  "GeneralDeltaIP.AstraDisk.Bend": [
+    "GeneralDeltaIP.AstraDisk.Bisector"
+  ],
+  "GeneralDeltaIP.AstraDisk.Bisect": [
+    "GeneralDeltaIP.AstraDisk.CutData"
+  ],
+  "GeneralDeltaIP.AstraDisk.Bisector": [
+    "GeneralDeltaChallenges.AstraDiskRedraw",
+    "GeneralDeltaIP.AstraDisk.Sight"
+  ],
+  "GeneralDeltaIP.AstraDisk.BlockGrid": [
+    "GeneralDeltaIP.AstraDisk.BoxTools"
+  ],
+  "GeneralDeltaIP.AstraDisk.BlockModel": [
+    "GeneralDeltaIP.AstraDisk.Simultaneous",
+    "GeneralDeltaIP.GridBasis.Edges"
+  ],
+  "GeneralDeltaIP.AstraDisk.Blocks": [
+    "GeneralDeltaChallenges.AstraDiskBlocks",
+    "GeneralDeltaIP.Paper3.Prediction"
+  ],
+  "GeneralDeltaIP.AstraDisk.Boundaries": [
+    "GeneralDeltaChallenges.AstraDiskBoundaries",
+    "GeneralDeltaIP.AngularFinish.Results",
+    "GeneralDeltaIP.ExteriorCost.Results",
+    "GeneralDeltaIP.Paper3.BoundaryResults",
+    "GeneralDeltaIP.Paper3.Configurations",
+    "GeneralDeltaIP.RepairDisk.Results",
+    "GeneralDeltaIP.ReturnCut.Results"
+  ],
+  "GeneralDeltaIP.AstraDisk.BoxMove": [
+    "GeneralDeltaIP.AstraDisk.MarksOnGrid",
+    "GeneralDeltaIP.SwitchContract.Results"
+  ],
+  "GeneralDeltaIP.AstraDisk.BoxTools": [
+    "GeneralDeltaChallenges.AstraDiskBoxMove",
+    "GeneralDeltaIP.PerimeterBox.Results"
+  ],
+  "GeneralDeltaIP.AstraDisk.Branch": [
+    "GeneralDeltaIP.AstraDisk.Arm"
+  ],
+  "GeneralDeltaIP.AstraDisk.BranchTrace": [
+    "GeneralDeltaIP.AstraDisk.NodeTrace"
+  ],
+  "GeneralDeltaIP.AstraDisk.Branches": [
+    "GeneralDeltaChallenges.AstraDiskSheet",
+    "GeneralDeltaIP.AstraDisk.ApexLevels"
+  ],
+  "GeneralDeltaIP.AstraDisk.CapDisk": [
+    "GeneralDeltaChallenges.AstraDiskSheet",
+    "GeneralDeltaIP.AstraDisk.Coded"
+  ],
+  "GeneralDeltaIP.AstraDisk.CellBands": [
+    "GeneralDeltaChallenges.AstraDiskClusters"
+  ],
+  "GeneralDeltaIP.AstraDisk.CellContact": [
+    "GeneralDeltaIP.AstraDisk.LiftCells"
+  ],
+  "GeneralDeltaIP.AstraDisk.Chain": [
+    "GeneralDeltaChallenges.AstraDiskPolygon",
+    "GeneralDeltaIP.AstraDisk.Drawing"
+  ],
+  "GeneralDeltaIP.AstraDisk.ChordClear": [
+    "GeneralDeltaIP.AstraDisk.ChordCut"
+  ],
+  "GeneralDeltaIP.AstraDisk.ChordCut": [
+    "GeneralDeltaIP.AstraDisk.Interval"
+  ],
+  "GeneralDeltaIP.AstraDisk.Classes": [
+    "GeneralDeltaChallenges.AstraDiskClasses",
+    "GeneralDeltaIP.BlockWidthLift.Results"
+  ],
+  "GeneralDeltaIP.AstraDisk.Clip": [
+    "GeneralDeltaIP.AstraDisk.ArcTools",
+    "GeneralDeltaIP.AstraDisk.Side"
+  ],
+  "GeneralDeltaIP.AstraDisk.Cluster": [
+    "GeneralDeltaIP.AstraDisk.Paired",
+    "GeneralDeltaIP.AstraDisk.Tour"
+  ],
+  "GeneralDeltaIP.AstraDisk.Coded": [
+    "GeneralDeltaIP.AstraDisk.Indicators",
+    "GeneralDeltaIP.AstraDisk.Rooms"
+  ],
+  "GeneralDeltaIP.AstraDisk.Collapse": [
+    "GeneralDeltaIP.AstraDisk.Branches"
+  ],
+  "GeneralDeltaIP.AstraDisk.CollapseCycle": [
+    "GeneralDeltaIP.AstraDisk.Reassemble"
+  ],
+  "GeneralDeltaIP.AstraDisk.CollapseModel": [
+    "GeneralDeltaIP.AstraDisk.Collapse",
+    "GeneralDeltaIP.AstraDisk.PathsToGrid"
+  ],
+  "GeneralDeltaIP.AstraDisk.CompactData": [
+    "GeneralDeltaIP.AstraDisk.Occupied"
+  ],
+  "GeneralDeltaIP.AstraDisk.CompassData": [
+    "GeneralDeltaChallenges.AstraDiskCompass",
+    "GeneralDeltaIP.Paper3.WallRural"
+  ],
+  "GeneralDeltaIP.AstraDisk.Configurations": [
+    "GeneralDeltaIP.AstraDisk.ApexPlacement",
+    "GeneralDeltaIP.AstraDisk.Boundaries",
+    "GeneralDeltaIP.AstraDisk.RoomStack"
+  ],
+  "GeneralDeltaIP.AstraDisk.ContourCycle": [
+    "GeneralDeltaChallenges.AstraDiskRooms",
+    "GeneralDeltaIP.AstraDisk.Beads"
+  ],
+  "GeneralDeltaIP.AstraDisk.ContourMap": [
+    "GeneralDeltaIP.AstraDisk.StarPair"
+  ],
+  "GeneralDeltaIP.AstraDisk.Contract": [
+    "GeneralDeltaChallenges.AstraDiskContract",
+    "GeneralDeltaIP.GridRead.Results",
+    "GeneralDeltaIP.TrackLift.Results",
+    "GeneralDeltaIP.TrackPull.Results"
+  ],
+  "GeneralDeltaIP.AstraDisk.ConvexSide": [
+    "GeneralDeltaIP.AstraDisk.Sight"
+  ],
+  "GeneralDeltaIP.AstraDisk.Coordinates": [
+    "GeneralDeltaIP.AstraDisk.Presentation",
+    "GeneralDeltaIP.InterpolationChart.Results",
+    "GeneralDeltaIP.Paper3.BoundaryBasis",
+    "GeneralDeltaIP.Paper3.BoundaryInterpolation",
+    "GeneralDeltaIP.RepairUniform.Results"
+  ],
+  "GeneralDeltaIP.AstraDisk.CornerBox": [
+    "GeneralDeltaIP.AstraDisk.Thicken"
+  ],
+  "GeneralDeltaIP.AstraDisk.CrossParity": [
+    "GeneralDeltaIP.AstraDisk.SegmentParity"
+  ],
+  "GeneralDeltaIP.AstraDisk.Crosscuts": [
+    "GeneralDeltaIP.AstraDisk.Side"
+  ],
+  "GeneralDeltaIP.AstraDisk.Crown": [
+    "GeneralDeltaIP.AstraDisk.AroundPole"
+  ],
+  "GeneralDeltaIP.AstraDisk.CrownDrawing": [
+    "GeneralDeltaIP.AstraDisk.Crown"
+  ],
+  "GeneralDeltaIP.AstraDisk.CrownFan": [
+    "GeneralDeltaIP.AstraDisk.SpokeLaw"
+  ],
+  "GeneralDeltaIP.AstraDisk.CrownSides": [
+    "GeneralDeltaIP.AstraDisk.CrownDrawing"
+  ],
+  "GeneralDeltaIP.AstraDisk.CutData": [
+    "GeneralDeltaIP.AstraDisk.Slice"
+  ],
+  "GeneralDeltaIP.AstraDisk.Cutoff": [
+    "GeneralDeltaIP.AstraDisk.Extra"
+  ],
+  "GeneralDeltaIP.AstraDisk.CycleFaces": [
+    "GeneralDeltaIP.AstraDisk.JordanIndicator"
+  ],
+  "GeneralDeltaIP.AstraDisk.DeepDrawing": [
+    "GeneralDeltaIP.AstraDisk.DrawStack"
+  ],
+  "GeneralDeltaIP.AstraDisk.Detach": [
+    "GeneralDeltaIP.AstraDisk.Branch",
+    "GeneralDeltaIP.AstraDisk.Reseal",
+    "GeneralDeltaIP.AstraDisk.Rotation"
+  ],
+  "GeneralDeltaIP.AstraDisk.Diameter": [
+    "GeneralDeltaChallenges.AstraDiskCrossParity",
+    "GeneralDeltaIP.AstraDisk.SegmentInterval"
+  ],
+  "GeneralDeltaIP.AstraDisk.Digitize": [
+    "GeneralDeltaIP.AstraDisk.Raster",
+    "GeneralDeltaIP.AstraDisk.Rounding"
+  ],
+  "GeneralDeltaIP.AstraDisk.DiskPlan": [
+    "GeneralDeltaIP.AstraDisk.ContourMap",
+    "GeneralDeltaIP.AstraDisk.FullContour",
+    "GeneralDeltaIP.AstraDisk.PlanData"
+  ],
+  "GeneralDeltaIP.AstraDisk.Domain": [
+    "GeneralDeltaChallenges.AstraDiskThicken",
+    "GeneralDeltaIP.AstraDisk.PChains"
+  ],
+  "GeneralDeltaIP.AstraDisk.Draw": [
+    "GeneralDeltaChallenges.AstraDiskFaces",
+    "GeneralDeltaIP.AstraDisk.LocalGeometry",
+    "GeneralDeltaIP.AstraDisk.Spokes"
+  ],
+  "GeneralDeltaIP.AstraDisk.DrawCompression": [
+    "GeneralDeltaIP.AstraDisk.LastCompression",
+    "GeneralDeltaIP.AstraDisk.Realized",
+    "GeneralDeltaIP.AstraDisk.Topological"
+  ],
+  "GeneralDeltaIP.AstraDisk.DrawStack": [
+    "GeneralDeltaIP.AstraDisk.PageReal",
+    "GeneralDeltaIP.AstraDisk.RimLabels"
+  ],
+  "GeneralDeltaIP.AstraDisk.Drawing": [
+    "GeneralDeltaChallenges.AstraDiskDrawing"
+  ],
+  "GeneralDeltaIP.AstraDisk.DrawingSectors": [
+    "GeneralDeltaChallenges.AstraDiskStars",
+    "GeneralDeltaIP.AstraDisk.PlaneGradients"
+  ],
+  "GeneralDeltaIP.AstraDisk.EdgeAnchor": [
+    "GeneralDeltaIP.AstraDisk.Diameter",
+    "GeneralDeltaIP.AstraDisk.MoveSites"
+  ],
+  "GeneralDeltaIP.AstraDisk.Edges": [
+    "GeneralDeltaIP.AstraDisk.Germ"
+  ],
+  "GeneralDeltaIP.AstraDisk.EmbeddedJoin": [
+    "GeneralDeltaIP.AstraDisk.Annular",
+    "GeneralDeltaIP.AstraDisk.OneCap",
+    "GeneralDeltaIP.CarveOutside.Results",
+    "GeneralDeltaIP.CarveRestrict.Results",
+    "GeneralDeltaIP.TerraceJoins.Results"
+  ],
+  "GeneralDeltaIP.AstraDisk.ErrorSites": [
+    "GeneralDeltaIP.AstraDisk.PivotTags",
+    "GeneralDeltaIP.AstraDisk.Trial"
+  ],
+  "GeneralDeltaIP.AstraDisk.Euler": [
+    "GeneralDeltaIP.AstraDisk.Trail"
+  ],
+  "GeneralDeltaIP.AstraDisk.Exchange": [
+    "GeneralDeltaChallenges.AstraDiskLines",
+    "GeneralDeltaIP.AstraDisk.Unique",
+    "GeneralDeltaIP.ConsoleSwap.Results",
+    "GeneralDeltaIP.ExchangeLine.Results"
+  ],
+  "GeneralDeltaIP.AstraDisk.Exit": [
+    "GeneralDeltaIP.AstraDisk.CornerBox"
+  ],
+  "GeneralDeltaIP.AstraDisk.ExteriorSides": [
+    "GeneralDeltaChallenges.AstraDiskShrink",
+    "GeneralDeltaIP.AstraDisk.Pitch"
+  ],
+  "GeneralDeltaIP.AstraDisk.Extra": [
+    "GeneralDeltaIP.AstraDisk.Trim"
+  ],
+  "GeneralDeltaIP.AstraDisk.FaceChart": [
+    "GeneralDeltaIP.AstraDisk.DrawingSectors"
+  ],
+  "GeneralDeltaIP.AstraDisk.FaceSums": [
+    "GeneralDeltaIP.AstraDisk.TurningFaces"
+  ],
+  "GeneralDeltaIP.AstraDisk.Facing": [
+    "GeneralDeltaIP.AstraDisk.Turn"
+  ],
+  "GeneralDeltaIP.AstraDisk.Factor": [
+    "GeneralDeltaIP.AstraDisk.Coordinates",
+    "GeneralDeltaIP.CyclicOrder.Results",
+    "GeneralDeltaIP.InterpolationCoordinates.Results",
+    "GeneralDeltaIP.InterpolationTranspose.Results"
+  ],
+  "GeneralDeltaIP.AstraDisk.FanoLayers": [
+    "GeneralDeltaChallenges.AstraDiskLayers",
+    "GeneralDeltaIP.GridRead.Results",
+    "GeneralDeltaIP.ReadoutCycle.Results",
+    "GeneralDeltaIP.ReadoutMiddle.Results",
+    "GeneralDeltaIP.ReadoutOuter.Results"
+  ],
+  "GeneralDeltaIP.AstraDisk.Filled": [
+    "GeneralDeltaIP.AstraDisk.CellContact"
+  ],
+  "GeneralDeltaIP.AstraDisk.Film": [
+    "GeneralDeltaIP.AstraDisk.SideEdges"
+  ],
+  "GeneralDeltaIP.AstraDisk.FindPair": [
+    "GeneralDeltaIP.AstraDisk.HorizontalPair",
+    "GeneralDeltaIP.AstraDisk.VerticalPair"
+  ],
+  "GeneralDeltaIP.AstraDisk.FirstCompression": [
+    "GeneralDeltaIP.AstraDisk.CompassData",
+    "GeneralDeltaIP.AstraDisk.WallPanels",
+    "GeneralDeltaIP.Paper3.WallReduction"
+  ],
+  "GeneralDeltaIP.AstraDisk.FlagGraph": [
+    "GeneralDeltaIP.AstraDisk.CapDisk",
+    "GeneralDeltaIP.AstraDisk.VillageFlat",
+    "GeneralDeltaIP.CarveRestrict.Results"
+  ],
+  "GeneralDeltaIP.AstraDisk.Flaps": [
+    "GeneralDeltaChallenges.AstraDiskFlaps",
+    "GeneralDeltaIP.Paper3.WallFlaps"
+  ],
+  "GeneralDeltaIP.AstraDisk.Flip": [
+    "GeneralDeltaIP.AstraDisk.Diameter"
+  ],
+  "GeneralDeltaIP.AstraDisk.Forms": [
+    "GeneralDeltaChallenges.AstraDiskForms",
+    "GeneralDeltaIP.AstraRegular.Components",
+    "GeneralDeltaIP.CliqueWordPlane.Basic",
+    "GeneralDeltaIP.Paper3.KpChargePivot",
+    "GeneralDeltaIP.TerminalLoad.Basic"
+  ],
+  "GeneralDeltaIP.AstraDisk.FourNecklace": [
+    "GeneralDeltaIP.AstraDisk.Opposite"
+  ],
+  "GeneralDeltaIP.AstraDisk.Frame": [
+    "GeneralDeltaIP.AstraDisk.PairGap",
+    "GeneralDeltaIP.AstraDisk.RayContacts"
+  ],
+  "GeneralDeltaIP.AstraDisk.FrameEdges": [
+    "GeneralDeltaIP.AstraDisk.FrameSquare"
+  ],
+  "GeneralDeltaIP.AstraDisk.FrameRect": [
+    "GeneralDeltaIP.AstraDisk.FrameEdges"
+  ],
+  "GeneralDeltaIP.AstraDisk.FrameSquare": [
+    "GeneralDeltaIP.AstraDisk.AnnulusCut",
+    "GeneralDeltaIP.AstraDisk.CornerBox",
+    "GeneralDeltaIP.AstraDisk.Trace"
+  ],
+  "GeneralDeltaIP.AstraDisk.FringeJoin": [
+    "GeneralDeltaIP.AstraDisk.SwitchPaired"
+  ],
+  "GeneralDeltaIP.AstraDisk.FullContour": [
+    "GeneralDeltaIP.AstraDisk.Attach"
+  ],
+  "GeneralDeltaIP.AstraDisk.Gap": [
+    "GeneralDeltaChallenges.AstraDiskSpokes",
+    "GeneralDeltaIP.AstraDisk.Glue",
+    "GeneralDeltaIP.AstraDisk.Spans"
+  ],
+  "GeneralDeltaIP.AstraDisk.GapSides": [
+    "GeneralDeltaIP.AstraDisk.Wheels"
+  ],
+  "GeneralDeltaIP.AstraDisk.Gates": [
+    "GeneralDeltaIP.AstraDisk.Clip",
+    "GeneralDeltaIP.AstraDisk.Crosscuts"
+  ],
+  "GeneralDeltaIP.AstraDisk.GeneralArcs": [
+    "GeneralDeltaIP.AstraDisk.Advance",
+    "GeneralDeltaIP.AstraDisk.Puncture",
+    "GeneralDeltaIP.AstraDisk.Simplify"
+  ],
+  "GeneralDeltaIP.AstraDisk.Germ": [
+    "GeneralDeltaIP.AstraDisk.Incident"
+  ],
+  "GeneralDeltaIP.AstraDisk.Glue": [
+    "GeneralDeltaIP.AstraDisk.Gates",
+    "GeneralDeltaIP.AstraDisk.RemoveArc"
+  ],
+  "GeneralDeltaIP.AstraDisk.GoodRegion": [
+    "GeneralDeltaIP.AstraDisk.PivotTags"
+  ],
+  "GeneralDeltaIP.AstraDisk.Grid": [
+    "GeneralDeltaChallenges.AstraDiskTables",
+    "GeneralDeltaIP.SquareTestFaces.Results"
+  ],
+  "GeneralDeltaIP.AstraDisk.Grow": [
+    "GeneralDeltaIP.AstraDisk.PrepareTriangle"
+  ],
+  "GeneralDeltaIP.AstraDisk.GrowPath": [
+    "GeneralDeltaIP.AstraDisk.Grow"
+  ],
+  "GeneralDeltaIP.AstraDisk.Halves": [
+    "GeneralDeltaIP.AstraDisk.SplitEdge"
+  ],
+  "GeneralDeltaIP.AstraDisk.Heights": [
+    "GeneralDeltaIP.AstraDisk.Ordered",
+    "GeneralDeltaIP.AstraDisk.Triangle"
+  ],
+  "GeneralDeltaIP.AstraDisk.Hinge": [
+    "GeneralDeltaIP.AstraDisk.FringeJoin"
+  ],
+  "GeneralDeltaIP.AstraDisk.HorizontalPair": [
+    "GeneralDeltaIP.AstraDisk.Hinge"
+  ],
+  "GeneralDeltaIP.AstraDisk.Incident": [
+    "GeneralDeltaIP.AstraDisk.Local"
+  ],
+  "GeneralDeltaIP.AstraDisk.Indicators": [
+    "GeneralDeltaIP.AstraDisk.Marks"
+  ],
+  "GeneralDeltaIP.AstraDisk.Interleave": [
+    "GeneralDeltaIP.AstraDisk.Crosscuts",
+    "GeneralDeltaIP.AstraDisk.ShortArc"
+  ],
+  "GeneralDeltaIP.AstraDisk.Interpolate": [
+    "GeneralDeltaIP.AstraDisk.Branch",
+    "GeneralDeltaIP.AstraDisk.CompactData"
+  ],
+  "GeneralDeltaIP.AstraDisk.Interval": [
+    "GeneralDeltaIP.AstraDisk.FullContour"
+  ],
+  "GeneralDeltaIP.AstraDisk.Jordan": [
+    "GeneralDeltaIP.AstraDisk.Regions",
+    "GeneralDeltaIP.AstraDisk.Round"
+  ],
+  "GeneralDeltaIP.AstraDisk.JordanIndicator": [
+    "GeneralDeltaIP.AstraDisk.FaceSums"
+  ],
+  "GeneralDeltaIP.AstraDisk.Kink": [
+    "GeneralDeltaIP.AstraDisk.ContourMap",
+    "GeneralDeltaIP.AstraDisk.Side"
+  ],
+  "GeneralDeltaIP.AstraDisk.Lanes": [
+    "GeneralDeltaChallenges.AstraDiskLanes"
+  ],
+  "GeneralDeltaIP.AstraDisk.LastCompression": [
+    "GeneralDeltaChallenges.AstraDiskDeep",
+    "GeneralDeltaIP.AstraDisk.FirstCompression"
+  ],
+  "GeneralDeltaIP.AstraDisk.LastStep": [
+    "GeneralDeltaIP.AstraDisk.Branches",
+    "GeneralDeltaIP.LinkageCapacity.Results"
+  ],
+  "GeneralDeltaIP.AstraDisk.LatticeTags": [
+    "GeneralDeltaIP.AstraDisk.CompactData",
+    "GeneralDeltaIP.AstraDisk.PinStars"
+  ],
+  "GeneralDeltaIP.AstraDisk.Layers": [
+    "GeneralDeltaIP.AstraDisk.Systems",
+    "GeneralDeltaIP.SignalEnds.Results"
+  ],
+  "GeneralDeltaIP.AstraDisk.Leaves": [
+    "GeneralDeltaIP.AstraDisk.Pixels"
+  ],
+  "GeneralDeltaIP.AstraDisk.LiftCells": [
+    "GeneralDeltaIP.AstraDisk.RectangularCells",
+    "GeneralDeltaIP.TrackLift.Results"
+  ],
+  "GeneralDeltaIP.AstraDisk.Lines": [
+    "GeneralDeltaIP.AstraDisk.Chain"
+  ],
+  "GeneralDeltaIP.AstraDisk.Lobes": [
+    "GeneralDeltaIP.AstraDisk.Thicken"
+  ],
+  "GeneralDeltaIP.AstraDisk.Local": [
+    "GeneralDeltaChallenges.AstraDiskLocal",
+    "GeneralDeltaIP.AstraDisk.Access"
+  ],
+  "GeneralDeltaIP.AstraDisk.LocalGeometry": [
+    "GeneralDeltaIP.AstraDisk.Spans"
+  ],
+  "GeneralDeltaIP.AstraDisk.LocalRay": [
+    "GeneralDeltaIP.AstraDisk.PinStars",
+    "GeneralDeltaIP.AstraDisk.Sight"
+  ],
+  "GeneralDeltaIP.AstraDisk.MarkedEdges": [
+    "GeneralDeltaIP.AstraDisk.EdgeAnchor"
+  ],
+  "GeneralDeltaIP.AstraDisk.Marks": [
+    "GeneralDeltaIP.AstraDisk.ContourCycle",
+    "GeneralDeltaIP.AstraDisk.Kink"
+  ],
+  "GeneralDeltaIP.AstraDisk.MarksOnGrid": [
+    "GeneralDeltaIP.AstraDisk.OwnedChoice",
+    "GeneralDeltaIP.TrackLift.Results",
+    "GeneralDeltaIP.TrackPull.Results"
+  ],
+  "GeneralDeltaIP.AstraDisk.Midpoints": [
+    "GeneralDeltaIP.AstraDisk.PlaneDuality"
+  ],
+  "GeneralDeltaIP.AstraDisk.MixedWidth": [
+    "GeneralDeltaIP.AstraDisk.Paths"
+  ],
+  "GeneralDeltaIP.AstraDisk.Move": [
+    "GeneralDeltaChallenges.AstraDiskContract"
+  ],
+  "GeneralDeltaIP.AstraDisk.MoveSites": [
+    "GeneralDeltaIP.AstraDisk.Shear"
+  ],
+  "GeneralDeltaIP.AstraDisk.Necklace": [
+    "GeneralDeltaIP.AstraDisk.DiskPlan"
+  ],
+  "GeneralDeltaIP.AstraDisk.Nested": [
+    "GeneralDeltaIP.AstraDisk.Traces"
+  ],
+  "GeneralDeltaIP.AstraDisk.NoTwo": [
+    "GeneralDeltaIP.AstraDisk.WalkImage"
+  ],
+  "GeneralDeltaIP.AstraDisk.NodeDrawing": [
+    "GeneralDeltaIP.AstraDisk.StarBoxes"
+  ],
+  "GeneralDeltaIP.AstraDisk.NodeGrid": [
+    "GeneralDeltaIP.AstraDisk.Tree"
+  ],
+  "GeneralDeltaIP.AstraDisk.NodeTrace": [
+    "GeneralDeltaChallenges.AstraDiskSquare",
+    "GeneralDeltaIP.AstraDisk.Detach",
+    "GeneralDeltaIP.AstraDisk.PChains",
+    "GeneralDeltaIP.AstraDisk.Projection"
+  ],
+  "GeneralDeltaIP.AstraDisk.Occupied": [
+    "GeneralDeltaIP.AstraDisk.Filled"
+  ],
+  "GeneralDeltaIP.AstraDisk.OneCap": [
+    "GeneralDeltaChallenges.Faces",
+    "GeneralDeltaIP.AstraDisk.Survey",
+    "GeneralDeltaIP.Binary.Duality"
+  ],
+  "GeneralDeltaIP.AstraDisk.Operations": [
+    "GeneralDeltaChallenges.AstraDiskOperations",
+    "GeneralDeltaIP.AstraDisk.Coordinates",
+    "GeneralDeltaIP.ExteriorVertex.Results",
+    "GeneralDeltaIP.TransportMinor.Results",
+    "GeneralDeltaIP.TransportPairs.Results"
+  ],
+  "GeneralDeltaIP.AstraDisk.Opposite": [
+    "GeneralDeltaIP.AstraDisk.Crosscuts",
+    "GeneralDeltaIP.AstraDisk.Padding"
+  ],
+  "GeneralDeltaIP.AstraDisk.OppositeSides": [
+    "GeneralDeltaIP.AstraDisk.OrderAtTile"
+  ],
+  "GeneralDeltaIP.AstraDisk.OrderAtTile": [
+    "GeneralDeltaIP.AstraDisk.TileAxis"
+  ],
+  "GeneralDeltaIP.AstraDisk.Ordered": [
+    "GeneralDeltaIP.AstraDisk.Thread"
+  ],
+  "GeneralDeltaIP.AstraDisk.OwnedChoice": [
+    "GeneralDeltaIP.AstraDisk.BlockModel",
+    "GeneralDeltaIP.TrackChoices.Results"
+  ],
+  "GeneralDeltaIP.AstraDisk.PChains": [
+    "GeneralDeltaIP.AstraDisk.Allow"
+  ],
+  "GeneralDeltaIP.AstraDisk.PTrace": [
+    "GeneralDeltaIP.AstraDisk.Gap"
+  ],
+  "GeneralDeltaIP.AstraDisk.Packing": [
+    "GeneralDeltaIP.AstraDisk.ParityArrays"
+  ],
+  "GeneralDeltaIP.AstraDisk.Padding": [
+    "GeneralDeltaIP.AstraDisk.Tip"
+  ],
+  "GeneralDeltaIP.AstraDisk.PageFilm": [
+    "GeneralDeltaIP.AstraDisk.Film",
+    "GeneralDeltaIP.AstraDisk.PlotPage",
+    "GeneralDeltaIP.AstraDisk.Strands"
+  ],
+  "GeneralDeltaIP.AstraDisk.PageReal": [
+    "GeneralDeltaIP.AstraDisk.PageFilm"
+  ],
+  "GeneralDeltaIP.AstraDisk.PairGap": [
+    "GeneralDeltaIP.AstraDisk.Scene"
+  ],
+  "GeneralDeltaIP.AstraDisk.PairSpace": [
+    "GeneralDeltaIP.AstraDisk.FindPair"
+  ],
+  "GeneralDeltaIP.AstraDisk.Paired": [
+    "GeneralDeltaIP.AstraDisk.Ordered"
+  ],
+  "GeneralDeltaIP.AstraDisk.ParityArrays": [
+    "GeneralDeltaChallenges.AstraDiskPacking",
+    "GeneralDeltaIP.Paper3.WallPack"
+  ],
+  "GeneralDeltaIP.AstraDisk.PartGrid": [
+    "GeneralDeltaIP.AstraDisk.Layers"
+  ],
+  "GeneralDeltaIP.AstraDisk.Partitions": [
+    "GeneralDeltaIP.AstraDisk.PartGrid"
+  ],
+  "GeneralDeltaIP.AstraDisk.Patch": [
+    "GeneralDeltaIP.AstraDisk.Stubs"
+  ],
+  "GeneralDeltaIP.AstraDisk.Paths": [
+    "GeneralDeltaChallenges.AstraDiskWidth",
+    "GeneralDeltaIP.TraversalWidth.Results",
+    "GeneralDeltaIP.WallGraphSector.Results"
+  ],
+  "GeneralDeltaIP.AstraDisk.PathsToGrid": [
+    "GeneralDeltaIP.AstraDisk.LastStep"
+  ],
+  "GeneralDeltaIP.AstraDisk.PickSquare": [
+    "GeneralDeltaIP.AstraDisk.GoodRegion",
+    "GeneralDeltaIP.AstraDisk.Protect"
+  ],
+  "GeneralDeltaIP.AstraDisk.PinStars": [
+    "GeneralDeltaIP.AstraDisk.MarkedEdges"
+  ],
+  "GeneralDeltaIP.AstraDisk.Pitch": [
+    "GeneralDeltaIP.AstraDisk.Tent"
+  ],
+  "GeneralDeltaIP.AstraDisk.PivotTags": [
+    "GeneralDeltaChallenges.AstraDiskPatch",
+    "GeneralDeltaIP.PortCutLocal.Results"
+  ],
+  "GeneralDeltaIP.AstraDisk.PixelBounds": [
+    "GeneralDeltaIP.AstraDisk.PixelSteps"
+  ],
+  "GeneralDeltaIP.AstraDisk.PixelSteps": [
+    "GeneralDeltaIP.AstraDisk.Leaves"
+  ],
+  "GeneralDeltaIP.AstraDisk.Pixels": [
+    "GeneralDeltaIP.AstraDisk.LatticeTags"
+  ],
+  "GeneralDeltaIP.AstraDisk.PlanData": [
+    "GeneralDeltaIP.AstraDisk.Cluster",
+    "GeneralDeltaIP.AstraDisk.OneCap"
+  ],
+  "GeneralDeltaIP.AstraDisk.PlaneDuality": [
+    "GeneralDeltaIP.AstraDisk.Trails"
+  ],
+  "GeneralDeltaIP.AstraDisk.PlaneGradients": [
+    "GeneralDeltaIP.AstraDisk.Midpoints"
+  ],
+  "GeneralDeltaIP.AstraDisk.PlotPage": [
+    "GeneralDeltaIP.AstraDisk.RestrictDisk",
+    "GeneralDeltaIP.AstraDisk.Strands"
+  ],
+  "GeneralDeltaIP.AstraDisk.PolyCut": [
+    "GeneralDeltaIP.AstraDisk.PTrace"
+  ],
+  "GeneralDeltaIP.AstraDisk.Portions": [
+    "GeneralDeltaIP.AstraDisk.BlockGrid"
+  ],
+  "GeneralDeltaIP.AstraDisk.PrepareTriangle": [
+    "GeneralDeltaIP.AstraDisk.Thin"
+  ],
+  "GeneralDeltaIP.AstraDisk.Presentation": [
+    "GeneralDeltaChallenges.AstraDiskCoordinates",
+    "GeneralDeltaIP.RepairCoeffs.Results"
+  ],
+  "GeneralDeltaIP.AstraDisk.Projection": [
+    "GeneralDeltaIP.AstraDisk.Flaps"
+  ],
+  "GeneralDeltaIP.AstraDisk.Protect": [
+    "GeneralDeltaIP.AstraDisk.ErrorSites"
+  ],
+  "GeneralDeltaIP.AstraDisk.Protocols": [
+    "GeneralDeltaIP.AstraDisk.Layers"
+  ],
+  "GeneralDeltaIP.AstraDisk.Puncture": [
+    "GeneralDeltaChallenges.AstraDiskSphere"
+  ],
+  "GeneralDeltaIP.AstraDisk.Quadrants": [
+    "GeneralDeltaIP.AstraDisk.RoomTiles"
+  ],
+  "GeneralDeltaIP.AstraDisk.Raster": [
+    "GeneralDeltaIP.AstraDisk.Frame"
+  ],
+  "GeneralDeltaIP.AstraDisk.Rational": [
+    "GeneralDeltaChallenges.AstraDiskRational",
+    "GeneralDeltaIP.AstraDisk.Sparse",
+    "GeneralDeltaIP.DetourDeletion.Results",
+    "GeneralDeltaIP.Display.Ratios",
+    "GeneralDeltaIP.RationalWallComplete.Results"
+  ],
+  "GeneralDeltaIP.AstraDisk.RayContacts": [
+    "GeneralDeltaIP.AstraDisk.PixelBounds",
+    "GeneralDeltaIP.AstraDisk.Scene"
+  ],
+  "GeneralDeltaIP.AstraDisk.ReachExtra": [
+    "GeneralDeltaIP.AstraDisk.ReachTile"
+  ],
+  "GeneralDeltaIP.AstraDisk.ReachTile": [
+    "GeneralDeltaIP.AstraDisk.BranchTrace"
+  ],
+  "GeneralDeltaIP.AstraDisk.Readings": [
+    "GeneralDeltaChallenges.AstraDiskReadings"
+  ],
+  "GeneralDeltaIP.AstraDisk.Realized": [
+    "GeneralDeltaChallenges.AstraDiskReal",
+    "GeneralDeltaIP.AstraDisk.CollapseModel",
+    "GeneralDeltaIP.AstraDisk.DeepDrawing"
+  ],
+  "GeneralDeltaIP.AstraDisk.Reassemble": [
+    "GeneralDeltaIP.AstraDisk.Halves"
+  ],
+  "GeneralDeltaIP.AstraDisk.RectangularCells": [
+    "GeneralDeltaIP.AstraDisk.CellBands",
+    "GeneralDeltaIP.Paper3.SparseTiles"
+  ],
+  "GeneralDeltaIP.AstraDisk.Regions": [
+    "GeneralDeltaIP.AstraDisk.Sphere"
+  ],
+  "GeneralDeltaIP.AstraDisk.RegularSquare": [
+    "GeneralDeltaIP.AstraDisk.PickSquare",
+    "GeneralDeltaIP.AstraDisk.RemoteTrials",
+    "GeneralDeltaIP.RationalWallFull.Results"
+  ],
+  "GeneralDeltaIP.AstraDisk.RemoteTrials": [
+    "GeneralDeltaIP.AstraDisk.Trial"
+  ],
+  "GeneralDeltaIP.AstraDisk.RemoveArc": [
+    "GeneralDeltaIP.AstraDisk.ArcTools"
+  ],
+  "GeneralDeltaIP.AstraDisk.Repair": [
+    "GeneralDeltaIP.AstraDisk.Patch",
+    "GeneralDeltaIP.AstraDisk.Pitch"
+  ],
+  "GeneralDeltaIP.AstraDisk.Reseal": [
+    "GeneralDeltaIP.AstraDisk.Repair"
+  ],
+  "GeneralDeltaIP.AstraDisk.RestrictDisk": [
+    "GeneralDeltaIP.AstraDisk.Coded"
+  ],
+  "GeneralDeltaIP.AstraDisk.Retained": [
+    "GeneralDeltaIP.AstraDisk.Detach",
+    "GeneralDeltaIP.AstraDisk.ExteriorSides"
+  ],
+  "GeneralDeltaIP.AstraDisk.RimGaps": [
+    "GeneralDeltaIP.AstraDisk.StarDisk"
+  ],
+  "GeneralDeltaIP.AstraDisk.RimLabels": [
+    "GeneralDeltaIP.AstraDisk.RestrictDisk"
+  ],
+  "GeneralDeltaIP.AstraDisk.RimLaw": [
+    "GeneralDeltaIP.AstraDisk.CrownFan",
+    "GeneralDeltaIP.RepairCycle.Results"
+  ],
+  "GeneralDeltaIP.AstraDisk.RimTriangle": [
+    "GeneralDeltaIP.AstraDisk.AttachTriangle"
+  ],
+  "GeneralDeltaIP.AstraDisk.RoomLayout": [
+    "GeneralDeltaChallenges.AstraDiskRooms",
+    "GeneralDeltaIP.AstraDisk.OneCap"
+  ],
+  "GeneralDeltaIP.AstraDisk.RoomPages": [
+    "GeneralDeltaIP.AstraDisk.Rooms"
+  ],
+  "GeneralDeltaIP.AstraDisk.RoomStack": [
+    "GeneralDeltaIP.AstraDisk.RoomPages",
+    "GeneralDeltaIP.CarveConnected.Results"
+  ],
+  "GeneralDeltaIP.AstraDisk.RoomTiles": [
+    "GeneralDeltaChallenges.AstraDiskRoomTiles",
+    "GeneralDeltaIP.RoomsExpand.Results"
+  ],
+  "GeneralDeltaIP.AstraDisk.Rooms": [
+    "GeneralDeltaIP.AstraDisk.RoomLayout",
+    "GeneralDeltaIP.AstraDisk.Traces"
+  ],
+  "GeneralDeltaIP.AstraDisk.Rotation": [
+    "GeneralDeltaIP.AstraDisk.Facing"
+  ],
+  "GeneralDeltaIP.AstraDisk.Round": [
+    "GeneralDeltaIP.AstraDisk.Sphere"
+  ],
+  "GeneralDeltaIP.AstraDisk.Rounding": [
+    "GeneralDeltaIP.AstraDisk.Frame"
+  ],
+  "GeneralDeltaIP.AstraDisk.RuralPicture": [
+    "GeneralDeltaChallenges.AstraDiskRural",
+    "GeneralDeltaIP.AstraDisk.Wire"
+  ],
+  "GeneralDeltaIP.AstraDisk.Scene": [
+    "GeneralDeltaIP.AstraDisk.Arrange"
+  ],
+  "GeneralDeltaIP.AstraDisk.Seam": [
+    "GeneralDeltaIP.AstraDisk.Gap"
+  ],
+  "GeneralDeltaIP.AstraDisk.SectorLabels": [
+    "GeneralDeltaIP.AstraDisk.PlaneGradients"
+  ],
+  "GeneralDeltaIP.AstraDisk.SegmentInterval": [
+    "GeneralDeltaIP.AstraDisk.LocalGeometry"
+  ],
+  "GeneralDeltaIP.AstraDisk.SegmentParity": [
+    "GeneralDeltaIP.AstraDisk.Flip"
+  ],
+  "GeneralDeltaIP.AstraDisk.Shear": [
+    "GeneralDeltaIP.AstraDisk.Interpolate"
+  ],
+  "GeneralDeltaIP.AstraDisk.ShortArc": [
+    "GeneralDeltaIP.AstraDisk.ReachExtra"
+  ],
+  "GeneralDeltaIP.AstraDisk.Shrink": [
+    "GeneralDeltaChallenges.AstraDiskVillage",
+    "GeneralDeltaIP.AstraDisk.Coded"
+  ],
+  "GeneralDeltaIP.AstraDisk.ShrinkCycle": [
+    "GeneralDeltaIP.AstraDisk.CollapseCycle"
+  ],
+  "GeneralDeltaIP.AstraDisk.Side": [
+    "GeneralDeltaIP.AstraDisk.Arcs"
+  ],
+  "GeneralDeltaIP.AstraDisk.SideEdges": [
+    "GeneralDeltaIP.AstraDisk.CapDisk"
+  ],
+  "GeneralDeltaIP.AstraDisk.Sight": [
+    "GeneralDeltaIP.AstraDisk.FaceChart"
+  ],
+  "GeneralDeltaIP.AstraDisk.Simplify": [
+    "GeneralDeltaIP.AstraDisk.Chain"
+  ],
+  "GeneralDeltaIP.AstraDisk.Simultaneous": [
+    "GeneralDeltaIP.AstraDisk.PairSpace"
+  ],
+  "GeneralDeltaIP.AstraDisk.Sites": [
+    "GeneralDeltaChallenges.AstraDiskSites",
+    "GeneralDeltaIP.Paper3.SparseArrange"
+  ],
+  "GeneralDeltaIP.AstraDisk.Slice": [
+    "GeneralDeltaIP.AstraDisk.ArcSplit",
+    "GeneralDeltaIP.AstraDisk.Stitch"
+  ],
+  "GeneralDeltaIP.AstraDisk.Spans": [
+    "GeneralDeltaIP.AstraDisk.Edges",
+    "GeneralDeltaIP.AstraDisk.RemoveArc"
+  ],
+  "GeneralDeltaIP.AstraDisk.Sparse": [
+    "GeneralDeltaChallenges.AstraDiskSparse",
+    "GeneralDeltaIP.Paper3.SparseResults",
+    "GeneralDeltaIP.SparseRepair.Basic"
+  ],
+  "GeneralDeltaIP.AstraDisk.Sphere": [
+    "GeneralDeltaChallenges.AstraDiskSphere"
+  ],
+  "GeneralDeltaIP.AstraDisk.SplitEdge": [
+    "GeneralDeltaIP.AstraDisk.Surgery"
+  ],
+  "GeneralDeltaIP.AstraDisk.SpokeLaw": [
+    "GeneralDeltaIP.AstraDisk.CrownSides"
+  ],
+  "GeneralDeltaIP.AstraDisk.Spokes": [
+    "GeneralDeltaIP.AstraDisk.Bisect"
+  ],
+  "GeneralDeltaIP.AstraDisk.Square": [
+    "GeneralDeltaIP.AstraDisk.SquareNest"
+  ],
+  "GeneralDeltaIP.AstraDisk.SquareNest": [
+    "GeneralDeltaIP.AstraDisk.SquarePath"
+  ],
+  "GeneralDeltaIP.AstraDisk.SquarePath": [
+    "GeneralDeltaIP.AstraDisk.OppositeSides"
+  ],
+  "GeneralDeltaIP.AstraDisk.StarBoxes": [
+    "GeneralDeltaIP.AstraDisk.Stars"
+  ],
+  "GeneralDeltaIP.AstraDisk.StarDisk": [
+    "GeneralDeltaIP.AstraDisk.Exit"
+  ],
+  "GeneralDeltaIP.AstraDisk.StarPair": [
+    "GeneralDeltaIP.AstraDisk.ChordClear",
+    "GeneralDeltaIP.AstraDisk.StarPoints"
+  ],
+  "GeneralDeltaIP.AstraDisk.StarPoints": [
+    "GeneralDeltaIP.AstraDisk.Heights"
+  ],
+  "GeneralDeltaIP.AstraDisk.Stars": [
+    "GeneralDeltaChallenges.AstraDiskNodeDraw",
+    "GeneralDeltaIP.AstraDisk.RimGaps"
+  ],
+  "GeneralDeltaIP.AstraDisk.Stitch": [
+    "GeneralDeltaIP.AstraDisk.Seam"
+  ],
+  "GeneralDeltaIP.AstraDisk.StraightRedraw": [
+    "GeneralDeltaIP.AstraDisk.Bend"
+  ],
+  "GeneralDeltaIP.AstraDisk.Strands": [
+    "GeneralDeltaIP.AstraDisk.SideEdges"
+  ],
+  "GeneralDeltaIP.AstraDisk.Stubs": [
+    "GeneralDeltaIP.AstraDisk.Cutoff"
+  ],
+  "GeneralDeltaIP.AstraDisk.Surgery": [
+    "GeneralDeltaIP.AstraDisk.Retained"
+  ],
+  "GeneralDeltaIP.AstraDisk.Survey": [
+    "GeneralDeltaIP.AstraDisk.RimLaw"
+  ],
+  "GeneralDeltaIP.AstraDisk.Survivors": [
+    "GeneralDeltaChallenges.AstraDiskCompass",
+    "GeneralDeltaIP.MarkDualPanel.Results",
+    "GeneralDeltaIP.WallRegionCoverage.Results"
+  ],
+  "GeneralDeltaIP.AstraDisk.SwitchPaired": [
+    "GeneralDeltaIP.AstraDisk.Portions"
+  ],
+  "GeneralDeltaIP.AstraDisk.Systems": [
+    "GeneralDeltaChallenges.AstraDiskSystems",
+    "GeneralDeltaIP.SignalForbidden.Results"
+  ],
+  "GeneralDeltaIP.AstraDisk.Tables": [
+    "GeneralDeltaChallenges.AstraDiskTables",
+    "GeneralDeltaIP.Paper3.BoundaryInterpolation",
+    "GeneralDeltaIP.Paper3.Repair",
+    "GeneralDeltaIP.RepairFinish.Results",
+    "GeneralDeltaIP.RepairUniform.Results"
+  ],
+  "GeneralDeltaIP.AstraDisk.Tent": [
+    "GeneralDeltaIP.AstraDisk.Lobes"
+  ],
+  "GeneralDeltaIP.AstraDisk.Thicken": [
+    "GeneralDeltaIP.AstraDisk.GrowPath"
+  ],
+  "GeneralDeltaIP.AstraDisk.Thin": [
+    "GeneralDeltaIP.AstraDisk.RimTriangle"
+  ],
+  "GeneralDeltaIP.AstraDisk.Thread": [
+    "GeneralDeltaChallenges.AstraDiskAnnular",
+    "GeneralDeltaIP.AstraDisk.SectorLabels"
+  ],
+  "GeneralDeltaIP.AstraDisk.TileAxis": [
+    "GeneralDeltaIP.AstraDisk.Interleave"
+  ],
+  "GeneralDeltaIP.AstraDisk.Tip": [
+    "GeneralDeltaIP.AstraDisk.Shrink"
+  ],
+  "GeneralDeltaIP.AstraDisk.Topological": [
+    "GeneralDeltaIP.AstraDisk.RuralPicture"
+  ],
+  "GeneralDeltaIP.AstraDisk.Tour": [
+    "GeneralDeltaIP.AstraDisk.Euler"
+  ],
+  "GeneralDeltaIP.AstraDisk.Trace": [
+    "GeneralDeltaChallenges.AstraDiskSphere"
+  ],
+  "GeneralDeltaIP.AstraDisk.Traces": [
+    "GeneralDeltaIP.AstraDisk.TwoCaps"
+  ],
+  "GeneralDeltaIP.AstraDisk.Trail": [
+    "GeneralDeltaIP.AstraDisk.Thread"
+  ],
+  "GeneralDeltaIP.AstraDisk.Trails": [
+    "GeneralDeltaIP.AstraDisk.CycleFaces"
+  ],
+  "GeneralDeltaIP.AstraDisk.Tree": [
+    "GeneralDeltaIP.AstraDisk.Projection",
+    "GeneralDeltaIP.AstraDisk.Quadrants"
+  ],
+  "GeneralDeltaIP.AstraDisk.Trial": [
+    "GeneralDeltaChallenges.AstraDiskPatch",
+    "GeneralDeltaIP.ExchangeWindow.Results"
+  ],
+  "GeneralDeltaIP.AstraDisk.Triangle": [
+    "GeneralDeltaIP.AstraDisk.Bisector",
+    "GeneralDeltaIP.AstraDisk.ConvexSide"
+  ],
+  "GeneralDeltaIP.AstraDisk.Triangular": [
+    "GeneralDeltaChallenges.AstraDiskLayers",
+    "GeneralDeltaIP.FlagLaws.Results"
+  ],
+  "GeneralDeltaIP.AstraDisk.Trim": [
+    "GeneralDeltaIP.AstraDisk.Exit",
+    "GeneralDeltaIP.AstraDisk.ExteriorSides"
+  ],
+  "GeneralDeltaIP.AstraDisk.Turn": [
+    "GeneralDeltaIP.AstraDisk.Branch"
+  ],
+  "GeneralDeltaIP.AstraDisk.TurningFaces": [
+    "GeneralDeltaIP.AstraDisk.Rotation"
+  ],
+  "GeneralDeltaIP.AstraDisk.TwoCaps": [
+    "GeneralDeltaIP.AstraDisk.Survey",
+    "GeneralDeltaIP.TransportSphere.Results"
+  ],
+  "GeneralDeltaIP.AstraDisk.TwoPoints": [
+    "GeneralDeltaChallenges.AstraDiskTwo",
+    "GeneralDeltaIP.AstraDisk.Digitize"
+  ],
+  "GeneralDeltaIP.AstraDisk.Uncontract": [
+    "GeneralDeltaChallenges.AstraDiskApex",
+    "GeneralDeltaIP.TerraceInduced.Results"
+  ],
+  "GeneralDeltaIP.AstraDisk.Unique": [
+    "GeneralDeltaChallenges.AstraDiskUnique",
+    "GeneralDeltaIP.UniqueWidth.Results"
+  ],
+  "GeneralDeltaIP.AstraDisk.VerticalPair": [
+    "GeneralDeltaIP.AstraDisk.SwitchPaired"
+  ],
+  "GeneralDeltaIP.AstraDisk.VillageFlat": [
+    "GeneralDeltaIP.AstraDisk.Yard"
+  ],
+  "GeneralDeltaIP.AstraDisk.WalkImage": [
+    "GeneralDeltaIP.AstraDisk.ArcReach",
+    "GeneralDeltaIP.AstraDisk.Opposite",
+    "GeneralDeltaIP.AstraDisk.Projection"
+  ],
+  "GeneralDeltaIP.AstraDisk.Wall": [
+    "GeneralDeltaChallenges.AstraDiskWall",
+    "GeneralDeltaIP.BrickCover.Results",
+    "GeneralDeltaIP.BrickPlace.Results",
+    "GeneralDeltaIP.TrackWall.Results"
+  ],
+  "GeneralDeltaIP.AstraDisk.WallPanels": [
+    "GeneralDeltaIP.AstraDisk.WallTrim",
+    "GeneralDeltaIP.Paper3.WallPanel"
+  ],
+  "GeneralDeltaIP.AstraDisk.WallSearch": [
+    "GeneralDeltaChallenges.AstraDiskSearch",
+    "GeneralDeltaIP.AstraDisk.Packing",
+    "GeneralDeltaIP.AstraDisk.Topological"
+  ],
+  "GeneralDeltaIP.AstraDisk.WallTrim": [
+    "GeneralDeltaIP.AstraDisk.Survivors"
+  ],
+  "GeneralDeltaIP.AstraDisk.Walls": [
+    "GeneralDeltaChallenges.AstraDiskWalls",
+    "GeneralDeltaIP.BrickHeight.Results",
+    "GeneralDeltaIP.Paper3.WallVertex"
+  ],
+  "GeneralDeltaIP.AstraDisk.Wheels": [
+    "GeneralDeltaChallenges.AstraDiskMaps",
+    "GeneralDeltaIP.AstraDisk.FaceChart",
+    "GeneralDeltaIP.AstraDisk.SectorLabels",
+    "GeneralDeltaIP.AstraDisk.Spokes"
+  ],
+  "GeneralDeltaIP.AstraDisk.Wire": [
+    "GeneralDeltaIP.AstraDisk.FlagGraph",
+    "GeneralDeltaIP.AstraDisk.FourNecklace"
+  ],
+  "GeneralDeltaIP.AstraDisk.Yard": [
+    "GeneralDeltaIP.AstraDisk.NoTwo",
+    "GeneralDeltaIP.Paper3.WallRural",
+    "GeneralDeltaIP.TerraceInduced.Results"
+  ],
+  "GeneralDeltaIP.AstraEndpoints.Chain": [
+    "GeneralDeltaIP.AstraEndpoints.Pair"
+  ],
+  "GeneralDeltaIP.AstraEndpoints.Columns": [
+    "GeneralDeltaIP.AstraEndpoints.Chain",
+    "GeneralDeltaIP.AstraHost.Standard"
+  ],
+  "GeneralDeltaIP.AstraEndpoints.Count": [
+    "GeneralDeltaIP.AstraEndpoints.Columns",
+    "GeneralDeltaIP.AstraSystems.Selection"
+  ],
+  "GeneralDeltaIP.AstraEndpoints.Pair": [
+    "GeneralDeltaChallenges.AstraEndpoints",
+    "GeneralDeltaIP.AstraSystems.Atoms",
+    "GeneralDeltaIP.PortAttain.Results",
+    "GeneralDeltaIP.PortConnected.Results"
+  ],
+  "GeneralDeltaIP.AstraHost.Absorb": [
+    "GeneralDeltaIP.AstraHost.Recode"
+  ],
+  "GeneralDeltaIP.AstraHost.Anchor": [
+    "GeneralDeltaIP.AstraHost.Cleared"
+  ],
+  "GeneralDeltaIP.AstraHost.Append": [
+    "GeneralDeltaIP.AstraHost.Origin",
+    "GeneralDeltaIP.AstraHost.Start"
+  ],
+  "GeneralDeltaIP.AstraHost.Arrows": [
+    "GeneralDeltaChallenges.AstraHostNetwork",
+    "GeneralDeltaIP.AstraHost.Origin"
+  ],
+  "GeneralDeltaIP.AstraHost.Assign": [
+    "GeneralDeltaChallenges.AstraHostFamily",
+    "GeneralDeltaIP.AstraHost.Network"
+  ],
+  "GeneralDeltaIP.AstraHost.Augment": [
+    "GeneralDeltaIP.AstraHost.Axes"
+  ],
+  "GeneralDeltaIP.AstraHost.Axes": [
+    "GeneralDeltaIP.AstraHost.Build"
+  ],
+  "GeneralDeltaIP.AstraHost.Balance": [
+    "GeneralDeltaIP.AstraHost.Deploy"
+  ],
+  "GeneralDeltaIP.AstraHost.Basis": [
+    "GeneralDeltaIP.AstraHost.Cross"
+  ],
+  "GeneralDeltaIP.AstraHost.Board": [
+    "GeneralDeltaChallenges.AstraHostBoard",
+    "GeneralDeltaIP.AstraHost.Standard"
+  ],
+  "GeneralDeltaIP.AstraHost.Build": [
+    "GeneralDeltaIP.AstraHost.Switch"
+  ],
+  "GeneralDeltaIP.AstraHost.Clean": [
+    "GeneralDeltaIP.AstraHost.Join"
+  ],
+  "GeneralDeltaIP.AstraHost.CleanCode": [
+    "GeneralDeltaIP.AstraHost.Clean"
+  ],
+  "GeneralDeltaIP.AstraHost.Cleared": [
+    "GeneralDeltaIP.AstraHost.Config"
+  ],
+  "GeneralDeltaIP.AstraHost.Code": [
+    "GeneralDeltaIP.AstraHost.Valid"
+  ],
+  "GeneralDeltaIP.AstraHost.Config": [
+    "GeneralDeltaChallenges.AstraHostConfig",
+    "GeneralDeltaIP.AstraHost.CleanCode"
+  ],
+  "GeneralDeltaIP.AstraHost.Confine": [
+    "GeneralDeltaIP.AstraHost.Transfer"
+  ],
+  "GeneralDeltaIP.AstraHost.Coordinate": [
+    "GeneralDeltaIP.AstraHost.Palette",
+    "GeneralDeltaIP.AstraHost.Search"
+  ],
+  "GeneralDeltaIP.AstraHost.Count": [
+    "GeneralDeltaIP.AstraHost.Orbit"
+  ],
+  "GeneralDeltaIP.AstraHost.Cross": [
+    "GeneralDeltaIP.AstraHost.Strong"
+  ],
+  "GeneralDeltaIP.AstraHost.Cut": [
+    "GeneralDeltaChallenges.AstraHostCut",
+    "GeneralDeltaIP.BitPrograms.Results"
+  ],
+  "GeneralDeltaIP.AstraHost.Deploy": [
+    "GeneralDeltaIP.AstraHost.Lists"
+  ],
+  "GeneralDeltaIP.AstraHost.DeployCode": [
+    "GeneralDeltaIP.AstraHost.Recover"
+  ],
+  "GeneralDeltaIP.AstraHost.Directions": [
+    "GeneralDeltaIP.AstraHost.Cut"
+  ],
+  "GeneralDeltaIP.AstraHost.Draw": [
+    "GeneralDeltaIP.AstraHost.PinCode",
+    "GeneralDeltaIP.AstraHost.Recognize"
+  ],
+  "GeneralDeltaIP.AstraHost.Export": [
+    "GeneralDeltaIP.AstraHost.Sites"
+  ],
+  "GeneralDeltaIP.AstraHost.First": [
+    "GeneralDeltaIP.AstraHost.Anchor"
+  ],
+  "GeneralDeltaIP.AstraHost.Global": [
+    "GeneralDeltaChallenges.AstraHostSystem",
+    "GeneralDeltaIP.Binary.Duality"
+  ],
+  "GeneralDeltaIP.AstraHost.Graphic": [
+    "GeneralDeltaIP.AstraHost.Traces"
+  ],
+  "GeneralDeltaIP.AstraHost.Iteration": [
+    "GeneralDeltaIP.AstraHost.Storage"
+  ],
+  "GeneralDeltaIP.AstraHost.Join": [
+    "GeneralDeltaChallenges.AstraHostJoin",
+    "GeneralDeltaIP.AstraHost.Coordinate",
+    "GeneralDeltaIP.AstraHost.Stack"
+  ],
+  "GeneralDeltaIP.AstraHost.Large": [
+    "GeneralDeltaIP.AstraHost.DeployCode",
+    "GeneralDeltaIP.AstraHost.Draw",
+    "GeneralDeltaIP.AstraHost.Iteration"
+  ],
+  "GeneralDeltaIP.AstraHost.Leg": [
+    "GeneralDeltaIP.AstraHost.Arrows"
+  ],
+  "GeneralDeltaIP.AstraHost.Lists": [
+    "GeneralDeltaIP.AstraHost.Assign"
+  ],
+  "GeneralDeltaIP.AstraHost.Markers": [
+    "GeneralDeltaIP.AstraHost.Merge"
+  ],
+  "GeneralDeltaIP.AstraHost.Merge": [
+    "GeneralDeltaIP.AstraHost.Stacked"
+  ],
+  "GeneralDeltaIP.AstraHost.Network": [
+    "GeneralDeltaIP.AstraHost.Pins"
+  ],
+  "GeneralDeltaIP.AstraHost.Orbit": [
+    "GeneralDeltaIP.AstraHost.Step"
+  ],
+  "GeneralDeltaIP.AstraHost.Origin": [
+    "GeneralDeltaIP.AstraHost.Export"
+  ],
+  "GeneralDeltaIP.AstraHost.Palette": [
+    "GeneralDeltaIP.AstraHost.Code"
+  ],
+  "GeneralDeltaIP.AstraHost.PinCode": [
+    "GeneralDeltaIP.AstraHost.Network"
+  ],
+  "GeneralDeltaIP.AstraHost.Pins": [
+    "GeneralDeltaIP.AstraHost.Leg"
+  ],
+  "GeneralDeltaIP.AstraHost.Public": [
+    "GeneralDeltaIP.AstraHost.Origin",
+    "GeneralDeltaIP.TerminalResult.Core",
+    "GeneralDeltaIP.TerminalResult.Full"
+  ],
+  "GeneralDeltaIP.AstraHost.Recode": [
+    "GeneralDeltaIP.AstraHost.Append"
+  ],
+  "GeneralDeltaIP.AstraHost.Recognize": [
+    "GeneralDeltaIP.AstraHost.Graphic",
+    "GeneralDeltaIP.AstraHost.Network"
+  ],
+  "GeneralDeltaIP.AstraHost.Recover": [
+    "GeneralDeltaIP.AstraHost.Balance"
+  ],
+  "GeneralDeltaIP.AstraHost.Results": [
+    "GeneralDeltaIP.AstraHost.Global",
+    "GeneralDeltaIP.AstraHost.Large",
+    "GeneralDeltaIP.AstraHost.Small"
+  ],
+  "GeneralDeltaIP.AstraHost.Retain": [
+    "GeneralDeltaIP.AstraHost.Sides"
+  ],
+  "GeneralDeltaIP.AstraHost.Round": [
+    "GeneralDeltaIP.AstraHost.Absorb"
+  ],
+  "GeneralDeltaIP.AstraHost.Search": [
+    "GeneralDeltaIP.AstraHost.Cut"
+  ],
+  "GeneralDeltaIP.AstraHost.Sides": [
+    "GeneralDeltaChallenges.AstraHostAbsorb",
+    "GeneralDeltaIP.AstraHost.Start"
+  ],
+  "GeneralDeltaIP.AstraHost.Signs": [
+    "GeneralDeltaChallenges.AstraHostCoordinate",
+    "GeneralDeltaIP.AstraHost.Board",
+    "GeneralDeltaIP.AstraHost.Directions"
+  ],
+  "GeneralDeltaIP.AstraHost.Sites": [
+    "GeneralDeltaIP.AstraHost.Markers"
+  ],
+  "GeneralDeltaIP.AstraHost.Small": [
+    "GeneralDeltaIP.AstraHost.Assign"
+  ],
+  "GeneralDeltaIP.AstraHost.Spaces": [
+    "GeneralDeltaIP.AstraHost.Axes"
+  ],
+  "GeneralDeltaIP.AstraHost.Stack": [
+    "GeneralDeltaIP.AstraHost.Code",
+    "GeneralDeltaIP.ExportRegular.Minors"
+  ],
+  "GeneralDeltaIP.AstraHost.Stacked": [
+    "GeneralDeltaIP.AstraHost.Confine"
+  ],
+  "GeneralDeltaIP.AstraHost.Standard": [
+    "GeneralDeltaChallenges.AstraHostStandard",
+    "GeneralDeltaIP.AstraHost.Cut",
+    "GeneralDeltaIP.ExportRegular.Fundamental",
+    "GeneralDeltaIP.PortExport.Atom",
+    "GeneralDeltaIP.PortFundamental.Results",
+    "GeneralDeltaIP.PortRigidity.Vary",
+    "GeneralDeltaIP.Saturation.Chart"
+  ],
+  "GeneralDeltaIP.AstraHost.Start": [
+    "GeneralDeltaIP.AstraHost.First"
+  ],
+  "GeneralDeltaIP.AstraHost.Step": [
+    "GeneralDeltaIP.AstraHost.Round"
+  ],
+  "GeneralDeltaIP.AstraHost.Storage": [
+    "GeneralDeltaIP.AstraHost.Count"
+  ],
+  "GeneralDeltaIP.AstraHost.Strong": [
+    "GeneralDeltaIP.AstraHost.Public"
+  ],
+  "GeneralDeltaIP.AstraHost.Switch": [
+    "GeneralDeltaIP.AstraHost.Signs"
+  ],
+  "GeneralDeltaIP.AstraHost.Ternary": [
+    "GeneralDeltaIP.AstraHost.Augment"
+  ],
+  "GeneralDeltaIP.AstraHost.Traces": [
+    "GeneralDeltaIP.AstraHost.Basis"
+  ],
+  "GeneralDeltaIP.AstraHost.Transfer": [
+    "GeneralDeltaIP.AstraHost.Retain"
+  ],
+  "GeneralDeltaIP.AstraHost.Valid": [
+    "GeneralDeltaIP.AstraHost.Spaces",
+    "GeneralDeltaIP.AstraHost.Ternary"
+  ],
+  "GeneralDeltaIP.AstraLevels.Copies": [
+    "GeneralDeltaChallenges.AstraLevels",
+    "GeneralDeltaIP.WingCopies.Circuit",
+    "GeneralDeltaIP.WingSigns.Circuit",
+    "GeneralDeltaIP.WingSpace.Joint"
+  ],
+  "GeneralDeltaIP.AstraLevels.Direction": [
+    "GeneralDeltaChallenges.AstraLevels",
+    "GeneralDeltaIP.CutEquivalence.Primitive"
+  ],
+  "GeneralDeltaIP.AstraLevels.Kernel": [
+    "GeneralDeltaIP.AstraLevels.Copies",
+    "GeneralDeltaIP.AstraLevels.Restrict",
+    "GeneralDeltaIP.AstraPins.Theorem",
+    "GeneralDeltaIP.NestedFits.Results",
+    "GeneralDeltaIP.Spectral.Basic",
+    "GeneralDeltaIP.WireOrientation.Sign"
+  ],
+  "GeneralDeltaIP.AstraLevels.Restrict": [
+    "GeneralDeltaChallenges.AstraLevels",
+    "GeneralDeltaIP.RaiseSheet.Padding"
+  ],
+  "GeneralDeltaIP.AstraLevels.Rows": [
+    "GeneralDeltaChallenges.AstraLevels",
+    "GeneralDeltaIP.Cap.Duality",
+    "GeneralDeltaIP.Paper7.Selection",
+    "GeneralDeltaIP.Spectral.Basic"
+  ],
+  "GeneralDeltaIP.AstraLevels.Test": [
+    "GeneralDeltaIP.AstraLevels.Kernel",
+    "GeneralDeltaIP.AstraLevels.Rows",
+    "GeneralDeltaIP.ClassReduction.Frame"
+  ],
+  "GeneralDeltaIP.AstraLevels.Theorem": [
+    "GeneralDeltaIP.AstraLevels.Direction",
+    "GeneralDeltaIP.AstraLevels.Test",
+    "GeneralDeltaIP.Paper7.Rounding"
+  ],
+  "GeneralDeltaIP.AstraMain.Code": [
+    "GeneralDeltaIP.AstraMain.Rows",
+    "GeneralDeltaIP.Encoding.Restore",
+    "GeneralDeltaIP.Paper1.Solver"
+  ],
+  "GeneralDeltaIP.AstraMain.Full": [
+    "GeneralDeltaIP.AstraMain.Code"
+  ],
+  "GeneralDeltaIP.AstraMain.Rank": [
+    "GeneralDeltaIP.AstraMain.Uniform"
+  ],
+  "GeneralDeltaIP.AstraMain.Rows": [
+    "GeneralDeltaChallenges.AstraMain",
+    "GeneralDeltaChallenges.Paper1",
+    "GeneralDeltaIP.Rational.Basic",
+    "GeneralDeltaIP.Reading.Lift",
+    "GeneralDeltaIP.Reduction.Structural"
+  ],
+  "GeneralDeltaIP.AstraMain.Theorem": [
+    "GeneralDeltaIP.AstraMain.Rank"
+  ],
+  "GeneralDeltaIP.AstraMain.Uniform": [
+    "GeneralDeltaIP.AstraMain.Full"
+  ],
+  "GeneralDeltaIP.AstraPacking.Axes": [
+    "GeneralDeltaIP.AstraPacking.ManyMoves",
+    "GeneralDeltaIP.Motions.Price"
+  ],
+  "GeneralDeltaIP.AstraPacking.AxisStack": [
+    "GeneralDeltaIP.AstraPacking.TripleLinks"
+  ],
+  "GeneralDeltaIP.AstraPacking.Band": [
+    "GeneralDeltaIP.AstraPacking.Companions"
+  ],
+  "GeneralDeltaIP.AstraPacking.Bend": [
+    "GeneralDeltaIP.AstraPacking.Reach",
+    "GeneralDeltaIP.AstraPacking.Rectangle"
+  ],
+  "GeneralDeltaIP.AstraPacking.BookCases": [
+    "GeneralDeltaIP.AstraPacking.Books",
+    "GeneralDeltaIP.AstraPacking.GraphicBooks",
+    "GeneralDeltaIP.AstraPacking.MatrixBooks"
+  ],
+  "GeneralDeltaIP.AstraPacking.Books": [
+    "GeneralDeltaChallenges.AstraPackingWords",
+    "GeneralDeltaChallenges.TransferTables"
+  ],
+  "GeneralDeltaIP.AstraPacking.Central": [
+    "GeneralDeltaIP.AstraPacking.BookCases",
+    "GeneralDeltaIP.AstraPacking.Serve"
+  ],
+  "GeneralDeltaIP.AstraPacking.Charges": [
+    "GeneralDeltaIP.AstraPacking.Cycle",
+    "GeneralDeltaIP.AstraPacking.Straight"
+  ],
+  "GeneralDeltaIP.AstraPacking.Clips": [
+    "GeneralDeltaIP.AstraPacking.Patterns",
+    "GeneralDeltaIP.AstraPacking.TripleRequests"
+  ],
+  "GeneralDeltaIP.AstraPacking.Companions": [
+    "GeneralDeltaIP.AstraPacking.Separated"
+  ],
+  "GeneralDeltaIP.AstraPacking.Compress": [
+    "GeneralDeltaChallenges.Motions",
+    "GeneralDeltaIP.AstraPacking.SideProjection",
+    "GeneralDeltaIP.HighLabels.Pools"
+  ],
+  "GeneralDeltaIP.AstraPacking.Copies": [
+    "GeneralDeltaIP.AstraPacking.Maximum",
+    "GeneralDeltaIP.AstraPacking.Projection",
+    "GeneralDeltaIP.Paper7.CopyLocal",
+    "GeneralDeltaIP.Paper7.Longest"
+  ],
+  "GeneralDeltaIP.AstraPacking.Corner": [
+    "GeneralDeltaChallenges.CornerPacking",
+    "GeneralDeltaIP.AstraPacking.Books"
+  ],
+  "GeneralDeltaIP.AstraPacking.CornerBooks": [
+    "GeneralDeltaIP.AstraPacking.CornerLevel"
+  ],
+  "GeneralDeltaIP.AstraPacking.CornerEstimate": [
+    "GeneralDeltaIP.AstraPacking.Clips",
+    "GeneralDeltaIP.AstraPacking.CornerBooks",
+    "GeneralDeltaIP.AstraPacking.Sweep"
+  ],
+  "GeneralDeltaIP.AstraPacking.CornerLevel": [
+    "GeneralDeltaIP.AstraPacking.Corner",
+    "GeneralDeltaIP.CornerReduction.Threshold",
+    "GeneralDeltaIP.OrderPorts.Corners"
+  ],
+  "GeneralDeltaIP.AstraPacking.Cost": [
+    "GeneralDeltaIP.AstraPacking.Tests"
+  ],
+  "GeneralDeltaIP.AstraPacking.CoverSpace": [
+    "GeneralDeltaChallenges.AstraPackingMarked",
+    "GeneralDeltaIP.FlatHits.Results",
+    "GeneralDeltaIP.Paper7.Flatness"
+  ],
+  "GeneralDeltaIP.AstraPacking.Cycle": [
+    "GeneralDeltaIP.AstraPacking.Compress"
+  ],
+  "GeneralDeltaIP.AstraPacking.Edge": [
+    "GeneralDeltaIP.AstraPacking.Charges",
+    "GeneralDeltaIP.AstraPacking.Spending"
+  ],
+  "GeneralDeltaIP.AstraPacking.Eliminate": [
+    "GeneralDeltaChallenges.AstraPackingWords"
+  ],
+  "GeneralDeltaIP.AstraPacking.Equivalence": [
+    "GeneralDeltaChallenges.AstraPackingEquivalence",
+    "GeneralDeltaIP.AstraPacking.GridPolynomial"
+  ],
+  "GeneralDeltaIP.AstraPacking.ExactMinor": [
+    "GeneralDeltaChallenges.AstraPackingMarked",
+    "GeneralDeltaIP.AbsoluteBasic.Results",
+    "GeneralDeltaIP.BasicLift.Results"
+  ],
+  "GeneralDeltaIP.AstraPacking.Expansion": [
+    "GeneralDeltaChallenges.AstraPackingCopies",
+    "GeneralDeltaIP.SignedCopies.Results"
+  ],
+  "GeneralDeltaIP.AstraPacking.Family": [
+    "GeneralDeltaIP.AstraPacking.Edge",
+    "GeneralDeltaIP.LayoutReduction.Results"
+  ],
+  "GeneralDeltaIP.AstraPacking.FiniteBox": [
+    "GeneralDeltaChallenges.Paper7Flatness",
+    "GeneralDeltaIP.AstraPacking.VertexPrice"
+  ],
+  "GeneralDeltaIP.AstraPacking.Frame": [
+    "GeneralDeltaIP.AstraPacking.Axes"
+  ],
+  "GeneralDeltaIP.AstraPacking.GraphicBooks": [
+    "GeneralDeltaIP.AstraPacking.GraphicLanes",
+    "GeneralDeltaIP.BalancedMatchings.Decode",
+    "GeneralDeltaIP.BalancedMatchings.Encode",
+    "GeneralDeltaIP.Paper5.Gains"
+  ],
+  "GeneralDeltaIP.AstraPacking.GraphicLanes": [
+    "GeneralDeltaChallenges.BalancedMatchings",
+    "GeneralDeltaIP.AstraPacking.Books",
+    "GeneralDeltaIP.GraphPorts.Network",
+    "GeneralDeltaIP.LaneRealization.Low",
+    "GeneralDeltaIP.PortTree.Slots"
+  ],
+  "GeneralDeltaIP.AstraPacking.Graver": [
+    "GeneralDeltaChallenges.AstraPackingGraver",
+    "GeneralDeltaIP.AstraPacking.Copies",
+    "GeneralDeltaIP.PartPinning.TU",
+    "GeneralDeltaIP.ThinLift.Results"
+  ],
+  "GeneralDeltaIP.AstraPacking.GridPolynomial": [
+    "GeneralDeltaIP.AstraPacking.WholeGrid"
+  ],
+  "GeneralDeltaIP.AstraPacking.Induction": [
+    "GeneralDeltaIP.AstraPacking.Quotient"
+  ],
+  "GeneralDeltaIP.AstraPacking.IntegralColumns": [
+    "GeneralDeltaChallenges.AstraPackingUniform",
+    "GeneralDeltaIP.Paper7.ResidueWidth",
+    "GeneralDeltaIP.ThinPacking.Lattice"
+  ],
+  "GeneralDeltaIP.AstraPacking.Interpolation": [
+    "GeneralDeltaChallenges.AstraPackingInterpolation",
+    "GeneralDeltaIP.Interpolation.Means",
+    "GeneralDeltaIP.Paper7.Price"
+  ],
+  "GeneralDeltaIP.AstraPacking.Majority": [
+    "GeneralDeltaIP.AstraPacking.Corner"
+  ],
+  "GeneralDeltaIP.AstraPacking.ManyMoves": [
+    "GeneralDeltaIP.AstraPacking.Compress",
+    "GeneralDeltaIP.MixedLabels.Selection"
+  ],
+  "GeneralDeltaIP.AstraPacking.MarkedPacking": [
+    "GeneralDeltaIP.AstraPacking.ExactMinor",
+    "GeneralDeltaIP.AstraPacking.Peel",
+    "GeneralDeltaIP.AstraPacking.Pricing",
+    "GeneralDeltaIP.ThinLift.Divide"
+  ],
+  "GeneralDeltaIP.AstraPacking.MarkedWidth": [
+    "GeneralDeltaIP.AstraPacking.FiniteBox",
+    "GeneralDeltaIP.AstraPacking.Overlap"
+  ],
+  "GeneralDeltaIP.AstraPacking.MatrixAtoms": [
+    "GeneralDeltaIP.AstraPacking.MatrixSlots",
+    "GeneralDeltaIP.MatrixTables.Size"
+  ],
+  "GeneralDeltaIP.AstraPacking.MatrixBooks": [
+    "GeneralDeltaIP.AstraPacking.MatrixAtoms",
+    "GeneralDeltaIP.AstraPacking.MatrixMass",
+    "GeneralDeltaIP.AstraPacking.MatrixTest"
+  ],
+  "GeneralDeltaIP.AstraPacking.MatrixMass": [
+    "GeneralDeltaIP.AstraPacking.Books",
+    "GeneralDeltaIP.MarkedTypes.Results"
+  ],
+  "GeneralDeltaIP.AstraPacking.MatrixSlots": [
+    "GeneralDeltaIP.AstraPacking.Books",
+    "GeneralDeltaIP.MatrixTables.Slots"
+  ],
+  "GeneralDeltaIP.AstraPacking.MatrixTest": [
+    "GeneralDeltaIP.AstraPacking.MatrixSlots",
+    "GeneralDeltaIP.MatrixTables.Size"
+  ],
+  "GeneralDeltaIP.AstraPacking.Maximum": [
+    "GeneralDeltaIP.AstraPacking.Expansion"
+  ],
+  "GeneralDeltaIP.AstraPacking.Net": [
+    "GeneralDeltaIP.AstraPacking.Separated"
+  ],
+  "GeneralDeltaIP.AstraPacking.Orientation": [
+    "GeneralDeltaIP.AstraPacking.TripleLinks"
+  ],
+  "GeneralDeltaIP.AstraPacking.Overlap": [
+    "GeneralDeltaIP.AstraPacking.CoverSpace"
+  ],
+  "GeneralDeltaIP.AstraPacking.PairPaths": [
+    "GeneralDeltaIP.AstraPacking.Path"
+  ],
+  "GeneralDeltaIP.AstraPacking.Path": [
+    "GeneralDeltaIP.AstraPacking.Corner",
+    "GeneralDeltaIP.AstraPacking.Strips"
+  ],
+  "GeneralDeltaIP.AstraPacking.Patterns": [
+    "GeneralDeltaIP.AstraPacking.Majority",
+    "GeneralDeltaIP.AstraPacking.PairPaths",
+    "GeneralDeltaIP.AstraPacking.Radius"
+  ],
+  "GeneralDeltaIP.AstraPacking.Peel": [
+    "GeneralDeltaChallenges.AstraPackingMarked"
+  ],
+  "GeneralDeltaIP.AstraPacking.PeelBands": [
+    "GeneralDeltaIP.AstraPacking.Cost",
+    "GeneralDeltaIP.AstraPacking.Safe"
+  ],
+  "GeneralDeltaIP.AstraPacking.PosetMax": [
+    "GeneralDeltaIP.AstraPacking.PosetSums"
+  ],
+  "GeneralDeltaIP.AstraPacking.PosetPins": [
+    "GeneralDeltaIP.AstraPacking.PosetMax"
+  ],
+  "GeneralDeltaIP.AstraPacking.PosetSums": [
+    "GeneralDeltaChallenges.AstraPackingWords"
+  ],
+  "GeneralDeltaIP.AstraPacking.Pricing": [
+    "GeneralDeltaChallenges.AstraPackingMarked"
+  ],
+  "GeneralDeltaIP.AstraPacking.Prime": [
+    "GeneralDeltaIP.AstraPacking.Induction",
+    "GeneralDeltaIP.Paper7.Packing"
+  ],
+  "GeneralDeltaIP.AstraPacking.Projection": [
+    "GeneralDeltaIP.AstraPacking.Expansion"
+  ],
+  "GeneralDeltaIP.AstraPacking.Quotient": [
+    "GeneralDeltaIP.AstraPacking.Central"
+  ],
+  "GeneralDeltaIP.AstraPacking.Radius": [
+    "GeneralDeltaIP.AstraPacking.Path"
+  ],
+  "GeneralDeltaIP.AstraPacking.Reach": [
+    "GeneralDeltaIP.AstraPacking.Frame"
+  ],
+  "GeneralDeltaIP.AstraPacking.Rectangle": [
+    "GeneralDeltaIP.AstraPacking.Axes"
+  ],
+  "GeneralDeltaIP.AstraPacking.Requests": [
+    "GeneralDeltaIP.ArmComposition.Results",
+    "GeneralDeltaIP.AstraPacking.Books",
+    "GeneralDeltaIP.AstraPacking.Edge"
+  ],
+  "GeneralDeltaIP.AstraPacking.Safe": [
+    "GeneralDeltaIP.AstraPacking.Companions"
+  ],
+  "GeneralDeltaIP.AstraPacking.Separated": [
+    "GeneralDeltaIP.AstraPacking.Strips"
+  ],
+  "GeneralDeltaIP.AstraPacking.Serve": [
+    "GeneralDeltaIP.AstraPacking.Signal"
+  ],
+  "GeneralDeltaIP.AstraPacking.SideProjection": [
+    "GeneralDeltaChallenges.Arms",
+    "GeneralDeltaIP.AstraPacking.Eliminate",
+    "GeneralDeltaIP.PinSystem.Results"
+  ],
+  "GeneralDeltaIP.AstraPacking.Signal": [
+    "GeneralDeltaIP.AstraPacking.Requests",
+    "GeneralDeltaIP.AstraPacking.Sink",
+    "GeneralDeltaIP.DeviceLoads.Results"
+  ],
+  "GeneralDeltaIP.AstraPacking.Sink": [
+    "GeneralDeltaIP.AstraPacking.Wing"
+  ],
+  "GeneralDeltaIP.AstraPacking.Slots": [
+    "GeneralDeltaChallenges.AstraPackingSubtrees"
+  ],
+  "GeneralDeltaIP.AstraPacking.Spending": [
+    "GeneralDeltaIP.AstraPacking.Frame",
+    "GeneralDeltaIP.BoxRound.Results",
+    "GeneralDeltaIP.Localization.Classes"
+  ],
+  "GeneralDeltaIP.AstraPacking.Straight": [
+    "GeneralDeltaIP.AstraPacking.Bend"
+  ],
+  "GeneralDeltaIP.AstraPacking.Strips": [
+    "GeneralDeltaIP.AstraPacking.Cycle",
+    "GeneralDeltaIP.AstraPacking.PosetPins",
+    "GeneralDeltaIP.CutHeight.Metric",
+    "GeneralDeltaIP.HeightSeparation.Results"
+  ],
+  "GeneralDeltaIP.AstraPacking.Subtrees": [
+    "GeneralDeltaIP.AstraPacking.AxisStack",
+    "GeneralDeltaIP.AstraPacking.Orientation",
+    "GeneralDeltaIP.AstraPacking.TraceKernel"
+  ],
+  "GeneralDeltaIP.AstraPacking.Sweep": [
+    "GeneralDeltaIP.AstraPacking.PeelBands"
+  ],
+  "GeneralDeltaIP.AstraPacking.Tests": [
+    "GeneralDeltaIP.AstraPacking.Band",
+    "GeneralDeltaIP.AstraPacking.Net",
+    "GeneralDeltaIP.AstraPacking.Useful"
+  ],
+  "GeneralDeltaIP.AstraPacking.TraceKernel": [
+    "GeneralDeltaIP.AstraPacking.TraceTU"
+  ],
+  "GeneralDeltaIP.AstraPacking.TraceTU": [
+    "GeneralDeltaIP.AstraPacking.Slots",
+    "GeneralDeltaIP.Glue.Signing"
+  ],
+  "GeneralDeltaIP.AstraPacking.TripleLinks": [
+    "GeneralDeltaIP.AstraPacking.Slots",
+    "GeneralDeltaIP.Paper2.TUTrees"
+  ],
+  "GeneralDeltaIP.AstraPacking.TripleRequests": [
+    "GeneralDeltaIP.AstraPacking.Corner"
+  ],
+  "GeneralDeltaIP.AstraPacking.Uniform": [
+    "GeneralDeltaIP.AstraPacking.WholeGrid"
+  ],
+  "GeneralDeltaIP.AstraPacking.Useful": [
+    "GeneralDeltaIP.AstraPacking.Companions"
+  ],
+  "GeneralDeltaIP.AstraPacking.VertexPrice": [
+    "GeneralDeltaIP.AstraPacking.MarkedPacking",
+    "GeneralDeltaIP.BasicBox.Results"
+  ],
+  "GeneralDeltaIP.AstraPacking.WholeGrid": [
+    "GeneralDeltaIP.AstraPacking.IntegralColumns"
+  ],
+  "GeneralDeltaIP.AstraPacking.Wing": [
+    "GeneralDeltaIP.AstraPacking.Family",
+    "GeneralDeltaIP.DeviceReduction.System"
+  ],
+  "GeneralDeltaIP.AstraPacking.Words": [
+    "GeneralDeltaIP.AstraPacking.CornerEstimate",
+    "GeneralDeltaIP.AstraPacking.Prime"
+  ],
+  "GeneralDeltaIP.AstraPins.Components": [
+    "GeneralDeltaChallenges.AstraPins",
+    "GeneralDeltaIP.Paper6.SignedComponent"
+  ],
+  "GeneralDeltaIP.AstraPins.Locality": [
+    "GeneralDeltaIP.AstraPins.Components",
+    "GeneralDeltaIP.AstraThree.Components"
+  ],
+  "GeneralDeltaIP.AstraPins.Packing": [
+    "GeneralDeltaIP.AstraPins.Word",
+    "GeneralDeltaIP.PortLinks.Results"
+  ],
+  "GeneralDeltaIP.AstraPins.Persistent": [
+    "GeneralDeltaChallenges.AstraPins",
+    "GeneralDeltaIP.Spectral.Basic",
+    "GeneralDeltaIP.WireOrientation.Sign",
+    "GeneralDeltaIP.WireRestriction.Core"
+  ],
+  "GeneralDeltaIP.AstraPins.Theorem": [
+    "GeneralDeltaIP.AstraPins.Packing",
+    "GeneralDeltaIP.AstraPins.Persistent",
+    "GeneralDeltaIP.AstraSystems.Limit",
+    "GeneralDeltaIP.AstraThree.Complete",
+    "GeneralDeltaIP.MixedSplitting.Results"
+  ],
+  "GeneralDeltaIP.AstraPins.Word": [
+    "GeneralDeltaIP.AstraPins.Zone",
+    "GeneralDeltaIP.AstraSystems.Atoms"
+  ],
+  "GeneralDeltaIP.AstraPins.Zone": [
+    "GeneralDeltaIP.AstraPins.Locality",
+    "GeneralDeltaIP.Paper6.ArityReorder"
+  ],
+  "GeneralDeltaIP.AstraPlanar.Changes": [
+    "GeneralDeltaIP.AstraPlanar.Splitting",
+    "GeneralDeltaIP.Paper6.TableTruncation"
+  ],
+  "GeneralDeltaIP.AstraPlanar.Construct": [
+    "GeneralDeltaIP.AstraPlanar.CornerDrawing",
+    "GeneralDeltaIP.AstraPlanar.Minimum",
+    "GeneralDeltaIP.AstraPlanar.Runs"
+  ],
+  "GeneralDeltaIP.AstraPlanar.Coordinates": [
+    "GeneralDeltaIP.AstraPlanar.Lattice",
+    "GeneralDeltaIP.FlowScalar.Numbering"
+  ],
+  "GeneralDeltaIP.AstraPlanar.CornerDrawing": [
+    "GeneralDeltaIP.AstraPlanar.Rails"
+  ],
+  "GeneralDeltaIP.AstraPlanar.Corners": [
+    "GeneralDeltaChallenges.AstraPlanarCorners"
+  ],
+  "GeneralDeltaIP.AstraPlanar.Cutoff": [
+    "GeneralDeltaIP.AstraPlanar.Changes"
+  ],
+  "GeneralDeltaIP.AstraPlanar.Degrees": [
+    "GeneralDeltaChallenges.AstraPlanarGrid",
+    "GeneralDeltaIP.FlowScalar.Boundary"
+  ],
+  "GeneralDeltaIP.AstraPlanar.Determine": [
+    "GeneralDeltaChallenges.AstraPlanarSlots",
+    "GeneralDeltaIP.FlowScalar.Array"
+  ],
+  "GeneralDeltaIP.AstraPlanar.Dimensions": [
+    "GeneralDeltaChallenges.AstraPlanarNetworks",
+    "GeneralDeltaIP.Paper6.PlanarSolve"
+  ],
+  "GeneralDeltaIP.AstraPlanar.Exchange": [
+    "GeneralDeltaIP.AstraPlanar.Cutoff",
+    "GeneralDeltaIP.AstraPlanar.Labels",
+    "GeneralDeltaIP.AstraPlanar.Realized"
+  ],
+  "GeneralDeltaIP.AstraPlanar.Fans": [
+    "GeneralDeltaIP.AstraPlanar.Lattice"
+  ],
+  "GeneralDeltaIP.AstraPlanar.Flatten": [
+    "GeneralDeltaChallenges.AstraPlanarNetworks",
+    "GeneralDeltaIP.Paper6.PlanarSolve"
+  ],
+  "GeneralDeltaIP.AstraPlanar.FlowDrawing": [
+    "GeneralDeltaIP.AstraPlanar.Frame",
+    "GeneralDeltaIP.AstraPlanar.OpenGrid",
+    "GeneralDeltaIP.AstraPlanar.Triangle"
+  ],
+  "GeneralDeltaIP.AstraPlanar.Forced": [
+    "GeneralDeltaIP.AstraPlanar.Partition",
+    "GeneralDeltaIP.FlowScalar.Rectangle"
+  ],
+  "GeneralDeltaIP.AstraPlanar.Frame": [
+    "GeneralDeltaIP.AstraPlanar.Fans"
+  ],
+  "GeneralDeltaIP.AstraPlanar.Gauge": [
+    "GeneralDeltaChallenges.AstraPlanarPricing",
+    "GeneralDeltaIP.FlowScalar.Minimum"
+  ],
+  "GeneralDeltaIP.AstraPlanar.Labels": [
+    "GeneralDeltaIP.AstraPlanar.Changes"
+  ],
+  "GeneralDeltaIP.AstraPlanar.Lattice": [
+    "GeneralDeltaIP.AstraPlanar.Track"
+  ],
+  "GeneralDeltaIP.AstraPlanar.Least": [
+    "GeneralDeltaChallenges.AstraPlanarPricing",
+    "GeneralDeltaIP.AstraPlanar.Partition",
+    "GeneralDeltaIP.FlowScalar.Mesh"
+  ],
+  "GeneralDeltaIP.AstraPlanar.Menu": [
+    "GeneralDeltaChallenges.AstraPlanarMoves",
+    "GeneralDeltaChallenges.AstraPlanarTables"
+  ],
+  "GeneralDeltaIP.AstraPlanar.Minimum": [
+    "GeneralDeltaIP.AstraPlanar.Dimensions",
+    "GeneralDeltaIP.AstraPlanar.FlowDrawing",
+    "GeneralDeltaIP.AstraPlanar.Restore"
+  ],
+  "GeneralDeltaIP.AstraPlanar.Nonalternation": [
+    "GeneralDeltaIP.AstraPlanar.SignedPath"
+  ],
+  "GeneralDeltaIP.AstraPlanar.OpenGrid": [
+    "GeneralDeltaIP.AstraPlanar.Pegs"
+  ],
+  "GeneralDeltaIP.AstraPlanar.Partition": [
+    "GeneralDeltaIP.AstraPlanar.Routes"
+  ],
+  "GeneralDeltaIP.AstraPlanar.Pegs": [
+    "GeneralDeltaIP.AstraPlanar.Fans",
+    "GeneralDeltaIP.AstraPlanar.Window"
+  ],
+  "GeneralDeltaIP.AstraPlanar.Pricing": [
+    "GeneralDeltaIP.AstraPlanar.Gauge",
+    "GeneralDeltaIP.AstraPlanar.Least"
+  ],
+  "GeneralDeltaIP.AstraPlanar.Proximity": [
+    "GeneralDeltaIP.AstraBalance.Charges",
+    "GeneralDeltaIP.AstraPlanar.Thin",
+    "GeneralDeltaIP.AstraPlanar.Visits"
+  ],
+  "GeneralDeltaIP.AstraPlanar.Rails": [
+    "GeneralDeltaIP.AstraPlanar.Fans"
+  ],
+  "GeneralDeltaIP.AstraPlanar.Realized": [
+    "GeneralDeltaChallenges.AstraPlanarTables"
+  ],
+  "GeneralDeltaIP.AstraPlanar.Restore": [
+    "GeneralDeltaIP.AstraPlanar.Flatten"
+  ],
+  "GeneralDeltaIP.AstraPlanar.Ride": [
+    "GeneralDeltaChallenges.AstraPlanarMoves",
+    "GeneralDeltaIP.FlowCone.Linear",
+    "GeneralDeltaIP.FlowTrail.Results"
+  ],
+  "GeneralDeltaIP.AstraPlanar.RideCycles": [
+    "GeneralDeltaIP.AstraPlanar.Ride"
+  ],
+  "GeneralDeltaIP.AstraPlanar.Routes": [
+    "GeneralDeltaIP.AstraPlanar.Degrees"
+  ],
+  "GeneralDeltaIP.AstraPlanar.Runs": [
+    "GeneralDeltaChallenges.AstraPlanarSlots",
+    "GeneralDeltaIP.Paper6.PlanarRoots"
+  ],
+  "GeneralDeltaIP.AstraPlanar.SignedPath": [
+    "GeneralDeltaChallenges.AstraPlanarGrid",
+    "GeneralDeltaIP.FlowScalar.Integrate"
+  ],
+  "GeneralDeltaIP.AstraPlanar.Spare": [
+    "GeneralDeltaIP.AstraPlanar.RideCycles",
+    "GeneralDeltaIP.Paper6.TableFlow"
+  ],
+  "GeneralDeltaIP.AstraPlanar.Splitting": [
+    "GeneralDeltaChallenges.AstraPlanarTables",
+    "GeneralDeltaIP.Paper6.TableScalar"
+  ],
+  "GeneralDeltaIP.AstraPlanar.Thin": [
+    "GeneralDeltaChallenges.AstraPlanarMoves",
+    "GeneralDeltaIP.Paper6.TableMoves"
+  ],
+  "GeneralDeltaIP.AstraPlanar.Track": [
+    "GeneralDeltaChallenges.AstraPlanarNetworks"
+  ],
+  "GeneralDeltaIP.AstraPlanar.Transfers": [
+    "GeneralDeltaIP.AstraPlanar.Changes",
+    "GeneralDeltaIP.Paper6.TablePenalty"
+  ],
+  "GeneralDeltaIP.AstraPlanar.Triangle": [
+    "GeneralDeltaChallenges.AstraPlanarNetworks",
+    "GeneralDeltaIP.Paper6.PlanarSolve"
+  ],
+  "GeneralDeltaIP.AstraPlanar.Visits": [
+    "GeneralDeltaIP.AstraPlanar.Spare"
+  ],
+  "GeneralDeltaIP.AstraPlanar.Window": [
+    "GeneralDeltaIP.AstraPlanar.Coordinates"
+  ],
+  "GeneralDeltaIP.AstraPotentials.Bounded": [
+    "GeneralDeltaIP.AstraPotentials.LimitWords",
+    "GeneralDeltaIP.AstraPotentials.Theorem",
+    "GeneralDeltaIP.AstraPotentials.Valid"
+  ],
+  "GeneralDeltaIP.AstraPotentials.Convention": [
+    "GeneralDeltaChallenges.AstraPotentials",
+    "GeneralDeltaIP.Paper6.PotentialSolve",
+    "GeneralDeltaIP.Paper6.TableScalar"
+  ],
+  "GeneralDeltaIP.AstraPotentials.Expand": [
+    "GeneralDeltaIP.AstraPotentials.Lift"
+  ],
+  "GeneralDeltaIP.AstraPotentials.Gap": [
+    "GeneralDeltaChallenges.AstraLimits"
+  ],
+  "GeneralDeltaIP.AstraPotentials.Height": [
+    "GeneralDeltaChallenges.AstraLimits"
+  ],
+  "GeneralDeltaIP.AstraPotentials.Interval": [
+    "GeneralDeltaChallenges.AstraReadings",
+    "GeneralDeltaIP.AstraPotentials.Convention"
+  ],
+  "GeneralDeltaIP.AstraPotentials.Lift": [
+    "GeneralDeltaIP.AstraPotentials.Interval"
+  ],
+  "GeneralDeltaIP.AstraPotentials.LimitCode": [
+    "GeneralDeltaChallenges.AstraLimits",
+    "GeneralDeltaIP.AstraPotentials.Expand"
+  ],
+  "GeneralDeltaIP.AstraPotentials.LimitWords": [
+    "GeneralDeltaIP.AstraPotentials.LimitCode",
+    "GeneralDeltaIP.AstraPotentials.Program"
+  ],
+  "GeneralDeltaIP.AstraPotentials.Program": [
+    "GeneralDeltaIP.AstraPotentials.Lift"
+  ],
+  "GeneralDeltaIP.AstraPotentials.Stretch": [
+    "GeneralDeltaIP.AstraPotentials.Gap",
+    "GeneralDeltaIP.AstraPotentials.Height"
+  ],
+  "GeneralDeltaIP.AstraPotentials.Theorem": [
+    "GeneralDeltaIP.AstraPotentials.Expand",
+    "GeneralDeltaIP.AstraPotentials.Program"
+  ],
+  "GeneralDeltaIP.AstraPotentials.Valid": [
+    "GeneralDeltaIP.AstraPotentials.Convention",
+    "GeneralDeltaIP.AstraPotentials.Stretch"
+  ],
+  "GeneralDeltaIP.AstraPricing.Bound": [
+    "GeneralDeltaIP.AstraPricing.Radix",
+    "GeneralDeltaIP.DualPrice.Basic"
+  ],
+  "GeneralDeltaIP.AstraPricing.Compiled": [
+    "GeneralDeltaIP.AstraPricing.Packet",
+    "GeneralDeltaIP.AstraPricing.Size"
+  ],
+  "GeneralDeltaIP.AstraPricing.DataCode": [
+    "GeneralDeltaIP.AstraPricing.Policy",
+    "GeneralDeltaIP.Paper1.ReadPoint"
+  ],
+  "GeneralDeltaIP.AstraPricing.Decode": [
+    "GeneralDeltaIP.AstraPricing.Bound"
+  ],
+  "GeneralDeltaIP.AstraPricing.Eliminate": [
+    "GeneralDeltaIP.AstraPricing.Peak"
+  ],
+  "GeneralDeltaIP.AstraPricing.Minimum": [
+    "GeneralDeltaIP.AstraPricing.Eliminate"
+  ],
+  "GeneralDeltaIP.AstraPricing.MinimumCode": [
+    "GeneralDeltaIP.AstraPricing.PeakCode",
+    "GeneralDeltaIP.AstraPricing.PlaneCode"
+  ],
+  "GeneralDeltaIP.AstraPricing.Packet": [
+    "GeneralDeltaIP.AstraPricing.PolicyCode"
+  ],
+  "GeneralDeltaIP.AstraPricing.Peak": [
+    "GeneralDeltaIP.Paper1.PriceCode"
+  ],
+  "GeneralDeltaIP.AstraPricing.PeakCode": [
+    "GeneralDeltaIP.AstraPricing.Peak"
+  ],
+  "GeneralDeltaIP.AstraPricing.PlaneCode": [
+    "GeneralDeltaIP.AstraPricing.Minimum"
+  ],
+  "GeneralDeltaIP.AstraPricing.Policy": [
+    "GeneralDeltaIP.AstraPricing.Minimum",
+    "GeneralDeltaIP.AstraPricing.Radix"
+  ],
+  "GeneralDeltaIP.AstraPricing.PolicyCode": [
+    "GeneralDeltaIP.AstraPricing.DataCode",
+    "GeneralDeltaIP.AstraPricing.MinimumCode"
+  ],
+  "GeneralDeltaIP.AstraPricing.Radix": [
+    "GeneralDeltaChallenges.AstraPricing",
+    "GeneralDeltaIP.Paper1.Radix"
+  ],
+  "GeneralDeltaIP.AstraPricing.Record": [
+    "GeneralDeltaIP.AstraPricing.Bound",
+    "GeneralDeltaIP.AstraPricing.Policy"
+  ],
+  "GeneralDeltaIP.AstraPricing.Search": [
+    "GeneralDeltaIP.AstraPricing.Decode",
+    "GeneralDeltaIP.AstraPricing.Record"
+  ],
+  "GeneralDeltaIP.AstraPricing.Size": [
+    "GeneralDeltaIP.AstraPricing.PolicyCode"
+  ],
+  "GeneralDeltaIP.AstraPricing.Theorems": [
+    "GeneralDeltaIP.AstraPricing.Compiled",
+    "GeneralDeltaIP.AstraPricing.Search"
+  ],
+  "GeneralDeltaIP.AstraRegular.Active": [
+    "GeneralDeltaIP.AstraRegular.Quadratic",
+    "GeneralDeltaIP.RepairActive.Results",
+    "GeneralDeltaIP.RepairCount.Results",
+    "GeneralDeltaIP.RepairMarks.Results",
+    "GeneralDeltaIP.RepairThree.Results"
+  ],
+  "GeneralDeltaIP.AstraRegular.Adapt": [
+    "GeneralDeltaIP.AstraRegular.Components",
+    "GeneralDeltaIP.AstraRegular.Lower",
+    "GeneralDeltaIP.RepairRows.Results"
+  ],
+  "GeneralDeltaIP.AstraRegular.Array": [
+    "GeneralDeltaIP.AstraRegular.Ramsey"
+  ],
+  "GeneralDeltaIP.AstraRegular.Assembly": [
+    "GeneralDeltaChallenges.AstraRegularAssembly",
+    "GeneralDeltaIP.BinaryAdvance.Basic",
+    "GeneralDeltaIP.PathAttach.Results",
+    "GeneralDeltaIP.PathClassChild.Results",
+    "GeneralDeltaIP.PathCubeReal.Results",
+    "GeneralDeltaIP.PathSize.Results"
+  ],
+  "GeneralDeltaIP.AstraRegular.Balance": [
+    "GeneralDeltaChallenges.AstraRegularBalance",
+    "GeneralDeltaIP.Paper3.KpBalance"
+  ],
+  "GeneralDeltaIP.AstraRegular.Basic": [
+    "GeneralDeltaChallenges.AstraRegularBasic",
+    "GeneralDeltaIP.FlagConcat.Results",
+    "GeneralDeltaIP.FlagLaws.Results",
+    "GeneralDeltaIP.FlagTangle.Results",
+    "GeneralDeltaIP.Glue.Results",
+    "GeneralDeltaIP.LinearWidth.Restrict",
+    "GeneralDeltaIP.Paper2.Metric",
+    "GeneralDeltaIP.Paper3.FlagWidth",
+    "GeneralDeltaIP.TangleClosure.Results"
+  ],
+  "GeneralDeltaIP.AstraRegular.Blocks": [
+    "GeneralDeltaChallenges.AstraRegularBlocks",
+    "GeneralDeltaIP.BlockDetach.Results",
+    "GeneralDeltaIP.BlockOne.Results",
+    "GeneralDeltaIP.CellOrder.Results",
+    "GeneralDeltaIP.MarkGraphStep.Results",
+    "GeneralDeltaIP.MarkNetwork.Results",
+    "GeneralDeltaIP.PairRefine.Results",
+    "GeneralDeltaIP.WingBoundary.Results",
+    "GeneralDeltaIP.WingTwo.Results"
+  ],
+  "GeneralDeltaIP.AstraRegular.Branch": [
+    "GeneralDeltaIP.AstraRegular.Tree"
+  ],
+  "GeneralDeltaIP.AstraRegular.Clear": [
+    "GeneralDeltaIP.AstraRegular.Array"
+  ],
+  "GeneralDeltaIP.AstraRegular.Cofactor": [
+    "GeneralDeltaIP.AstraRegular.Lower"
+  ],
+  "GeneralDeltaIP.AstraRegular.Components": [
+    "GeneralDeltaChallenges.AstraRegularComponents",
+    "GeneralDeltaIP.CliqueComponents.Split",
+    "GeneralDeltaIP.CliqueSection.Results",
+    "GeneralDeltaIP.CliqueTogether.Results",
+    "GeneralDeltaIP.RepairChart.Results",
+    "GeneralDeltaIP.RepairUnits.Results"
+  ],
+  "GeneralDeltaIP.AstraRegular.Corrections": [
+    "GeneralDeltaIP.AstraRegular.Residue",
+    "GeneralDeltaIP.Binary.Projection"
+  ],
+  "GeneralDeltaIP.AstraRegular.Count": [
+    "GeneralDeltaChallenges.AstraRegularCount",
+    "GeneralDeltaIP.Paper2.TUTrees"
+  ],
+  "GeneralDeltaIP.AstraRegular.Cut": [
+    "GeneralDeltaChallenges.AstraRegularCut",
+    "GeneralDeltaIP.AstraRegular.Adapt",
+    "GeneralDeltaIP.GroupExposure.Extend"
+  ],
+  "GeneralDeltaIP.AstraRegular.Directions": [
+    "GeneralDeltaChallenges.AstraRegularSelected",
+    "GeneralDeltaIP.MarkBound.Results"
+  ],
+  "GeneralDeltaIP.AstraRegular.Distance": [
+    "GeneralDeltaChallenges.AstraRegularDistance",
+    "GeneralDeltaIP.Pair.Cells",
+    "GeneralDeltaIP.Paper3.Cells",
+    "GeneralDeltaIP.TerminalResult.Core"
+  ],
+  "GeneralDeltaIP.AstraRegular.Expose": [
+    "GeneralDeltaIP.AstraRegular.Pivot"
+  ],
+  "GeneralDeltaIP.AstraRegular.Extension": [
+    "GeneralDeltaChallenges.AstraRegularLink",
+    "GeneralDeltaIP.Packing.Results"
+  ],
+  "GeneralDeltaIP.AstraRegular.Extraction": [
+    "GeneralDeltaIP.AstraRegular.Star"
+  ],
+  "GeneralDeltaIP.AstraRegular.Fano": [
+    "GeneralDeltaChallenges.AstraRegularFano",
+    "GeneralDeltaIP.AstraRegular.Basic",
+    "GeneralDeltaIP.CliqueFano.Results",
+    "GeneralDeltaIP.Cost.Cut",
+    "GeneralDeltaIP.GridOpp.Dual",
+    "GeneralDeltaIP.GridRead.Results",
+    "GeneralDeltaIP.Paper3.CliqueDistance",
+    "GeneralDeltaIP.Paper3.TutteTiny"
+  ],
+  "GeneralDeltaIP.AstraRegular.GArm": [
+    "GeneralDeltaIP.AstraRegular.GCost"
+  ],
+  "GeneralDeltaIP.AstraRegular.GBalanced": [
+    "GeneralDeltaIP.AstraRegular.GEars"
+  ],
+  "GeneralDeltaIP.AstraRegular.GClear": [
+    "GeneralDeltaIP.AstraRegular.GBalanced"
+  ],
+  "GeneralDeltaIP.AstraRegular.GCost": [
+    "GeneralDeltaIP.AstraRegular.GTrack"
+  ],
+  "GeneralDeltaIP.AstraRegular.GDemo": [
+    "GeneralDeltaIP.AstraRegular.GArm"
+  ],
+  "GeneralDeltaIP.AstraRegular.GEars": [
+    "GeneralDeltaIP.AstraRegular.GPaths"
+  ],
+  "GeneralDeltaIP.AstraRegular.GExchange": [
+    "GeneralDeltaIP.AstraRegular.GFirst"
+  ],
+  "GeneralDeltaIP.AstraRegular.GFirst": [
+    "GeneralDeltaIP.AstraRegular.GDemo"
+  ],
+  "GeneralDeltaIP.AstraRegular.GFree": [
+    "GeneralDeltaIP.AstraRegular.GExchange"
+  ],
+  "GeneralDeltaIP.AstraRegular.GLift": [
+    "GeneralDeltaIP.AstraRegular.GSmall"
+  ],
+  "GeneralDeltaIP.AstraRegular.GLinks": [
+    "GeneralDeltaChallenges.AstraRegularGeelen",
+    "GeneralDeltaIP.AstraRegular.GSnap"
+  ],
+  "GeneralDeltaIP.AstraRegular.GMajority": [
+    "GeneralDeltaIP.AstraRegular.GProject"
+  ],
+  "GeneralDeltaIP.AstraRegular.GMark": [
+    "GeneralDeltaIP.AstraRegular.GFree"
+  ],
+  "GeneralDeltaIP.AstraRegular.GPaths": [
+    "GeneralDeltaChallenges.AstraRegularGPaths"
+  ],
+  "GeneralDeltaIP.AstraRegular.GPigeon": [
+    "GeneralDeltaIP.AstraRegular.GLift"
+  ],
+  "GeneralDeltaIP.AstraRegular.GPorts": [
+    "GeneralDeltaIP.AstraRegular.GSolid"
+  ],
+  "GeneralDeltaIP.AstraRegular.GProject": [
+    "GeneralDeltaIP.AstraRegular.GPorts"
+  ],
+  "GeneralDeltaIP.AstraRegular.GRectangle": [
+    "GeneralDeltaIP.AstraRegular.GRuns",
+    "GeneralDeltaIP.SignedNormalize.Basic"
+  ],
+  "GeneralDeltaIP.AstraRegular.GResult": [
+    "GeneralDeltaIP.AstraRegular.GRectangle"
+  ],
+  "GeneralDeltaIP.AstraRegular.GRuns": [
+    "GeneralDeltaIP.AstraRegular.GPigeon"
+  ],
+  "GeneralDeltaIP.AstraRegular.GSmall": [
+    "GeneralDeltaIP.AstraRegular.GMajority"
+  ],
+  "GeneralDeltaIP.AstraRegular.GSnap": [
+    "GeneralDeltaIP.AstraRegular.GClear",
+    "GeneralDeltaIP.AstraRegular.GMark"
+  ],
+  "GeneralDeltaIP.AstraRegular.GSolid": [
+    "GeneralDeltaIP.AstraRegular.GLinks"
+  ],
+  "GeneralDeltaIP.AstraRegular.GTrack": [
+    "GeneralDeltaIP.AstraRegular.GPaths"
+  ],
+  "GeneralDeltaIP.AstraRegular.Gluing": [
+    "GeneralDeltaChallenges.AstraRegularGluing",
+    "GeneralDeltaIP.PathMarks.Results"
+  ],
+  "GeneralDeltaIP.AstraRegular.Grid": [
+    "GeneralDeltaChallenges.AstraRegularGrid",
+    "GeneralDeltaIP.GridOpp.Dual"
+  ],
+  "GeneralDeltaIP.AstraRegular.GridAssign": [
+    "GeneralDeltaIP.AstraRegular.GridProtect"
+  ],
+  "GeneralDeltaIP.AstraRegular.GridBasis": [
+    "GeneralDeltaIP.AstraRegular.GridLayers"
+  ],
+  "GeneralDeltaIP.AstraRegular.GridBip": [
+    "GeneralDeltaIP.AstraRegular.GridPick"
+  ],
+  "GeneralDeltaIP.AstraRegular.GridBlocks": [
+    "GeneralDeltaIP.AstraRegular.GridDep"
+  ],
+  "GeneralDeltaIP.AstraRegular.GridBundle": [
+    "GeneralDeltaIP.AstraRegular.GridBlocks",
+    "GeneralDeltaIP.TangleClosure.Cut"
+  ],
+  "GeneralDeltaIP.AstraRegular.GridCo": [
+    "GeneralDeltaIP.AstraRegular.GridCount"
+  ],
+  "GeneralDeltaIP.AstraRegular.GridCode": [
+    "GeneralDeltaIP.AstraRegular.GridPorts"
+  ],
+  "GeneralDeltaIP.AstraRegular.GridCount": [
+    "GeneralDeltaIP.AstraRegular.GridLoss"
+  ],
+  "GeneralDeltaIP.AstraRegular.GridDegree": [
+    "GeneralDeltaIP.AstraRegular.GridLevels"
+  ],
+  "GeneralDeltaIP.AstraRegular.GridDep": [
+    "GeneralDeltaIP.AstraRegular.GridCo"
+  ],
+  "GeneralDeltaIP.AstraRegular.GridDirect": [
+    "GeneralDeltaIP.AstraRegular.GridSample"
+  ],
+  "GeneralDeltaIP.AstraRegular.GridDual": [
+    "GeneralDeltaIP.AstraRegular.GridCode"
+  ],
+  "GeneralDeltaIP.AstraRegular.GridFew": [
+    "GeneralDeltaIP.AstraRegular.Grid",
+    "GeneralDeltaIP.GridFewest.Results"
+  ],
+  "GeneralDeltaIP.AstraRegular.GridFewTypes": [
+    "GeneralDeltaIP.AstraRegular.GridPattern"
+  ],
+  "GeneralDeltaIP.AstraRegular.GridFlat": [
+    "GeneralDeltaIP.AstraRegular.GridPrefix"
+  ],
+  "GeneralDeltaIP.AstraRegular.GridGates": [
+    "GeneralDeltaIP.AstraRegular.GridThinning"
+  ],
+  "GeneralDeltaIP.AstraRegular.GridGrowth": [
+    "GeneralDeltaIP.AstraRegular.GridBasis"
+  ],
+  "GeneralDeltaIP.AstraRegular.GridLast": [
+    "GeneralDeltaIP.AstraRegular.GridResponse"
+  ],
+  "GeneralDeltaIP.AstraRegular.GridLayers": [
+    "GeneralDeltaIP.AstraRegular.GridFlat"
+  ],
+  "GeneralDeltaIP.AstraRegular.GridLevels": [
+    "GeneralDeltaIP.AstraRegular.GridFewTypes"
+  ],
+  "GeneralDeltaIP.AstraRegular.GridLink": [
+    "GeneralDeltaIP.AstraRegular.GridFew",
+    "GeneralDeltaIP.Saturation.Extension",
+    "GeneralDeltaIP.TangleClosure.Cut"
+  ],
+  "GeneralDeltaIP.AstraRegular.GridLong": [
+    "GeneralDeltaIP.AstraRegular.GridBundle"
+  ],
+  "GeneralDeltaIP.AstraRegular.GridLoss": [
+    "GeneralDeltaIP.AstraRegular.GridQuality"
+  ],
+  "GeneralDeltaIP.AstraRegular.GridMasks": [
+    "GeneralDeltaIP.AstraRegular.GridNormal"
+  ],
+  "GeneralDeltaIP.AstraRegular.GridMax": [
+    "GeneralDeltaIP.AstraRegular.GridLink"
+  ],
+  "GeneralDeltaIP.AstraRegular.GridNormal": [
+    "GeneralDeltaIP.AstraRegular.GridAssign"
+  ],
+  "GeneralDeltaIP.AstraRegular.GridPad": [
+    "GeneralDeltaIP.AstraRegular.GridMax",
+    "GeneralDeltaIP.GridRead.Results"
+  ],
+  "GeneralDeltaIP.AstraRegular.GridPath": [
+    "GeneralDeltaIP.AstraRegular.GridDegree"
+  ],
+  "GeneralDeltaIP.AstraRegular.GridPattern": [
+    "GeneralDeltaIP.AstraRegular.GridLast"
+  ],
+  "GeneralDeltaIP.AstraRegular.GridPick": [
+    "GeneralDeltaIP.AstraRegular.GridMasks"
+  ],
+  "GeneralDeltaIP.AstraRegular.GridPorts": [
+    "GeneralDeltaIP.AstraRegular.GridGates"
+  ],
+  "GeneralDeltaIP.AstraRegular.GridPrefix": [
+    "GeneralDeltaIP.AstraRegular.GridPad",
+    "GeneralDeltaIP.GridMany.Outside"
+  ],
+  "GeneralDeltaIP.AstraRegular.GridPrepare": [
+    "GeneralDeltaIP.AstraRegular.GridDirect"
+  ],
+  "GeneralDeltaIP.AstraRegular.GridProtect": [
+    "GeneralDeltaIP.AstraRegular.GridPath"
+  ],
+  "GeneralDeltaIP.AstraRegular.GridQuality": [
+    "GeneralDeltaIP.AstraRegular.GridGrowth"
+  ],
+  "GeneralDeltaIP.AstraRegular.GridResponse": [
+    "GeneralDeltaIP.AstraRegular.GridWindow"
+  ],
+  "GeneralDeltaIP.AstraRegular.GridResult": [
+    "GeneralDeltaIP.AstraRegular.GridDual",
+    "GeneralDeltaIP.GridMany.Results"
+  ],
+  "GeneralDeltaIP.AstraRegular.GridRows": [
+    "GeneralDeltaIP.AstraRegular.GridPrepare"
+  ],
+  "GeneralDeltaIP.AstraRegular.GridSample": [
+    "GeneralDeltaIP.AstraRegular.GridSeries"
+  ],
+  "GeneralDeltaIP.AstraRegular.GridSeries": [
+    "GeneralDeltaIP.AstraRegular.GridLong"
+  ],
+  "GeneralDeltaIP.AstraRegular.GridThinning": [
+    "GeneralDeltaIP.AstraRegular.GridBip"
+  ],
+  "GeneralDeltaIP.AstraRegular.GridWindow": [
+    "GeneralDeltaIP.AstraRegular.GridRows"
+  ],
+  "GeneralDeltaIP.AstraRegular.Hub": [
+    "GeneralDeltaChallenges.AstraRegularHub",
+    "GeneralDeltaIP.Paper3.KpConclusion"
+  ],
+  "GeneralDeltaIP.AstraRegular.Joint": [
+    "GeneralDeltaChallenges.AstraRegularJoint",
+    "GeneralDeltaIP.BlockGood.Marker",
+    "GeneralDeltaIP.BlockTable.Indicators",
+    "GeneralDeltaIP.RepairUnits.Results",
+    "GeneralDeltaIP.Replication.Read",
+    "GeneralDeltaIP.WingExtend.Results",
+    "GeneralDeltaIP.WingRetain.Pins"
+  ],
+  "GeneralDeltaIP.AstraRegular.LargeClean": [
+    "GeneralDeltaIP.AstraRegular.Quadratic",
+    "GeneralDeltaIP.RepairCount.Results",
+    "GeneralDeltaIP.RepairDrop.Results",
+    "GeneralDeltaIP.RepairFind.Results",
+    "GeneralDeltaIP.RepairMarks.Results",
+    "GeneralDeltaIP.RepairStep.Results"
+  ],
+  "GeneralDeltaIP.AstraRegular.Link": [
+    "GeneralDeltaIP.AstraRegular.Extension",
+    "GeneralDeltaIP.AstraRegular.Subadd",
+    "GeneralDeltaIP.AstraRegular.Transfer",
+    "GeneralDeltaIP.AstraRegular.Valuation"
+  ],
+  "GeneralDeltaIP.AstraRegular.Localized": [
+    "GeneralDeltaChallenges.AstraRegularLocal",
+    "GeneralDeltaIP.Binary.Duality"
+  ],
+  "GeneralDeltaIP.AstraRegular.Long": [
+    "GeneralDeltaIP.AstraRegular.Active",
+    "GeneralDeltaIP.RepairLong.Results"
+  ],
+  "GeneralDeltaIP.AstraRegular.Lower": [
+    "GeneralDeltaChallenges.AstraRegularPacking",
+    "GeneralDeltaIP.AstraRegular.Fano",
+    "GeneralDeltaIP.DeviceRead.Basic",
+    "GeneralDeltaIP.Packing.Results"
+  ],
+  "GeneralDeltaIP.AstraRegular.Marks": [
+    "GeneralDeltaIP.AstraRegular.Normal"
+  ],
+  "GeneralDeltaIP.AstraRegular.Move": [
+    "GeneralDeltaChallenges.AstraRegularParcels",
+    "GeneralDeltaIP.GroupFresh.Extension",
+    "GeneralDeltaIP.GroupStable.Results"
+  ],
+  "GeneralDeltaIP.AstraRegular.Moves": [
+    "GeneralDeltaIP.AstraRegular.Preserve",
+    "GeneralDeltaIP.Paper2.TUGreedy"
+  ],
+  "GeneralDeltaIP.AstraRegular.Normal": [
+    "GeneralDeltaChallenges.AstraRegularDevice",
+    "GeneralDeltaIP.DeviceDetect.Results",
+    "GeneralDeltaIP.RepairChart.Results"
+  ],
+  "GeneralDeltaIP.AstraRegular.Operations": [
+    "GeneralDeltaChallenges.AstraRegularReadout",
+    "GeneralDeltaIP.GroupLaws.Basic",
+    "GeneralDeltaIP.RepairDisplay.Results",
+    "GeneralDeltaIP.Sum.Basic"
+  ],
+  "GeneralDeltaIP.AstraRegular.Pairs": [
+    "GeneralDeltaIP.AstraRegular.Cut"
+  ],
+  "GeneralDeltaIP.AstraRegular.Parcels": [
+    "GeneralDeltaChallenges.AstraRegularParcels",
+    "GeneralDeltaIP.CliqueComponents.Split",
+    "GeneralDeltaIP.GroupActive.Groups",
+    "GeneralDeltaIP.GroupExchange.Update",
+    "GeneralDeltaIP.GroupReduce.Section"
+  ],
+  "GeneralDeltaIP.AstraRegular.Pivot": [
+    "GeneralDeltaChallenges.AstraRegularPivot"
+  ],
+  "GeneralDeltaIP.AstraRegular.Plane": [
+    "GeneralDeltaChallenges.AstraRegularPlane",
+    "GeneralDeltaIP.CliqueSection.Results",
+    "GeneralDeltaIP.TerminalWitness.Results"
+  ],
+  "GeneralDeltaIP.AstraRegular.Predictions": [
+    "GeneralDeltaChallenges.AstraRegularPins",
+    "GeneralDeltaIP.RepairPredict.Results"
+  ],
+  "GeneralDeltaIP.AstraRegular.Preserve": [
+    "GeneralDeltaIP.AstraRegular.Tree"
+  ],
+  "GeneralDeltaIP.AstraRegular.Product": [
+    "GeneralDeltaIP.AstraRegular.Components",
+    "GeneralDeltaIP.AstraRegular.Marks"
+  ],
+  "GeneralDeltaIP.AstraRegular.Quadratic": [
+    "GeneralDeltaChallenges.AstraRegularPins",
+    "GeneralDeltaIP.RepairRank.Results"
+  ],
+  "GeneralDeltaIP.AstraRegular.Ramsey": [
+    "GeneralDeltaIP.AstraRegular.Adapt"
+  ],
+  "GeneralDeltaIP.AstraRegular.Readout": [
+    "GeneralDeltaIP.AstraRegular.Operations",
+    "GeneralDeltaIP.PairGeneration.Results",
+    "GeneralDeltaIP.Paper3.Repair"
+  ],
+  "GeneralDeltaIP.AstraRegular.Rectangles": [
+    "GeneralDeltaIP.AstraRegular.Localized",
+    "GeneralDeltaIP.Binary.Duality"
+  ],
+  "GeneralDeltaIP.AstraRegular.Reduction": [
+    "GeneralDeltaIP.AstraRegular.Sample",
+    "GeneralDeltaIP.Saturation.OddMinor"
+  ],
+  "GeneralDeltaIP.AstraRegular.Residue": [
+    "GeneralDeltaChallenges.AstraRegularLink",
+    "GeneralDeltaIP.Binary.Duality"
+  ],
+  "GeneralDeltaIP.AstraRegular.Sample": [
+    "GeneralDeltaIP.AstraRegular.Cofactor"
+  ],
+  "GeneralDeltaIP.AstraRegular.Selected": [
+    "GeneralDeltaIP.AstraRegular.Directions",
+    "GeneralDeltaIP.CellRoute.Results",
+    "GeneralDeltaIP.Paper3.CliqueCenter"
+  ],
+  "GeneralDeltaIP.AstraRegular.Sequence": [
+    "GeneralDeltaChallenges.AstraRegularSequence",
+    "GeneralDeltaIP.AstraRegular.Wall",
+    "GeneralDeltaIP.Minimum.Family",
+    "GeneralDeltaIP.Paper3.Concentration",
+    "GeneralDeltaIP.Paper3.KpConclusion",
+    "GeneralDeltaIP.Paper3.SubwallLinear"
+  ],
+  "GeneralDeltaIP.AstraRegular.Sharp": [
+    "GeneralDeltaChallenges.AstraRegularSharp",
+    "GeneralDeltaIP.AstraRegular.Reduction",
+    "GeneralDeltaIP.DisjointCap.Results"
+  ],
+  "GeneralDeltaIP.AstraRegular.Signing": [
+    "GeneralDeltaChallenges.AstraRegularSigning",
+    "GeneralDeltaIP.AstraRegular.Adapt",
+    "GeneralDeltaIP.Glue.Signing",
+    "GeneralDeltaIP.Saturation.RankLoss"
+  ],
+  "GeneralDeltaIP.AstraRegular.Stability": [
+    "GeneralDeltaChallenges.AstraRegularStability",
+    "GeneralDeltaIP.Paper3.Exclusion"
+  ],
+  "GeneralDeltaIP.AstraRegular.Star": [
+    "GeneralDeltaIP.AstraRegular.Product"
+  ],
+  "GeneralDeltaIP.AstraRegular.Stars": [
+    "GeneralDeltaChallenges.AstraRegularStars",
+    "GeneralDeltaIP.AstraRegular.Count"
+  ],
+  "GeneralDeltaIP.AstraRegular.Subadd": [
+    "GeneralDeltaChallenges.AstraRegularLink",
+    "GeneralDeltaIP.AstraRegular.Superadd",
+    "GeneralDeltaIP.DisjointCap.Minors"
+  ],
+  "GeneralDeltaIP.AstraRegular.Superadd": [
+    "GeneralDeltaChallenges.AstraRegularLink",
+    "GeneralDeltaIP.Packing.Results"
+  ],
+  "GeneralDeltaIP.AstraRegular.Traces": [
+    "GeneralDeltaChallenges.AstraRegularTraces",
+    "GeneralDeltaIP.Paper3.KpChargePartition",
+    "GeneralDeltaIP.RouteLargest.Results",
+    "GeneralDeltaIP.TerminalBlock.Results",
+    "GeneralDeltaIP.TerminalBranch.Weak",
+    "GeneralDeltaIP.TerminalResult.Core",
+    "GeneralDeltaIP.TerminalWitness.Results"
+  ],
+  "GeneralDeltaIP.AstraRegular.Transfer": [
+    "GeneralDeltaIP.AstraRegular.Corrections",
+    "GeneralDeltaIP.GridRead.Results"
+  ],
+  "GeneralDeltaIP.AstraRegular.Tree": [
+    "GeneralDeltaChallenges.AstraRegularTree"
+  ],
+  "GeneralDeltaIP.AstraRegular.Valuation": [
+    "GeneralDeltaIP.AstraRegular.Residue",
+    "GeneralDeltaIP.Cap.Presentation",
+    "GeneralDeltaIP.Triangular.Index"
+  ],
+  "GeneralDeltaIP.AstraRegular.Wall": [
+    "GeneralDeltaChallenges.AstraRegularWall",
+    "GeneralDeltaIP.Paper3.BinaryWall",
+    "GeneralDeltaIP.Width.Balanced"
+  ],
+  "GeneralDeltaIP.AstraStable.Blocking": [
+    "GeneralDeltaIP.AstraStable.Signs",
+    "GeneralDeltaIP.CubeDegree.Expansion",
+    "GeneralDeltaIP.PolynomialHits.Results"
+  ],
+  "GeneralDeltaIP.AstraStable.Lists": [
+    "GeneralDeltaIP.AstraStable.Winner"
+  ],
+  "GeneralDeltaIP.AstraStable.Packing": [
+    "GeneralDeltaChallenges.AstraStable",
+    "GeneralDeltaIP.Paper6.PackingSolve"
+  ],
+  "GeneralDeltaIP.AstraStable.Signs": [
+    "GeneralDeltaChallenges.AstraBlocking",
+    "GeneralDeltaIP.DualPrice.Basic"
+  ],
+  "GeneralDeltaIP.AstraStable.Target": [
+    "GeneralDeltaChallenges.AstraLists",
+    "GeneralDeltaIP.Paper1.ReadPoint",
+    "GeneralDeltaIP.Paper6.PackingSolve"
+  ],
+  "GeneralDeltaIP.AstraStable.Winner": [
+    "GeneralDeltaIP.AstraStable.Target"
+  ],
+  "GeneralDeltaIP.AstraStars.Build": [
+    "GeneralDeltaIP.AstraStars.Splice"
+  ],
+  "GeneralDeltaIP.AstraStars.Center": [
+    "GeneralDeltaIP.AstraStars.Choice",
+    "GeneralDeltaIP.DisplaySingle.Results",
+    "GeneralDeltaIP.Paper4.Run"
+  ],
+  "GeneralDeltaIP.AstraStars.Choice": [
+    "GeneralDeltaIP.AstraStars.DualRow",
+    "GeneralDeltaIP.Paper4.CenterData",
+    "GeneralDeltaIP.PathGraphic.Results"
+  ],
+  "GeneralDeltaIP.AstraStars.Classify": [
+    "GeneralDeltaIP.DisplayTree.Results"
+  ],
+  "GeneralDeltaIP.AstraStars.Count": [
+    "GeneralDeltaIP.AstraStars.History",
+    "GeneralDeltaIP.FabricTied.Results"
+  ],
+  "GeneralDeltaIP.AstraStars.DualRow": [
+    "GeneralDeltaIP.AstraStars.Recode"
+  ],
+  "GeneralDeltaIP.AstraStars.Family": [
+    "GeneralDeltaIP.AstraStars.Find"
+  ],
+  "GeneralDeltaIP.AstraStars.Find": [
+    "GeneralDeltaIP.ActualProgram.Results",
+    "GeneralDeltaIP.AstraStars.Merge",
+    "GeneralDeltaIP.AstraStars.Sweep"
+  ],
+  "GeneralDeltaIP.AstraStars.History": [
+    "GeneralDeltaIP.AstraStars.Classify",
+    "GeneralDeltaIP.FabricBasic.Results"
+  ],
+  "GeneralDeltaIP.AstraStars.Live": [
+    "GeneralDeltaIP.AstraStars.Count",
+    "GeneralDeltaIP.AstraStars.Pieces",
+    "GeneralDeltaIP.FabricLocal.Results"
+  ],
+  "GeneralDeltaIP.AstraStars.Mask": [
+    "GeneralDeltaIP.AstraStars.Transfer",
+    "GeneralDeltaIP.Paper4.Visible"
+  ],
+  "GeneralDeltaIP.AstraStars.Merge": [
+    "GeneralDeltaChallenges.AstraStars",
+    "GeneralDeltaIP.AstraStars.Screen",
+    "GeneralDeltaIP.ForestProgram.Results"
+  ],
+  "GeneralDeltaIP.AstraStars.Necessary": [
+    "GeneralDeltaIP.AstraStars.Program",
+    "GeneralDeltaIP.Cap.Duality",
+    "GeneralDeltaIP.Saturation.OddMinor"
+  ],
+  "GeneralDeltaIP.AstraStars.Node": [
+    "GeneralDeltaIP.AstraStars.Pad",
+    "GeneralDeltaIP.Paper4.Alternatives"
+  ],
+  "GeneralDeltaIP.AstraStars.Pad": [
+    "GeneralDeltaIP.AstraStars.Ten"
+  ],
+  "GeneralDeltaIP.AstraStars.Pieces": [
+    "GeneralDeltaIP.AstraStars.Classify"
+  ],
+  "GeneralDeltaIP.AstraStars.Profiles": [
+    "GeneralDeltaIP.ForestCombine.Results"
+  ],
+  "GeneralDeltaIP.AstraStars.Program": [
+    "GeneralDeltaIP.AstraStars.Family"
+  ],
+  "GeneralDeltaIP.AstraStars.Reading": [
+    "GeneralDeltaIP.AstraStars.Mask"
+  ],
+  "GeneralDeltaIP.AstraStars.Recode": [
+    "GeneralDeltaIP.AstraStars.Node"
+  ],
+  "GeneralDeltaIP.AstraStars.Rigid": [
+    "GeneralDeltaIP.AstraStars.Profiles"
+  ],
+  "GeneralDeltaIP.AstraStars.Screen": [
+    "GeneralDeltaIP.AstraStars.Rigid"
+  ],
+  "GeneralDeltaIP.AstraStars.Splice": [
+    "GeneralDeltaIP.AstraStars.Live"
+  ],
+  "GeneralDeltaIP.AstraStars.Sweep": [
+    "GeneralDeltaChallenges.AstraStars",
+    "GeneralDeltaIP.AstraApprox.Defect",
+    "GeneralDeltaIP.StarSweep.Results"
+  ],
+  "GeneralDeltaIP.AstraStars.Ten": [
+    "GeneralDeltaChallenges.AstraStarsCenter",
+    "GeneralDeltaIP.AstraStars.Reading"
+  ],
+  "GeneralDeltaIP.AstraStars.Transfer": [
+    "GeneralDeltaIP.AstraStars.Build",
+    "GeneralDeltaIP.FabricPort.Results"
+  ],
+  "GeneralDeltaIP.AstraSystems.Atoms": [
+    "GeneralDeltaChallenges.AstraSystems",
+    "GeneralDeltaIP.AstraWalks.Dual",
+    "GeneralDeltaIP.CircuitStep.Results",
+    "GeneralDeltaIP.Paper6.SignedMinor"
+  ],
+  "GeneralDeltaIP.AstraSystems.Box": [
+    "GeneralDeltaChallenges.AstraSystems",
+    "GeneralDeltaIP.AstraBoxes.Theorem"
+  ],
+  "GeneralDeltaIP.AstraSystems.Catalogue": [
+    "GeneralDeltaIP.AstraSystems.Selection",
+    "GeneralDeltaIP.Paper6.ArityCost"
+  ],
+  "GeneralDeltaIP.AstraSystems.Diagonal": [
+    "GeneralDeltaChallenges.AstraInterface",
+    "GeneralDeltaIP.Binary.Duality"
+  ],
+  "GeneralDeltaIP.AstraSystems.Family": [
+    "GeneralDeltaChallenges.AstraInterface",
+    "GeneralDeltaIP.Sum.Basic"
+  ],
+  "GeneralDeltaIP.AstraSystems.Interface": [
+    "GeneralDeltaIP.AstraApprox.Budget",
+    "GeneralDeltaIP.AstraSystems.Links",
+    "GeneralDeltaIP.AstraSystems.Scan"
+  ],
+  "GeneralDeltaIP.AstraSystems.Limit": [
+    "GeneralDeltaIP.AstraSystems.Atoms",
+    "GeneralDeltaIP.AstraSystems.Switch"
+  ],
+  "GeneralDeltaIP.AstraSystems.Links": [
+    "GeneralDeltaIP.AstraSystems.Diagonal",
+    "GeneralDeltaIP.AstraSystems.Family"
+  ],
+  "GeneralDeltaIP.AstraSystems.Portion": [
+    "GeneralDeltaChallenges.AstraWhole",
+    "GeneralDeltaIP.AstraSystems.Limit",
+    "GeneralDeltaIP.PortRigidity.Vary"
+  ],
+  "GeneralDeltaIP.AstraSystems.Scan": [
+    "GeneralDeltaIP.AstraSystems.Family"
+  ],
+  "GeneralDeltaIP.AstraSystems.Selection": [
+    "GeneralDeltaChallenges.AstraSystems",
+    "GeneralDeltaIP.Paper6.SignedMinor"
+  ],
+  "GeneralDeltaIP.AstraSystems.Summand": [
+    "GeneralDeltaIP.AstraSystems.Portion",
+    "GeneralDeltaIP.Paper6.Oracles"
+  ],
+  "GeneralDeltaIP.AstraSystems.Switch": [
+    "GeneralDeltaIP.AstraSystems.Catalogue"
+  ],
+  "GeneralDeltaIP.AstraSystems.Whole": [
+    "GeneralDeltaIP.AstraBoxes.Theorem",
+    "GeneralDeltaIP.AstraSystems.Summand"
+  ],
+  "GeneralDeltaIP.AstraThree.Algorithm": [
+    "GeneralDeltaIP.AstraThree.BlockCode",
+    "GeneralDeltaIP.Paper6.ArityTheorem"
+  ],
+  "GeneralDeltaIP.AstraThree.BlockCode": [
+    "GeneralDeltaIP.AstraThree.Prior"
+  ],
+  "GeneralDeltaIP.AstraThree.Coherent": [
+    "GeneralDeltaIP.AstraThree.Deposit",
+    "GeneralDeltaIP.Paper6.ArityDenseResults"
+  ],
+  "GeneralDeltaIP.AstraThree.Complete": [
+    "GeneralDeltaChallenges.AstraThree",
+    "GeneralDeltaIP.AstraThree.Algorithm",
+    "GeneralDeltaIP.AstraThree.Components",
+    "GeneralDeltaIP.AstraThree.Short",
+    "GeneralDeltaIP.AstraThree.Trace"
+  ],
+  "GeneralDeltaIP.AstraThree.Components": [
+    "GeneralDeltaIP.AstraThree.Regions"
+  ],
+  "GeneralDeltaIP.AstraThree.Deposit": [
+    "GeneralDeltaIP.AstraSystems.Atoms",
+    "GeneralDeltaIP.AstraThree.Flatten"
+  ],
+  "GeneralDeltaIP.AstraThree.Flatten": [
+    "GeneralDeltaIP.AstraThree.Parts",
+    "GeneralDeltaIP.Paper6.ArityDense",
+    "GeneralDeltaIP.Paper6.ArityReorder"
+  ],
+  "GeneralDeltaIP.AstraThree.Parts": [
+    "GeneralDeltaChallenges.AstraPrepare",
+    "GeneralDeltaIP.AstraSystems.Selection"
+  ],
+  "GeneralDeltaIP.AstraThree.Prior": [
+    "GeneralDeltaIP.AstraThree.Coherent"
+  ],
+  "GeneralDeltaIP.AstraThree.Regions": [
+    "GeneralDeltaChallenges.AstraRegions",
+    "GeneralDeltaIP.Paper6.SignedOutput"
+  ],
+  "GeneralDeltaIP.AstraThree.Short": [
+    "GeneralDeltaChallenges.AstraPrepare",
+    "GeneralDeltaChallenges.AstraTraceBases",
+    "GeneralDeltaIP.Paper6.ChartsBoth"
+  ],
+  "GeneralDeltaIP.AstraThree.Trace": [
+    "GeneralDeltaChallenges.AstraPrepare",
+    "GeneralDeltaChallenges.AstraTraceBases",
+    "GeneralDeltaIP.Paper6.ArityWingPrice"
+  ],
+  "GeneralDeltaIP.AstraTree.Counter": [
+    "GeneralDeltaChallenges.AstraMeasure",
+    "GeneralDeltaIP.AstraTree.Theorem"
+  ],
+  "GeneralDeltaIP.AstraTree.Counting": [
+    "GeneralDeltaIP.AstraTree.Readings"
+  ],
+  "GeneralDeltaIP.AstraTree.Digits": [
+    "GeneralDeltaIP.AstraTree.Equations"
+  ],
+  "GeneralDeltaIP.AstraTree.Equations": [
+    "GeneralDeltaIP.AstraBasics.Narrow",
+    "GeneralDeltaIP.AstraTree.Pool",
+    "GeneralDeltaIP.AstraTree.Size"
+  ],
+  "GeneralDeltaIP.AstraTree.Graph": [
+    "GeneralDeltaChallenges.AstraTree",
+    "GeneralDeltaIP.Paper4.Order"
+  ],
+  "GeneralDeltaIP.AstraTree.Initial": [
+    "GeneralDeltaIP.AstraTree.Step"
+  ],
+  "GeneralDeltaIP.AstraTree.Leaf": [
+    "GeneralDeltaIP.AstraTree.PanelCode"
+  ],
+  "GeneralDeltaIP.AstraTree.Light": [
+    "GeneralDeltaIP.AstraTree.Counting",
+    "GeneralDeltaIP.AstraTree.Partition"
+  ],
+  "GeneralDeltaIP.AstraTree.Measure": [
+    "GeneralDeltaIP.AstraTree.Counter"
+  ],
+  "GeneralDeltaIP.AstraTree.Merge": [
+    "GeneralDeltaIP.AstraTree.Equations"
+  ],
+  "GeneralDeltaIP.AstraTree.Pad": [
+    "GeneralDeltaChallenges.AstraShore",
+    "GeneralDeltaIP.Binary.CutOrder",
+    "GeneralDeltaIP.Paper6.Masked"
+  ],
+  "GeneralDeltaIP.AstraTree.Panel": [
+    "GeneralDeltaIP.AstraBasics.Small",
+    "GeneralDeltaIP.AstraTree.Equations"
+  ],
+  "GeneralDeltaIP.AstraTree.PanelCode": [
+    "GeneralDeltaIP.AstraTree.Merge",
+    "GeneralDeltaIP.AstraTree.Query"
+  ],
+  "GeneralDeltaIP.AstraTree.Partition": [
+    "GeneralDeltaIP.AstraTree.Graph",
+    "GeneralDeltaIP.AstraTree.Plan"
+  ],
+  "GeneralDeltaIP.AstraTree.Plan": [
+    "GeneralDeltaIP.AstraTree.Leaf"
+  ],
+  "GeneralDeltaIP.AstraTree.Pool": [
+    "GeneralDeltaIP.AstraTree.Rule"
+  ],
+  "GeneralDeltaIP.AstraTree.Prepare": [
+    "GeneralDeltaIP.AstraTree.Window"
+  ],
+  "GeneralDeltaIP.AstraTree.Program": [
+    "GeneralDeltaIP.AstraTree.Initial",
+    "GeneralDeltaIP.AstraTree.Storage"
+  ],
+  "GeneralDeltaIP.AstraTree.Progress": [
+    "GeneralDeltaIP.AstraTree.Partition"
+  ],
+  "GeneralDeltaIP.AstraTree.Query": [
+    "GeneralDeltaIP.AstraTree.Digits",
+    "GeneralDeltaIP.AstraTree.Panel"
+  ],
+  "GeneralDeltaIP.AstraTree.Readings": [
+    "GeneralDeltaIP.AstraTree.Pad"
+  ],
+  "GeneralDeltaIP.AstraTree.Rule": [
+    "GeneralDeltaIP.AstraTree.Pad"
+  ],
+  "GeneralDeltaIP.AstraTree.Size": [
+    "GeneralDeltaIP.AstraTree.Counting",
+    "GeneralDeltaIP.AstraTree.Rule"
+  ],
+  "GeneralDeltaIP.AstraTree.Step": [
+    "GeneralDeltaIP.AstraTree.Plan"
+  ],
+  "GeneralDeltaIP.AstraTree.Storage": [
+    "GeneralDeltaIP.AstraTree.Step"
+  ],
+  "GeneralDeltaIP.AstraTree.Theorem": [
+    "GeneralDeltaIP.AstraTree.Light",
+    "GeneralDeltaIP.AstraTree.Prepare",
+    "GeneralDeltaIP.AstraTree.Words"
+  ],
+  "GeneralDeltaIP.AstraTree.Window": [
+    "GeneralDeltaIP.AstraBasics.Narrow",
+    "GeneralDeltaIP.AstraTree.Progress",
+    "GeneralDeltaIP.Paper1.Decode"
+  ],
+  "GeneralDeltaIP.AstraTree.Words": [
+    "GeneralDeltaIP.AstraBoxes.Theorem",
+    "GeneralDeltaIP.AstraTree.Program",
+    "GeneralDeltaIP.AstraTree.Progress"
+  ],
+  "GeneralDeltaIP.AstraWalks.Across": [
+    "GeneralDeltaIP.AstraWalks.Crawl"
+  ],
+  "GeneralDeltaIP.AstraWalks.Adjacent": [
+    "GeneralDeltaChallenges.AstraWalksOrderly"
+  ],
+  "GeneralDeltaIP.AstraWalks.Alternating": [
+    "GeneralDeltaChallenges.AstraWalksAlternating",
+    "GeneralDeltaIP.FlowEquality.WickMap",
+    "GeneralDeltaIP.FlowEquality.WickSchur"
+  ],
+  "GeneralDeltaIP.AstraWalks.Alternation": [
+    "GeneralDeltaIP.AstraWalks.Dictionary",
+    "GeneralDeltaIP.AstraWalks.Objects"
+  ],
+  "GeneralDeltaIP.AstraWalks.Ancestor": [
+    "GeneralDeltaIP.AstraWalks.Cadence"
+  ],
+  "GeneralDeltaIP.AstraWalks.AnchorSizes": [
+    "GeneralDeltaIP.AstraWalks.FromFailure"
+  ],
+  "GeneralDeltaIP.AstraWalks.AnchorTerm": [
+    "GeneralDeltaIP.AstraWalks.Corridor",
+    "GeneralDeltaIP.AstraWalks.Drum",
+    "GeneralDeltaIP.AstraWalks.StandardBoxes",
+    "GeneralDeltaIP.AstraWalks.Subrectangle"
+  ],
+  "GeneralDeltaIP.AstraWalks.AnchoredFence": [
+    "GeneralDeltaIP.AstraWalks.AnchorSizes",
+    "GeneralDeltaIP.AstraWalks.AnchoringResult",
+    "GeneralDeltaIP.AstraWalks.Sector"
+  ],
+  "GeneralDeltaIP.AstraWalks.AnchoringResult": [
+    "GeneralDeltaIP.AstraWalks.FromFailure",
+    "GeneralDeltaIP.AstraWalks.ParentEnds",
+    "GeneralDeltaIP.AstraWalks.Subrectangle"
+  ],
+  "GeneralDeltaIP.AstraWalks.Annihilate": [
+    "GeneralDeltaChallenges.AstraWalksWedges",
+    "GeneralDeltaIP.FlowEquality.Wedge"
+  ],
+  "GeneralDeltaIP.AstraWalks.Approach": [
+    "GeneralDeltaIP.AstraWalks.Dock"
+  ],
+  "GeneralDeltaIP.AstraWalks.ArcCode": [
+    "GeneralDeltaIP.AstraWalks.Reachable"
+  ],
+  "GeneralDeltaIP.AstraWalks.ArcFacts": [
+    "GeneralDeltaChallenges.AstraWalksPorts",
+    "GeneralDeltaIP.CriticalLift.Sites"
+  ],
+  "GeneralDeltaIP.AstraWalks.Arrival": [
+    "GeneralDeltaIP.AstraWalks.Corridor"
+  ],
+  "GeneralDeltaIP.AstraWalks.Assemble": [
+    "GeneralDeltaIP.AstraWalks.Gaps",
+    "GeneralDeltaIP.AstraWalks.PairEnds"
+  ],
+  "GeneralDeltaIP.AstraWalks.AtEnds": [
+    "GeneralDeltaIP.AstraWalks.Stripe"
+  ],
+  "GeneralDeltaIP.AstraWalks.Attach": [
+    "GeneralDeltaIP.AstraWalks.Load",
+    "GeneralDeltaIP.AstraWalks.Threshold",
+    "GeneralDeltaIP.Tracks.Select"
+  ],
+  "GeneralDeltaIP.AstraWalks.AvoidZeros": [
+    "GeneralDeltaChallenges.AstraWalksActive"
+  ],
+  "GeneralDeltaIP.AstraWalks.BadIndices": [
+    "GeneralDeltaIP.AstraWalks.AnchorTerm"
+  ],
+  "GeneralDeltaIP.AstraWalks.Balance": [
+    "GeneralDeltaIP.AstraWalks.PickCode"
+  ],
+  "GeneralDeltaIP.AstraWalks.Ballot": [
+    "GeneralDeltaIP.AstraWalks.CommonSide",
+    "GeneralDeltaIP.AstraWalks.Rings"
+  ],
+  "GeneralDeltaIP.AstraWalks.BallotRoot": [
+    "GeneralDeltaIP.AstraWalks.Ballot"
+  ],
+  "GeneralDeltaIP.AstraWalks.Bands": [
+    "GeneralDeltaIP.AstraWalks.Prices"
+  ],
+  "GeneralDeltaIP.AstraWalks.Baseline": [
+    "GeneralDeltaIP.AstraWalks.VertexSets",
+    "GeneralDeltaIP.FlowEquality.Leaf"
+  ],
+  "GeneralDeltaIP.AstraWalks.BetweenTiles": [
+    "GeneralDeltaIP.AstraWalks.Spoils"
+  ],
+  "GeneralDeltaIP.AstraWalks.Blocking": [
+    "GeneralDeltaIP.AstraWalks.MinCut"
+  ],
+  "GeneralDeltaIP.AstraWalks.Blocks": [
+    "GeneralDeltaIP.AstraWalks.Simultaneous",
+    "GeneralDeltaIP.ForcedBoard.Exterior",
+    "GeneralDeltaIP.MarkedSegments.Results",
+    "GeneralDeltaIP.PlainReturn.Results"
+  ],
+  "GeneralDeltaIP.AstraWalks.BoxGrid": [
+    "GeneralDeltaIP.AstraWalks.PortColumn",
+    "GeneralDeltaIP.AstraWalks.Turn"
+  ],
+  "GeneralDeltaIP.AstraWalks.BranchCount": [
+    "GeneralDeltaIP.AstraWalks.EndpointSite",
+    "GeneralDeltaIP.AstraWalks.SparseCycles"
+  ],
+  "GeneralDeltaIP.AstraWalks.Break": [
+    "GeneralDeltaIP.AstraWalks.Blocks",
+    "GeneralDeltaIP.AstraWalks.Heads",
+    "GeneralDeltaIP.AstraWalks.Losses"
+  ],
+  "GeneralDeltaIP.AstraWalks.Bridges": [
+    "GeneralDeltaIP.AstraWalks.Dates"
+  ],
+  "GeneralDeltaIP.AstraWalks.Buckets": [
+    "GeneralDeltaIP.AstraWalks.AnchorTerm"
+  ],
+  "GeneralDeltaIP.AstraWalks.Buffers": [
+    "GeneralDeltaIP.AstraWalks.AnchorTerm"
+  ],
+  "GeneralDeltaIP.AstraWalks.Bundle": [
+    "GeneralDeltaIP.AstraWalks.Heavy"
+  ],
+  "GeneralDeltaIP.AstraWalks.Cadence": [
+    "GeneralDeltaIP.AstraWalks.Weave"
+  ],
+  "GeneralDeltaIP.AstraWalks.CellCode": [
+    "GeneralDeltaIP.AstraWalks.Observations",
+    "GeneralDeltaIP.FlowOrder.Enumerate"
+  ],
+  "GeneralDeltaIP.AstraWalks.CellForms": [
+    "GeneralDeltaChallenges.AstraWalksEmptyLeaf",
+    "GeneralDeltaIP.AstraWalks.Consume"
+  ],
+  "GeneralDeltaIP.AstraWalks.Cells": [
+    "GeneralDeltaIP.AstraWalks.CellCode",
+    "GeneralDeltaIP.AstraWalks.PrivateChains",
+    "GeneralDeltaIP.AstraWalks.ScaledBalls",
+    "GeneralDeltaIP.Paper6.OrderSolve"
+  ],
+  "GeneralDeltaIP.AstraWalks.Chains": [
+    "GeneralDeltaIP.AstraWalks.Assemble",
+    "GeneralDeltaIP.AstraWalks.Crossings"
+  ],
+  "GeneralDeltaIP.AstraWalks.Cheap": [
+    "GeneralDeltaIP.AstraWalks.Patch"
+  ],
+  "GeneralDeltaIP.AstraWalks.ChooseWalk": [
+    "GeneralDeltaChallenges.AstraWalksAtoms"
+  ],
+  "GeneralDeltaIP.AstraWalks.Clan": [
+    "GeneralDeltaIP.AstraWalks.Tape"
+  ],
+  "GeneralDeltaIP.AstraWalks.Close": [
+    "GeneralDeltaChallenges.AstraWalksGrid"
+  ],
+  "GeneralDeltaIP.AstraWalks.Closed": [
+    "GeneralDeltaChallenges.AstraWalksSigns"
+  ],
+  "GeneralDeltaIP.AstraWalks.Coarea": [
+    "GeneralDeltaChallenges.AstraWalksLift",
+    "GeneralDeltaIP.AstraWalks.Dual"
+  ],
+  "GeneralDeltaIP.AstraWalks.Collect": [
+    "GeneralDeltaIP.AstraWalks.Clan",
+    "GeneralDeltaIP.AstraWalks.Spoils"
+  ],
+  "GeneralDeltaIP.AstraWalks.Collections": [
+    "GeneralDeltaIP.AstraWalks.AtEnds"
+  ],
+  "GeneralDeltaIP.AstraWalks.CommonSide": [
+    "GeneralDeltaIP.AstraWalks.GoodPool",
+    "GeneralDeltaIP.AstraWalks.ReachableSheet"
+  ],
+  "GeneralDeltaIP.AstraWalks.Compatible": [
+    "GeneralDeltaIP.AstraWalks.Offenders",
+    "GeneralDeltaIP.AstraWalks.Subdivision"
+  ],
+  "GeneralDeltaIP.AstraWalks.Complement": [
+    "GeneralDeltaIP.AstraWalks.Force"
+  ],
+  "GeneralDeltaIP.AstraWalks.Complete": [
+    "GeneralDeltaIP.AstraWalks.Objects"
+  ],
+  "GeneralDeltaIP.AstraWalks.Compress": [
+    "GeneralDeltaIP.AstraWalks.ArcFacts"
+  ],
+  "GeneralDeltaIP.AstraWalks.CompressedJoins": [
+    "GeneralDeltaChallenges.AstraWalksPathRank",
+    "GeneralDeltaIP.AstraWalks.NodeMenger"
+  ],
+  "GeneralDeltaIP.AstraWalks.Cone": [
+    "GeneralDeltaChallenges.AstraWalksCone",
+    "GeneralDeltaIP.AstraWalks.Dual",
+    "GeneralDeltaIP.FlowCone.Parity",
+    "GeneralDeltaIP.FlowCone.Results"
+  ],
+  "GeneralDeltaIP.AstraWalks.Consume": [
+    "GeneralDeltaIP.AstraWalks.Cursor"
+  ],
+  "GeneralDeltaIP.AstraWalks.ContactWalks": [
+    "GeneralDeltaIP.AstraWalks.BetweenTiles",
+    "GeneralDeltaIP.AstraWalks.Extreme"
+  ],
+  "GeneralDeltaIP.AstraWalks.ContractPorts": [
+    "GeneralDeltaIP.AstraWalks.PortBalance"
+  ],
+  "GeneralDeltaIP.AstraWalks.Coordinates": [
+    "GeneralDeltaChallenges.AstraWalksTheta",
+    "GeneralDeltaIP.AstraWalks.Variation"
+  ],
+  "GeneralDeltaIP.AstraWalks.Coords": [
+    "GeneralDeltaIP.AstraWalks.SignsLP",
+    "GeneralDeltaIP.BitPrograms.Results"
+  ],
+  "GeneralDeltaIP.AstraWalks.Corridor": [
+    "GeneralDeltaIP.AstraWalks.BetweenTiles",
+    "GeneralDeltaIP.AstraWalks.OuterJourney",
+    "GeneralDeltaIP.AstraWalks.Turn"
+  ],
+  "GeneralDeltaIP.AstraWalks.Costs": [
+    "GeneralDeltaChallenges.AstraWalksCost",
+    "GeneralDeltaIP.ClassSpan.Results",
+    "GeneralDeltaIP.Paper5.Real",
+    "GeneralDeltaIP.ProtectValue.Results"
+  ],
+  "GeneralDeltaIP.AstraWalks.CoverCode": [
+    "GeneralDeltaIP.AstraWalks.Obstruction",
+    "GeneralDeltaIP.AstraWalks.Reachable"
+  ],
+  "GeneralDeltaIP.AstraWalks.Crawl": [
+    "GeneralDeltaIP.AstraWalks.Mosaic"
+  ],
+  "GeneralDeltaIP.AstraWalks.CrossMask": [
+    "GeneralDeltaIP.AstraWalks.ScaleTests",
+    "GeneralDeltaIP.AstraWalks.Stabilize"
+  ],
+  "GeneralDeltaIP.AstraWalks.Crossings": [
+    "GeneralDeltaIP.AstraWalks.TrackFrame"
+  ],
+  "GeneralDeltaIP.AstraWalks.Cursor": [
+    "GeneralDeltaChallenges.AstraWalksConsume",
+    "GeneralDeltaIP.AstraWalks.SelectedHeads"
+  ],
+  "GeneralDeltaIP.AstraWalks.CutMarks": [
+    "GeneralDeltaIP.AstraWalks.Obstruction"
+  ],
+  "GeneralDeltaIP.AstraWalks.CutOut": [
+    "GeneralDeltaIP.AstraWalks.Kept"
+  ],
+  "GeneralDeltaIP.AstraWalks.Damage": [
+    "GeneralDeltaIP.AstraWalks.Marking"
+  ],
+  "GeneralDeltaIP.AstraWalks.Dates": [],
+  "GeneralDeltaIP.AstraWalks.DeleteObjects": [
+    "GeneralDeltaIP.AstraWalks.Departed"
+  ],
+  "GeneralDeltaIP.AstraWalks.Deletion": [
+    "GeneralDeltaChallenges.AstraWalksDeletion",
+    "GeneralDeltaIP.Paper5.Gains",
+    "GeneralDeltaIP.Paper5.Spectrum"
+  ],
+  "GeneralDeltaIP.AstraWalks.DenseFence": [
+    "GeneralDeltaIP.AstraWalks.RectangleK"
+  ],
+  "GeneralDeltaIP.AstraWalks.Departed": [
+    "GeneralDeltaIP.AstraWalks.TrimVars",
+    "GeneralDeltaIP.FlowEquality.Partial"
+  ],
+  "GeneralDeltaIP.AstraWalks.Dependent": [
+    "GeneralDeltaIP.AstraWalks.AtEnds",
+    "GeneralDeltaIP.AstraWalks.SoundAfter"
+  ],
+  "GeneralDeltaIP.AstraWalks.DerivePair": [
+    "GeneralDeltaChallenges.AstraWalksTheta",
+    "GeneralDeltaIP.AstraWalks.Motion"
+  ],
+  "GeneralDeltaIP.AstraWalks.Detours": [
+    "GeneralDeltaIP.AstraWalks.ReturnPaths"
+  ],
+  "GeneralDeltaIP.AstraWalks.Dictionary": [
+    "GeneralDeltaIP.AstraWalks.Compress"
+  ],
+  "GeneralDeltaIP.AstraWalks.Difference": [
+    "GeneralDeltaIP.AstraWalks.Collections",
+    "GeneralDeltaIP.AstraWalks.CrossMask",
+    "GeneralDeltaIP.AstraWalks.Failed",
+    "GeneralDeltaIP.AstraWalks.LargeBlocks",
+    "GeneralDeltaIP.AstraWalks.SmallCut",
+    "GeneralDeltaIP.AstraWalks.ZeroSide"
+  ],
+  "GeneralDeltaIP.AstraWalks.Digits": [
+    "GeneralDeltaChallenges.AstraWalksImprove"
+  ],
+  "GeneralDeltaIP.AstraWalks.Dijkstra": [
+    "GeneralDeltaChallenges.AstraWalksTolls"
+  ],
+  "GeneralDeltaIP.AstraWalks.Dock": [
+    "GeneralDeltaIP.AstraWalks.LongTransfers"
+  ],
+  "GeneralDeltaIP.AstraWalks.Dominated": [
+    "GeneralDeltaIP.FlowEquality.Guard"
+  ],
+  "GeneralDeltaIP.AstraWalks.Drum": [
+    "GeneralDeltaIP.AstraWalks.FreeRows",
+    "GeneralDeltaIP.AstraWalks.Orbits",
+    "GeneralDeltaIP.AstraWalks.Unroll"
+  ],
+  "GeneralDeltaIP.AstraWalks.DrumFact": [
+    "GeneralDeltaChallenges.AstraWalksSector"
+  ],
+  "GeneralDeltaIP.AstraWalks.DrumRoute": [
+    "GeneralDeltaIP.AstraWalks.Switches"
+  ],
+  "GeneralDeltaIP.AstraWalks.Dual": [],
+  "GeneralDeltaIP.AstraWalks.EarlyAverage": [
+    "GeneralDeltaIP.AstraWalks.EarlyRows",
+    "GeneralDeltaIP.AstraWalks.Fleet"
+  ],
+  "GeneralDeltaIP.AstraWalks.EarlyRows": [
+    "GeneralDeltaIP.AstraWalks.AnchorTerm"
+  ],
+  "GeneralDeltaIP.AstraWalks.Edits": [
+    "GeneralDeltaIP.AstraWalks.MarkCode",
+    "GeneralDeltaIP.AstraWalks.Width",
+    "GeneralDeltaIP.FlowPrivate.TU"
+  ],
+  "GeneralDeltaIP.AstraWalks.EmptyLeaf": [
+    "GeneralDeltaIP.AstraWalks.CellForms"
+  ],
+  "GeneralDeltaIP.AstraWalks.EndWalks": [
+    "GeneralDeltaIP.AstraWalks.Extreme"
+  ],
+  "GeneralDeltaIP.AstraWalks.EndpointSite": [
+    "GeneralDeltaIP.AstraWalks.RegionArm"
+  ],
+  "GeneralDeltaIP.AstraWalks.ExpandedDom": [
+    "GeneralDeltaIP.AstraWalks.PathRank",
+    "GeneralDeltaIP.AstraWalks.ProjectedDom",
+    "GeneralDeltaIP.AstraWalks.RegionArm"
+  ],
+  "GeneralDeltaIP.AstraWalks.Expansion": [
+    "GeneralDeltaIP.AstraWalks.Leading",
+    "GeneralDeltaIP.AstraWalks.Partners",
+    "GeneralDeltaIP.FlowEquality.WickBasic"
+  ],
+  "GeneralDeltaIP.AstraWalks.Extend": [
+    "GeneralDeltaChallenges.AstraWalksEnds"
+  ],
+  "GeneralDeltaIP.AstraWalks.Extreme": [
+    "GeneralDeltaIP.AstraWalks.Side"
+  ],
+  "GeneralDeltaIP.AstraWalks.Failed": [
+    "GeneralDeltaIP.AstraWalks.Fourier",
+    "GeneralDeltaIP.AstraWalks.Free",
+    "GeneralDeltaIP.FlowEquality.WickTest"
+  ],
+  "GeneralDeltaIP.AstraWalks.FewMixed": [
+    "GeneralDeltaIP.AstraWalks.GreedySites",
+    "GeneralDeltaIP.AstraWalks.LostDisplays",
+    "GeneralDeltaIP.AstraWalks.Reduce"
+  ],
+  "GeneralDeltaIP.AstraWalks.FilteredPairs": [
+    "GeneralDeltaChallenges.AstraWalksActive",
+    "GeneralDeltaIP.AstraWalks.Objects"
+  ],
+  "GeneralDeltaIP.AstraWalks.Fixed": [
+    "GeneralDeltaIP.AstraWalks.Projection",
+    "GeneralDeltaIP.AstraWalks.Split"
+  ],
+  "GeneralDeltaIP.AstraWalks.Fleet": [
+    "GeneralDeltaIP.AstraWalks.Grid",
+    "GeneralDeltaIP.AstraWalks.ParentEnds"
+  ],
+  "GeneralDeltaIP.AstraWalks.Force": [
+    "GeneralDeltaIP.AstraWalks.Reorder",
+    "GeneralDeltaIP.FlowEquality.Border"
+  ],
+  "GeneralDeltaIP.AstraWalks.Fourier": [
+    "GeneralDeltaIP.AstraWalks.Multilinear",
+    "GeneralDeltaIP.AstraWalks.Vanishing",
+    "GeneralDeltaIP.FlowEquality.Partial"
+  ],
+  "GeneralDeltaIP.AstraWalks.Fragments": [
+    "GeneralDeltaIP.AstraWalks.LeafSize"
+  ],
+  "GeneralDeltaIP.AstraWalks.Frame": [
+    "GeneralDeltaIP.AstraWalks.Motion"
+  ],
+  "GeneralDeltaIP.AstraWalks.Free": [
+    "GeneralDeltaChallenges.AstraWalksTests"
+  ],
+  "GeneralDeltaIP.AstraWalks.FreeRows": [
+    "GeneralDeltaIP.AstraWalks.RoutesGrid"
+  ],
+  "GeneralDeltaIP.AstraWalks.FromFailure": [
+    "GeneralDeltaIP.AstraWalks.BadIndices",
+    "GeneralDeltaIP.AstraWalks.BallotRoot"
+  ],
+  "GeneralDeltaIP.AstraWalks.Frontier": [
+    "GeneralDeltaIP.AstraWalks.Costs",
+    "GeneralDeltaIP.MaximalUp.Results",
+    "GeneralDeltaIP.Paper5.Common",
+    "GeneralDeltaIP.Paper5.Slice"
+  ],
+  "GeneralDeltaIP.AstraWalks.Gaps": [
+    "GeneralDeltaIP.AstraWalks.TrackFrame"
+  ],
+  "GeneralDeltaIP.AstraWalks.GlueTiles": [
+    "GeneralDeltaIP.AstraWalks.Crawl",
+    "GeneralDeltaIP.AstraWalks.Thinning"
+  ],
+  "GeneralDeltaIP.AstraWalks.GoodBalls": [
+    "GeneralDeltaIP.AstraWalks.Rounded",
+    "GeneralDeltaIP.FlowOrder.Average"
+  ],
+  "GeneralDeltaIP.AstraWalks.GoodPool": [
+    "GeneralDeltaIP.AstraWalks.Buckets",
+    "GeneralDeltaIP.AstraWalks.Buffers",
+    "GeneralDeltaIP.AstraWalks.EarlyAverage",
+    "GeneralDeltaIP.AstraWalks.PathLoss"
+  ],
+  "GeneralDeltaIP.AstraWalks.GraphMotion": [
+    "GeneralDeltaIP.AstraWalks.Reorder",
+    "GeneralDeltaIP.AstraWalks.ResponseMotion"
+  ],
+  "GeneralDeltaIP.AstraWalks.GreedySites": [
+    "GeneralDeltaIP.AstraWalks.IsolatedSite"
+  ],
+  "GeneralDeltaIP.AstraWalks.Grid": [
+    "GeneralDeltaChallenges.AstraWalksGrid"
+  ],
+  "GeneralDeltaIP.AstraWalks.GroupTests": [
+    "GeneralDeltaIP.AstraWalks.Transversal",
+    "GeneralDeltaIP.Paper5.Indicators"
+  ],
+  "GeneralDeltaIP.AstraWalks.Grows": [
+    "GeneralDeltaChallenges.AstraWalksWedges",
+    "GeneralDeltaIP.FlowEquality.Wedge"
+  ],
+  "GeneralDeltaIP.AstraWalks.Growth": [],
+  "GeneralDeltaIP.AstraWalks.GrowthMW": [
+    "GeneralDeltaChallenges.AstraWalksTolls"
+  ],
+  "GeneralDeltaIP.AstraWalks.HeadStep": [
+    "GeneralDeltaIP.AstraWalks.Stripe"
+  ],
+  "GeneralDeltaIP.AstraWalks.Heads": [
+    "GeneralDeltaIP.AstraWalks.Requests",
+    "GeneralDeltaIP.TrimRequest.Results"
+  ],
+  "GeneralDeltaIP.AstraWalks.Heavy": [
+    "GeneralDeltaIP.AstraWalks.Pairing"
+  ],
+  "GeneralDeltaIP.AstraWalks.Horizontals": [
+    "GeneralDeltaChallenges.AstraWalksContacts"
+  ],
+  "GeneralDeltaIP.AstraWalks.Hub": [
+    "GeneralDeltaIP.AstraWalks.Extend"
+  ],
+  "GeneralDeltaIP.AstraWalks.Improve": [
+    "GeneralDeltaChallenges.AstraWalksImprove",
+    "GeneralDeltaIP.Paper6.ShoreSteps"
+  ],
+  "GeneralDeltaIP.AstraWalks.Independent": [
+    "GeneralDeltaIP.AstraWalks.Series"
+  ],
+  "GeneralDeltaIP.AstraWalks.InsideRoutes": [
+    "GeneralDeltaIP.AstraWalks.BoxGrid",
+    "GeneralDeltaIP.AstraWalks.Tape"
+  ],
+  "GeneralDeltaIP.AstraWalks.Integrate": [
+    "GeneralDeltaChallenges.AstraWalksShifts",
+    "GeneralDeltaIP.ClipMinimal.Lists"
+  ],
+  "GeneralDeltaIP.AstraWalks.IsolatedSite": [
+    "GeneralDeltaIP.AstraWalks.Baseline",
+    "GeneralDeltaIP.AstraWalks.SoundAfter"
+  ],
+  "GeneralDeltaIP.AstraWalks.Journey": [
+    "GeneralDeltaChallenges.AstraWalksJourney",
+    "GeneralDeltaIP.AstraWalks.Drum"
+  ],
+  "GeneralDeltaIP.AstraWalks.Kept": [
+    "GeneralDeltaIP.AstraWalks.Across",
+    "GeneralDeltaIP.AstraWalks.Narrow"
+  ],
+  "GeneralDeltaIP.AstraWalks.LPInput": [
+    "GeneralDeltaIP.AstraWalks.Coords"
+  ],
+  "GeneralDeltaIP.AstraWalks.LargeBlocks": [
+    "GeneralDeltaIP.AstraWalks.Nested",
+    "GeneralDeltaIP.AstraWalks.Rigidity",
+    "GeneralDeltaIP.AstraWalks.ScaleTests"
+  ],
+  "GeneralDeltaIP.AstraWalks.Leading": [
+    "GeneralDeltaIP.AstraWalks.Pairs",
+    "GeneralDeltaIP.AstraWalks.Signed"
+  ],
+  "GeneralDeltaIP.AstraWalks.LeadingAny": [
+    "GeneralDeltaChallenges.AstraWalksTensor",
+    "GeneralDeltaIP.MixedDifference.Support",
+    "GeneralDeltaIP.Paper5.Leading"
+  ],
+  "GeneralDeltaIP.AstraWalks.LeafSize": [
+    "GeneralDeltaChallenges.AstraWalksFragments"
+  ],
+  "GeneralDeltaIP.AstraWalks.Lift": [
+    "GeneralDeltaIP.AstraWalks.Routes"
+  ],
+  "GeneralDeltaIP.AstraWalks.Linkage": [
+    "GeneralDeltaIP.AstraWalks.ListCost"
+  ],
+  "GeneralDeltaIP.AstraWalks.ListCost": [
+    "GeneralDeltaIP.AstraWalks.Thin"
+  ],
+  "GeneralDeltaIP.AstraWalks.Load": [
+    "GeneralDeltaChallenges.AstraWalksContacts",
+    "GeneralDeltaIP.AstraWalks.Bridges",
+    "GeneralDeltaIP.AstraWalks.Marks",
+    "GeneralDeltaIP.AstraWalks.Segments"
+  ],
+  "GeneralDeltaIP.AstraWalks.LocalEval": [
+    "GeneralDeltaIP.AstraWalks.RankMap"
+  ],
+  "GeneralDeltaIP.AstraWalks.LongTransfers": [
+    "GeneralDeltaIP.AstraWalks.Arrival",
+    "GeneralDeltaIP.AstraWalks.OuterStub",
+    "GeneralDeltaIP.AstraWalks.UnmarkedBox"
+  ],
+  "GeneralDeltaIP.AstraWalks.Losses": [
+    "GeneralDeltaIP.AstraWalks.Marks"
+  ],
+  "GeneralDeltaIP.AstraWalks.LostChange": [
+    "GeneralDeltaIP.AstraWalks.RowLoss"
+  ],
+  "GeneralDeltaIP.AstraWalks.LostDisplays": [
+    "GeneralDeltaIP.AstraWalks.ExpandedDom",
+    "GeneralDeltaIP.AstraWalks.LostChange"
+  ],
+  "GeneralDeltaIP.AstraWalks.MW": [
+    "GeneralDeltaIP.AstraWalks.GrowthMW",
+    "GeneralDeltaIP.AstraWalks.Test"
+  ],
+  "GeneralDeltaIP.AstraWalks.MarkCode": [
+    "GeneralDeltaIP.AstraWalks.OrderCode",
+    "GeneralDeltaIP.AstraWalks.Residual",
+    "GeneralDeltaIP.AstraWalks.Tests"
+  ],
+  "GeneralDeltaIP.AstraWalks.Marked": [
+    "GeneralDeltaChallenges.AstraWalksSpecial",
+    "GeneralDeltaIP.FlowEquality.Derive",
+    "GeneralDeltaIP.FlowEquality.Partial"
+  ],
+  "GeneralDeltaIP.AstraWalks.Marking": [
+    "GeneralDeltaIP.AstraWalks.ChooseWalk"
+  ],
+  "GeneralDeltaIP.AstraWalks.Marks": [
+    "GeneralDeltaChallenges.AstraWalksMarks",
+    "GeneralDeltaIP.MarkedLinks.Results"
+  ],
+  "GeneralDeltaIP.AstraWalks.MassPrices": [
+    "GeneralDeltaIP.Paper5.Real"
+  ],
+  "GeneralDeltaIP.AstraWalks.Matched": [
+    "GeneralDeltaIP.AstraWalks.Heavy"
+  ],
+  "GeneralDeltaIP.AstraWalks.Matching": [
+    "GeneralDeltaIP.AstraWalks.Alternation",
+    "GeneralDeltaIP.AstraWalks.Complete",
+    "GeneralDeltaIP.AstraWalks.OpenSelection"
+  ],
+  "GeneralDeltaIP.AstraWalks.Maximal": [
+    "GeneralDeltaIP.AstraWalks.Segments"
+  ],
+  "GeneralDeltaIP.AstraWalks.MinCut": [
+    "GeneralDeltaChallenges.AstraWalksNetwork"
+  ],
+  "GeneralDeltaIP.AstraWalks.Mosaic": [
+    "GeneralDeltaChallenges.AstraWalksMosaic",
+    "GeneralDeltaIP.RobustMarks.Remove"
+  ],
+  "GeneralDeltaIP.AstraWalks.Motion": [
+    "GeneralDeltaChallenges.AstraWalksVariation",
+    "GeneralDeltaIP.AstraWalks.Wedges",
+    "GeneralDeltaIP.FlowEquality.Partial"
+  ],
+  "GeneralDeltaIP.AstraWalks.Multilinear": [
+    "GeneralDeltaChallenges.AstraWalksTests",
+    "GeneralDeltaIP.AstraWalks.Pfaffians"
+  ],
+  "GeneralDeltaIP.AstraWalks.Narrow": [
+    "GeneralDeltaIP.AstraWalks.Crawl"
+  ],
+  "GeneralDeltaIP.AstraWalks.Nested": [
+    "GeneralDeltaChallenges.AstraWalksDifference",
+    "GeneralDeltaIP.AstraWalks.TrimVars"
+  ],
+  "GeneralDeltaIP.AstraWalks.NestedMarks": [
+    "GeneralDeltaIP.AstraWalks.Marks",
+    "GeneralDeltaIP.RobustMarks.Results"
+  ],
+  "GeneralDeltaIP.AstraWalks.NetCharge": [
+    "GeneralDeltaIP.AstraWalks.NetLayout",
+    "GeneralDeltaIP.AstraWalks.Orderly",
+    "GeneralDeltaIP.AstraWalks.Visits"
+  ],
+  "GeneralDeltaIP.AstraWalks.NetCompress": [
+    "GeneralDeltaChallenges.AstraWalksLinkage",
+    "GeneralDeltaIP.AstraWalks.Returns"
+  ],
+  "GeneralDeltaIP.AstraWalks.NetLayout": [
+    "GeneralDeltaChallenges.AstraWalksWidth",
+    "GeneralDeltaIP.AstraWalks.Linkage",
+    "GeneralDeltaIP.Paper3.Layout"
+  ],
+  "GeneralDeltaIP.AstraWalks.NodeMenger": [
+    "GeneralDeltaIP.AstraWalks.Compress",
+    "GeneralDeltaIP.AstraWalks.Grid"
+  ],
+  "GeneralDeltaIP.AstraWalks.Objects": [
+    "GeneralDeltaIP.AstraWalks.ArcFacts",
+    "GeneralDeltaIP.AstraWalks.Complement",
+    "GeneralDeltaIP.AstraWalks.PfSum"
+  ],
+  "GeneralDeltaIP.AstraWalks.Observations": [
+    "GeneralDeltaChallenges.AstraWalksCells"
+  ],
+  "GeneralDeltaIP.AstraWalks.Obstruction": [
+    "GeneralDeltaChallenges.AstraWalksEdits",
+    "GeneralDeltaIP.AstraWalks.Offenders",
+    "GeneralDeltaIP.AstraWalks.Prefixes"
+  ],
+  "GeneralDeltaIP.AstraWalks.OddRemains": [
+    "GeneralDeltaIP.AstraWalks.OddSigns"
+  ],
+  "GeneralDeltaIP.AstraWalks.OddSigns": [
+    "GeneralDeltaIP.AstraWalks.Objects",
+    "GeneralDeltaIP.PortRounding.Results"
+  ],
+  "GeneralDeltaIP.AstraWalks.Offenders": [
+    "GeneralDeltaChallenges.AstraWalksOrderly",
+    "GeneralDeltaIP.AstraWalks.Witnesses"
+  ],
+  "GeneralDeltaIP.AstraWalks.Offsets": [
+    "GeneralDeltaIP.AstraWalks.Mosaic",
+    "GeneralDeltaIP.AstraWalks.Shorten"
+  ],
+  "GeneralDeltaIP.AstraWalks.OffsetsTests": [
+    "GeneralDeltaIP.AstraWalks.Phase"
+  ],
+  "GeneralDeltaIP.AstraWalks.OneBlock": [
+    "GeneralDeltaIP.AstraWalks.Frontier",
+    "GeneralDeltaIP.AstraWalks.Sharp",
+    "GeneralDeltaIP.AstraWalks.Supply"
+  ],
+  "GeneralDeltaIP.AstraWalks.OpenSelection": [
+    "GeneralDeltaIP.AstraWalks.Objects"
+  ],
+  "GeneralDeltaIP.AstraWalks.Optimal": [
+    "GeneralDeltaIP.AstraWalks.Progress"
+  ],
+  "GeneralDeltaIP.AstraWalks.Orbits": [
+    "GeneralDeltaChallenges.AstraWalksOrbits",
+    "GeneralDeltaIP.AstraWalks.Marks",
+    "GeneralDeltaIP.AstraWalks.Segments",
+    "GeneralDeltaIP.FlowEquality.Region"
+  ],
+  "GeneralDeltaIP.AstraWalks.OrderCode": [
+    "GeneralDeltaIP.AstraWalks.ArcCode"
+  ],
+  "GeneralDeltaIP.AstraWalks.Orderly": [
+    "GeneralDeltaIP.AstraWalks.Compatible",
+    "GeneralDeltaIP.AstraWalks.Stabbing"
+  ],
+  "GeneralDeltaIP.AstraWalks.Orders": [
+    "GeneralDeltaChallenges.AstraWalksOrders",
+    "GeneralDeltaIP.Paper6.OrderSolve",
+    "GeneralDeltaIP.Paper6.Short"
+  ],
+  "GeneralDeltaIP.AstraWalks.Orient": [
+    "GeneralDeltaIP.AstraWalks.Sides",
+    "GeneralDeltaIP.AstraWalks.Timed",
+    "GeneralDeltaIP.BothReadings.Results"
+  ],
+  "GeneralDeltaIP.AstraWalks.OuterJourney": [
+    "GeneralDeltaIP.AstraWalks.Journey",
+    "GeneralDeltaIP.AstraWalks.PortColumn"
+  ],
+  "GeneralDeltaIP.AstraWalks.OuterStub": [
+    "GeneralDeltaIP.AstraWalks.OuterJourney"
+  ],
+  "GeneralDeltaIP.AstraWalks.Packets": [
+    "GeneralDeltaIP.AstraWalks.Chains",
+    "GeneralDeltaIP.AstraWalks.Pivots"
+  ],
+  "GeneralDeltaIP.AstraWalks.PairEnds": [
+    "GeneralDeltaChallenges.AstraWalksChains"
+  ],
+  "GeneralDeltaIP.AstraWalks.Paired": [
+    "GeneralDeltaIP.AstraWalks.Orbits",
+    "GeneralDeltaIP.Paper5.Sheets"
+  ],
+  "GeneralDeltaIP.AstraWalks.Pairing": [
+    "GeneralDeltaChallenges.AstraWalksCheap"
+  ],
+  "GeneralDeltaIP.AstraWalks.Pairs": [
+    "GeneralDeltaChallenges.AstraWalksPairings"
+  ],
+  "GeneralDeltaIP.AstraWalks.Palette": [
+    "GeneralDeltaIP.AstraRegular.Ramsey",
+    "GeneralDeltaIP.AstraWalks.Rectangle"
+  ],
+  "GeneralDeltaIP.AstraWalks.ParentEnds": [
+    "GeneralDeltaIP.AstraWalks.AnchorTerm"
+  ],
+  "GeneralDeltaIP.AstraWalks.Partners": [
+    "GeneralDeltaIP.AstraWalks.Pairs"
+  ],
+  "GeneralDeltaIP.AstraWalks.Patch": [
+    "GeneralDeltaIP.AstraWalks.Detours"
+  ],
+  "GeneralDeltaIP.AstraWalks.PathLoss": [
+    "GeneralDeltaIP.AstraWalks.Fleet"
+  ],
+  "GeneralDeltaIP.AstraWalks.PathRank": [
+    "GeneralDeltaIP.AstraWalks.CompressedJoins",
+    "GeneralDeltaIP.AstraWalks.OddRemains",
+    "GeneralDeltaIP.AstraWalks.RoundRank"
+  ],
+  "GeneralDeltaIP.AstraWalks.Paths": [
+    "GeneralDeltaIP.AstraWalks.MassPrices",
+    "GeneralDeltaIP.AstraWalks.Routing"
+  ],
+  "GeneralDeltaIP.AstraWalks.PfSum": [
+    "GeneralDeltaIP.AstraWalks.Expansion",
+    "GeneralDeltaIP.AstraWalks.Reorder",
+    "GeneralDeltaIP.FlowEquality.Compare"
+  ],
+  "GeneralDeltaIP.AstraWalks.Pfaffians": [
+    "GeneralDeltaIP.AstraWalks.Alternating",
+    "GeneralDeltaIP.AstraWalks.Schur"
+  ],
+  "GeneralDeltaIP.AstraWalks.Phase": [
+    "GeneralDeltaChallenges.AstraWalksIncision",
+    "GeneralDeltaIP.AstraWalks.Collect"
+  ],
+  "GeneralDeltaIP.AstraWalks.PickCode": [
+    "GeneralDeltaIP.AstraWalks.PriceCode"
+  ],
+  "GeneralDeltaIP.AstraWalks.PieceSites": [
+    "GeneralDeltaChallenges.AstraWalksIncision",
+    "GeneralDeltaIP.AstraWalks.Crawl",
+    "GeneralDeltaIP.AstraWalks.Thinning"
+  ],
+  "GeneralDeltaIP.AstraWalks.Pivots": [
+    "GeneralDeltaIP.AstraWalks.Witnesses",
+    "GeneralDeltaIP.PiercingOne.Results",
+    "GeneralDeltaIP.PiercingTwo.Results"
+  ],
+  "GeneralDeltaIP.AstraWalks.Pools": [
+    "GeneralDeltaIP.AstraWalks.ThresholdTensor"
+  ],
+  "GeneralDeltaIP.AstraWalks.PortBalance": [
+    "GeneralDeltaIP.AstraWalks.ShrinkPort"
+  ],
+  "GeneralDeltaIP.AstraWalks.PortChoice": [
+    "GeneralDeltaIP.AstraWalks.PieceSites",
+    "GeneralDeltaIP.AstraWalks.TightGraph"
+  ],
+  "GeneralDeltaIP.AstraWalks.PortColumn": [
+    "GeneralDeltaIP.AstraWalks.FreeRows",
+    "GeneralDeltaIP.AstraWalks.PortLinks"
+  ],
+  "GeneralDeltaIP.AstraWalks.PortLinks": [
+    "GeneralDeltaIP.AstraWalks.ContractPorts",
+    "GeneralDeltaIP.AstraWalks.PortChoice"
+  ],
+  "GeneralDeltaIP.AstraWalks.Positions": [
+    "GeneralDeltaIP.AstraWalks.Maximal"
+  ],
+  "GeneralDeltaIP.AstraWalks.Potentials": [
+    "GeneralDeltaIP.AstraWalks.Fixed"
+  ],
+  "GeneralDeltaIP.AstraWalks.Prefixes": [
+    "GeneralDeltaChallenges.AstraWalksBalance"
+  ],
+  "GeneralDeltaIP.AstraWalks.Presence": [
+    "GeneralDeltaChallenges.AstraWalksSpecial",
+    "GeneralDeltaIP.AstraWalks.Alternation",
+    "GeneralDeltaIP.FlowEquality.Arrives"
+  ],
+  "GeneralDeltaIP.AstraWalks.PriceCode": [
+    "GeneralDeltaIP.AstraWalks.LPInput",
+    "GeneralDeltaIP.AstraWalks.Sweep"
+  ],
+  "GeneralDeltaIP.AstraWalks.Prices": [
+    "GeneralDeltaIP.AstraWalks.SignsLP",
+    "GeneralDeltaIP.Bid.Dual"
+  ],
+  "GeneralDeltaIP.AstraWalks.PrivateChains": [
+    "GeneralDeltaChallenges.AstraWalksCells"
+  ],
+  "GeneralDeltaIP.AstraWalks.Progress": [
+    "GeneralDeltaIP.AstraWalks.Prefixes"
+  ],
+  "GeneralDeltaIP.AstraWalks.ProjectedDom": [
+    "GeneralDeltaIP.AstraWalks.Dominated",
+    "GeneralDeltaIP.AstraWalks.RoundRank",
+    "GeneralDeltaIP.FlowEquality.PlaneCut"
+  ],
+  "GeneralDeltaIP.AstraWalks.Projection": [
+    "GeneralDeltaIP.AstraWalks.Closed",
+    "GeneralDeltaIP.FlowEquality.Words"
+  ],
+  "GeneralDeltaIP.AstraWalks.Protection": [
+    "GeneralDeltaIP.AstraWalks.Costs"
+  ],
+  "GeneralDeltaIP.AstraWalks.PulseAbstract": [
+    "GeneralDeltaIP.AstraWalks.Stuck"
+  ],
+  "GeneralDeltaIP.AstraWalks.PulseMotion": [
+    "GeneralDeltaIP.AstraWalks.FilteredPairs",
+    "GeneralDeltaIP.AstraWalks.Marked",
+    "GeneralDeltaIP.AstraWalks.Tensor",
+    "GeneralDeltaIP.AstraWalks.Theta"
+  ],
+  "GeneralDeltaIP.AstraWalks.PulseTest": [
+    "GeneralDeltaIP.AstraWalks.PulseAbstract",
+    "GeneralDeltaIP.AstraWalks.PulseMotion"
+  ],
+  "GeneralDeltaIP.AstraWalks.Quarter": [
+    "GeneralDeltaIP.AstraWalks.Orient"
+  ],
+  "GeneralDeltaIP.AstraWalks.Quotient": [
+    "GeneralDeltaIP.AstraWalks.Series"
+  ],
+  "GeneralDeltaIP.AstraWalks.Radii": [
+    "GeneralDeltaChallenges.AstraWalksRadii",
+    "GeneralDeltaIP.AstraWalks.Cells",
+    "GeneralDeltaIP.FlowOrder.Average"
+  ],
+  "GeneralDeltaIP.AstraWalks.RankMap": [
+    "GeneralDeltaIP.AstraWalks.Specialize"
+  ],
+  "GeneralDeltaIP.AstraWalks.Rational": [
+    "GeneralDeltaIP.AstraWalks.Independent",
+    "GeneralDeltaIP.AstraWalks.Quotient"
+  ],
+  "GeneralDeltaIP.AstraWalks.Reachable": [
+    "GeneralDeltaIP.AstraWalks.Optimal",
+    "GeneralDeltaIP.ReachCode.VisitCode",
+    "GeneralDeltaIP.WalkCode.Matrix"
+  ],
+  "GeneralDeltaIP.AstraWalks.ReachableSheet": [
+    "GeneralDeltaIP.AstraWalks.AnchorTerm",
+    "GeneralDeltaIP.AstraWalks.Tape"
+  ],
+  "GeneralDeltaIP.AstraWalks.Reading": [
+    "GeneralDeltaChallenges.AstraWalksChains",
+    "GeneralDeltaIP.AstraWalks.Compatible"
+  ],
+  "GeneralDeltaIP.AstraWalks.Recover": [
+    "GeneralDeltaIP.AstraWalks.Slots"
+  ],
+  "GeneralDeltaIP.AstraWalks.Rectangle": [
+    "GeneralDeltaIP.AstraWalks.Strips"
+  ],
+  "GeneralDeltaIP.AstraWalks.RectangleK": [
+    "GeneralDeltaIP.AstraWalks.Horizontals",
+    "GeneralDeltaIP.AstraWalks.Quarter",
+    "GeneralDeltaIP.SideCount.Results"
+  ],
+  "GeneralDeltaIP.AstraWalks.Reduce": [
+    "GeneralDeltaChallenges.AstraWalksRational"
+  ],
+  "GeneralDeltaIP.AstraWalks.RegionArm": [
+    "GeneralDeltaChallenges.AstraWalksDependent",
+    "GeneralDeltaIP.AstraWalks.ArcFacts",
+    "GeneralDeltaIP.AstraWalks.Switching",
+    "GeneralDeltaIP.FlowEquality.Dom"
+  ],
+  "GeneralDeltaIP.AstraWalks.RegionCover": [
+    "GeneralDeltaIP.AstraWalks.BranchCount"
+  ],
+  "GeneralDeltaIP.AstraWalks.Regular": [
+    "GeneralDeltaIP.AstraWalks.Separate"
+  ],
+  "GeneralDeltaIP.AstraWalks.Reorder": [
+    "GeneralDeltaChallenges.AstraWalksLinks",
+    "GeneralDeltaIP.FlowEquality.Specialize",
+    "GeneralDeltaIP.FlowEquality.WickSwap"
+  ],
+  "GeneralDeltaIP.AstraWalks.Requests": [
+    "GeneralDeltaIP.AstraWalks.DenseFence",
+    "GeneralDeltaIP.Simultaneous.Results"
+  ],
+  "GeneralDeltaIP.AstraWalks.Residual": [
+    "GeneralDeltaIP.AstraWalks.CutMarks"
+  ],
+  "GeneralDeltaIP.AstraWalks.Resize": [
+    "GeneralDeltaChallenges.AstraWalksBlocks",
+    "GeneralDeltaIP.AstraWalks.Protection",
+    "GeneralDeltaIP.MixedDifference.Results"
+  ],
+  "GeneralDeltaIP.AstraWalks.ResponseMotion": [
+    "GeneralDeltaIP.AstraWalks.Frame"
+  ],
+  "GeneralDeltaIP.AstraWalks.Restriction": [
+    "GeneralDeltaChallenges.AstraWalksAlternating",
+    "GeneralDeltaIP.Binary.Metric"
+  ],
+  "GeneralDeltaIP.AstraWalks.ReturnNetwork": [
+    "GeneralDeltaIP.AstraWalks.InsideRoutes",
+    "GeneralDeltaIP.AstraWalks.TripDetection"
+  ],
+  "GeneralDeltaIP.AstraWalks.ReturnPaths": [
+    "GeneralDeltaIP.AstraWalks.Bundle",
+    "GeneralDeltaIP.AstraWalks.Splice",
+    "GeneralDeltaIP.AstraWalks.Windows"
+  ],
+  "GeneralDeltaIP.AstraWalks.Returns": [
+    "GeneralDeltaIP.AstraWalks.Ancestor"
+  ],
+  "GeneralDeltaIP.AstraWalks.Rigidity": [
+    "GeneralDeltaIP.AstraWalks.Marked",
+    "GeneralDeltaIP.AstraWalks.SideRank",
+    "GeneralDeltaIP.AstraWalks.TrimVars",
+    "GeneralDeltaIP.FlowEquality.Scale"
+  ],
+  "GeneralDeltaIP.AstraWalks.Rings": [
+    "GeneralDeltaChallenges.AstraWalksGrid",
+    "GeneralDeltaIP.AstraWalks.Grid",
+    "GeneralDeltaIP.AstraWalks.Growth",
+    "GeneralDeltaIP.Paper5.Walls"
+  ],
+  "GeneralDeltaIP.AstraWalks.Robust": [
+    "GeneralDeltaChallenges.AstraWalksTolls",
+    "GeneralDeltaIP.AstraWalks.Cheap"
+  ],
+  "GeneralDeltaIP.AstraWalks.RootDrum": [
+    "GeneralDeltaIP.AstraWalks.Collect"
+  ],
+  "GeneralDeltaIP.AstraWalks.RoundRank": [
+    "GeneralDeltaIP.FlowEquality.Link"
+  ],
+  "GeneralDeltaIP.AstraWalks.Rounded": [
+    "GeneralDeltaChallenges.AstraWalksPortions"
+  ],
+  "GeneralDeltaIP.AstraWalks.Rounding": [
+    "GeneralDeltaIP.AstraWalks.Bands"
+  ],
+  "GeneralDeltaIP.AstraWalks.Routes": [
+    "GeneralDeltaIP.AstraWalks.Coarea"
+  ],
+  "GeneralDeltaIP.AstraWalks.RoutesGrid": [
+    "GeneralDeltaIP.AstraWalks.Across"
+  ],
+  "GeneralDeltaIP.AstraWalks.Routing": [
+    "GeneralDeltaChallenges.AstraWalksPaths",
+    "GeneralDeltaIP.Paper6.ShoreSteps"
+  ],
+  "GeneralDeltaIP.AstraWalks.RowLoss": [
+    "GeneralDeltaIP.AstraWalks.VertexSets",
+    "GeneralDeltaIP.FlowEquality.Lost"
+  ],
+  "GeneralDeltaIP.AstraWalks.Runs": [
+    "GeneralDeltaIP.AstraWalks.Adjacent",
+    "GeneralDeltaIP.AstraWalks.Reading"
+  ],
+  "GeneralDeltaIP.AstraWalks.Sample": [
+    "GeneralDeltaIP.AstraWalks.GrowthMW",
+    "GeneralDeltaIP.AstraWalks.Robust"
+  ],
+  "GeneralDeltaIP.AstraWalks.SampleCode": [
+    "GeneralDeltaIP.AstraWalks.Sample"
+  ],
+  "GeneralDeltaIP.AstraWalks.ScaleLP": [],
+  "GeneralDeltaIP.AstraWalks.ScaleTests": [
+    "GeneralDeltaIP.AstraWalks.WholeRank",
+    "GeneralDeltaIP.FlowEquality.WickRatio"
+  ],
+  "GeneralDeltaIP.AstraWalks.ScaledBalls": [
+    "GeneralDeltaChallenges.AstraWalksCells",
+    "GeneralDeltaIP.FlowOrder.Distance"
+  ],
+  "GeneralDeltaIP.AstraWalks.Schur": [
+    "GeneralDeltaChallenges.AstraWalksAlternating",
+    "GeneralDeltaIP.FlowEquality.Border"
+  ],
+  "GeneralDeltaIP.AstraWalks.Sector": [
+    "GeneralDeltaIP.AstraWalks.DrumFact",
+    "GeneralDeltaIP.AstraWalks.DrumRoute"
+  ],
+  "GeneralDeltaIP.AstraWalks.Sectors": [
+    "GeneralDeltaIP.AstraWalks.RootDrum",
+    "GeneralDeltaIP.AstraWalks.StandardBoxes",
+    "GeneralDeltaIP.AstraWalks.Subrectangle"
+  ],
+  "GeneralDeltaIP.AstraWalks.Segments": [
+    "GeneralDeltaIP.AstraWalks.Extend"
+  ],
+  "GeneralDeltaIP.AstraWalks.SelectedHeads": [
+    "GeneralDeltaIP.AstraWalks.GoodBalls"
+  ],
+  "GeneralDeltaIP.AstraWalks.Separate": [
+    "GeneralDeltaChallenges.AstraWalksRational"
+  ],
+  "GeneralDeltaIP.AstraWalks.Series": [
+    "GeneralDeltaIP.AstraWalks.Reduce",
+    "GeneralDeltaIP.AstraWalks.Regular"
+  ],
+  "GeneralDeltaIP.AstraWalks.Sharp": [
+    "GeneralDeltaIP.ActiveTile.Results",
+    "GeneralDeltaIP.AstraWalks.Costs"
+  ],
+  "GeneralDeltaIP.AstraWalks.Shift": [
+    "GeneralDeltaIP.AstraWalks.Potentials"
+  ],
+  "GeneralDeltaIP.AstraWalks.Shifts": [
+    "GeneralDeltaChallenges.AstraWalksShifts",
+    "GeneralDeltaIP.AstraWalks.Support"
+  ],
+  "GeneralDeltaIP.AstraWalks.Shortcut": [
+    "GeneralDeltaIP.AstraWalks.NetCompress"
+  ],
+  "GeneralDeltaIP.AstraWalks.Shorten": [
+    "GeneralDeltaChallenges.AstraWalksShifts"
+  ],
+  "GeneralDeltaIP.AstraWalks.Shrink": [
+    "GeneralDeltaIP.AstraWalks.Resize",
+    "GeneralDeltaIP.RemovalSum.Results"
+  ],
+  "GeneralDeltaIP.AstraWalks.ShrinkPort": [
+    "GeneralDeltaChallenges.AstraWalksSplitPorts"
+  ],
+  "GeneralDeltaIP.AstraWalks.Side": [
+    "GeneralDeltaIP.AstraWalks.Sectors"
+  ],
+  "GeneralDeltaIP.AstraWalks.SideRank": [
+    "GeneralDeltaChallenges.AstraWalksDifference",
+    "GeneralDeltaIP.AstraWalks.Restriction"
+  ],
+  "GeneralDeltaIP.AstraWalks.Sides": [
+    "GeneralDeltaIP.AstraWalks.Attach",
+    "GeneralDeltaIP.TimeExceptions.Results"
+  ],
+  "GeneralDeltaIP.AstraWalks.Signed": [
+    "GeneralDeltaChallenges.AstraWalksPairings"
+  ],
+  "GeneralDeltaIP.AstraWalks.SignsLP": [
+    "GeneralDeltaChallenges.AstraWalksBalance",
+    "GeneralDeltaIP.NumberLP.Results"
+  ],
+  "GeneralDeltaIP.AstraWalks.Simultaneous": [
+    "GeneralDeltaIP.AstraWalks.Requests"
+  ],
+  "GeneralDeltaIP.AstraWalks.SiteGauge": [
+    "GeneralDeltaChallenges.AstraWalksActive",
+    "GeneralDeltaIP.AstraWalks.Coordinates",
+    "GeneralDeltaIP.AstraWalks.Marked",
+    "GeneralDeltaIP.AstraWalks.Switching",
+    "GeneralDeltaIP.FlowEquality.Negative"
+  ],
+  "GeneralDeltaIP.AstraWalks.Slim": [
+    "GeneralDeltaIP.AstraWalks.CutOut",
+    "GeneralDeltaIP.AstraWalks.GlueTiles",
+    "GeneralDeltaIP.AstraWalks.Offsets"
+  ],
+  "GeneralDeltaIP.AstraWalks.Slots": [
+    "GeneralDeltaChallenges.AstraWalksContacts",
+    "GeneralDeltaIP.TimeChoice.Results"
+  ],
+  "GeneralDeltaIP.AstraWalks.SmallCut": [
+    "GeneralDeltaIP.AstraWalks.PathRank",
+    "GeneralDeltaIP.AstraWalks.SideRank",
+    "GeneralDeltaIP.AstraWalks.Stripe"
+  ],
+  "GeneralDeltaIP.AstraWalks.SoundAfter": [
+    "GeneralDeltaIP.AstraWalks.ExpandedDom",
+    "GeneralDeltaIP.AstraWalks.RegionCover"
+  ],
+  "GeneralDeltaIP.AstraWalks.SparseCycles": [
+    "GeneralDeltaChallenges.AstraWalksDependent"
+  ],
+  "GeneralDeltaIP.AstraWalks.Specialize": [
+    "GeneralDeltaChallenges.AstraWalksSpecial",
+    "GeneralDeltaIP.AstraWalks.Rational"
+  ],
+  "GeneralDeltaIP.AstraWalks.Splice": [
+    "GeneralDeltaIP.AstraWalks.Matched",
+    "GeneralDeltaIP.AstraWalks.Paths"
+  ],
+  "GeneralDeltaIP.AstraWalks.Split": [
+    "GeneralDeltaIP.AstraWalks.Support"
+  ],
+  "GeneralDeltaIP.AstraWalks.Spoils": [
+    "GeneralDeltaIP.AstraWalks.FreeRows",
+    "GeneralDeltaIP.AstraWalks.Tag"
+  ],
+  "GeneralDeltaIP.AstraWalks.Stabbing": [
+    "GeneralDeltaIP.AstraWalks.Pivots",
+    "GeneralDeltaIP.AstraWalks.Subdivision"
+  ],
+  "GeneralDeltaIP.AstraWalks.Stabilize": [
+    "GeneralDeltaIP.AstraWalks.LocalEval",
+    "GeneralDeltaIP.AstraWalks.Nested"
+  ],
+  "GeneralDeltaIP.AstraWalks.Stamps": [
+    "GeneralDeltaChallenges.AstraWalksSector",
+    "GeneralDeltaIP.AstraWalks.Crawl"
+  ],
+  "GeneralDeltaIP.AstraWalks.StandardBoxes": [
+    "GeneralDeltaIP.AstraWalks.Mosaic"
+  ],
+  "GeneralDeltaIP.AstraWalks.Steps": [
+    "GeneralDeltaIP.AstraWalks.Digits",
+    "GeneralDeltaIP.AstraWalks.Improve"
+  ],
+  "GeneralDeltaIP.AstraWalks.Street": [
+    "GeneralDeltaIP.AstraWalks.Shortcut"
+  ],
+  "GeneralDeltaIP.AstraWalks.Stripe": [
+    "GeneralDeltaChallenges.AstraWalksDifference",
+    "GeneralDeltaIP.AstraWalks.OddSigns",
+    "GeneralDeltaIP.FlowEquality.Access"
+  ],
+  "GeneralDeltaIP.AstraWalks.Strips": [
+    "GeneralDeltaChallenges.AstraWalksWitnesses",
+    "GeneralDeltaIP.AstraWalks.Positions"
+  ],
+  "GeneralDeltaIP.AstraWalks.Stuck": [
+    "GeneralDeltaIP.AstraWalks.AvoidZeros",
+    "GeneralDeltaIP.AstraWalks.Theta"
+  ],
+  "GeneralDeltaIP.AstraWalks.Subdivision": [
+    "GeneralDeltaChallenges.AstraWalksOrderly",
+    "GeneralDeltaIP.AstraWalks.Strips"
+  ],
+  "GeneralDeltaIP.AstraWalks.Subrectangle": [
+    "GeneralDeltaIP.AstraWalks.Slim"
+  ],
+  "GeneralDeltaIP.AstraWalks.Supply": [
+    "GeneralDeltaChallenges.AstraWalksBlocks",
+    "GeneralDeltaIP.AstraWalks.Costs",
+    "GeneralDeltaIP.Paper5.TensorMany",
+    "GeneralDeltaIP.PolynomialHits.Return"
+  ],
+  "GeneralDeltaIP.AstraWalks.Support": [
+    "GeneralDeltaIP.AstraWalks.Orbits",
+    "GeneralDeltaIP.AstraWalks.Width"
+  ],
+  "GeneralDeltaIP.AstraWalks.Sweep": [
+    "GeneralDeltaIP.AstraWalks.Rounding"
+  ],
+  "GeneralDeltaIP.AstraWalks.Switches": [
+    "GeneralDeltaIP.AstraWalks.ContactWalks",
+    "GeneralDeltaIP.AstraWalks.EndWalks"
+  ],
+  "GeneralDeltaIP.AstraWalks.Switching": [
+    "GeneralDeltaIP.AstraWalks.Closed"
+  ],
+  "GeneralDeltaIP.AstraWalks.Tag": [
+    "GeneralDeltaIP.AstraWalks.Damage",
+    "GeneralDeltaIP.AstraWalks.Mosaic"
+  ],
+  "GeneralDeltaIP.AstraWalks.Tape": [
+    "GeneralDeltaIP.AstraWalks.Grid",
+    "GeneralDeltaIP.AstraWalks.Journey",
+    "GeneralDeltaIP.AstraWalks.Tag"
+  ],
+  "GeneralDeltaIP.AstraWalks.Tensor": [
+    "GeneralDeltaIP.AstraWalks.AvoidZeros"
+  ],
+  "GeneralDeltaIP.AstraWalks.TensorBounds": [
+    "GeneralDeltaIP.AstraWalks.Pools"
+  ],
+  "GeneralDeltaIP.AstraWalks.Test": [
+    "GeneralDeltaIP.AstraWalks.Dijkstra"
+  ],
+  "GeneralDeltaIP.AstraWalks.Tests": [
+    "GeneralDeltaIP.AstraWalks.Balance",
+    "GeneralDeltaIP.AstraWalks.CoverCode"
+  ],
+  "GeneralDeltaIP.AstraWalks.Theta": [
+    "GeneralDeltaIP.AstraWalks.Coordinates",
+    "GeneralDeltaIP.AstraWalks.DerivePair",
+    "GeneralDeltaIP.FlowEquality.Joint"
+  ],
+  "GeneralDeltaIP.AstraWalks.Thin": [
+    "GeneralDeltaIP.AstraWalks.Street"
+  ],
+  "GeneralDeltaIP.AstraWalks.Thinning": [
+    "GeneralDeltaIP.AstraWalks.Integrate",
+    "GeneralDeltaIP.AstraWalks.Shifts",
+    "GeneralDeltaIP.AstraWalks.Shorten"
+  ],
+  "GeneralDeltaIP.AstraWalks.Threshold": [
+    "GeneralDeltaChallenges.AstraWalksContacts"
+  ],
+  "GeneralDeltaIP.AstraWalks.ThresholdTensor": [
+    "GeneralDeltaChallenges.AstraWalksTensor",
+    "GeneralDeltaIP.Paper5.TensorTwo"
+  ],
+  "GeneralDeltaIP.AstraWalks.TightGraph": [
+    "GeneralDeltaIP.AstraWalks.Crawl"
+  ],
+  "GeneralDeltaIP.AstraWalks.Timed": [
+    "GeneralDeltaIP.AstraWalks.Recover"
+  ],
+  "GeneralDeltaIP.AstraWalks.Tolls": [
+    "GeneralDeltaIP.AstraWalks.SampleCode",
+    "GeneralDeltaIP.AstraWalks.ScaleLP",
+    "GeneralDeltaIP.Paper6.Tolls"
+  ],
+  "GeneralDeltaIP.AstraWalks.TrackFrame": [
+    "GeneralDeltaIP.AstraWalks.Runs"
+  ],
+  "GeneralDeltaIP.AstraWalks.Transversal": [
+    "GeneralDeltaChallenges.AstraWalksTransversal",
+    "GeneralDeltaIP.Paper5.Cube",
+    "GeneralDeltaIP.Paper5.Reward"
+  ],
+  "GeneralDeltaIP.AstraWalks.TrimVars": [
+    "GeneralDeltaIP.AstraWalks.Specialize",
+    "GeneralDeltaIP.FlowEquality.Loss"
+  ],
+  "GeneralDeltaIP.AstraWalks.TripDetection": [
+    "GeneralDeltaIP.AstraWalks.Approach"
+  ],
+  "GeneralDeltaIP.AstraWalks.Turn": [
+    "GeneralDeltaIP.AstraWalks.RoutesGrid",
+    "GeneralDeltaIP.AstraWalks.TightGraph"
+  ],
+  "GeneralDeltaIP.AstraWalks.UnitDet": [
+    "GeneralDeltaIP.AstraWalks.Annihilate"
+  ],
+  "GeneralDeltaIP.AstraWalks.UnmarkedBox": [
+    "GeneralDeltaIP.AstraWalks.OffsetsTests",
+    "GeneralDeltaIP.AstraWalks.StandardBoxes"
+  ],
+  "GeneralDeltaIP.AstraWalks.Unroll": [
+    "GeneralDeltaIP.AstraWalks.Stamps"
+  ],
+  "GeneralDeltaIP.AstraWalks.Vanishing": [
+    "GeneralDeltaChallenges.AstraWalksTests",
+    "GeneralDeltaIP.AstraWalks.Matching"
+  ],
+  "GeneralDeltaIP.AstraWalks.Variation": [
+    "GeneralDeltaIP.AstraWalks.GraphMotion"
+  ],
+  "GeneralDeltaIP.AstraWalks.VertexGauge": [
+    "GeneralDeltaIP.AstraWalks.SiteGauge"
+  ],
+  "GeneralDeltaIP.AstraWalks.VertexSets": [
+    "GeneralDeltaIP.AstraWalks.PulseTest",
+    "GeneralDeltaIP.AstraWalks.VertexGauge"
+  ],
+  "GeneralDeltaIP.AstraWalks.ViaLink": [
+    "GeneralDeltaChallenges.AstraWalksSpecial",
+    "GeneralDeltaIP.AstraWalks.Alternation"
+  ],
+  "GeneralDeltaIP.AstraWalks.Visits": [
+    "GeneralDeltaIP.AstraWalks.Positions"
+  ],
+  "GeneralDeltaIP.AstraWalks.WalkExpansion": [
+    "GeneralDeltaIP.AstraWalks.Marked",
+    "GeneralDeltaIP.AstraWalks.Presence",
+    "GeneralDeltaIP.AstraWalks.TrimVars",
+    "GeneralDeltaIP.AstraWalks.ViaLink"
+  ],
+  "GeneralDeltaIP.AstraWalks.Weave": [
+    "GeneralDeltaIP.AstraWalks.Packets"
+  ],
+  "GeneralDeltaIP.AstraWalks.Wedges": [
+    "GeneralDeltaIP.AstraWalks.Grows",
+    "GeneralDeltaIP.AstraWalks.UnitDet"
+  ],
+  "GeneralDeltaIP.AstraWalks.WholeRank": [
+    "GeneralDeltaIP.AstraWalks.SideRank"
+  ],
+  "GeneralDeltaIP.AstraWalks.Width": [
+    "GeneralDeltaIP.AstraWalks.Hub",
+    "GeneralDeltaIP.AstraWalks.NetCharge"
+  ],
+  "GeneralDeltaIP.AstraWalks.Windows": [
+    "GeneralDeltaIP.AstraWalks.Heavy"
+  ],
+  "GeneralDeltaIP.AstraWalks.Witnesses": [
+    "GeneralDeltaIP.AstraWalks.Palette"
+  ],
+  "GeneralDeltaIP.AstraWalks.ZeroSide": [
+    "GeneralDeltaIP.AstraWalks.Departed",
+    "GeneralDeltaIP.AstraWalks.HeadStep"
   ],
   "GeneralDeltaIP.Atoms.Results": [
     "GeneralDeltaChallenges.Atoms",
@@ -15949,7 +21084,7 @@
     "GeneralDeltaIP.TerminalProduct.Results"
   ],
   "GeneralDeltaIP.Paper1.WindowCode": [
-    "GeneralDeltaIP.Paper1.Translation"
+    "GeneralDeltaIP.AstraBoxes.Radix"
   ],
   "GeneralDeltaIP.Paper2.BareissBasis": [
     "GeneralDeltaChallenges.Paper2BareissRank",
@@ -27970,6 +33105,6 @@
     "GeneralDeltaIP.Saturation.RankLoss"
   ],
   "challenge-general-delta": [
-    "GeneralDeltaChallenges.Main"
+    "GeneralDeltaChallenges.AstraMain"
   ]
 }

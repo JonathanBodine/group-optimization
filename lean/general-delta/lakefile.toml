@@ -7,6 +7,22 @@ name = "trimodular"
 path = "../trimodular"
 
 [[lean_lib]]
+name = "Schoenflies"
+srcDir = "vendor"
+roots = ["Schoenflies"]
+globs = ["Schoenflies.+"]
+allowNonModules = true
+leanOptions = {relaxedAutoImplicit = false, maxSynthPendingDepth = 3}
+
+[[lean_lib]]
+name = "GraphMinor"
+srcDir = "vendor"
+roots = ["GraphMinor"]
+globs = ["GraphMinor.+"]
+allowNonModules = true
+leanOptions = {pp.unicode.fun = true, autoImplicit = false, relaxedAutoImplicit = false}
+
+[[lean_lib]]
 name = "GeneralDeltaChallenges"
 globs = ["GeneralDeltaChallenges.+"]
 allowNonModules = true

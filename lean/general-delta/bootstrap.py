@@ -9,6 +9,7 @@ import argparse
 import json
 from pathlib import Path
 import shutil
+import subprocess
 import sys
 import tempfile
 
@@ -31,6 +32,24 @@ finally:
     sys.path.pop(0)
 
 
+SCHOENFLIES = "05a43d29cde026618777db3d4e4316204ccca237"
+GRAPH_MINOR = "6b9cb9ddc400e857e358d92034f1211eb2ca7bee"
+
+
+def check_graph_minor():
+    tree, count = papers.snapshot(HERE / "vendor" / "GraphMinor")
+    if (tree, count) != ("cfb23afb47176bacc6c6d546d72fa8948d75382a", 3531):
+        raise SystemExit("The pinned Graph Minors sources changed")
+    return {"upstream": GRAPH_MINOR, "tree": tree, "files": count}
+
+
+def check_topology():
+    tree, count = papers.snapshot(HERE / "vendor" / "Schoenflies")
+    if (tree, count) != ("2814c3471e0ce46a0dadc05fbfbf40511763a4f1", 128):
+        raise SystemExit("The pinned Jordan–Schönflies sources changed")
+    return {"upstream": SCHOENFLIES, "tree": tree, "files": count}
+
+
 def check(project=TRIM):
     if (papers.REV, papers.TREE, low_memory.TREE) != (RELEASE, ORIGINAL, PARTITION):
         raise SystemExit("Dependency pins in the trimodular checkout changed")
@@ -46,7 +65,8 @@ def check(project=TRIM):
     actual, files = papers.snapshot(dep)
     if actual not in {ORIGINAL, PARTITION}:
         raise SystemExit(f"Unrecognized dependency tree {actual}")
-    return {"trimodular": TRIM_REV, "source_trees": TRIM_TREES, "papers": RELEASE,
+    return {"schoenflies": check_topology(), "graph_minor": check_graph_minor(),
+            "trimodular": TRIM_REV, "source_trees": TRIM_TREES, "papers": RELEASE,
             "tree": actual, "files": files, "variant": "original" if actual == ORIGINAL
             else "partitioned private proofs"}
 
@@ -75,7 +95,13 @@ def main():
     group.add_argument("--check", action="store_true")
     args = parser.parse_args()
     if not args.check:
-        papers.main()
+        # A public checkout can reconstruct the pinned tree from its own
+        # history. Keep that script's local revision override in its process.
+        public = TRIM / "bootstrap" / "prepare.py"
+        if public.is_file():
+            subprocess.run([sys.executable, "-B", str(public)], check=True)
+        else:
+            papers.main()
     print(json.dumps(check(), indent=2))
     if args.low_memory:
         prepare_partition()

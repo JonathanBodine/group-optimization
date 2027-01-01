@@ -1,73 +1,340 @@
-Number	Kind	Page	Title
-1.3	Theorem	5	Strongly polynomial Δ-modular integer programming
-1.5	Theorem	6	Labelled box optimization and least-modulus affine pricing
-2.3	Proposition	11	Duality, metric properties, and 2-adic calculus
-2.4	Theorem	13	Fraction-free Bareiss elimination, Cramer bordering, and Euclidean HNF
-2.5	Lemma	14	Short flag bases and surjective lattice equations
-2.6	Theorem	16	Common lattice quotient and intersection/sum cap bounds
-2.7	Theorem	17	Short-price rounding and certifying LP
-2.8	Lemma	19	Camion signing and constructive network recognition
-2.9	Lemma	20	Triangle unsplitting and signed TU factorization
-2.10	Lemma	21	Bounded-order pivot-closure cut search and TU recognition
-2.11	Lemma	22	Non-crossing 3-edge cuts and cographic star refinement
-2.12	Theorem	23	Linear-size signed laminar sum trees and coupled TU kernels
-3.1	Theorem	25	Bounded binary regular distance
-3.2	Theorem	26	2-adic flag-nonregularity bound and branch-width comparison
-3.3	Proposition	26	Linear regular-distance bound at bounded branch-width
-3.4	Lemma	27	Local comparison bound and exact finite-size replacement
-3.5	Corollary	28	Minimal counterexample cut concentration
-3.7	Proposition	29	Regular-piece attachment, internally 4-connected reduction, and compression stability
-3.8	Lemma	32	Spanning-clique structure and regular distance
-3.9	Lemma	33	Modular binary cliques and triangle-cell decomposition
-3.10	Corollary	34	Pair-join exclusion under compression stability
-3.11	Lemma	34	Two-disjoint-column-basis prediction
-3.12	Lemma	34	Rooted sets and adjacent spares in a clique model
-3.13	Lemma	35	Simultaneous pair repair for binary relations
-3.14	Theorem	36	Uniform triangle-display approximation and clique exclusion
-3.15	Lemma	37	Linear size, exact d-strand restrictions, and strand pruning under grid exclusions
-3.16	Theorem	38	Binary grid minors and exact rational subdivided-wall projections
-3.17	Lemma	41	Sparsity of separated square-grid readings
-3.18	Lemma	41	Polynomial-time simultaneous block decomposition
-3.19	Theorem	42	Localized binary display and proportional regular square patch
-3.20	Lemma	43	Flat dividing subwalls and rural divisions
-3.21	Theorem	45	From localized regular patch to Plane or Layered configurations
-3.22	Lemma	46	Two-interval hitting andk-track linear layouts
-3.23	Lemma	46	Bounded linear width for nonvanishing Schur-response charts
-3.24	Lemma	47	Laminar/sparse-difference interpolation and grid boundary rank bounds
-3.25	Theorem	49	Plane and Layered spaces lie near pair joins
-4.2	Theorem	51	Strongly polynomial structured rational approximation
-4.3	Lemma	51	Strongly polynomial basis shortening
-4.4	Lemma	51	Deterministic graphic binary approximation
-4.5	Theorem	52	Explicit regular binary recovery
-4.6	Lemma	53	Center–wing view of a TU sum tree
-4.7	Lemma	53	Cap descent or center pruning
-4.8	Lemma	54	Simultaneous signing of connected port-extended TU blocks
-4.9	Lemma	55	Exact minor-set invariance under connected TU-block substitution
-4.10	Theorem	55	Exact-relation grounded signed incidence lifting
-5.1	Theorem	59	Self-contained directed cylindrical wall theorem
-5.2	Lemma	60	Bramble quotient reduction for rooted walls
-5.3	Theorem	61	Subgroup-transversal Erdős–Pósa theorem for directed multigraphs
-5.4	Lemma	62	Pfaffian port-walk Erdős–Pósa lemma
-5.5	Theorem	63	Signed-pair binary-vs-lift gain-spectrum Erdős–Pósa theorem
-5.6	Lemma	65	Multi-prime tensor nonvanishing, common-value cubes, and group indicator lifting
-5.7	Theorem	66	Multi-prime set-lattice transversal theorem
-5.8	Theorem	66	Bounded-arity uncrossing set-lattice transversal theorem
-5.9	Lemma	67	Group-convolution submodularity of TU three-terminal tables
-6.1	Theorem	68	Localization and coherent signed TU block box oracles
-6.2	Lemma	69	Two-sided abelian-group constructive exchange and concave proximity
-6.3	Theorem	70	Exact arity reduction and negative-cycle minor spectrum
-6.4	Lemma	72	Step-exchange tables, local truncation, and potential/flow proximity
-6.5	Lemma	73	Planar three-terminal flow and tension realizations
-6.6	Lemma	73	Weighted stable-set pricing and simultaneous labelled stable-set lists
-6.7	Theorem	74	Simultaneous lists for signed-pair potential systems with three-terminal tables
-6.8	Lemma	75	Ternary-LP cut certificates, multiplicative-weights tolls, and ordered-partition DAGs
-6.9	Theorem	76	Strongly polynomial signed-balance three-terminal exchange solver
-6.10	Proposition	77	Strongly polynomial TU labelled box optimization
-7.1	Theorem	79	Priced box interpolation from bounded conformal splitting
-7.2	Lemma	80	Longest-partition conformal splitting test and zero-gain Graver bound
-7.3	Lemma	81	Elementary flatness and interior residue-lattice gain attainment
-7.4	Lemma	82	Fractional vs. integral packing of positive TU circuits
-7.5	Proposition	83	Zero-residue word-gain width transfer on TU kernel boxes
-7.6	Theorem	85	Binary rounding on TU sections and signed-copy conformal splitting
-7.7	Lemma	87	Bounded zero-pinning to a TU kernel on coherent signed TU kernel blocks
-7.8	Lemma	88	TU section selection on signed potential copies
+Number	Kind	Title	Page	Anchor	File	Line	Label	StatementSHA256
+1.1	Theorem	Δ-modular integer programming	5	theorem.1.1	intro.tex	157	thm:main	f26cc6d32af6f9f8df6cd4de38dc7c41dc5d10c24c9fe45767c68260a80681a9
+1.2	Theorem	Box problems at bounded maximal-minor ratio	7	theorem.1.2	intro.tex	245	thm:box	6b32e08a81579667af2321a6a8c058afab98cabf66cb675f0107662ee6569e12
+1.3	Theorem	Spaces along a tree	7	theorem.1.3	intro.tex	287	thm:tree	6083fd02e57563855b18db4ab87b5108d39f51bcfe5cc865b7bae7bbd5104503
+1.4	Corollary	Least-modulus pricing for the box problem	9	corollary.1.4	intro.tex	418	cor:box:pricing	9cfba7081b7930e40d005b3dbefa19f887d644516f21571ea37e2780b0efbb09
+2.1	Lemma	Distances	14	lemma.2.1	partI.tex	66	lem:prelim:dist	1683c7dc9b4aedc2ec73bb907328abe534c84b9c4a18bd309f12de516ce30b4f
+2.2	Lemma	Regular spaces	14	lemma.2.2	partI.tex	92	lem:prelim:regular	c5615caf049b0ac498885e31c897e74979320c622b23a10b2c0adc1705edb8a2
+2.3	Lemma	Lattice bases and duality	15	lemma.2.3	partI.tex	139	lem:prelim:lattice	101eea9fc9e6094daadef4c9bce23c7646d99f42dd677905ac4be1750fbf4540
+2.4	Lemma	Charts and small bases	16	lemma.2.4	partI.tex	190	lem:prelim:chart	8c63e29d8e89ae5e72cf6accf84f2b5741822375b331c6b0a23d629ce601fb19
+2.5	Lemma	Projections, sections and reduction modulo a prime	16	lemma.2.5	partI.tex	212	lem:prelim:minors	b630b32ca5df604e713c5643122299e4ab9fdb5ebc1e9f542e452900ebda38bf
+2.6	Lemma	Intersections and sums	17	lemma.2.6	partI.tex	261	lem:prelim:meet	b20af5ea94aec1fbc40aebff682f0d953984f68ede86e3d73836e5041e7712f5
+2.7	Lemma	Lattice bases and equations with small entries	18	lemma.2.7	partI.tex	290	lem:prelim:short	84c776260009896281a173b50611698ab50bca945719161e22988759f10d7072
+2.8	Lemma	Narrow boxes	20	lemma.2.8	partI.tex	417	lem:prelim:clip	f5518de2163e55cddf4d39bb5e3da496e1751730eaf4fd0179c57899b67418b7
+2.9	Lemma	Narrow boxes from a circuit bound	21	lemma.2.9	partI.tex	436	lem:prelim:circuitclip	f5210e1e5d142863ef15b130258ab6ea0f93bc6557ca6612cd841c7333cb372d
+A	Theorem	Bounded distance to regularity of binary reductions	21	tooltheorem.1	partI.tex	476	thm:near-regular	da25588c2bc570efd0e40569553aa2439fbdaf9e60102096621457220fcfc459
+B	Theorem	Approximation by TU blocks coupled through a signed graph	22	tooltheorem.2	partI.tex	537	thm:approx	e37146abcd6792a7f92dea105414399ee99050e4eafcc7a34340f28422b76691
+3.2	Corollary	Spaces of bounded μ near TU blocks coupled through a signed graph	23	corollary.3.2	partI.tex	571	cor:near-signed	b4ace3fcb7131e1ef854a7e804a66057b61ddead82b2abb2a04442c40907e93b
+C	Theorem	Box optimization on TU blocks coupled through a signed graph	24	tooltheorem.3	partI.tex	592	thm:box-opt	3f4fdedb5f2f7d71c8c9f4dcd26103ceb4d3940e32977c2cfd8cd60326502bf4
+3.3	Lemma	Interface	24	lemma.3.3	partI.tex	606	lem:tools:interface	f880e7c47a263c9458c83eb7103a917c85eb58061a4dfd3d29246b0fd5f2cb6c
+4.1	Lemma	Interface table rule	26	lemma.4.1	partI.tex	731	lem:main:table	e9d1e2b71c8beee08ca181e50b87460daf6d2820c1f4a49d415bcc571d40a25d
+4.2	Lemma	Counting interface values	26	lemma.4.2	partI.tex	751	lem:main:count	e87433d020a9192da38be39313c31d8d6831b9469a52449630a00ce605763a29
+5.2	Lemma	Basic properties	31	lemma.5.2	arith-dist.tex	93	lem:arith:basic	80c19e2d0e9beac5661343c511a961291c0086d745cf7b80a8ea67adf4bf44f4
+5.3	Theorem	Reduction and duality	32	theorem.5.3	arith-dist.tex	142	thm:arith:reduction	65369f7d87d8ae4057859ea758159112a465d70043be2248ae5df835a25e1e79
+5.4	Lemma	Drop inequality	32	lemma.5.4	arith-dist.tex	163	lem:arith:drop	d0bfde52af7dbef61f4677077e411696c1c4a25184f76e8b6010ac48310a384e
+5.5	Lemma	Lipschitz bound	32	lemma.5.5	arith-dist.tex	189	lem:arith:lipschitz	eecc1e3496742aaacdb3cc795796bdc016cc08fd486c48cce5a78bca10a57c3a
+5.6	Theorem	Sharp layer bound	33	theorem.5.6	arith-dist.tex	205	thm:arith:layers	eca68fd0314ee61553f5db5031a4cb686d9aa2af7f73bc85912c0828e41e1363
+5.8	Corollary	Lower bound	34	corollary.5.8	arith-dist.tex	279	cor:arith:lower	39ac9126d067029f3eae246c3eaad68c8c88e9a8edc00f9c79e6a7cd4c65c56b
+5.9	Theorem	Linking pairing	34	theorem.5.9	arith-dist.tex	310	thm:arith:pairing	71b33d51b7381db1d86ca4e612bbcecdc0e5039c1c754fea3d9dbd2ce32a94ae
+5.10	Corollary	Fano exclusion	35	corollary.5.10	arith-dist.tex	334	cor:arith:fano	0db1aeb6c6f046452656c246edcf9e6362f21798f383627e0677fd9d0989df6e
+5.11	Theorem	Layers and packing	35	theorem.5.11	arith-dist.tex	353	thm:arith:packing	0be9660207d26f8461690d6a4723d34646c48143bb95f2b932598ab14b98b62b
+6.1	Proposition	Sums	36	proposition.6.1	arith-dist.tex	379	prop:dist:sums	3bfb9ac977c7b23bb7461f134629d90786e903c0e43a038b168d986a1829521d
+6.2	Lemma	Attaching regular pieces	36	lemma.6.2	arith-dist.tex	408	lem:dist:attach	8993358dc8c91eae177f80f2b7596c86808614aec30936364ed92aaa65efba5d
+6.3	Theorem	Bounded branch-width	37	theorem.6.3	arith-dist.tex	431	thm:dist:bw	388c42e150917d1259c502b0c7fb6e6f3a7ca0db31932724a392be69b564e8c7
+6.4	Theorem	Signed sum trees	38	theorem.6.4	arith-dist.tex	477	thm:dist:sumtree	e9283eb7aff2aee8ff47324ae121473fa1d6543cd90c93dee85e2609b9f93ebf
+6.5	Corollary	Sides of a sum tree	38	corollary.6.5	arith-dist.tex	501	cor:dist:sumtree	5f59f8391dc39b6c7362f1ad14ed57eb5a22ee9c8f2e0a406e1aa3b60d047505
+6.6	Theorem	Graphic structure under a small-side designation	39	theorem.6.6	arith-dist.tex	561	thm:dist:graphic	68105e2bb174570cb55658031611a5336b0af38799368089e6f74a3e4e29f8ba
+6.7	Lemma	Readout calculus	40	lemma.6.7	arith-dist.tex	586	lem:dist:display	e5117bbae1c2e17035da535af9f72f69412e239184b518ac898f58061c48b1b4
+6.8	Theorem	Graphic readout	40	theorem.6.8	arith-dist.tex	602	thm:dist:readout	6d04da2a2d6ccf7a7eb0512c05ea8c77a4205e64f6ad1321a0f9033565bc7460
+6.10	Theorem	Reduction theorem	41	theorem.6.10	arith-dist.tex	654	thm:dist:reduction	61b288d2ed729d86757e7160dfacd3512d10caf8770544bf8a2933f8c0cd4d4a
+6.11	Theorem	Compression stability	42	theorem.6.11	arith-dist.tex	678	thm:dist:compress	6b048b1292a856bd8f614b904940702c1f9bb3711bf1371abd51db686f27d8b0
+6.12	Theorem	Regular recovery	42	theorem.6.12	arith-dist.tex	716	thm:dist:recovery	aed58208f88cbfc1a17c78e957b5fa0d80a724076c586476b74883b087150af6
+7.1	Lemma	The cost of a cut with regular sides	43	lemma.7.1	cliques.tex	37	lem:cliques:localcost	1abbffd644fb3a4e3f3cc0de231cd2af55c5f87b5d5778691d7ec78095b25fc7
+7.2	Proposition	Bounded replacement of a shore	44	proposition.7.2	cliques.tex	60	prop:cliques:replace	1405d5e81a201621fef17cc6d16bf1fdce95483b0295a1142ce0266f32a9d130
+7.3	Proposition	Minimal counterexamples	44	proposition.7.3	cliques.tex	74	prop:cliques:minimal	bf899353e999ea3b0b1d1fa6403073338ed0e500434cf3b13782064c1896f08e
+7.4	Theorem	Spanning cliques	45	theorem.7.4	cliques.tex	136	thm:cliques:spanning	da7caf4bd180572c875ed81caa722be57ca8daab88c023df04376dcfaab9fc1b
+7.5	Lemma	Modular cliques are graphic	46	lemma.7.5	cliques.tex	166	lem:cliques:modular	4f1597a2134bec3c2b1c21d50695d383a3e2b6452102941a986d1af0dd848ab2
+7.6	Theorem	Geelen and Gerards	46	theorem.7.6	cliques.tex	195	thm:cliques:gg	d4dbdaee6557d00a030d1aabbce21f4fc78dfb85e8504b37143d9c4f28814980
+7.7	Lemma	Rooted sets with adjacent spares	47	lemma.7.7	cliques.tex	217	lem:cliques:rooted	f3edc1575287eae2540f26a1f500448bc13c709fb0d40908ebddb50a8fd25c3a
+7.8	Proposition	Gain balancing at a large clique model	48	proposition.7.8	cliques.tex	277	prop:cliques:balance	7125140b0b6525e38a3fc8cd2891f3512cced134c94a6995e924d178d8545de8
+7.9	Proposition	Hub localization	48	proposition.7.9	cliques.tex	301	prop:cliques:hub	410286d42e7feda704ada8c4f23a7f49ff0ddf773f1d48cea95eba03cb3d722d
+7.10	Theorem	Large cliques force a graphic frame	49	theorem.7.10	cliques.tex	343	thm:cliques:frame	71748c6530e3a88ca26e0fa50e4e80573726f144cd932bff733cc0e731d8ab62
+7.11	Theorem	No large cliques in a counterexample sequence	50	theorem.7.11	cliques.tex	405	thm:cliques:noclique	477b902d491ba2caebe148077c124c2b7d08732c9e52efda0454e46cb491e805
+7.12	Theorem	Geelen, Gerards and Whittle	51	theorem.7.12	cliques.tex	426	thm:cliques:ggw	9af297401bfaa36fbb6558db10729d0cd823259efe5a6aec55035772e4bbfdb2
+7.13	Lemma	Small sides force large branch-width	51	lemma.7.13	cliques.tex	440	lem:cliques:bw	4e622932bc70d6c8bc493498ab1a42b3c3441ecd208ad9333bf95573248d3398
+7.14	Corollary	Grids in a counterexample sequence	51	corollary.7.14	cliques.tex	453	cor:cliques:grids	5758435d65a13cb2a006129005684eb7929f02eee683f0df7005f6eddcdc0241
+7.15	Theorem	Walls from grids	52	theorem.7.15	cliques.tex	513	thm:cliques:wall	985e57c8644bab04768bdfa70481b8807065da536e4326dc779e24f8552bcd88
+7.16	Theorem	Exact rational walls	52	theorem.7.16	cliques.tex	533	thm:cliques:ratwall	d6b577ccbf87b38df016cd220a2a1d075b1938c9faeaebf20b3e99f21c76802a
+7.17	Proposition	Walls in a minimal counterexample	54	proposition.7.17	cliques.tex	595	prop:cliques:walls	0163bc86d99d5d784b7957ae563ed051eab1783f5f08ee851b6cea3ddcc00c22
+8.2	Lemma	Disjoint nonsingular blocks	56	lemma.8.2	disk-amalgam.tex	74	lem:disk:witness	f99b1ce0e29734274b9d79405db80dec5819d1168253a1ebfd13988aa67378da
+8.3	Lemma	Connected sets at marked clusters	56	lemma.8.3	disk-amalgam.tex	98	lem:disk:clusters	55c56802a1ea8ca03d379a23880719f402a515042cd6b69e3aaa16d0766313cc
+8.4	Lemma	Sparse readings at separated vertices	56	lemma.8.4	disk-amalgam.tex	114	lem:disk:sparse	dfcbe66de39fe316d3c1c5ce7edbf5f4b5e862c4ab4477250a4347caad8c398d
+8.5	Lemma	Simultaneous block decompositions	57	lemma.8.5	disk-amalgam.tex	151	lem:disk:blocks	ac0a2aed52ecef58ee009ce7b46d2fc880821243d081c6463b6c933cd36f6786
+8.6	Lemma	Regular patches	57	lemma.8.6	disk-amalgam.tex	176	lem:disk:patch	9ab3c42ec5ee0f086ab55176b10711af974e6a7a01e5cd8b99f062574ee80945
+8.7	Theorem	Regular square	59	theorem.8.7	disk-amalgam.tex	227	thm:disk:square	fef17043312a5bb78802892539bfe15417a92c40d2f2dde6a667101f27b156b1
+8.8	Theorem	Walls or bounded branch-width	60	theorem.8.8	disk-amalgam.tex	316	thm:disk:wall-or-bw	21414103c5db3f48ec58fe69c92a9b6e41b93d732bc84ae2bd3da9388dc87a15
+8.9	Theorem	Flat dividing subwalls; Robertson and Seymour	61	theorem.8.9	disk-amalgam.tex	338	thm:disk:flat	867eb5e4b4e5d9ffe564e23d57b8ab09389acf8278330d00d299a77c65c31e8e
+8.10	Theorem	Rural divisions; Robertson and Seymour	61	theorem.8.10	disk-amalgam.tex	351	thm:disk:rural	cbbc5bee17ef04d6010528773aa49f48bac70fecf1d6b5f1da1bb57bfaa3513f
+8.11	Lemma	Jordan curves and crosscuts	62	lemma.8.11	disk-amalgam.tex	382	lem:disk:jordan	2edfc7bc05f973a0fb573fa38fec9ca0d029b2bc03e831fc2620142b57415702
+8.12	Lemma	Annuli	62	lemma.8.12	disk-amalgam.tex	405	lem:disk:annulus	2c2ab6c54509d72704fd623f6e8377c2edeac64bbf04c722c9f82c87e14e7ed7
+8.14	Theorem	Finding a rural compass with an apex	62	theorem.8.14	disk-amalgam.tex	439	thm:disk:apex	dc1ff06fcdf968e34ea1d9cf6b04e1891fdb6a36f60350618552e61c42f903f3
+8.16	Theorem	Deep disk or apex grid	64	theorem.8.16	disk-amalgam.tex	558	thm:disk:deep	8c9bd1255a81f534f30c1c96d189aa1db4cd5cba99fcf690c8710ffd95170e2e
+9.1	Theorem	Bordered representations	66	theorem.9.1	disk-amalgam.tex	610	thm:amalgam:bordered	d7a88931f94dfc70f6f76eb9456f6ebe6f07cacb6df7bc135d9eda67c81f697c
+9.2	Corollary	Unique minor partitions	66	corollary.9.2	disk-amalgam.tex	623	thm:amalgam:unique	cdbd50c0290233c2d494db956292f47edd9450656ca49e690c6e596fa9a22b7e
+9.3	Lemma	Forbidden sequences and laminar supports	67	lemma.9.3	disk-amalgam.tex	651	lem:amalgam:laminar	e2956eadc2d1e46fe1a7c4f3e77cd8229ab227ac20146be5a193d75099fed7c4
+9.4	Lemma	Uniform alternative over bases	67	lemma.9.4	disk-amalgam.tex	667	lem:amalgam:swap	f6bda71a125e02a33554e53fa7291b47298e17a023d28b7bc21d0e2c2f5d1ae0
+9.5	Lemma	From samples to the whole chart	67	lemma.9.5	disk-amalgam.tex	694	lem:amalgam:sample	d48eadede79b956fca00ed1143f68a8cbb0e9b799482b811a32fcd9d1a6188d3
+9.6	Lemma	Dual grid	68	lemma.9.6	disk-amalgam.tex	719	lem:amalgam:dualgrid	db6c5bd112f7c3081bbb1d165281e035b38664ed3fce29133b8e803488b146d4
+9.7	Theorem	Boundary tests	68	theorem.9.7	disk-amalgam.tex	746	thm:amalgam:tests	a10353aa7a33bd900ace232b53288dde51459c0e5f0356a6673d58d0549d30c5
+9.8	Lemma	Cylindrical grids	69	lemma.9.8	disk-amalgam.tex	777	lem:amalgam:cylinder	900a718c2c8a8ba8ba11e278be90eaed18f0072bcc0bf841343c07cd30376143
+9.9	Proposition	Transport of tests	69	proposition.9.9	disk-amalgam.tex	811	prop:amalgam:transport	90b6350b96261bba37bb2c82b1694f84f6e3bbcc059856823b7814f4375a1681
+9.10	Theorem	Graphic amalgam at a deep disk or an apex grid	70	theorem.9.10	disk-amalgam.tex	853	thm:amalgam:disk	e3ca8a7f25702c607bc085cdc8f6c8964693992b675e182773b2ddb510ab2cf5
+10.1	Lemma	Splitting the symmetric distance	73	lemma.10.1	approx.tex	57	lem:approx:esplit	34d06a93b8f2b7f59b3c9c9f7341a1d1792da3e9ab237a19ba2572dc7243e703
+10.3	Lemma	Spaces with μ = 1	73	lemma.10.3	approx.tex	115	lem:approx:tu	35039fd7817e6cd306f422d01f6f51204a51492b7a2a21396d6a232601869a1f
+10.4	Lemma	Splitting the defect	74	lemma.10.4	approx.tex	151	lem:approx:split	53420ee7e4fb20656f0750ffae7aae54b36ae7ca4166e8ab884e767b23dee2a3
+10.5	Lemma	Tree with TU branches	75	lemma.10.5	approx.tex	195	lem:approx:tree	d2ed7434bde14d954458ef0f5f27898fb8493ef285ace5f8590c9f8d795da7a6
+10.6	Lemma	Terminal test	75	lemma.10.6	approx.tex	243	lem:approx:test	d479e86987917019391eaccfea4be1c37b607d9981e4bb8385aec0da21094f3a
+10.7	Lemma	Substituting terminal coordinates	76	lemma.10.7	approx.tex	280	lem:approx:subst	bc964898510dbe309a015740c451b2ce32d5cc7603f61e9216d3fa569203bd68
+10.8	Lemma	Signing nested TU lifts	77	lemma.10.8	approx.tex	342	lem:approx:sign	8ffab3110d5b4bfd23fea59fd1d7e237eeb303075972877a9dfa35f1519f497e
+10.9	Theorem	Approximation by a signed incidence matrix	77	theorem.10.9	approx.tex	376	thm:approx:lift	eb998700403d12f1cea7c17b5450f147edb7909b47a58f0456de875d276f1bc5
+10.A	Claim	—	80	stepclaim.10.1	approx.tex	540	claim:approx:absorb	4b0da5af9f4917cb10b5f63805e5c5bfcf345073d8071349f8058555f88e80e0
+10.B	Claim	—	81	stepclaim.10.2	approx.tex	633	claim:approx:components	6f6e6c7fbbddc52c50bca0cc26e8033b36f8140d14f131afd5e038abb74ee2f5
+10.10	Lemma	Small charts at fixed μ	84	lemma.10.10	approx.tex	823	lem:approx:short	157efcfef9627dc0e7271973d537f8eddc95b9bb78e1d0748965fb00a7dd461a
+11.1	Lemma	Terminal differences in connected blocks	86	lemma.11.1	signed-cycles.tex	95	lem:signed:connected	5d98a61889ec4eba1e8985d55b7c0976f5460e10b7187a010e2cb96fa6e066d1
+11.2	Lemma	Graphic host reduction	87	lemma.11.2	signed-cycles.tex	137	lem:signed:host	b45755830e64798df400b8962417a6e501f33df425b938e1b2be3ea6f3c78ee9
+11.3	Theorem	Three terminals and the minor set	87	theorem.11.3	signed-cycles.tex	173	thm:signed:three	5d58740bf1b51327c98901f6029986065f83b65524265edfa3a813b423b3412e
+12.2	Lemma	Exchange property	91	lemma.12.2	signed-cycles.tex	338	lem:tables:exchange	77b4d5b95a900ac4b983e37a58d86f082dc9a747f2f4d2aa2137fecfd8403921
+12.3	Lemma	Composing unit transfers and an ℓ₁ penalty	92	lemma.12.3	signed-cycles.tex	404	lem:tables:compose	78eee9f389572e140f9b345ce7b49a5fdca372933a5bc2b7e41577c81e3564b0
+12.4	Lemma	Proximity for signed flows with tables	93	lemma.12.4	signed-cycles.tex	438	lem:tables:proximity	ec630b76de79f1f596cc1cb23dc1f43777ca71ef4538347ac7f56c9a6e7ef643
+12.5	Theorem	Planar three-terminal networks	94	theorem.12.5	signed-cycles.tex	486	thm:tables:planar	e4fdaad891fe5559cf7b89d9baddaa704612cdaf4bf5b0b53a2d586fc7f98bd6
+13.1	Theorem	Directed grid theorem for intersecting brambles	95	theorem.13.1	signed-cycles.tex	550	thm:cycles:grid	f5d2bcc1949e8de480fbc7e35441b068cccaa32d5bebd87a083173bc974aa63b
+13.2	Lemma	Rooted walls	96	lemma.13.2	signed-cycles.tex	578	lem:cycles:rooted	d3005beeb52073099c5c82a530d5363d2e47fccf8a767f2aaa88a0a53781650a
+13.3	Theorem	Cut theorem for signed graphs	97	theorem.13.3	signed-cycles.tex	613	thm:cycles:cut	9e75defa24dc6fbe8150a8491eeb13a88469abaf44ceab37627dc8a7360f0ec2
+13.4	Theorem	Labels of words after bounded deletion	97	theorem.13.4	signed-cycles.tex	638	thm:cycles:words	cb6b8bd6225c1750e0d235567df2bc4053d6cd3ddbfcba75d9891449174d383c
+13.5	Lemma	Two-interval families	98	lemma.13.5	signed-cycles.tex	681	lem:cycles:intervals	8b75f2f738cda463daec3eace5b1844baaecda371057a6eb188804d555fd3351
+13.6	Lemma	Orders along tracks	99	lemma.13.6	signed-cycles.tex	713	lem:cycles:tracks	1191f2b326274b717f1043a96291227fe1484365a655c8e6e37fe6a7ce6fbea6
+13.7	Proposition	Cutwidth and balancing	99	proposition.13.7	signed-cycles.tex	738	prop:cycles:balance	d32cf330eb901a113dba73eb257ea622428d49cf527612ee48147d7d888ba5c0
+13.8	Proposition	Binary signed flows with cut certificates	100	proposition.13.8	signed-cycles.tex	786	prop:cycles:flows	9107975a7d4dbef4356ebf40c78331503c2d1bd086f0d80ee65a0769d95bd447
+13.9	Proposition	Vertex lengths or a cheap subgraph that survives deletions	101	proposition.13.9	signed-cycles.tex	818	prop:cycles:tolls	8847c5fd1105e80fe0ec3323bec67208f0f2d6819341c42e9f1f562b55699a38
+13.10	Lemma	Ordered partitions	101	lemma.13.10	signed-cycles.tex	845	lem:cycles:order	4a53cbfe47439bbae067c1c6459f2a86609f17e556f0d54da29957b2f3e2c509
+14.1	Theorem	Transversals for polynomial tests	102	theorem.14.1	signed-cycles.tex	885	thm:transv:main	360f37e9a89297fd026aa0cf7e8c8d7a748768fe9e3ded51697c510f4cb33e78
+14.2	Lemma	One polynomial test	102	lemma.14.2	signed-cycles.tex	893	lem:transv:one	6c3edc62ad706eb3b4ed8ab9470771409e04c5c2157c2d1dc69c30c6c069160d
+14.3	Lemma	Group equations as polynomial tests	102	lemma.14.3	signed-cycles.tex	910	lem:transv:indicator	054ffd4efa28fb0417c4a1eeab4e709be31b237b7b025f4a40d6cb4590d551b6
+14.4	Lemma	Common values on the cube	103	lemma.14.4	signed-cycles.tex	952	lem:transv:common	461ce33dd9bc84a65e890802ca91ec3301f6a3937e7cf2d34795b6abfc3c0c23
+14.5	Lemma	Multilinear forms against a test in another characteristic	104	lemma.14.5	signed-cycles.tex	976	lem:transv:tensor	d59d489790a27df5ffb711113355136b6c2de5cbd651265c4d6de92eac7cd1eb
+15.1	Lemma	Blocking positive sets by few elements	105	lemma.15.1	stable-box.tex	18	lem:stable:block	3d7ca64e36d363920e8ce9aee59005ba352c4c36a53001404e9e0a7d6b67b002
+15.2	Theorem	Stable sets with a packing certificate	106	theorem.15.2	stable-box.tex	57	thm:stable:packing	4c9d724b12fd31d935edbf1b9cf400979cb37df097b1c63f950297ea0a68216f
+15.A	Claim	—	106	stepclaim.15.1	stable-box.tex	82	clm:stable:carve	c5f209c0d39424bb3bc9254deb2bb95943ed409b47b5270874103a1c9e3bf894
+15.3	Theorem	Simultaneous lists of stable sets	108	theorem.15.3	stable-box.tex	196	thm:stable:lists	2479472d0db6384280d5470ff2fb781174b1964788e138f5b207e5e5e185990b
+15.4	Theorem	Two-variable systems with group-valued labels	109	theorem.15.4	stable-box.tex	223	thm:stable:pairs	08dda46a4f1318881159e59ba751ed434b91cd772b12c546ad4a5a8b01ac2cc8
+16.1	Theorem	Potentials with tables on signed graphs	110	theorem.16.1	stable-box.tex	274	thm:pot:potentials	af4e8f503b3666f9bc6e07bf0b1fa11a445013ae4a45760445ade2dc8b4e7555
+16.2	Theorem	Balances with tables on signed graphs	111	theorem.16.2	stable-box.tex	331	thm:pot:balances	77b5df35cf87de9020f9a4daa3b49996973d92198c193110ae667fe7cba4dfd7
+17.1	Lemma	TU systems on subtrees	113	lemma.17.1	stable-box.tex	407	lem:split:subtree	a3610ecfb066d4aeb5eae04f9e637ee90dbf845b0b01c3dba373563e1ba5a3d5
+17.2	Theorem	Fractional packing of positive circuits	113	theorem.17.2	stable-box.tex	416	thm:split:circuits	e0e37a16426b54c2d994bc0baeae3963e446a3713312bcc93b582e8b88748a7f
+17.3	Theorem	Fractional packing of words with labels outside a subgroup	114	theorem.17.3	stable-box.tex	453	thm:split:words	4e3be99513c1f6d720fadf2d2c179e7a2cbc6b265847eb603a65d68be9abf1b9
+17.4	Lemma	Integer points in wide rational polytopes	114	lemma.17.4	stable-box.tex	484	lem:split:flat	756967927c2d4549568744b6924d9615fdd546053d4fb45b92296deaad70b2fc
+17.5	Lemma	Large width forces a marked packing	115	lemma.17.5	stable-box.tex	492	lem:split:width	370696d9b2813b89ce27c45086531c3308c2a04babd5b8b8366319b8593f9870
+17.6	Lemma	Interpolation from bounded splitting	115	lemma.17.6	stable-box.tex	520	lem:split:interp	eff909ed4dd7dfb9ff632242911cff343e545cb063b343775c925473e471160e
+17.7	Lemma	Interpolation in a wide residue class	116	lemma.17.7	stable-box.tex	561	lem:split:interior	c0897a9ef3a829b3241a0b8333df05c04453513daccf3340d12f092309bb0585
+17.8	Lemma	Splitting from rounding on longest partitions	116	lemma.17.8	stable-box.tex	578	lem:split:tests	0e2c7e090fd08f7499d21a791e7a746a85c8fcc7d6e38bf18dab36e38c243674
+17.9	Lemma	Splitting from rounding on signed copies	117	lemma.17.9	stable-box.tex	623	lem:split:copies	c44f2eb07b7c699fa67061fa8b1f588ced4fa3a61a0f75970fc49dbc58253571
+17.10	Theorem	Covers, polynomials and rounding	118	theorem.17.10	stable-box.tex	674	thm:split:equiv	76c18f9c386b531a0911880db39fceadaf5393fe3d1d1aa4bc56e78ec9f4a7bb
+17.11	Theorem	Splitting and rounding	119	theorem.17.11	stable-box.tex	702	thm:split:main	52df66652a23c2387a143ef5fb5446ae7ba00134ed60fb76510734f950af4763
+17.12	Corollary	Graver length	119	corollary.17.12	stable-box.tex	727	cor:split:graver	4d350cf424f0dc082b067a45abcf2c1dfb3b93e516ef6e9ae374d5e0b81b18c4
+18.1	Lemma	Minor bound of a system	120	lemma.18.1	stable-box.tex	764	lem:box:minors	fd8453c08db40b4f04b0bf066593b7501015e1098fffd046176722c566b4ef71
+18.2	Theorem	Box optimization on the whole space of a system	120	theorem.18.2	stable-box.tex	796	thm:box:whole	ee90b5d7d9156dcdbfac771813948931e0dd32e8241660a032b824add4f8ca05
+18.3	Lemma	Few zero pins leave a TU kernel	122	lemma.18.3	stable-box.tex	873	lem:box:pins	1a13a91bb53b91695eb5dabcb6a3b306f193e61fb0b8bd14834430b7d2616ef8
+18.4	Lemma	A TU section for row spaces	122	lemma.18.4	stable-box.tex	889	lem:box:rows	8c79e123018c32fac8aee329f7a4019611f655983139c8aa2df8dbcf936f1ade
+18.5	Lemma	Exact slices from linear optimization	123	lemma.18.5	stable-box.tex	914	lem:box:slice	b66de3c76dd54e30079864d3e66cd06bd94157e9f8d095005836c6fdf597d5fc
+18.6	Proposition	Least modulus for affine pricing	124	proposition.18.6	stable-box.tex	981	prop:pricing	5f1eafbb24cf1ab5dd48d8e67519ce82b046828e689b1455f0c0b8409f30d961
+18.A	Claim	—	125	stepclaim.18.1	stable-box.tex	1076	clm:box:split	ca3d906c20e966da0d4681ea23c0352fc267c2751d21af41cbf1ff690f60ccf6
+B.A	Claim	Lifts of cycles	137	stepclaim.B.1	arith-app-tools.tex	23	claim:app:cyclelift	d1dc51f4a0e381b20e4ffac5e07b8afe448225b10a40d856e7acf2f9dd75f078
+B.B	Claim	Changes of columns	137	stepclaim.B.2	arith-app-tools.tex	33	claim:app:colchange	0ba909ad9b82e77afe8d871353194fb4271ceee5508016ff343d65c9c408ad5f
+B.C	Claim	Bilinearity on rectangles	137	stepclaim.B.3	arith-app-tools.tex	47	claim:app:rectangle	21321736e3055e2a4fa8dd67723255b670d61cd8e0d63f538fe888d407302acf
+B.1	Lemma	Signed lifts	143	lemma.B.1	arith-app-tools.tex	358	lem:app:signedlift	4976013239ec85ab0ccdba8902e29952e993eef0586fcef81adf939c892e5393
+B.2	Lemma	Minimum-cut exposure	148	lemma.B.2	arith-app-readout.tex	47	lem:app:mincut	a16ab4899eb8bdbc9b740d079bf1014d126ef9152e4a4562606b5bb1cc6916bb
+B.3	Lemma	Parceled sections	150	lemma.B.3	arith-app-readout.tex	150	lem:app:grouped	42e3686ef4fd3202f6bd7b6712508eb455188c467a4fb7e5ad0bb1bc83f154c8
+B.4	Lemma	Enlargement	152	lemma.B.4	arith-app-readout.tex	256	lem:app:enlarge	8a8d17a98fbf7b0efcf63c22f91e00090f736473f4fa1c29ae6c61fccf25ed10
+B.D	Claim	Moving a type	153	stepclaim.B.4	arith-app-readout.tex	291	claim:app:move	b675a99687e4c6ffcdcc934e28659bb109c9182d959ea9de9a4f8a6b9b023573
+B.E	Claim	No three detected types	153	stepclaim.B.5	arith-app-readout.tex	331	claim:app:three	ba921dda0df3d93405798441a45d07c71e0bb4e54d62aa0321f367527f15e00a
+B.F	Claim	A cheap cut	153	stepclaim.B.6	arith-app-readout.tex	344	claim:app:cut	0df971d1ccd30543a20afb50b8b960209da7851343a32162d886c55db9a4f06f
+B.G	Claim	Openings	154	stepclaim.B.7	arith-app-readout.tex	393	claim:app:open	906a311338a74faaaa5703e5e391a63a359fe7a9486a72b5c8736f4580deb3b6
+B.5	Lemma	Witness bound	156	lemma.B.5	arith-app-readout.tex	480	lem:app:witness	9f08dae0d710d5cd127a97a7f827be02681f9a37ee8be60eee8b0557992bfd09
+B.6	Lemma	Arrays give pinned distances	156	lemma.B.6	arith-app-readout.tex	497	lem:app:tables	506793217fce272046feeba503f01a6a21f151420918d571f973331c0719349f
+B.7	Lemma	Exchanging pins	157	lemma.B.7	arith-app-readout.tex	510	lem:app:pins	b63beea0f40755bfd6badfbd7505f3454a6dd49f52eefdfb777342b44ee06eb8
+B.8	Lemma	Long vectors	157	lemma.B.8	arith-app-readout.tex	545	lem:app:long	6052eb8a1ce11f9fa541dac1e1afa35c8257954d573b677e9a3f021d3e49c89c
+B.9	Lemma	Large clean sections	158	lemma.B.9	arith-app-readout.tex	601	lem:app:clean	953c62e0ea725d99a8a3d1b29af4d39de5ecb6fa0ebfa8cc406b0e2d71b3952c
+B.H	Claim	Predictions	159	stepclaim.B.8	arith-app-readout.tex	610	claim:app:predict	7e837a95dc623d940df8c9791bdad7fffaaf9465047aa1ac833bfbff94f29ce5
+B.10	Lemma	Blocks	162	lemma.B.10	arith-app-reduction.tex	58	lem:app:blocks	a88ed341f3e0cbe2147320687c9539a94dee30a2361597b37cd3511d0432b333
+B.I	Claim	—	163	stepclaim.B.9	arith-app-reduction.tex	107	claim:app:wing	1379f277434a9d47c9505c84d894f261f0b86803f67e266d07bf7c8a8ca43d58
+B.11	Lemma	Detaching order-one blocks	165	lemma.B.11	arith-app-reduction.tex	203	lem:app:detach	2c5decc0ea1fc3d35b8600edc9f2d1abbb768caa313f40ee4b31adae86dfcaec
+B.12	Lemma	Six-element parcels	166	lemma.B.12	arith-app-reduction.tex	289	lem:app:sixlabel	fa0104717d1f72c56b0b8507688f61d5a4c1591106d057974e9a139789bba491
+B.13	Lemma	Selected bad blocks	170	lemma.B.13	arith-app-reduction.tex	457	lem:app:marked	b3e2397b3d321326c7e7c3ae82df7074d08f012f8ce72d7aae5ba30b3fad6fd7
+B.J	Claim	—	170	stepclaim.B.10	arith-app-reduction.tex	478	claim:app:reduce	0ccb3e2e60f3dd4d246274bd4c228a236c55478c2a0122b732d7546aaf86fce1
+B.14	Lemma	Triangle cells	174	lemma.B.14	arith-app-reduction.tex	651	lem:app:cells	61f89ca08455664918f6c7edd8e2951fb161087ee62414dcdeaecd32f6da9dcb
+B.15	Lemma	Elementary estimates	174	lemma.B.15	arith-app-reduction.tex	672	lem:app:estimates	64ba83aa6da381d216ba8bd3ab42ed8318ce0eb36dd51c62b73cb139fae4de8a
+B.K	Claim	Small sides	175	stepclaim.B.11	arith-app-reduction.tex	725	claim:app:small	2360100aa2ce1ce6e4164f52f022f60de656bdd0adb685f42baeee676faa9071
+B.L	Claim	Joint readings	178	stepclaim.B.12	arith-app-reduction.tex	847	claim:app:readings	816933a955c3f60ba7400e9f1711e02362af624d8d2aea8601bec99550ae79ac
+B.M	Claim	Pins impose marks	179	stepclaim.B.13	arith-app-reduction.tex	922	claim:app:pins	0971269366ec1127a1d36fb36419cd203d27a582526051b97cc76ffa6eba9773
+B.N	Claim	Extraction	182	stepclaim.B.14	arith-app-reduction.tex	1067	claim:app:extract	4aaf8b6222b3ccec86f724c0e6a8bb70f5749a759c82bc40193a3b43473a0c53
+B.O	Claim	Star conversion keeps nonregular layers	183	stepclaim.B.15	arith-app-reduction.tex	1122	claim:app:layers	65e29dc6b41d92d3a12e514d57f902b75f0380241f7e27c0ce44f98c21b7647e
+B.16	Lemma	Amalgams are dual frames	185	lemma.B.16	arith-app-reduction.tex	1223	lem:app:amalgamframe	85bc2b9fb3d3eb88a0b9db8ef4d6b10dcad540654e9fe1088857a2a907db7c04
+B.17	Lemma	Signed factorization	189	lemma.B.17	arith-app-trees.tex	25	lem:app:factor	c72b38a7f4de028f91af4496dc49dbae04a0ed052f8f7558e5edafb21902d6ec
+B.P	Claim	—	190	stepclaim.B.16	arith-app-trees.tex	68	claim:app:sigma	184a251597be19932f30e4748abe115971fd3ed202734026277a28b18e98186b
+B.18	Lemma	Proper sums and unsplitting	192	lemma.B.18	arith-app-trees.tex	167	lem:app:propersum	456f68eb60443842736cfc599e91f2a402f9a039394699bb2bcc091b4bcec4ae
+B.19	Lemma	Star refinement	193	lemma.B.19	arith-app-trees.tex	216	lem:app:stars	a9f365d5ece0b6f7c290992c109229f5601fe822f54ab971a530f3aa68ca97c5
+B.20	Lemma	A rank witness	196	lemma.B.20	arith-app-trees.tex	346	lem:app:rankwitness	d265ccf97c42a3c2734d6ccf143402e5f7ac3a6111886a65b6c8aa6c603202ef
+B.21	Theorem	Graphic approximation	201	theorem.B.21	arith-app-trees.tex	592	thm:app:graphic	91bd78b5e2d9caa66d6a06587a0c391ce67a5fe458e054bcab359c0dc7271c79
+B.Q	Claim	Assembly	203	stepclaim.B.17	arith-app-trees.tex	710	claim:app:assembly	90ace3649926d4f9778481bee7b89f9f886cb5c324818f42eda5ca241a0b6174
+B.R	Claim	Gluing along covers	204	stepclaim.B.18	arith-app-trees.tex	770	claim:app:covers	ff1e190d93e301c2c0f7f766bd69166cb47b759c34e4b229bdc2c33093a7abc8
+C.1	Lemma	Elementary vectors	216	lemma.C.1	cliques-app.tex	173	lem:cliques:words	600342d34e69363352be3fad95aef84becd806a4f2710303baf272ec41e8024a
+C.2	Lemma	Exact traces	216	lemma.C.2	cliques-app.tex	215	lem:cliques:exact	6486c668779b9d23f0a054976f60eef0edc0c38dc509d00aa17871d8d77a7d8a
+C.3	Lemma	Star planes	217	lemma.C.3	cliques-app.tex	232	lem:cliques:plane	c4cdcb00d30c2bed13b1f369e9b60e29a19864ce48e982944fd37f11a81bb3fe
+C.4	Lemma	Enclosures	217	lemma.C.4	cliques-app.tex	264	lem:cliques:enclosure	5dd91c6a8f871142fb060304f8f95f64086f72b8ef616fcc82865bf4a52e176a
+C.5	Lemma	Parity cells	218	lemma.C.5	cliques-app.tex	303	lem:cliques:parity	8a9dd7cd6a0e7d014c4ebcfd4b3c81e52a910cf01300a611fd50f160dd46b983
+C.6	Lemma	Triple reduction	219	lemma.C.6	cliques-app.tex	357	lem:cliques:triple	a6006e8029f20bf27ba8e9c3ad405db192d203fb8cb4adff0c8a96b58a897a57
+D.1	Lemma	Extraction	245	lemma.D.1	disk-app-local.tex	269	lem:diskapp:extract	cea7daefaaa8afc4e545f3fd3168887fc533a516c0ea3c4321af718795d1600a
+D.2	Lemma	Switching sites	246	lemma.D.2	disk-app-local.tex	296	lem:diskapp:switch	81b9c903f8fcc4f2fb32d895f444030da1ee986280d506aed74df710e208bb07
+D.3	Lemma	Readings under pins	249	lemma.D.3	disk-app-local.tex	478	lem:diskapp:patch-tables	184a0217832f28e37634c538cd39cdb5ab5cb7f24eaae0477e380d365e7cab83
+D.4	Lemma	Connectivity of walls	250	lemma.D.4	disk-app-local.tex	517	lem:diskapp:patch-walls	e9c11cf2d06256d179d5ab12cebceef79d836ab58dee4893ddfd1c5eadd85cbf
+D.5	Lemma	Contraction to a grid	250	lemma.D.5	disk-app-local.tex	541	lem:diskapp:patch-contract	797bd5c80d792b47b7cedc6d57f58d229d7b68842c0c45e988d0d6733ba93644
+D.6	Lemma	Switches	251	lemma.D.6	disk-app-local.tex	572	lem:diskapp:patch-switch	d425e6a816bcdeb1930618284e60950dbee4f7b329088c7443b42a3467413623
+D.7	Lemma	Rational minors	251	lemma.D.7	disk-app-local.tex	611	lem:diskapp:patch-rational	010343514b5be9afcdd5418d134da7e47946b2c7fba98d3954bbaa4096cc00ba
+D.8	Lemma	Exposed vectors	252	lemma.D.8	disk-app-local.tex	645	lem:diskapp:patch-words	7c18c0b51269c8d20b93edf1eba6dceca112b620fb798d7fd63f491c4614f360
+D.9	Lemma	Moving one wall vertex	257	lemma.D.9	disk-app-local.tex	905	lem:diskapp:square-move	ac3d2bc00b16ad4108aacb09a70e3702bd717d12804dd76075cdf0ad0c06a27a
+D.10	Lemma	Local structure	261	lemma.D.10	disk-app-plane.tex	35	lem:diskapp:plane-local	08bc2cdb536e2dbc7cc6afdea9e0903bd2bff9cb1fd38581af07c9418643f26f
+D.11	Lemma	Polygonal paths	262	lemma.D.11	disk-app-plane.tex	86	lem:diskapp:plane-paths	2953958e51b00a4612f3227875a66fa29d787e2c6c34f1a978a8ae656a363c0d
+D.12	Lemma	Crossing parity	263	lemma.D.12	disk-app-plane.tex	135	lem:diskapp:plane-parity	0fed1e04a5ff8e8c6832d0ce29a6bd85db6d7339d7d6379e9ce8b765175c1f5b
+D.13	Lemma	Fans	264	lemma.D.13	disk-app-plane.tex	232	lem:diskapp:plane-fan	c1e5e194a9e823537e286c44872187e1da62ffbce468e97ff694aed2612bad77
+D.14	Lemma	Straightening a drawing	265	lemma.D.14	disk-app-plane.tex	280	lem:diskapp:plane-straighten	0571d0d7504a7561c6c9dbddca12ae3479d2b8c4dc18832d4368e4fa2b737ec4
+D.15	Lemma	Mixed bricks	268	lemma.D.15	disk-app-plane.tex	416	lem:diskapp:apex-bricks	a8402be50054e5c5860d5187bfc60cdbd87c6b8d664538b98ebdb8191fa69dac
+D.16	Lemma	Exposed linear forms	269	lemma.D.16	disk-app-plane.tex	461	lem:diskapp:apex-forms	0e452f8cbd0033fb9ebb4165b7b210e7ee5e266b266f6f60c7a5b8327ad59165
+D.17	Lemma	Trees on triangles	269	lemma.D.17	disk-app-plane.tex	497	lem:diskapp:apex-triangles	efb2f36a26ddb2e7e81f02aff716a5df99d8ca82434cb0fba7c5abe9a4bbcda5
+D.18	Lemma	Flaps and nodes	280	lemma.D.18	disk-app-deep.tex	17	lem:diskapp:deep-flaps	5ca15788baddcf1a497574f2f895a50c045daa34d74ed73c6807b9aee76de033
+D.19	Lemma	Projections and hulls	281	lemma.D.19	disk-app-deep.tex	52	lem:diskapp:deep-project	fd4d1b963203709ebf50250d194ed3087ec74c07a4938867056a852d0a713137
+D.20	Lemma	Local redrawing	281	lemma.D.20	disk-app-deep.tex	89	lem:diskapp:deep-redraw	af1c4ff649f4b137309f336ce090e02dee914a807ee3e54a53ea54b6f9c1acd3
+D.21	Lemma	Drawing the node graph	282	lemma.D.21	disk-app-deep.tex	130	lem:diskapp:deep-draw	e3377fcc350c05bb29b788e0a7ec5094f9fa7ef9b73db64acf6882c25ec1e789
+D.22	Lemma	A grid in the node graph	283	lemma.D.22	disk-app-deep.tex	171	lem:diskapp:deep-model	c0357b2b683cb1e056f7f7f91bfd4c0d862ce364911e7182dfd6b9f3fbe58531
+D.23	Lemma	Square cycles	284	lemma.D.23	disk-app-deep.tex	227	lem:diskapp:deep-squares	d6355e6a9c4a67d90683d61492c8fb5a6a43f8e23246ceb5bc338d38a2b5c5ca
+D.24	Lemma	Separation in the compass	285	lemma.D.24	disk-app-deep.tex	293	lem:diskapp:deep-sep	4e7ea2a33428f4734300e60b13b4e7e139b70336e13c4e0e9e40fe26ceae337d
+D.25	Lemma	Width of grids	285	lemma.D.25	disk-app-deep.tex	308	lem:diskapp:deep-width	60c4328963946c6793ab37d7f189ce91ac756ccead8b682fa637763412eac4ce
+D.27	Lemma	Responses of blocks	292	lemma.D.27	disk-app-unique.tex	39	lem:diskapp:blocks	e83f521a7e0a8b00f793f3d7573a6f1f912f464a2670dbe62a9c8b83fa921bee
+D.28	Lemma	Charts of unique partitions	293	lemma.D.28	disk-app-unique.tex	89	lem:diskapp:chart	d447834a1f9a2b1ab26ed95c953267b86dd9e57040bd986f538a746bbf85cd27
+D.30	Lemma	Forbidden systems	295	lemma.D.30	disk-app-unique.tex	206	lem:diskapp:forbidden	bcfbcfd2b8ab43e7ba913ced0589b9838468e1dd6d70f725ad4e23b300a46dbf
+D.31	Corollary	Forbidden protocols	295	corollary.D.31	disk-app-unique.tex	241	cor:diskapp:protocol	87eb9417d13269c6d664e28d16d69a6683803b7a1e2931ee88ace727e1454a97
+D.32	Observation	Bracketing	296	observation.D.32	disk-app-unique.tex	271	obs:diskapp:bracket	09634e4cdd88609b2cd6a264762df312e63ea230d73986fd60a434d0940cc616
+D.33	Lemma	Uncrossed strands	296	lemma.D.33	disk-app-unique.tex	285	lem:diskapp:utracks	25d5a6f684c8d85af03bff1efeff6f7e65a175868cabdee7b27189c47dc6ae39
+D.34	Lemma	Long jump paths	298	lemma.D.34	disk-app-unique.tex	364	lem:diskapp:jumps	864db9165e1dcda60be46684105f21dca3ca47714cddd09008bd744f1fce1c3e
+D.35	Corollary	Admissible paths	301	corollary.D.35	disk-app-unique.tex	496	cor:diskapp:paths	c86e466d9f6f29e19fd8a620d2ca2b68568098bea5dfd79d9a39574501c1a99e
+D.36	Lemma	Forbidden partitions	301	lemma.D.36	disk-app-unique.tex	535	lem:diskapp:partitions	07f6d18340f0c847c818e39c9ecb279cdd6b44f2917186a48fcdee272e4f7cff
+D.37	Lemma	Higman's lemma	302	lemma.D.37	disk-app-unique.tex	559	lem:diskapp:higman	3c324f6c5728ff45898dfc4f3d08a420f1c3e3da9c72baebc1a5077558109120
+D.38	Lemma	Bounded site count	302	lemma.D.38	disk-app-unique.tex	577	lem:diskapp:sites	0d9449086ab7838c5bf038906aff414e995b9487f621b0224b1d719022b2612d
+D.39	Lemma	Switches on induced paths	304	lemma.D.39	disk-app-unique.tex	687	lem:diskapp:contacts	280a3da21e57a6b6d3eb28b508ed998be5f3cf6e6d886050377510cc0005eb6d
+D.40	Claim	—	305	claim.D.40	disk-app-unique.tex	735	clm:diskapp:noexchange	5707132b6ba04f01396e0bd32bc16cbb8e441bc9a91f65ebb29d0ca66fb1db71
+D.41	Lemma	Alignment	308	lemma.D.41	disk-app-unique.tex	862	lem:diskapp:align	adc25ccb133db523f83d506befdbce2ec4327ea7a29597673ac89d4e66c0632a
+D.42	Lemma	Pairing readings	309	lemma.D.42	disk-app-unique.tex	926	lem:diskapp:pairing	da6e2ff999d29abc07c4fa3025016de27f0593a6d4bd675f90b13894ceeece4e
+D.43	Lemma	Thinning	314	lemma.D.43	disk-app-tables.tex	30	lem:diskapp:thin	fc5eea9fc17317c1172f15ba2d86dd234155079de88ea8fbbbedf9e0211a3502
+D.44	Lemma	Three copies	314	lemma.D.44	disk-app-tables.tex	56	lem:diskapp:three	f56df0d3ed50a8ca86a0f9c68dd520f43e50941c30abc6e56ff2f5400113391e
+D.45	Lemma	Bounded witnesses	318	lemma.D.45	disk-app-tables.tex	222	lem:diskapp:witness	e5425a6c0c86abfd7fdf2b54db78adf8920356d2c60fcc1247c68a3e50771fb3
+D.46	Lemma	Two Fano gadgets	322	lemma.D.46	disk-app-tables.tex	437	lem:diskapp:gadgets	d236636f4f82c019fb07e7970d96119148b8d47be0b9cbc8f1debcb705dce441
+D.47	Lemma	Triangular layers	323	lemma.D.47	disk-app-tables.tex	462	lem:diskapp:flags	e7f8d1d2d6d8e791636a426cdfee1a24cd4251b410756b1babca8867b02e3fbc
+D.48	Lemma	Lanes	323	lemma.D.48	disk-app-tables.tex	482	lem:diskapp:gtracks	afb2b8abba5dd6c0a4ea8c3ac0c558463908391009024a3f9bf1de5927ca3146
+D.49	Lemma	Three bases near pairs	331	lemma.D.49	disk-app-tables.tex	887	lem:diskapp:count	837d9b1cf0892733e158d1f96e7e4ca9ad5ab81abdf930c15e04da2fad1d1bac
+D.50	Lemma	Planar gradients	331	lemma.D.50	disk-app-tables.tex	899	lem:diskapp:faces	94e0ebac7380efe0291147280af658d4cf88057f13d56c4c8e1219ca69e06764
+D.51	Lemma	Exterior systems	336	lemma.D.51	disk-app-amalgam.tex	35	lem:diskapp:disk-systems	d02913700dc0d850d00cbb24024a5893dd06a843ac9523fd46453444da31edbd
+D.52	Lemma	Vertex relations under gluing	336	lemma.D.52	disk-app-amalgam.tex	79	lem:diskapp:disk-vertex	e55f83b2155588346b8fb4b158cc8a29ac911518a7483d84d331fa87b139e929
+D.53	Lemma	Tests at a linked boundary	338	lemma.D.53	disk-app-amalgam.tex	165	lem:diskapp:disk-linked	e0c8981c8f2b0b3e7110c9107f86cc11403c6ff7d8bfce02299ae3734a5571a5
+D.54	Lemma	Gluing disks	339	lemma.D.54	disk-app-amalgam.tex	223	lem:diskapp:disk-glue	f950d23bb882097f6cb525f3690477c4c6a8730de44da06f5f96b9e9c072c6f1
+D.55	Lemma	Contracting edges of disjoint cycles	339	lemma.D.55	disk-app-amalgam.tex	245	lem:diskapp:disk-contract	8d5b87f065f1ad3f58d96109224eff6662ff1ae0f673ffe0752e8f39d574952a
+D.56	Lemma	Thickening arcs	340	lemma.D.56	disk-app-amalgam.tex	287	lem:diskapp:disk-thicken	01113ac78bc9c097299703fa4ad8eefa90027cc84bbf781871f199215c8f7241
+D.57	Lemma	Crossing paths and path-width	342	lemma.D.57	disk-app-amalgam.tex	344	lem:diskapp:disk-cross	4fc21d7bf9abde84509b0d538f0e89a6480db77ef3f74a806f79d405d2bb7abc
+E.A	Claim	Joining row spaces	348	stepclaim.E.1	approx-app.tex	32	claim:approx:join	5a003d2829ad7b9d8b781adb926b17b7cc3370041af2ca92c3df2edf620d2084
+E.B	Claim	Joining TU matrices	348	stepclaim.E.2	approx-app.tex	51	claim:approx:tujoin	44b8c3baa26c3db110bfabee48b95fdd48083ac84848b3a898b7299957b7d38f
+E.C	Claim	Diagonal invariance	350	stepclaim.E.3	approx-app.tex	200	claim:approx:diag	5029d622ccd5ad56571b212c95276642edbe303277b1c1257d4c7c09dce8ca6b
+F.1	Lemma	Properties of TU matrices	357	lemma.F.1	sc-app-host.tex	21	lem:host:tu	e52feab2112f8d5a6431aa820c0b3a850e863b446cbf8a8f1ac51311816ebc58
+F.3	Lemma	First configuration	358	lemma.F.3	sc-app-host.tex	107	lem:host:first	a8d79cc43b1f7d7e2c3291cad10c520d7ebc7bdd0e60fe3143e1deb6d97a87da
+F.4	Lemma	Finding separations	359	lemma.F.4	sc-app-host.tex	157	lem:host:search	920b3dd8a3fac1f046379212bfd38f5f4c4f6bb97142cfbdaffa8debc4b568d4
+F.5	Lemma	Coordinates at a separation	360	lemma.F.5	sc-app-host.tex	190	lem:host:separator	0761057a23c2d22b80d0681a2c1ef4f224e94397420b6be5d3d0b6555ab68136
+F.6	Lemma	Absorption	362	lemma.F.6	sc-app-host.tex	343	lem:host:absorb	f26de47a433815d0d4331cc43431500f727bbebfa8869952c53fe8d654869601
+F.7	Lemma	The final host	364	lemma.F.7	sc-app-host.tex	425	lem:host:graphic	c6eb76c542307d837702e5334c569df4be35240aa0195adee8fd99484d041894
+G.1	Lemma	Four-point identity	368	lemma.G.1	sc-app-planar.tex	32	lem:app-planar:four	0f05a5640bb85ca1ec33b4c0d5b3debad8f60942a8bcfa2cb1bf1e64dea7729f
+G.2	Lemma	Values on staircase sets determine the array	368	lemma.G.2	sc-app-planar.tex	62	lem:app-planar:determine	98ab596f9bdcd3136292332303354e138e25ad9ce763e911165926e66ef5f27b
+G.3	Lemma	Corner values	370	lemma.G.3	sc-app-planar.tex	114	lem:app-planar:heights	afaf35091001254b0fd285248d238efe201d213a7f8e5b0a0a340232f5218913
+G.4	Lemma	Flows and slot sets	370	lemma.G.4	sc-app-planar.tex	167	lem:app-planar:flows	e28d0bd37073fb86336349c00176d0433eb7ef19099c590f06abb683755709dd
+G.5	Lemma	No alternating ends	371	lemma.G.5	sc-app-planar.tex	187	lem:app-planar:nonalt	a53642ce61d6ebc111907996af23ca14e69da31e94c6584c01f19f075c7a898a
+G.6	Lemma	Least flow costs satisfy the identity	371	lemma.G.6	sc-app-planar.tex	213	lem:app-planar:exchange	e0a3e30768cb146e283090b27fe1d009b6c2603c278f9dc672c2a9523809da07
+G.7	Lemma	Staircase sets have one flow	372	lemma.G.7	sc-app-planar.tex	249	lem:app-planar:forced	1ce5b763c88390be0aa86823f2092564beb85aee7e5f2f847c0383438e1505ee
+G.8	Lemma	The least flow costs are the table values	373	lemma.G.8	sc-app-planar.tex	279	lem:app-planar:prices	e06e492c823646ace014f0dda457e51f331dbcd836ec61d5f1eabfc94a4ed4fe
+H.1	Lemma	Menger's theorem	376	lemma.H.1	sc-app-grid.tex	82	lem:app-grid:menger	8c39e941463e831cba439c079f247ee47387f999e093e7ed1b329aaddffe14af
+H.2	Lemma	Ordering a minimal linkage	376	lemma.H.2	sc-app-grid.tex	93	lem:app-grid:potential	a9ceac76fa56220049af9d18c8000890455fa4b3272f68094a35e8cf41fc79be
+H.3	Lemma	Fence from ordered traversals	377	lemma.H.3	sc-app-grid.tex	129	lem:cycles:fence	7b26dc78c06e16180f5c8e85a9b3f3667439c5e77e5ed68a87c710dc27267ba2
+H.4	Lemma	Closing a fence	379	lemma.H.4	sc-app-grid.tex	210	lem:app-grid:close	718c26ef71043d1c5ed3f141f94f56aab01a49ccd769c1683f02e2c346988235
+H.5	Lemma	Fences with well-linked ends	379	lemma.H.5	sc-app-grid.tex	253	lem:app-grid:wlfence	5596e7c8574fdfeedab923d5b0e4e3b785e955279078485909871047cb5fb477
+H.6	Lemma	Returns between the outer thirds	384	lemma.H.6	sc-app-grid.tex	503	lem:app-grid:thirds	bed2b8f682cfad2d9af537ea3644b4daee6ff55255ac7d3c5bf48e423fc4b55c
+H.7	Lemma	From grids to walls	385	lemma.H.7	sc-app-grid.tex	542	lem:app-grid:lift	cc7cc37ba5b5dc74c75eac4772bc720c27a575fee5aa7c8030cdad184c9b2c95
+H.8	Lemma	Dense intersections give a wall	386	lemma.H.8	sc-app-grid.tex	569	lem:app-grid:dense	576ee22f5ab7c4e4c9bba646eb6dc086bd415155246cce76bdb1eb964ce894c9
+H.9	Lemma	Bramble dichotomy	388	lemma.H.9	sc-app-grid.tex	680	lem:app-grid:dichotomy	17d301ea7cf48e463743020576bc87a1d7640abb3871cf73dbcc59c30836112f
+I.1	Lemma	The walk digraph	392	lemma.I.1	sc-app-cut.tex	81	lem:app-cut:walks	937b448019e7c99e3c69a82f66b3009f84ac09bca2fd850d9a2ab32b0eb53b2c
+I.2	Lemma	Unbalanced closed walks	393	lemma.I.2	sc-app-cut.tex	126	lem:app-cut:closed	0d8add3484a4624b169a196c2591507961402f2c6216c12d2cf19c9829b65865
+I.3	Lemma	Menger's theorem in the walk digraph	394	lemma.I.3	sc-app-cut.tex	172	lem:app-cut:menger	982aaeb646c8c803ffa6ba127efc5afd8f5d49b25fb8f5358cb42362d2149fd5
+I.4	Lemma	Characters	394	lemma.I.4	sc-app-cut.tex	197	lem:app-cut:characters	59c0048e4126b8487430275ca79c1ff58c4558874362ef698aed12814074de15
+I.5	Lemma	Pfaffians	395	lemma.I.5	sc-app-cut.tex	224	lem:app-cut:pfaffian	63d26f47bd6674150c700bd81d7704371d3b955b769a7a27d411ed34ba0a8634
+I.6	Lemma	Rational functions	395	lemma.I.6	sc-app-cut.tex	258	lem:app-cut:rational	ddd5e999ef6ce111e6347d9f26b9fdf97dddce49713dbd9f424c776f5dad68b2
+I.7	Lemma	Matchings	396	lemma.I.7	sc-app-cut.tex	295	lem:app-cut:matchings	f1f1a4726dec80ab7b1875fc59fb6779a88cbdca9371bec3476aa8b6438b9965
+I.8	Lemma	Character sums of Pfaffians	397	lemma.I.8	sc-app-cut.tex	343	lem:app-cut:fourier	fb88b7307575869cdf25317af12a80e4cce4285447b3f61ed79a51f464a9ad2d
+I.9	Lemma	Deleting objects	397	lemma.I.9	sc-app-cut.tex	369	lem:app-cut:delete	4551c3d57df77e6d99357590099df8bc1bda771f4af2d3670a1bc2b5b29e27bf
+I.10	Lemma	Walk expansion	398	lemma.I.10	sc-app-cut.tex	386	lem:app-cut:expansion	b6649f0e9ecb191084e4e8e2b796ce5548001e3871976117a4b46938985f1e4b
+I.11	Lemma	Rank from disjoint paths	398	lemma.I.11	sc-app-cut.tex	413	lem:app-cut:rank	6b61c5bfd0e072dff6b1e1e55d4a1d1925f030769cc034300f4dbd3370d123a8
+I.12	Lemma	Forms on subspaces	399	lemma.I.12	sc-app-cut.tex	473	lem:app-cut:forms	d0ed0b41b72f588a74d334bbf44226ba751be853d5e9509c67b2fec7c9164fb8
+I.13	Lemma	A failed test	400	lemma.I.13	sc-app-cut.tex	492	lem:app-cut:tests	6b833017050c12bdd72dc31af2618df96c8ed417251f23361ac7f1edd32fce5e
+I.14	Proposition	A difference of bounded rank	400	proposition.I.14	sc-app-cut.tex	520	prop:app-cut:difference	9f22ecf83ddabe3da9fcc9bbfb035164dccf1dd1307dd46d851f6161b96b3380
+I.15	Proposition	Cutting dependent links	402	proposition.I.15	sc-app-cut.tex	611	prop:app-cut:cut	82e7a8e1a3a109266df7b39838de5e74a978ab2689e8365c1b8bb5551941501a
+I.16	Lemma	Blocking small minimal cuts	402	lemma.I.16	sc-app-cut.tex	632	lem:app-cut:blocking	398d4f945e3695fbabc568dc22d9297dfb0a74b2a8df732ec6c3c022cb5a2b67
+I.17	Lemma	A rank-stable graph	405	lemma.I.17	sc-app-cut.tex	773	lem:app-cut:stable	9b9671f2aadc77bd17d8118a26f6044320cf91f1e70163c33436e631bf7c424b
+I.18	Lemma	Wedges modulo the image	405	lemma.I.18	sc-app-cut.tex	795	lem:app-cut:wedge	0851f4ad2522b2c75cd8a1f312805c4245977ada4b546bca0762541497b751ed
+I.19	Lemma	Variation identity	406	lemma.I.19	sc-app-cut.tex	821	lem:app-cut:variation	3af13a7885bcafbe2cd8779dbea3f72bbb3f488cc042636fb0d73c6a4e260a42
+I.20	Lemma	The matrix of an object	406	lemma.I.20	sc-app-cut.tex	845	lem:app-cut:theta	9fd35bf8d69991cac7d8a09caf7459149adb6062c0cb3403d4d386762e746b22
+I.21	Lemma	Where the matrix of an object varies	406	lemma.I.21	sc-app-cut.tex	873	lem:app-cut:vertexsets	3660e26a36e591e218c96d70b28248dc64b4bd26f9e67c5e1f3165bc6ef02312
+I.22	Lemma	Few mixed objects	407	lemma.I.22	sc-app-cut.tex	921	lem:app-cut:few	4abbc62eb2e8edc87aeffc9d38df1088daaded2b396b8fe05df430af72fbd1b6
+J.1	Lemma	Shifts	410	lemma.J.1	sc-app-fence.tex	49	lem:app-fence:shift	2048fbec19be363aaabcb0e07a76bcc7cab896a7e6d19092fdb78ed6b15c34cd
+J.2	Lemma	Thinning to label zero	412	lemma.J.2	sc-app-fence.tex	121	lem:app-fence:thin	2e644a4a661f5b4693e873f80b72504d8ed648804c9322297ff64d7a4cd8f7c2
+J.3	Lemma	Marking	413	lemma.J.3	sc-app-fence.tex	178	lem:app-fence:marking	93b28e5764b49674f33f19b4058895a25ebd7953dd315fda4fe70e6ae176b268
+J.4	Lemma	Damage	413	lemma.J.4	sc-app-fence.tex	203	lem:app-fence:damage	ecbb6169a999643e853e1e8e6eacb766133dc530536d7dbda30ce355ccf060d0
+J.5	Lemma	Zero-label fence from a rooted wall	414	lemma.J.5	sc-app-fence.tex	226	lem:app-fence:wall	2ee3b6366aaf6463b5f5ed3ec00a5a39d26e443c13819b4906bd3624bdee8a96
+J.6	Lemma	Return network	417	lemma.J.6	sc-app-fence.tex	367	lem:app-fence:return	11b1c70868d4df28bacbe23fc457d5a4190d7591dfe82826073e9042ce65e120
+J.7	Lemma	Anchored fences	421	lemma.J.7	sc-app-fence.tex	562	lem:app-fence:anchored	be790eb80f4ad3ce7ad7cf0745ca9bb46d53297fcde8f966829815993c0df9e0
+K.1	Lemma	Signs along the double cover	424	lemma.K.1	sc-app-words.tex	29	lem:app-words:sign	f8b6056f1fee32ac7440e08415d8e017958346b0207fdf6e029e1a023010b6ff
+K.2	Lemma	Linking marks	425	lemma.K.2	sc-app-words.tex	55	lem:app-words:link	e46da2d876ef80bd33a8455d7063a3b94c272396c3878b3efdd52ae4ca0e1e42
+K.3	Lemma	Losses after deletion	425	lemma.K.3	sc-app-words.tex	67	lem:app-words:loss	a590741f7022f437ee98e65ec5c05f0af5d7ab6848cb4d8ed099e93d2a321514
+K.4	Lemma	Rounding	425	lemma.K.4	sc-app-words.tex	85	lem:app-words:round	eadca12c7c6bfd07da2a0a8f5062f8a034eb575966d50bd02a6c8399af3252f4
+K.5	Lemma	Anchored fence from dense contacts	427	lemma.K.5	sc-app-words.tex	164	lem:app-words:dense	548bda9aa932833666503165794e52c68139b14ffa8d7ef71610eeffb4bfc529
+K.6	Lemma	Simultaneous representatives	430	lemma.K.6	sc-app-words.tex	352	lem:app-words:simul	6871b0e361dedfbf21167be3e65e3280c1df4a5b661cd443e3296c3ed54a958b
+K.7	Lemma	Disjoint directed cycles through marks	431	lemma.K.7	sc-app-words.tex	377	lem:app-words:cycles	c434e3c1c3b60aea32c6fe4832d8a9ec1ed808c7fa1ce287521b0cc70c16420a
+K.8	Lemma	Anchored fence from a marked path	432	lemma.K.8	sc-app-words.tex	435	lem:app-words:marked	333ea145a2e7235d20f3fa7bb7084510da0ad3fcad62fa5793c5dd3f4e8ce073
+K.9	Lemma	Mate orbits	433	lemma.K.9	sc-app-words.tex	526	lem:app-words:orbits	a1109f92e1d8e90687d90d45e17f57bd3d3a9d1cff7f72ee3bf82c0530b11112
+K.10	Lemma	Moving the labels into ℋ(H)	434	lemma.K.10	sc-app-words.tex	557	lem:app-words:shift	8920ea5df39e0dcd8e1c80021722a08429e6f2cf489b0e1bb68cbb5ee8d82836
+K.11	Lemma	Paired orbits	435	lemma.K.11	sc-app-words.tex	580	lem:app-words:paired	7717b6bbe39948d066622f8767da7e6b6876b76095a837972f1407c60d22e500
+K.12	Lemma	A marked path through a self-mate bramble	435	lemma.K.12	sc-app-words.tex	598	lem:app-words:path	53f401c5ec739e7c307f401503e72b1af10cc31e880b2be97b1a0ac1e78a4738
+L.1	Lemma	Balancing the ends	439	lemma.L.1	sc-app-balance.tex	35	lem:app-balance:balance	6845a1dca7dc056b95354c36ba2c69f8ac03f240b7a7cf51d463421ee9382787
+L.2	Lemma	Alternating Euler tours	440	lemma.L.2	sc-app-balance.tex	55	lem:app-balance:tour	73f7cc01f9e3e5fe8823e092e9be825fd4db1bf55ae2bf686cfc8b59ebd1c831
+L.3	Lemma	Disjoint witnesses	440	lemma.L.3	sc-app-balance.tex	82	lem:app-balance:witness	b07e09ab2f75c40043c156b95e7976a14ab445d796056ea530fca05b3b622343
+L.4	Lemma	Orderly contacts	442	lemma.L.4	sc-app-balance.tex	154	lem:app-balance:orderly	9cb055efc213a3e307f2931acf012871b58eb83f068b6b4b79fd580b3f6344ee
+L.5	Lemma	Parallel chains	442	lemma.L.5	sc-app-balance.tex	200	lem:app-balance:chains	eec79b964f3eb3e3f8684e83b5d6106da77d5543f44945f9349ff86081d31998
+L.6	Lemma	Parallel returns	443	lemma.L.6	sc-app-balance.tex	243	lem:app-balance:returns	8cf73dd52736af3e8e8975000eac54789fe99d14c577764372f8ca9d1f7bc461
+L.7	Lemma	Disjoint paths across a cut	445	lemma.L.7	sc-app-balance.tex	321	lem:app-balance:linkage	46319e60ce7294d777ebe6c8e35b2d83b49f6898aae5e1e835f6411e2ce97ff6
+M.1	Lemma	The cone of changes	447	lemma.M.1	sc-app-flows.tex	25	lem:app-flows:cone	4e38210c4f0a1c72cf0e3264c094a76fb1cc2414f08332de24bd1ccc2ad8511b
+M.2	Lemma	A ternary extended formulation	449	lemma.M.2	sc-app-flows.tex	108	lem:app-flows:ext	c55d3dde52a428e9ad2a03acb94725f0a104cfbfa21d114000da0a04614811a5
+M.3	Lemma	Improvement step	449	lemma.M.3	sc-app-flows.tex	131	lem:app-flows:step	4a7a855f39e9c8ed17fef330d4f14d67270beecee35dea84cd67ec1003e60dcc
+M.4	Lemma	Number of improvements	450	lemma.M.4	sc-app-flows.tex	163	lem:app-flows:count	8d6dd0f07baa5267bcc1fb4cf1beda7f74389c50a4985566a5e0425308ef5cf6
+M.5	Lemma	Multiplicative weights	452	lemma.M.5	sc-app-flows.tex	292	lem:app-flows:mw	1018a01b6218b137c3481ff40e25aa5e63e2200ef3fa0284c24fa883932a537b
+M.6	Lemma	Integral paths	453	lemma.M.6	sc-app-flows.tex	322	lem:app-flows:paths	ef16f017afdea8284a5aefb2d074b7be298344ffa4cb9aa897021044ee89717f
+M.7	Lemma	Certified cheap surviving subgraphs	453	lemma.M.7	sc-app-flows.tex	346	lem:app-flows:certify	838defa55fb252af4815d3c6c1fdbcdc4b09d1329ab60f3894fb14cb83cdbe52
+N.1	Lemma	The directed acyclic graph of cₙ-sets	456	lemma.N.1	sc-app-order.tex	44	lem:app-order:dag	c3f7b2f6900a9e4f84fedf3e3ff7fd98163bbb6028b7f9b14c7d5aab98d49172
+N.2	Lemma	Potentials on a piece	456	lemma.N.2	sc-app-order.tex	73	lem:app-order:potential	952db54ed9469169ff411563fd9a38c33ba8162ac78cb2127b4e17340dd0c935
+N.3	Lemma	Radii with few crossings	457	lemma.N.3	sc-app-order.tex	99	lem:app-order:radius	dfe2149ea1088d7be266a406954ae5e33cd4d1af23653203a7eaed3f6881318f
+N.4	Lemma	Leaves of the tree	458	lemma.N.4	sc-app-order.tex	171	lem:app-order:leaf-data	ef6a60c220869b15e3804a485dd096ab079e1bbef3f995e2cf65897724c46285
+N.5	Lemma	Good balls	460	lemma.N.5	sc-app-order.tex	253	lem:app-order:goodball	01fff4aa657fc9ca75d80bac8c15ad25272af7482da9fc49db9a8eac3db5300c
+N.6	Lemma	The selected heads	460	lemma.N.6	sc-app-order.tex	277	lem:app-order:heads	8b144f667d7a33257995f7f0418d7d2b89de09b90c170c6f0b7dc4e1f2bd7bdf
+N.7	Lemma	One step	461	lemma.N.7	sc-app-order.tex	312	lem:app-order:step	c2ee30538047d408519c4e69e5b2a7fdfe7ccaf29ff907f666f4cd10e484802a
+N.8	Lemma	Emptying a leaf	462	lemma.N.8	sc-app-order.tex	359	lem:app-order:leaf	80fcab49094db4e02db62a3f88b856841267a71d68d40e6ecb52f2b0d65c1e3b
+O.1	Lemma	Density of nonzero points	464	lemma.O.1	sc-app-tensor.tex	30	lem:app-tensor:density	2d811f2cb2a1eaf352b06987e496c0de1227f6fa5b342565e6c586e09d384a88
+O.2	Lemma	Linear forms	464	lemma.O.2	sc-app-tensor.tex	46	lem:app-tensor:linear	9139ca9c0f052ab3c212bd8c3c7e4502a7398169b0f2942f2e456db89f69dc2c
+O.3	Lemma	One secondary test	465	lemma.O.3	sc-app-tensor.tex	85	lem:app-tensor:one	c59e03210132e1839fe3feff6b9fe1c611f61017932641ab0344803c5c0ed665
+O.4	Lemma	Secondary tests over several primes	466	lemma.O.4	sc-app-tensor.tex	161	lem:app-tensor:fields	17f639e35c941985a7ab81185189266d5970339395c2f279e395cfea0fbd667e
+P.1	Lemma	Classes of cheap sets	468	lemma.P.1	sc-app-transv.tex	31	lem:app-transv:span	0c8ed14389df944640b8c57d9266294caab76656f36a9186a87e258aaaa1c3aa
+P.2	Lemma	Protecting a multilinear value	469	lemma.P.2	sc-app-transv.tex	75	lem:app-transv:protect	bdeec88c4325feebe19ec1a8594b5c18e628cfc8b3172d10da1b4792f73dfc9d
+P.3	Proposition	Primary test	470	proposition.P.3	sc-app-transv.tex	109	prop:app-transv:primary	683dcd95fa6b818ddbb5cc9adfd527602e58a045b68b7701c2fe7ca83aecf3fd
+P.5	Lemma	Many blocks	470	lemma.P.5	sc-app-transv.tex	143	lem:app-transv:blocks	084f0b752d21a895c0ed2515427ff44b4ded10031a3d6630d0891c162d834b73
+P.6	Lemma	One block	470	lemma.P.6	sc-app-transv.tex	152	lem:app-transv:one	f7161e1d857e69ac9e1a624cb8640efbe5f6fe95813be9fb8003d5f70c2af80b
+P.7	Lemma	Large rewards after deletion	472	lemma.P.7	sc-app-transv.tex	237	lem:app-transv:large	027cdcc79dc33901b086ce1786d0c9cc6ab654af4c8b30c7d780646aaad879eb
+P.8	Lemma	Shrinking the blocks	473	lemma.P.8	sc-app-transv.tex	260	lem:app-transv:shrink	0cfc318c1353a07089b3519f47e1954c556005eb0ea098524005e22be1150c20

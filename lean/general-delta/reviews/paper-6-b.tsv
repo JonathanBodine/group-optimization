@@ -105,7 +105,7 @@ GeneralDeltaChallenges/Paper6Shore.lean	D9BD9E8C56A8963E	GroupOptimization.Gener
 GeneralDeltaChallenges/Paper6Shore.lean	D9BD9E8C56A8963E	GroupOptimization.GeneralDeltaIP.Paper.S6.Shore.Job.Double	a590f58fcafc01a3	HELPER	Doubles vertices and penalizes demand discrepancies.
 GeneralDeltaChallenges/Paper6Shore.lean	D9BD9E8C56A8963E	GroupOptimization.GeneralDeltaIP.Paper.S6.Shore.Job.Trace	a590f58fcafc01a3	HELPER	Bounds normalized LP steps plus a final call by the fifth order polynomial.
 GeneralDeltaChallenges/Paper6Shore.lean	D9BD9E8C56A8963E	GroupOptimization.GeneralDeltaIP.Paper.S6.Shore.Job.reply	a590f58fcafc01a3	HELPER	Requires an optimum decision, trace and dual on success.
-GeneralDeltaChallenges/Paper6Shore.lean	D9BD9E8C56A8963E	GroupOptimization.GeneralDeltaIP.Paper.S6.Shore.Minimization	a590f58fcafc01a3	HELPER	Requires uniform strong polynomial minimization.
+GeneralDeltaChallenges/Paper6Shore.lean	D9BD9E8C56A8963E	GroupOptimization.GeneralDeltaIP.Paper.S6.Shore.Minimization	a590f58fcafc01a3	MATCH	Requires uniform strong polynomial minimization.
 GeneralDeltaChallenges/Paper6Solver.lean	A93F6A4B12D42941	GroupOptimization.GeneralDeltaIP.Paper.S6.Balance.Task	a590f58fcafc01a3	HELPER	Uses live menus, placements, demands and a target group.
 GeneralDeltaChallenges/Paper6Solver.lean	A93F6A4B12D42941	GroupOptimization.GeneralDeltaIP.Paper.S6.Balance.Task.size	a590f58fcafc01a3	HELPER	Counts group order and all table rows.
 GeneralDeltaChallenges/Paper6Solver.lean	A93F6A4B12D42941	GroupOptimization.GeneralDeltaIP.Paper.S6.Balance.Task.input	a590f58fcafc01a3	HELPER	Encodes labelled balance data.
@@ -935,7 +935,7 @@ GeneralDeltaIP/Paper6/ShoreSolve.lean	4998F7663DEA8790	GroupOptimization.General
 GeneralDeltaIP/Paper6/ShoreSolve.lean	4998F7663DEA8790	GroupOptimization.GeneralDeltaIP.Paper.S6.Shore.Job.frameWords	a590f58fcafc01a3	HELPER	Bounds word count of the doubled frame.
 GeneralDeltaIP/Paper6/ShoreSolve.lean	4998F7663DEA8790	GroupOptimization.GeneralDeltaIP.Paper.S6.Shore.Job.frameSize	a590f58fcafc01a3	HELPER	Adds reduced width to the strong runtime budget.
 GeneralDeltaIP/Paper6/ShoreSolve.lean	4998F7663DEA8790	GroupOptimization.GeneralDeltaIP.Paper.S6.Shore.Job.prepare	a590f58fcafc01a3	HELPER	Compiles doubled data and compressed prices.
-GeneralDeltaIP/Paper6/ShoreSolve.lean	4998F7663DEA8790	GroupOptimization.GeneralDeltaIP.Paper.S6.Shore.minimization	a590f58fcafc01a3	HELPER	Combines bounded iteration with final dual extraction in strong time.
+GeneralDeltaIP/Paper6/ShoreSolve.lean	4998F7663DEA8790	GroupOptimization.GeneralDeltaIP.Paper.S6.Shore.minimization	a590f58fcafc01a3	MATCH	Combines bounded iteration with final dual extraction in strong time.
 GeneralDeltaIP/Paper6/ShoreSteps.lean	350E62F8F8194141	GroupOptimization.GeneralDeltaIP.Paper.S6.Shore.Next	a590f58fcafc01a3	HELPER	Defines a toggle using positive LP usage at negative rate.
 GeneralDeltaIP/Paper6/ShoreSteps.lean	350E62F8F8194141	GroupOptimization.GeneralDeltaIP.Paper.S6.Shore.Next.progress	a590f58fcafc01a3	HELPER	Derives feasibility and progress of one transition.
 GeneralDeltaIP/Paper6/ShoreSteps.lean	350E62F8F8194141	GroupOptimization.GeneralDeltaIP.Paper.S6.Shore.ratio	a590f58fcafc01a3	HELPER	Bounds improvement relative to a competing move.

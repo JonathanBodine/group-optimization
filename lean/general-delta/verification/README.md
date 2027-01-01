@@ -1,60 +1,66 @@
 # Reading the verification evidence
 
-**Theorem 1.3 is proved.** Its [standalone challenge](../challenge-general-delta.lean)
-and [proof](../GeneralDeltaIP/Solution/Results.lean) are both in the replay.
-The [manuscript index](../PAPER.md) covers 72 numbered results. Of these,
-70 have direct or stronger proofs. Theorem 5.8 and Lemma 6.8(3) each have
-a qualified proof and a verified counterexample to the unrestricted reading.
-The assumptions in those two statements do not enter the main proof.
+The [independent challenge](../challenge-general-delta.lean) expands
+**Theorem 1.1**. Its [proof](../GeneralDeltaIP/AstraMain/Theorem.lean)
+handles arbitrary rank, rational profit and a prescribed finite abelian
+group label. The [paper index](../PAPER.md) covers **339 numbered results**
+in the revised 507-page manuscript. Each row has a named statement,
+a proof of that proposition and an independent statement review.
 
-The larger [registry](../STATEMENTS.md) includes intermediate results.
-It contains 4,089 checked statement and proof pairs, of which 3,836 are
-direct statements and 253 are implications. The checker compares every
-proof with its exact public proposition.
+The [full registry](../STATEMENTS.md) also includes auxiliary statements,
+alternative proofs and conditional reductions. The audit checks their
+types separately. Conditional reductions cannot satisfy the direct
+proof requirement for a numbered result.
 
 ## Checking the manuscript index
 
-From this project's directory, run `python3 -B audit.py --require-paper`
-to check the mapping against the pinned headings, registered theorem
-pairs and independent reviews. The optional command below also checks
-the PDF hash, all printed headings and the corresponding page destinations.
-It requires pypdf and the 1 January 2027 manuscript.
+Run `python3 -B audit.py --require-paper` from `general-delta/`.
+This checks the saved inventory, Lean references and reviews. The
+[headings](../paper/headings.tsv) are pinned by hash in
+[paper.py](../paper.py). Each numbered review identifies the exact
+TeX statement by SHA-256 and records both Lean names.
+
+To compare the inventory directly with the source edition, set
+`MANUSCRIPT` to the `manuscripts/astra-delta` directory at the revision
+given in [the index](../PAPER.md). The source checks compare all
+statement hashes, labels, source locations, PDF destinations and page
+numbers in order. Only the PDF check requires pypdf.
 
 ```sh
-python3 -B audit.py --require-paper --paper-pdf /path/to/delta-modular-IP.pdf
+python3 -B audit.py --require-paper \
+  --paper-tex "$MANUSCRIPT/paper" \
+  --paper-pdf "$MANUSCRIPT/output/pdf/Astra-Delta-Modular-IP.pdf"
 ```
 
 ## Quick audit
 
-Run these commands from the root of the public repository with Git and
-Python 3.10 or newer. The [script](../../../verify-general-delta.sh) also
-checks the earlier papers and prepares the build dependencies.
+From `general-delta/` with Python 3.10+ and the sibling trimodular project,
+run `python3 -B audit.py --require-paper --check-record`. This checks
+the saved inventory, signatures, reviews, source and report hashes,
+dependency metadata and replay log. It includes the [two imported Lean
+libraries](../vendor/README.md). It does not start Lean. A fresh replay
+is the independent check of the proofs.
 
-```sh
-./verify-general-delta.sh
-```
-
-The command checks consistency of the saved inventory, signatures,
-reviews, source and report hashes, dependency metadata and replay log.
-It does not start Lean. These files are reproducibility evidence. A fresh
-kernel replay remains the independent check of their mathematical content.
+In a research checkout, `python3 -B audit.py --check-sources` also checks
+the pinned Git records for the supporting library against
+[sources.json](../sources.json). The public replay does not need access
+to those Git objects.
 
 ## Fresh verification
 
-For the archived dependency variant, run `./verify-general-delta.sh --replay`
-from the repository root. To check a build manually after
-[preparing dependencies](../README.md#building), run the following
+After [preparing dependencies](../README.md#building), run the following
 inside the selected build copy.
 
 ```sh
-python3 -B audit.py --verify
-python3 -B audit.py --replay
+python3 -B audit.py --require-paper --verify
+python3 -B audit.py --require-paper --replay
 ```
 
 The first command builds the full umbrella with Lake, compiles the public
 challenge as a separate module, checks that the statement dependencies
-are independent of the local solutions, compares named proof types and
-inspects the logical closure. The second repeats those checks and replays
+are independent of the local solutions, compares named proof types,
+checks both indexes against Lean's declaration locations and inspects
+the logical closure. The second repeats those checks and replays
 that closure from an empty Lean kernel. It includes otherwise unused local
 theorems, private declarations and helpers, and only the imported declarations
 needed by the logical closure. Generated runtime implementations are listed
@@ -68,7 +74,7 @@ checks alternative proof bodies, if any. The two standalone endpoints
 are the challenge definition and its equality to the named claim.
 
 To regenerate all saved data in the selected copy, use
-`python3 -B audit.py --record`. This includes a normal build and a full
+`python3 -B audit.py --require-paper --record`. This includes a normal build and a full
 replay. The `--built` shortcut and development mode are disabled for
 recording. The full transitive graph is retained locally in
 `.lake/general-delta-audit/Dependencies.jsonl`.

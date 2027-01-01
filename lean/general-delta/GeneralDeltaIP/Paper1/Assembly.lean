@@ -31,7 +31,7 @@ theorem certify (alg : ProcedureAt D g R L Z M)
   have size := Normalize.Window.time a hp (indexBound h.len) u.snd
   obtain ⟨q,d,e,run⟩ := alg
   obtain ⟨out,code,valid⟩ := subroutine u.snd size fun i ↦ run _ _ ((a i).valid_source (hp i))
-  exact ⟨_,u.fst.pair (u.snd.pair code),fun i ↦ ⟨_,_,_,rfl,(a i).localized,valid i⟩⟩
+  exact ⟨_,u.fst.pair (u.snd.pair code),fun i ↦ ⟨_,_,_,rfl,(a i).localized,rfl,valid i⟩⟩
 
 def ray {n : ℕ} : Answer n → Bool
   | .unbounded .. => true

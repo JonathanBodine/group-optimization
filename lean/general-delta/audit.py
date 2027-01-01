@@ -28,7 +28,10 @@ ALL = "GeneralDeltaIP/All.lean"
 TRUSTED = {"propext", "Classical.choice", "Quot.sound"}
 # Pinned Papers I and II declarations needed for data in intermediate statements.
 # The standalone challenge has a separate, exact import check below.
-PAPER_DATA = {"GroupOptimization.Statements.BrambleWall",  # wall subdivisions
+PAPER_DATA = {"GroupOptimization.Statements.FenceTraversals",
+              "GroupOptimization.Statements.OrderedReturns",
+              "GroupOptimization.Statements.OuterReturns",
+              "GroupOptimization.Statements.BrambleWall",  # wall subdivisions
               "GroupOptimization.Statements.LinkageWall",  # linkages and common contacts
               "GroupOptimization.Statements.RootedWall",  # ring vertices and SCCs after deletion
               "GroupOptimization.Statements.SignedSums",  # TU factors and separation types
@@ -36,6 +39,9 @@ PAPER_DATA = {"GroupOptimization.Statements.BrambleWall",  # wall subdivisions
               "GroupOptimization.Statements.StarRefinement",  # signed star bags and links
               "GroupOptimization.Statements.LaminarTrees",  # signed sum tree output
               "GroupOptimization.GroupConstrainedIP.Lemmas.Traces.Data",  # Joint
+              "GroupOptimization.GroupConstrainedIP.Lemmas.Normalization.RowPivot",  # Greedy.extend
+              "GraphMinor.Compute.Specs9",  # encoded subwall inputs and outputs
+              "GraphMinor.Compute.GM13SocietyDivisionRead",  # multigraph rural-division decoder
               "GroupOptimization.Assembly.Branch",  # Rooted.down
               "GroupOptimization.Minimization.Programs",  # Env and SP
               "GroupOptimization.Minimization.Lists",  # Value.list encoding
@@ -44,8 +50,9 @@ PAPER_DATA = {"GroupOptimization.Statements.BrambleWall",  # wall subdivisions
 KINDS = {"theorem": "theorem", "lemma": "theorem", "def": "definition",
          "abbrev": "definition", "structure": "inductive", "inductive": "inductive",
          "class": "inductive", "instance": "instance"}
-HEAD = re.compile(r"^(?:@\[[^\n]*?\][ \t]*)?(?:(?:private|noncomputable|protected|public)\s+)*"
-                  r"(" + "|".join(KINDS) + r")\s+([^\s\(\[\{:]+|(?=[\(\[\{:]))", re.M)
+HEAD = re.compile(r"^(?:@\[[^\n]*?\][ \t]*)?(?:(?:private|noncomputable|protected|public|local)\s+)*"
+                  r"(" + "|".join(KINDS) + r")\s+(?:\(priority\s*:=\s*\w+\)\s+)?"
+                  r"([^\s\(\[\{:]+|(?=[\(\[\{:]))", re.M)
 IMPORT = re.compile(r"^(?:public\s+)?import\s+(?:all\s+)?([\w.]+)\s*$", re.M)
 
 
@@ -111,6 +118,42 @@ def matches(full, name):
     return full == name or full.endswith("." + name) or (not name and ".inst" in full)
 
 
+def public_files(checks):
+    """Resolve duplicate user-facing names across files for the two indexes."""
+    paths = collections.defaultdict(list)
+    for file, name in checks:
+        paths[name].append(file)
+    result = {}
+    for name, options in paths.items():
+        if len(options) > 1:
+            # A private helper can have the same user name as a public theorem.
+            options = [f for f in options if any(
+                matches(name, m[2]) and not re.search(r"\bprivate\b", m[0])
+                for m in HEAD.finditer(source(f)))]
+        if len(options) == 1:
+            result[name] = options[0]
+    return result
+
+
+def declaration_line(file, full, kind=None):
+    """Resolve a Markdown link offline. Verification checks it against the compiler."""
+    candidates = {line: local for line, local, item in headers(file)
+                  if (kind is None or item == kind) and matches(full, local)}
+    if len(candidates) > 1:
+        # Some files have parallel proofs, e.g. Host.coordinates and Host.Code.coordinates.
+        stack = []
+        for i, line in enumerate(source(file).splitlines(), 1):
+            opener = re.match(r"^(?:noncomputable )?(namespace|section)\b\s*(\S*)", line)
+            if opener:
+                stack.append(opener[2] if opener[1] == "namespace" else "")
+            elif re.match(r"^end\b", line) and stack:
+                stack.pop()
+            if i in candidates and ".".join(filter(None, [*stack, candidates[i]])) != full:
+                del candidates[i]
+    require(len(candidates) == 1, f"Cannot link {full} in {file} at {list(candidates)}")
+    return next(iter(candidates))
+
+
 def sources(files):
     edges = {}
     names = {module(f) for f in files}
@@ -122,7 +165,7 @@ def sources(files):
         require(not bad, f"Check declaration or tactic in {file}: {bad}")
         deps = IMPORT.findall(text)
         if file == STANDALONE:
-            require(deps == ["GeneralDeltaChallenges.Main"] and
+            require(deps == ["GeneralDeltaChallenges.AstraMain"] and
                     [(n, k) for _, n, k in headers(file)] == list(CHALLENGE.items()),
                     "Standalone challenge changed shape or imports")
         if file.startswith("GeneralDeltaChallenges/"):
@@ -149,9 +192,9 @@ def registry():
             seen.add(name)
         require(re.fullmatch("[a-f0-9]{16}", r["Source"]) and r["Scope"].strip(),
                 f"Missing research record or scope for {r['Result']}")
-    require(rows and rows[0]["Statement"] == "GeneralDelta" and
+    require(rows and rows[0]["Statement"] == "Astra.LabelledIP" and
             rows[0]["Status"] in {"OPEN", "PROVED"},
-            "List GeneralDelta first. A conditional reduction needs its own entry.")
+            "List Astra.LabelledIP first. A conditional reduction needs its own entry.")
     return rows
 
 
@@ -233,16 +276,16 @@ def generated(files, rows, refs, refresh):
 
 
 def report(rows, checks, refresh):
-    by_name = {name: path for path, name in checks}
+    import paper
+    targets = paper.codes()
+    by_name = public_files(checks)
     def link(name, folder, kind):
         if name == "-":
             return "—"
         file = by_name.get(PREFIX + name)
         require(file and file.startswith(folder + "/"), f"Expected {name} in {folder}, found {file}")
-        locs = [line for line, local, item in headers(file)
-                if item == kind and matches(PREFIX + name, local)]
-        require(len(locs) == 1, f"Cannot link {name} in {file}")
-        return f"[`{name}`]({file}#L{locs[0]})"
+        line = declaration_line(file, PREFIX + name, kind)
+        return f"[`{name}`]({file}#L{line})"
     status_text = ("**The general theorem is open in this Lean project.** "
                    if rows[0]["Status"] == "OPEN" else
                    "**The registry includes a proof of the general theorem.** ")
@@ -250,7 +293,7 @@ def report(rows, checks, refresh):
              "For the manuscript, start with the [numbered result index](PAPER.md).", "",
              status_text +
              "The [expanded challenge](challenge-general-delta.lean) is definitionally equal "
-             "to `GeneralDelta`.", "",
+             "to `Astra.LabelledIP`.", "",
              "Each proof has exactly the named proposition as its type. "
              "A **reduction** proves the indicated implication. Its hypotheses need separate proofs. "
              "An **open** entry has no proof column link. The table describes the scope of the "
@@ -265,9 +308,8 @@ def report(rows, checks, refresh):
         for r in rows:
             if r["Status"] != status:
                 continue
-            if r["Statement"].startswith("Paper.S"):
-                section = r["Statement"].split(".")[1][1:]
-                url = f"PAPER.md#section-{section}"
+            if r["Source"] in targets:
+                url = f"PAPER.md#result-{targets[r['Source']]}"
             else:
                 url = f"{REMOTE}/blob/{PIN}/facts/{r['Source']}.md"
             goal = link(r['Statement'], "GeneralDeltaChallenges", "definition")
@@ -317,6 +359,14 @@ def compiled(files, checks, loose):
         require(found.keys() == checks.keys(),
                 f"Missing reviews {sorted(found.keys() - checks.keys())[:5]}\n"
                 f"Unmatched reviews {sorted(checks.keys() - found.keys())[:5]}")
+        for doc in ["STATEMENTS.md", "PAPER.md"]:
+            links = re.findall(r"\[`([^`]+)`\]\((GeneralDelta\w+/[^)]+\.lean)#L(\d+)\)", read(HERE / doc))
+            require(links, f"No Lean declaration links in {doc}")
+            for short, file, line in links:
+                target = found.get((file, PREFIX + short))
+                require(target and target[0] == int(line) and target[2] == PREFIX + short,
+                        f"{doc} points to the wrong declaration for {short} at {file}:{line}")
+            print(f"Checked {len(links)} {doc} links against Lean declaration ranges.")
     print(f"Matched {len(found)} source declarations and {len(ranges) - len(seen)} generated names.")
     return found
 
@@ -397,9 +447,10 @@ def verify(args, files, checks, rows, names):
 
 def main():
     parser = argparse.ArgumentParser(description=__doc__)
+    parser.add_argument("--paper-tex", type=Path, help="check the TeX statement hashes and labels")
     parser.add_argument("--paper-pdf", type=Path, help="check the inventory against the source PDF")
     parser.add_argument("--require-paper", action="store_true",
-                        help="require all numbered matches and checked qualifications at 5.8 and 6.8(3)")
+                        help="require a checked proof for every numbered manuscript result")
     parser.add_argument("--refresh", action="store_true", help="regenerate the public index and imports")
     parser.add_argument("--check-sources", action="store_true", help="read the pinned records from Git")
     parser.add_argument("--verify", action="store_true", help="check the compiled Lean development")
@@ -418,6 +469,8 @@ def main():
     if hasattr(sys.stdout, "reconfigure"):
         sys.stdout.reconfigure(encoding="utf-8")
     import paper
+    if args.paper_tex:
+        paper.check_tex(args.paper_tex)
     if args.paper_pdf:
         paper.check_pdf(args.paper_pdf)
     require(not (args.require_paper and args.development), "Full coverage needs strict checks")
@@ -429,6 +482,9 @@ def main():
     checks = reviews(checked, args.development)
     paper.check(rows, checks, args.refresh, args.development, args.require_paper)
     refs = {r["Source"] for r in rows} | {r["Label"] for r in checks.values()}
+    # Revision-specific labels are hashes of individual numbered TeX statements.
+    # Supporting library results continue to use their pinned research records.
+    refs.difference_update(paper.codes())
     names = generated(files, rows, refs, args.refresh)
     if args.check_sources:
         require(records(refs) == json.loads(read(HERE / "sources.json")),
@@ -440,7 +496,7 @@ def main():
     print(f"{len(files)} project modules and one standalone challenge. "
           f"{len(checks)} current statement reviews.")
     print("Registry:", dict(collections.Counter(r["Status"] for r in rows)))
-    print("GeneralDelta registry status:", rows[0]["Status"])
+    print("LabelledIP registry status:", rows[0]["Status"])
     if args.check_record:
         import evidence
         evidence.check(files, rows, checks, names)

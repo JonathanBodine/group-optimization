@@ -203,7 +203,7 @@ private def checkChallenge (env : Environment) (dir : System.FilePath) : IO Unit
   let some (.thmInfo contract) := env.find? `challengeGeneralDelta_eq |
     throw <| .userError "missing standalone equality theorem"
   let target := mkApp3 (mkConst ``Eq [.succ .zero]) (mkSort .zero)
-    (mkConst `challengeGeneralDelta) (mkConst `GroupOptimization.GeneralDeltaIP.GeneralDelta)
+    (mkConst `challengeGeneralDelta) (mkConst `GroupOptimization.GeneralDeltaIP.Astra.LabelledIP)
   unless statement.type == mkSort .zero && statement.levelParams.isEmpty &&
       (← owner `challengeGeneralDelta_eq) == `GeneralDeltaStandalone &&
       contract.type == target && contract.levelParams.isEmpty do
@@ -211,7 +211,7 @@ private def checkChallenge (env : Environment) (dir : System.FilePath) : IO Unit
   for mod in env.header.moduleNames, data in env.header.moduleData do
     if mod == `GeneralDeltaStandalone then
       for imp in data.imports do
-        unless [`Init, `GeneralDeltaChallenges.Main].contains imp.module do
+        unless [`Init, `GeneralDeltaChallenges.AstraMain].contains imp.module do
           throw <| .userError s!"unexpected challenge import {imp.module}"
       for ci in data.constants do
         -- The expanded three-way status test generates one local matcher.
@@ -242,7 +242,7 @@ private def checkChallenge (env : Environment) (dir : System.FilePath) : IO Unit
     unless (← owner statement) == m.toName && prop.type == mkSort .zero &&
         prop.levelParams.isEmpty do
       throw <| .userError s!"unexpected proposition {statement}"
-    if statement == `GroupOptimization.GeneralDeltaIP.GeneralDelta then
+    if statement == `GroupOptimization.GeneralDeltaIP.Astra.LabelledIP then
       unless status == "OPEN" || status == "PROVED" do
         throw <| .userError "a reduction cannot discharge the main challenge"
       hasChallenge := true
@@ -263,7 +263,7 @@ private def checkChallenge (env : Environment) (dir : System.FilePath) : IO Unit
     proofs := proofs + 1
     IO.println s!"Checked {solution} against {statement}."
   unless hasChallenge && proofs > 0 do
-    throw <| .userError "expected the GeneralDelta challenge and at least one checked proof"
+    throw <| .userError "expected the labelled Δ-modular challenge and at least one checked proof"
   -- Check the union once. A forbidden dependency of any individual
   -- statement would belong to this closure.
   let deps ← gather env statements false

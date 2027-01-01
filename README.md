@@ -8,7 +8,7 @@ including the [proof for every fixed positive Δ](lean/general-delta).
 | Paper I: Submodular Minimization under Congruence Constraints for Every Fixed Modulus | [PDF](congruency-submodular/congruency-submodular.pdf) | [scope](congruency-submodular/SCOPE.md) |
 | Paper II: Strongly Polynomial Algorithms for Integer Programming beyond Total Unimodularity | [PDF](group-constrained-ip/group-constrained-ip.pdf) | [scope](group-constrained-ip/SCOPE.md) |
 | Paper III: A Strongly Polynomial Algorithm for Trimodular Integer Programming | [PDF](trimodular-ip/trimodular-ip.pdf) | [scope](trimodular-ip/SCOPE.md) |
-| Paper IV: Strongly Polynomial Integer Linear Programming with Bounded Subdeterminants | — | [scope and numbered results](lean/general-delta/PAPER.md) |
+| Paper IV: A Strongly Polynomial Algorithm for Δ-Modular Integer Programming | — | [scope and numbered results](lean/general-delta/PAPER.md) |
 
 The folders for Papers I–III include the PDF, LaTeX sources, abstract,
 citation and scope of the Lean proofs. The formalizations of all four
@@ -18,17 +18,23 @@ papers are in `lean/`.
 
 ### Paper IV · Integer programming for every fixed Δ
 
-The [index of 72 numbered results](lean/general-delta/PAPER.md) links the
-1 January 2027 manuscript to Lean statements and proofs. There are 70
-direct or stronger matches. Theorem 5.8 and Lemma 6.8(3) have
-[qualified statements and verified counterexamples](lean/general-delta/DIFFERENCES.md).
-The main theorem, Theorem 1.3, is proved independently of both qualifications.
+The [manuscript index](lean/general-delta/PAPER.md) links all **339 numbered
+results** of *A Strongly Polynomial Algorithm for Δ-Modular Integer
+Programming* to Lean statements, proofs and independent statement reviews.
+The [proof notes](lean/general-delta/DIFFERENCES.md) describe the
+differences in arguments and dependency order.
 
-The [general-Δ project](lean/general-delta) builds on Papers I–III. For each fixed positive Δ,
-it proves that one deterministic strongly polynomial program solves all promised dimensions.
+**Theorem 1.1** covers arbitrary rank, integral right-hand sides, rational
+objectives and a prescribed label in a finite abelian group. For fixed
+positive bounds on rank-order minors and group order, a single deterministic
+strongly polynomial program reports infeasibility, returns an optimum or
+returns a feasible point with an integral improving direction of label zero.
+
 See the [standalone challenge](lean/general-delta/challenge-general-delta.lean),
-[main proof](lean/general-delta/GeneralDeltaIP/Solution/Results.lean#L22) and
-[arbitrary-rank version with rational bounds and costs](lean/general-delta/GeneralDeltaChallenges/Fractional.lean).
+[named statement](lean/general-delta/GeneralDeltaChallenges/AstraMain.lean)
+and [main proof](lean/general-delta/GeneralDeltaIP/AstraMain/Theorem.lean).
+The [general-Δ project](lean/general-delta) uses Papers I–III and two
+[pinned Lean libraries](lean/general-delta/vendor/README.md).
 
 Run `./verify-general-delta.sh` with Git and Python 3.10 or later to check the
 [archived evidence](lean/general-delta/verification). For a fresh Lean kernel replay on Linux

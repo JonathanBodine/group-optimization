@@ -32,6 +32,6 @@ shutil.copytree(bootstrap.HERE, root / "general-delta",
 PY
 cd "$work/general-delta"
 echo "Working in $PWD"
-export LEAN_NUM_THREADS=${LEAN_NUM_THREADS:-2}
+export LEAN_NUM_THREADS=${LEAN_NUM_THREADS:-1}
 lake exe cache get
 "$PYTHON" -B audit.py --require-paper --replay

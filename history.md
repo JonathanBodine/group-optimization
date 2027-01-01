@@ -1,5 +1,13 @@
 # History
 
+## 1 January 2027
+
+Updated [Paper IV's Lean formalization](lean/general-delta) for the
+revised manuscript. The [index](lean/general-delta/PAPER.md) links all
+339 numbered results to statements, proofs and independent reviews.
+The [challenge](lean/general-delta/challenge-general-delta.lean) now covers
+arbitrary rank, rational objectives and prescribed finite abelian group labels.
+
 ## 31 December 2026
 
 Added the [Lean formalization for every fixed positive Δ](lean/general-delta),

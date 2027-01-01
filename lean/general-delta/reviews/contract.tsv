@@ -1,6 +1,4 @@
 File	SHA	Name	Label	Verdict	Scope
-challenge-general-delta.lean	C8135EE2E8C3C0EA	challengeGeneralDelta	a590f58fcafc01a3	MATCH	One fixed program and two degrees per positive cap cover every promised integer instance. Infeasibility uses replay of the bounded run.
-challenge-general-delta.lean	C8135EE2E8C3C0EA	challengeGeneralDelta_eq	a590f58fcafc01a3	HELPER	Definitional equality checks the expanded target against GeneralDelta without asserting its truth.
 GeneralDeltaChallenges/Main.lean	031BCE9BA51BBD30	GroupOptimization.GeneralDeltaIP.Instance	a590f58fcafc01a3	MATCH	Arbitrary natural dimensions index integral A, b and c with exactly m rows and n columns, including empty arrays.
 GeneralDeltaChallenges/Main.lean	031BCE9BA51BBD30	GroupOptimization.GeneralDeltaIP.Instance.input	a590f58fcafc01a3	MATCH	Only the matrix, right hand side and objective enter as arrays of exact registers. The objective retains n even with zero rows.
 GeneralDeltaChallenges/Main.lean	031BCE9BA51BBD30	GroupOptimization.GeneralDeltaIP.Instance.Promised	a590f58fcafc01a3	MATCH	Rational rank n and all absolute n-row determinants bounded by the cap give the full-column-rank promise. Repeats contribute zero.

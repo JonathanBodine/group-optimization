@@ -6,6 +6,8 @@
 *.log text eol=lf
 *.toml text eol=lf
 *.md text eol=lf
+vendor/LICENSE text eol=lf
+vendor/GraphMinor-LICENSE text eol=lf
 lean-toolchain text eol=lf
 .gitignore text eol=lf
 .gitattributes text eol=lf
