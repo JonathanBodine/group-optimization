@@ -33,7 +33,7 @@ leanOptions = {autoImplicit = false}
 
 [[lean_lib]]
 name = "GroupOptimization"
-roots = ["GroupOptimization", "GroupOptimization.GroupConstrainedIP"]
+roots = ["GroupOptimization", "GroupOptimization.GroupConstrainedIP", "GroupOptimization.DeltaModularIP"]
 allowNonModules = true
 leanOptions = {autoImplicit = false, relaxedAutoImplicit = false}
 
@@ -42,3 +42,22 @@ name = "Challenges"
 globs = ["Challenges.+"]
 allowNonModules = true
 leanOptions = {autoImplicit = false, relaxedAutoImplicit = false}
+
+[[lean_lib]]
+name = "TrimodularIP"
+globs = ["TrimodularIP.+"]
+allowNonModules = true
+leanOptions = {autoImplicit = false, relaxedAutoImplicit = false}
+
+[[lean_lib]]
+name = "TrimodularChallenges"
+globs = ["TrimodularChallenges.+"]
+allowNonModules = true
+leanOptions = {autoImplicit = false, relaxedAutoImplicit = false}
+
+[[lean_lib]]
+name = "GraphMinor"
+srcDir = "vendor"
+globs = ["GraphMinor.+"]
+allowNonModules = true
+leanOptions = {pp.unicode.fun = true, autoImplicit = false, relaxedAutoImplicit = false}

@@ -1,31 +1,27 @@
 # Group optimization in Lean
 
-The default library `GroupOptimization` collects the formalizations of two papers by
-Jonathan Bodine and Phillip Kerger. To load both papers, import the two library roots together.
+Jonathan Bodine and Phillip Kerger's formalizations are grouped by paper.
+
+* [Paper I · Submodular Minimization under Congruence Constraints for Every Fixed Modulus](GroupOptimization/CongruencySubmodular)
+* [Paper II · Strongly Polynomial Algorithms for Integer Programming beyond Total Unimodularity](GroupOptimization/GroupConstrainedIP)
+* [Paper III · Trimodular integer programming](TrimodularIP)
+* [Paper IV · A Strongly Polynomial Algorithm for Δ-Modular Integer Programming](GroupOptimization/DeltaModularIP)
+
+The `GroupOptimization` library has three roots. Paper III has its own Lake library.
 
 ```lean
 import GroupOptimization
 import GroupOptimization.GroupConstrainedIP
+import GroupOptimization.DeltaModularIP
 ```
-
-For a single result, use the file listed in [formalization.yaml](formalization.yaml).
-The entry points are grouped by paper.
-
-* [Submodular Minimization under Congruence Constraints for Every Fixed Modulus](GroupOptimization/CongruencySubmodular)
-* [Strongly Polynomial Algorithms for Integer Programming beyond Total Unimodularity](GroupOptimization/GroupConstrainedIP)
-
-Each paper has a `SCOPE.md` describing its inputs, computational model and formal readings. It is
-in the paper's folder, next to the PDF. [MODEL.md](MODEL.md) describes the arithmetic machines
-and the cost bounds.
 
 ## Results by paper
 
-The tables list each paper's theorems, propositions and corollaries; the paper's own
-verification table gives the same list. The challenge file states the result, and the
-library module of the same name under `GroupOptimization` proves it. Each paper's
-`STATEMENTS.md` maps every numbered statement, lemmas and claims included, to its
-declaration, and the lemma and claim challenges are in its `Lemmas` folder. Every numbered result is proved in the library, and the
-proofs use only the axioms `propext`, `Quot.sound` and `Classical.choice`.
+For a single proof, import its `solution_module` from the comparator configuration.
+[formalization.yaml](formalization.yaml) lists the declarations, source files and
+configurations for Papers I, II and IV. The tables below cover the main results of
+Papers I and II. Each statement map also includes the lemmas and claims. See
+[MODEL.md](MODEL.md) for the arithmetic machine and cost bounds.
 
 ### Paper I · `GroupOptimization.CongruencySubmodular`
 
@@ -89,6 +85,26 @@ proofs use only the axioms `propext`, `Quot.sound` and `Classical.choice`.
 | Corollary B.2, testing total unimodularity | [TestingTotalUnimodularity](Challenges/GroupConstrainedIP/TestingTotalUnimodularity.lean) | `testingTotalUnimodularity` |
 | Corollary E.4, finite intervals and improving directions | [FiniteIntervals](Challenges/GroupConstrainedIP/FiniteIntervals.lean) | `finiteIntervals` |
 
+### Paper IV · `GroupOptimization.DeltaModularIP`
+
+[Statement map](Challenges/DeltaModularIP/STATEMENTS.md) ·
+[scope](Challenges/DeltaModularIP/SCOPE.md) ·
+[sections](Challenges/DeltaModularIP/PLAN.md) ·
+[library modules](GroupOptimization/DeltaModularIP/README.md)
+
+The map covers 490 comparator configurations, including six main results.
+The statements and their input conventions are in [Challenges/DeltaModularIP](Challenges/DeltaModularIP/).
+The 1,078 Paper IV modules include [shared definitions and theorems](GroupOptimization/DeltaModularIP/Shared/)
+and section-specific helpers. The [module index](GroupOptimization/DeltaModularIP/MODULES.md)
+links to the current proof locations. The Section 8 proofs use 572 modules from
+[GraphMinor](SOURCES.md#graphminor).
+
+For example, Theorem 1.3 uses the following module.
+
+```lean
+import GroupOptimization.DeltaModularIP.BoxProblemsAlongTree.TreeAlgorithm
+```
+
 ## Building and checking
 
 Use the version selected by `lean-toolchain`. From this directory run
@@ -99,9 +115,10 @@ lake build
 lake check
 ```
 
-To run everything in a container (`lake build`, `lake check` and all 137 comparisons),
-run `../verify.sh`. It needs Docker. The largest configurations need a lot of memory; our
-runs used a virtual machine with 24 GB.
+To run the build, the axiom check and all 627 comparisons in a Linux container,
+use `../verify.sh`.
+
+For Paper IV alone, run `../verify-delta-modular.sh`. It combines the 490 configurations into one comparison in a temporary working copy.
 
 The sandboxed checks require Linux with bubblewrap. Each JSON configuration names
 one theorem in a challenge module and the expected solution module. For example,

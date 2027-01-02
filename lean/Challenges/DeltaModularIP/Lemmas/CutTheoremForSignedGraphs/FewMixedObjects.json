@@ -1,0 +1,12 @@
+{
+  "challenge_module": "Challenges.DeltaModularIP.Lemmas.CutTheoremForSignedGraphs",
+  "solution_module": "GroupOptimization.DeltaModularIP.CutTheoremForSignedGraphs.FewMixedObjects",
+  "theorem_names": [
+    "GroupOptimization.DeltaModularIP.Cut.fewMixedObjects"
+  ],
+  "permitted_axioms": [
+    "propext",
+    "Quot.sound",
+    "Classical.choice"
+  ]
+}

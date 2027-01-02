@@ -1,14 +1,14 @@
 # Strongly polynomial algorithms for group-constrained submodular minimization and Δ-modular integer programming
 
 Lean 4 formalizations of four papers by Jonathan Bodine and Phillip Kerger,
-including the [proof for every fixed positive Δ](lean/general-delta).
+including the [proof for every fixed positive Δ](lean/Challenges/DeltaModularIP/STATEMENTS.md).
 
 | Paper | PDF | Formal statements |
 |---|---|---|
 | Paper I: Submodular Minimization under Congruence Constraints for Every Fixed Modulus | [PDF](congruency-submodular/congruency-submodular.pdf) | [scope](congruency-submodular/SCOPE.md) |
 | Paper II: Strongly Polynomial Algorithms for Integer Programming beyond Total Unimodularity | [PDF](group-constrained-ip/group-constrained-ip.pdf) | [scope](group-constrained-ip/SCOPE.md) |
 | Paper III: A Strongly Polynomial Algorithm for Trimodular Integer Programming | [PDF](trimodular-ip/trimodular-ip.pdf) | [scope](trimodular-ip/SCOPE.md) |
-| Paper IV: A Strongly Polynomial Algorithm for Δ-Modular Integer Programming | — | [scope and numbered results](lean/general-delta/PAPER.md) |
+| Paper IV: A Strongly Polynomial Algorithm for Δ-Modular Integer Programming | — | [scope](lean/Challenges/DeltaModularIP/SCOPE.md) · [result index](lean/Challenges/DeltaModularIP/STATEMENTS.md) |
 
 The folders for Papers I–III include the PDF, LaTeX sources, abstract,
 citation and scope of the Lean proofs. The formalizations of all four
@@ -18,11 +18,11 @@ papers are in `lean/`.
 
 ### Paper IV · Integer programming for every fixed Δ
 
-The [manuscript index](lean/general-delta/PAPER.md) links all **339 numbered
-results** of *A Strongly Polynomial Algorithm for Δ-Modular Integer
-Programming* to Lean statements, proofs and independent statement reviews.
-The [proof notes](lean/general-delta/DIFFERENCES.md) describe the
-differences in arguments and dependency order.
+The [result index](lean/Challenges/DeltaModularIP/STATEMENTS.md) maps **490 Lean comparisons**
+to the revised manuscript, including the 75 theorems, propositions and corollaries
+listed in Appendix R. The remaining comparisons cover lemmas, claims and proof steps.
+The [scope](lean/Challenges/DeltaModularIP/SCOPE.md) explains the input conventions
+and the [module index](lean/GroupOptimization/DeltaModularIP/MODULES.md) lists the proofs.
 
 **Theorem 1.1** covers arbitrary rank, integral right-hand sides, rational
 objectives and a prescribed label in a finite abelian group. For fixed
@@ -30,15 +30,20 @@ positive bounds on rank-order minors and group order, a single deterministic
 strongly polynomial program reports infeasibility, returns an optimum or
 returns a feasible point with an integral improving direction of label zero.
 
-See the [standalone challenge](lean/general-delta/challenge-general-delta.lean),
-[named statement](lean/general-delta/GeneralDeltaChallenges/AstraMain.lean)
-and [main proof](lean/general-delta/GeneralDeltaIP/AstraMain/Theorem.lean).
-The [general-Δ project](lean/general-delta) uses Papers I–III and two
-[pinned Lean libraries](lean/general-delta/vendor/README.md).
+See the [statement](lean/Challenges/DeltaModularIP/DeltaModularIntegerProgramming.lean),
+[proof](lean/GroupOptimization/DeltaModularIP/DeltaModularIntegerProgramming.lean#L683)
+and [comparator configuration](lean/Challenges/DeltaModularIP/DeltaModularIntegerProgramming.json).
+The statement files contain placeholders for comparison. The proofs are under
+[GroupOptimization/DeltaModularIP](lean/GroupOptimization/DeltaModularIP).
 
-Run `./verify-general-delta.sh` with Git and Python 3.10 or later to check the
-[archived evidence](lean/general-delta/verification). For a fresh Lean kernel replay on Linux
-with Elan installed, run `./verify-general-delta.sh --replay`.
+To check Paper IV in a Linux Docker container, run `./verify-delta-modular.sh`.
+This builds the library, runs `lake check` and compares all 490 results together.
+For instructions on checking one result, see the [Lean project](lean/README.md#building-and-checking).
+
+The [January 1 formalization](lean/general-delta/PAPER.md) and its
+[verification record](lean/general-delta/verification) remain available for the
+earlier manuscript. Use `./verify-general-delta.sh` for that snapshot.
+Use a full Git clone when checking archived versions, including Paper III.
 
 ### Paper III
 
@@ -69,9 +74,8 @@ lake comparator --config Challenges/CongruencySubmodular/Minimization.json
 ```
 
 The last command checks one statement, Theorem 1.1 of Paper I. For the full check (`lake build`, `lake check` and
-all 137 configurations), run `./verify.sh` from the top folder; it uses a Docker container built from
-`lean/Dockerfile`. The largest configurations need a
-lot of memory; our runs used a virtual machine with 24 GB.
+all 627 configurations across Papers I, II and IV), run `./verify.sh` from the top folder; it uses a Docker container built from
+`lean/Dockerfile`. The largest configurations need substantial memory.
 
 ## How this work was produced
 

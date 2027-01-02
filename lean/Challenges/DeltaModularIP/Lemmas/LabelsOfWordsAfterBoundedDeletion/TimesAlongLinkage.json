@@ -1,0 +1,12 @@
+{
+  "challenge_module": "Challenges.DeltaModularIP.Lemmas.LabelsOfWordsAfterBoundedDeletion",
+  "solution_module": "GroupOptimization.DeltaModularIP.LabelsOfWordsAfterBoundedDeletion.TimesAlongLinkage",
+  "theorem_names": [
+    "GroupOptimization.DeltaModularIP.Words.timesAlongLinkage"
+  ],
+  "permitted_axioms": [
+    "propext",
+    "Quot.sound",
+    "Classical.choice"
+  ]
+}

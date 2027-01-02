@@ -1,0 +1,12 @@
+{
+  "challenge_module": "Challenges.DeltaModularIP.Lemmas.UniqueMinorPartitions",
+  "solution_module": "GroupOptimization.DeltaModularIP.UniqueMinorPartitions.LimitClusterClasses",
+  "theorem_names": [
+    "GroupOptimization.DeltaModularIP.limitClusterClasses"
+  ],
+  "permitted_axioms": [
+    "propext",
+    "Quot.sound",
+    "Classical.choice"
+  ]
+}

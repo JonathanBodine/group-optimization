@@ -1,0 +1,12 @@
+{
+  "challenge_module": "Challenges.DeltaModularIP.Lemmas.DirectedGridTheorem",
+  "solution_module": "GroupOptimization.DeltaModularIP.DirectedGridTheorem",
+  "theorem_names": [
+    "GroupOptimization.DeltaModularIP.orderingAMinimalLinkage"
+  ],
+  "permitted_axioms": [
+    "propext",
+    "Quot.sound",
+    "Classical.choice"
+  ]
+}

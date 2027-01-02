@@ -1,0 +1,12 @@
+{
+  "challenge_module": "Challenges.DeltaModularIP.Lemmas.BinaryReductionAndRegularity",
+  "solution_module": "GroupOptimization.DeltaModularIP.BinaryReductionAndRegularity.FanoExclusion",
+  "theorem_names": [
+    "GroupOptimization.DeltaModularIP.fanoExclusion"
+  ],
+  "permitted_axioms": [
+    "propext",
+    "Quot.sound",
+    "Classical.choice"
+  ]
+}

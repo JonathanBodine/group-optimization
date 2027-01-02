@@ -1,0 +1,12 @@
+{
+  "challenge_module": "Challenges.DeltaModularIP.Lemmas.StableSetsSplittingAndBoxOptimization",
+  "solution_module": "GroupOptimization.DeltaModularIP.StableSetsSplittingAndBoxOptimization",
+  "theorem_names": [
+    "GroupOptimization.DeltaModularIP.subtractSignedThresholds"
+  ],
+  "permitted_axioms": [
+    "propext",
+    "Quot.sound",
+    "Classical.choice"
+  ]
+}

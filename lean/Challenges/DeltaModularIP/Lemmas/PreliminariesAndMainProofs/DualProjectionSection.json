@@ -1,0 +1,12 @@
+{
+  "challenge_module": "Challenges.DeltaModularIP.Lemmas.PreliminariesAndMainProofs",
+  "solution_module": "GroupOptimization.DeltaModularIP.PreliminariesAndMainProofs.DualProjectionSection",
+  "theorem_names": [
+    "GroupOptimization.DeltaModularIP.dualProjectionSection"
+  ],
+  "permitted_axioms": [
+    "propext",
+    "Quot.sound",
+    "Classical.choice"
+  ]
+}

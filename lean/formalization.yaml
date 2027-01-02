@@ -17,6 +17,10 @@ sources:
     authors: ["Jonathan Bodine", "Phillip Kerger"]
     id: ../group-constrained-ip/group-constrained-ip.pdf
     type: article
+  - title: "A Strongly Polynomial Algorithm for Δ-Modular Integer Programming"
+    authors: ["Jonathan Bodine", "Phillip Kerger"]
+    id: https://hexagonmath.org/2612.13492
+    type: article
 
 related_formalizations:
   - id: https://github.com/leanprover/lean4
@@ -61,16 +65,17 @@ related_formalizations:
     relationship: builds-on
   - id: https://github.com/YaelDillies/misc-yd
     relationship: builds-on
+  - id: https://github.com/mahdi-jfri/GraphMinor
+    relationship: builds-on
 
 status:
   scope: >-
-    All 137 numbered results of the two papers: 36 on congruence-constrained
-    submodular minimization (15 theorems, propositions and corollaries, and 21
-    lemmas and claims) and 101 on group-constrained integer programming (29
-    theorems, propositions and corollaries, and 72 lemmas and claims). The
-    computational model for both papers is defined in Challenges/Model.lean and
-    described in MODEL.md. The STATEMENTS.md file of each challenge folder maps
-    the numbered statements to their library declarations.
+    627 comparator configurations across three papers. These include 36 results on
+    congruence-constrained submodular minimization, 101 on group-constrained
+    integer programming and 490 on Δ-modular integer programming. The statement
+    maps under Challenges link the numbered results to their proofs.
+    Paper IV has 1078 solution and support modules under GroupOptimization.DeltaModularIP
+    and uses 572 GraphMinor modules for Section 8.
   # Default library targets only. Statement-only challenges are separate.
   sorry_count: 0
   sorry_in_definitions: 0
@@ -487,6 +492,1476 @@ status:
     - comparator_config: Challenges/GroupConstrainedIP/Lemmas/UncrossingWithPenalties.json
       declaration: GroupOptimization.GroupConstrainedIP.uncrossingWithPenalties
       file: GroupOptimization/GroupConstrainedIP/Lemmas/VertexPotentials.lean
+    - comparator_config: Challenges/DeltaModularIP/ApproximationByTUBlocks.json
+      declaration: GroupOptimization.DeltaModularIP.approximationByTUBlocks
+      file: GroupOptimization/DeltaModularIP/ApproximationByTUBlocks/Approximation.lean
+    - comparator_config: Challenges/DeltaModularIP/BoundedDistanceToRegularity.json
+      declaration: GroupOptimization.DeltaModularIP.boundedDistanceToRegularity
+      file: GroupOptimization/DeltaModularIP/BoundedDistanceToRegularity.lean
+    - comparator_config: Challenges/DeltaModularIP/BoxOptimizationOnTUBlocks.json
+      declaration: GroupOptimization.DeltaModularIP.boxOptimizationOnTUBlocks
+      file: GroupOptimization/DeltaModularIP/BoxOptimizationOnTUBlocks.lean
+    - comparator_config: Challenges/DeltaModularIP/BoxProblemsAlongTree.json
+      declaration: GroupOptimization.DeltaModularIP.boxProblemsAlongTree
+      file: GroupOptimization/DeltaModularIP/BoxProblemsAlongTree/TreeAlgorithm.lean
+    - comparator_config: Challenges/DeltaModularIP/BoxProblemsAtBoundedRatio.json
+      declaration: GroupOptimization.DeltaModularIP.boxProblemsAtBoundedRatio
+      file: GroupOptimization/DeltaModularIP/BoxProblemsAtBoundedRatio.lean
+    - comparator_config: Challenges/DeltaModularIP/DeltaModularIntegerProgramming.json
+      declaration: GroupOptimization.DeltaModularIP.deltaModularIntegerProgramming
+      file: GroupOptimization/DeltaModularIP/DeltaModularIntegerProgramming.lean
+    - comparator_config: Challenges/DeltaModularIP/Lemmas/ApproximationThroughSignedGraphs/AbsorbingCenterPorts.json
+      declaration: GroupOptimization.DeltaModularIP.absorbingCenterPorts
+      file: GroupOptimization/DeltaModularIP/ApproximationThroughSignedGraphs/AbsorbingCenterPorts.lean
+    - comparator_config: Challenges/DeltaModularIP/Lemmas/ApproximationThroughSignedGraphs/ApproximationBySignedIncidence.json
+      declaration: GroupOptimization.DeltaModularIP.approximationBySignedIncidence
+      file: GroupOptimization/DeltaModularIP/ApproximationThroughSignedGraphs/ApproximationBySignedIncidence.lean
+    - comparator_config: Challenges/DeltaModularIP/Lemmas/ApproximationThroughSignedGraphs/ApproximationSplitCost.json
+      declaration: GroupOptimization.DeltaModularIP.approximationSplitCost
+      file: GroupOptimization/DeltaModularIP/ApproximationThroughSignedGraphs/ApproximationSplitCost.lean
+    - comparator_config: Challenges/DeltaModularIP/Lemmas/ApproximationThroughSignedGraphs/ComponentPortCopies.json
+      declaration: GroupOptimization.DeltaModularIP.componentPortCopies
+      file: GroupOptimization/DeltaModularIP/ApproximationThroughSignedGraphs/ComponentPortCopies.lean
+    - comparator_config: Challenges/DeltaModularIP/Lemmas/ApproximationThroughSignedGraphs/RankLossProduct.json
+      declaration: GroupOptimization.DeltaModularIP.rankLossProduct
+      file: GroupOptimization/DeltaModularIP/ApproximationThroughSignedGraphs/RankLossProduct.lean
+    - comparator_config: Challenges/DeltaModularIP/Lemmas/ApproximationThroughSignedGraphs/SigningNestedTULifts.json
+      declaration: GroupOptimization.DeltaModularIP.signingNestedTULifts
+      file: GroupOptimization/DeltaModularIP/ApproximationThroughSignedGraphs/SigningNestedTULifts.lean
+    - comparator_config: Challenges/DeltaModularIP/Lemmas/ApproximationThroughSignedGraphs/SmallChartsAtFixedMu.json
+      declaration: GroupOptimization.DeltaModularIP.smallChartsAtFixedMu
+      file: GroupOptimization/DeltaModularIP/ApproximationThroughSignedGraphs/SmallChartsAtFixedMu.lean
+    - comparator_config: Challenges/DeltaModularIP/Lemmas/ApproximationThroughSignedGraphs/SpacesWithMuOne.json
+      declaration: GroupOptimization.DeltaModularIP.spacesWithMuOne
+      file: GroupOptimization/DeltaModularIP/ApproximationThroughSignedGraphs/SpacesWithMuOne.lean
+    - comparator_config: Challenges/DeltaModularIP/Lemmas/ApproximationThroughSignedGraphs/SplittingDefect.json
+      declaration: GroupOptimization.DeltaModularIP.splittingDefect
+      file: GroupOptimization/DeltaModularIP/ApproximationThroughSignedGraphs/SplittingDefect.lean
+    - comparator_config: Challenges/DeltaModularIP/Lemmas/ApproximationThroughSignedGraphs/SplittingSymmetricDistance.json
+      declaration: GroupOptimization.DeltaModularIP.splittingSymmetricDistance
+      file: GroupOptimization/DeltaModularIP/ApproximationThroughSignedGraphs/SplittingSymmetricDistance.lean
+    - comparator_config: Challenges/DeltaModularIP/Lemmas/ApproximationThroughSignedGraphs/SubstitutingTerminalCoordinates.json
+      declaration: GroupOptimization.DeltaModularIP.substitutingTerminalCoordinates
+      file: GroupOptimization/DeltaModularIP/ApproximationThroughSignedGraphs/SubstitutingTerminalCoordinates.lean
+    - comparator_config: Challenges/DeltaModularIP/Lemmas/ApproximationThroughSignedGraphs/TerminalTest.json
+      declaration: GroupOptimization.DeltaModularIP.terminalTest
+      file: GroupOptimization/DeltaModularIP/ApproximationThroughSignedGraphs/TerminalTest.lean
+    - comparator_config: Challenges/DeltaModularIP/Lemmas/ApproximationThroughSignedGraphs/TreeWithTUBranches.json
+      declaration: GroupOptimization.DeltaModularIP.treeWithTUBranches
+      file: GroupOptimization/DeltaModularIP/ApproximationThroughSignedGraphs/TreeWithTUBranches.lean
+    - comparator_config: Challenges/DeltaModularIP/Lemmas/BinaryChartsAndBoundaryTests/BasisPivot.json
+      declaration: GroupOptimization.DeltaModularIP.basisPivot
+      file: GroupOptimization/DeltaModularIP/BinaryChartsAndBoundaryTests.lean
+    - comparator_config: Challenges/DeltaModularIP/Lemmas/BinaryChartsAndBoundaryTests/BoundedRefinement.json
+      declaration: GroupOptimization.DeltaModularIP.boundedRefinement
+      file: GroupOptimization/DeltaModularIP/BinaryChartsAndBoundaryTests.lean
+    - comparator_config: Challenges/DeltaModularIP/Lemmas/BinaryChartsAndBoundaryTests/BoundedWitnesses.json
+      declaration: GroupOptimization.DeltaModularIP.boundedWitnesses
+      file: GroupOptimization/DeltaModularIP/BinaryChartsAndBoundaryTests.lean
+    - comparator_config: Challenges/DeltaModularIP/Lemmas/BinaryChartsAndBoundaryTests/GapAndVertexRelations.json
+      declaration: GroupOptimization.DeltaModularIP.gapAndVertexRelations
+      file: GroupOptimization/DeltaModularIP/BinaryChartsAndBoundaryTests.lean
+    - comparator_config: Challenges/DeltaModularIP/Lemmas/BinaryChartsAndBoundaryTests/GroupZones.json
+      declaration: GroupOptimization.DeltaModularIP.groupZones
+      file: GroupOptimization/DeltaModularIP/BinaryChartsAndBoundaryTests.lean
+    - comparator_config: Challenges/DeltaModularIP/Lemmas/BinaryChartsAndBoundaryTests/Lanes.json
+      declaration: GroupOptimization.DeltaModularIP.lanes
+      file: GroupOptimization/DeltaModularIP/BinaryChartsAndBoundaryTests.lean
+    - comparator_config: Challenges/DeltaModularIP/Lemmas/BinaryChartsAndBoundaryTests/LinkedFlips.json
+      declaration: GroupOptimization.DeltaModularIP.linkedFlips
+      file: GroupOptimization/DeltaModularIP/BinaryChartsAndBoundaryTests.lean
+    - comparator_config: Challenges/DeltaModularIP/Lemmas/BinaryChartsAndBoundaryTests/MergedMatrix.json
+      declaration: GroupOptimization.DeltaModularIP.mergedMatrix
+      file: GroupOptimization/DeltaModularIP/BinaryChartsAndBoundaryTests.lean
+    - comparator_config: Challenges/DeltaModularIP/Lemmas/BinaryChartsAndBoundaryTests/PartActivity.json
+      declaration: GroupOptimization.DeltaModularIP.partActivity
+      file: GroupOptimization/DeltaModularIP/BinaryChartsAndBoundaryTests.lean
+    - comparator_config: Challenges/DeltaModularIP/Lemmas/BinaryChartsAndBoundaryTests/PartLinks.json
+      declaration: GroupOptimization.DeltaModularIP.partLinks
+      file: GroupOptimization/DeltaModularIP/BinaryChartsAndBoundaryTests.lean
+    - comparator_config: Challenges/DeltaModularIP/Lemmas/BinaryChartsAndBoundaryTests/PlanarGradients.json
+      declaration: GroupOptimization.DeltaModularIP.planarGradients
+      file: GroupOptimization/DeltaModularIP/BinaryChartsAndBoundaryTests.lean
+    - comparator_config: Challenges/DeltaModularIP/Lemmas/BinaryChartsAndBoundaryTests/PrivateRowZone.json
+      declaration: GroupOptimization.DeltaModularIP.privateRowZone
+      file: GroupOptimization/DeltaModularIP/BinaryChartsAndBoundaryTests.lean
+    - comparator_config: Challenges/DeltaModularIP/Lemmas/BinaryChartsAndBoundaryTests/RefinementSample.json
+      declaration: GroupOptimization.DeltaModularIP.refinementSample
+      file: GroupOptimization/DeltaModularIP/BinaryChartsAndBoundaryTests.lean
+    - comparator_config: Challenges/DeltaModularIP/Lemmas/BinaryChartsAndBoundaryTests/ResidualHeights.json
+      declaration: GroupOptimization.DeltaModularIP.residualHeights
+      file: GroupOptimization/DeltaModularIP/BinaryChartsAndBoundaryTests.lean
+    - comparator_config: Challenges/DeltaModularIP/Lemmas/BinaryChartsAndBoundaryTests/Thinning.json
+      declaration: GroupOptimization.DeltaModularIP.thinning
+      file: GroupOptimization/DeltaModularIP/BinaryChartsAndBoundaryTests.lean
+    - comparator_config: Challenges/DeltaModularIP/Lemmas/BinaryChartsAndBoundaryTests/ThreeBasesNearPairs.json
+      declaration: GroupOptimization.DeltaModularIP.threeBasesNearPairs
+      file: GroupOptimization/DeltaModularIP/BinaryChartsAndBoundaryTests.lean
+    - comparator_config: Challenges/DeltaModularIP/Lemmas/BinaryChartsAndBoundaryTests/ThreeCopies.json
+      declaration: GroupOptimization.DeltaModularIP.threeCopies
+      file: GroupOptimization/DeltaModularIP/BinaryChartsAndBoundaryTests.lean
+    - comparator_config: Challenges/DeltaModularIP/Lemmas/BinaryChartsAndBoundaryTests/TriangularLayers.json
+      declaration: GroupOptimization.DeltaModularIP.triangularLayers
+      file: GroupOptimization/DeltaModularIP/BinaryChartsAndBoundaryTests.lean
+    - comparator_config: Challenges/DeltaModularIP/Lemmas/BinaryChartsAndBoundaryTests/TwoFanoGadgets.json
+      declaration: GroupOptimization.DeltaModularIP.twoFanoGadgets
+      file: GroupOptimization/DeltaModularIP/BinaryChartsAndBoundaryTests.lean
+    - comparator_config: Challenges/DeltaModularIP/Lemmas/BinaryReductionAndRegularity/AttachingRegularPieces.json
+      declaration: GroupOptimization.DeltaModularIP.attachingRegularPieces
+      file: GroupOptimization/DeltaModularIP/BinaryReductionAndRegularity/AttachingRegularPieces.lean
+    - comparator_config: Challenges/DeltaModularIP/Lemmas/BinaryReductionAndRegularity/BasicProperties.json
+      declaration: GroupOptimization.DeltaModularIP.basicProperties
+      file: GroupOptimization/DeltaModularIP/BinaryReductionAndRegularity/BasicProperties.lean
+    - comparator_config: Challenges/DeltaModularIP/Lemmas/BinaryReductionAndRegularity/BoundedBranchWidth.json
+      declaration: GroupOptimization.DeltaModularIP.boundedBranchWidth
+      file: GroupOptimization/DeltaModularIP/BinaryReductionAndRegularity/BoundedBranchWidth.lean
+    - comparator_config: Challenges/DeltaModularIP/Lemmas/BinaryReductionAndRegularity/CompressionStability.json
+      declaration: GroupOptimization.DeltaModularIP.compressionStability
+      file: GroupOptimization/DeltaModularIP/BinaryReductionAndRegularity/CompressionStability.lean
+    - comparator_config: Challenges/DeltaModularIP/Lemmas/BinaryReductionAndRegularity/DropInequality.json
+      declaration: GroupOptimization.DeltaModularIP.dropInequality
+      file: GroupOptimization/DeltaModularIP/BinaryReductionAndRegularity/DropInequality.lean
+    - comparator_config: Challenges/DeltaModularIP/Lemmas/BinaryReductionAndRegularity/FanoExclusion.json
+      declaration: GroupOptimization.DeltaModularIP.fanoExclusion
+      file: GroupOptimization/DeltaModularIP/BinaryReductionAndRegularity/FanoExclusion.lean
+    - comparator_config: Challenges/DeltaModularIP/Lemmas/BinaryReductionAndRegularity/GraphicReadout.json
+      declaration: GroupOptimization.DeltaModularIP.graphicReadout
+      file: GroupOptimization/DeltaModularIP/BinaryReductionAndRegularity/GraphicReadout.lean
+    - comparator_config: Challenges/DeltaModularIP/Lemmas/BinaryReductionAndRegularity/GraphicStructure.json
+      declaration: GroupOptimization.DeltaModularIP.graphicStructure
+      file: GroupOptimization/DeltaModularIP/BinaryReductionAndRegularity/GraphicStructure.lean
+    - comparator_config: Challenges/DeltaModularIP/Lemmas/BinaryReductionAndRegularity/LayersAndPacking.json
+      declaration: GroupOptimization.DeltaModularIP.layersAndPacking
+      file: GroupOptimization/DeltaModularIP/BinaryReductionAndRegularity/LayersAndPacking.lean
+    - comparator_config: Challenges/DeltaModularIP/Lemmas/BinaryReductionAndRegularity/LinkingPairing.json
+      declaration: GroupOptimization.DeltaModularIP.linkingPairing
+      file: GroupOptimization/DeltaModularIP/BinaryReductionAndRegularity/LinkingPairing.lean
+    - comparator_config: Challenges/DeltaModularIP/Lemmas/BinaryReductionAndRegularity/LipschitzBound.json
+      declaration: GroupOptimization.DeltaModularIP.lipschitzBound
+      file: GroupOptimization/DeltaModularIP/BinaryReductionAndRegularity/LipschitzBound.lean
+    - comparator_config: Challenges/DeltaModularIP/Lemmas/BinaryReductionAndRegularity/ReadoutCalculus.json
+      declaration: GroupOptimization.DeltaModularIP.readoutCalculus
+      file: GroupOptimization/DeltaModularIP/BinaryReductionAndRegularity/ReadoutCalculus.lean
+    - comparator_config: Challenges/DeltaModularIP/Lemmas/BinaryReductionAndRegularity/ReductionAndDuality.json
+      declaration: GroupOptimization.DeltaModularIP.reductionAndDuality
+      file: GroupOptimization/DeltaModularIP/BinaryReductionAndRegularity/ReductionAndDuality.lean
+    - comparator_config: Challenges/DeltaModularIP/Lemmas/BinaryReductionAndRegularity/ReductionTheorem.json
+      declaration: GroupOptimization.DeltaModularIP.reductionTheorem
+      file: GroupOptimization/DeltaModularIP/BinaryReductionAndRegularity/ReductionTheorem.lean
+    - comparator_config: Challenges/DeltaModularIP/Lemmas/BinaryReductionAndRegularity/RegularDistanceLowerBound.json
+      declaration: GroupOptimization.DeltaModularIP.regularDistanceLowerBound
+      file: GroupOptimization/DeltaModularIP/BinaryReductionAndRegularity/RegularDistanceLowerBound.lean
+    - comparator_config: Challenges/DeltaModularIP/Lemmas/BinaryReductionAndRegularity/RegularRecovery.json
+      declaration: GroupOptimization.DeltaModularIP.regularRecovery
+      file: GroupOptimization/DeltaModularIP/BinaryReductionAndRegularity/RegularRecovery.lean
+    - comparator_config: Challenges/DeltaModularIP/Lemmas/BinaryReductionAndRegularity/RegularSums.json
+      declaration: GroupOptimization.DeltaModularIP.regularSums
+      file: GroupOptimization/DeltaModularIP/BinaryReductionAndRegularity/RegularSums.lean
+    - comparator_config: Challenges/DeltaModularIP/Lemmas/BinaryReductionAndRegularity/SharpDistanceWitness.json
+      declaration: GroupOptimization.DeltaModularIP.sharpDistanceWitness
+      file: GroupOptimization/DeltaModularIP/BinaryReductionAndRegularity/SharpDistanceWitness.lean
+    - comparator_config: Challenges/DeltaModularIP/Lemmas/BinaryReductionAndRegularity/SharpLayerBound.json
+      declaration: GroupOptimization.DeltaModularIP.sharpLayerBound
+      file: GroupOptimization/DeltaModularIP/BinaryReductionAndRegularity/SharpLayerBound.lean
+    - comparator_config: Challenges/DeltaModularIP/Lemmas/BinaryReductionAndRegularity/SidesOfSumTree.json
+      declaration: GroupOptimization.DeltaModularIP.sidesOfSumTree
+      file: GroupOptimization/DeltaModularIP/BinaryReductionAndRegularity/SidesOfSumTree.lean
+    - comparator_config: Challenges/DeltaModularIP/Lemmas/BinaryReductionAndRegularity/SignedSumTrees.json
+      declaration: GroupOptimization.DeltaModularIP.signedSumTrees
+      file: GroupOptimization/DeltaModularIP/BinaryReductionAndRegularity/SignedSumTrees.lean
+    - comparator_config: Challenges/DeltaModularIP/Lemmas/BinarySignedFlowsAndVertexLengths/CertifiedCheapSurvivingSubgraphs.json
+      declaration: GroupOptimization.DeltaModularIP.certifiedCheapSurvivingSubgraphs
+      file: GroupOptimization/DeltaModularIP/BinarySignedFlowsAndVertexLengths/CertifiedCheapSurvivingSubgraphs.lean
+    - comparator_config: Challenges/DeltaModularIP/Lemmas/BinarySignedFlowsAndVertexLengths/ConeOfChanges.json
+      declaration: GroupOptimization.DeltaModularIP.coneOfChanges
+      file: GroupOptimization/DeltaModularIP/BinarySignedFlowsAndVertexLengths/ConeOfChanges.lean
+    - comparator_config: Challenges/DeltaModularIP/Lemmas/BinarySignedFlowsAndVertexLengths/ImprovementStep.json
+      declaration: GroupOptimization.DeltaModularIP.improvementStep
+      file: GroupOptimization/DeltaModularIP/BinarySignedFlowsAndVertexLengths/ImprovementStep.lean
+    - comparator_config: Challenges/DeltaModularIP/Lemmas/BinarySignedFlowsAndVertexLengths/IntegralPaths.json
+      declaration: GroupOptimization.DeltaModularIP.integralPaths
+      file: GroupOptimization/DeltaModularIP/BinarySignedFlowsAndVertexLengths/IntegralPaths.lean
+    - comparator_config: Challenges/DeltaModularIP/Lemmas/BinarySignedFlowsAndVertexLengths/MultiplicativeWeights.json
+      declaration: GroupOptimization.DeltaModularIP.multiplicativeWeights
+      file: GroupOptimization/DeltaModularIP/BinarySignedFlowsAndVertexLengths/MultiplicativeWeights.lean
+    - comparator_config: Challenges/DeltaModularIP/Lemmas/BinarySignedFlowsAndVertexLengths/NoTwoHeavySublists.json
+      declaration: GroupOptimization.DeltaModularIP.noTwoHeavySublists
+      file: GroupOptimization/DeltaModularIP/BinarySignedFlowsAndVertexLengths/NoTwoHeavySublists.lean
+    - comparator_config: Challenges/DeltaModularIP/Lemmas/BinarySignedFlowsAndVertexLengths/NumberOfImprovements.json
+      declaration: GroupOptimization.DeltaModularIP.numberOfImprovements
+      file: GroupOptimization/DeltaModularIP/BinarySignedFlowsAndVertexLengths/NumberOfImprovements.lean
+    - comparator_config: Challenges/DeltaModularIP/Lemmas/BinarySignedFlowsAndVertexLengths/TernaryExtendedFormulation.json
+      declaration: GroupOptimization.DeltaModularIP.ternaryExtendedFormulation
+      file: GroupOptimization/DeltaModularIP/BinarySignedFlowsAndVertexLengths/TernaryExtendedFormulation.lean
+    - comparator_config: Challenges/DeltaModularIP/Lemmas/BinaryTools/BilinearityOnRectangles.json
+      declaration: GroupOptimization.DeltaModularIP.bilinearityOnRectangles
+      file: GroupOptimization/DeltaModularIP/BinaryTools.lean
+    - comparator_config: Challenges/DeltaModularIP/Lemmas/BinaryTools/ChangesOfColumns.json
+      declaration: GroupOptimization.DeltaModularIP.changesOfColumns
+      file: GroupOptimization/DeltaModularIP/BinaryTools.lean
+    - comparator_config: Challenges/DeltaModularIP/Lemmas/BinaryTools/LiftsOfCycles.json
+      declaration: GroupOptimization.DeltaModularIP.liftsOfCycles
+      file: GroupOptimization/DeltaModularIP/BinaryTools.lean
+    - comparator_config: Challenges/DeltaModularIP/Lemmas/BinaryTools/SignedLifts.json
+      declaration: GroupOptimization.DeltaModularIP.signedLifts
+      file: GroupOptimization/DeltaModularIP/BinaryTools.lean
+    - comparator_config: Challenges/DeltaModularIP/Lemmas/CutTheoremForSignedGraphs/BlockingSmallMinimalCuts.json
+      declaration: GroupOptimization.DeltaModularIP.Cut.blockingSmallMinimalCuts
+      file: GroupOptimization/DeltaModularIP/CutTheoremForSignedGraphs/BlockingSmallMinimalCuts.lean
+    - comparator_config: Challenges/DeltaModularIP/Lemmas/CutTheoremForSignedGraphs/CharacterSumsOfPfaffians.json
+      declaration: GroupOptimization.DeltaModularIP.Cut.characterSumsOfPfaffians
+      file: GroupOptimization/DeltaModularIP/CutTheoremForSignedGraphs/CharacterSumsOfPfaffians.lean
+    - comparator_config: Challenges/DeltaModularIP/Lemmas/CutTheoremForSignedGraphs/Characters.json
+      declaration: GroupOptimization.DeltaModularIP.Cut.characters
+      file: GroupOptimization/DeltaModularIP/CutTheoremForSignedGraphs/Characters.lean
+    - comparator_config: Challenges/DeltaModularIP/Lemmas/CutTheoremForSignedGraphs/CuttingDependentLinks.json
+      declaration: GroupOptimization.DeltaModularIP.Cut.cuttingDependentLinks
+      file: GroupOptimization/DeltaModularIP/CutTheoremForSignedGraphs/CuttingDependentLinks.lean
+    - comparator_config: Challenges/DeltaModularIP/Lemmas/CutTheoremForSignedGraphs/DeletingObjects.json
+      declaration: GroupOptimization.DeltaModularIP.Cut.deletingObjects
+      file: GroupOptimization/DeltaModularIP/CutTheoremForSignedGraphs/DeletingObjects.lean
+    - comparator_config: Challenges/DeltaModularIP/Lemmas/CutTheoremForSignedGraphs/DiagonalProduct.json
+      declaration: GroupOptimization.DeltaModularIP.Cut.diagonalProduct
+      file: GroupOptimization/DeltaModularIP/CutTheoremForSignedGraphs/DiagonalProduct.lean
+    - comparator_config: Challenges/DeltaModularIP/Lemmas/CutTheoremForSignedGraphs/DifferenceOfBoundedRank.json
+      declaration: GroupOptimization.DeltaModularIP.Cut.differenceOfBoundedRank
+      file: GroupOptimization/DeltaModularIP/CutTheoremForSignedGraphs/DifferenceOfBoundedRank.lean
+    - comparator_config: Challenges/DeltaModularIP/Lemmas/CutTheoremForSignedGraphs/FailedTest.json
+      declaration: GroupOptimization.DeltaModularIP.Cut.failedTest
+      file: GroupOptimization/DeltaModularIP/CutTheoremForSignedGraphs/FailedTest.lean
+    - comparator_config: Challenges/DeltaModularIP/Lemmas/CutTheoremForSignedGraphs/FewMixedObjects.json
+      declaration: GroupOptimization.DeltaModularIP.Cut.fewMixedObjects
+      file: GroupOptimization/DeltaModularIP/CutTheoremForSignedGraphs/FewMixedObjects.lean
+    - comparator_config: Challenges/DeltaModularIP/Lemmas/CutTheoremForSignedGraphs/FormsOnSubspaces.json
+      declaration: GroupOptimization.DeltaModularIP.Cut.formsOnSubspaces
+      file: GroupOptimization/DeltaModularIP/CutTheoremForSignedGraphs/FormsOnSubspaces.lean
+    - comparator_config: Challenges/DeltaModularIP/Lemmas/CutTheoremForSignedGraphs/FourierIdentity.json
+      declaration: GroupOptimization.DeltaModularIP.Cut.fourierIdentity
+      file: GroupOptimization/DeltaModularIP/CutTheoremForSignedGraphs/FourierIdentity.lean
+    - comparator_config: Challenges/DeltaModularIP/Lemmas/CutTheoremForSignedGraphs/Matchings.json
+      declaration: GroupOptimization.DeltaModularIP.Cut.matchings
+      file: GroupOptimization/DeltaModularIP/CutTheoremForSignedGraphs/Matchings.lean
+    - comparator_config: Challenges/DeltaModularIP/Lemmas/CutTheoremForSignedGraphs/MatrixOfObject.json
+      declaration: GroupOptimization.DeltaModularIP.Cut.matrixOfObject
+      file: GroupOptimization/DeltaModularIP/CutTheoremForSignedGraphs/MatrixOfObject.lean
+    - comparator_config: Challenges/DeltaModularIP/Lemmas/CutTheoremForSignedGraphs/MengerInWalkDigraph.json
+      declaration: GroupOptimization.DeltaModularIP.Cut.mengerInWalkDigraph
+      file: GroupOptimization/DeltaModularIP/CutTheoremForSignedGraphs/MengerInWalkDigraph.lean
+    - comparator_config: Challenges/DeltaModularIP/Lemmas/CutTheoremForSignedGraphs/Pfaffians.json
+      declaration: GroupOptimization.DeltaModularIP.Cut.pfaffians
+      file: GroupOptimization/DeltaModularIP/CutTheoremForSignedGraphs/Pfaffians.lean
+    - comparator_config: Challenges/DeltaModularIP/Lemmas/CutTheoremForSignedGraphs/RankFromDisjointPaths.json
+      declaration: GroupOptimization.DeltaModularIP.Cut.rankFromDisjointPaths
+      file: GroupOptimization/DeltaModularIP/CutTheoremForSignedGraphs/RankFromDisjointPaths.lean
+    - comparator_config: Challenges/DeltaModularIP/Lemmas/CutTheoremForSignedGraphs/RankStableGraph.json
+      declaration: GroupOptimization.DeltaModularIP.Cut.rankStableGraph
+      file: GroupOptimization/DeltaModularIP/CutTheoremForSignedGraphs/RankStableGraph.lean
+    - comparator_config: Challenges/DeltaModularIP/Lemmas/CutTheoremForSignedGraphs/RationalFunctions.json
+      declaration: GroupOptimization.DeltaModularIP.Cut.rationalFunctions
+      file: GroupOptimization/DeltaModularIP/CutTheoremForSignedGraphs/RationalFunctions.lean
+    - comparator_config: Challenges/DeltaModularIP/Lemmas/CutTheoremForSignedGraphs/UnbalancedClosedWalks.json
+      declaration: GroupOptimization.DeltaModularIP.Cut.unbalancedClosedWalks
+      file: GroupOptimization/DeltaModularIP/CutTheoremForSignedGraphs/UnbalancedClosedWalks.lean
+    - comparator_config: Challenges/DeltaModularIP/Lemmas/CutTheoremForSignedGraphs/VariationIdentity.json
+      declaration: GroupOptimization.DeltaModularIP.Cut.variationIdentity
+      file: GroupOptimization/DeltaModularIP/CutTheoremForSignedGraphs/VariationIdentity.lean
+    - comparator_config: Challenges/DeltaModularIP/Lemmas/CutTheoremForSignedGraphs/VariationWedges.json
+      declaration: GroupOptimization.DeltaModularIP.Cut.variationWedges
+      file: GroupOptimization/DeltaModularIP/CutTheoremForSignedGraphs/VariationWedges.lean
+    - comparator_config: Challenges/DeltaModularIP/Lemmas/CutTheoremForSignedGraphs/WalkDigraph.json
+      declaration: GroupOptimization.DeltaModularIP.Cut.walkDigraph
+      file: GroupOptimization/DeltaModularIP/CutTheoremForSignedGraphs/WalkDigraph.lean
+    - comparator_config: Challenges/DeltaModularIP/Lemmas/CutTheoremForSignedGraphs/WalkExpansion.json
+      declaration: GroupOptimization.DeltaModularIP.Cut.walkExpansion
+      file: GroupOptimization/DeltaModularIP/CutTheoremForSignedGraphs/WalkExpansion.lean
+    - comparator_config: Challenges/DeltaModularIP/Lemmas/CutTheoremForSignedGraphs/WedgesModuloImage.json
+      declaration: GroupOptimization.DeltaModularIP.Cut.wedgesModuloImage
+      file: GroupOptimization/DeltaModularIP/CutTheoremForSignedGraphs/WedgesModuloImage.lean
+    - comparator_config: Challenges/DeltaModularIP/Lemmas/CutTheoremForSignedGraphs/WhereMatrixVaries.json
+      declaration: GroupOptimization.DeltaModularIP.Cut.whereMatrixVaries
+      file: GroupOptimization/DeltaModularIP/CutTheoremForSignedGraphs/WhereMatrixVaries.lean
+    - comparator_config: Challenges/DeltaModularIP/Lemmas/CutwidthOfSignedGraphs/AlternatingEulerTours.json
+      declaration: GroupOptimization.DeltaModularIP.alternatingEulerTours
+      file: GroupOptimization/DeltaModularIP/CutwidthOfSignedGraphs/AlternatingEulerTours.lean
+    - comparator_config: Challenges/DeltaModularIP/Lemmas/CutwidthOfSignedGraphs/AlternatingTrailSignProduct.json
+      declaration: GroupOptimization.DeltaModularIP.alternatingTrailSignProduct
+      file: GroupOptimization/DeltaModularIP/CutwidthOfSignedGraphs/AlternatingTrailSignProduct.lean
+    - comparator_config: Challenges/DeltaModularIP/Lemmas/CutwidthOfSignedGraphs/BalancingTheEnds.json
+      declaration: GroupOptimization.DeltaModularIP.balancingTheEnds
+      file: GroupOptimization/DeltaModularIP/CutwidthOfSignedGraphs/BalancingTheEnds.lean
+    - comparator_config: Challenges/DeltaModularIP/Lemmas/CutwidthOfSignedGraphs/DisjointPathsAcrossCut.json
+      declaration: GroupOptimization.DeltaModularIP.disjointPathsAcrossCut
+      file: GroupOptimization/DeltaModularIP/CutwidthOfSignedGraphs/DisjointPathsAcrossCut.lean
+    - comparator_config: Challenges/DeltaModularIP/Lemmas/CutwidthOfSignedGraphs/DisjointWitnesses.json
+      declaration: GroupOptimization.DeltaModularIP.disjointWitnesses
+      file: GroupOptimization/DeltaModularIP/CutwidthOfSignedGraphs/DisjointWitnesses.lean
+    - comparator_config: Challenges/DeltaModularIP/Lemmas/CutwidthOfSignedGraphs/OrderlyContacts.json
+      declaration: GroupOptimization.DeltaModularIP.orderlyContacts
+      file: GroupOptimization/DeltaModularIP/CutwidthOfSignedGraphs/OrderlyContacts.lean
+    - comparator_config: Challenges/DeltaModularIP/Lemmas/CutwidthOfSignedGraphs/ParallelChains.json
+      declaration: GroupOptimization.DeltaModularIP.parallelChains
+      file: GroupOptimization/DeltaModularIP/CutwidthOfSignedGraphs/ParallelChains.lean
+    - comparator_config: Challenges/DeltaModularIP/Lemmas/CutwidthOfSignedGraphs/ParallelReturns.json
+      declaration: GroupOptimization.DeltaModularIP.parallelReturns
+      file: GroupOptimization/DeltaModularIP/CutwidthOfSignedGraphs/ParallelReturns.lean
+    - comparator_config: Challenges/DeltaModularIP/Lemmas/DeepDisksAndApexGrids/CaseBFenceDisjointness.json
+      declaration: GroupOptimization.DeltaModularIP.caseBFenceDisjointness
+      file: GroupOptimization/DeltaModularIP/DeepDisksAndApexGrids/CaseBFenceDisjointness.lean
+    - comparator_config: Challenges/DeltaModularIP/Lemmas/DeepDisksAndApexGrids/CaseBFencePositions.json
+      declaration: GroupOptimization.DeltaModularIP.caseBFencePositions
+      file: GroupOptimization/DeltaModularIP/DeepDisksAndApexGrids/CaseBFencePositions.lean
+    - comparator_config: Challenges/DeltaModularIP/Lemmas/DeepDisksAndApexGrids/ConnectedSubgraphInOneSide.json
+      declaration: GroupOptimization.DeltaModularIP.connectedSubgraphInOneSide
+      file: GroupOptimization/DeltaModularIP/DeepDisksAndApexGrids/ConnectedSubgraphInOneSide.lean
+    - comparator_config: Challenges/DeltaModularIP/Lemmas/DeepDisksAndApexGrids/DrawingTheNodeGraph.json
+      declaration: GroupOptimization.DeltaModularIP.drawingTheNodeGraph
+      file: GroupOptimization/DeltaModularIP/DeepDisksAndApexGrids/DrawingTheNodeGraph.lean
+    - comparator_config: Challenges/DeltaModularIP/Lemmas/DeepDisksAndApexGrids/EdgeInOneSide.json
+      declaration: GroupOptimization.DeltaModularIP.edgeInOneSide
+      file: GroupOptimization/DeltaModularIP/DeepDisksAndApexGrids/EdgeInOneSide.lean
+    - comparator_config: Challenges/DeltaModularIP/Lemmas/DeepDisksAndApexGrids/FlapsAndNodes.json
+      declaration: GroupOptimization.DeltaModularIP.flapsAndNodes
+      file: GroupOptimization/DeltaModularIP/DeepDisksAndApexGrids/FlapsAndNodes.lean
+    - comparator_config: Challenges/DeltaModularIP/Lemmas/DeepDisksAndApexGrids/GridInTheNodeGraph.json
+      declaration: GroupOptimization.DeltaModularIP.gridInTheNodeGraph
+      file: GroupOptimization/DeltaModularIP/DeepDisksAndApexGrids/GridInTheNodeGraph.lean
+    - comparator_config: Challenges/DeltaModularIP/Lemmas/DeepDisksAndApexGrids/LocalRedrawing.json
+      declaration: GroupOptimization.DeltaModularIP.localRedrawing
+      file: GroupOptimization/DeltaModularIP/DeepDisksAndApexGrids/LocalRedrawing.lean
+    - comparator_config: Challenges/DeltaModularIP/Lemmas/DeepDisksAndApexGrids/PathMeetsCycle.json
+      declaration: GroupOptimization.DeltaModularIP.pathMeetsCycle
+      file: GroupOptimization/DeltaModularIP/DeepDisksAndApexGrids/PathMeetsCycle.lean
+    - comparator_config: Challenges/DeltaModularIP/Lemmas/DeepDisksAndApexGrids/ProjectionsAndHulls.json
+      declaration: GroupOptimization.DeltaModularIP.projectionsAndHulls
+      file: GroupOptimization/DeltaModularIP/DeepDisksAndApexGrids/ProjectionsAndHulls.lean
+    - comparator_config: Challenges/DeltaModularIP/Lemmas/DeepDisksAndApexGrids/ReservedGrid.json
+      declaration: GroupOptimization.DeltaModularIP.reservedGrid
+      file: GroupOptimization/DeltaModularIP/DeepDisksAndApexGrids/ReservedGrid.lean
+    - comparator_config: Challenges/DeltaModularIP/Lemmas/DeepDisksAndApexGrids/SeparationInTheCompass.json
+      declaration: GroupOptimization.DeltaModularIP.separationInTheCompass
+      file: GroupOptimization/DeltaModularIP/DeepDisksAndApexGrids/SeparationInTheCompass.lean
+    - comparator_config: Challenges/DeltaModularIP/Lemmas/DeepDisksAndApexGrids/SquareCycles.json
+      declaration: GroupOptimization.DeltaModularIP.squareCycles
+      file: GroupOptimization/DeltaModularIP/DeepDisksAndApexGrids/SquareCycles.lean
+    - comparator_config: Challenges/DeltaModularIP/Lemmas/DeepDisksAndApexGrids/WidthOfGrids.json
+      declaration: GroupOptimization.DeltaModularIP.widthOfGrids
+      file: GroupOptimization/DeltaModularIP/DeepDisksAndApexGrids/WidthOfGrids.lean
+    - comparator_config: Challenges/DeltaModularIP/Lemmas/DeepDisksAndApexGrids/WorkingSquarePerimeter.json
+      declaration: GroupOptimization.DeltaModularIP.workingSquarePerimeter
+      file: GroupOptimization/DeltaModularIP/DeepDisksAndApexGrids/WorkingSquarePerimeter.lean
+    - comparator_config: Challenges/DeltaModularIP/Lemmas/DeepDisksAndGraphicAmalgams/Annuli.json
+      declaration: GroupOptimization.DeltaModularIP.Disk.annuli
+      file: GroupOptimization/DeltaModularIP/CylindricalGridsAndTransport/Annuli.lean
+    - comparator_config: Challenges/DeltaModularIP/Lemmas/DeepDisksAndGraphicAmalgams/ApexPreparations.json
+      declaration: GroupOptimization.DeltaModularIP.Disk.apexPreparations
+      file: GroupOptimization/DeltaModularIP/DeepDisksAndGraphicAmalgams/ApexPreparations.lean
+    - comparator_config: Challenges/DeltaModularIP/Lemmas/DeepDisksAndGraphicAmalgams/BorderedRepresentations.json
+      declaration: GroupOptimization.DeltaModularIP.Disk.borderedRepresentations
+      file: GroupOptimization/DeltaModularIP/CylindricalGridsAndTransport/BorderedRepresentations.lean
+    - comparator_config: Challenges/DeltaModularIP/Lemmas/DeepDisksAndGraphicAmalgams/BorderedResponse.json
+      declaration: GroupOptimization.DeltaModularIP.Disk.borderedResponse
+      file: GroupOptimization/DeltaModularIP/CylindricalGridsAndTransport/BorderedResponse.lean
+    - comparator_config: Challenges/DeltaModularIP/Lemmas/DeepDisksAndGraphicAmalgams/BoundaryTests.json
+      declaration: GroupOptimization.DeltaModularIP.Disk.boundaryTests
+      file: GroupOptimization/DeltaModularIP/CylindricalGridsAndTransport/BoundaryTests.lean
+    - comparator_config: Challenges/DeltaModularIP/Lemmas/DeepDisksAndGraphicAmalgams/ConnectedSetsAtMarkedClusters.json
+      declaration: GroupOptimization.DeltaModularIP.Disk.connectedSetsAtMarkedClusters
+      file: GroupOptimization/DeltaModularIP/MarkedClusters.lean
+    - comparator_config: Challenges/DeltaModularIP/Lemmas/DeepDisksAndGraphicAmalgams/CylindricalGrids.json
+      declaration: GroupOptimization.DeltaModularIP.Disk.cylindricalGrids
+      file: GroupOptimization/DeltaModularIP/CylindricalGridsAndTransport/CylindricalGrids.lean
+    - comparator_config: Challenges/DeltaModularIP/Lemmas/DeepDisksAndGraphicAmalgams/DeepDiskOrApexGrid.json
+      declaration: GroupOptimization.DeltaModularIP.Disk.deepDiskOrApexGrid
+      file: GroupOptimization/DeltaModularIP/DeepDisksAndGraphicAmalgams/DeepDiskOrApexGrid.lean
+    - comparator_config: Challenges/DeltaModularIP/Lemmas/DeepDisksAndGraphicAmalgams/DisjointNonsingularBlocks.json
+      declaration: GroupOptimization.DeltaModularIP.Disk.disjointNonsingularBlocks
+      file: GroupOptimization/DeltaModularIP/DeepDisksAndGraphicAmalgams/DisjointNonsingularBlocks.lean
+    - comparator_config: Challenges/DeltaModularIP/Lemmas/DeepDisksAndGraphicAmalgams/DualGrid.json
+      declaration: GroupOptimization.DeltaModularIP.Disk.dualGrid
+      file: GroupOptimization/DeltaModularIP/CylindricalGridsAndTransport/DualGrid.lean
+    - comparator_config: Challenges/DeltaModularIP/Lemmas/DeepDisksAndGraphicAmalgams/FindingRuralCompassWithApex.json
+      declaration: GroupOptimization.DeltaModularIP.Disk.findingRuralCompassWithApex
+      file: GroupOptimization/DeltaModularIP/DeepDisksAndGraphicAmalgams/FindingRuralCompassWithApex.lean
+    - comparator_config: Challenges/DeltaModularIP/Lemmas/DeepDisksAndGraphicAmalgams/FlatDividingSubwalls.json
+      declaration: GroupOptimization.DeltaModularIP.Disk.flatDividingSubwalls
+      file: GroupOptimization/DeltaModularIP/DeepDisksAndGraphicAmalgams/FlatDividingSubwalls.lean
+    - comparator_config: Challenges/DeltaModularIP/Lemmas/DeepDisksAndGraphicAmalgams/ForbiddenSequencesAndLaminarSupports.json
+      declaration: GroupOptimization.DeltaModularIP.Disk.forbiddenSequencesAndLaminarSupports
+      file: GroupOptimization/DeltaModularIP/CylindricalGridsAndTransport/ForbiddenSequencesAndLaminarSupports.lean
+    - comparator_config: Challenges/DeltaModularIP/Lemmas/DeepDisksAndGraphicAmalgams/FromSamplesToWholeChart.json
+      declaration: GroupOptimization.DeltaModularIP.Disk.fromSamplesToWholeChart
+      file: GroupOptimization/DeltaModularIP/CylindricalGridsAndTransport/FromSamplesToWholeChart.lean
+    - comparator_config: Challenges/DeltaModularIP/Lemmas/DeepDisksAndGraphicAmalgams/GraphicAmalgamAtDeepDiskOrApexGrid.json
+      declaration: GroupOptimization.DeltaModularIP.Disk.graphicAmalgamAtDeepDiskOrApexGrid
+      file: GroupOptimization/DeltaModularIP/DeepDisksAndGraphicAmalgams/GraphicAmalgamAtDeepDiskOrApexGrid.lean
+    - comparator_config: Challenges/DeltaModularIP/Lemmas/DeepDisksAndGraphicAmalgams/JordanCurvesAndCrosscuts.json
+      declaration: GroupOptimization.DeltaModularIP.Disk.jordanCurvesAndCrosscuts
+      file: GroupOptimization/DeltaModularIP/PlaneTopologyAndFlatWalls/JordanCurvesAndCrosscuts.lean
+    - comparator_config: Challenges/DeltaModularIP/Lemmas/DeepDisksAndGraphicAmalgams/RegularPatches.json
+      declaration: GroupOptimization.DeltaModularIP.Disk.regularPatches
+      file: GroupOptimization/DeltaModularIP/DeepDisksAndGraphicAmalgams/RegularPatches.lean
+    - comparator_config: Challenges/DeltaModularIP/Lemmas/DeepDisksAndGraphicAmalgams/RegularSquare.json
+      declaration: GroupOptimization.DeltaModularIP.Disk.regularSquare
+      file: GroupOptimization/DeltaModularIP/DeepDisksAndGraphicAmalgams/RegularSquare.lean
+    - comparator_config: Challenges/DeltaModularIP/Lemmas/DeepDisksAndGraphicAmalgams/RuralDivisions.json
+      declaration: GroupOptimization.DeltaModularIP.Disk.ruralDivisions
+      file: GroupOptimization/DeltaModularIP/PlaneTopologyAndFlatWalls/RuralDivisions.lean
+    - comparator_config: Challenges/DeltaModularIP/Lemmas/DeepDisksAndGraphicAmalgams/SimultaneousBlockDecompositions.json
+      declaration: GroupOptimization.DeltaModularIP.Disk.simultaneousBlockDecompositions
+      file: GroupOptimization/DeltaModularIP/DeepDisksAndGraphicAmalgams/SimultaneousBlockDecompositions.lean
+    - comparator_config: Challenges/DeltaModularIP/Lemmas/DeepDisksAndGraphicAmalgams/SparseReadingsAtSeparatedVertices.json
+      declaration: GroupOptimization.DeltaModularIP.Disk.sparseReadingsAtSeparatedVertices
+      file: GroupOptimization/DeltaModularIP/DeepDisksAndGraphicAmalgams/SparseReadingsAtSeparatedVertices.lean
+    - comparator_config: Challenges/DeltaModularIP/Lemmas/DeepDisksAndGraphicAmalgams/TransportOfTests.json
+      declaration: GroupOptimization.DeltaModularIP.Disk.transportOfTests
+      file: GroupOptimization/DeltaModularIP/CylindricalGridsAndTransport/TransportOfTests.lean
+    - comparator_config: Challenges/DeltaModularIP/Lemmas/DeepDisksAndGraphicAmalgams/UniformAlternativeOverBases.json
+      declaration: GroupOptimization.DeltaModularIP.Disk.uniformAlternativeOverBases
+      file: GroupOptimization/DeltaModularIP/CylindricalGridsAndTransport/UniformAlternativeOverBases.lean
+    - comparator_config: Challenges/DeltaModularIP/Lemmas/DeepDisksAndGraphicAmalgams/UniqueMinorPartitions.json
+      declaration: GroupOptimization.DeltaModularIP.Disk.uniqueMinorPartitions
+      file: GroupOptimization/DeltaModularIP/CylindricalGridsAndTransport/UniqueMinorPartitions.lean
+    - comparator_config: Challenges/DeltaModularIP/Lemmas/DeepDisksAndGraphicAmalgams/WallsOrBoundedBranchWidth.json
+      declaration: GroupOptimization.DeltaModularIP.Disk.wallsOrBoundedBranchWidth
+      file: GroupOptimization/DeltaModularIP/DeepDisksAndGraphicAmalgams/WallsOrBoundedBranchWidth.lean
+    - comparator_config: Challenges/DeltaModularIP/Lemmas/DirectedGridTheorem/BrambleDichotomy.json
+      declaration: GroupOptimization.DeltaModularIP.brambleDichotomy
+      file: GroupOptimization/DeltaModularIP/DirectedGridTheorem.lean
+    - comparator_config: Challenges/DeltaModularIP/Lemmas/DirectedGridTheorem/ClosingAFence.json
+      declaration: GroupOptimization.DeltaModularIP.closingAFence
+      file: GroupOptimization/DeltaModularIP/DirectedGridTheorem.lean
+    - comparator_config: Challenges/DeltaModularIP/Lemmas/DirectedGridTheorem/DenseIntersectionsGiveAWall.json
+      declaration: GroupOptimization.DeltaModularIP.denseIntersectionsGiveAWall
+      file: GroupOptimization/DeltaModularIP/DirectedGridTheorem.lean
+    - comparator_config: Challenges/DeltaModularIP/Lemmas/DirectedGridTheorem/FenceFromOrderedTraversals.json
+      declaration: GroupOptimization.DeltaModularIP.fenceFromOrderedTraversals
+      file: GroupOptimization/DeltaModularIP/DirectedGridTheorem.lean
+    - comparator_config: Challenges/DeltaModularIP/Lemmas/DirectedGridTheorem/FencesWithWellLinkedEnds.json
+      declaration: GroupOptimization.DeltaModularIP.fencesWithWellLinkedEnds
+      file: GroupOptimization/DeltaModularIP/DirectedGridTheorem.lean
+    - comparator_config: Challenges/DeltaModularIP/Lemmas/DirectedGridTheorem/FromGridsToWalls.json
+      declaration: GroupOptimization.DeltaModularIP.fromGridsToWalls
+      file: GroupOptimization/DeltaModularIP/DirectedGridTheorem.lean
+    - comparator_config: Challenges/DeltaModularIP/Lemmas/DirectedGridTheorem/MengersTheorem.json
+      declaration: GroupOptimization.DeltaModularIP.mengersTheorem
+      file: GroupOptimization/DeltaModularIP/DirectedGridTheorem.lean
+    - comparator_config: Challenges/DeltaModularIP/Lemmas/DirectedGridTheorem/OrderingAMinimalLinkage.json
+      declaration: GroupOptimization.DeltaModularIP.orderingAMinimalLinkage
+      file: GroupOptimization/DeltaModularIP/DirectedGridTheorem.lean
+    - comparator_config: Challenges/DeltaModularIP/Lemmas/DirectedGridTheorem/ReturnsBetweenTheOuterThirds.json
+      declaration: GroupOptimization.DeltaModularIP.returnsBetweenTheOuterThirds
+      file: GroupOptimization/DeltaModularIP/DirectedGridTheorem.lean
+    - comparator_config: Challenges/DeltaModularIP/Lemmas/GraphicAmalgamAtADeepDisk/ContractingEdgesOfDisjointCycles.json
+      declaration: GroupOptimization.DeltaModularIP.DiskAmalgam.contractingEdgesOfDisjointCycles
+      file: GroupOptimization/DeltaModularIP/GraphicAmalgamAtADeepDisk/ContractingEdgesOfDisjointCycles.lean
+    - comparator_config: Challenges/DeltaModularIP/Lemmas/GraphicAmalgamAtADeepDisk/CrossingPathsAndPathWidth.json
+      declaration: GroupOptimization.DeltaModularIP.DiskAmalgam.crossingPathsAndPathWidth
+      file: GroupOptimization/DeltaModularIP/GraphicAmalgamAtADeepDisk/CrossingPathsAndPathWidth.lean
+    - comparator_config: Challenges/DeltaModularIP/Lemmas/GraphicAmalgamAtADeepDisk/ExteriorSystems.json
+      declaration: GroupOptimization.DeltaModularIP.DiskAmalgam.exteriorSystems
+      file: GroupOptimization/DeltaModularIP/GraphicAmalgamAtADeepDisk/ExteriorSystems.lean
+    - comparator_config: Challenges/DeltaModularIP/Lemmas/GraphicAmalgamAtADeepDisk/FinalSystemAfterStrip.json
+      declaration: GroupOptimization.DeltaModularIP.DiskAmalgam.finalSystemAfterStrip
+      file: GroupOptimization/DeltaModularIP/GraphicAmalgamAtADeepDisk/FinalSystemAfterStrip.lean
+    - comparator_config: Challenges/DeltaModularIP/Lemmas/GraphicAmalgamAtADeepDisk/GluingDisks.json
+      declaration: GroupOptimization.DeltaModularIP.DiskAmalgam.gluingDisks
+      file: GroupOptimization/DeltaModularIP/GraphicAmalgamAtADeepDisk/GluingDisks.lean
+    - comparator_config: Challenges/DeltaModularIP/Lemmas/GraphicAmalgamAtADeepDisk/GluingExteriorSystem.json
+      declaration: GroupOptimization.DeltaModularIP.DiskAmalgam.gluingExteriorSystem
+      file: GroupOptimization/DeltaModularIP/GraphicAmalgamAtADeepDisk/GluingExteriorSystem.lean
+    - comparator_config: Challenges/DeltaModularIP/Lemmas/GraphicAmalgamAtADeepDisk/GluingOrthogonalityTest.json
+      declaration: GroupOptimization.DeltaModularIP.DiskAmalgam.gluingOrthogonalityTest
+      file: GroupOptimization/DeltaModularIP/GraphicAmalgamAtADeepDisk/GluingOrthogonalityTest.lean
+    - comparator_config: Challenges/DeltaModularIP/Lemmas/GraphicAmalgamAtADeepDisk/LinkedBoundaryError.json
+      declaration: GroupOptimization.DeltaModularIP.DiskAmalgam.linkedBoundaryError
+      file: GroupOptimization/DeltaModularIP/GraphicAmalgamAtADeepDisk/LinkedBoundaryError.lean
+    - comparator_config: Challenges/DeltaModularIP/Lemmas/GraphicAmalgamAtADeepDisk/PinnedResponse.json
+      declaration: GroupOptimization.DeltaModularIP.DiskAmalgam.pinnedResponse
+      file: GroupOptimization/DeltaModularIP/GraphicAmalgamAtADeepDisk/PinnedResponse.lean
+    - comparator_config: Challenges/DeltaModularIP/Lemmas/GraphicAmalgamAtADeepDisk/TestsAtLinkedBoundary.json
+      declaration: GroupOptimization.DeltaModularIP.DiskAmalgam.testsAtLinkedBoundary
+      file: GroupOptimization/DeltaModularIP/GraphicAmalgamAtADeepDisk/TestsAtLinkedBoundary.lean
+    - comparator_config: Challenges/DeltaModularIP/Lemmas/GraphicAmalgamAtADeepDisk/ThickeningArcs.json
+      declaration: GroupOptimization.DeltaModularIP.DiskAmalgam.thickeningArcs
+      file: GroupOptimization/DeltaModularIP/GraphicAmalgamAtADeepDisk/ThickeningArcs.lean
+    - comparator_config: Challenges/DeltaModularIP/Lemmas/GraphicAmalgamAtADeepDisk/VertexRelationsUnderGluing.json
+      declaration: GroupOptimization.DeltaModularIP.DiskAmalgam.vertexRelationsUnderGluing
+      file: GroupOptimization/DeltaModularIP/GraphicAmalgamAtADeepDisk/VertexRelationsUnderGluing.lean
+    - comparator_config: Challenges/DeltaModularIP/Lemmas/GraphicFramesAndWalls/ComparisonProfiles.json
+      declaration: GroupOptimization.DeltaModularIP.comparisonProfiles
+      file: GroupOptimization/DeltaModularIP/GraphicFramesAndWalls.lean
+    - comparator_config: Challenges/DeltaModularIP/Lemmas/GraphicFramesAndWalls/ElementaryVectors.json
+      declaration: GroupOptimization.DeltaModularIP.elementaryVectors
+      file: GroupOptimization/DeltaModularIP/GraphicFramesAndWalls.lean
+    - comparator_config: Challenges/DeltaModularIP/Lemmas/GraphicFramesAndWalls/Enclosures.json
+      declaration: GroupOptimization.DeltaModularIP.enclosures
+      file: GroupOptimization/DeltaModularIP/GraphicFramesAndWalls.lean
+    - comparator_config: Challenges/DeltaModularIP/Lemmas/GraphicFramesAndWalls/ExactTraces.json
+      declaration: GroupOptimization.DeltaModularIP.exactTraces
+      file: GroupOptimization/DeltaModularIP/GraphicFramesAndWalls.lean
+    - comparator_config: Challenges/DeltaModularIP/Lemmas/GraphicFramesAndWalls/ParityCells.json
+      declaration: GroupOptimization.DeltaModularIP.parityCells
+      file: GroupOptimization/DeltaModularIP/GraphicFramesAndWalls.lean
+    - comparator_config: Challenges/DeltaModularIP/Lemmas/GraphicFramesAndWalls/QuotientOntoClique.json
+      declaration: GroupOptimization.DeltaModularIP.quotientOntoClique
+      file: GroupOptimization/DeltaModularIP/GraphicFramesAndWalls.lean
+    - comparator_config: Challenges/DeltaModularIP/Lemmas/GraphicFramesAndWalls/StarPlanes.json
+      declaration: GroupOptimization.DeltaModularIP.starPlanes
+      file: GroupOptimization/DeltaModularIP/GraphicFramesAndWalls.lean
+    - comparator_config: Challenges/DeltaModularIP/Lemmas/GraphicFramesAndWalls/TripleReduction.json
+      declaration: GroupOptimization.DeltaModularIP.tripleReduction
+      file: GroupOptimization/DeltaModularIP/GraphicFramesAndWalls.lean
+    - comparator_config: Challenges/DeltaModularIP/Lemmas/GraphicHostReduction/Absorption.json
+      declaration: GroupOptimization.DeltaModularIP.absorption
+      file: GroupOptimization/DeltaModularIP/GraphicHostReduction/Absorption.lean
+    - comparator_config: Challenges/DeltaModularIP/Lemmas/GraphicHostReduction/CircuitExports.json
+      declaration: GroupOptimization.DeltaModularIP.circuitExports
+      file: GroupOptimization/DeltaModularIP/GraphicHostReduction/CircuitExports.lean
+    - comparator_config: Challenges/DeltaModularIP/Lemmas/GraphicHostReduction/CographicRank.json
+      declaration: GroupOptimization.DeltaModularIP.cographicRank
+      file: GroupOptimization/DeltaModularIP/GraphicHostReduction/CographicRank.lean
+    - comparator_config: Challenges/DeltaModularIP/Lemmas/GraphicHostReduction/CommonIndependentBound.json
+      declaration: GroupOptimization.DeltaModularIP.commonIndependentBound
+      file: GroupOptimization/DeltaModularIP/GraphicHostReduction/CommonIndependentBound.lean
+    - comparator_config: Challenges/DeltaModularIP/Lemmas/GraphicHostReduction/CommonResidualSign.json
+      declaration: GroupOptimization.DeltaModularIP.commonResidualSign
+      file: GroupOptimization/DeltaModularIP/GraphicHostReduction/CommonResidualSign.lean
+    - comparator_config: Challenges/DeltaModularIP/Lemmas/GraphicHostReduction/CoordinatesAtASeparation.json
+      declaration: GroupOptimization.DeltaModularIP.coordinatesAtASeparation
+      file: GroupOptimization/DeltaModularIP/GraphicHostReduction/CoordinatesAtASeparation.lean
+    - comparator_config: Challenges/DeltaModularIP/Lemmas/GraphicHostReduction/FinalHost.json
+      declaration: GroupOptimization.DeltaModularIP.finalHost
+      file: GroupOptimization/DeltaModularIP/GraphicHostReduction/FinalHost.lean
+    - comparator_config: Challenges/DeltaModularIP/Lemmas/GraphicHostReduction/FindingSeparations.json
+      declaration: GroupOptimization.DeltaModularIP.findingSeparations
+      file: GroupOptimization/DeltaModularIP/GraphicHostReduction/FindingSeparations.lean
+    - comparator_config: Challenges/DeltaModularIP/Lemmas/GraphicHostReduction/FirstConfiguration.json
+      declaration: GroupOptimization.DeltaModularIP.firstConfiguration
+      file: GroupOptimization/DeltaModularIP/GraphicHostReduction/FirstConfiguration.lean
+    - comparator_config: Challenges/DeltaModularIP/Lemmas/GraphicHostReduction/PrivateBasesAndResiduals.json
+      declaration: GroupOptimization.DeltaModularIP.privateBasesAndResiduals
+      file: GroupOptimization/DeltaModularIP/GraphicHostReduction/PrivateBasesAndResiduals.lean
+    - comparator_config: Challenges/DeltaModularIP/Lemmas/GraphicHostReduction/PropertiesOfTUMatrices.json
+      declaration: GroupOptimization.DeltaModularIP.propertiesOfTUMatrices
+      file: GroupOptimization/DeltaModularIP/GraphicHostReduction/PropertiesOfTUMatrices.lean
+    - comparator_config: Challenges/DeltaModularIP/Lemmas/GraphicHostReduction/ThreeResidualDirections.json
+      declaration: GroupOptimization.DeltaModularIP.threeResidualDirections
+      file: GroupOptimization/DeltaModularIP/GraphicHostReduction/ThreeResidualDirections.lean
+    - comparator_config: Challenges/DeltaModularIP/Lemmas/GraphicReadouts/ArraysGivePinnedDistances.json
+      declaration: GroupOptimization.DeltaModularIP.arraysGivePinnedDistances
+      file: GroupOptimization/DeltaModularIP/GraphicReadouts.lean
+    - comparator_config: Challenges/DeltaModularIP/Lemmas/GraphicReadouts/CheapCut.json
+      declaration: GroupOptimization.DeltaModularIP.cheapCut
+      file: GroupOptimization/DeltaModularIP/GraphicReadouts.lean
+    - comparator_config: Challenges/DeltaModularIP/Lemmas/GraphicReadouts/ElementaryDecomposition.json
+      declaration: GroupOptimization.DeltaModularIP.elementaryDecomposition
+      file: GroupOptimization/DeltaModularIP/GraphicReadouts.lean
+    - comparator_config: Challenges/DeltaModularIP/Lemmas/GraphicReadouts/ElementaryLine.json
+      declaration: GroupOptimization.DeltaModularIP.elementaryLine
+      file: GroupOptimization/DeltaModularIP/GraphicReadouts.lean
+    - comparator_config: Challenges/DeltaModularIP/Lemmas/GraphicReadouts/Enlargement.json
+      declaration: GroupOptimization.DeltaModularIP.enlargement
+      file: GroupOptimization/DeltaModularIP/GraphicReadouts.lean
+    - comparator_config: Challenges/DeltaModularIP/Lemmas/GraphicReadouts/ExchangingBasisPositions.json
+      declaration: GroupOptimization.DeltaModularIP.exchangingBasisPositions
+      file: GroupOptimization/DeltaModularIP/GraphicReadouts.lean
+    - comparator_config: Challenges/DeltaModularIP/Lemmas/GraphicReadouts/ExchangingPins.json
+      declaration: GroupOptimization.DeltaModularIP.exchangingPins
+      file: GroupOptimization/DeltaModularIP/GraphicReadouts.lean
+    - comparator_config: Challenges/DeltaModularIP/Lemmas/GraphicReadouts/ExtendingCoordinateBasis.json
+      declaration: GroupOptimization.DeltaModularIP.extendingCoordinateBasis
+      file: GroupOptimization/DeltaModularIP/GraphicReadouts.lean
+    - comparator_config: Challenges/DeltaModularIP/Lemmas/GraphicReadouts/LargeCleanSections.json
+      declaration: GroupOptimization.DeltaModularIP.largeCleanSections
+      file: GroupOptimization/DeltaModularIP/GraphicReadouts.lean
+    - comparator_config: Challenges/DeltaModularIP/Lemmas/GraphicReadouts/LongVectors.json
+      declaration: GroupOptimization.DeltaModularIP.longVectors
+      file: GroupOptimization/DeltaModularIP/GraphicReadouts.lean
+    - comparator_config: Challenges/DeltaModularIP/Lemmas/GraphicReadouts/MemOpening.json
+      declaration: GroupOptimization.DeltaModularIP.memOpening
+      file: GroupOptimization/DeltaModularIP/GraphicReadouts.lean
+    - comparator_config: Challenges/DeltaModularIP/Lemmas/GraphicReadouts/MinimumCutExposure.json
+      declaration: GroupOptimization.DeltaModularIP.minimumCutExposure
+      file: GroupOptimization/DeltaModularIP/GraphicReadouts.lean
+    - comparator_config: Challenges/DeltaModularIP/Lemmas/GraphicReadouts/MovingAType.json
+      declaration: GroupOptimization.DeltaModularIP.movingAType
+      file: GroupOptimization/DeltaModularIP/GraphicReadouts.lean
+    - comparator_config: Challenges/DeltaModularIP/Lemmas/GraphicReadouts/NoThreeDetectedTypes.json
+      declaration: GroupOptimization.DeltaModularIP.noThreeDetectedTypes
+      file: GroupOptimization/DeltaModularIP/GraphicReadouts.lean
+    - comparator_config: Challenges/DeltaModularIP/Lemmas/GraphicReadouts/Openings.json
+      declaration: GroupOptimization.DeltaModularIP.openings
+      file: GroupOptimization/DeltaModularIP/GraphicReadouts.lean
+    - comparator_config: Challenges/DeltaModularIP/Lemmas/GraphicReadouts/ParceledSections.json
+      declaration: GroupOptimization.DeltaModularIP.parceledSections
+      file: GroupOptimization/DeltaModularIP/GraphicReadouts.lean
+    - comparator_config: Challenges/DeltaModularIP/Lemmas/GraphicReadouts/Predictions.json
+      declaration: GroupOptimization.DeltaModularIP.predictions
+      file: GroupOptimization/DeltaModularIP/GraphicReadouts.lean
+    - comparator_config: Challenges/DeltaModularIP/Lemmas/GraphicReadouts/UnitPreimages.json
+      declaration: GroupOptimization.DeltaModularIP.unitPreimages
+      file: GroupOptimization/DeltaModularIP/GraphicReadouts.lean
+    - comparator_config: Challenges/DeltaModularIP/Lemmas/GraphicReadouts/WitnessBound.json
+      declaration: GroupOptimization.DeltaModularIP.witnessBound
+      file: GroupOptimization/DeltaModularIP/GraphicReadouts.lean
+    - comparator_config: Challenges/DeltaModularIP/Lemmas/LabelsOfWordsAfterBoundedDeletion/AnchoredFenceFromDenseContacts.json
+      declaration: GroupOptimization.DeltaModularIP.Words.anchoredFenceFromDenseContacts
+      file: GroupOptimization/DeltaModularIP/LabelsOfWordsAfterBoundedDeletion/AnchoredFenceFromDenseContacts.lean
+    - comparator_config: Challenges/DeltaModularIP/Lemmas/LabelsOfWordsAfterBoundedDeletion/AnchoredFenceFromMarkedPath.json
+      declaration: GroupOptimization.DeltaModularIP.Words.anchoredFenceFromMarkedPath
+      file: GroupOptimization/DeltaModularIP/LabelsOfWordsAfterBoundedDeletion/AnchoredFenceFromMarkedPath.lean
+    - comparator_config: Challenges/DeltaModularIP/Lemmas/LabelsOfWordsAfterBoundedDeletion/AnchoredFenceFromMarkedPathExplicit.json
+      declaration: GroupOptimization.DeltaModularIP.Words.anchoredFenceFromMarkedPathExplicit
+      file: GroupOptimization/DeltaModularIP/LabelsOfWordsAfterBoundedDeletion/AnchoredFenceFromMarkedPathExplicit.lean
+    - comparator_config: Challenges/DeltaModularIP/Lemmas/LabelsOfWordsAfterBoundedDeletion/ChoosingSegments.json
+      declaration: GroupOptimization.DeltaModularIP.Words.choosingSegments
+      file: GroupOptimization/DeltaModularIP/LabelsOfWordsAfterBoundedDeletion/ChoosingSegments.lean
+    - comparator_config: Challenges/DeltaModularIP/Lemmas/LabelsOfWordsAfterBoundedDeletion/CycleLabelsAfterDeletion.json
+      declaration: GroupOptimization.DeltaModularIP.Words.cycleLabelsAfterDeletion
+      file: GroupOptimization/DeltaModularIP/LabelsOfWordsAfterBoundedDeletion/CycleLabelsAfterDeletion.lean
+    - comparator_config: Challenges/DeltaModularIP/Lemmas/LabelsOfWordsAfterBoundedDeletion/FenceFromOrderedTraversalsExplicit.json
+      declaration: GroupOptimization.DeltaModularIP.Words.fenceFromOrderedTraversalsExplicit
+      file: GroupOptimization/DeltaModularIP/LabelsOfWordsAfterBoundedDeletion/FenceFromOrderedTraversalsExplicit.lean
+    - comparator_config: Challenges/DeltaModularIP/Lemmas/LabelsOfWordsAfterBoundedDeletion/LinkingMarks.json
+      declaration: GroupOptimization.DeltaModularIP.Words.linkingMarks
+      file: GroupOptimization/DeltaModularIP/LabelsOfWordsAfterBoundedDeletion/LinkingMarks.lean
+    - comparator_config: Challenges/DeltaModularIP/Lemmas/LabelsOfWordsAfterBoundedDeletion/LossesAfterDeletion.json
+      declaration: GroupOptimization.DeltaModularIP.Words.lossesAfterDeletion
+      file: GroupOptimization/DeltaModularIP/LabelsOfWordsAfterBoundedDeletion/LossesAfterDeletion.lean
+    - comparator_config: Challenges/DeltaModularIP/Lemmas/LabelsOfWordsAfterBoundedDeletion/MarkedPathThroughSelfMateBramble.json
+      declaration: GroupOptimization.DeltaModularIP.Words.markedPathThroughSelfMateBramble
+      file: GroupOptimization/DeltaModularIP/LabelsOfWordsAfterBoundedDeletion/MarkedPathThroughSelfMateBramble.lean
+    - comparator_config: Challenges/DeltaModularIP/Lemmas/LabelsOfWordsAfterBoundedDeletion/MateOrbits.json
+      declaration: GroupOptimization.DeltaModularIP.Words.mateOrbits
+      file: GroupOptimization/DeltaModularIP/LabelsOfWordsAfterBoundedDeletion/MateOrbits.lean
+    - comparator_config: Challenges/DeltaModularIP/Lemmas/LabelsOfWordsAfterBoundedDeletion/MovingLabelsIntoSubgroup.json
+      declaration: GroupOptimization.DeltaModularIP.Words.movingLabelsIntoSubgroup
+      file: GroupOptimization/DeltaModularIP/LabelsOfWordsAfterBoundedDeletion/MovingLabelsIntoSubgroup.lean
+    - comparator_config: Challenges/DeltaModularIP/Lemmas/LabelsOfWordsAfterBoundedDeletion/PairedOrbits.json
+      declaration: GroupOptimization.DeltaModularIP.Words.pairedOrbits
+      file: GroupOptimization/DeltaModularIP/LabelsOfWordsAfterBoundedDeletion/PairedOrbits.lean
+    - comparator_config: Challenges/DeltaModularIP/Lemmas/LabelsOfWordsAfterBoundedDeletion/Rounding.json
+      declaration: GroupOptimization.DeltaModularIP.Words.rounding
+      file: GroupOptimization/DeltaModularIP/LabelsOfWordsAfterBoundedDeletion/Rounding.lean
+    - comparator_config: Challenges/DeltaModularIP/Lemmas/LabelsOfWordsAfterBoundedDeletion/SeparationOfContacts.json
+      declaration: GroupOptimization.DeltaModularIP.Words.separationOfContacts
+      file: GroupOptimization/DeltaModularIP/LabelsOfWordsAfterBoundedDeletion/SeparationOfContacts.lean
+    - comparator_config: Challenges/DeltaModularIP/Lemmas/LabelsOfWordsAfterBoundedDeletion/SignsAlongTheDoubleCover.json
+      declaration: GroupOptimization.DeltaModularIP.Words.signsAlongTheDoubleCover
+      file: GroupOptimization/DeltaModularIP/LabelsOfWordsAfterBoundedDeletion/SignsAlongTheDoubleCover.lean
+    - comparator_config: Challenges/DeltaModularIP/Lemmas/LabelsOfWordsAfterBoundedDeletion/SimultaneousRepresentatives.json
+      declaration: GroupOptimization.DeltaModularIP.Words.simultaneousRepresentatives
+      file: GroupOptimization/DeltaModularIP/LabelsOfWordsAfterBoundedDeletion/SimultaneousRepresentatives.lean
+    - comparator_config: Challenges/DeltaModularIP/Lemmas/LabelsOfWordsAfterBoundedDeletion/StatesCrossingLevel.json
+      declaration: GroupOptimization.DeltaModularIP.Words.statesCrossingLevel
+      file: GroupOptimization/DeltaModularIP/LabelsOfWordsAfterBoundedDeletion/StatesCrossingLevel.lean
+    - comparator_config: Challenges/DeltaModularIP/Lemmas/LabelsOfWordsAfterBoundedDeletion/StrictTimeJumps.json
+      declaration: GroupOptimization.DeltaModularIP.Words.strictTimeJumps
+      file: GroupOptimization/DeltaModularIP/LabelsOfWordsAfterBoundedDeletion/StrictTimeJumps.lean
+    - comparator_config: Challenges/DeltaModularIP/Lemmas/LabelsOfWordsAfterBoundedDeletion/TimeAntisymmetry.json
+      declaration: GroupOptimization.DeltaModularIP.Words.timeAntisymmetry
+      file: GroupOptimization/DeltaModularIP/LabelsOfWordsAfterBoundedDeletion/TimeAntisymmetry.lean
+    - comparator_config: Challenges/DeltaModularIP/Lemmas/LabelsOfWordsAfterBoundedDeletion/TimesAlongLinkage.json
+      declaration: GroupOptimization.DeltaModularIP.Words.timesAlongLinkage
+      file: GroupOptimization/DeltaModularIP/LabelsOfWordsAfterBoundedDeletion/TimesAlongLinkage.lean
+    - comparator_config: Challenges/DeltaModularIP/Lemmas/LabelsOfWordsAfterBoundedDeletion/TimesOnReferences.json
+      declaration: GroupOptimization.DeltaModularIP.Words.timesOnReferences
+      file: GroupOptimization/DeltaModularIP/LabelsOfWordsAfterBoundedDeletion/TimesOnReferences.lean
+    - comparator_config: Challenges/DeltaModularIP/Lemmas/LabelsOfWordsAfterBoundedDeletion/UnbalancedCyclesFromReturns.json
+      declaration: GroupOptimization.DeltaModularIP.Words.unbalancedCyclesFromReturns
+      file: GroupOptimization/DeltaModularIP/LabelsOfWordsAfterBoundedDeletion/UnbalancedCyclesFromReturns.lean
+    - comparator_config: Challenges/DeltaModularIP/Lemmas/LabelsOfWordsAfterBoundedDeletion/UniqueGeneratingOrbit.json
+      declaration: GroupOptimization.DeltaModularIP.Words.uniqueGeneratingOrbit
+      file: GroupOptimization/DeltaModularIP/LabelsOfWordsAfterBoundedDeletion/UniqueGeneratingOrbit.lean
+    - comparator_config: Challenges/DeltaModularIP/Lemmas/LabelsOfWordsAfterBoundedDeletion/WordLabelsAfterDeletion.json
+      declaration: GroupOptimization.DeltaModularIP.Words.wordLabelsAfterDeletion
+      file: GroupOptimization/DeltaModularIP/LabelsOfWordsAfterBoundedDeletion/WordLabelsAfterDeletion.lean
+    - comparator_config: Challenges/DeltaModularIP/Lemmas/LabelsOfWordsAfterBoundedDeletion/WordLabelsAperiodic.json
+      declaration: GroupOptimization.DeltaModularIP.Words.wordLabelsAperiodic
+      file: GroupOptimization/DeltaModularIP/LabelsOfWordsAfterBoundedDeletion/WordLabelsAperiodic.lean
+    - comparator_config: Challenges/DeltaModularIP/Lemmas/LargeCliquesGridsAndWalls/BoundedReplacementOfShore.json
+      declaration: GroupOptimization.DeltaModularIP.boundedReplacementOfShore
+      file: GroupOptimization/DeltaModularIP/LargeCliquesGridsAndWalls/BoundedReplacementOfShore.lean
+    - comparator_config: Challenges/DeltaModularIP/Lemmas/LargeCliquesGridsAndWalls/CostOfCutWithRegularSides.json
+      declaration: GroupOptimization.DeltaModularIP.costOfCutWithRegularSides
+      file: GroupOptimization/DeltaModularIP/LargeCliquesGridsAndWalls/CostOfCutWithRegularSides.lean
+    - comparator_config: Challenges/DeltaModularIP/Lemmas/LargeCliquesGridsAndWalls/ExactRationalWalls.json
+      declaration: GroupOptimization.DeltaModularIP.exactRationalWalls
+      file: GroupOptimization/DeltaModularIP/LargeCliquesGridsAndWalls/ExactRationalWalls.lean
+    - comparator_config: Challenges/DeltaModularIP/Lemmas/LargeCliquesGridsAndWalls/GainBalancingAtLargeCliqueModel.json
+      declaration: GroupOptimization.DeltaModularIP.gainBalancingAtLargeCliqueModel
+      file: GroupOptimization/DeltaModularIP/LargeCliquesGridsAndWalls/GainBalancingAtLargeCliqueModel.lean
+    - comparator_config: Challenges/DeltaModularIP/Lemmas/LargeCliquesGridsAndWalls/GeelenGerards.json
+      declaration: GroupOptimization.DeltaModularIP.geelenGerards
+      file: GroupOptimization/DeltaModularIP/LargeCliquesGridsAndWalls/GeelenGerards.lean
+    - comparator_config: Challenges/DeltaModularIP/Lemmas/LargeCliquesGridsAndWalls/GeelenGerardsWhittle.json
+      declaration: GroupOptimization.DeltaModularIP.geelenGerardsWhittle
+      file: GroupOptimization/DeltaModularIP/GeelenGerardsWhittle/StructureTheorem.lean
+    - comparator_config: Challenges/DeltaModularIP/Lemmas/LargeCliquesGridsAndWalls/GridsInCounterexampleSequence.json
+      declaration: GroupOptimization.DeltaModularIP.gridsInCounterexampleSequence
+      file: GroupOptimization/DeltaModularIP/LargeCliquesGridsAndWalls/GridsInCounterexampleSequence.lean
+    - comparator_config: Challenges/DeltaModularIP/Lemmas/LargeCliquesGridsAndWalls/HubLocalization.json
+      declaration: GroupOptimization.DeltaModularIP.hubLocalization
+      file: GroupOptimization/DeltaModularIP/LargeCliquesGridsAndWalls/HubLocalization.lean
+    - comparator_config: Challenges/DeltaModularIP/Lemmas/LargeCliquesGridsAndWalls/LargeCliquesForceGraphicFrame.json
+      declaration: GroupOptimization.DeltaModularIP.largeCliquesForceGraphicFrame
+      file: GroupOptimization/DeltaModularIP/LargeCliquesGridsAndWalls/LargeCliquesForceGraphicFrame.lean
+    - comparator_config: Challenges/DeltaModularIP/Lemmas/LargeCliquesGridsAndWalls/LayerNumberLipschitz.json
+      declaration: GroupOptimization.DeltaModularIP.layerNumberLipschitz
+      file: GroupOptimization/DeltaModularIP/LargeCliquesGridsAndWalls/LayerNumberLipschitz.lean
+    - comparator_config: Challenges/DeltaModularIP/Lemmas/LargeCliquesGridsAndWalls/MinimalCounterexamples.json
+      declaration: GroupOptimization.DeltaModularIP.minimalCounterexamples
+      file: GroupOptimization/DeltaModularIP/LargeCliquesGridsAndWalls/MinimalCounterexamples.lean
+    - comparator_config: Challenges/DeltaModularIP/Lemmas/LargeCliquesGridsAndWalls/ModularCliquesAreGraphic.json
+      declaration: GroupOptimization.DeltaModularIP.modularCliquesAreGraphic
+      file: GroupOptimization/DeltaModularIP/LargeCliquesGridsAndWalls/ModularCliquesAreGraphic.lean
+    - comparator_config: Challenges/DeltaModularIP/Lemmas/LargeCliquesGridsAndWalls/NoLargeCliquesInCounterexampleSequence.json
+      declaration: GroupOptimization.DeltaModularIP.noLargeCliquesInCounterexampleSequence
+      file: GroupOptimization/DeltaModularIP/LargeCliquesGridsAndWalls/NoLargeCliquesInCounterexampleSequence.lean
+    - comparator_config: Challenges/DeltaModularIP/Lemmas/LargeCliquesGridsAndWalls/RootedSetsWithAdjacentSpares.json
+      declaration: GroupOptimization.DeltaModularIP.rootedSetsWithAdjacentSpares
+      file: GroupOptimization/DeltaModularIP/LargeCliquesGridsAndWalls/RootedSetsWithAdjacentSpares.lean
+    - comparator_config: Challenges/DeltaModularIP/Lemmas/LargeCliquesGridsAndWalls/SmallSidesForceLargeBranchWidth.json
+      declaration: GroupOptimization.DeltaModularIP.smallSidesForceLargeBranchWidth
+      file: GroupOptimization/DeltaModularIP/LargeCliquesGridsAndWalls/SmallSidesForceLargeBranchWidth.lean
+    - comparator_config: Challenges/DeltaModularIP/Lemmas/LargeCliquesGridsAndWalls/SpanningCliques.json
+      declaration: GroupOptimization.DeltaModularIP.spanningCliques
+      file: GroupOptimization/DeltaModularIP/LargeCliquesGridsAndWalls/SpanningCliques.lean
+    - comparator_config: Challenges/DeltaModularIP/Lemmas/LargeCliquesGridsAndWalls/WallsFromGrids.json
+      declaration: GroupOptimization.DeltaModularIP.wallsFromGrids
+      file: GroupOptimization/DeltaModularIP/LargeCliquesGridsAndWalls/WallsFromGrids.lean
+    - comparator_config: Challenges/DeltaModularIP/Lemmas/LargeCliquesGridsAndWalls/WallsInMinimalCounterexample.json
+      declaration: GroupOptimization.DeltaModularIP.wallsInMinimalCounterexample
+      file: GroupOptimization/DeltaModularIP/LargeCliquesGridsAndWalls/WallsInMinimalCounterexample.lean
+    - comparator_config: Challenges/DeltaModularIP/Lemmas/MultilinearFormsAgainstTests/DensityOfNonzeroPoints.json
+      declaration: GroupOptimization.DeltaModularIP.densityOfNonzeroPoints
+      file: GroupOptimization/DeltaModularIP/MultilinearFormsAgainstTests.lean
+    - comparator_config: Challenges/DeltaModularIP/Lemmas/MultilinearFormsAgainstTests/LinearForms.json
+      declaration: GroupOptimization.DeltaModularIP.linearForms
+      file: GroupOptimization/DeltaModularIP/MultilinearFormsAgainstTests.lean
+    - comparator_config: Challenges/DeltaModularIP/Lemmas/MultilinearFormsAgainstTests/NonzeroOnPool.json
+      declaration: GroupOptimization.DeltaModularIP.nonzeroOnPool
+      file: GroupOptimization/DeltaModularIP/MultilinearFormsAgainstTests.lean
+    - comparator_config: Challenges/DeltaModularIP/Lemmas/MultilinearFormsAgainstTests/OneSecondaryTest.json
+      declaration: GroupOptimization.DeltaModularIP.oneSecondaryTest
+      file: GroupOptimization/DeltaModularIP/MultilinearFormsAgainstTests.lean
+    - comparator_config: Challenges/DeltaModularIP/Lemmas/MultilinearFormsAgainstTests/OneTestThresholdRecurrence.json
+      declaration: GroupOptimization.DeltaModularIP.oneTestThresholdRecurrence
+      file: GroupOptimization/DeltaModularIP/MultilinearFormsAgainstTests.lean
+    - comparator_config: Challenges/DeltaModularIP/Lemmas/MultilinearFormsAgainstTests/SecondaryTestsOverSeveralPrimes.json
+      declaration: GroupOptimization.DeltaModularIP.secondaryTestsOverSeveralPrimes
+      file: GroupOptimization/DeltaModularIP/MultilinearFormsAgainstTests.lean
+    - comparator_config: Challenges/DeltaModularIP/Lemmas/MultilinearFormsAgainstTests/WeightOnRemainder.json
+      declaration: GroupOptimization.DeltaModularIP.weightOnRemainder
+      file: GroupOptimization/DeltaModularIP/MultilinearFormsAgainstTests.lean
+    - comparator_config: Challenges/DeltaModularIP/Lemmas/OrderedPartitions/DirectedAcyclicGraph.json
+      declaration: GroupOptimization.DeltaModularIP.OrderedPartitions.directedAcyclicGraph
+      file: GroupOptimization/DeltaModularIP/OrderedPartitions.lean
+    - comparator_config: Challenges/DeltaModularIP/Lemmas/OrderedPartitions/EmptyingALeaf.json
+      declaration: GroupOptimization.DeltaModularIP.OrderedPartitions.emptyingALeaf
+      file: GroupOptimization/DeltaModularIP/OrderedPartitions.lean
+    - comparator_config: Challenges/DeltaModularIP/Lemmas/OrderedPartitions/GoodBalls.json
+      declaration: GroupOptimization.DeltaModularIP.OrderedPartitions.goodBalls
+      file: GroupOptimization/DeltaModularIP/OrderedPartitions.lean
+    - comparator_config: Challenges/DeltaModularIP/Lemmas/OrderedPartitions/HalvingAPart.json
+      declaration: GroupOptimization.DeltaModularIP.OrderedPartitions.halvingAPart
+      file: GroupOptimization/DeltaModularIP/OrderedPartitions.lean
+    - comparator_config: Challenges/DeltaModularIP/Lemmas/OrderedPartitions/LeavesOfTheTree.json
+      declaration: GroupOptimization.DeltaModularIP.OrderedPartitions.leavesOfTheTree
+      file: GroupOptimization/DeltaModularIP/OrderedPartitions.lean
+    - comparator_config: Challenges/DeltaModularIP/Lemmas/OrderedPartitions/OneStep.json
+      declaration: GroupOptimization.DeltaModularIP.OrderedPartitions.oneStep
+      file: GroupOptimization/DeltaModularIP/OrderedPartitions.lean
+    - comparator_config: Challenges/DeltaModularIP/Lemmas/OrderedPartitions/PotentialsOnAPiece.json
+      declaration: GroupOptimization.DeltaModularIP.OrderedPartitions.potentialsOnAPiece
+      file: GroupOptimization/DeltaModularIP/OrderedPartitions.lean
+    - comparator_config: Challenges/DeltaModularIP/Lemmas/OrderedPartitions/RadiiWithFewCrossings.json
+      declaration: GroupOptimization.DeltaModularIP.OrderedPartitions.radiiWithFewCrossings
+      file: GroupOptimization/DeltaModularIP/OrderedPartitions.lean
+    - comparator_config: Challenges/DeltaModularIP/Lemmas/OrderedPartitions/SelectedHeads.json
+      declaration: GroupOptimization.DeltaModularIP.OrderedPartitions.selectedHeads
+      file: GroupOptimization/DeltaModularIP/OrderedPartitions.lean
+    - comparator_config: Challenges/DeltaModularIP/Lemmas/PlanarNetworksForCheapestCosts/CornerValues.json
+      declaration: GroupOptimization.DeltaModularIP.cornerValues
+      file: GroupOptimization/DeltaModularIP/PlanarNetworksForCheapestCosts.lean
+    - comparator_config: Challenges/DeltaModularIP/Lemmas/PlanarNetworksForCheapestCosts/FlowsAndSlotSets.json
+      declaration: GroupOptimization.DeltaModularIP.flowsAndSlotSets
+      file: GroupOptimization/DeltaModularIP/PlanarNetworksForCheapestCosts.lean
+    - comparator_config: Challenges/DeltaModularIP/Lemmas/PlanarNetworksForCheapestCosts/FourPointEquation.json
+      declaration: GroupOptimization.DeltaModularIP.fourPointEquation
+      file: GroupOptimization/DeltaModularIP/PlanarNetworksForCheapestCosts.lean
+    - comparator_config: Challenges/DeltaModularIP/Lemmas/PlanarNetworksForCheapestCosts/FourPointIdentity.json
+      declaration: GroupOptimization.DeltaModularIP.fourPointIdentity
+      file: GroupOptimization/DeltaModularIP/PlanarNetworksForCheapestCosts.lean
+    - comparator_config: Challenges/DeltaModularIP/Lemmas/PlanarNetworksForCheapestCosts/LeastFlowCostsAreTableValues.json
+      declaration: GroupOptimization.DeltaModularIP.leastFlowCostsAreTableValues
+      file: GroupOptimization/DeltaModularIP/PlanarNetworksForCheapestCosts.lean
+    - comparator_config: Challenges/DeltaModularIP/Lemmas/PlanarNetworksForCheapestCosts/LeastFlowCostsSatisfyIdentity.json
+      declaration: GroupOptimization.DeltaModularIP.leastFlowCostsSatisfyIdentity
+      file: GroupOptimization/DeltaModularIP/PlanarNetworksForCheapestCosts.lean
+    - comparator_config: Challenges/DeltaModularIP/Lemmas/PlanarNetworksForCheapestCosts/NoAlternatingEnds.json
+      declaration: GroupOptimization.DeltaModularIP.noAlternatingEnds
+      file: GroupOptimization/DeltaModularIP/PlanarNetworksForCheapestCosts.lean
+    - comparator_config: Challenges/DeltaModularIP/Lemmas/PlanarNetworksForCheapestCosts/PlanarBoundaryValues.json
+      declaration: GroupOptimization.DeltaModularIP.planarBoundaryValues
+      file: GroupOptimization/DeltaModularIP/PlanarNetworksForCheapestCosts.lean
+    - comparator_config: Challenges/DeltaModularIP/Lemmas/PlanarNetworksForCheapestCosts/PlanarRootInequality.json
+      declaration: GroupOptimization.DeltaModularIP.planarRootInequality
+      file: GroupOptimization/DeltaModularIP/PlanarNetworksForCheapestCosts.lean
+    - comparator_config: Challenges/DeltaModularIP/Lemmas/PlanarNetworksForCheapestCosts/StaircaseSetsDetermineArray.json
+      declaration: GroupOptimization.DeltaModularIP.staircaseSetsDetermineArray
+      file: GroupOptimization/DeltaModularIP/PlanarNetworksForCheapestCosts.lean
+    - comparator_config: Challenges/DeltaModularIP/Lemmas/PlanarNetworksForCheapestCosts/StaircaseSetsHaveOneFlow.json
+      declaration: GroupOptimization.DeltaModularIP.staircaseSetsHaveOneFlow
+      file: GroupOptimization/DeltaModularIP/PlanarNetworksForCheapestCosts.lean
+    - comparator_config: Challenges/DeltaModularIP/Lemmas/PlaneTopologyAndFlatWalls/ApexBandSeparation.json
+      declaration: GroupOptimization.DeltaModularIP.apexBandSeparation
+      file: GroupOptimization/DeltaModularIP/PlaneTopologyAndFlatWalls/ApexBandSeparation.lean
+    - comparator_config: Challenges/DeltaModularIP/Lemmas/PlaneTopologyAndFlatWalls/ApexCentralSpaces.json
+      declaration: GroupOptimization.DeltaModularIP.apexCentralSpaces
+      file: GroupOptimization/DeltaModularIP/PlaneTopologyAndFlatWalls/ApexCentralSpaces.lean
+    - comparator_config: Challenges/DeltaModularIP/Lemmas/PlaneTopologyAndFlatWalls/ApexCompasses.json
+      declaration: GroupOptimization.DeltaModularIP.apexCompasses
+      file: GroupOptimization/DeltaModularIP/PlaneTopologyAndFlatWalls/ApexCompasses.lean
+    - comparator_config: Challenges/DeltaModularIP/Lemmas/PlaneTopologyAndFlatWalls/ApexDeviceCompression.json
+      declaration: GroupOptimization.DeltaModularIP.apexDeviceCompression
+      file: GroupOptimization/DeltaModularIP/PlaneTopologyAndFlatWalls/ApexDeviceCompression.lean
+    - comparator_config: Challenges/DeltaModularIP/Lemmas/PlaneTopologyAndFlatWalls/ApexDiskWidth.json
+      declaration: GroupOptimization.DeltaModularIP.apexDiskWidth
+      file: GroupOptimization/DeltaModularIP/PlaneTopologyAndFlatWalls/ApexDiskWidth.lean
+    - comparator_config: Challenges/DeltaModularIP/Lemmas/PlaneTopologyAndFlatWalls/ApexLocality.json
+      declaration: GroupOptimization.DeltaModularIP.apexLocality
+      file: GroupOptimization/DeltaModularIP/PlaneTopologyAndFlatWalls/ApexLocality.lean
+    - comparator_config: Challenges/DeltaModularIP/Lemmas/PlaneTopologyAndFlatWalls/ApexPieceDiameter.json
+      declaration: GroupOptimization.DeltaModularIP.apexPieceDiameter
+      file: GroupOptimization/DeltaModularIP/PlaneTopologyAndFlatWalls/ApexPieceDiameter.lean
+    - comparator_config: Challenges/DeltaModularIP/Lemmas/PlaneTopologyAndFlatWalls/ApexRankTransfer.json
+      declaration: GroupOptimization.DeltaModularIP.apexRankTransfer
+      file: GroupOptimization/DeltaModularIP/PlaneTopologyAndFlatWalls/ApexRankTransfer.lean
+    - comparator_config: Challenges/DeltaModularIP/Lemmas/PlaneTopologyAndFlatWalls/ApexRegionSupports.json
+      declaration: GroupOptimization.DeltaModularIP.apexRegionSupports
+      file: GroupOptimization/DeltaModularIP/PlaneTopologyAndFlatWalls/ApexRegionSupports.lean
+    - comparator_config: Challenges/DeltaModularIP/Lemmas/PlaneTopologyAndFlatWalls/BrickArray.json
+      declaration: GroupOptimization.DeltaModularIP.brickArray
+      file: GroupOptimization/DeltaModularIP/PlaneTopologyAndFlatWalls/BrickArray.lean
+    - comparator_config: Challenges/DeltaModularIP/Lemmas/PlaneTopologyAndFlatWalls/BrickIncidences.json
+      declaration: GroupOptimization.DeltaModularIP.brickIncidences
+      file: GroupOptimization/DeltaModularIP/PlaneTopologyAndFlatWalls/BrickIncidences.lean
+    - comparator_config: Challenges/DeltaModularIP/Lemmas/PlaneTopologyAndFlatWalls/BricksInRectangles.json
+      declaration: GroupOptimization.DeltaModularIP.bricksInRectangles
+      file: GroupOptimization/DeltaModularIP/PlaneTopologyAndFlatWalls/BricksInRectangles.lean
+    - comparator_config: Challenges/DeltaModularIP/Lemmas/PlaneTopologyAndFlatWalls/ConnectivityOfMinors.json
+      declaration: GroupOptimization.DeltaModularIP.connectivityOfMinors
+      file: GroupOptimization/DeltaModularIP/PlaneTopologyAndFlatWalls/ConnectivityOfMinors.lean
+    - comparator_config: Challenges/DeltaModularIP/Lemmas/PlaneTopologyAndFlatWalls/ConnectivityOfRegion.json
+      declaration: GroupOptimization.DeltaModularIP.connectivityOfRegion
+      file: GroupOptimization/DeltaModularIP/PlaneTopologyAndFlatWalls/ConnectivityOfRegion.lean
+    - comparator_config: Challenges/DeltaModularIP/Lemmas/PlaneTopologyAndFlatWalls/CrossingParity.json
+      declaration: GroupOptimization.DeltaModularIP.crossingParity
+      file: GroupOptimization/DeltaModularIP/PlaneTopologyAndFlatWalls/CrossingParity.lean
+    - comparator_config: Challenges/DeltaModularIP/Lemmas/PlaneTopologyAndFlatWalls/DualProjectionRank.json
+      declaration: GroupOptimization.DeltaModularIP.dualProjectionRank
+      file: GroupOptimization/DeltaModularIP/PlaneTopologyAndFlatWalls/DualProjectionRank.lean
+    - comparator_config: Challenges/DeltaModularIP/Lemmas/PlaneTopologyAndFlatWalls/ElementaryInComponent.json
+      declaration: GroupOptimization.DeltaModularIP.elementaryInComponent
+      file: GroupOptimization/DeltaModularIP/PlaneTopologyAndFlatWalls/ElementaryInComponent.lean
+    - comparator_config: Challenges/DeltaModularIP/Lemmas/PlaneTopologyAndFlatWalls/ExposedLinearForms.json
+      declaration: GroupOptimization.DeltaModularIP.exposedLinearForms
+      file: GroupOptimization/DeltaModularIP/PlaneTopologyAndFlatWalls/ExposedLinearForms.lean
+    - comparator_config: Challenges/DeltaModularIP/Lemmas/PlaneTopologyAndFlatWalls/IndependenceAcrossAnnulus.json
+      declaration: GroupOptimization.DeltaModularIP.independenceAcrossAnnulus
+      file: GroupOptimization/DeltaModularIP/PlaneTopologyAndFlatWalls/IndependenceAcrossAnnulus.lean
+    - comparator_config: Challenges/DeltaModularIP/Lemmas/PlaneTopologyAndFlatWalls/MixedBricks.json
+      declaration: GroupOptimization.DeltaModularIP.mixedBricks
+      file: GroupOptimization/DeltaModularIP/PlaneTopologyAndFlatWalls/MixedBricks.lean
+    - comparator_config: Challenges/DeltaModularIP/Lemmas/PlaneTopologyAndFlatWalls/PlaneLocalStructure.json
+      declaration: GroupOptimization.DeltaModularIP.planeLocalStructure
+      file: GroupOptimization/DeltaModularIP/PlaneTopologyAndFlatWalls/PlaneLocalStructure.lean
+    - comparator_config: Challenges/DeltaModularIP/Lemmas/PlaneTopologyAndFlatWalls/PolygonalFans.json
+      declaration: GroupOptimization.DeltaModularIP.polygonalFans
+      file: GroupOptimization/DeltaModularIP/PlaneTopologyAndFlatWalls/PolygonalFans.lean
+    - comparator_config: Challenges/DeltaModularIP/Lemmas/PlaneTopologyAndFlatWalls/PolygonalPaths.json
+      declaration: GroupOptimization.DeltaModularIP.polygonalPaths
+      file: GroupOptimization/DeltaModularIP/PlaneTopologyAndFlatWalls/PolygonalPaths.lean
+    - comparator_config: Challenges/DeltaModularIP/Lemmas/PlaneTopologyAndFlatWalls/ProjectionRanks.json
+      declaration: GroupOptimization.DeltaModularIP.projectionRanks
+      file: GroupOptimization/DeltaModularIP/PlaneTopologyAndFlatWalls/ProjectionRanks.lean
+    - comparator_config: Challenges/DeltaModularIP/Lemmas/PlaneTopologyAndFlatWalls/SplitsAndComponents.json
+      declaration: GroupOptimization.DeltaModularIP.splitsAndComponents
+      file: GroupOptimization/DeltaModularIP/PlaneTopologyAndFlatWalls/SplitsAndComponents.lean
+    - comparator_config: Challenges/DeltaModularIP/Lemmas/PlaneTopologyAndFlatWalls/StraightenDrawing.json
+      declaration: GroupOptimization.DeltaModularIP.straightenDrawing
+      file: GroupOptimization/DeltaModularIP/PlaneTopologyAndFlatWalls/StraightenDrawing.lean
+    - comparator_config: Challenges/DeltaModularIP/Lemmas/PlaneTopologyAndFlatWalls/TreesOnTriangles.json
+      declaration: GroupOptimization.DeltaModularIP.treesOnTriangles
+      file: GroupOptimization/DeltaModularIP/PlaneTopologyAndFlatWalls/TreesOnTriangles.lean
+    - comparator_config: Challenges/DeltaModularIP/Lemmas/PreliminariesAndMainProofs/ChartsAndSmallBases.json
+      declaration: GroupOptimization.DeltaModularIP.chartsAndSmallBases
+      file: GroupOptimization/DeltaModularIP/PreliminariesAndMainProofs/ChartsAndSmallBases.lean
+    - comparator_config: Challenges/DeltaModularIP/Lemmas/PreliminariesAndMainProofs/CountingInterfaceValues.json
+      declaration: GroupOptimization.DeltaModularIP.countingInterfaceValues
+      file: GroupOptimization/DeltaModularIP/PreliminariesAndMainProofs/CountingInterfaceValues.lean
+    - comparator_config: Challenges/DeltaModularIP/Lemmas/PreliminariesAndMainProofs/Distances.json
+      declaration: GroupOptimization.DeltaModularIP.distances
+      file: GroupOptimization/DeltaModularIP/PreliminariesAndMainProofs/Distances.lean
+    - comparator_config: Challenges/DeltaModularIP/Lemmas/PreliminariesAndMainProofs/DualProjectionSection.json
+      declaration: GroupOptimization.DeltaModularIP.dualProjectionSection
+      file: GroupOptimization/DeltaModularIP/PreliminariesAndMainProofs/DualProjectionSection.lean
+    - comparator_config: Challenges/DeltaModularIP/Lemmas/PreliminariesAndMainProofs/Interface.json
+      declaration: GroupOptimization.DeltaModularIP.interface
+      file: GroupOptimization/DeltaModularIP/PreliminariesAndMainProofs/Interface.lean
+    - comparator_config: Challenges/DeltaModularIP/Lemmas/PreliminariesAndMainProofs/InterfaceTableRule.json
+      declaration: GroupOptimization.DeltaModularIP.interfaceTableRule
+      file: GroupOptimization/DeltaModularIP/PreliminariesAndMainProofs/InterfaceTableRule.lean
+    - comparator_config: Challenges/DeltaModularIP/Lemmas/PreliminariesAndMainProofs/IntersectionsAndSums.json
+      declaration: GroupOptimization.DeltaModularIP.intersectionsAndSums
+      file: GroupOptimization/DeltaModularIP/PreliminariesAndMainProofs/IntersectionsAndSums.lean
+    - comparator_config: Challenges/DeltaModularIP/Lemmas/PreliminariesAndMainProofs/LabeledBoxProblem.json
+      declaration: GroupOptimization.DeltaModularIP.labeledBoxProblem
+      file: GroupOptimization/DeltaModularIP/PreliminariesAndMainProofs/LabeledBoxProblem.lean
+    - comparator_config: Challenges/DeltaModularIP/Lemmas/PreliminariesAndMainProofs/LatticeBasesAndDuality.json
+      declaration: GroupOptimization.DeltaModularIP.latticeBasesAndDuality
+      file: GroupOptimization/DeltaModularIP/PreliminariesAndMainProofs/LatticeBasesAndDuality.lean
+    - comparator_config: Challenges/DeltaModularIP/Lemmas/PreliminariesAndMainProofs/LatticeBasesAndSmallEquations.json
+      declaration: GroupOptimization.DeltaModularIP.latticeBasesAndSmallEquations
+      file: GroupOptimization/DeltaModularIP/PreliminariesAndMainProofs/LatticeBasesAndSmallEquations.lean
+    - comparator_config: Challenges/DeltaModularIP/Lemmas/PreliminariesAndMainProofs/NarrowBoxes.json
+      declaration: GroupOptimization.DeltaModularIP.narrowBoxes
+      file: GroupOptimization/DeltaModularIP/PreliminariesAndMainProofs/NarrowBoxes.lean
+    - comparator_config: Challenges/DeltaModularIP/Lemmas/PreliminariesAndMainProofs/NarrowBoxesFromCircuitBound.json
+      declaration: GroupOptimization.DeltaModularIP.narrowBoxesFromCircuitBound
+      file: GroupOptimization/DeltaModularIP/PreliminariesAndMainProofs/NarrowBoxesFromCircuitBound.lean
+    - comparator_config: Challenges/DeltaModularIP/Lemmas/PreliminariesAndMainProofs/NearSignedBlocks.json
+      declaration: GroupOptimization.DeltaModularIP.nearSignedBlocks
+      file: GroupOptimization/DeltaModularIP/PreliminariesAndMainProofs/NearSignedBlocks.lean
+    - comparator_config: Challenges/DeltaModularIP/Lemmas/PreliminariesAndMainProofs/ProjectionsSectionsAndReduction.json
+      declaration: GroupOptimization.DeltaModularIP.projectionsSectionsAndReduction
+      file: GroupOptimization/DeltaModularIP/PreliminariesAndMainProofs/ProjectionsSectionsAndReduction.lean
+    - comparator_config: Challenges/DeltaModularIP/Lemmas/PreliminariesAndMainProofs/RegularSpaces.json
+      declaration: GroupOptimization.DeltaModularIP.regularSpaces
+      file: GroupOptimization/DeltaModularIP/PreliminariesAndMainProofs/RegularSpaces.lean
+    - comparator_config: Challenges/DeltaModularIP/Lemmas/ReductionAndCompressionStability/AmalgamsAreDualFrames.json
+      declaration: GroupOptimization.DeltaModularIP.Reduction.amalgamsAreDualFrames
+      file: GroupOptimization/DeltaModularIP/ReductionAndCompressionStability/AmalgamsAreDualFrames.lean
+    - comparator_config: Challenges/DeltaModularIP/Lemmas/ReductionAndCompressionStability/Blocks.json
+      declaration: GroupOptimization.DeltaModularIP.Reduction.blocks
+      file: GroupOptimization/DeltaModularIP/ReductionAndCompressionStability/Blocks.lean
+    - comparator_config: Challenges/DeltaModularIP/Lemmas/ReductionAndCompressionStability/BoundarySpace.json
+      declaration: GroupOptimization.DeltaModularIP.Reduction.boundarySpace
+      file: GroupOptimization/DeltaModularIP/ReductionAndCompressionStability/BoundarySpace.lean
+    - comparator_config: Challenges/DeltaModularIP/Lemmas/ReductionAndCompressionStability/ClearingDecomposition.json
+      declaration: GroupOptimization.DeltaModularIP.Reduction.clearingDecomposition
+      file: GroupOptimization/DeltaModularIP/ReductionAndCompressionStability/ClearingDecomposition.lean
+    - comparator_config: Challenges/DeltaModularIP/Lemmas/ReductionAndCompressionStability/ClearingRanks.json
+      declaration: GroupOptimization.DeltaModularIP.Reduction.clearingRanks
+      file: GroupOptimization/DeltaModularIP/ReductionAndCompressionStability/ClearingRanks.lean
+    - comparator_config: Challenges/DeltaModularIP/Lemmas/ReductionAndCompressionStability/ClearingResiduals.json
+      declaration: GroupOptimization.DeltaModularIP.Reduction.clearingResiduals
+      file: GroupOptimization/DeltaModularIP/ReductionAndCompressionStability/ClearingResiduals.lean
+    - comparator_config: Challenges/DeltaModularIP/Lemmas/ReductionAndCompressionStability/CompressionEditBounds.json
+      declaration: GroupOptimization.DeltaModularIP.Reduction.compressionEditBounds
+      file: GroupOptimization/DeltaModularIP/ReductionAndCompressionStability/CompressionEditBounds.lean
+    - comparator_config: Challenges/DeltaModularIP/Lemmas/ReductionAndCompressionStability/DetachingOrderOneBlocks.json
+      declaration: GroupOptimization.DeltaModularIP.Reduction.detachingOrderOneBlocks
+      file: GroupOptimization/DeltaModularIP/ReductionAndCompressionStability/DetachingOrderOneBlocks.lean
+    - comparator_config: Challenges/DeltaModularIP/Lemmas/ReductionAndCompressionStability/DeviceCut.json
+      declaration: GroupOptimization.DeltaModularIP.Reduction.deviceCut
+      file: GroupOptimization/DeltaModularIP/ReductionAndCompressionStability/DeviceCut.lean
+    - comparator_config: Challenges/DeltaModularIP/Lemmas/ReductionAndCompressionStability/DeviceNormalForm.json
+      declaration: GroupOptimization.DeltaModularIP.Reduction.deviceNormalForm
+      file: GroupOptimization/DeltaModularIP/ReductionAndCompressionStability/DeviceNormalForm.lean
+    - comparator_config: Challenges/DeltaModularIP/Lemmas/ReductionAndCompressionStability/ElementaryEstimates.json
+      declaration: GroupOptimization.DeltaModularIP.Reduction.elementaryEstimates
+      file: GroupOptimization/DeltaModularIP/ReductionAndCompressionStability/ElementaryEstimates.lean
+    - comparator_config: Challenges/DeltaModularIP/Lemmas/ReductionAndCompressionStability/Extraction.json
+      declaration: GroupOptimization.DeltaModularIP.Reduction.extraction
+      file: GroupOptimization/DeltaModularIP/ReductionAndCompressionStability/Extraction.lean
+    - comparator_config: Challenges/DeltaModularIP/Lemmas/ReductionAndCompressionStability/JointReadings.json
+      declaration: GroupOptimization.DeltaModularIP.Reduction.jointReadings
+      file: GroupOptimization/DeltaModularIP/ReductionAndCompressionStability/JointReadings.lean
+    - comparator_config: Challenges/DeltaModularIP/Lemmas/ReductionAndCompressionStability/LiftCut.json
+      declaration: GroupOptimization.DeltaModularIP.Reduction.liftCut
+      file: GroupOptimization/DeltaModularIP/ReductionAndCompressionStability/LiftCut.lean
+    - comparator_config: Challenges/DeltaModularIP/Lemmas/ReductionAndCompressionStability/MajorityCut.json
+      declaration: GroupOptimization.DeltaModularIP.Reduction.majorityCut
+      file: GroupOptimization/DeltaModularIP/ReductionAndCompressionStability/MajorityCut.lean
+    - comparator_config: Challenges/DeltaModularIP/Lemmas/ReductionAndCompressionStability/MajorityMisplaced.json
+      declaration: GroupOptimization.DeltaModularIP.Reduction.majorityMisplaced
+      file: GroupOptimization/DeltaModularIP/ReductionAndCompressionStability/MajorityMisplaced.lean
+    - comparator_config: Challenges/DeltaModularIP/Lemmas/ReductionAndCompressionStability/MinorFibers.json
+      declaration: GroupOptimization.DeltaModularIP.Reduction.minorFibers
+      file: GroupOptimization/DeltaModularIP/ReductionAndCompressionStability/MinorFibers.lean
+    - comparator_config: Challenges/DeltaModularIP/Lemmas/ReductionAndCompressionStability/MinorityFamily.json
+      declaration: GroupOptimization.DeltaModularIP.Reduction.minorityFamily
+      file: GroupOptimization/DeltaModularIP/ReductionAndCompressionStability/MinorityFamily.lean
+    - comparator_config: Challenges/DeltaModularIP/Lemmas/ReductionAndCompressionStability/MinorityFamilyBound.json
+      declaration: GroupOptimization.DeltaModularIP.Reduction.minorityFamilyBound
+      file: GroupOptimization/DeltaModularIP/ReductionAndCompressionStability/MinorityFamilyBound.lean
+    - comparator_config: Challenges/DeltaModularIP/Lemmas/ReductionAndCompressionStability/PinsImposeMarks.json
+      declaration: GroupOptimization.DeltaModularIP.Reduction.pinsImposeMarks
+      file: GroupOptimization/DeltaModularIP/ReductionAndCompressionStability/PinsImposeMarks.lean
+    - comparator_config: Challenges/DeltaModularIP/Lemmas/ReductionAndCompressionStability/PrivateRankGain.json
+      declaration: GroupOptimization.DeltaModularIP.Reduction.privateRankGain
+      file: GroupOptimization/DeltaModularIP/ReductionAndCompressionStability/PrivateRankGain.lean
+    - comparator_config: Challenges/DeltaModularIP/Lemmas/ReductionAndCompressionStability/RankCorankBounds.json
+      declaration: GroupOptimization.DeltaModularIP.Reduction.rankCorankBounds
+      file: GroupOptimization/DeltaModularIP/ReductionAndCompressionStability/RankCorankBounds.lean
+    - comparator_config: Challenges/DeltaModularIP/Lemmas/ReductionAndCompressionStability/SecondFamilyRank.json
+      declaration: GroupOptimization.DeltaModularIP.Reduction.secondFamilyRank
+      file: GroupOptimization/DeltaModularIP/ReductionAndCompressionStability/SecondFamilyRank.lean
+    - comparator_config: Challenges/DeltaModularIP/Lemmas/ReductionAndCompressionStability/SelectedBadBlocks.json
+      declaration: GroupOptimization.DeltaModularIP.Reduction.selectedBadBlocks
+      file: GroupOptimization/DeltaModularIP/ReductionAndCompressionStability/SelectedBadBlocks.lean
+    - comparator_config: Challenges/DeltaModularIP/Lemmas/ReductionAndCompressionStability/SelectedBadBlocksUniform.json
+      declaration: GroupOptimization.DeltaModularIP.Reduction.selectedBadBlocksUniform
+      file: GroupOptimization/DeltaModularIP/ReductionAndCompressionStability/SelectedBadBlocksUniform.lean
+    - comparator_config: Challenges/DeltaModularIP/Lemmas/ReductionAndCompressionStability/SelectedCut.json
+      declaration: GroupOptimization.DeltaModularIP.Reduction.selectedCut
+      file: GroupOptimization/DeltaModularIP/ReductionAndCompressionStability/SelectedCut.lean
+    - comparator_config: Challenges/DeltaModularIP/Lemmas/ReductionAndCompressionStability/SelectedTriangles.json
+      declaration: GroupOptimization.DeltaModularIP.Reduction.selectedTriangles
+      file: GroupOptimization/DeltaModularIP/ReductionAndCompressionStability/SelectedTriangles.lean
+    - comparator_config: Challenges/DeltaModularIP/Lemmas/ReductionAndCompressionStability/SixElementParcels.json
+      declaration: GroupOptimization.DeltaModularIP.Reduction.sixElementParcels
+      file: GroupOptimization/DeltaModularIP/ReductionAndCompressionStability/SixElementParcels.lean
+    - comparator_config: Challenges/DeltaModularIP/Lemmas/ReductionAndCompressionStability/SmallSides.json
+      declaration: GroupOptimization.DeltaModularIP.Reduction.smallSides
+      file: GroupOptimization/DeltaModularIP/ReductionAndCompressionStability/SmallSides.lean
+    - comparator_config: Challenges/DeltaModularIP/Lemmas/ReductionAndCompressionStability/SmallestMinor.json
+      declaration: GroupOptimization.DeltaModularIP.Reduction.smallestMinor
+      file: GroupOptimization/DeltaModularIP/ReductionAndCompressionStability/SmallestMinor.lean
+    - comparator_config: Challenges/DeltaModularIP/Lemmas/ReductionAndCompressionStability/StarBoundary.json
+      declaration: GroupOptimization.DeltaModularIP.Reduction.starBoundary
+      file: GroupOptimization/DeltaModularIP/ReductionAndCompressionStability/StarBoundary.lean
+    - comparator_config: Challenges/DeltaModularIP/Lemmas/ReductionAndCompressionStability/StarBoundaryTransfer.json
+      declaration: GroupOptimization.DeltaModularIP.Reduction.starBoundaryTransfer
+      file: GroupOptimization/DeltaModularIP/ReductionAndCompressionStability/StarBoundaryTransfer.lean
+    - comparator_config: Challenges/DeltaModularIP/Lemmas/ReductionAndCompressionStability/StarConversionLayers.json
+      declaration: GroupOptimization.DeltaModularIP.Reduction.starConversionLayers
+      file: GroupOptimization/DeltaModularIP/ReductionAndCompressionStability/StarConversionLayers.lean
+    - comparator_config: Challenges/DeltaModularIP/Lemmas/ReductionAndCompressionStability/TriangleCells.json
+      declaration: GroupOptimization.DeltaModularIP.Reduction.triangleCells
+      file: GroupOptimization/DeltaModularIP/ReductionAndCompressionStability/TriangleCells.lean
+    - comparator_config: Challenges/DeltaModularIP/Lemmas/ReductionAndCompressionStability/WingExposure.json
+      declaration: GroupOptimization.DeltaModularIP.Reduction.wingExposure
+      file: GroupOptimization/DeltaModularIP/ReductionAndCompressionStability/WingExposure.lean
+    - comparator_config: Challenges/DeltaModularIP/Lemmas/RegularPatchesAndSquares/ConnectivityOfWalls.json
+      declaration: GroupOptimization.DeltaModularIP.RegularPatches.connectivityOfWalls
+      file: GroupOptimization/DeltaModularIP/RegularPatchesAndSquares.lean
+    - comparator_config: Challenges/DeltaModularIP/Lemmas/RegularPatchesAndSquares/ContractionToGrid.json
+      declaration: GroupOptimization.DeltaModularIP.RegularPatches.contractionToGrid
+      file: GroupOptimization/DeltaModularIP/RegularPatchesAndSquares.lean
+    - comparator_config: Challenges/DeltaModularIP/Lemmas/RegularPatchesAndSquares/ExposedVectors.json
+      declaration: GroupOptimization.DeltaModularIP.RegularPatches.exposedVectors
+      file: GroupOptimization/DeltaModularIP/RegularPatchesAndSquares.lean
+    - comparator_config: Challenges/DeltaModularIP/Lemmas/RegularPatchesAndSquares/MovingOneWallVertex.json
+      declaration: GroupOptimization.DeltaModularIP.RegularPatches.movingOneWallVertex
+      file: GroupOptimization/DeltaModularIP/RegularPatchesAndSquares.lean
+    - comparator_config: Challenges/DeltaModularIP/Lemmas/RegularPatchesAndSquares/PatchMove.json
+      declaration: GroupOptimization.DeltaModularIP.RegularPatches.patchMove
+      file: GroupOptimization/DeltaModularIP/RegularPatchesAndSquares.lean
+    - comparator_config: Challenges/DeltaModularIP/Lemmas/RegularPatchesAndSquares/RationalMinors.json
+      declaration: GroupOptimization.DeltaModularIP.RegularPatches.rationalMinors
+      file: GroupOptimization/DeltaModularIP/RegularPatchesAndSquares.lean
+    - comparator_config: Challenges/DeltaModularIP/Lemmas/RegularPatchesAndSquares/ReadingsUnderPins.json
+      declaration: GroupOptimization.DeltaModularIP.RegularPatches.readingsUnderPins
+      file: GroupOptimization/DeltaModularIP/RegularPatchesAndSquares.lean
+    - comparator_config: Challenges/DeltaModularIP/Lemmas/RegularPatchesAndSquares/RegularPatchExtraction.json
+      declaration: GroupOptimization.DeltaModularIP.RegularPatches.regularPatchExtraction
+      file: GroupOptimization/DeltaModularIP/ExtractionAndSwitchingSites.lean
+    - comparator_config: Challenges/DeltaModularIP/Lemmas/RegularPatchesAndSquares/Switches.json
+      declaration: GroupOptimization.DeltaModularIP.RegularPatches.switches
+      file: GroupOptimization/DeltaModularIP/RegularPatchesAndSquares.lean
+    - comparator_config: Challenges/DeltaModularIP/Lemmas/RegularPatchesAndSquares/SwitchingSites.json
+      declaration: GroupOptimization.DeltaModularIP.RegularPatches.switchingSites
+      file: GroupOptimization/DeltaModularIP/ExtractionAndSwitchingSites.lean
+    - comparator_config: Challenges/DeltaModularIP/Lemmas/SignedGraphsAndTransversals/BinarySignedFlowsWithCutCertificates.json
+      declaration: GroupOptimization.DeltaModularIP.binarySignedFlowsWithCutCertificates
+      file: GroupOptimization/DeltaModularIP/SignedGraphsAndTransversals/BinarySignedFlowsWithCutCertificates.lean
+    - comparator_config: Challenges/DeltaModularIP/Lemmas/SignedGraphsAndTransversals/CommonValuesOnTheCube.json
+      declaration: GroupOptimization.DeltaModularIP.commonValuesOnTheCube
+      file: GroupOptimization/DeltaModularIP/Shared/CommonValuesOnTheCube.lean
+    - comparator_config: Challenges/DeltaModularIP/Lemmas/SignedGraphsAndTransversals/ComposingUnitTransfersAndPenalty.json
+      declaration: GroupOptimization.DeltaModularIP.composingUnitTransfersAndPenalty
+      file: GroupOptimization/DeltaModularIP/SignedGraphsAndTransversals/ComposingUnitTransfersAndPenalty.lean
+    - comparator_config: Challenges/DeltaModularIP/Lemmas/SignedGraphsAndTransversals/CutTheoremForSignedGraphs.json
+      declaration: GroupOptimization.DeltaModularIP.cutTheoremForSignedGraphs
+      file: GroupOptimization/DeltaModularIP/SignedGraphsAndTransversals/CutTheoremForSignedGraphs.lean
+    - comparator_config: Challenges/DeltaModularIP/Lemmas/SignedGraphsAndTransversals/CutwidthAndBalancing.json
+      declaration: GroupOptimization.DeltaModularIP.cutwidthAndBalancing
+      file: GroupOptimization/DeltaModularIP/SignedGraphsAndTransversals/CutwidthAndBalancing.lean
+    - comparator_config: Challenges/DeltaModularIP/Lemmas/SignedGraphsAndTransversals/DirectedGridForIntersectingBrambles.json
+      declaration: GroupOptimization.DeltaModularIP.directedGridForIntersectingBrambles
+      file: GroupOptimization/DeltaModularIP/DirectedGridAndRootedWalls.lean
+    - comparator_config: Challenges/DeltaModularIP/Lemmas/SignedGraphsAndTransversals/ExchangeProperty.json
+      declaration: GroupOptimization.DeltaModularIP.exchangeProperty
+      file: GroupOptimization/DeltaModularIP/SignedGraphsAndTransversals/ExchangeProperty.lean
+    - comparator_config: Challenges/DeltaModularIP/Lemmas/SignedGraphsAndTransversals/GraphicHostReduction.json
+      declaration: GroupOptimization.DeltaModularIP.graphicHostReduction
+      file: GroupOptimization/DeltaModularIP/SignedGraphsAndTransversals/GraphicHostReduction.lean
+    - comparator_config: Challenges/DeltaModularIP/Lemmas/SignedGraphsAndTransversals/GroupEquationsAsPolynomialTests.json
+      declaration: GroupOptimization.DeltaModularIP.groupEquationsAsPolynomialTests
+      file: GroupOptimization/DeltaModularIP/SignedGraphsAndTransversals/GroupEquationsAsPolynomialTests.lean
+    - comparator_config: Challenges/DeltaModularIP/Lemmas/SignedGraphsAndTransversals/LabelsOfWordsAfterBoundedDeletion.json
+      declaration: GroupOptimization.DeltaModularIP.labelsOfWordsAfterBoundedDeletion
+      file: GroupOptimization/DeltaModularIP/SignedGraphsAndTransversals/LabelsOfWordsAfterBoundedDeletion.lean
+    - comparator_config: Challenges/DeltaModularIP/Lemmas/SignedGraphsAndTransversals/MultilinearFormsAgainstATest.json
+      declaration: GroupOptimization.DeltaModularIP.multilinearFormsAgainstATest
+      file: GroupOptimization/DeltaModularIP/SignedGraphsAndTransversals/MultilinearFormsAgainstATest.lean
+    - comparator_config: Challenges/DeltaModularIP/Lemmas/SignedGraphsAndTransversals/OnePolynomialTest.json
+      declaration: GroupOptimization.DeltaModularIP.onePolynomialTest
+      file: GroupOptimization/DeltaModularIP/SignedGraphsAndTransversals/OnePolynomialTest.lean
+    - comparator_config: Challenges/DeltaModularIP/Lemmas/SignedGraphsAndTransversals/OrderedPartitions.json
+      declaration: GroupOptimization.DeltaModularIP.orderedPartitions
+      file: GroupOptimization/DeltaModularIP/SignedGraphsAndTransversals/OrderedPartitions.lean
+    - comparator_config: Challenges/DeltaModularIP/Lemmas/SignedGraphsAndTransversals/OrdersAlongTracks.json
+      declaration: GroupOptimization.DeltaModularIP.ordersAlongTracks
+      file: GroupOptimization/DeltaModularIP/SignedGraphsAndTransversals/OrdersAlongTracks.lean
+    - comparator_config: Challenges/DeltaModularIP/Lemmas/SignedGraphsAndTransversals/PlanarThreeTerminalNetworks.json
+      declaration: GroupOptimization.DeltaModularIP.planarThreeTerminalNetworks
+      file: GroupOptimization/DeltaModularIP/SignedGraphsAndTransversals/PlanarThreeTerminalNetworks.lean
+    - comparator_config: Challenges/DeltaModularIP/Lemmas/SignedGraphsAndTransversals/ProximityForSignedFlowsWithTables.json
+      declaration: GroupOptimization.DeltaModularIP.proximityForSignedFlowsWithTables
+      file: GroupOptimization/DeltaModularIP/SignedGraphsAndTransversals/ProximityForSignedFlowsWithTables.lean
+    - comparator_config: Challenges/DeltaModularIP/Lemmas/SignedGraphsAndTransversals/RootedWalls.json
+      declaration: GroupOptimization.DeltaModularIP.rootedWalls
+      file: GroupOptimization/DeltaModularIP/DirectedGridAndRootedWalls.lean
+    - comparator_config: Challenges/DeltaModularIP/Lemmas/SignedGraphsAndTransversals/TerminalDifferencesInConnectedBlocks.json
+      declaration: GroupOptimization.DeltaModularIP.terminalDifferencesInConnectedBlocks
+      file: GroupOptimization/DeltaModularIP/SignedGraphsAndTransversals/TerminalDifferencesInConnectedBlocks.lean
+    - comparator_config: Challenges/DeltaModularIP/Lemmas/SignedGraphsAndTransversals/ThreeTerminalsAndTheMinorSet.json
+      declaration: GroupOptimization.DeltaModularIP.threeTerminalsAndTheMinorSet
+      file: GroupOptimization/DeltaModularIP/SignedGraphsAndTransversals/ThreeTerminalsAndTheMinorSet.lean
+    - comparator_config: Challenges/DeltaModularIP/Lemmas/SignedGraphsAndTransversals/TransversalsForPolynomialTests.json
+      declaration: GroupOptimization.DeltaModularIP.transversalsForPolynomialTests
+      file: GroupOptimization/DeltaModularIP/SignedGraphsAndTransversals/TransversalsForPolynomialTests.lean
+    - comparator_config: Challenges/DeltaModularIP/Lemmas/SignedGraphsAndTransversals/TwoIntervalFamilies.json
+      declaration: GroupOptimization.DeltaModularIP.twoIntervalFamilies
+      file: GroupOptimization/DeltaModularIP/SignedGraphsAndTransversals/TwoIntervalFamilies.lean
+    - comparator_config: Challenges/DeltaModularIP/Lemmas/SignedGraphsAndTransversals/VertexLengthsOrCheapSubgraph.json
+      declaration: GroupOptimization.DeltaModularIP.vertexLengthsOrCheapSubgraph
+      file: GroupOptimization/DeltaModularIP/SignedGraphsAndTransversals/VertexLengthsOrCheapSubgraph.lean
+    - comparator_config: Challenges/DeltaModularIP/Lemmas/SignedSumTrees/Assembly.json
+      declaration: GroupOptimization.DeltaModularIP.assembly
+      file: GroupOptimization/DeltaModularIP/SignedSumTrees/Assembly.lean
+    - comparator_config: Challenges/DeltaModularIP/Lemmas/SignedSumTrees/GluingAlongCovers.json
+      declaration: GroupOptimization.DeltaModularIP.gluingAlongCovers
+      file: GroupOptimization/DeltaModularIP/SignedSumTrees/GluingAlongCovers.lean
+    - comparator_config: Challenges/DeltaModularIP/Lemmas/SignedSumTrees/GraphicApproximation.json
+      declaration: GroupOptimization.DeltaModularIP.graphicApproximation
+      file: GroupOptimization/DeltaModularIP/SignedSumTrees/GraphicApproximation.lean
+    - comparator_config: Challenges/DeltaModularIP/Lemmas/SignedSumTrees/ProperSumsAndUnsplitting.json
+      declaration: GroupOptimization.DeltaModularIP.properSumsAndUnsplitting
+      file: GroupOptimization/DeltaModularIP/SignedSumTrees/ProperSumsAndUnsplitting.lean
+    - comparator_config: Challenges/DeltaModularIP/Lemmas/SignedSumTrees/RankWitness.json
+      declaration: GroupOptimization.DeltaModularIP.rankWitness
+      file: GroupOptimization/DeltaModularIP/SignedSumTrees/RankWitness.lean
+    - comparator_config: Challenges/DeltaModularIP/Lemmas/SignedSumTrees/ReferencePairSign.json
+      declaration: GroupOptimization.DeltaModularIP.referencePairSign
+      file: GroupOptimization/DeltaModularIP/SignedSumTrees/ReferencePairSign.lean
+    - comparator_config: Challenges/DeltaModularIP/Lemmas/SignedSumTrees/SignedFactorization.json
+      declaration: GroupOptimization.DeltaModularIP.signedFactorization
+      file: GroupOptimization/DeltaModularIP/SignedSumTrees/SignedFactorization.lean
+    - comparator_config: Challenges/DeltaModularIP/Lemmas/SignedSumTrees/StarRefinement.json
+      declaration: GroupOptimization.DeltaModularIP.starRefinement
+      file: GroupOptimization/DeltaModularIP/SignedSumTrees/StarRefinement.lean
+    - comparator_config: Challenges/DeltaModularIP/Lemmas/StableSetsAndBoxOptimization/AffinePriceBound.json
+      declaration: GroupOptimization.DeltaModularIP.StableBox.affinePriceBound
+      file: GroupOptimization/DeltaModularIP/StableSetsAndBoxOptimization/BoxOptimization/AffinePriceBound.lean
+    - comparator_config: Challenges/DeltaModularIP/Lemmas/StableSetsAndBoxOptimization/BalancesWithTables.json
+      declaration: GroupOptimization.DeltaModularIP.StableBox.balancesWithTables
+      file: GroupOptimization/DeltaModularIP/StableSetsAndBoxOptimization/Potentials/BalancesWithTables.lean
+    - comparator_config: Challenges/DeltaModularIP/Lemmas/StableSetsAndBoxOptimization/BlockingPositiveSets.json
+      declaration: GroupOptimization.DeltaModularIP.StableBox.blockingPositiveSets
+      file: GroupOptimization/DeltaModularIP/StableSetsAndBoxOptimization/StableSets/BlockingPositiveSets.lean
+    - comparator_config: Challenges/DeltaModularIP/Lemmas/StableSetsAndBoxOptimization/BoxOptimizationOnWholeSpace.json
+      declaration: GroupOptimization.DeltaModularIP.StableBox.boxOptimizationOnWholeSpace
+      file: GroupOptimization/DeltaModularIP/StableSetsAndBoxOptimization/BoxOptimization/BoxOptimizationOnWholeSpace.lean
+    - comparator_config: Challenges/DeltaModularIP/Lemmas/StableSetsAndBoxOptimization/CoversPolynomialsAndRounding.json
+      declaration: GroupOptimization.DeltaModularIP.StableBox.coversPolynomialsAndRounding
+      file: GroupOptimization/DeltaModularIP/StableSetsAndBoxOptimization/FractionalPacking/CoversPolynomialsAndRounding.lean
+    - comparator_config: Challenges/DeltaModularIP/Lemmas/StableSetsAndBoxOptimization/FewZeroPins.json
+      declaration: GroupOptimization.DeltaModularIP.StableBox.fewZeroPins
+      file: GroupOptimization/DeltaModularIP/StableSetsAndBoxOptimization/BoxOptimization/FewZeroPins.lean
+    - comparator_config: Challenges/DeltaModularIP/Lemmas/StableSetsAndBoxOptimization/FractionalPackingOfPositiveCircuits.json
+      declaration: GroupOptimization.DeltaModularIP.StableBox.fractionalPackingOfPositiveCircuits
+      file: GroupOptimization/DeltaModularIP/StableSetsAndBoxOptimization/FractionalPacking/FractionalPackingOfPositiveCircuits.lean
+    - comparator_config: Challenges/DeltaModularIP/Lemmas/StableSetsAndBoxOptimization/FractionalPackingOfWords.json
+      declaration: GroupOptimization.DeltaModularIP.StableBox.fractionalPackingOfWords
+      file: GroupOptimization/DeltaModularIP/StableSetsAndBoxOptimization/FractionalPacking/FractionalPackingOfWords.lean
+    - comparator_config: Challenges/DeltaModularIP/Lemmas/StableSetsAndBoxOptimization/GraverLength.json
+      declaration: GroupOptimization.DeltaModularIP.StableBox.graverLength
+      file: GroupOptimization/DeltaModularIP/StableSetsAndBoxOptimization/FractionalPacking/GraverLength.lean
+    - comparator_config: Challenges/DeltaModularIP/Lemmas/StableSetsAndBoxOptimization/IntegerPointsInWidePolytopes.json
+      declaration: GroupOptimization.DeltaModularIP.StableBox.integerPointsInWidePolytopes
+      file: GroupOptimization/DeltaModularIP/StableSetsAndBoxOptimization/FractionalPacking/IntegerPointsInWidePolytopes.lean
+    - comparator_config: Challenges/DeltaModularIP/Lemmas/StableSetsAndBoxOptimization/InterpolationFromSplitting.json
+      declaration: GroupOptimization.DeltaModularIP.StableBox.interpolationFromSplitting
+      file: GroupOptimization/DeltaModularIP/StableSetsAndBoxOptimization/FractionalPacking/InterpolationFromSplitting.lean
+    - comparator_config: Challenges/DeltaModularIP/Lemmas/StableSetsAndBoxOptimization/InterpolationInWideResidueClass.json
+      declaration: GroupOptimization.DeltaModularIP.StableBox.interpolationInWideResidueClass
+      file: GroupOptimization/DeltaModularIP/StableSetsAndBoxOptimization/FractionalPacking/InterpolationInWideResidueClass.lean
+    - comparator_config: Challenges/DeltaModularIP/Lemmas/StableSetsAndBoxOptimization/LargeWidthForcesMarkedPacking.json
+      declaration: GroupOptimization.DeltaModularIP.StableBox.largeWidthForcesMarkedPacking
+      file: GroupOptimization/DeltaModularIP/StableSetsAndBoxOptimization/FractionalPacking/LargeWidthForcesMarkedPacking.lean
+    - comparator_config: Challenges/DeltaModularIP/Lemmas/StableSetsAndBoxOptimization/LeastModulusForAffinePricing.json
+      declaration: GroupOptimization.DeltaModularIP.StableBox.leastModulusForAffinePricing
+      file: GroupOptimization/DeltaModularIP/StableSetsAndBoxOptimization/BoxOptimization/LeastModulusForAffinePricing.lean
+    - comparator_config: Challenges/DeltaModularIP/Lemmas/StableSetsAndBoxOptimization/LeastModulusPricingForBoxProblem.json
+      declaration: GroupOptimization.DeltaModularIP.StableBox.leastModulusPricingForBoxProblem
+      file: GroupOptimization/DeltaModularIP/StableSetsAndBoxOptimization/BoxOptimization/LeastModulusPricingForBoxProblem.lean
+    - comparator_config: Challenges/DeltaModularIP/Lemmas/StableSetsAndBoxOptimization/MinorBoundOfSystem.json
+      declaration: GroupOptimization.DeltaModularIP.StableBox.minorBoundOfSystem
+      file: GroupOptimization/DeltaModularIP/StableSetsAndBoxOptimization/BoxOptimization/MinorBoundOfSystem.lean
+    - comparator_config: Challenges/DeltaModularIP/Lemmas/StableSetsAndBoxOptimization/OddCyclePackingLP.json
+      declaration: GroupOptimization.DeltaModularIP.StableBox.oddCyclePackingLP
+      file: GroupOptimization/DeltaModularIP/StableSetsAndBoxOptimization/StableSets/OddCyclePackingLP.lean
+    - comparator_config: Challenges/DeltaModularIP/Lemmas/StableSetsAndBoxOptimization/PackingCertificate.json
+      declaration: GroupOptimization.DeltaModularIP.StableBox.packingCertificate
+      file: GroupOptimization/DeltaModularIP/StableSetsAndBoxOptimization/StableSets/PackingCertificate.lean
+    - comparator_config: Challenges/DeltaModularIP/Lemmas/StableSetsAndBoxOptimization/PotentialsWithTables.json
+      declaration: GroupOptimization.DeltaModularIP.StableBox.potentialsWithTablesStrong
+      file: GroupOptimization/DeltaModularIP/StableSetsAndBoxOptimization/Potentials/PotentialsWithTablesStrong.lean
+    - comparator_config: Challenges/DeltaModularIP/Lemmas/StableSetsAndBoxOptimization/RefinedProfitRadix.json
+      declaration: GroupOptimization.DeltaModularIP.StableBox.refinedProfitRadix
+      file: GroupOptimization/DeltaModularIP/StableSetsAndBoxOptimization/BoxOptimization/RefinedProfitRadix.lean
+    - comparator_config: Challenges/DeltaModularIP/Lemmas/StableSetsAndBoxOptimization/SimultaneousStableSets.json
+      declaration: GroupOptimization.DeltaModularIP.StableBox.simultaneousStableSets
+      file: GroupOptimization/DeltaModularIP/StableSetsAndBoxOptimization/StableSets/SimultaneousStableSets.lean
+    - comparator_config: Challenges/DeltaModularIP/Lemmas/StableSetsAndBoxOptimization/SplittingAndRounding.json
+      declaration: GroupOptimization.DeltaModularIP.StableBox.splittingAndRounding
+      file: GroupOptimization/DeltaModularIP/StableSetsAndBoxOptimization/FractionalPacking/SplittingAndRounding.lean
+    - comparator_config: Challenges/DeltaModularIP/Lemmas/StableSetsAndBoxOptimization/SplittingFromLongestPartitions.json
+      declaration: GroupOptimization.DeltaModularIP.StableBox.splittingFromLongestPartitions
+      file: GroupOptimization/DeltaModularIP/StableSetsAndBoxOptimization/FractionalPacking/SplittingFromLongestPartitions.lean
+    - comparator_config: Challenges/DeltaModularIP/Lemmas/StableSetsAndBoxOptimization/SplittingFromSignedCopies.json
+      declaration: GroupOptimization.DeltaModularIP.StableBox.splittingFromSignedCopies
+      file: GroupOptimization/DeltaModularIP/StableSetsAndBoxOptimization/FractionalPacking/SplittingFromSignedCopies.lean
+    - comparator_config: Challenges/DeltaModularIP/Lemmas/StableSetsAndBoxOptimization/SplittingInTheoremC.json
+      declaration: GroupOptimization.DeltaModularIP.StableBox.splittingInTheoremC
+      file: GroupOptimization/DeltaModularIP/StableSetsAndBoxOptimization/BoxOptimization/SplittingInTheoremC.lean
+    - comparator_config: Challenges/DeltaModularIP/Lemmas/StableSetsAndBoxOptimization/StableSetGap.json
+      declaration: GroupOptimization.DeltaModularIP.StableBox.stableSetGap
+      file: GroupOptimization/DeltaModularIP/StableSetsAndBoxOptimization/StableSets/StableSetGap.lean
+    - comparator_config: Challenges/DeltaModularIP/Lemmas/StableSetsAndBoxOptimization/StableSetsWithPackingCertificate.json
+      declaration: GroupOptimization.DeltaModularIP.StableBox.stableSetsWithPackingCertificate
+      file: GroupOptimization/DeltaModularIP/StableSetsAndBoxOptimization/StableSets/StableSetsWithPackingCertificate.lean
+    - comparator_config: Challenges/DeltaModularIP/Lemmas/StableSetsAndBoxOptimization/TuSectionForRowSpaces.json
+      declaration: GroupOptimization.DeltaModularIP.StableBox.tuSectionForRowSpaces
+      file: GroupOptimization/DeltaModularIP/StableSetsAndBoxOptimization/BoxOptimization/TuSectionForRowSpaces.lean
+    - comparator_config: Challenges/DeltaModularIP/Lemmas/StableSetsAndBoxOptimization/TuSystemsOnSubtrees.json
+      declaration: GroupOptimization.DeltaModularIP.StableBox.tuSystemsOnSubtrees
+      file: GroupOptimization/DeltaModularIP/StableSetsSplittingAndBoxOptimization.lean
+    - comparator_config: Challenges/DeltaModularIP/Lemmas/StableSetsAndBoxOptimization/TwoVariableSystems.json
+      declaration: GroupOptimization.DeltaModularIP.StableBox.twoVariableSystems
+      file: GroupOptimization/DeltaModularIP/StableSetsAndBoxOptimization/StableSets/TwoVariableSystems.lean
+    - comparator_config: Challenges/DeltaModularIP/Lemmas/StableSetsSplittingAndBoxOptimization/CoupleArmMenus.json
+      declaration: GroupOptimization.DeltaModularIP.coupleArmMenus
+      file: GroupOptimization/DeltaModularIP/StableSetsSplittingAndBoxOptimization.lean
+    - comparator_config: Challenges/DeltaModularIP/Lemmas/StableSetsSplittingAndBoxOptimization/CoupleHighRequests.json
+      declaration: GroupOptimization.DeltaModularIP.coupleHighRequests
+      file: GroupOptimization/DeltaModularIP/StableSetsSplittingAndBoxOptimization.lean
+    - comparator_config: Challenges/DeltaModularIP/Lemmas/StableSetsSplittingAndBoxOptimization/SignedThresholdReadings.json
+      declaration: GroupOptimization.DeltaModularIP.signedThresholdReadings
+      file: GroupOptimization/DeltaModularIP/StableSetsSplittingAndBoxOptimization.lean
+    - comparator_config: Challenges/DeltaModularIP/Lemmas/StableSetsSplittingAndBoxOptimization/StableSetPrices.json
+      declaration: GroupOptimization.DeltaModularIP.stableSetPrices
+      file: GroupOptimization/DeltaModularIP/StableSetsSplittingAndBoxOptimization.lean
+    - comparator_config: Challenges/DeltaModularIP/Lemmas/StableSetsSplittingAndBoxOptimization/SubtractSignedThresholds.json
+      declaration: GroupOptimization.DeltaModularIP.subtractSignedThresholds
+      file: GroupOptimization/DeltaModularIP/StableSetsSplittingAndBoxOptimization.lean
+    - comparator_config: Challenges/DeltaModularIP/Lemmas/TransversalTheorem/ClassesOfCheapSets.json
+      declaration: GroupOptimization.DeltaModularIP.classesOfCheapSets
+      file: GroupOptimization/DeltaModularIP/TransversalTheorem.lean
+    - comparator_config: Challenges/DeltaModularIP/Lemmas/TransversalTheorem/CostOfPrescribedRemoval.json
+      declaration: GroupOptimization.DeltaModularIP.costOfPrescribedRemoval
+      file: GroupOptimization/DeltaModularIP/TransversalTheorem.lean
+    - comparator_config: Challenges/DeltaModularIP/Lemmas/TransversalTheorem/GlueBlocks.json
+      declaration: GroupOptimization.DeltaModularIP.glueBlocks
+      file: GroupOptimization/DeltaModularIP/TransversalTheorem.lean
+    - comparator_config: Challenges/DeltaModularIP/Lemmas/TransversalTheorem/IntersectionAndUnionRewards.json
+      declaration: GroupOptimization.DeltaModularIP.intersectionAndUnionRewards
+      file: GroupOptimization/DeltaModularIP/TransversalTheorem.lean
+    - comparator_config: Challenges/DeltaModularIP/Lemmas/TransversalTheorem/LargeRewardsAfterDeletion.json
+      declaration: GroupOptimization.DeltaModularIP.largeRewardsAfterDeletion
+      file: GroupOptimization/DeltaModularIP/TransversalTheorem.lean
+    - comparator_config: Challenges/DeltaModularIP/Lemmas/TransversalTheorem/ManyBlocks.json
+      declaration: GroupOptimization.DeltaModularIP.manyBlocks
+      file: GroupOptimization/DeltaModularIP/TransversalTheorem.lean
+    - comparator_config: Challenges/DeltaModularIP/Lemmas/TransversalTheorem/ManyBlocksStep.json
+      declaration: GroupOptimization.DeltaModularIP.manyBlocksStep
+      file: GroupOptimization/DeltaModularIP/TransversalTheorem.lean
+    - comparator_config: Challenges/DeltaModularIP/Lemmas/TransversalTheorem/MaximalPassingUpSet.json
+      declaration: GroupOptimization.DeltaModularIP.maximalPassingUpSet
+      file: GroupOptimization/DeltaModularIP/TransversalTheorem.lean
+    - comparator_config: Challenges/DeltaModularIP/Lemmas/TransversalTheorem/OneBlock.json
+      declaration: GroupOptimization.DeltaModularIP.oneBlock
+      file: GroupOptimization/DeltaModularIP/TransversalTheorem.lean
+    - comparator_config: Challenges/DeltaModularIP/Lemmas/TransversalTheorem/OneBlockFromAntichain.json
+      declaration: GroupOptimization.DeltaModularIP.oneBlockFromAntichain
+      file: GroupOptimization/DeltaModularIP/TransversalTheorem.lean
+    - comparator_config: Challenges/DeltaModularIP/Lemmas/TransversalTheorem/OneBlockFromProfileCount.json
+      declaration: GroupOptimization.DeltaModularIP.oneBlockFromProfileCount
+      file: GroupOptimization/DeltaModularIP/TransversalTheorem.lean
+    - comparator_config: Challenges/DeltaModularIP/Lemmas/TransversalTheorem/PrimaryTest.json
+      declaration: GroupOptimization.DeltaModularIP.primaryTest
+      file: GroupOptimization/DeltaModularIP/TransversalTheorem.lean
+    - comparator_config: Challenges/DeltaModularIP/Lemmas/TransversalTheorem/ProtectingAMultilinearValue.json
+      declaration: GroupOptimization.DeltaModularIP.protectingAMultilinearValue
+      file: GroupOptimization/DeltaModularIP/TransversalTheorem.lean
+    - comparator_config: Challenges/DeltaModularIP/Lemmas/TransversalTheorem/ReducedCoeffEqTheta.json
+      declaration: GroupOptimization.DeltaModularIP.reducedCoeffEqTheta
+      file: GroupOptimization/DeltaModularIP/TransversalTheorem.lean
+    - comparator_config: Challenges/DeltaModularIP/Lemmas/TransversalTheorem/SecondInstanceTransversal.json
+      declaration: GroupOptimization.DeltaModularIP.secondInstanceTransversal
+      file: GroupOptimization/DeltaModularIP/TransversalTheorem.lean
+    - comparator_config: Challenges/DeltaModularIP/Lemmas/TransversalTheorem/ShrinkingTheBlocks.json
+      declaration: GroupOptimization.DeltaModularIP.shrinkingTheBlocks
+      file: GroupOptimization/DeltaModularIP/TransversalTheorem.lean
+    - comparator_config: Challenges/DeltaModularIP/Lemmas/TransversalTheorem/SumOfRemovalCosts.json
+      declaration: GroupOptimization.DeltaModularIP.sumOfRemovalCosts
+      file: GroupOptimization/DeltaModularIP/TransversalTheorem.lean
+    - comparator_config: Challenges/DeltaModularIP/Lemmas/TransversalTheorem/TransversalAfterDeletion.json
+      declaration: GroupOptimization.DeltaModularIP.transversalAfterDeletion
+      file: GroupOptimization/DeltaModularIP/TransversalTheorem.lean
+    - comparator_config: Challenges/DeltaModularIP/Lemmas/TreesSigningAndSignedLifts/ContractedColumn.json
+      declaration: GroupOptimization.DeltaModularIP.contractedColumn
+      file: GroupOptimization/DeltaModularIP/TreesSigningAndSignedLifts.lean
+    - comparator_config: Challenges/DeltaModularIP/Lemmas/TreesSigningAndSignedLifts/DiagonalInvariance.json
+      declaration: GroupOptimization.DeltaModularIP.diagonalInvariance
+      file: GroupOptimization/DeltaModularIP/TreesSigningAndSignedLifts.lean
+    - comparator_config: Challenges/DeltaModularIP/Lemmas/TreesSigningAndSignedLifts/JoiningRowSpaces.json
+      declaration: GroupOptimization.DeltaModularIP.joiningRowSpaces
+      file: GroupOptimization/DeltaModularIP/TreesSigningAndSignedLifts.lean
+    - comparator_config: Challenges/DeltaModularIP/Lemmas/TreesSigningAndSignedLifts/JoiningRowSpacesOfSumTree.json
+      declaration: GroupOptimization.DeltaModularIP.joiningRowSpacesOfSumTree
+      file: GroupOptimization/DeltaModularIP/TreesSigningAndSignedLifts.lean
+    - comparator_config: Challenges/DeltaModularIP/Lemmas/TreesSigningAndSignedLifts/JoiningTUMatrices.json
+      declaration: GroupOptimization.DeltaModularIP.joiningTUMatrices
+      file: GroupOptimization/DeltaModularIP/TreesSigningAndSignedLifts.lean
+    - comparator_config: Challenges/DeltaModularIP/Lemmas/TreesSigningAndSignedLifts/PiecesOfChord.json
+      declaration: GroupOptimization.DeltaModularIP.piecesOfChord
+      file: GroupOptimization/DeltaModularIP/TreesSigningAndSignedLifts.lean
+    - comparator_config: Challenges/DeltaModularIP/Lemmas/TreesSigningAndSignedLifts/SideProperties.json
+      declaration: GroupOptimization.DeltaModularIP.sideProperties
+      file: GroupOptimization/DeltaModularIP/TreesSigningAndSignedLifts.lean
+    - comparator_config: Challenges/DeltaModularIP/Lemmas/TreesSigningAndSignedLifts/SidePropertiesOfSumTree.json
+      declaration: GroupOptimization.DeltaModularIP.sidePropertiesOfSumTree
+      file: GroupOptimization/DeltaModularIP/TreesSigningAndSignedLifts.lean
+    - comparator_config: Challenges/DeltaModularIP/Lemmas/UniqueMinorPartitions/AdmissiblePaths.json
+      declaration: GroupOptimization.DeltaModularIP.admissiblePaths
+      file: GroupOptimization/DeltaModularIP/UniqueMinorPartitions/AdmissiblePaths.lean
+    - comparator_config: Challenges/DeltaModularIP/Lemmas/UniqueMinorPartitions/Alignment.json
+      declaration: GroupOptimization.DeltaModularIP.alignment
+      file: GroupOptimization/DeltaModularIP/UniqueMinorPartitions/Alignment.lean
+    - comparator_config: Challenges/DeltaModularIP/Lemmas/UniqueMinorPartitions/BoundedSiteCount.json
+      declaration: GroupOptimization.DeltaModularIP.boundedSiteCount
+      file: GroupOptimization/DeltaModularIP/UniqueMinorPartitions/BoundedSiteCount.lean
+    - comparator_config: Challenges/DeltaModularIP/Lemmas/UniqueMinorPartitions/Bracketing.json
+      declaration: GroupOptimization.DeltaModularIP.bracketing
+      file: GroupOptimization/DeltaModularIP/UniqueMinorPartitions/Bracketing.lean
+    - comparator_config: Challenges/DeltaModularIP/Lemmas/UniqueMinorPartitions/BrokenMutualPairs.json
+      declaration: GroupOptimization.DeltaModularIP.brokenMutualPairs
+      file: GroupOptimization/DeltaModularIP/UniqueMinorPartitions/BrokenMutualPairs.lean
+    - comparator_config: Challenges/DeltaModularIP/Lemmas/UniqueMinorPartitions/ChartsOfUniquePartitions.json
+      declaration: GroupOptimization.DeltaModularIP.chartsOfUniquePartitions
+      file: GroupOptimization/DeltaModularIP/UniqueMinorPartitions/ChartsOfUniquePartitions.lean
+    - comparator_config: Challenges/DeltaModularIP/Lemmas/UniqueMinorPartitions/CuttingInStages.json
+      declaration: GroupOptimization.DeltaModularIP.cuttingInStages
+      file: GroupOptimization/DeltaModularIP/UniqueMinorPartitions/CuttingInStages.lean
+    - comparator_config: Challenges/DeltaModularIP/Lemmas/UniqueMinorPartitions/CuttingOneItinerary.json
+      declaration: GroupOptimization.DeltaModularIP.cuttingOneItinerary
+      file: GroupOptimization/DeltaModularIP/UniqueMinorPartitions/CuttingOneItinerary.lean
+    - comparator_config: Challenges/DeltaModularIP/Lemmas/UniqueMinorPartitions/DistinctMutualSums.json
+      declaration: GroupOptimization.DeltaModularIP.distinctMutualSums
+      file: GroupOptimization/DeltaModularIP/UniqueMinorPartitions/DistinctMutualSums.lean
+    - comparator_config: Challenges/DeltaModularIP/Lemmas/UniqueMinorPartitions/ForbiddenPartitions.json
+      declaration: GroupOptimization.DeltaModularIP.forbiddenPartitions
+      file: GroupOptimization/DeltaModularIP/UniqueMinorPartitions/ForbiddenPartitions.lean
+    - comparator_config: Challenges/DeltaModularIP/Lemmas/UniqueMinorPartitions/ForbiddenProtocols.json
+      declaration: GroupOptimization.DeltaModularIP.forbiddenProtocols
+      file: GroupOptimization/DeltaModularIP/UniqueMinorPartitions/ForbiddenProtocols.lean
+    - comparator_config: Challenges/DeltaModularIP/Lemmas/UniqueMinorPartitions/ForbiddenSystems.json
+      declaration: GroupOptimization.DeltaModularIP.forbiddenSystems
+      file: GroupOptimization/DeltaModularIP/UniqueMinorPartitions/ForbiddenSystems.lean
+    - comparator_config: Challenges/DeltaModularIP/Lemmas/UniqueMinorPartitions/HigmansLemma.json
+      declaration: GroupOptimization.DeltaModularIP.higmansLemma
+      file: GroupOptimization/DeltaModularIP/UniqueMinorPartitions/HigmansLemma.lean
+    - comparator_config: Challenges/DeltaModularIP/Lemmas/UniqueMinorPartitions/LimitClusterArcs.json
+      declaration: GroupOptimization.DeltaModularIP.limitClusterArcs
+      file: GroupOptimization/DeltaModularIP/UniqueMinorPartitions/LimitClusterArcs.lean
+    - comparator_config: Challenges/DeltaModularIP/Lemmas/UniqueMinorPartitions/LimitClusterClasses.json
+      declaration: GroupOptimization.DeltaModularIP.limitClusterClasses
+      file: GroupOptimization/DeltaModularIP/UniqueMinorPartitions/LimitClusterClasses.lean
+    - comparator_config: Challenges/DeltaModularIP/Lemmas/UniqueMinorPartitions/LimitClusterInduced.json
+      declaration: GroupOptimization.DeltaModularIP.limitClusterInduced
+      file: GroupOptimization/DeltaModularIP/UniqueMinorPartitions/LimitClusterInduced.lean
+    - comparator_config: Challenges/DeltaModularIP/Lemmas/UniqueMinorPartitions/LimitClusterType.json
+      declaration: GroupOptimization.DeltaModularIP.limitClusterType
+      file: GroupOptimization/DeltaModularIP/UniqueMinorPartitions/LimitClusterType.lean
+    - comparator_config: Challenges/DeltaModularIP/Lemmas/UniqueMinorPartitions/LimitConsecutiveJump.json
+      declaration: GroupOptimization.DeltaModularIP.limitConsecutiveJump
+      file: GroupOptimization/DeltaModularIP/UniqueMinorPartitions/LimitConsecutiveJump.lean
+    - comparator_config: Challenges/DeltaModularIP/Lemmas/UniqueMinorPartitions/LimitFirstReadings.json
+      declaration: GroupOptimization.DeltaModularIP.limitFirstReadings
+      file: GroupOptimization/DeltaModularIP/UniqueMinorPartitions/LimitFirstReadings.lean
+    - comparator_config: Challenges/DeltaModularIP/Lemmas/UniqueMinorPartitions/LimitGaps.json
+      declaration: GroupOptimization.DeltaModularIP.limitGaps
+      file: GroupOptimization/DeltaModularIP/UniqueMinorPartitions/LimitGaps.lean
+    - comparator_config: Challenges/DeltaModularIP/Lemmas/UniqueMinorPartitions/LongJumpPaths.json
+      declaration: GroupOptimization.DeltaModularIP.longJumpPaths
+      file: GroupOptimization/DeltaModularIP/UniqueMinorPartitions/LongJumpPaths.lean
+    - comparator_config: Challenges/DeltaModularIP/Lemmas/UniqueMinorPartitions/NoExchange.json
+      declaration: GroupOptimization.DeltaModularIP.noExchange
+      file: GroupOptimization/DeltaModularIP/UniqueMinorPartitions/NoExchange.lean
+    - comparator_config: Challenges/DeltaModularIP/Lemmas/UniqueMinorPartitions/NonmutualProposals.json
+      declaration: GroupOptimization.DeltaModularIP.nonmutualProposals
+      file: GroupOptimization/DeltaModularIP/UniqueMinorPartitions/NonmutualProposals.lean
+    - comparator_config: Challenges/DeltaModularIP/Lemmas/UniqueMinorPartitions/PairingReadings.json
+      declaration: GroupOptimization.DeltaModularIP.pairingReadings
+      file: GroupOptimization/DeltaModularIP/UniqueMinorPartitions/PairingReadings.lean
+    - comparator_config: Challenges/DeltaModularIP/Lemmas/UniqueMinorPartitions/PathsAcrossStrandCut.json
+      declaration: GroupOptimization.DeltaModularIP.pathsAcrossStrandCut
+      file: GroupOptimization/DeltaModularIP/UniqueMinorPartitions/PathsAcrossStrandCut.lean
+    - comparator_config: Challenges/DeltaModularIP/Lemmas/UniqueMinorPartitions/ReadingInPotentials.json
+      declaration: GroupOptimization.DeltaModularIP.readingInPotentials
+      file: GroupOptimization/DeltaModularIP/UniqueMinorPartitions/ReadingInPotentials.lean
+    - comparator_config: Challenges/DeltaModularIP/Lemmas/UniqueMinorPartitions/ReadingStrandsExist.json
+      declaration: GroupOptimization.DeltaModularIP.readingStrandsExist
+      file: GroupOptimization/DeltaModularIP/UniqueMinorPartitions/ReadingStrandsExist.lean
+    - comparator_config: Challenges/DeltaModularIP/Lemmas/UniqueMinorPartitions/ResponsesOfBlocks.json
+      declaration: GroupOptimization.DeltaModularIP.responsesOfBlocks
+      file: GroupOptimization/DeltaModularIP/UniqueMinorPartitions/ResponsesOfBlocks.lean
+    - comparator_config: Challenges/DeltaModularIP/Lemmas/UniqueMinorPartitions/SwitchesOnInducedPaths.json
+      declaration: GroupOptimization.DeltaModularIP.switchesOnInducedPaths
+      file: GroupOptimization/DeltaModularIP/UniqueMinorPartitions/SwitchesOnInducedPaths.lean
+    - comparator_config: Challenges/DeltaModularIP/Lemmas/UniqueMinorPartitions/UncrossedStrands.json
+      declaration: GroupOptimization.DeltaModularIP.uncrossedStrands
+      file: GroupOptimization/DeltaModularIP/UniqueMinorPartitions/UncrossedStrands.lean
+    - comparator_config: Challenges/DeltaModularIP/Lemmas/UniqueMinorPartitions/UndefinedProposals.json
+      declaration: GroupOptimization.DeltaModularIP.undefinedProposals
+      file: GroupOptimization/DeltaModularIP/UniqueMinorPartitions/UndefinedProposals.lean
+    - comparator_config: Challenges/DeltaModularIP/Lemmas/ZeroLabelFenceAndReturnNetwork/AnchoredFences.json
+      declaration: GroupOptimization.DeltaModularIP.anchoredFences
+      file: GroupOptimization/DeltaModularIP/ZeroLabelFenceAndReturnNetwork/AnchoredFences.lean
+    - comparator_config: Challenges/DeltaModularIP/Lemmas/ZeroLabelFenceAndReturnNetwork/Damage.json
+      declaration: GroupOptimization.DeltaModularIP.damage
+      file: GroupOptimization/DeltaModularIP/ZeroLabelFenceAndReturnNetwork/Damage.lean
+    - comparator_config: Challenges/DeltaModularIP/Lemmas/ZeroLabelFenceAndReturnNetwork/Marking.json
+      declaration: GroupOptimization.DeltaModularIP.marking
+      file: GroupOptimization/DeltaModularIP/ZeroLabelFenceAndReturnNetwork/Marking.lean
+    - comparator_config: Challenges/DeltaModularIP/Lemmas/ZeroLabelFenceAndReturnNetwork/ReturnNetwork.json
+      declaration: GroupOptimization.DeltaModularIP.returnNetwork
+      file: GroupOptimization/DeltaModularIP/ZeroLabelFenceAndReturnNetwork/ReturnNetwork.lean
+    - comparator_config: Challenges/DeltaModularIP/Lemmas/ZeroLabelFenceAndReturnNetwork/Shifts.json
+      declaration: GroupOptimization.DeltaModularIP.shifts
+      file: GroupOptimization/DeltaModularIP/ZeroLabelFenceAndReturnNetwork/Shifts.lean
+    - comparator_config: Challenges/DeltaModularIP/Lemmas/ZeroLabelFenceAndReturnNetwork/ThinningToLabelZero.json
+      declaration: GroupOptimization.DeltaModularIP.thinningToLabelZero
+      file: GroupOptimization/DeltaModularIP/ZeroLabelFenceAndReturnNetwork/ThinningToLabelZero.lean
+    - comparator_config: Challenges/DeltaModularIP/Lemmas/ZeroLabelFenceAndReturnNetwork/ZeroLabelFenceFromRootedWall.json
+      declaration: GroupOptimization.DeltaModularIP.zeroLabelFenceFromRootedWall
+      file: GroupOptimization/DeltaModularIP/ZeroLabelFenceAndReturnNetwork/ZeroLabelFenceFromRootedWall.lean
 
 automation:
   methods:

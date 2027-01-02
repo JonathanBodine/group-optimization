@@ -1,0 +1,12 @@
+{
+  "challenge_module": "Challenges.DeltaModularIP.Lemmas.DeepDisksAndGraphicAmalgams",
+  "solution_module": "GroupOptimization.DeltaModularIP.PlaneTopologyAndFlatWalls.RuralDivisions",
+  "theorem_names": [
+    "GroupOptimization.DeltaModularIP.Disk.ruralDivisions"
+  ],
+  "permitted_axioms": [
+    "propext",
+    "Quot.sound",
+    "Classical.choice"
+  ]
+}

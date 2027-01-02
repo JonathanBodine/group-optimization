@@ -1,0 +1,12 @@
+{
+  "challenge_module": "Challenges.DeltaModularIP.Lemmas.ReductionAndCompressionStability",
+  "solution_module": "GroupOptimization.DeltaModularIP.ReductionAndCompressionStability.ElementaryEstimates",
+  "theorem_names": [
+    "GroupOptimization.DeltaModularIP.Reduction.elementaryEstimates"
+  ],
+  "permitted_axioms": [
+    "propext",
+    "Quot.sound",
+    "Classical.choice"
+  ]
+}

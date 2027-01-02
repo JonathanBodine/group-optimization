@@ -1,0 +1,12 @@
+{
+  "challenge_module": "Challenges.DeltaModularIP.Lemmas.StableSetsAndBoxOptimization",
+  "solution_module": "GroupOptimization.DeltaModularIP.StableSetsAndBoxOptimization.Potentials.BalancesWithTables",
+  "theorem_names": [
+    "GroupOptimization.DeltaModularIP.StableBox.balancesWithTables"
+  ],
+  "permitted_axioms": [
+    "propext",
+    "Quot.sound",
+    "Classical.choice"
+  ]
+}

@@ -1,0 +1,12 @@
+{
+  "challenge_module": "Challenges.DeltaModularIP.Lemmas.StableSetsAndBoxOptimization",
+  "solution_module": "GroupOptimization.DeltaModularIP.StableSetsAndBoxOptimization.FractionalPacking.FractionalPackingOfPositiveCircuits",
+  "theorem_names": [
+    "GroupOptimization.DeltaModularIP.StableBox.fractionalPackingOfPositiveCircuits"
+  ],
+  "permitted_axioms": [
+    "propext",
+    "Quot.sound",
+    "Classical.choice"
+  ]
+}

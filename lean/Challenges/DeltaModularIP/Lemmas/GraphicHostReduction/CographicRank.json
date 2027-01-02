@@ -1,0 +1,12 @@
+{
+  "challenge_module": "Challenges.DeltaModularIP.Lemmas.GraphicHostReduction",
+  "solution_module": "GroupOptimization.DeltaModularIP.GraphicHostReduction.CographicRank",
+  "theorem_names": [
+    "GroupOptimization.DeltaModularIP.cographicRank"
+  ],
+  "permitted_axioms": [
+    "propext",
+    "Quot.sound",
+    "Classical.choice"
+  ]
+}

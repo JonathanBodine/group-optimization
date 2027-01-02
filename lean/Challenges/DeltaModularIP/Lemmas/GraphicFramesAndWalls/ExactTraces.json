@@ -1,0 +1,12 @@
+{
+  "challenge_module": "Challenges.DeltaModularIP.Lemmas.GraphicFramesAndWalls",
+  "solution_module": "GroupOptimization.DeltaModularIP.GraphicFramesAndWalls",
+  "theorem_names": [
+    "GroupOptimization.DeltaModularIP.exactTraces"
+  ],
+  "permitted_axioms": [
+    "propext",
+    "Quot.sound",
+    "Classical.choice"
+  ]
+}

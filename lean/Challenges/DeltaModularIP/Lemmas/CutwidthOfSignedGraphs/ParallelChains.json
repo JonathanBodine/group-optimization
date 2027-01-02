@@ -1,0 +1,12 @@
+{
+  "challenge_module": "Challenges.DeltaModularIP.Lemmas.CutwidthOfSignedGraphs",
+  "solution_module": "GroupOptimization.DeltaModularIP.CutwidthOfSignedGraphs.ParallelChains",
+  "theorem_names": [
+    "GroupOptimization.DeltaModularIP.parallelChains"
+  ],
+  "permitted_axioms": [
+    "propext",
+    "Quot.sound",
+    "Classical.choice"
+  ]
+}

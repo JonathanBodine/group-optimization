@@ -1,0 +1,12 @@
+{
+  "challenge_module": "Challenges.DeltaModularIP.Lemmas.MultilinearFormsAgainstTests",
+  "solution_module": "GroupOptimization.DeltaModularIP.MultilinearFormsAgainstTests",
+  "theorem_names": [
+    "GroupOptimization.DeltaModularIP.weightOnRemainder"
+  ],
+  "permitted_axioms": [
+    "propext",
+    "Quot.sound",
+    "Classical.choice"
+  ]
+}

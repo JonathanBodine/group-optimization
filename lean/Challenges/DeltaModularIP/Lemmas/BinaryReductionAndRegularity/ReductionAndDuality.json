@@ -1,0 +1,12 @@
+{
+  "challenge_module": "Challenges.DeltaModularIP.Lemmas.BinaryReductionAndRegularity",
+  "solution_module": "GroupOptimization.DeltaModularIP.BinaryReductionAndRegularity.ReductionAndDuality",
+  "theorem_names": [
+    "GroupOptimization.DeltaModularIP.reductionAndDuality"
+  ],
+  "permitted_axioms": [
+    "propext",
+    "Quot.sound",
+    "Classical.choice"
+  ]
+}

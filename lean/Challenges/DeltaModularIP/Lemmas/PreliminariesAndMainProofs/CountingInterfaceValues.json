@@ -1,0 +1,12 @@
+{
+  "challenge_module": "Challenges.DeltaModularIP.Lemmas.PreliminariesAndMainProofs",
+  "solution_module": "GroupOptimization.DeltaModularIP.PreliminariesAndMainProofs.CountingInterfaceValues",
+  "theorem_names": [
+    "GroupOptimization.DeltaModularIP.countingInterfaceValues"
+  ],
+  "permitted_axioms": [
+    "propext",
+    "Quot.sound",
+    "Classical.choice"
+  ]
+}

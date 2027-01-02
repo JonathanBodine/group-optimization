@@ -1,0 +1,12 @@
+{
+  "challenge_module": "Challenges.DeltaModularIP.Lemmas.ApproximationThroughSignedGraphs",
+  "solution_module": "GroupOptimization.DeltaModularIP.ApproximationThroughSignedGraphs.SmallChartsAtFixedMu",
+  "theorem_names": [
+    "GroupOptimization.DeltaModularIP.smallChartsAtFixedMu"
+  ],
+  "permitted_axioms": [
+    "propext",
+    "Quot.sound",
+    "Classical.choice"
+  ]
+}

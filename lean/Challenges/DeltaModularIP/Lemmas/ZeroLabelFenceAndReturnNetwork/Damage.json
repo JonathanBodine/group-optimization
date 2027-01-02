@@ -1,0 +1,12 @@
+{
+  "challenge_module": "Challenges.DeltaModularIP.Lemmas.ZeroLabelFenceAndReturnNetwork",
+  "solution_module": "GroupOptimization.DeltaModularIP.ZeroLabelFenceAndReturnNetwork.Damage",
+  "theorem_names": [
+    "GroupOptimization.DeltaModularIP.damage"
+  ],
+  "permitted_axioms": [
+    "propext",
+    "Quot.sound",
+    "Classical.choice"
+  ]
+}

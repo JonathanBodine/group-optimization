@@ -1,0 +1,12 @@
+{
+  "challenge_module": "Challenges.DeltaModularIP.Lemmas.BinaryReductionAndRegularity",
+  "solution_module": "GroupOptimization.DeltaModularIP.BinaryReductionAndRegularity.RegularDistanceLowerBound",
+  "theorem_names": [
+    "GroupOptimization.DeltaModularIP.regularDistanceLowerBound"
+  ],
+  "permitted_axioms": [
+    "propext",
+    "Quot.sound",
+    "Classical.choice"
+  ]
+}

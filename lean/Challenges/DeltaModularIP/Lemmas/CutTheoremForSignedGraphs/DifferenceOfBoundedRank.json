@@ -1,0 +1,12 @@
+{
+  "challenge_module": "Challenges.DeltaModularIP.Lemmas.CutTheoremForSignedGraphs",
+  "solution_module": "GroupOptimization.DeltaModularIP.CutTheoremForSignedGraphs.DifferenceOfBoundedRank",
+  "theorem_names": [
+    "GroupOptimization.DeltaModularIP.Cut.differenceOfBoundedRank"
+  ],
+  "permitted_axioms": [
+    "propext",
+    "Quot.sound",
+    "Classical.choice"
+  ]
+}

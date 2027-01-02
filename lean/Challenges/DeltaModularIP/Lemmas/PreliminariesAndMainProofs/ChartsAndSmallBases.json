@@ -1,0 +1,12 @@
+{
+  "challenge_module": "Challenges.DeltaModularIP.Lemmas.PreliminariesAndMainProofs",
+  "solution_module": "GroupOptimization.DeltaModularIP.PreliminariesAndMainProofs.ChartsAndSmallBases",
+  "theorem_names": [
+    "GroupOptimization.DeltaModularIP.chartsAndSmallBases"
+  ],
+  "permitted_axioms": [
+    "propext",
+    "Quot.sound",
+    "Classical.choice"
+  ]
+}

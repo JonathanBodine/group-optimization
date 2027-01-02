@@ -1,0 +1,12 @@
+{
+  "challenge_module": "Challenges.DeltaModularIP.BoundedDistanceToRegularity",
+  "solution_module": "GroupOptimization.DeltaModularIP.BoundedDistanceToRegularity",
+  "theorem_names": [
+    "GroupOptimization.DeltaModularIP.boundedDistanceToRegularity"
+  ],
+  "permitted_axioms": [
+    "propext",
+    "Quot.sound",
+    "Classical.choice"
+  ]
+}

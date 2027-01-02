@@ -1,0 +1,12 @@
+{
+  "challenge_module": "Challenges.DeltaModularIP.Lemmas.DeepDisksAndApexGrids",
+  "solution_module": "GroupOptimization.DeltaModularIP.DeepDisksAndApexGrids.LocalRedrawing",
+  "theorem_names": [
+    "GroupOptimization.DeltaModularIP.localRedrawing"
+  ],
+  "permitted_axioms": [
+    "propext",
+    "Quot.sound",
+    "Classical.choice"
+  ]
+}

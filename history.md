@@ -1,5 +1,12 @@
 # History
 
+## 2 January 2027
+
+Updated [Paper IV](lean/Challenges/DeltaModularIP/STATEMENTS.md) for the revised
+manuscript. The shared Lean project now includes 490 Paper IV comparisons and
+the [proof library](lean/GroupOptimization/DeltaModularIP/). The earlier
+[January 1 index](lean/general-delta/PAPER.md) remains available.
+
 ## 1 January 2027
 
 Updated [Paper IV's Lean formalization](lean/general-delta) for the

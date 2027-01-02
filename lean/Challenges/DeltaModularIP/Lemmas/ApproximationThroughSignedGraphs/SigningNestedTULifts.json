@@ -1,0 +1,12 @@
+{
+  "challenge_module": "Challenges.DeltaModularIP.Lemmas.ApproximationThroughSignedGraphs",
+  "solution_module": "GroupOptimization.DeltaModularIP.ApproximationThroughSignedGraphs.SigningNestedTULifts",
+  "theorem_names": [
+    "GroupOptimization.DeltaModularIP.signingNestedTULifts"
+  ],
+  "permitted_axioms": [
+    "propext",
+    "Quot.sound",
+    "Classical.choice"
+  ]
+}

@@ -1,0 +1,12 @@
+{
+  "challenge_module": "Challenges.DeltaModularIP.Lemmas.SignedGraphsAndTransversals",
+  "solution_module": "GroupOptimization.DeltaModularIP.SignedGraphsAndTransversals.TransversalsForPolynomialTests",
+  "theorem_names": [
+    "GroupOptimization.DeltaModularIP.transversalsForPolynomialTests"
+  ],
+  "permitted_axioms": [
+    "propext",
+    "Quot.sound",
+    "Classical.choice"
+  ]
+}

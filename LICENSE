@@ -14,7 +14,7 @@ Lean code
 Documentation and scripts
   The documentation, that is, README.md, history.md, and the README.md and SCOPE.md of each paper, is licensed under
   CC BY 4.0, like the papers.
-  The scripts, that is, verify.sh, verify-trimodular.sh and the files in .github/, are licensed under the Apache License, Version 2.0, like
+  The scripts, that is, the verification scripts, scripts/combined_comparator.py and the files in .github/, are licensed under the Apache License, Version 2.0, like
   the Lean code.
 
 Files copied from other projects keep their own licenses and copyright notices. They are listed in lean/NOTICE and

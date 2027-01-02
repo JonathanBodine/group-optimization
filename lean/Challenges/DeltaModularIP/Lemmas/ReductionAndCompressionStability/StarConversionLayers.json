@@ -1,0 +1,12 @@
+{
+  "challenge_module": "Challenges.DeltaModularIP.Lemmas.ReductionAndCompressionStability",
+  "solution_module": "GroupOptimization.DeltaModularIP.ReductionAndCompressionStability.StarConversionLayers",
+  "theorem_names": [
+    "GroupOptimization.DeltaModularIP.Reduction.starConversionLayers"
+  ],
+  "permitted_axioms": [
+    "propext",
+    "Quot.sound",
+    "Classical.choice"
+  ]
+}

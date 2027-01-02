@@ -1,0 +1,12 @@
+{
+  "challenge_module": "Challenges.DeltaModularIP.Lemmas.PlaneTopologyAndFlatWalls",
+  "solution_module": "GroupOptimization.DeltaModularIP.PlaneTopologyAndFlatWalls.ApexDeviceCompression",
+  "theorem_names": [
+    "GroupOptimization.DeltaModularIP.apexDeviceCompression"
+  ],
+  "permitted_axioms": [
+    "propext",
+    "Quot.sound",
+    "Classical.choice"
+  ]
+}

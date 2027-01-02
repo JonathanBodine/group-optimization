@@ -1,0 +1,12 @@
+{
+  "challenge_module": "Challenges.DeltaModularIP.Lemmas.ApproximationThroughSignedGraphs",
+  "solution_module": "GroupOptimization.DeltaModularIP.ApproximationThroughSignedGraphs.TreeWithTUBranches",
+  "theorem_names": [
+    "GroupOptimization.DeltaModularIP.treeWithTUBranches"
+  ],
+  "permitted_axioms": [
+    "propext",
+    "Quot.sound",
+    "Classical.choice"
+  ]
+}

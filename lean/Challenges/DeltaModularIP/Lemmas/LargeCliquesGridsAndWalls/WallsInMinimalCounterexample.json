@@ -1,0 +1,12 @@
+{
+  "challenge_module": "Challenges.DeltaModularIP.Lemmas.LargeCliquesGridsAndWalls",
+  "solution_module": "GroupOptimization.DeltaModularIP.LargeCliquesGridsAndWalls.WallsInMinimalCounterexample",
+  "theorem_names": [
+    "GroupOptimization.DeltaModularIP.wallsInMinimalCounterexample"
+  ],
+  "permitted_axioms": [
+    "propext",
+    "Quot.sound",
+    "Classical.choice"
+  ]
+}

@@ -9,6 +9,12 @@ for the input pass of Corollary 5.1. All algorithmic results of Paper II
 (*Strongly Polynomial Algorithms for Integer Programming beyond Total Unimodularity*) use the
 extension. The tables below give the size measures for algorithmic statements.
 
+## Paper IV
+
+The [machine and encodings](Challenges/DeltaModularIP/SCOPE.md#machine-and-encodings)
+for Δ-modular integer programming use the integer extension with the constants
+0 and 1 and the loops described in Appendix A. See the [program definitions](Challenges/DeltaModularIP/Algorithms.lean).
+
 ## How to read a bound
 
 [Paper II, Theorem 1.1](Challenges/GroupConstrainedIP/TotalUnimodularity.lean)

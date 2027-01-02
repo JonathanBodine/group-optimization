@@ -1,0 +1,12 @@
+{
+  "challenge_module": "Challenges.DeltaModularIP.Lemmas.LabelsOfWordsAfterBoundedDeletion",
+  "solution_module": "GroupOptimization.DeltaModularIP.LabelsOfWordsAfterBoundedDeletion.SignsAlongTheDoubleCover",
+  "theorem_names": [
+    "GroupOptimization.DeltaModularIP.Words.signsAlongTheDoubleCover"
+  ],
+  "permitted_axioms": [
+    "propext",
+    "Quot.sound",
+    "Classical.choice"
+  ]
+}

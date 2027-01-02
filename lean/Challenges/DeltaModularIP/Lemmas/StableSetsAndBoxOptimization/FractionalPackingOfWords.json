@@ -1,0 +1,12 @@
+{
+  "challenge_module": "Challenges.DeltaModularIP.Lemmas.StableSetsAndBoxOptimization",
+  "solution_module": "GroupOptimization.DeltaModularIP.StableSetsAndBoxOptimization.FractionalPacking.FractionalPackingOfWords",
+  "theorem_names": [
+    "GroupOptimization.DeltaModularIP.StableBox.fractionalPackingOfWords"
+  ],
+  "permitted_axioms": [
+    "propext",
+    "Quot.sound",
+    "Classical.choice"
+  ]
+}

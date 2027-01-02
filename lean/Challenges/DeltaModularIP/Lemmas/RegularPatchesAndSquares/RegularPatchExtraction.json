@@ -1,0 +1,12 @@
+{
+  "challenge_module": "Challenges.DeltaModularIP.Lemmas.RegularPatchesAndSquares",
+  "solution_module": "GroupOptimization.DeltaModularIP.ExtractionAndSwitchingSites",
+  "theorem_names": [
+    "GroupOptimization.DeltaModularIP.RegularPatches.regularPatchExtraction"
+  ],
+  "permitted_axioms": [
+    "propext",
+    "Quot.sound",
+    "Classical.choice"
+  ]
+}

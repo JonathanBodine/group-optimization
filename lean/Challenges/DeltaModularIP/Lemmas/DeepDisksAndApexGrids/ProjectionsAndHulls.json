@@ -1,0 +1,12 @@
+{
+  "challenge_module": "Challenges.DeltaModularIP.Lemmas.DeepDisksAndApexGrids",
+  "solution_module": "GroupOptimization.DeltaModularIP.DeepDisksAndApexGrids.ProjectionsAndHulls",
+  "theorem_names": [
+    "GroupOptimization.DeltaModularIP.projectionsAndHulls"
+  ],
+  "permitted_axioms": [
+    "propext",
+    "Quot.sound",
+    "Classical.choice"
+  ]
+}

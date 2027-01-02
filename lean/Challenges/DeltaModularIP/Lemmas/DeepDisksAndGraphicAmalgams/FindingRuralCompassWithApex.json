@@ -1,0 +1,12 @@
+{
+  "challenge_module": "Challenges.DeltaModularIP.Lemmas.DeepDisksAndGraphicAmalgams",
+  "solution_module": "GroupOptimization.DeltaModularIP.DeepDisksAndGraphicAmalgams.FindingRuralCompassWithApex",
+  "theorem_names": [
+    "GroupOptimization.DeltaModularIP.Disk.findingRuralCompassWithApex"
+  ],
+  "permitted_axioms": [
+    "propext",
+    "Quot.sound",
+    "Classical.choice"
+  ]
+}

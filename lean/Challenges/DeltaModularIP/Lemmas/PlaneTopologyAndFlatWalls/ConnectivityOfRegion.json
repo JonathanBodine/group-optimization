@@ -1,0 +1,12 @@
+{
+  "challenge_module": "Challenges.DeltaModularIP.Lemmas.PlaneTopologyAndFlatWalls",
+  "solution_module": "GroupOptimization.DeltaModularIP.PlaneTopologyAndFlatWalls.ConnectivityOfRegion",
+  "theorem_names": [
+    "GroupOptimization.DeltaModularIP.connectivityOfRegion"
+  ],
+  "permitted_axioms": [
+    "propext",
+    "Quot.sound",
+    "Classical.choice"
+  ]
+}

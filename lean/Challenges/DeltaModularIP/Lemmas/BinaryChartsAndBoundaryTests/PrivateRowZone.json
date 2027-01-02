@@ -1,0 +1,12 @@
+{
+  "challenge_module": "Challenges.DeltaModularIP.Lemmas.BinaryChartsAndBoundaryTests",
+  "solution_module": "GroupOptimization.DeltaModularIP.BinaryChartsAndBoundaryTests",
+  "theorem_names": [
+    "GroupOptimization.DeltaModularIP.privateRowZone"
+  ],
+  "permitted_axioms": [
+    "propext",
+    "Quot.sound",
+    "Classical.choice"
+  ]
+}

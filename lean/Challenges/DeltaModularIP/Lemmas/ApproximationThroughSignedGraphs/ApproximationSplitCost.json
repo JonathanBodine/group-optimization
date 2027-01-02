@@ -1,0 +1,12 @@
+{
+  "challenge_module": "Challenges.DeltaModularIP.Lemmas.ApproximationThroughSignedGraphs",
+  "solution_module": "GroupOptimization.DeltaModularIP.ApproximationThroughSignedGraphs.ApproximationSplitCost",
+  "theorem_names": [
+    "GroupOptimization.DeltaModularIP.approximationSplitCost"
+  ],
+  "permitted_axioms": [
+    "propext",
+    "Quot.sound",
+    "Classical.choice"
+  ]
+}

@@ -1,0 +1,12 @@
+{
+  "challenge_module": "Challenges.DeltaModularIP.Lemmas.DeepDisksAndApexGrids",
+  "solution_module": "GroupOptimization.DeltaModularIP.DeepDisksAndApexGrids.CaseBFenceDisjointness",
+  "theorem_names": [
+    "GroupOptimization.DeltaModularIP.caseBFenceDisjointness"
+  ],
+  "permitted_axioms": [
+    "propext",
+    "Quot.sound",
+    "Classical.choice"
+  ]
+}

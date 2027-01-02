@@ -1,0 +1,12 @@
+{
+  "challenge_module": "Challenges.DeltaModularIP.Lemmas.DeepDisksAndGraphicAmalgams",
+  "solution_module": "GroupOptimization.DeltaModularIP.PlaneTopologyAndFlatWalls.JordanCurvesAndCrosscuts",
+  "theorem_names": [
+    "GroupOptimization.DeltaModularIP.Disk.jordanCurvesAndCrosscuts"
+  ],
+  "permitted_axioms": [
+    "propext",
+    "Quot.sound",
+    "Classical.choice"
+  ]
+}

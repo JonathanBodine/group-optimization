@@ -1,0 +1,12 @@
+{
+  "challenge_module": "Challenges.DeltaModularIP.BoxProblemsAlongTree",
+  "solution_module": "GroupOptimization.DeltaModularIP.BoxProblemsAlongTree.TreeAlgorithm",
+  "theorem_names": [
+    "GroupOptimization.DeltaModularIP.boxProblemsAlongTree"
+  ],
+  "permitted_axioms": [
+    "propext",
+    "Quot.sound",
+    "Classical.choice"
+  ]
+}

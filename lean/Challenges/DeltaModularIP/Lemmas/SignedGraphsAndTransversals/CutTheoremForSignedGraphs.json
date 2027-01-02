@@ -1,0 +1,12 @@
+{
+  "challenge_module": "Challenges.DeltaModularIP.Lemmas.SignedGraphsAndTransversals",
+  "solution_module": "GroupOptimization.DeltaModularIP.SignedGraphsAndTransversals.CutTheoremForSignedGraphs",
+  "theorem_names": [
+    "GroupOptimization.DeltaModularIP.cutTheoremForSignedGraphs"
+  ],
+  "permitted_axioms": [
+    "propext",
+    "Quot.sound",
+    "Classical.choice"
+  ]
+}

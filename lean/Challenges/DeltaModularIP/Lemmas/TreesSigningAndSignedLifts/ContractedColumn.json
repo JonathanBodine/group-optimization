@@ -1,0 +1,12 @@
+{
+  "challenge_module": "Challenges.DeltaModularIP.Lemmas.TreesSigningAndSignedLifts",
+  "solution_module": "GroupOptimization.DeltaModularIP.TreesSigningAndSignedLifts",
+  "theorem_names": [
+    "GroupOptimization.DeltaModularIP.contractedColumn"
+  ],
+  "permitted_axioms": [
+    "propext",
+    "Quot.sound",
+    "Classical.choice"
+  ]
+}

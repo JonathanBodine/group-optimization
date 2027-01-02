@@ -1,0 +1,12 @@
+{
+  "challenge_module": "Challenges.DeltaModularIP.Lemmas.GraphicReadouts",
+  "solution_module": "GroupOptimization.DeltaModularIP.GraphicReadouts",
+  "theorem_names": [
+    "GroupOptimization.DeltaModularIP.exchangingPins"
+  ],
+  "permitted_axioms": [
+    "propext",
+    "Quot.sound",
+    "Classical.choice"
+  ]
+}

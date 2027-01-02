@@ -1,0 +1,12 @@
+{
+  "challenge_module": "Challenges.DeltaModularIP.Lemmas.SignedGraphsAndTransversals",
+  "solution_module": "GroupOptimization.DeltaModularIP.SignedGraphsAndTransversals.MultilinearFormsAgainstATest",
+  "theorem_names": [
+    "GroupOptimization.DeltaModularIP.multilinearFormsAgainstATest"
+  ],
+  "permitted_axioms": [
+    "propext",
+    "Quot.sound",
+    "Classical.choice"
+  ]
+}

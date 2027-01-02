@@ -1,0 +1,12 @@
+{
+  "challenge_module": "Challenges.DeltaModularIP.Lemmas.BinarySignedFlowsAndVertexLengths",
+  "solution_module": "GroupOptimization.DeltaModularIP.BinarySignedFlowsAndVertexLengths.IntegralPaths",
+  "theorem_names": [
+    "GroupOptimization.DeltaModularIP.integralPaths"
+  ],
+  "permitted_axioms": [
+    "propext",
+    "Quot.sound",
+    "Classical.choice"
+  ]
+}

@@ -1,0 +1,12 @@
+{
+  "challenge_module": "Challenges.DeltaModularIP.Lemmas.SignedGraphsAndTransversals",
+  "solution_module": "GroupOptimization.DeltaModularIP.SignedGraphsAndTransversals.VertexLengthsOrCheapSubgraph",
+  "theorem_names": [
+    "GroupOptimization.DeltaModularIP.vertexLengthsOrCheapSubgraph"
+  ],
+  "permitted_axioms": [
+    "propext",
+    "Quot.sound",
+    "Classical.choice"
+  ]
+}

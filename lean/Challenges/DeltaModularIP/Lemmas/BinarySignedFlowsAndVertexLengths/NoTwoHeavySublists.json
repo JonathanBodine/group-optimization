@@ -1,0 +1,12 @@
+{
+  "challenge_module": "Challenges.DeltaModularIP.Lemmas.BinarySignedFlowsAndVertexLengths",
+  "solution_module": "GroupOptimization.DeltaModularIP.BinarySignedFlowsAndVertexLengths.NoTwoHeavySublists",
+  "theorem_names": [
+    "GroupOptimization.DeltaModularIP.noTwoHeavySublists"
+  ],
+  "permitted_axioms": [
+    "propext",
+    "Quot.sound",
+    "Classical.choice"
+  ]
+}

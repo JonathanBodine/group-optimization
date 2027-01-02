@@ -1,0 +1,12 @@
+{
+  "challenge_module": "Challenges.DeltaModularIP.Lemmas.LabelsOfWordsAfterBoundedDeletion",
+  "solution_module": "GroupOptimization.DeltaModularIP.LabelsOfWordsAfterBoundedDeletion.FenceFromOrderedTraversalsExplicit",
+  "theorem_names": [
+    "GroupOptimization.DeltaModularIP.Words.fenceFromOrderedTraversalsExplicit"
+  ],
+  "permitted_axioms": [
+    "propext",
+    "Quot.sound",
+    "Classical.choice"
+  ]
+}

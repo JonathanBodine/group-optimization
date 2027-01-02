@@ -1,0 +1,12 @@
+{
+  "challenge_module": "Challenges.DeltaModularIP.Lemmas.StableSetsAndBoxOptimization",
+  "solution_module": "GroupOptimization.DeltaModularIP.StableSetsAndBoxOptimization.FractionalPacking.IntegerPointsInWidePolytopes",
+  "theorem_names": [
+    "GroupOptimization.DeltaModularIP.StableBox.integerPointsInWidePolytopes"
+  ],
+  "permitted_axioms": [
+    "propext",
+    "Quot.sound",
+    "Classical.choice"
+  ]
+}

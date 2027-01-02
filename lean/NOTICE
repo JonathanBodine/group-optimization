@@ -9,6 +9,11 @@ This distribution includes portions of the following Apache-2.0 projects.
 SOURCES.md gives the exact revisions, original paths and modifications.
 Copyright and author notices in the original files are retained.
 
+Trimodular integer programming by Phillip Kerger
+  https://github.com/JonathanBodine/group-optimization/tree/b3bf2c5
+  lean/trimodular/TrimodularIP/
+  lean/trimodular/TrimodularChallenges/
+
 OpenAI math, including the proof of strongly polynomial linear programming
   https://github.com/openai/math
 
@@ -35,3 +40,8 @@ CSLib Frontier contributors
 Kneser's addition theorem and the multiplicative stabilizer
   Copyright (c) 2023 Mantas Bakšys, Yaël Dillies. All rights reserved.
   https://github.com/YaelDillies/misc-yd
+
+GraphMinor by MohammadTaghi Hajiaghayi and Mahdi JafariRaviz
+  https://github.com/mahdi-jfri/GraphMinor
+  vendor/GraphMinor/
+  Apache License, Version 2.0, reproduced in vendor/GraphMinor-LICENSE

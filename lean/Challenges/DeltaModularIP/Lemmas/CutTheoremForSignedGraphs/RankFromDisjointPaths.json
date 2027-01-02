@@ -1,0 +1,12 @@
+{
+  "challenge_module": "Challenges.DeltaModularIP.Lemmas.CutTheoremForSignedGraphs",
+  "solution_module": "GroupOptimization.DeltaModularIP.CutTheoremForSignedGraphs.RankFromDisjointPaths",
+  "theorem_names": [
+    "GroupOptimization.DeltaModularIP.Cut.rankFromDisjointPaths"
+  ],
+  "permitted_axioms": [
+    "propext",
+    "Quot.sound",
+    "Classical.choice"
+  ]
+}

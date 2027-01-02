@@ -1,0 +1,12 @@
+{
+  "challenge_module": "Challenges.DeltaModularIP.BoxOptimizationOnTUBlocks",
+  "solution_module": "GroupOptimization.DeltaModularIP.BoxOptimizationOnTUBlocks",
+  "theorem_names": [
+    "GroupOptimization.DeltaModularIP.boxOptimizationOnTUBlocks"
+  ],
+  "permitted_axioms": [
+    "propext",
+    "Quot.sound",
+    "Classical.choice"
+  ]
+}

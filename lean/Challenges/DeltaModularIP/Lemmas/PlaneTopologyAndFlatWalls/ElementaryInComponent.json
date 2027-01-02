@@ -1,0 +1,12 @@
+{
+  "challenge_module": "Challenges.DeltaModularIP.Lemmas.PlaneTopologyAndFlatWalls",
+  "solution_module": "GroupOptimization.DeltaModularIP.PlaneTopologyAndFlatWalls.ElementaryInComponent",
+  "theorem_names": [
+    "GroupOptimization.DeltaModularIP.elementaryInComponent"
+  ],
+  "permitted_axioms": [
+    "propext",
+    "Quot.sound",
+    "Classical.choice"
+  ]
+}

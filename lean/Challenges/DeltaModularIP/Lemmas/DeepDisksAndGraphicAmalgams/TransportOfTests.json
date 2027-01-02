@@ -1,0 +1,12 @@
+{
+  "challenge_module": "Challenges.DeltaModularIP.Lemmas.DeepDisksAndGraphicAmalgams",
+  "solution_module": "GroupOptimization.DeltaModularIP.CylindricalGridsAndTransport.TransportOfTests",
+  "theorem_names": [
+    "GroupOptimization.DeltaModularIP.Disk.transportOfTests"
+  ],
+  "permitted_axioms": [
+    "propext",
+    "Quot.sound",
+    "Classical.choice"
+  ]
+}
